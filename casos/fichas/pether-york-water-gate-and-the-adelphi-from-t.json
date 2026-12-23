@@ -1,0 +1,139 @@
+{
+ "id": "pether-york-water-gate-and-the-adelphi-from-t",
+ "wikidata": "Q115237352",
+ "title": "York Water Gate and the Adelphi from the River by Moonlight",
+ "artist": "Henry Pether",
+ "year_text": "c.1850",
+ "museum": "London Museum (60.50)",
+ "page_url": "https://www.londonmuseum.org.uk/collections/v/object-102183/york-water-gate-and-the-adelphi-from-the-river-by-moonlight/",
+ "image": {
+  "local": "datos/img/1280/52/Q115237352.jpg",
+  "commons_file": "Henry Pether (1800-1880) - York Watergate and the Adelphi from the River, London, by Moonlight - 60.50 - London Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_-_York_Watergate_and_the_Adelphi_from_the_River,_London,_by_Moonlight_-_60.50_-_London_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "London Museum (60.50), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The old York Water Gate and the Adelphi with St Paul's beyond Waterloo Bridge. A full Moon hangs low just right of the dome, roughly east-north-east.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Pale full disc above thin evening cloud, to the right of St Paul's.",
+  "phase": "full"
+ },
+ "source_batch": "S06-pether",
+ "site": {
+  "place": "Thames foreshore a few tens of metres south-west of York Water Gate, looking north-east",
+  "observer": {
+   "lat": 51.5078,
+   "lon": -0.1232,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Gate, Adelphi terraces, Waterloo Bridge and St Paul's are all recognisable; the gate still stands where it was.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/York_Watergate",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   838
+  ],
+  "target": {
+   "x": 1022.0,
+   "y": 463.0
+  },
+  "horizon_y": 623.0,
+  "azimuth": 70,
+  "azimuth_err": 10,
+  "how": "St Paul's (bearing 69) plus about 3 deg for the 54 px offset gives 72; the gate's perspective gives 62. The distant view seems compressed compared with the foreground, so do not fit a single camera rigidly.",
+  "altitude": 8.5,
+  "altitude_err": 2.5,
+  "landmarks_used": [
+   {
+    "name": "St Paul's Cathedral dome",
+    "x": 968.0,
+    "lat": 51.5137872,
+    "lon": -0.0984506,
+    "source": "https://nominatim.openstreetmap.org/search?q=St+Paul%27s+Cathedral%2C+London&format=json"
+   },
+   {
+    "name": "York Water Gate",
+    "x": 380.0,
+    "lat": 51.5081369,
+    "lon": -0.122911,
+    "source": "https://nominatim.openstreetmap.org/search?q=York+Watergate%2C+London&format=json"
+   },
+   {
+    "name": "Waterloo Bridge (old), visible arches",
+    "x": 945.0,
+    "lat": 51.5086,
+    "lon": -0.1169,
+    "source": "https://en.wikipedia.org/wiki/York_Watergate"
+   }
+  ]
+ },
+ "window": {
+  "start": "1841-01-01",
+  "end": "1860-12-31",
+  "why": "Art range 1841-1860 (Art UK as reported); gate still on the water, before the Victoria Embankment (from 1864).",
+  "sources": [
+   {
+    "url": "https://www.londonmuseum.org.uk/collections/v/object-102183/york-water-gate-and-the-adelphi-from-the-river-by-moonlight/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/York_Watergate",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "River still reaches the Water Gate",
+   "source": "https://en.wikipedia.org/wiki/York_Watergate",
+   "supports": {
+    "before": "1864-02-01"
+   },
+   "independent": true
+  },
+  {
+   "text": "Trees in leaf",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Pether repeated a moonlight formula with a full Moon; nothing documents that he painted this sky from nature.",
+  "Landmarks are not mutually consistent in scale; distant skyline probably assembled from a separate drawing.",
+  "The thin spire left of St Paul's was not securely identified."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.londonmuseum.org.uk/collections/v/object-102183/york-water-gate-and-the-adelphi-from-the-river-by-moonlight/",
+   "what_it_supports": "date c.1850 (search result; page refused fetch)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/York_Watergate",
+   "what_it_supports": "gate history and original riverfront"
+  }
+ ],
+ "why_undatable": "The sky is possible: a full Moon can stand there. But Pether used the same low Moon over water in picture after picture, and here the skyline and the foreground do not share one scale.",
+ "artist_dates": "1800-1880",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

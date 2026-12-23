@@ -1,0 +1,357 @@
+{
+ "id": "fahlcrantz-view-of-uppsala-landscape-by-moonlight",
+ "computed_at": "2026-12-23T22:44",
+ "constraint": {
+  "lat": 59.8595,
+  "lon": 17.6363,
+  "start": "1820-01-01",
+  "end": "1820-12-31",
+  "body": "moon",
+  "az": 195,
+  "az_tol": 20,
+  "alt": [
+   5.0,
+   17.0
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 13,
+ "n_after_clues": 12,
+ "lunations": [
+  [
+   "1820-04-01"
+  ],
+  [
+   "1820-04-27",
+   "1820-04-28",
+   "1820-04-29",
+   "1820-04-30"
+  ],
+  [
+   "1820-05-25",
+   "1820-05-26"
+  ],
+  [
+   "1820-07-26",
+   "1820-07-27"
+  ],
+  [
+   "1820-08-23",
+   "1820-08-24"
+  ],
+  [
+   "1820-09-21"
+  ]
+ ],
+ "runs": [
+  [
+   "1820-04-01",
+   "1820-04-01",
+   1
+  ],
+  [
+   "1820-04-27",
+   "1820-04-30",
+   4
+  ],
+  [
+   "1820-05-25",
+   "1820-05-26",
+   2
+  ],
+  [
+   "1820-07-26",
+   "1820-07-27",
+   2
+  ],
+  [
+   "1820-08-23",
+   "1820-08-24",
+   2
+  ],
+  [
+   "1820-09-21",
+   "1820-09-21",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1820-04-01",
+   "date_julian": "1820-03-20",
+   "lmt_start": "01:16",
+   "lmt_mid": "02:42",
+   "lmt_end": "04:06",
+   "az": 195.7,
+   "alt": 11.42,
+   "sun_alt": -18.1,
+   "phase": 205.9,
+   "illum": 0.95,
+   "minutes": 172,
+   "ut_mid": "1820-04-01T01:31Z",
+   "fit": 0.06,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-05-25",
+   "date_julian": "1820-05-13",
+   "lmt_start": "22:18",
+   "lmt_mid": "23:30",
+   "lmt_end": "00:41",
+   "az": 198.4,
+   "alt": 9.73,
+   "sun_alt": -8.3,
+   "phase": 155.8,
+   "illum": 0.96,
+   "minutes": 146,
+   "ut_mid": "1820-05-25T22:19Z",
+   "fit": 0.08,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-08-23",
+   "date_julian": "1820-08-11",
+   "lmt_start": "22:50",
+   "lmt_mid": "00:15",
+   "lmt_end": "01:41",
+   "az": 195.2,
+   "alt": 9.05,
+   "sun_alt": -18.0,
+   "phase": 166.2,
+   "illum": 0.99,
+   "minutes": 174,
+   "ut_mid": "1820-08-22T23:05Z",
+   "fit": 0.24,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-04-28",
+   "date_julian": "1820-04-16",
+   "lmt_start": "23:11",
+   "lmt_mid": "00:35",
+   "lmt_end": "01:58",
+   "az": 195.5,
+   "alt": 13.41,
+   "sun_alt": -15.1,
+   "phase": 174.9,
+   "illum": 1.0,
+   "minutes": 168,
+   "ut_mid": "1820-04-27T23:25Z",
+   "fit": 0.27,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-07-27",
+   "date_julian": "1820-07-15",
+   "lmt_start": "01:07",
+   "lmt_mid": "01:42",
+   "lmt_end": "02:14",
+   "az": 183.5,
+   "alt": 12.96,
+   "sun_alt": -7.9,
+   "phase": 199.5,
+   "illum": 0.97,
+   "minutes": 68,
+   "ut_mid": "1820-07-27T00:31Z",
+   "fit": 0.27,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-04-29",
+   "date_julian": "1820-04-17",
+   "lmt_start": "23:58",
+   "lmt_mid": "01:13",
+   "lmt_end": "02:30",
+   "az": 192.7,
+   "alt": 8.61,
+   "sun_alt": -13.6,
+   "phase": 187.0,
+   "illum": 1.0,
+   "minutes": 154,
+   "ut_mid": "1820-04-29T00:03Z",
+   "fit": 0.32,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-08-24",
+   "date_julian": "1820-08-12",
+   "lmt_start": "23:45",
+   "lmt_mid": "01:07",
+   "lmt_end": "02:29",
+   "az": 195.2,
+   "alt": 15.48,
+   "sun_alt": -17.2,
+   "phase": 180.8,
+   "illum": 1.0,
+   "minutes": 166,
+   "ut_mid": "1820-08-23T23:57Z",
+   "fit": 0.5,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-07-26",
+   "date_julian": "1820-07-14",
+   "lmt_start": "00:08",
+   "lmt_mid": "01:10",
+   "lmt_end": "02:10",
+   "az": 189.0,
+   "alt": 7.06,
+   "sun_alt": -9.0,
+   "phase": 185.2,
+   "illum": 1.0,
+   "minutes": 124,
+   "ut_mid": "1820-07-25T23:59Z",
+   "fit": 0.62,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-05-26",
+   "date_julian": "1820-05-14",
+   "lmt_start": "22:39",
+   "lmt_mid": "23:32",
+   "lmt_end": "00:24",
+   "az": 187.0,
+   "alt": 6.52,
+   "sun_alt": -8.2,
+   "phase": 167.9,
+   "illum": 0.99,
+   "minutes": 106,
+   "ut_mid": "1820-05-26T22:21Z",
+   "fit": 0.7,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-04-27",
+   "date_julian": "1820-04-15",
+   "lmt_start": "00:35",
+   "lmt_mid": "00:52",
+   "lmt_end": "01:07",
+   "az": 211.0,
+   "alt": 15.92,
+   "sun_alt": -15.1,
+   "phase": 163.5,
+   "illum": 0.98,
+   "minutes": 34,
+   "ut_mid": "1820-04-26T23:41Z",
+   "fit": 0.82,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-09-21",
+   "date_julian": "1820-09-09",
+   "lmt_start": "00:30",
+   "lmt_mid": "00:46",
+   "lmt_end": "01:02",
+   "az": 210.8,
+   "alt": 16.09,
+   "sun_alt": -28.0,
+   "phase": 161.6,
+   "illum": 0.97,
+   "minutes": 34,
+   "ut_mid": "1820-09-20T23:35Z",
+   "fit": 0.83,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-04-30",
+   "date_julian": "1820-04-18",
+   "lmt_start": "00:48",
+   "lmt_mid": "01:13",
+   "lmt_end": "01:38",
+   "az": 180.9,
+   "alt": 5.25,
+   "sun_alt": -13.3,
+   "phase": 199.1,
+   "illum": 0.97,
+   "minutes": 52,
+   "ut_mid": "1820-04-30T00:03Z",
+   "fit": 0.96,
+   "clues_for": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1820-03-31",
+   "date_julian": "1820-03-19",
+   "lmt_start": "01:56",
+   "lmt_mid": "02:36",
+   "lmt_end": "03:14",
+   "az": 205.8,
+   "alt": 15.03,
+   "sun_alt": -19.0,
+   "phase": 194.4,
+   "illum": 0.98,
+   "minutes": 80,
+   "ut_mid": "1820-03-31T01:25Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date."
+   ],
+   "clues_against": [
+    "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 51,
+  "expected_by_chance": 14.31,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "shortlist"
+}

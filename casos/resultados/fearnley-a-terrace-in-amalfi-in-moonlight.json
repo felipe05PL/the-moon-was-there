@@ -1,0 +1,2932 @@
+{
+ "id": "fearnley-a-terrace-in-amalfi-in-moonlight",
+ "computed_at": "2026-12-23T22:44",
+ "constraint": {
+  "lat": 40.6329,
+  "lon": 14.5973,
+  "start": "1833-07-01",
+  "end": "1834-12-31",
+  "body": "moon",
+  "az": 130,
+  "az_tol": 20,
+  "alt": [
+   14.0,
+   26.0
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 139,
+ "n_after_clues": 21,
+ "lunations": [
+  [
+   "1833-07-01",
+   "1833-07-02",
+   "1833-07-03",
+   "1833-07-04",
+   "1833-07-06",
+   "1833-07-07",
+   "1833-07-08",
+   "1833-07-09",
+   "1833-07-10"
+  ],
+  [
+   "1833-07-29",
+   "1833-07-30",
+   "1833-07-31"
+  ],
+  [
+   "1834-07-18",
+   "1834-07-19",
+   "1834-07-20",
+   "1834-07-21",
+   "1834-07-22",
+   "1834-07-23",
+   "1834-07-24",
+   "1834-07-26",
+   "1834-07-27"
+  ]
+ ],
+ "runs": [
+  [
+   "1833-07-01",
+   "1833-07-10",
+   9
+  ],
+  [
+   "1833-07-29",
+   "1833-07-31",
+   3
+  ],
+  [
+   "1834-07-18",
+   "1834-07-27",
+   9
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1834-07-23",
+   "date_julian": "1834-07-11",
+   "lmt_start": "22:52",
+   "lmt_mid": "23:34",
+   "lmt_end": "00:16",
+   "az": 131.5,
+   "alt": 20.38,
+   "sun_alt": -28.4,
+   "phase": 216.5,
+   "illum": 0.9,
+   "minutes": 86,
+   "ut_mid": "1834-07-23T22:35Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-07",
+   "date_julian": "1833-06-25",
+   "lmt_start": "00:00",
+   "lmt_mid": "00:40",
+   "lmt_end": "01:20",
+   "az": 128.9,
+   "alt": 20.43,
+   "sun_alt": -25.7,
+   "phase": 234.8,
+   "illum": 0.79,
+   "minutes": 82,
+   "ut_mid": "1833-07-06T23:41Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-06",
+   "date_julian": "1833-06-24",
+   "lmt_start": "23:34",
+   "lmt_mid": "00:20",
+   "lmt_end": "01:04",
+   "az": 136.1,
+   "alt": 20.63,
+   "sun_alt": -26.0,
+   "phase": 223.7,
+   "illum": 0.86,
+   "minutes": 92,
+   "ut_mid": "1833-07-05T23:21Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-07-24",
+   "date_julian": "1834-07-12",
+   "lmt_start": "23:14",
+   "lmt_mid": "23:52",
+   "lmt_end": "00:30",
+   "az": 123.4,
+   "alt": 20.27,
+   "sun_alt": -29.0,
+   "phase": 227.9,
+   "illum": 0.84,
+   "minutes": 78,
+   "ut_mid": "1834-07-24T22:53Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-07-22",
+   "date_julian": "1834-07-10",
+   "lmt_start": "22:28",
+   "lmt_mid": "23:16",
+   "lmt_end": "00:02",
+   "az": 139.7,
+   "alt": 20.6,
+   "sun_alt": -27.5,
+   "phase": 205.0,
+   "illum": 0.95,
+   "minutes": 96,
+   "ut_mid": "1834-07-22T22:17Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-08",
+   "date_julian": "1833-06-26",
+   "lmt_start": "00:22",
+   "lmt_mid": "01:00",
+   "lmt_end": "01:36",
+   "az": 121.7,
+   "alt": 20.31,
+   "sun_alt": -25.0,
+   "phase": 245.8,
+   "illum": 0.7,
+   "minutes": 76,
+   "ut_mid": "1833-07-08T00:01Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-04",
+   "date_julian": "1833-06-22",
+   "lmt_start": "23:04",
+   "lmt_mid": "23:48",
+   "lmt_end": "00:30",
+   "az": 140.7,
+   "alt": 19.67,
+   "sun_alt": -25.9,
+   "phase": 212.6,
+   "illum": 0.92,
+   "minutes": 88,
+   "ut_mid": "1833-07-04T22:49Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-31",
+   "date_julian": "1833-07-19",
+   "lmt_start": "21:06",
+   "lmt_mid": "21:46",
+   "lmt_end": "22:24",
+   "az": 141.6,
+   "alt": 19.15,
+   "sun_alt": -22.3,
+   "phase": 182.6,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1833-07-31T20:47Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-07-21",
+   "date_julian": "1834-07-09",
+   "lmt_start": "21:58",
+   "lmt_mid": "22:32",
+   "lmt_end": "23:06",
+   "az": 142.6,
+   "alt": 18.27,
+   "sun_alt": -24.6,
+   "phase": 193.0,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1834-07-21T21:33Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-03",
+   "date_julian": "1833-06-21",
+   "lmt_start": "22:30",
+   "lmt_mid": "23:04",
+   "lmt_end": "23:36",
+   "az": 142.7,
+   "alt": 18.12,
+   "sun_alt": -24.4,
+   "phase": 201.2,
+   "illum": 0.97,
+   "minutes": 68,
+   "ut_mid": "1833-07-03T22:05Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-07-26",
+   "date_julian": "1834-07-14",
+   "lmt_start": "23:40",
+   "lmt_mid": "00:12",
+   "lmt_end": "00:44",
+   "az": 115.8,
+   "alt": 20.46,
+   "sun_alt": -29.3,
+   "phase": 239.1,
+   "illum": 0.76,
+   "minutes": 66,
+   "ut_mid": "1834-07-25T23:13Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-30",
+   "date_julian": "1833-07-18",
+   "lmt_start": "20:30",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:32",
+   "az": 143.6,
+   "alt": 17.92,
+   "sun_alt": -16.6,
+   "phase": 171.2,
+   "illum": 0.99,
+   "minutes": 64,
+   "ut_mid": "1833-07-30T20:03Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-09",
+   "date_julian": "1833-06-27",
+   "lmt_start": "00:58",
+   "lmt_mid": "01:26",
+   "lmt_end": "01:54",
+   "az": 115.4,
+   "alt": 21.13,
+   "sun_alt": -23.7,
+   "phase": 257.0,
+   "illum": 0.61,
+   "minutes": 58,
+   "ut_mid": "1833-07-09T00:27Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-01",
+   "date_julian": "1833-06-19",
+   "lmt_start": "21:00",
+   "lmt_mid": "21:28",
+   "lmt_end": "21:54",
+   "az": 144.5,
+   "alt": 17.37,
+   "sun_alt": -16.2,
+   "phase": 178.0,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1833-07-01T20:29Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-02",
+   "date_julian": "1833-06-20",
+   "lmt_start": "21:50",
+   "lmt_mid": "22:18",
+   "lmt_end": "22:44",
+   "az": 144.2,
+   "alt": 17.4,
+   "sun_alt": -21.3,
+   "phase": 189.7,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1833-07-02T21:19Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-29",
+   "date_julian": "1833-07-17",
+   "lmt_start": "19:54",
+   "lmt_mid": "20:18",
+   "lmt_end": "20:40",
+   "az": 145.2,
+   "alt": 17.74,
+   "sun_alt": -9.9,
+   "phase": 159.8,
+   "illum": 0.97,
+   "minutes": 48,
+   "ut_mid": "1833-07-29T19:19Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-07-20",
+   "date_julian": "1834-07-08",
+   "lmt_start": "21:22",
+   "lmt_mid": "21:46",
+   "lmt_end": "22:08",
+   "az": 145.1,
+   "alt": 16.91,
+   "sun_alt": -20.1,
+   "phase": 180.8,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1834-07-20T20:47Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-07-19",
+   "date_julian": "1834-07-07",
+   "lmt_start": "20:34",
+   "lmt_mid": "20:54",
+   "lmt_end": "21:12",
+   "az": 146.2,
+   "alt": 16.29,
+   "sun_alt": -13.5,
+   "phase": 168.2,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1834-07-19T19:55Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-07-27",
+   "date_julian": "1834-07-15",
+   "lmt_start": "00:42",
+   "lmt_mid": "00:52",
+   "lmt_end": "01:02",
+   "az": 112.0,
+   "alt": 24.0,
+   "sun_alt": -28.6,
+   "phase": 250.3,
+   "illum": 0.67,
+   "minutes": 22,
+   "ut_mid": "1834-07-26T23:53Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-07-18",
+   "date_julian": "1834-07-06",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:16",
+   "az": 148.7,
+   "alt": 17.88,
+   "sun_alt": -7.0,
+   "phase": 155.5,
+   "illum": 0.96,
+   "minutes": 14,
+   "ut_mid": "1834-07-18T19:11Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-07-10",
+   "date_julian": "1833-06-28",
+   "lmt_start": "02:00",
+   "lmt_mid": "02:08",
+   "lmt_end": "02:16",
+   "az": 111.8,
+   "alt": 24.58,
+   "sun_alt": -20.3,
+   "phase": 268.6,
+   "illum": 0.51,
+   "minutes": 18,
+   "ut_mid": "1833-07-10T01:09Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-01-05",
+   "date_julian": "1833-12-24",
+   "lmt_start": "04:14",
+   "lmt_mid": "04:58",
+   "lmt_end": "05:40",
+   "az": 130.7,
+   "alt": 20.56,
+   "sun_alt": -26.6,
+   "phase": 302.0,
+   "illum": 0.24,
+   "minutes": 88,
+   "ut_mid": "1834-01-05T03:59Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-03-27",
+   "date_julian": "1834-03-15",
+   "lmt_start": "22:44",
+   "lmt_mid": "23:28",
+   "lmt_end": "00:10",
+   "az": 130.7,
+   "alt": 20.65,
+   "sun_alt": -45.5,
+   "phase": 217.8,
+   "illum": 0.9,
+   "minutes": 88,
+   "ut_mid": "1834-03-27T22:29Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-08-02",
+   "date_julian": "1833-07-21",
+   "lmt_start": "22:02",
+   "lmt_mid": "22:44",
+   "lmt_end": "23:26",
+   "az": 131.2,
+   "alt": 20.32,
+   "sun_alt": -28.2,
+   "phase": 204.8,
+   "illum": 0.95,
+   "minutes": 86,
+   "ut_mid": "1833-08-02T21:45Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-09-16",
+   "date_julian": "1834-09-04",
+   "lmt_start": "19:22",
+   "lmt_mid": "20:04",
+   "lmt_end": "20:44",
+   "az": 129.3,
+   "alt": 20.49,
+   "sun_alt": -21.6,
+   "phase": 167.0,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1834-09-16T19:05Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-10-13",
+   "date_julian": "1834-10-01",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:54",
+   "az": 135.0,
+   "alt": 22.44,
+   "sun_alt": -12.0,
+   "phase": 136.7,
+   "illum": 0.86,
+   "minutes": 60,
+   "ut_mid": "1834-10-13T17:27Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-09-26",
+   "date_julian": "1833-09-14",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:56",
+   "az": 128.7,
+   "alt": 20.29,
+   "sun_alt": -16.3,
+   "phase": 155.8,
+   "illum": 0.96,
+   "minutes": 82,
+   "ut_mid": "1833-09-26T18:17Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-30",
+   "date_julian": "1834-05-18",
+   "lmt_start": "02:24",
+   "lmt_mid": "03:08",
+   "lmt_end": "03:50",
+   "az": 133.1,
+   "alt": 20.54,
+   "sun_alt": -13.0,
+   "phase": 266.9,
+   "illum": 0.53,
+   "minutes": 88,
+   "ut_mid": "1834-05-30T02:09Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-27",
+   "date_julian": "1834-06-15",
+   "lmt_start": "00:50",
+   "lmt_mid": "01:30",
+   "lmt_end": "02:10",
+   "az": 128.3,
+   "alt": 20.36,
+   "sun_alt": -22.3,
+   "phase": 247.3,
+   "illum": 0.69,
+   "minutes": 82,
+   "ut_mid": "1834-06-27T00:31Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-02-01",
+   "date_julian": "1834-01-20",
+   "lmt_start": "02:04",
+   "lmt_mid": "02:46",
+   "lmt_end": "03:28",
+   "az": 127.9,
+   "alt": 20.33,
+   "sun_alt": -49.5,
+   "phase": 270.3,
+   "illum": 0.5,
+   "minutes": 86,
+   "ut_mid": "1834-02-01T01:47Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-12-26",
+   "date_julian": "1834-12-14",
+   "lmt_start": "04:16",
+   "lmt_mid": "04:58",
+   "lmt_end": "05:40",
+   "az": 127.6,
+   "alt": 20.33,
+   "sun_alt": -26.1,
+   "phase": 304.9,
+   "illum": 0.21,
+   "minutes": 86,
+   "ut_mid": "1834-12-26T03:59Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-08-29",
+   "date_julian": "1833-08-17",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:34",
+   "az": 133.5,
+   "alt": 20.43,
+   "sun_alt": -23.1,
+   "phase": 175.0,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1833-08-29T19:51Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-03-01",
+   "date_julian": "1834-02-17",
+   "lmt_start": "01:06",
+   "lmt_mid": "01:52",
+   "lmt_end": "02:38",
+   "az": 134.3,
+   "alt": 20.48,
+   "sun_alt": -50.2,
+   "phase": 251.5,
+   "illum": 0.66,
+   "minutes": 94,
+   "ut_mid": "1834-03-01T00:53Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-08-19",
+   "date_julian": "1834-08-07",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:40",
+   "lmt_end": "22:24",
+   "az": 134.7,
+   "alt": 20.59,
+   "sun_alt": -26.7,
+   "phase": 185.9,
+   "illum": 1.0,
+   "minutes": 92,
+   "ut_mid": "1834-08-19T20:41Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-08-30",
+   "date_julian": "1833-08-18",
+   "lmt_start": "20:32",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:48",
+   "az": 126.3,
+   "alt": 20.29,
+   "sun_alt": -26.4,
+   "phase": 186.0,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1833-08-30T20:11Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-04-24",
+   "date_julian": "1834-04-12",
+   "lmt_start": "21:34",
+   "lmt_mid": "22:22",
+   "lmt_end": "23:08",
+   "az": 135.6,
+   "alt": 20.62,
+   "sun_alt": -31.6,
+   "phase": 197.9,
+   "illum": 0.98,
+   "minutes": 96,
+   "ut_mid": "1834-04-24T21:23Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-21",
+   "date_julian": "1834-05-09",
+   "lmt_start": "19:52",
+   "lmt_mid": "20:12",
+   "lmt_end": "20:32",
+   "az": 135.3,
+   "alt": 23.53,
+   "sun_alt": -9.4,
+   "phase": 164.2,
+   "illum": 0.98,
+   "minutes": 42,
+   "ut_mid": "1834-05-21T19:13Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-08-20",
+   "date_julian": "1834-08-08",
+   "lmt_start": "21:18",
+   "lmt_mid": "21:58",
+   "lmt_end": "22:36",
+   "az": 126.6,
+   "alt": 20.51,
+   "sun_alt": -29.1,
+   "phase": 197.3,
+   "illum": 0.98,
+   "minutes": 80,
+   "ut_mid": "1834-08-20T20:59Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-09-25",
+   "date_julian": "1833-09-13",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:42",
+   "az": 137.6,
+   "alt": 21.46,
+   "sun_alt": -13.7,
+   "phase": 144.8,
+   "illum": 0.91,
+   "minutes": 80,
+   "ut_mid": "1833-09-25T18:05Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-04-23",
+   "date_julian": "1834-04-11",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:52",
+   "lmt_end": "21:32",
+   "az": 124.9,
+   "alt": 20.22,
+   "sun_alt": -21.1,
+   "phase": 183.1,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1834-04-23T19:53Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-26",
+   "date_julian": "1834-06-14",
+   "lmt_start": "00:26",
+   "lmt_mid": "01:12",
+   "lmt_end": "01:58",
+   "az": 136.3,
+   "alt": 20.5,
+   "sun_alt": -23.5,
+   "phase": 236.0,
+   "illum": 0.78,
+   "minutes": 94,
+   "ut_mid": "1834-06-26T00:13Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-31",
+   "date_julian": "1834-05-19",
+   "lmt_start": "02:46",
+   "lmt_mid": "03:20",
+   "lmt_end": "03:54",
+   "az": 124.0,
+   "alt": 19.56,
+   "sun_alt": -11.2,
+   "phase": 278.0,
+   "illum": 0.43,
+   "minutes": 70,
+   "ut_mid": "1834-05-31T02:21Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-02-28",
+   "date_julian": "1834-02-16",
+   "lmt_start": "23:50",
+   "lmt_mid": "00:30",
+   "lmt_end": "01:08",
+   "az": 124.9,
+   "alt": 20.42,
+   "sun_alt": -57.1,
+   "phase": 237.6,
+   "illum": 0.77,
+   "minutes": 80,
+   "ut_mid": "1834-02-27T23:31Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-12-08",
+   "date_julian": "1833-11-26",
+   "lmt_start": "05:12",
+   "lmt_mid": "05:52",
+   "lmt_end": "06:30",
+   "az": 124.5,
+   "alt": 20.41,
+   "sun_alt": -14.0,
+   "phase": 320.7,
+   "illum": 0.11,
+   "minutes": 80,
+   "ut_mid": "1833-12-08T04:53Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-02-02",
+   "date_julian": "1834-01-21",
+   "lmt_start": "03:18",
+   "lmt_mid": "04:08",
+   "lmt_end": "04:56",
+   "az": 137.3,
+   "alt": 20.72,
+   "sun_alt": -34.3,
+   "phase": 283.6,
+   "illum": 0.38,
+   "minutes": 100,
+   "ut_mid": "1834-02-02T03:09Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-10-24",
+   "date_julian": "1833-10-12",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:20",
+   "az": 127.9,
+   "alt": 22.98,
+   "sun_alt": -10.1,
+   "phase": 136.0,
+   "illum": 0.86,
+   "minutes": 42,
+   "ut_mid": "1833-10-24T17:01Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-09-15",
+   "date_julian": "1834-09-03",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:32",
+   "az": 137.4,
+   "alt": 20.55,
+   "sun_alt": -18.0,
+   "phase": 155.6,
+   "illum": 0.96,
+   "minutes": 94,
+   "ut_mid": "1834-09-15T18:47Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-08-03",
+   "date_julian": "1833-07-22",
+   "lmt_start": "22:26",
+   "lmt_mid": "23:04",
+   "lmt_end": "23:42",
+   "az": 123.9,
+   "alt": 20.19,
+   "sun_alt": -29.8,
+   "phase": 215.9,
+   "illum": 0.91,
+   "minutes": 78,
+   "ut_mid": "1833-08-03T22:05Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-08-01",
+   "date_julian": "1833-07-20",
+   "lmt_start": "21:36",
+   "lmt_mid": "22:24",
+   "lmt_end": "23:12",
+   "az": 138.3,
+   "alt": 20.6,
+   "sun_alt": -26.4,
+   "phase": 193.8,
+   "illum": 0.99,
+   "minutes": 98,
+   "ut_mid": "1833-08-01T21:25Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-10-14",
+   "date_julian": "1834-10-02",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:06",
+   "az": 124.1,
+   "alt": 20.6,
+   "sun_alt": -13.1,
+   "phase": 147.8,
+   "illum": 0.92,
+   "minutes": 74,
+   "ut_mid": "1834-10-14T17:31Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-12-27",
+   "date_julian": "1834-12-15",
+   "lmt_start": "05:38",
+   "lmt_mid": "06:14",
+   "lmt_end": "06:48",
+   "az": 135.5,
+   "alt": 18.95,
+   "sun_alt": -12.1,
+   "phase": 319.0,
+   "illum": 0.12,
+   "minutes": 72,
+   "ut_mid": "1834-12-27T05:15Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-01-06",
+   "date_julian": "1833-12-25",
+   "lmt_start": "05:28",
+   "lmt_mid": "06:10",
+   "lmt_end": "06:50",
+   "az": 137.7,
+   "alt": 19.68,
+   "sun_alt": -13.2,
+   "phase": 315.1,
+   "illum": 0.15,
+   "minutes": 84,
+   "ut_mid": "1834-01-06T05:11Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-03-29",
+   "date_julian": "1834-03-17",
+   "lmt_start": "00:04",
+   "lmt_mid": "00:52",
+   "lmt_end": "01:38",
+   "az": 139.7,
+   "alt": 20.4,
+   "sun_alt": -44.6,
+   "phase": 232.0,
+   "illum": 0.81,
+   "minutes": 96,
+   "ut_mid": "1834-03-28T23:53Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-22",
+   "date_julian": "1834-05-10",
+   "lmt_start": "20:26",
+   "lmt_mid": "21:14",
+   "lmt_end": "22:00",
+   "az": 139.5,
+   "alt": 20.16,
+   "sun_alt": -17.7,
+   "phase": 178.4,
+   "illum": 1.0,
+   "minutes": 96,
+   "ut_mid": "1834-05-22T20:15Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-08-28",
+   "date_julian": "1833-08-16",
+   "lmt_start": "19:40",
+   "lmt_mid": "20:26",
+   "lmt_end": "21:10",
+   "az": 139.8,
+   "alt": 20.27,
+   "sun_alt": -19.0,
+   "phase": 163.9,
+   "illum": 0.98,
+   "minutes": 92,
+   "ut_mid": "1833-08-28T19:27Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-09-27",
+   "date_julian": "1833-09-15",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:12",
+   "az": 121.4,
+   "alt": 20.23,
+   "sun_alt": -20.3,
+   "phase": 166.9,
+   "illum": 0.99,
+   "minutes": 74,
+   "ut_mid": "1833-09-27T18:37Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-01-04",
+   "date_julian": "1833-12-23",
+   "lmt_start": "03:00",
+   "lmt_mid": "03:38",
+   "lmt_end": "04:16",
+   "az": 121.2,
+   "alt": 20.13,
+   "sun_alt": -41.8,
+   "phase": 288.6,
+   "illum": 0.34,
+   "minutes": 78,
+   "ut_mid": "1834-01-04T02:39Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-02",
+   "date_julian": "1834-04-20",
+   "lmt_start": "03:56",
+   "lmt_mid": "04:10",
+   "lmt_end": "04:24",
+   "az": 130.8,
+   "alt": 16.1,
+   "sun_alt": -8.5,
+   "phase": 286.1,
+   "illum": 0.36,
+   "minutes": 30,
+   "ut_mid": "1834-05-02T03:11Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-29",
+   "date_julian": "1834-05-17",
+   "lmt_start": "02:00",
+   "lmt_mid": "02:46",
+   "lmt_end": "03:30",
+   "az": 140.2,
+   "alt": 20.24,
+   "sun_alt": -15.9,
+   "phase": 255.5,
+   "illum": 0.62,
+   "minutes": 92,
+   "ut_mid": "1834-05-29T01:47Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-11-28",
+   "date_julian": "1834-11-16",
+   "lmt_start": "05:18",
+   "lmt_mid": "05:52",
+   "lmt_end": "06:26",
+   "az": 120.6,
+   "alt": 19.57,
+   "sun_alt": -12.4,
+   "phase": 324.2,
+   "illum": 0.09,
+   "minutes": 70,
+   "ut_mid": "1834-11-28T04:53Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-09-17",
+   "date_julian": "1834-09-05",
+   "lmt_start": "19:44",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:56",
+   "az": 120.9,
+   "alt": 20.16,
+   "sun_alt": -24.7,
+   "phase": 178.2,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1834-09-17T19:21Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-28",
+   "date_julian": "1834-06-16",
+   "lmt_start": "01:12",
+   "lmt_mid": "01:48",
+   "lmt_end": "02:24",
+   "az": 120.3,
+   "alt": 20.28,
+   "sun_alt": -21.0,
+   "phase": 258.5,
+   "illum": 0.6,
+   "minutes": 74,
+   "ut_mid": "1834-06-28T00:49Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-03-26",
+   "date_julian": "1834-03-14",
+   "lmt_start": "21:24",
+   "lmt_mid": "22:02",
+   "lmt_end": "22:38",
+   "az": 120.4,
+   "alt": 20.43,
+   "sun_alt": -38.3,
+   "phase": 203.1,
+   "illum": 0.96,
+   "minutes": 76,
+   "ut_mid": "1834-03-26T21:03Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-08-18",
+   "date_julian": "1834-08-06",
+   "lmt_start": "20:28",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:52",
+   "az": 140.4,
+   "alt": 19.42,
+   "sun_alt": -22.4,
+   "phase": 174.3,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1834-08-18T20:11Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-03-02",
+   "date_julian": "1834-02-18",
+   "lmt_start": "02:22",
+   "lmt_mid": "03:04",
+   "lmt_end": "03:46",
+   "az": 140.7,
+   "alt": 19.39,
+   "sun_alt": -39.1,
+   "phase": 264.8,
+   "illum": 0.55,
+   "minutes": 86,
+   "ut_mid": "1834-03-02T02:05Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-08-31",
+   "date_julian": "1833-08-19",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:30",
+   "lmt_end": "22:06",
+   "az": 119.0,
+   "alt": 20.18,
+   "sun_alt": -29.5,
+   "phase": 197.1,
+   "illum": 0.98,
+   "minutes": 74,
+   "ut_mid": "1833-08-31T20:31Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-01-31",
+   "date_julian": "1834-01-19",
+   "lmt_start": "00:50",
+   "lmt_mid": "01:28",
+   "lmt_end": "02:04",
+   "az": 118.7,
+   "alt": 20.22,
+   "sun_alt": -61.7,
+   "phase": 256.7,
+   "illum": 0.62,
+   "minutes": 76,
+   "ut_mid": "1834-01-31T00:29Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-04-25",
+   "date_julian": "1834-04-13",
+   "lmt_start": "22:56",
+   "lmt_mid": "23:36",
+   "lmt_end": "00:14",
+   "az": 141.7,
+   "alt": 19.02,
+   "sun_alt": -35.5,
+   "phase": 212.0,
+   "illum": 0.92,
+   "minutes": 80,
+   "ut_mid": "1834-04-25T22:37Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-25",
+   "date_julian": "1834-06-13",
+   "lmt_start": "00:00",
+   "lmt_mid": "00:40",
+   "lmt_end": "01:18",
+   "az": 141.6,
+   "alt": 19.24,
+   "sun_alt": -24.9,
+   "phase": 224.2,
+   "illum": 0.86,
+   "minutes": 80,
+   "ut_mid": "1834-06-24T23:41Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-10-23",
+   "date_julian": "1833-10-11",
+   "lmt_start": "17:40",
+   "lmt_mid": "17:54",
+   "lmt_end": "18:06",
+   "az": 138.3,
+   "alt": 24.52,
+   "sun_alt": -8.7,
+   "phase": 125.1,
+   "illum": 0.79,
+   "minutes": 28,
+   "ut_mid": "1833-10-23T16:55Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-02-03",
+   "date_julian": "1834-01-22",
+   "lmt_start": "04:32",
+   "lmt_mid": "05:10",
+   "lmt_end": "05:48",
+   "az": 141.4,
+   "alt": 18.85,
+   "sun_alt": -22.3,
+   "phase": 296.3,
+   "illum": 0.28,
+   "minutes": 78,
+   "ut_mid": "1834-02-03T04:11Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-01",
+   "date_julian": "1834-04-19",
+   "lmt_start": "03:30",
+   "lmt_mid": "03:58",
+   "lmt_end": "04:26",
+   "az": 139.7,
+   "alt": 17.77,
+   "sun_alt": -10.8,
+   "phase": 274.9,
+   "illum": 0.46,
+   "minutes": 58,
+   "ut_mid": "1834-05-01T02:59Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-08-21",
+   "date_julian": "1834-08-09",
+   "lmt_start": "21:40",
+   "lmt_mid": "22:16",
+   "lmt_end": "22:50",
+   "az": 118.6,
+   "alt": 20.42,
+   "sun_alt": -31.3,
+   "phase": 208.6,
+   "illum": 0.94,
+   "minutes": 72,
+   "ut_mid": "1834-08-21T21:17Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-09-14",
+   "date_julian": "1834-09-02",
+   "lmt_start": "18:44",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:48",
+   "az": 143.0,
+   "alt": 19.47,
+   "sun_alt": -12.3,
+   "phase": 144.1,
+   "illum": 0.9,
+   "minutes": 66,
+   "ut_mid": "1834-09-14T18:17Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-12-25",
+   "date_julian": "1834-12-13",
+   "lmt_start": "03:00",
+   "lmt_mid": "03:36",
+   "lmt_end": "04:12",
+   "az": 117.4,
+   "alt": 20.2,
+   "sun_alt": -41.6,
+   "phase": 290.7,
+   "illum": 0.32,
+   "minutes": 74,
+   "ut_mid": "1834-12-25T02:37Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-08-27",
+   "date_julian": "1833-08-15",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:18",
+   "az": 142.6,
+   "alt": 18.8,
+   "sun_alt": -12.0,
+   "phase": 152.7,
+   "illum": 0.94,
+   "minutes": 66,
+   "ut_mid": "1833-08-27T18:47Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-08-04",
+   "date_julian": "1833-07-23",
+   "lmt_start": "22:50",
+   "lmt_mid": "23:26",
+   "lmt_end": "00:00",
+   "az": 117.0,
+   "alt": 20.37,
+   "sun_alt": -31.1,
+   "phase": 227.0,
+   "illum": 0.84,
+   "minutes": 72,
+   "ut_mid": "1833-08-04T22:27Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-10-25",
+   "date_julian": "1833-10-13",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:36",
+   "az": 118.0,
+   "alt": 21.2,
+   "sun_alt": -11.8,
+   "phase": 147.0,
+   "illum": 0.92,
+   "minutes": 60,
+   "ut_mid": "1833-10-25T17:09Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-03-30",
+   "date_julian": "1834-03-18",
+   "lmt_start": "01:20",
+   "lmt_mid": "01:54",
+   "lmt_end": "02:26",
+   "az": 142.9,
+   "alt": 18.13,
+   "sun_alt": -38.9,
+   "phase": 245.4,
+   "illum": 0.71,
+   "minutes": 68,
+   "ut_mid": "1834-03-30T00:55Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-28",
+   "date_julian": "1834-05-16",
+   "lmt_start": "01:30",
+   "lmt_mid": "02:02",
+   "lmt_end": "02:34",
+   "az": 142.9,
+   "alt": 18.01,
+   "sun_alt": -21.0,
+   "phase": 243.7,
+   "illum": 0.72,
+   "minutes": 66,
+   "ut_mid": "1834-05-28T01:03Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-01",
+   "date_julian": "1834-05-20",
+   "lmt_start": "03:08",
+   "lmt_mid": "03:32",
+   "lmt_end": "03:54",
+   "az": 115.1,
+   "alt": 18.38,
+   "sun_alt": -9.4,
+   "phase": 289.0,
+   "illum": 0.34,
+   "minutes": 48,
+   "ut_mid": "1834-06-01T02:33Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-09-24",
+   "date_julian": "1833-09-12",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:06",
+   "az": 145.2,
+   "alt": 21.89,
+   "sun_alt": -10.0,
+   "phase": 133.9,
+   "illum": 0.85,
+   "minutes": 42,
+   "ut_mid": "1833-09-24T17:47Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-10-12",
+   "date_julian": "1834-09-30",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:38",
+   "az": 145.4,
+   "alt": 23.28,
+   "sun_alt": -10.2,
+   "phase": 125.5,
+   "illum": 0.79,
+   "minutes": 42,
+   "ut_mid": "1834-10-12T17:19Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-10-15",
+   "date_julian": "1834-10-03",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:20",
+   "az": 116.2,
+   "alt": 20.61,
+   "sun_alt": -16.8,
+   "phase": 158.9,
+   "illum": 0.97,
+   "minutes": 68,
+   "ut_mid": "1834-10-15T17:49Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-02-26",
+   "date_julian": "1834-02-14",
+   "lmt_start": "22:42",
+   "lmt_mid": "23:14",
+   "lmt_end": "23:44",
+   "az": 116.1,
+   "alt": 21.1,
+   "sun_alt": -55.1,
+   "phase": 223.2,
+   "illum": 0.86,
+   "minutes": 64,
+   "ut_mid": "1834-02-26T22:15Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-23",
+   "date_julian": "1834-05-11",
+   "lmt_start": "21:46",
+   "lmt_mid": "22:18",
+   "lmt_end": "22:50",
+   "az": 142.9,
+   "alt": 17.73,
+   "sun_alt": -24.1,
+   "phase": 192.4,
+   "illum": 0.99,
+   "minutes": 66,
+   "ut_mid": "1834-05-23T21:19Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-12-07",
+   "date_julian": "1833-11-25",
+   "lmt_start": "04:08",
+   "lmt_mid": "04:40",
+   "lmt_end": "05:10",
+   "az": 116.3,
+   "alt": 21.19,
+   "sun_alt": -27.3,
+   "phase": 307.0,
+   "illum": 0.2,
+   "minutes": 64,
+   "ut_mid": "1833-12-07T03:41Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-03-03",
+   "date_julian": "1834-02-19",
+   "lmt_start": "03:34",
+   "lmt_mid": "04:04",
+   "lmt_end": "04:34",
+   "az": 143.5,
+   "alt": 17.65,
+   "sun_alt": -28.2,
+   "phase": 277.5,
+   "illum": 0.43,
+   "minutes": 62,
+   "ut_mid": "1834-03-03T03:05Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-04-22",
+   "date_julian": "1834-04-10",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:42",
+   "lmt_end": "20:04",
+   "az": 117.4,
+   "alt": 22.41,
+   "sun_alt": -10.2,
+   "phase": 168.3,
+   "illum": 0.99,
+   "minutes": 46,
+   "ut_mid": "1834-04-22T18:43Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-08-17",
+   "date_julian": "1834-08-05",
+   "lmt_start": "19:58",
+   "lmt_mid": "20:28",
+   "lmt_end": "20:56",
+   "az": 143.6,
+   "alt": 17.69,
+   "sun_alt": -15.9,
+   "phase": 162.3,
+   "illum": 0.98,
+   "minutes": 60,
+   "ut_mid": "1834-08-17T19:29Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-09-28",
+   "date_julian": "1833-09-16",
+   "lmt_start": "19:36",
+   "lmt_mid": "20:04",
+   "lmt_end": "20:30",
+   "az": 115.4,
+   "alt": 21.45,
+   "sun_alt": -25.7,
+   "phase": 178.1,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1833-09-28T19:05Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-02-04",
+   "date_julian": "1834-01-23",
+   "lmt_start": "05:40",
+   "lmt_mid": "06:08",
+   "lmt_end": "06:34",
+   "az": 143.8,
+   "alt": 17.32,
+   "sun_alt": -11.2,
+   "phase": 308.8,
+   "illum": 0.19,
+   "minutes": 56,
+   "ut_mid": "1834-02-04T05:09Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-23",
+   "date_julian": "1834-06-11",
+   "lmt_start": "23:26",
+   "lmt_mid": "23:54",
+   "lmt_end": "00:20",
+   "az": 144.1,
+   "alt": 17.35,
+   "sun_alt": -25.4,
+   "phase": 212.1,
+   "illum": 0.92,
+   "minutes": 56,
+   "ut_mid": "1834-06-23T22:55Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-04-30",
+   "date_julian": "1834-04-18",
+   "lmt_start": "02:56",
+   "lmt_mid": "03:24",
+   "lmt_end": "03:50",
+   "az": 144.2,
+   "alt": 17.32,
+   "sun_alt": -16.4,
+   "phase": 263.3,
+   "illum": 0.56,
+   "minutes": 56,
+   "ut_mid": "1834-04-30T02:25Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-04-27",
+   "date_julian": "1834-04-15",
+   "lmt_start": "00:12",
+   "lmt_mid": "00:38",
+   "lmt_end": "01:04",
+   "az": 144.1,
+   "alt": 17.01,
+   "sun_alt": -34.6,
+   "phase": 225.6,
+   "illum": 0.85,
+   "minutes": 54,
+   "ut_mid": "1834-04-26T23:39Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-09-18",
+   "date_julian": "1834-09-06",
+   "lmt_start": "20:22",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:12",
+   "az": 114.8,
+   "alt": 21.73,
+   "sun_alt": -29.6,
+   "phase": 189.4,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1834-09-18T19:49Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-20",
+   "date_julian": "1834-06-08",
+   "lmt_start": "20:40",
+   "lmt_mid": "21:06",
+   "lmt_end": "21:30",
+   "az": 144.6,
+   "alt": 17.06,
+   "sun_alt": -13.5,
+   "phase": 173.5,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1834-06-20T20:07Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-01-03",
+   "date_julian": "1833-12-22",
+   "lmt_start": "02:12",
+   "lmt_mid": "02:36",
+   "lmt_end": "02:58",
+   "az": 114.6,
+   "alt": 22.21,
+   "sun_alt": -53.4,
+   "phase": 275.1,
+   "illum": 0.46,
+   "minutes": 48,
+   "ut_mid": "1834-01-03T01:37Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-04-02",
+   "date_julian": "1834-03-21",
+   "lmt_start": "04:18",
+   "lmt_mid": "04:42",
+   "lmt_end": "05:04",
+   "az": 145.1,
+   "alt": 16.86,
+   "sun_alt": -11.6,
+   "phase": 282.7,
+   "illum": 0.39,
+   "minutes": 48,
+   "ut_mid": "1834-04-02T03:43Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-04-03",
+   "date_julian": "1834-03-22",
+   "lmt_start": "04:56",
+   "lmt_mid": "05:04",
+   "lmt_end": "05:10",
+   "az": 138.4,
+   "alt": 15.22,
+   "sun_alt": -7.2,
+   "phase": 294.1,
+   "illum": 0.3,
+   "minutes": 16,
+   "ut_mid": "1834-04-03T04:05Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-29",
+   "date_julian": "1834-06-17",
+   "lmt_start": "01:54",
+   "lmt_mid": "02:18",
+   "lmt_end": "02:40",
+   "az": 114.7,
+   "alt": 22.14,
+   "sun_alt": -18.3,
+   "phase": 269.7,
+   "illum": 0.5,
+   "minutes": 48,
+   "ut_mid": "1834-06-29T01:19Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-03-04",
+   "date_julian": "1834-02-20",
+   "lmt_start": "04:38",
+   "lmt_mid": "05:02",
+   "lmt_end": "05:24",
+   "az": 145.2,
+   "alt": 16.79,
+   "sun_alt": -17.1,
+   "phase": 289.8,
+   "illum": 0.33,
+   "minutes": 48,
+   "ut_mid": "1834-03-04T04:03Z",
+   "fit": 0.68,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-03-31",
+   "date_julian": "1834-03-19",
+   "lmt_start": "02:30",
+   "lmt_mid": "02:54",
+   "lmt_end": "03:18",
+   "az": 145.0,
+   "alt": 16.78,
+   "sun_alt": -30.6,
+   "phase": 258.3,
+   "illum": 0.6,
+   "minutes": 50,
+   "ut_mid": "1834-03-31T01:55Z",
+   "fit": 0.68,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-27",
+   "date_julian": "1834-05-15",
+   "lmt_start": "00:52",
+   "lmt_mid": "01:16",
+   "lmt_end": "01:38",
+   "az": 145.3,
+   "alt": 16.78,
+   "sun_alt": -25.0,
+   "phase": 231.6,
+   "illum": 0.81,
+   "minutes": 48,
+   "ut_mid": "1834-05-27T00:17Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-19",
+   "date_julian": "1834-06-07",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:26",
+   "lmt_end": "20:38",
+   "az": 146.9,
+   "alt": 21.35,
+   "sun_alt": -8.2,
+   "phase": 160.1,
+   "illum": 0.97,
+   "minutes": 28,
+   "ut_mid": "1834-06-19T19:27Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-09-01",
+   "date_julian": "1833-08-20",
+   "lmt_start": "21:42",
+   "lmt_mid": "22:04",
+   "lmt_end": "22:24",
+   "az": 114.1,
+   "alt": 22.37,
+   "sun_alt": -34.0,
+   "phase": 208.3,
+   "illum": 0.94,
+   "minutes": 44,
+   "ut_mid": "1833-09-01T21:05Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-03-05",
+   "date_julian": "1834-02-21",
+   "lmt_start": "05:32",
+   "lmt_mid": "05:46",
+   "lmt_end": "05:58",
+   "az": 143.5,
+   "alt": 15.67,
+   "sun_alt": -8.4,
+   "phase": 301.7,
+   "illum": 0.24,
+   "minutes": 28,
+   "ut_mid": "1834-03-05T04:47Z",
+   "fit": 0.7,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-24",
+   "date_julian": "1834-05-12",
+   "lmt_start": "23:00",
+   "lmt_mid": "23:22",
+   "lmt_end": "23:44",
+   "az": 145.2,
+   "alt": 16.42,
+   "sun_alt": -27.6,
+   "phase": 205.9,
+   "illum": 0.95,
+   "minutes": 46,
+   "ut_mid": "1834-05-24T22:23Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-04-01",
+   "date_julian": "1834-03-20",
+   "lmt_start": "03:30",
+   "lmt_mid": "03:50",
+   "lmt_end": "04:10",
+   "az": 145.6,
+   "alt": 16.34,
+   "sun_alt": -21.2,
+   "phase": 270.7,
+   "illum": 0.49,
+   "minutes": 42,
+   "ut_mid": "1834-04-01T02:51Z",
+   "fit": 0.72,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-04-29",
+   "date_julian": "1834-04-17",
+   "lmt_start": "02:14",
+   "lmt_mid": "02:34",
+   "lmt_end": "02:54",
+   "az": 145.5,
+   "alt": 16.3,
+   "sun_alt": -23.7,
+   "phase": 251.2,
+   "illum": 0.66,
+   "minutes": 42,
+   "ut_mid": "1834-04-29T01:35Z",
+   "fit": 0.72,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-08-16",
+   "date_julian": "1834-08-04",
+   "lmt_start": "19:30",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:00",
+   "az": 146.8,
+   "alt": 17.11,
+   "sun_alt": -8.8,
+   "phase": 150.2,
+   "illum": 0.93,
+   "minutes": 32,
+   "ut_mid": "1834-08-16T18:47Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-11-27",
+   "date_julian": "1834-11-15",
+   "lmt_start": "04:30",
+   "lmt_mid": "04:50",
+   "lmt_end": "05:10",
+   "az": 114.0,
+   "alt": 22.66,
+   "sun_alt": -23.7,
+   "phase": 309.8,
+   "illum": 0.18,
+   "minutes": 42,
+   "ut_mid": "1834-11-27T03:51Z",
+   "fit": 0.72,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-04-28",
+   "date_julian": "1834-04-16",
+   "lmt_start": "01:20",
+   "lmt_mid": "01:40",
+   "lmt_end": "02:00",
+   "az": 145.8,
+   "alt": 16.32,
+   "sun_alt": -30.0,
+   "phase": 238.7,
+   "illum": 0.76,
+   "minutes": 42,
+   "ut_mid": "1834-04-28T00:41Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-22",
+   "date_julian": "1834-06-10",
+   "lmt_start": "22:44",
+   "lmt_mid": "23:04",
+   "lmt_end": "23:24",
+   "az": 145.8,
+   "alt": 16.38,
+   "sun_alt": -24.1,
+   "phase": 199.6,
+   "illum": 0.97,
+   "minutes": 42,
+   "ut_mid": "1834-06-22T22:05Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-08-22",
+   "date_julian": "1834-08-10",
+   "lmt_start": "22:32",
+   "lmt_mid": "22:50",
+   "lmt_end": "23:06",
+   "az": 113.6,
+   "alt": 22.97,
+   "sun_alt": -34.6,
+   "phase": 219.8,
+   "illum": 0.88,
+   "minutes": 36,
+   "ut_mid": "1834-08-22T21:51Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-03-25",
+   "date_julian": "1834-03-13",
+   "lmt_start": "20:40",
+   "lmt_mid": "20:56",
+   "lmt_end": "21:12",
+   "az": 113.4,
+   "alt": 23.09,
+   "sun_alt": -29.0,
+   "phase": 188.2,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1834-03-25T19:57Z",
+   "fit": 0.75,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-26",
+   "date_julian": "1834-05-14",
+   "lmt_start": "00:04",
+   "lmt_mid": "00:22",
+   "lmt_end": "00:40",
+   "az": 146.0,
+   "alt": 16.13,
+   "sun_alt": -27.6,
+   "phase": 219.0,
+   "illum": 0.89,
+   "minutes": 38,
+   "ut_mid": "1834-05-25T23:23Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-21",
+   "date_julian": "1834-06-09",
+   "lmt_start": "21:48",
+   "lmt_mid": "22:08",
+   "lmt_end": "22:26",
+   "az": 146.1,
+   "alt": 16.29,
+   "sun_alt": -20.2,
+   "phase": 186.7,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1834-06-21T21:09Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-11-12",
+   "date_julian": "1834-10-31",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:32",
+   "lmt_end": "17:44",
+   "az": 114.6,
+   "alt": 23.8,
+   "sun_alt": -8.6,
+   "phase": 139.1,
+   "illum": 0.88,
+   "minutes": 28,
+   "ut_mid": "1834-11-12T16:33Z",
+   "fit": 0.75,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-12-09",
+   "date_julian": "1833-11-27",
+   "lmt_start": "06:28",
+   "lmt_mid": "06:32",
+   "lmt_end": "06:36",
+   "az": 125.7,
+   "alt": 14.88,
+   "sun_alt": -7.0,
+   "phase": 334.0,
+   "illum": 0.05,
+   "minutes": 10,
+   "ut_mid": "1833-12-09T05:33Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-01-07",
+   "date_julian": "1833-12-26",
+   "lmt_start": "06:40",
+   "lmt_mid": "06:46",
+   "lmt_end": "06:50",
+   "az": 136.3,
+   "alt": 14.86,
+   "sun_alt": -6.8,
+   "phase": 327.7,
+   "illum": 0.08,
+   "minutes": 12,
+   "ut_mid": "1834-01-07T05:47Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-11-11",
+   "date_julian": "1834-10-30",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:28",
+   "az": 124.7,
+   "alt": 25.22,
+   "sun_alt": -7.0,
+   "phase": 128.1,
+   "illum": 0.81,
+   "minutes": 10,
+   "ut_mid": "1834-11-11T16:25Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-08-06",
+   "date_julian": "1833-07-25",
+   "lmt_start": "23:50",
+   "lmt_mid": "00:06",
+   "lmt_end": "00:20",
+   "az": 113.2,
+   "alt": 23.56,
+   "sun_alt": -32.1,
+   "phase": 238.3,
+   "illum": 0.76,
+   "minutes": 32,
+   "ut_mid": "1833-08-05T23:07Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-11-09",
+   "date_julian": "1833-10-28",
+   "lmt_start": "05:38",
+   "lmt_mid": "05:52",
+   "lmt_end": "06:06",
+   "az": 112.8,
+   "alt": 23.08,
+   "sun_alt": -8.8,
+   "phase": 325.9,
+   "illum": 0.09,
+   "minutes": 30,
+   "ut_mid": "1833-11-09T04:53Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-01-30",
+   "date_julian": "1834-01-18",
+   "lmt_start": "00:16",
+   "lmt_mid": "00:32",
+   "lmt_end": "00:46",
+   "az": 113.2,
+   "alt": 23.55,
+   "sun_alt": -66.7,
+   "phase": 242.8,
+   "illum": 0.73,
+   "minutes": 32,
+   "ut_mid": "1834-01-29T23:33Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-10-26",
+   "date_julian": "1833-10-14",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:42",
+   "lmt_end": "18:56",
+   "az": 112.9,
+   "alt": 23.45,
+   "sun_alt": -18.6,
+   "phase": 158.4,
+   "illum": 0.96,
+   "minutes": 30,
+   "ut_mid": "1833-10-26T17:43Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-08-26",
+   "date_julian": "1833-08-14",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:28",
+   "az": 148.7,
+   "alt": 19.89,
+   "sun_alt": -7.4,
+   "phase": 141.6,
+   "illum": 0.89,
+   "minutes": 16,
+   "ut_mid": "1833-08-26T18:23Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-10-16",
+   "date_julian": "1834-10-04",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:36",
+   "az": 111.9,
+   "alt": 23.93,
+   "sun_alt": -24.3,
+   "phase": 170.0,
+   "illum": 0.99,
+   "minutes": 22,
+   "ut_mid": "1834-10-16T18:27Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-12-24",
+   "date_julian": "1834-12-12",
+   "lmt_start": "02:34",
+   "lmt_mid": "02:44",
+   "lmt_end": "02:54",
+   "az": 112.2,
+   "alt": 24.27,
+   "sun_alt": -51.3,
+   "phase": 277.1,
+   "illum": 0.44,
+   "minutes": 22,
+   "ut_mid": "1834-12-24T01:45Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-10-22",
+   "date_julian": "1833-10-10",
+   "lmt_start": "17:42",
+   "lmt_mid": "17:48",
+   "lmt_end": "17:52",
+   "az": 149.0,
+   "alt": 25.52,
+   "sun_alt": -7.3,
+   "phase": 114.2,
+   "illum": 0.7,
+   "minutes": 12,
+   "ut_mid": "1833-10-22T16:49Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-09-29",
+   "date_julian": "1833-09-17",
+   "lmt_start": "20:38",
+   "lmt_mid": "20:44",
+   "lmt_end": "20:50",
+   "az": 111.4,
+   "alt": 24.65,
+   "sun_alt": -33.0,
+   "phase": 189.5,
+   "illum": 0.99,
+   "minutes": 14,
+   "ut_mid": "1833-09-29T19:45Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-12-06",
+   "date_julian": "1833-11-24",
+   "lmt_start": "03:42",
+   "lmt_mid": "03:48",
+   "lmt_end": "03:54",
+   "az": 111.4,
+   "alt": 24.98,
+   "sun_alt": -37.1,
+   "phase": 293.3,
+   "illum": 0.3,
+   "minutes": 14,
+   "ut_mid": "1833-12-06T02:49Z",
+   "fit": 0.91,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-05-03",
+   "date_julian": "1834-04-21",
+   "lmt_start": "04:20",
+   "lmt_mid": "04:22",
+   "lmt_end": "04:22",
+   "az": 122.2,
+   "alt": 14.5,
+   "sun_alt": -6.3,
+   "phase": 297.2,
+   "illum": 0.27,
+   "minutes": 4,
+   "ut_mid": "1834-05-03T03:23Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-09-13",
+   "date_julian": "1834-09-01",
+   "lmt_start": "18:46",
+   "lmt_mid": "18:50",
+   "lmt_end": "18:52",
+   "az": 149.4,
+   "alt": 19.53,
+   "sun_alt": -7.1,
+   "phase": 132.3,
+   "illum": 0.84,
+   "minutes": 8,
+   "ut_mid": "1834-09-13T17:51Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-02-25",
+   "date_julian": "1834-02-13",
+   "lmt_start": "22:16",
+   "lmt_mid": "22:20",
+   "lmt_end": "22:22",
+   "az": 111.1,
+   "alt": 25.36,
+   "sun_alt": -49.3,
+   "phase": 208.7,
+   "illum": 0.94,
+   "minutes": 8,
+   "ut_mid": "1834-02-25T21:21Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-09-19",
+   "date_julian": "1834-09-07",
+   "lmt_start": "21:24",
+   "lmt_mid": "21:28",
+   "lmt_end": "21:30",
+   "az": 110.9,
+   "alt": 25.33,
+   "sun_alt": -36.1,
+   "phase": 200.6,
+   "illum": 0.97,
+   "minutes": 8,
+   "ut_mid": "1834-09-19T20:29Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-11-23",
+   "date_julian": "1833-11-11",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:22",
+   "az": 110.8,
+   "alt": 25.57,
+   "sun_alt": -7.7,
+   "phase": 137.7,
+   "illum": 0.87,
+   "minutes": 8,
+   "ut_mid": "1833-11-23T16:21Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather.",
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1834-06-30",
+   "date_julian": "1834-06-18",
+   "lmt_start": "02:54",
+   "lmt_mid": "02:56",
+   "lmt_end": "02:58",
+   "az": 110.4,
+   "alt": 25.32,
+   "sun_alt": -14.0,
+   "phase": 280.9,
+   "illum": 0.41,
+   "minutes": 6,
+   "ut_mid": "1834-06-30T01:57Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  },
+  {
+   "date": "1833-09-02",
+   "date_julian": "1833-08-21",
+   "lmt_start": "22:44",
+   "lmt_mid": "22:46",
+   "lmt_end": "22:46",
+   "az": 110.5,
+   "alt": 25.86,
+   "sun_alt": -38.3,
+   "phase": 219.8,
+   "illum": 0.88,
+   "minutes": 4,
+   "ut_mid": "1833-09-02T21:47Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Woman in summer dress stands outdoors on an awning-shaded terrace at night, pointing to warm Mediterranean summer or early-autumn weather."
+   ],
+   "clues_against": [
+    "Fearnley painted a dated companion oil study 'Terrasse ved Amalfi' (NG.M.01749) on 28 July 1833 during his 1833–1834 stays in Campania."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 442,
+  "expected_by_chance": 114.52,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.5,
+ "confidence": "approximate"
+}

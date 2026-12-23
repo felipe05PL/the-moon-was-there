@@ -1,0 +1,312 @@
+{
+ "id": "dahl-larvik-by-moonlight",
+ "computed_at": "2026-12-23T22:44",
+ "constraint": {
+  "lat": 59.047,
+  "lon": 10.0255,
+  "start": "1834-06-15",
+  "end": "1834-10-10",
+  "body": "moon",
+  "az": 124.8,
+  "az_tol": 11.892854997854814,
+  "alt": [
+   5.284524052577349,
+   11.115475947422649
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 124.8,
+  "alt": 8.2,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.0,
+  "scale_px_per_deg": 19.39,
+  "field_of_view_deg": 59.9,
+  "residuals_deg": [
+   -0.0,
+   0.0
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 12,
+ "n_after_clues": 4,
+ "lunations": [
+  [
+   "1834-06-26",
+   "1834-06-27",
+   "1834-06-28",
+   "1834-06-29"
+  ]
+ ],
+ "runs": [
+  [
+   "1834-06-26",
+   "1834-06-29",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1834-06-28",
+   "date_julian": "1834-06-16",
+   "lmt_start": "01:04",
+   "lmt_mid": "01:30",
+   "lmt_end": "01:54",
+   "az": 120.8,
+   "alt": 8.36,
+   "sun_alt": -5.1,
+   "phase": 258.5,
+   "illum": 0.6,
+   "minutes": 52,
+   "ut_mid": "1834-06-28T00:49Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey.",
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-06-27",
+   "date_julian": "1834-06-15",
+   "lmt_start": "01:00",
+   "lmt_mid": "01:26",
+   "lmt_end": "01:50",
+   "az": 131.1,
+   "alt": 8.04,
+   "sun_alt": -5.2,
+   "phase": 247.4,
+   "illum": 0.69,
+   "minutes": 52,
+   "ut_mid": "1834-06-27T00:45Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey.",
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-06-29",
+   "date_julian": "1834-06-17",
+   "lmt_start": "01:46",
+   "lmt_mid": "01:52",
+   "lmt_end": "01:56",
+   "az": 114.4,
+   "alt": 10.6,
+   "sun_alt": -4.0,
+   "phase": 269.7,
+   "illum": 0.5,
+   "minutes": 12,
+   "ut_mid": "1834-06-29T01:11Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey.",
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-06-26",
+   "date_julian": "1834-06-14",
+   "lmt_start": "00:56",
+   "lmt_mid": "00:58",
+   "lmt_end": "00:58",
+   "az": 136.3,
+   "alt": 5.61,
+   "sun_alt": -6.1,
+   "phase": 236.0,
+   "illum": 0.78,
+   "minutes": 4,
+   "ut_mid": "1834-06-26T00:17Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey.",
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-07-24",
+   "date_julian": "1834-07-12",
+   "lmt_start": "23:14",
+   "lmt_mid": "23:42",
+   "lmt_end": "00:08",
+   "az": 125.3,
+   "alt": 8.48,
+   "sun_alt": -10.4,
+   "phase": 227.9,
+   "illum": 0.84,
+   "minutes": 56,
+   "ut_mid": "1834-07-24T23:01Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ],
+   "clues_against": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey."
+   ]
+  },
+  {
+   "date": "1834-09-16",
+   "date_julian": "1834-09-04",
+   "lmt_start": "19:34",
+   "lmt_mid": "19:44",
+   "lmt_end": "19:54",
+   "az": 128.6,
+   "alt": 6.39,
+   "sun_alt": -10.8,
+   "phase": 167.0,
+   "illum": 0.99,
+   "minutes": 22,
+   "ut_mid": "1834-09-16T19:03Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey.",
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ]
+  },
+  {
+   "date": "1834-09-17",
+   "date_julian": "1834-09-05",
+   "lmt_start": "19:38",
+   "lmt_mid": "19:44",
+   "lmt_end": "19:50",
+   "az": 117.4,
+   "alt": 6.12,
+   "sun_alt": -11.1,
+   "phase": 178.1,
+   "illum": 1.0,
+   "minutes": 14,
+   "ut_mid": "1834-09-17T19:03Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey.",
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ]
+  },
+  {
+   "date": "1834-08-20",
+   "date_julian": "1834-08-08",
+   "lmt_start": "21:22",
+   "lmt_mid": "21:28",
+   "lmt_end": "21:34",
+   "az": 123.9,
+   "alt": 5.93,
+   "sun_alt": -11.4,
+   "phase": 197.2,
+   "illum": 0.98,
+   "minutes": 14,
+   "ut_mid": "1834-08-20T20:47Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ],
+   "clues_against": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey."
+   ]
+  },
+  {
+   "date": "1834-07-23",
+   "date_julian": "1834-07-11",
+   "lmt_start": "23:10",
+   "lmt_mid": "23:26",
+   "lmt_end": "23:42",
+   "az": 133.2,
+   "alt": 6.99,
+   "sun_alt": -9.9,
+   "phase": 216.6,
+   "illum": 0.9,
+   "minutes": 34,
+   "ut_mid": "1834-07-23T22:45Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ],
+   "clues_against": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey."
+   ]
+  },
+  {
+   "date": "1834-07-25",
+   "date_julian": "1834-07-13",
+   "lmt_start": "23:38",
+   "lmt_mid": "23:52",
+   "lmt_end": "00:06",
+   "az": 116.3,
+   "alt": 9.4,
+   "sun_alt": -10.7,
+   "phase": 239.0,
+   "illum": 0.76,
+   "minutes": 30,
+   "ut_mid": "1834-07-25T23:11Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ],
+   "clues_against": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey."
+   ]
+  },
+  {
+   "date": "1834-08-19",
+   "date_julian": "1834-08-07",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:28",
+   "lmt_end": "21:34",
+   "az": 135.3,
+   "alt": 6.18,
+   "sun_alt": -11.1,
+   "phase": 186.0,
+   "illum": 1.0,
+   "minutes": 16,
+   "ut_mid": "1834-08-19T20:47Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ],
+   "clues_against": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey."
+   ]
+  },
+  {
+   "date": "1834-08-21",
+   "date_julian": "1834-08-09",
+   "lmt_start": "21:30",
+   "lmt_mid": "21:30",
+   "lmt_end": "21:30",
+   "az": 113.2,
+   "alt": 5.74,
+   "sun_alt": -11.9,
+   "phase": 208.4,
+   "illum": 0.94,
+   "minutes": 2,
+   "ut_mid": "1834-08-21T20:49Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and…"
+   ],
+   "clues_against": [
+    "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 89,
+  "expected_by_chance": 12.01,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.32,
+ "confidence": "probable"
+}

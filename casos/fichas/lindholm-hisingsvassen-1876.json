@@ -1,0 +1,104 @@
+{
+ "id": "lindholm-hisingsvassen-1876",
+ "wikidata": "Q130923526",
+ "title": "November Evening at Hisingsvassen, Gothenburg",
+ "artist": "Berndt Lindholm",
+ "year_text": "1876",
+ "museum": "Gothenburg Museum of Art",
+ "page_url": "https://www.wikidata.org/wiki/Q130923526",
+ "image": {
+  "local": "datos/img/1280/26/Q130923526.jpg",
+  "commons_file": "November Evening at Hisingsvassen, Gothenburg (Berndt Lindholm) - Gothenburg Museum of Art - GKM 0136.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:November_Evening_at_Hisingsvassen,_Gothenburg_(Berndt_Lindholm)_-_Gothenburg_Museum_of_Art_-_GKM_0136.tif",
+  "licence": "CC BY 4.0",
+  "credit": "Gothenburg Museum of Art, via Wikimedia Commons"
+ },
+ "category": "shortlist",
+ "summary": "Snow on the reeds, open water, and the last sunlight on the hills while the Moon is already high. The title gives the month and the canvas the year, 1876. In the Novembers of 1875 and 1876 there were five afternoons when a bright Moon stood that high as the Sun went down, all of them from 25 to 29 November 1876.",
+ "sky": {
+  "body": "moon",
+  "light": "sunset",
+  "why_phase": "Pale, nearly full disc well above the horizon in a blue-grey evening sky, partly veiled at lower right; far hills lit warm by a low Sun behind the viewer.",
+  "phase": null
+ },
+ "source_batch": "S07-calles",
+ "site": {
+  "place": "Lundby/Tingstad reed marshes (Hisingsvassen), Hisingen, Gothenburg",
+  "observer": {
+   "lat": 57.713,
+   "lon": 11.945,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title; the reed beds lay between Ramberget, Lindholmen and the river. Point inside them assumed",
+  "sources": [
+   {
+    "url": "https://sv.wikipedia.org/wiki/G%C3%B6teborgs_stadsvassar",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   712
+  ],
+  "target": {
+   "x": 463.4,
+   "y": 122.9
+  },
+  "horizon_y": 494.3,
+  "azimuth": 80,
+  "azimuth_err": 45,
+  "how": "Moon opposite a low south-western November Sun that lights the far hills, so it is in the eastern half of the sky; no landmark securely identified",
+  "altitude": 18,
+  "altitude_err": 6
+ },
+ "window": {
+  "start": "1875-11-01",
+  "end": "1876-11-30",
+  "why": "Title says November, dated 1876; Lindholm settled in Gothenburg in 1875-76, so November 1875 or 1876",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/Category:Paintings_in_G%C3%B6teborgs_Konstmuseum",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.vaasa.fi/en/see-and-experience/culture-in-vaasa-and-vaasa-region/museums-of-vaasa/exhibitions-and-events/berndt-lindholm-into-the-landscape/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Title: November evening; thin snow on the ground, open water, brown reeds",
+   "source": "https://commons.wikimedia.org/wiki/Category:Paintings_in_G%C3%B6teborgs_Konstmuseum",
+   "supports": {
+    "months": [
+     11
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Crisp edge is on the left and the right edge is soft: do not use lit side as a test",
+  "Hills and farm not identified, direction rough",
+  "body_px and horizon_px are in the 500 px image listed in the batch",
+  "The sharp edge of the painted Moon is on the left. On those afternoons its bright side faced right, towards the Sun. It may be a thin cloud, or a slip."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://sv.wikipedia.org/wiki/G%C3%B6teborgs_stadsvassar",
+   "what_it_supports": "where Hisingsvassen was"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/Category:Paintings_in_G%C3%B6teborgs_Konstmuseum",
+   "what_it_supports": "title and GKM 0136 (seen in search results)"
+  }
+ ],
+ "artist_dates": "1841-1914",
+ "headline": "Five afternoons at the end of November 1876",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

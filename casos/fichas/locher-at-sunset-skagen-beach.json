@@ -1,0 +1,106 @@
+{
+ "id": "locher-at-sunset-skagen-beach",
+ "wikidata": "Q136845972",
+ "title": "At Sunset, Skagen Beach",
+ "artist": "Carl Locher",
+ "year_text": "undated (between 1869 and 1915); '1892' is not supported",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q136845972",
+ "image": {
+  "local": "datos/img/1280/72/Q136845972.jpg",
+  "commons_file": "Carl Locher - Ved solnedgang, Skagen Strand.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Ved_solnedgang,_Skagen_Strand.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A thin crescent Moon hangs over the sea off Skagen at sunset. The canvas carries no year, so the sky alone cannot pick one date.",
+ "sky": {
+  "body": "moon",
+  "light": "sunset",
+  "why_phase": "Thin yellow crescent, bulge to the right, horns roughly one above the other (bright limb nearly horizontal), pale evening sky. A young (waxing) Moon after sunset or near it, Sun out of frame to the right. Disc is drawn several times too large.",
+  "phase": "crescent_waxing"
+ },
+ "source_batch": "S03-skagen",
+ "site": {
+  "place": "Gammel Skagen / west beach (hypothesis)",
+  "observer": {
+   "lat": 57.743,
+   "lon": 10.545,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "A waxing crescent lit from the right over the sea fits a view west to south-west over the North Sea (Skagerrak), Sun further right in the west or north-west, lighting sails and dunes from the side. A south or south-east view from Sonderstrand is marginal: it needs a Moon far from the Sun for so thin a crescent. Coordinates approximate, not from a source.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   900
+  ],
+  "target": {
+   "x": 757.0,
+   "y": 218.0
+  },
+  "horizon_y": 440.0,
+  "azimuth": 250,
+  "azimuth_err": 50,
+  "how": "Inferred from which side is lit and the title; it is geometry reasoning, not a landmark measurement.",
+  "altitude": 9,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1869-01-01",
+  "end": "1915-12-31",
+  "why": "No year in the auction entry or visible by the signature; Commons gives 1869-1915 and Wikidata's '1892' has millennium precision.",
+  "sources": [
+   {
+    "url": "https://bruun-rasmussen.dk/m/lots/84B4448BADEC",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Ved_solnedgang,_Skagen_Strand.png",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed 'Carl Locher', no year; sold Bruun Rasmussen 4 Sept 2001, 29 x 40 cm",
+   "source": "https://bruun-rasmussen.dk/m/lots/84B4448BADEC",
+   "independent": true
+  },
+  {
+   "text": "Green-yellow dune grass: summer or early autumn",
+   "source": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Ved_solnedgang,_Skagen_Strand.png",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No year.",
+  "Which beach is a hypothesis; possibly a studio combination of beach and crescent.",
+  "A real young Moon low in the west at Skagen would normally have the bright limb pointing down to the right, not straight right."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://bruun-rasmussen.dk/m/lots/84B4448BADEC",
+   "what_it_supports": "title, signature, size, sale; no date"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Ved_solnedgang,_Skagen_Strand.png",
+   "what_it_supports": "image, date range"
+  }
+ ],
+ "why_undatable": "The crescent is faint and we found no source for the year. Hundreds of evenings fit.",
+ "artist_dates": "1851-1915",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

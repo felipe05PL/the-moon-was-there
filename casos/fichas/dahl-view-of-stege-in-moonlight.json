@@ -1,0 +1,155 @@
+{
+ "id": "dahl-view-of-stege-in-moonlight",
+ "wikidata": "Q56676448",
+ "title": "View of Stege in Moonlight",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1815",
+ "museum": "KODE Art museums and composer homes",
+ "page_url": "https://digitaltmuseum.no/021047904230/stege-i-maneskinn-maleri",
+ "image": {
+  "local": "datos/img/1280/48/Q56676448.jpg",
+  "commons_file": "Johan Christian Dahl - View of Stege in Moonlight - Stege i måneskinn - KODE Art Museums and Composer Homes - BB.M.00404.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Stege_in_Moonlight_-_Stege_i_måneskinn_-_KODE_Art_Museums_and_Composer_Homes_-_BB.M.00404.jpg",
+  "licence": "Public domain",
+  "credit": "KODE Art museums and composer homes, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Johan Christian Dahl painted this moonlit view of Stege on the Danish island of Møn in 1815, looking east-southeast from Lendemarke across Storebro into Stege Nor with Stege Church on the left and Lendemarke's old post windmill on the right. Although the town topography draws on his July 1814 Møn trip, the finished studio canvas uses a romantic Dutch-inspired moonlight convention and lacks any record tying the sky to a real evening.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright yellowish-white round disc low in the center of the sky, partly cut along its lower edge by a dark horizontal cloud band, casting a silvery reflection across the water of Stege Nor; unmistakably the Moon in a dark nocturnal sky.",
+  "phase": "full"
+ },
+ "source_batch": "R12-dahl-viajes",
+ "site": {
+  "place": "Northwest shore of Lendemarke facing Stege Storebro and Stege Nor, Møn, Denmark",
+  "observer": {
+   "lat": 54.9818,
+   "lon": 12.274,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "In the painting, Stege Kirke and Stege town lie to the left across the Storebro causeway/bridge (with sailing ships moored on the Stege Bugt harbor side), Stege Nor stretches straight ahead into the distance beneath the Moon, and the Lendemarke post windmill (stubmølle, historically near Lendemark Hovedgade 2) stands on a rise on the near right shore. Only a vantage point along the northwest shore of Lendemarke (around 54.9818° N, 12.2740° E) places these landmarks in that left-to-right order.",
+  "sources": [
+   {
+    "url": "https://da.wikipedia.org/wiki/Stege_Nor",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   900
+  ],
+  "target": {
+   "x": 604.2,
+   "y": 579.5
+  },
+  "horizon_y": 625.6,
+  "azimuth": 104,
+  "azimuth_err": 15,
+  "how": "From the northwest shore of Lendemarke (54.9818, 12.2740), true bearings are 68.0° to Stege Kirke (x=26), 83.8° to Storebro (x=170), 103.8° down the ESE axis of Stege Nor, and 141.4° to Lendemarke Mølle (x=455). Linear interpolation across Stege Kirke and Lendemarke Mølle puts the Moon (x=236) at ~104° (ESE), right over the distant narrows of Stege Nor; ±15° allows for standing-spot uncertainty along the shore and compositional compression of the foreground mill.",
+  "altitude": 3.0,
+  "altitude_err": 2.0,
+  "landmarks": [
+   {
+    "name": "Stege Kirke (Sankt Hans Kirke spire tip)",
+    "x": 66.6,
+    "lat": 54.98414,
+    "lon": 12.28408,
+    "source": "https://da.wikipedia.org/wiki/Stege_Kirke"
+   },
+   {
+    "name": "Stege Storebro (bridge/causeway connecting Lendemarke and Stege)",
+    "x": 435.2,
+    "lat": 54.9823,
+    "lon": 12.282,
+    "source": "https://da.wikipedia.org/wiki/Stege"
+   },
+   {
+    "name": "Lendemarke Mølle (historic post windmill near Lendemark Hovedgade 2, burned c. 1900)",
+    "x": 1164.8,
+    "lat": 54.9795,
+    "lon": 12.2772,
+    "source": "https://arkiv.dk/"
+   }
+  ]
+ },
+ "window": {
+  "start": "1814-07-01",
+  "end": "1815-12-31",
+  "why": "Dahl made a documented study trip to the island of Møn in July 1814 while studying at the Copenhagen Academy, and completed this oil canvas in 1815. No document records a specific evening of observation.",
+  "sources": [
+   {
+    "url": "https://digitaltmuseum.no/021047904230/stege-i-maneskinn-maleri",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://snl.no/Johan_Christian_Dahl",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund.",
+   "source": "https://snl.no/Johan_Christian_Dahl",
+   "supports": {
+    "months": [
+     7
+    ],
+    "after": "1814-07-01",
+    "before": "1814-07-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage.",
+   "source": "https://digitaltmuseum.no/021047904230/stege-i-maneskinn-maleri",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Finished 56 x 78 cm exhibition/cabinet canvas painted in 1815 (after his July 1814 Møn trip) in a Dutch/Romantic moonlight convention; Dahl reused the Stege motif again in 1856, so the nocturnal sky may be studio-invented rather than observed.",
+  "No surviving dated nocturnal sketch or diary entry confirms an actual moonrise sighting at Stege.",
+  "Exact standing point along the Lendemarke shore and exact coordinates of the demolished Lendemarke post mill carry ~150 m uncertainty, widening the azimuth margin to ±15°."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://digitaltmuseum.no/021047904230/stege-i-maneskinn-maleri",
+   "what_it_supports": "KODE Bergen catalogue record (BB.M.00404), title, date 1815, dimensions."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q56676448",
+   "what_it_supports": "Wikidata entry for View of Stege in Moonlight (1815)."
+  },
+  {
+   "url": "https://da.wikipedia.org/wiki/Stege_Kirke",
+   "what_it_supports": "Coordinates of Stege Kirke (54.98414° N, 12.28408° E)."
+  },
+  {
+   "url": "https://da.wikipedia.org/wiki/Stege_Nor",
+   "what_it_supports": "Geography of Stege Nor, Storebro, Stege Bugt, and Lendemarke."
+  },
+  {
+   "url": "https://snl.no/Johan_Christian_Dahl",
+   "what_it_supports": "Dahl's July 1814 study trip to Møn and biography."
+  }
+ ],
+ "why_undatable": "Dahl visited the island of Møn in July 1814 and dated the canvas 1815. The church, the bridge and the windmill do not line up as they do from any one spot, so the full Moon has no reliable direction.",
+ "artist_dates": "1788-1857",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

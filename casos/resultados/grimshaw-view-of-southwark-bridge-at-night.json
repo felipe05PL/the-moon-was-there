@@ -1,0 +1,3434 @@
+{
+ "id": "grimshaw-view-of-southwark-bridge-at-night",
+ "computed_at": "2026-12-23T22:37",
+ "constraint": {
+  "lat": 51.5106,
+  "lon": -0.099,
+  "start": "1880-01-01",
+  "end": "1882-12-31",
+  "body": "moon",
+  "az": 117.0,
+  "az_tol": 38.6731172780266,
+  "alt": [
+   -0.5,
+   25.412239802287075
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 117.0,
+  "alt": 10.7,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.0,
+  "scale_px_per_deg": 26.9,
+  "field_of_view_deg": 45.1,
+  "residuals_deg": [
+   -0.0,
+   0.0
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 156,
+ "n_after_clues": 156,
+ "lunations": [
+  [
+   "1880-01-25",
+   "1880-01-26",
+   "1880-01-27",
+   "1880-01-28"
+  ],
+  [
+   "1880-02-24",
+   "1880-02-25",
+   "1880-02-26",
+   "1880-02-27"
+  ],
+  [
+   "1880-03-24",
+   "1880-03-25",
+   "1880-03-26",
+   "1880-03-27"
+  ],
+  [
+   "1880-04-23",
+   "1880-04-24",
+   "1880-04-25",
+   "1880-04-26"
+  ],
+  [
+   "1880-05-22",
+   "1880-05-23",
+   "1880-05-24",
+   "1880-05-25"
+  ],
+  [
+   "1880-06-21",
+   "1880-06-22",
+   "1880-06-23"
+  ],
+  [
+   "1880-07-20",
+   "1880-07-21",
+   "1880-07-22",
+   "1880-07-23"
+  ],
+  [
+   "1880-08-18",
+   "1880-08-19",
+   "1880-08-20",
+   "1880-08-21"
+  ],
+  [
+   "1880-09-16",
+   "1880-09-17",
+   "1880-09-18",
+   "1880-09-19",
+   "1880-09-20"
+  ],
+  [
+   "1880-10-16",
+   "1880-10-17",
+   "1880-10-18",
+   "1880-10-19"
+  ],
+  [
+   "1880-11-14",
+   "1880-11-15",
+   "1880-11-16",
+   "1880-11-17",
+   "1880-11-18"
+  ],
+  [
+   "1880-12-14",
+   "1880-12-15",
+   "1880-12-16",
+   "1880-12-17",
+   "1880-12-18"
+  ],
+  [
+   "1881-01-13",
+   "1881-01-14",
+   "1881-01-15",
+   "1881-01-16",
+   "1881-01-17"
+  ],
+  [
+   "1881-02-12",
+   "1881-02-13",
+   "1881-02-14",
+   "1881-02-15"
+  ],
+  [
+   "1881-03-13",
+   "1881-03-14",
+   "1881-03-15",
+   "1881-03-16",
+   "1881-03-17"
+  ],
+  [
+   "1881-04-12",
+   "1881-04-13",
+   "1881-04-14",
+   "1881-04-15"
+  ],
+  [
+   "1881-05-11",
+   "1881-05-12",
+   "1881-05-13",
+   "1881-05-14",
+   "1881-05-15"
+  ],
+  [
+   "1881-06-11",
+   "1881-06-12",
+   "1881-06-13"
+  ],
+  [
+   "1881-07-10",
+   "1881-07-11",
+   "1881-07-12"
+  ],
+  [
+   "1881-08-08",
+   "1881-08-09",
+   "1881-08-10",
+   "1881-08-11"
+  ],
+  [
+   "1881-09-06",
+   "1881-09-07",
+   "1881-09-08",
+   "1881-09-09"
+  ],
+  [
+   "1881-10-05",
+   "1881-10-06",
+   "1881-10-07",
+   "1881-10-08"
+  ],
+  [
+   "1881-11-04",
+   "1881-11-05",
+   "1881-11-06",
+   "1881-11-07"
+  ],
+  [
+   "1881-12-03",
+   "1881-12-04",
+   "1881-12-05",
+   "1881-12-06",
+   "1881-12-07"
+  ],
+  [
+   "1882-01-02",
+   "1882-01-03",
+   "1882-01-04",
+   "1882-01-05",
+   "1882-01-06"
+  ],
+  [
+   "1882-02-01",
+   "1882-02-02",
+   "1882-02-03",
+   "1882-02-04",
+   "1882-02-05"
+  ],
+  [
+   "1882-03-02",
+   "1882-03-03",
+   "1882-03-04",
+   "1882-03-05",
+   "1882-03-06"
+  ],
+  [
+   "1882-04-01",
+   "1882-04-02",
+   "1882-04-03",
+   "1882-04-04",
+   "1882-04-05"
+  ],
+  [
+   "1882-05-01",
+   "1882-05-02",
+   "1882-05-03",
+   "1882-05-04"
+  ],
+  [
+   "1882-05-31",
+   "1882-06-01",
+   "1882-06-02",
+   "1882-06-03"
+  ],
+  [
+   "1882-06-30",
+   "1882-07-01",
+   "1882-07-02"
+  ],
+  [
+   "1882-07-28",
+   "1882-07-29",
+   "1882-07-30",
+   "1882-07-31"
+  ],
+  [
+   "1882-08-27",
+   "1882-08-28",
+   "1882-08-29",
+   "1882-08-30"
+  ],
+  [
+   "1882-09-25",
+   "1882-09-26",
+   "1882-09-27",
+   "1882-09-28"
+  ],
+  [
+   "1882-10-24",
+   "1882-10-25",
+   "1882-10-26",
+   "1882-10-27"
+  ],
+  [
+   "1882-11-23",
+   "1882-11-24",
+   "1882-11-25",
+   "1882-11-26"
+  ],
+  [
+   "1882-12-22",
+   "1882-12-23",
+   "1882-12-24",
+   "1882-12-25",
+   "1882-12-26"
+  ]
+ ],
+ "runs": [
+  [
+   "1880-01-25",
+   "1880-01-28",
+   4
+  ],
+  [
+   "1880-02-24",
+   "1880-02-27",
+   4
+  ],
+  [
+   "1880-03-24",
+   "1880-03-27",
+   4
+  ],
+  [
+   "1880-04-23",
+   "1880-04-26",
+   4
+  ],
+  [
+   "1880-05-22",
+   "1880-05-25",
+   4
+  ],
+  [
+   "1880-06-21",
+   "1880-06-23",
+   3
+  ],
+  [
+   "1880-07-20",
+   "1880-07-23",
+   4
+  ],
+  [
+   "1880-08-18",
+   "1880-08-21",
+   4
+  ],
+  [
+   "1880-09-16",
+   "1880-09-20",
+   5
+  ],
+  [
+   "1880-10-16",
+   "1880-10-19",
+   4
+  ],
+  [
+   "1880-11-14",
+   "1880-11-18",
+   5
+  ],
+  [
+   "1880-12-14",
+   "1880-12-18",
+   5
+  ],
+  [
+   "1881-01-13",
+   "1881-01-17",
+   5
+  ],
+  [
+   "1881-02-12",
+   "1881-02-15",
+   4
+  ],
+  [
+   "1881-03-13",
+   "1881-03-17",
+   5
+  ],
+  [
+   "1881-04-12",
+   "1881-04-15",
+   4
+  ],
+  [
+   "1881-05-11",
+   "1881-05-15",
+   5
+  ],
+  [
+   "1881-06-11",
+   "1881-06-13",
+   3
+  ],
+  [
+   "1881-07-10",
+   "1881-07-12",
+   3
+  ],
+  [
+   "1881-08-08",
+   "1881-08-11",
+   4
+  ],
+  [
+   "1881-09-06",
+   "1881-09-09",
+   4
+  ],
+  [
+   "1881-10-05",
+   "1881-10-08",
+   4
+  ],
+  [
+   "1881-11-04",
+   "1881-11-07",
+   4
+  ],
+  [
+   "1881-12-03",
+   "1881-12-07",
+   5
+  ],
+  [
+   "1882-01-02",
+   "1882-01-06",
+   5
+  ],
+  [
+   "1882-02-01",
+   "1882-02-05",
+   5
+  ],
+  [
+   "1882-03-02",
+   "1882-03-06",
+   5
+  ],
+  [
+   "1882-04-01",
+   "1882-04-05",
+   5
+  ],
+  [
+   "1882-05-01",
+   "1882-05-04",
+   4
+  ],
+  [
+   "1882-05-31",
+   "1882-06-03",
+   4
+  ],
+  [
+   "1882-06-30",
+   "1882-07-02",
+   3
+  ],
+  [
+   "1882-07-28",
+   "1882-07-31",
+   4
+  ],
+  [
+   "1882-08-27",
+   "1882-08-30",
+   4
+  ],
+  [
+   "1882-09-25",
+   "1882-09-28",
+   4
+  ],
+  [
+   "1882-10-24",
+   "1882-10-27",
+   4
+  ],
+  [
+   "1882-11-23",
+   "1882-11-26",
+   4
+  ],
+  [
+   "1882-12-22",
+   "1882-12-26",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1882-08-28",
+   "date_julian": "1882-08-16",
+   "lmt_start": "19:36",
+   "lmt_mid": "20:36",
+   "lmt_end": "21:34",
+   "az": 127.0,
+   "alt": 18.76,
+   "sun_alt": -14.2,
+   "phase": 179.6,
+   "illum": 1.0,
+   "minutes": 120,
+   "ut_mid": "1882-08-28T20:36Z",
+   "fit": 0.0,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-02-27",
+   "date_julian": "1880-02-15",
+   "lmt_start": "19:54",
+   "lmt_mid": "21:40",
+   "lmt_end": "23:24",
+   "az": 119.3,
+   "alt": 13.86,
+   "sun_alt": -36.3,
+   "phase": 203.5,
+   "illum": 0.96,
+   "minutes": 212,
+   "ut_mid": "1880-02-27T21:40Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-08-20",
+   "date_julian": "1880-08-08",
+   "lmt_start": "19:54",
+   "lmt_mid": "21:02",
+   "lmt_end": "22:08",
+   "az": 124.3,
+   "alt": 17.62,
+   "sun_alt": -14.8,
+   "phase": 188.7,
+   "illum": 0.99,
+   "minutes": 136,
+   "ut_mid": "1880-08-20T21:02Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-08-10",
+   "date_julian": "1881-07-29",
+   "lmt_start": "20:16",
+   "lmt_mid": "21:30",
+   "lmt_end": "22:44",
+   "az": 125.6,
+   "alt": 17.11,
+   "sun_alt": -14.6,
+   "phase": 194.5,
+   "illum": 0.98,
+   "minutes": 150,
+   "ut_mid": "1881-08-10T21:30Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-02",
+   "date_julian": "1882-03-21",
+   "lmt_start": "19:14",
+   "lmt_mid": "20:10",
+   "lmt_end": "21:04",
+   "az": 128.5,
+   "alt": 19.66,
+   "sun_alt": -14.2,
+   "phase": 169.9,
+   "illum": 0.99,
+   "minutes": 112,
+   "ut_mid": "1882-04-02T20:10Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-03-06",
+   "date_julian": "1882-02-22",
+   "lmt_start": "19:48",
+   "lmt_mid": "21:36",
+   "lmt_end": "23:22",
+   "az": 121.5,
+   "alt": 14.02,
+   "sun_alt": -33.4,
+   "phase": 200.6,
+   "illum": 0.97,
+   "minutes": 216,
+   "ut_mid": "1882-03-06T21:36Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-03-16",
+   "date_julian": "1881-03-04",
+   "lmt_start": "19:14",
+   "lmt_mid": "21:06",
+   "lmt_end": "22:56",
+   "az": 123.8,
+   "alt": 14.3,
+   "sun_alt": -26.6,
+   "phase": 191.2,
+   "illum": 0.99,
+   "minutes": 224,
+   "ut_mid": "1881-03-16T21:06Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-09-07",
+   "date_julian": "1881-08-26",
+   "lmt_start": "19:12",
+   "lmt_mid": "20:04",
+   "lmt_end": "20:56",
+   "az": 123.3,
+   "alt": 19.06,
+   "sun_alt": -13.6,
+   "phase": 175.0,
+   "illum": 1.0,
+   "minutes": 106,
+   "ut_mid": "1881-09-07T20:04Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-07-23",
+   "date_julian": "1880-07-11",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:34",
+   "lmt_end": "22:16",
+   "az": 115.5,
+   "alt": 8.39,
+   "sun_alt": -10.7,
+   "phase": 207.6,
+   "illum": 0.94,
+   "minutes": 88,
+   "ut_mid": "1880-07-23T21:34Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-07-31",
+   "date_julian": "1882-07-19",
+   "lmt_start": "20:36",
+   "lmt_mid": "22:00",
+   "lmt_end": "23:22",
+   "az": 129.0,
+   "alt": 16.86,
+   "sun_alt": -14.6,
+   "phase": 198.8,
+   "illum": 0.97,
+   "minutes": 168,
+   "ut_mid": "1882-07-31T22:00Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-03-25",
+   "date_julian": "1880-03-13",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:48",
+   "az": 122.8,
+   "alt": 19.15,
+   "sun_alt": -14.1,
+   "phase": 170.4,
+   "illum": 0.99,
+   "minutes": 110,
+   "ut_mid": "1880-03-25T19:54Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-03-15",
+   "date_julian": "1881-03-03",
+   "lmt_start": "18:44",
+   "lmt_mid": "20:02",
+   "lmt_end": "21:18",
+   "az": 116.9,
+   "alt": 16.23,
+   "sun_alt": -18.1,
+   "phase": 178.7,
+   "illum": 1.0,
+   "minutes": 156,
+   "ut_mid": "1881-03-15T20:02Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-03-26",
+   "date_julian": "1880-03-14",
+   "lmt_start": "19:02",
+   "lmt_mid": "20:56",
+   "lmt_end": "22:48",
+   "az": 128.7,
+   "alt": 15.4,
+   "sun_alt": -22.2,
+   "phase": 184.2,
+   "illum": 1.0,
+   "minutes": 228,
+   "ut_mid": "1880-03-26T20:56Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-03-05",
+   "date_julian": "1882-02-21",
+   "lmt_start": "18:42",
+   "lmt_mid": "20:20",
+   "lmt_end": "21:56",
+   "az": 111.8,
+   "alt": 13.24,
+   "sun_alt": -23.6,
+   "phase": 189.0,
+   "illum": 0.99,
+   "minutes": 196,
+   "ut_mid": "1882-03-05T20:20Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-09-17",
+   "date_julian": "1880-09-05",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:20",
+   "az": 121.1,
+   "alt": 19.51,
+   "sun_alt": -13.1,
+   "phase": 169.4,
+   "illum": 0.99,
+   "minutes": 94,
+   "ut_mid": "1880-09-17T19:34Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-03",
+   "date_julian": "1882-03-22",
+   "lmt_start": "19:16",
+   "lmt_mid": "20:56",
+   "lmt_end": "22:36",
+   "az": 131.3,
+   "alt": 16.18,
+   "sun_alt": -19.9,
+   "phase": 181.5,
+   "illum": 1.0,
+   "minutes": 202,
+   "ut_mid": "1882-04-03T20:56Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-04-13",
+   "date_julian": "1881-04-01",
+   "lmt_start": "19:34",
+   "lmt_mid": "20:46",
+   "lmt_end": "21:56",
+   "az": 138.5,
+   "alt": 18.31,
+   "sun_alt": -15.7,
+   "phase": 172.2,
+   "illum": 1.0,
+   "minutes": 144,
+   "ut_mid": "1881-04-13T20:46Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-29",
+   "date_julian": "1882-08-17",
+   "lmt_start": "19:34",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:44",
+   "az": 112.9,
+   "alt": 16.66,
+   "sun_alt": -15.0,
+   "phase": 194.0,
+   "illum": 0.99,
+   "minutes": 132,
+   "ut_mid": "1882-08-29T20:40Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-08-19",
+   "date_julian": "1880-08-07",
+   "lmt_start": "19:56",
+   "lmt_mid": "21:06",
+   "lmt_end": "22:14",
+   "az": 139.3,
+   "alt": 18.78,
+   "sun_alt": -14.9,
+   "phase": 175.4,
+   "illum": 1.0,
+   "minutes": 140,
+   "ut_mid": "1880-08-19T21:06Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-02-26",
+   "date_julian": "1880-02-14",
+   "lmt_start": "18:34",
+   "lmt_mid": "20:10",
+   "lmt_end": "21:44",
+   "az": 106.9,
+   "alt": 13.09,
+   "sun_alt": -24.3,
+   "phase": 189.9,
+   "illum": 0.99,
+   "minutes": 192,
+   "ut_mid": "1880-02-26T20:10Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-08-21",
+   "date_julian": "1880-08-09",
+   "lmt_start": "19:52",
+   "lmt_mid": "21:02",
+   "lmt_end": "22:10",
+   "az": 110.7,
+   "alt": 15.95,
+   "sun_alt": -15.1,
+   "phase": 201.7,
+   "illum": 0.96,
+   "minutes": 140,
+   "ut_mid": "1880-08-21T21:02Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-09-16",
+   "date_julian": "1880-09-04",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:24",
+   "az": 135.9,
+   "alt": 20.83,
+   "sun_alt": -13.4,
+   "phase": 156.5,
+   "illum": 0.96,
+   "minutes": 96,
+   "ut_mid": "1880-09-16T19:38Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-02-15",
+   "date_julian": "1881-02-03",
+   "lmt_start": "19:04",
+   "lmt_mid": "20:38",
+   "lmt_end": "22:12",
+   "az": 105.9,
+   "alt": 12.87,
+   "sun_alt": -31.2,
+   "phase": 198.1,
+   "illum": 0.98,
+   "minutes": 190,
+   "ut_mid": "1881-02-15T20:38Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-08-09",
+   "date_julian": "1881-07-28",
+   "lmt_start": "20:18",
+   "lmt_mid": "21:26",
+   "lmt_end": "22:32",
+   "az": 139.7,
+   "alt": 17.92,
+   "sun_alt": -13.9,
+   "phase": 180.2,
+   "illum": 1.0,
+   "minutes": 136,
+   "ut_mid": "1881-08-09T21:26Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-09-25",
+   "date_julian": "1882-09-13",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:50",
+   "az": 124.8,
+   "alt": 20.59,
+   "sun_alt": -12.3,
+   "phase": 159.7,
+   "illum": 0.97,
+   "minutes": 82,
+   "ut_mid": "1882-09-25T19:10Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-03-17",
+   "date_julian": "1881-03-05",
+   "lmt_start": "20:28",
+   "lmt_mid": "22:14",
+   "lmt_end": "00:00",
+   "az": 130.8,
+   "alt": 12.52,
+   "sun_alt": -33.7,
+   "phase": 203.9,
+   "illum": 0.96,
+   "minutes": 214,
+   "ut_mid": "1881-03-17T22:14Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-07-30",
+   "date_julian": "1882-07-18",
+   "lmt_start": "20:38",
+   "lmt_mid": "21:44",
+   "lmt_end": "22:50",
+   "az": 140.1,
+   "alt": 16.82,
+   "sun_alt": -13.0,
+   "phase": 184.5,
+   "illum": 1.0,
+   "minutes": 134,
+   "ut_mid": "1882-07-30T21:44Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-09-08",
+   "date_julian": "1881-08-27",
+   "lmt_start": "19:10",
+   "lmt_mid": "20:08",
+   "lmt_end": "21:06",
+   "az": 109.6,
+   "alt": 17.23,
+   "sun_alt": -14.6,
+   "phase": 189.0,
+   "illum": 0.99,
+   "minutes": 118,
+   "ut_mid": "1881-09-08T20:08Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-03-04",
+   "date_julian": "1882-02-20",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:42",
+   "az": 108.1,
+   "alt": 16.27,
+   "sun_alt": -17.1,
+   "phase": 177.7,
+   "illum": 1.0,
+   "minutes": 140,
+   "ut_mid": "1882-03-04T19:34Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-04",
+   "date_julian": "1882-03-23",
+   "lmt_start": "19:52",
+   "lmt_mid": "21:36",
+   "lmt_end": "23:18",
+   "az": 132.1,
+   "alt": 12.11,
+   "sun_alt": -24.1,
+   "phase": 193.1,
+   "illum": 0.99,
+   "minutes": 208,
+   "ut_mid": "1882-04-04T21:36Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-07-22",
+   "date_julian": "1880-07-10",
+   "lmt_start": "20:52",
+   "lmt_mid": "22:12",
+   "lmt_end": "23:32",
+   "az": 137.1,
+   "alt": 14.67,
+   "sun_alt": -13.6,
+   "phase": 194.5,
+   "illum": 0.98,
+   "minutes": 162,
+   "ut_mid": "1880-07-22T22:12Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-09-26",
+   "date_julian": "1882-09-14",
+   "lmt_start": "18:28",
+   "lmt_mid": "19:16",
+   "lmt_end": "20:04",
+   "az": 111.1,
+   "alt": 18.57,
+   "sun_alt": -13.6,
+   "phase": 174.1,
+   "illum": 1.0,
+   "minutes": 98,
+   "ut_mid": "1882-09-26T19:16Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-03-14",
+   "date_julian": "1881-03-02",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:54",
+   "az": 113.8,
+   "alt": 20.46,
+   "sun_alt": -11.8,
+   "phase": 166.7,
+   "illum": 0.99,
+   "minutes": 74,
+   "ut_mid": "1881-03-14T19:18Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-09-06",
+   "date_julian": "1881-08-25",
+   "lmt_start": "19:14",
+   "lmt_mid": "20:08",
+   "lmt_end": "21:00",
+   "az": 139.3,
+   "alt": 20.71,
+   "sun_alt": -13.8,
+   "phase": 160.9,
+   "illum": 0.97,
+   "minutes": 108,
+   "ut_mid": "1881-09-06T20:08Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-07-12",
+   "date_julian": "1881-06-30",
+   "lmt_start": "21:06",
+   "lmt_mid": "22:28",
+   "lmt_end": "23:50",
+   "az": 136.6,
+   "alt": 13.75,
+   "sun_alt": -13.0,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 166,
+   "ut_mid": "1881-07-12T22:28Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-03-27",
+   "date_julian": "1880-03-15",
+   "lmt_start": "20:16",
+   "lmt_mid": "21:56",
+   "lmt_end": "23:34",
+   "az": 133.1,
+   "alt": 11.29,
+   "sun_alt": -28.5,
+   "phase": 198.3,
+   "illum": 0.97,
+   "minutes": 200,
+   "ut_mid": "1880-03-27T21:56Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-09-18",
+   "date_julian": "1880-09-06",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:28",
+   "az": 108.5,
+   "alt": 18.2,
+   "sun_alt": -14.1,
+   "phase": 182.2,
+   "illum": 1.0,
+   "minutes": 104,
+   "ut_mid": "1880-09-18T19:38Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-04-14",
+   "date_julian": "1881-04-02",
+   "lmt_start": "19:36",
+   "lmt_mid": "21:08",
+   "lmt_end": "22:40",
+   "az": 134.5,
+   "alt": 11.37,
+   "sun_alt": -17.9,
+   "phase": 184.9,
+   "illum": 1.0,
+   "minutes": 186,
+   "ut_mid": "1881-04-14T21:08Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-07-02",
+   "date_julian": "1882-06-20",
+   "lmt_start": "21:14",
+   "lmt_mid": "22:40",
+   "lmt_end": "00:04",
+   "az": 136.3,
+   "alt": 12.55,
+   "sun_alt": -12.7,
+   "phase": 202.8,
+   "illum": 0.96,
+   "minutes": 172,
+   "ut_mid": "1882-07-02T22:40Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-10-05",
+   "date_julian": "1881-09-23",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:12",
+   "az": 120.9,
+   "alt": 21.29,
+   "sun_alt": -11.4,
+   "phase": 155.6,
+   "illum": 0.96,
+   "minutes": 68,
+   "ut_mid": "1881-10-05T18:40Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-27",
+   "date_julian": "1882-08-15",
+   "lmt_start": "19:38",
+   "lmt_mid": "20:34",
+   "lmt_end": "21:30",
+   "az": 141.7,
+   "alt": 20.02,
+   "sun_alt": -13.6,
+   "phase": 165.3,
+   "illum": 0.98,
+   "minutes": 114,
+   "ut_mid": "1882-08-27T20:34Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-10-06",
+   "date_julian": "1881-09-24",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:26",
+   "az": 107.8,
+   "alt": 19.53,
+   "sun_alt": -12.7,
+   "phase": 169.2,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1881-10-06T18:46Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-10-24",
+   "date_julian": "1882-10-12",
+   "lmt_start": "17:28",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:26",
+   "az": 110.2,
+   "alt": 21.28,
+   "sun_alt": -10.9,
+   "phase": 154.0,
+   "illum": 0.95,
+   "minutes": 60,
+   "ut_mid": "1882-10-24T17:58Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-02-04",
+   "date_julian": "1882-01-23",
+   "lmt_start": "18:40",
+   "lmt_mid": "20:12",
+   "lmt_end": "21:42",
+   "az": 97.9,
+   "alt": 12.59,
+   "sun_alt": -30.3,
+   "phase": 197.3,
+   "illum": 0.98,
+   "minutes": 184,
+   "ut_mid": "1882-02-04T20:12Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-05-02",
+   "date_julian": "1882-04-20",
+   "lmt_start": "20:08",
+   "lmt_mid": "21:04",
+   "lmt_end": "21:58",
+   "az": 143.0,
+   "alt": 14.62,
+   "sun_alt": -12.6,
+   "phase": 174.4,
+   "illum": 1.0,
+   "minutes": 112,
+   "ut_mid": "1882-05-02T21:04Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-02-14",
+   "date_julian": "1881-02-02",
+   "lmt_start": "17:54",
+   "lmt_mid": "19:24",
+   "lmt_end": "20:54",
+   "az": 96.5,
+   "alt": 12.32,
+   "sun_alt": -20.3,
+   "phase": 186.1,
+   "illum": 1.0,
+   "minutes": 182,
+   "ut_mid": "1881-02-14T19:24Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-05",
+   "date_julian": "1882-03-24",
+   "lmt_start": "21:00",
+   "lmt_mid": "22:32",
+   "lmt_end": "00:02",
+   "az": 135.5,
+   "alt": 10.02,
+   "sun_alt": -28.6,
+   "phase": 205.1,
+   "illum": 0.95,
+   "minutes": 184,
+   "ut_mid": "1882-04-05T22:32Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-02-25",
+   "date_julian": "1880-02-13",
+   "lmt_start": "18:10",
+   "lmt_mid": "19:14",
+   "lmt_end": "20:16",
+   "az": 101.4,
+   "alt": 16.47,
+   "sun_alt": -16.0,
+   "phase": 176.8,
+   "illum": 1.0,
+   "minutes": 128,
+   "ut_mid": "1880-02-25T19:14Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-04-24",
+   "date_julian": "1880-04-12",
+   "lmt_start": "19:54",
+   "lmt_mid": "21:04",
+   "lmt_end": "22:12",
+   "az": 140.1,
+   "alt": 11.73,
+   "sun_alt": -14.6,
+   "phase": 179.0,
+   "illum": 1.0,
+   "minutes": 140,
+   "ut_mid": "1880-04-24T21:04Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-10-16",
+   "date_julian": "1880-10-04",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:48",
+   "az": 106.0,
+   "alt": 20.55,
+   "sun_alt": -11.4,
+   "phase": 162.9,
+   "illum": 0.98,
+   "minutes": 68,
+   "ut_mid": "1880-10-16T18:16Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-03-03",
+   "date_julian": "1882-02-19",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:32",
+   "az": 106.5,
+   "alt": 20.6,
+   "sun_alt": -11.8,
+   "phase": 166.5,
+   "illum": 0.99,
+   "minutes": 72,
+   "ut_mid": "1882-03-03T18:58Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-09-09",
+   "date_julian": "1881-08-28",
+   "lmt_start": "19:08",
+   "lmt_mid": "20:16",
+   "lmt_end": "21:24",
+   "az": 97.2,
+   "alt": 15.11,
+   "sun_alt": -16.0,
+   "phase": 202.7,
+   "illum": 0.96,
+   "minutes": 138,
+   "ut_mid": "1881-09-09T20:16Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-07-01",
+   "date_julian": "1882-06-19",
+   "lmt_start": "21:14",
+   "lmt_mid": "22:10",
+   "lmt_end": "23:04",
+   "az": 143.6,
+   "alt": 12.07,
+   "sun_alt": -10.8,
+   "phase": 189.0,
+   "illum": 0.99,
+   "minutes": 112,
+   "ut_mid": "1882-07-01T22:10Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-09-27",
+   "date_julian": "1882-09-15",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:28",
+   "lmt_end": "20:28",
+   "az": 98.9,
+   "alt": 16.41,
+   "sun_alt": -15.8,
+   "phase": 188.5,
+   "illum": 0.99,
+   "minutes": 124,
+   "ut_mid": "1882-09-27T19:28Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-05-03",
+   "date_julian": "1882-04-21",
+   "lmt_start": "20:10",
+   "lmt_mid": "21:28",
+   "lmt_end": "22:44",
+   "az": 138.6,
+   "alt": 9.56,
+   "sun_alt": -14.7,
+   "phase": 186.4,
+   "illum": 1.0,
+   "minutes": 156,
+   "ut_mid": "1882-05-03T21:28Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-04-23",
+   "date_julian": "1880-04-11",
+   "lmt_start": "19:52",
+   "lmt_mid": "20:38",
+   "lmt_end": "21:22",
+   "az": 144.6,
+   "alt": 19.15,
+   "sun_alt": -11.9,
+   "phase": 164.9,
+   "illum": 0.98,
+   "minutes": 92,
+   "ut_mid": "1880-04-23T20:38Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-04-15",
+   "date_julian": "1881-04-03",
+   "lmt_start": "20:44",
+   "lmt_mid": "22:08",
+   "lmt_end": "23:30",
+   "az": 137.6,
+   "alt": 8.64,
+   "sun_alt": -23.4,
+   "phase": 198.2,
+   "illum": 0.98,
+   "minutes": 168,
+   "ut_mid": "1881-04-15T22:08Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-07-11",
+   "date_julian": "1881-06-29",
+   "lmt_start": "21:06",
+   "lmt_mid": "21:56",
+   "lmt_end": "22:46",
+   "az": 144.4,
+   "alt": 12.34,
+   "sun_alt": -10.6,
+   "phase": 184.6,
+   "illum": 1.0,
+   "minutes": 102,
+   "ut_mid": "1881-07-11T21:56Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-07-21",
+   "date_julian": "1880-07-09",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:42",
+   "lmt_end": "22:30",
+   "az": 144.9,
+   "alt": 12.66,
+   "sun_alt": -11.0,
+   "phase": 180.4,
+   "illum": 1.0,
+   "minutes": 98,
+   "ut_mid": "1880-07-21T21:42Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-09-19",
+   "date_julian": "1880-09-07",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:44",
+   "az": 96.9,
+   "alt": 16.38,
+   "sun_alt": -15.3,
+   "phase": 194.7,
+   "illum": 0.98,
+   "minutes": 124,
+   "ut_mid": "1880-09-19T19:44Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-01-17",
+   "date_julian": "1881-01-05",
+   "lmt_start": "19:20",
+   "lmt_mid": "20:38",
+   "lmt_end": "21:56",
+   "az": 93.5,
+   "alt": 14.05,
+   "sun_alt": -38.3,
+   "phase": 206.0,
+   "illum": 0.95,
+   "minutes": 158,
+   "ut_mid": "1881-01-17T20:38Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-06-03",
+   "date_julian": "1882-05-22",
+   "lmt_start": "21:38",
+   "lmt_mid": "22:58",
+   "lmt_end": "00:16",
+   "az": 138.6,
+   "alt": 8.29,
+   "sun_alt": -14.4,
+   "phase": 206.9,
+   "illum": 0.95,
+   "minutes": 160,
+   "ut_mid": "1882-06-03T22:58Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-08-11",
+   "date_julian": "1881-07-30",
+   "lmt_start": "20:14",
+   "lmt_mid": "20:24",
+   "lmt_end": "20:32",
+   "az": 98.3,
+   "alt": 5.18,
+   "sun_alt": -7.4,
+   "phase": 207.9,
+   "illum": 0.94,
+   "minutes": 20,
+   "ut_mid": "1881-08-11T20:24Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-02-03",
+   "date_julian": "1882-01-22",
+   "lmt_start": "18:04",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:34",
+   "az": 93.2,
+   "alt": 14.44,
+   "sun_alt": -22.5,
+   "phase": 186.1,
+   "illum": 1.0,
+   "minutes": 152,
+   "ut_mid": "1882-02-03T19:20Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-28",
+   "date_julian": "1880-01-16",
+   "lmt_start": "18:46",
+   "lmt_mid": "20:02",
+   "lmt_end": "21:18",
+   "az": 92.9,
+   "alt": 14.32,
+   "sun_alt": -30.5,
+   "phase": 196.7,
+   "illum": 0.98,
+   "minutes": 154,
+   "ut_mid": "1880-01-28T20:02Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-06-13",
+   "date_julian": "1881-06-01",
+   "lmt_start": "21:26",
+   "lmt_mid": "22:44",
+   "lmt_end": "00:02",
+   "az": 138.8,
+   "alt": 7.98,
+   "sun_alt": -12.8,
+   "phase": 203.2,
+   "illum": 0.96,
+   "minutes": 158,
+   "ut_mid": "1881-06-13T22:44Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-06-23",
+   "date_julian": "1880-06-11",
+   "lmt_start": "21:16",
+   "lmt_mid": "22:32",
+   "lmt_end": "23:46",
+   "az": 139.5,
+   "alt": 8.06,
+   "sun_alt": -11.9,
+   "phase": 199.3,
+   "illum": 0.97,
+   "minutes": 152,
+   "ut_mid": "1880-06-23T22:32Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-05-04",
+   "date_julian": "1882-04-22",
+   "lmt_start": "21:02",
+   "lmt_mid": "22:18",
+   "lmt_end": "23:34",
+   "az": 138.9,
+   "alt": 7.56,
+   "sun_alt": -18.5,
+   "phase": 198.8,
+   "illum": 0.97,
+   "minutes": 154,
+   "ut_mid": "1882-05-04T22:18Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-10-25",
+   "date_julian": "1882-10-13",
+   "lmt_start": "17:26",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:54",
+   "az": 98.2,
+   "alt": 18.84,
+   "sun_alt": -13.0,
+   "phase": 168.2,
+   "illum": 0.99,
+   "minutes": 90,
+   "ut_mid": "1882-10-25T18:10Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-05-13",
+   "date_julian": "1881-05-01",
+   "lmt_start": "20:30",
+   "lmt_mid": "21:22",
+   "lmt_end": "22:12",
+   "az": 144.7,
+   "alt": 9.91,
+   "sun_alt": -11.7,
+   "phase": 179.4,
+   "illum": 1.0,
+   "minutes": 104,
+   "ut_mid": "1881-05-13T21:22Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-10-07",
+   "date_julian": "1881-09-25",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:48",
+   "az": 96.0,
+   "alt": 17.39,
+   "sun_alt": -14.6,
+   "phase": 182.7,
+   "illum": 1.0,
+   "minutes": 108,
+   "ut_mid": "1881-10-07T18:56Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-02-13",
+   "date_julian": "1881-02-01",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:44",
+   "az": 94.8,
+   "alt": 17.04,
+   "sun_alt": -14.9,
+   "phase": 174.6,
+   "illum": 1.0,
+   "minutes": 114,
+   "ut_mid": "1881-02-13T18:48Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-06-02",
+   "date_julian": "1882-05-21",
+   "lmt_start": "21:02",
+   "lmt_mid": "22:10",
+   "lmt_end": "23:16",
+   "az": 141.1,
+   "alt": 7.93,
+   "sun_alt": -12.0,
+   "phase": 193.5,
+   "illum": 0.99,
+   "minutes": 136,
+   "ut_mid": "1882-06-02T22:10Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-04-25",
+   "date_julian": "1880-04-13",
+   "lmt_start": "20:40",
+   "lmt_mid": "21:54",
+   "lmt_end": "23:06",
+   "az": 140.0,
+   "alt": 7.11,
+   "sun_alt": -19.1,
+   "phase": 193.5,
+   "illum": 0.99,
+   "minutes": 148,
+   "ut_mid": "1880-04-25T21:54Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-02-24",
+   "date_julian": "1880-02-12",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:34",
+   "lmt_end": "18:58",
+   "az": 99.2,
+   "alt": 21.75,
+   "sun_alt": -10.0,
+   "phase": 164.2,
+   "illum": 0.98,
+   "minutes": 50,
+   "ut_mid": "1880-02-24T18:34Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-10-17",
+   "date_julian": "1880-10-05",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:24",
+   "lmt_end": "19:08",
+   "az": 95.0,
+   "alt": 18.68,
+   "sun_alt": -13.0,
+   "phase": 175.0,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1880-10-17T18:24Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-01-06",
+   "date_julian": "1881-12-25",
+   "lmt_start": "19:30",
+   "lmt_mid": "20:36",
+   "lmt_end": "21:40",
+   "az": 90.9,
+   "alt": 15.92,
+   "sun_alt": -40.1,
+   "phase": 206.4,
+   "illum": 0.95,
+   "minutes": 132,
+   "ut_mid": "1882-01-06T20:36Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-08-18",
+   "date_julian": "1880-08-06",
+   "lmt_start": "19:58",
+   "lmt_mid": "20:36",
+   "lmt_end": "21:14",
+   "az": 146.8,
+   "alt": 16.06,
+   "sun_alt": -11.1,
+   "phase": 161.6,
+   "illum": 0.97,
+   "minutes": 78,
+   "ut_mid": "1880-08-18T20:36Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-06-12",
+   "date_julian": "1881-05-31",
+   "lmt_start": "21:12",
+   "lmt_mid": "22:04",
+   "lmt_end": "22:56",
+   "az": 144.4,
+   "alt": 7.96,
+   "sun_alt": -10.5,
+   "phase": 188.8,
+   "illum": 0.99,
+   "minutes": 106,
+   "ut_mid": "1881-06-12T22:04Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-06-01",
+   "date_julian": "1882-05-20",
+   "lmt_start": "21:00",
+   "lmt_mid": "21:40",
+   "lmt_end": "22:20",
+   "az": 146.8,
+   "alt": 10.24,
+   "sun_alt": -9.8,
+   "phase": 180.6,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1882-06-01T21:40Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-09-28",
+   "date_julian": "1882-09-16",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:56",
+   "lmt_end": "20:58",
+   "az": 90.3,
+   "alt": 15.79,
+   "sun_alt": -20.2,
+   "phase": 202.8,
+   "illum": 0.96,
+   "minutes": 128,
+   "ut_mid": "1882-09-28T19:56Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-05-14",
+   "date_julian": "1881-05-02",
+   "lmt_start": "20:52",
+   "lmt_mid": "22:00",
+   "lmt_end": "23:08",
+   "az": 141.0,
+   "alt": 6.25,
+   "sun_alt": -14.7,
+   "phase": 193.1,
+   "illum": 0.99,
+   "minutes": 138,
+   "ut_mid": "1881-05-14T22:00Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-05-15",
+   "date_julian": "1881-05-03",
+   "lmt_start": "21:58",
+   "lmt_mid": "23:04",
+   "lmt_end": "00:10",
+   "az": 141.6,
+   "alt": 6.16,
+   "sun_alt": -18.0,
+   "phase": 207.3,
+   "illum": 0.94,
+   "minutes": 134,
+   "ut_mid": "1881-05-15T23:04Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-05-01",
+   "date_julian": "1882-04-19",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:14",
+   "az": 147.0,
+   "alt": 19.95,
+   "sun_alt": -10.2,
+   "phase": 162.6,
+   "illum": 0.98,
+   "minutes": 70,
+   "ut_mid": "1882-05-01T20:40Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-30",
+   "date_julian": "1882-08-18",
+   "lmt_start": "19:32",
+   "lmt_mid": "19:56",
+   "lmt_end": "20:20",
+   "az": 90.3,
+   "alt": 6.38,
+   "sun_alt": -9.6,
+   "phase": 207.7,
+   "illum": 0.94,
+   "minutes": 50,
+   "ut_mid": "1882-08-30T19:56Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-04-12",
+   "date_julian": "1881-03-31",
+   "lmt_start": "19:32",
+   "lmt_mid": "19:58",
+   "lmt_end": "20:24",
+   "az": 136.0,
+   "alt": 22.76,
+   "sun_alt": -9.8,
+   "phase": 159.6,
+   "illum": 0.97,
+   "minutes": 54,
+   "ut_mid": "1881-04-12T19:58Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-11-04",
+   "date_julian": "1881-10-23",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:16",
+   "az": 95.3,
+   "alt": 20.24,
+   "sun_alt": -11.3,
+   "phase": 162.9,
+   "illum": 0.98,
+   "minutes": 70,
+   "ut_mid": "1881-11-04T17:42Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-06-22",
+   "date_julian": "1880-06-10",
+   "lmt_start": "21:16",
+   "lmt_mid": "21:58",
+   "lmt_end": "22:40",
+   "az": 146.6,
+   "alt": 7.83,
+   "sun_alt": -9.7,
+   "phase": 184.9,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1880-06-22T21:58Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-09-20",
+   "date_julian": "1880-09-08",
+   "lmt_start": "19:10",
+   "lmt_mid": "20:08",
+   "lmt_end": "21:04",
+   "az": 89.2,
+   "alt": 16.6,
+   "sun_alt": -19.1,
+   "phase": 207.0,
+   "illum": 0.95,
+   "minutes": 116,
+   "ut_mid": "1880-09-20T20:08Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-01-16",
+   "date_julian": "1881-01-04",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:48",
+   "az": 89.7,
+   "alt": 16.73,
+   "sun_alt": -31.1,
+   "phase": 194.6,
+   "illum": 0.98,
+   "minutes": 120,
+   "ut_mid": "1881-01-16T19:50Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-08-08",
+   "date_julian": "1881-07-27",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:54",
+   "lmt_end": "21:28",
+   "az": 147.6,
+   "alt": 15.72,
+   "sun_alt": -10.2,
+   "phase": 165.6,
+   "illum": 0.98,
+   "minutes": 70,
+   "ut_mid": "1881-08-08T20:54Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-02-02",
+   "date_julian": "1882-01-21",
+   "lmt_start": "17:32",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:30",
+   "az": 89.7,
+   "alt": 16.73,
+   "sun_alt": -15.2,
+   "phase": 174.8,
+   "illum": 1.0,
+   "minutes": 120,
+   "ut_mid": "1882-02-02T18:32Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-07-29",
+   "date_julian": "1882-07-17",
+   "lmt_start": "20:40",
+   "lmt_mid": "21:14",
+   "lmt_end": "21:46",
+   "az": 147.9,
+   "alt": 15.52,
+   "sun_alt": -9.8,
+   "phase": 170.3,
+   "illum": 0.99,
+   "minutes": 68,
+   "ut_mid": "1882-07-29T21:14Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-05-25",
+   "date_julian": "1880-05-13",
+   "lmt_start": "21:54",
+   "lmt_mid": "22:56",
+   "lmt_end": "23:56",
+   "az": 143.1,
+   "alt": 5.4,
+   "sun_alt": -15.6,
+   "phase": 203.9,
+   "illum": 0.96,
+   "minutes": 124,
+   "ut_mid": "1880-05-25T22:56Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-10-26",
+   "date_julian": "1882-10-14",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:28",
+   "az": 88.6,
+   "alt": 16.87,
+   "sun_alt": -16.8,
+   "phase": 182.3,
+   "illum": 1.0,
+   "minutes": 114,
+   "ut_mid": "1882-10-26T18:32Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-27",
+   "date_julian": "1880-01-15",
+   "lmt_start": "18:16",
+   "lmt_mid": "19:10",
+   "lmt_end": "20:04",
+   "az": 88.5,
+   "alt": 17.39,
+   "sun_alt": -22.7,
+   "phase": 184.4,
+   "illum": 1.0,
+   "minutes": 110,
+   "ut_mid": "1880-01-27T19:10Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-05-24",
+   "date_julian": "1880-05-12",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:50",
+   "lmt_end": "22:50",
+   "az": 143.1,
+   "alt": 5.1,
+   "sun_alt": -11.8,
+   "phase": 189.0,
+   "illum": 0.99,
+   "minutes": 122,
+   "ut_mid": "1880-05-24T21:50Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-11-14",
+   "date_julian": "1880-11-02",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:34",
+   "az": 94.5,
+   "alt": 22.09,
+   "sun_alt": -9.2,
+   "phase": 155.6,
+   "illum": 0.96,
+   "minutes": 42,
+   "ut_mid": "1880-11-14T17:14Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-12-26",
+   "date_julian": "1882-12-14",
+   "lmt_start": "19:38",
+   "lmt_mid": "20:32",
+   "lmt_end": "21:26",
+   "az": 88.5,
+   "alt": 17.29,
+   "sun_alt": -41.0,
+   "phase": 206.7,
+   "illum": 0.95,
+   "minutes": 110,
+   "ut_mid": "1882-12-26T20:32Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-02-12",
+   "date_julian": "1881-01-31",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:38",
+   "az": 93.9,
+   "alt": 21.77,
+   "sun_alt": -9.8,
+   "phase": 163.3,
+   "illum": 0.98,
+   "minutes": 50,
+   "ut_mid": "1881-02-12T18:14Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-10-08",
+   "date_julian": "1881-09-26",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:24",
+   "lmt_end": "20:18",
+   "az": 88.2,
+   "alt": 17.13,
+   "sun_alt": -19.2,
+   "phase": 196.1,
+   "illum": 0.98,
+   "minutes": 110,
+   "ut_mid": "1881-10-08T19:24Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-04-26",
+   "date_julian": "1880-04-14",
+   "lmt_start": "22:02",
+   "lmt_mid": "22:24",
+   "lmt_end": "22:46",
+   "az": 134.7,
+   "alt": 1.7,
+   "sun_alt": -21.0,
+   "phase": 207.8,
+   "illum": 0.94,
+   "minutes": 46,
+   "ut_mid": "1880-04-26T22:24Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-05-23",
+   "date_julian": "1880-05-11",
+   "lmt_start": "20:48",
+   "lmt_mid": "21:18",
+   "lmt_end": "21:46",
+   "az": 149.3,
+   "alt": 9.29,
+   "sun_alt": -9.2,
+   "phase": 174.5,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1880-05-23T21:18Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-01-05",
+   "date_julian": "1881-12-24",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:36",
+   "az": 87.8,
+   "alt": 18.14,
+   "sun_alt": -32.8,
+   "phase": 195.1,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1882-01-05T19:48Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-11-23",
+   "date_julian": "1882-11-11",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:58",
+   "az": 89.2,
+   "alt": 19.67,
+   "sun_alt": -11.6,
+   "phase": 161.9,
+   "illum": 0.98,
+   "minutes": 76,
+   "ut_mid": "1882-11-23T17:22Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-10-18",
+   "date_julian": "1880-10-06",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:32",
+   "az": 87.3,
+   "alt": 18.15,
+   "sun_alt": -16.7,
+   "phase": 187.0,
+   "illum": 1.0,
+   "minutes": 96,
+   "ut_mid": "1880-10-18T18:46Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-11-05",
+   "date_julian": "1881-10-24",
+   "lmt_start": "17:18",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:48",
+   "az": 86.8,
+   "alt": 18.62,
+   "sun_alt": -15.0,
+   "phase": 175.8,
+   "illum": 1.0,
+   "minutes": 92,
+   "ut_mid": "1881-11-05T18:04Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-05-12",
+   "date_julian": "1881-04-30",
+   "lmt_start": "20:28",
+   "lmt_mid": "20:54",
+   "lmt_end": "21:18",
+   "az": 149.7,
+   "alt": 15.17,
+   "sun_alt": -9.1,
+   "phase": 166.1,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1881-05-12T20:54Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-02-01",
+   "date_julian": "1882-01-20",
+   "lmt_start": "17:30",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:26",
+   "az": 89.6,
+   "alt": 20.93,
+   "sun_alt": -10.2,
+   "phase": 163.6,
+   "illum": 0.98,
+   "minutes": 58,
+   "ut_mid": "1882-02-01T17:58Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-01-15",
+   "date_julian": "1881-01-03",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:44",
+   "az": 86.5,
+   "alt": 19.12,
+   "sun_alt": -23.8,
+   "phase": 183.4,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1881-01-15T19:02Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-01",
+   "date_julian": "1882-03-20",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:42",
+   "az": 126.2,
+   "alt": 23.58,
+   "sun_alt": -8.5,
+   "phase": 158.6,
+   "illum": 0.97,
+   "minutes": 32,
+   "ut_mid": "1882-04-01T19:28Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-06-30",
+   "date_julian": "1882-06-18",
+   "lmt_start": "21:14",
+   "lmt_mid": "21:38",
+   "lmt_end": "22:02",
+   "az": 150.2,
+   "alt": 12.18,
+   "sun_alt": -8.2,
+   "phase": 175.3,
+   "illum": 1.0,
+   "minutes": 50,
+   "ut_mid": "1882-06-30T21:38Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-10-27",
+   "date_julian": "1882-10-15",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:28",
+   "lmt_end": "20:10",
+   "az": 86.0,
+   "alt": 19.03,
+   "sun_alt": -25.7,
+   "phase": 196.5,
+   "illum": 0.98,
+   "minutes": 86,
+   "ut_mid": "1882-10-27T19:28Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-12-25",
+   "date_julian": "1882-12-13",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:20",
+   "az": 86.3,
+   "alt": 19.22,
+   "sun_alt": -33.0,
+   "phase": 194.3,
+   "illum": 0.98,
+   "minutes": 84,
+   "ut_mid": "1882-12-25T19:40Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-11-15",
+   "date_julian": "1880-11-03",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:28",
+   "lmt_end": "18:04",
+   "az": 85.5,
+   "alt": 19.81,
+   "sun_alt": -11.4,
+   "phase": 167.2,
+   "illum": 0.99,
+   "minutes": 74,
+   "ut_mid": "1880-11-15T17:28Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-12-03",
+   "date_julian": "1881-11-21",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:22",
+   "az": 87.7,
+   "alt": 21.88,
+   "sun_alt": -9.2,
+   "phase": 156.0,
+   "illum": 0.96,
+   "minutes": 46,
+   "ut_mid": "1881-12-03T17:00Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-01-04",
+   "date_julian": "1881-12-23",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:34",
+   "az": 85.2,
+   "alt": 19.86,
+   "sun_alt": -25.2,
+   "phase": 183.7,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1882-01-04T18:58Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-26",
+   "date_julian": "1880-01-14",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:54",
+   "az": 85.2,
+   "alt": 20.31,
+   "sun_alt": -15.1,
+   "phase": 172.3,
+   "illum": 1.0,
+   "minutes": 72,
+   "ut_mid": "1880-01-26T18:20Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-06-11",
+   "date_julian": "1881-05-30",
+   "lmt_start": "21:10",
+   "lmt_mid": "21:32",
+   "lmt_end": "21:52",
+   "az": 151.1,
+   "alt": 9.86,
+   "sun_alt": -8.0,
+   "phase": 174.6,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1881-06-11T21:32Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-11-24",
+   "date_julian": "1882-11-12",
+   "lmt_start": "17:32",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:44",
+   "az": 85.1,
+   "alt": 19.86,
+   "sun_alt": -18.7,
+   "phase": 175.6,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1882-11-24T18:08Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-12-18",
+   "date_julian": "1880-12-06",
+   "lmt_start": "19:44",
+   "lmt_mid": "20:18",
+   "lmt_end": "20:50",
+   "az": 84.9,
+   "alt": 20.58,
+   "sun_alt": -39.4,
+   "phase": 203.7,
+   "illum": 0.96,
+   "minutes": 68,
+   "ut_mid": "1880-12-18T20:18Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-12-24",
+   "date_julian": "1882-12-12",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:18",
+   "az": 84.8,
+   "alt": 20.57,
+   "sun_alt": -24.7,
+   "phase": 181.6,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1882-12-24T18:46Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-10-19",
+   "date_julian": "1880-10-07",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:04",
+   "az": 84.4,
+   "alt": 20.42,
+   "sun_alt": -24.1,
+   "phase": 199.0,
+   "illum": 0.97,
+   "minutes": 66,
+   "ut_mid": "1880-10-19T19:32Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-11-06",
+   "date_julian": "1881-10-25",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:26",
+   "az": 84.1,
+   "alt": 20.29,
+   "sun_alt": -23.0,
+   "phase": 188.7,
+   "illum": 0.99,
+   "minutes": 66,
+   "ut_mid": "1881-11-06T18:54Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-12-22",
+   "date_julian": "1882-12-10",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:24",
+   "az": 86.3,
+   "alt": 22.01,
+   "sun_alt": -9.3,
+   "phase": 155.4,
+   "illum": 0.95,
+   "minutes": 46,
+   "ut_mid": "1882-12-22T17:02Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-12-07",
+   "date_julian": "1881-11-25",
+   "lmt_start": "19:44",
+   "lmt_mid": "20:14",
+   "lmt_end": "20:44",
+   "az": 84.0,
+   "alt": 20.63,
+   "sun_alt": -39.1,
+   "phase": 204.4,
+   "illum": 0.96,
+   "minutes": 62,
+   "ut_mid": "1881-12-07T20:14Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-11-25",
+   "date_julian": "1882-11-13",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:36",
+   "az": 84.1,
+   "alt": 20.78,
+   "sun_alt": -27.9,
+   "phase": 189.3,
+   "illum": 0.99,
+   "minutes": 64,
+   "ut_mid": "1882-11-25T19:06Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-11-26",
+   "date_julian": "1882-11-14",
+   "lmt_start": "19:32",
+   "lmt_mid": "20:04",
+   "lmt_end": "20:34",
+   "az": 84.3,
+   "alt": 20.83,
+   "sun_alt": -37.0,
+   "phase": 202.6,
+   "illum": 0.96,
+   "minutes": 64,
+   "ut_mid": "1882-11-26T20:04Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-01-14",
+   "date_julian": "1881-01-02",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:42",
+   "az": 84.0,
+   "alt": 21.13,
+   "sun_alt": -16.6,
+   "phase": 172.2,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1881-01-14T18:14Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-12-23",
+   "date_julian": "1882-12-11",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:18",
+   "az": 83.9,
+   "alt": 20.79,
+   "sun_alt": -15.9,
+   "phase": 168.6,
+   "illum": 0.99,
+   "minutes": 62,
+   "ut_mid": "1882-12-23T17:48Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-07-10",
+   "date_julian": "1881-06-28",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:24",
+   "lmt_end": "21:40",
+   "az": 152.0,
+   "alt": 11.82,
+   "sun_alt": -7.7,
+   "phase": 170.0,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1881-07-10T21:24Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-12-04",
+   "date_julian": "1881-11-22",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:04",
+   "az": 83.4,
+   "alt": 21.24,
+   "sun_alt": -14.9,
+   "phase": 168.4,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1881-12-04T17:38Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-01-03",
+   "date_julian": "1881-12-22",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:34",
+   "az": 83.6,
+   "alt": 21.23,
+   "sun_alt": -17.6,
+   "phase": 172.2,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1882-01-03T18:08Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-07-20",
+   "date_julian": "1880-07-08",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:24",
+   "az": 152.4,
+   "alt": 11.32,
+   "sun_alt": -7.8,
+   "phase": 166.1,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1880-07-20T21:10Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-11-16",
+   "date_julian": "1880-11-04",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:38",
+   "az": 83.0,
+   "alt": 21.49,
+   "sun_alt": -18.7,
+   "phase": 178.9,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1880-11-16T18:14Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-11-07",
+   "date_julian": "1881-10-26",
+   "lmt_start": "19:24",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:12",
+   "az": 82.9,
+   "alt": 21.58,
+   "sun_alt": -31.6,
+   "phase": 201.3,
+   "illum": 0.97,
+   "minutes": 50,
+   "ut_mid": "1881-11-07T19:48Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-05-31",
+   "date_julian": "1882-05-19",
+   "lmt_start": "20:58",
+   "lmt_mid": "21:12",
+   "lmt_end": "21:26",
+   "az": 152.3,
+   "alt": 13.44,
+   "sun_alt": -7.5,
+   "phase": 168.0,
+   "illum": 0.99,
+   "minutes": 30,
+   "ut_mid": "1882-05-31T21:12Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-12-05",
+   "date_julian": "1881-11-23",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:32",
+   "lmt_end": "18:54",
+   "az": 82.9,
+   "alt": 22.07,
+   "sun_alt": -23.2,
+   "phase": 180.6,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1881-12-05T18:32Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-12-06",
+   "date_julian": "1881-11-24",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:48",
+   "az": 83.0,
+   "alt": 21.8,
+   "sun_alt": -31.3,
+   "phase": 192.6,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1881-12-06T19:24Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-01-02",
+   "date_julian": "1881-12-21",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:40",
+   "az": 83.0,
+   "alt": 22.1,
+   "sun_alt": -10.3,
+   "phase": 160.4,
+   "illum": 0.97,
+   "minutes": 48,
+   "ut_mid": "1882-01-02T17:18Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-03-24",
+   "date_julian": "1880-03-12",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:14",
+   "az": 119.8,
+   "alt": 24.52,
+   "sun_alt": -7.5,
+   "phase": 157.1,
+   "illum": 0.96,
+   "minutes": 16,
+   "ut_mid": "1880-03-24T19:08Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-12-17",
+   "date_julian": "1880-12-05",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:50",
+   "az": 82.7,
+   "alt": 21.98,
+   "sun_alt": -31.7,
+   "phase": 192.5,
+   "illum": 0.99,
+   "minutes": 46,
+   "ut_mid": "1880-12-17T19:28Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-25",
+   "date_julian": "1880-01-13",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:34",
+   "lmt_end": "17:48",
+   "az": 83.5,
+   "alt": 23.23,
+   "sun_alt": -8.4,
+   "phase": 160.6,
+   "illum": 0.97,
+   "minutes": 32,
+   "ut_mid": "1880-01-25T17:34Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-01-13",
+   "date_julian": "1881-01-01",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:44",
+   "az": 82.2,
+   "alt": 22.35,
+   "sun_alt": -9.3,
+   "phase": 161.0,
+   "illum": 0.97,
+   "minutes": 42,
+   "ut_mid": "1881-01-13T17:24Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-12-14",
+   "date_julian": "1880-12-02",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:18",
+   "az": 82.2,
+   "alt": 22.56,
+   "sun_alt": -9.4,
+   "phase": 158.8,
+   "illum": 0.97,
+   "minutes": 40,
+   "ut_mid": "1880-12-14T17:00Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-11-17",
+   "date_julian": "1880-11-05",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:20",
+   "az": 81.8,
+   "alt": 22.79,
+   "sun_alt": -26.7,
+   "phase": 190.4,
+   "illum": 0.99,
+   "minutes": 36,
+   "ut_mid": "1880-11-17T19:04Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-12-16",
+   "date_julian": "1880-12-04",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:54",
+   "az": 81.4,
+   "alt": 22.83,
+   "sun_alt": -24.0,
+   "phase": 181.4,
+   "illum": 1.0,
+   "minutes": 34,
+   "ut_mid": "1880-12-16T18:38Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-06-21",
+   "date_julian": "1880-06-09",
+   "lmt_start": "21:16",
+   "lmt_mid": "21:24",
+   "lmt_end": "21:32",
+   "az": 153.6,
+   "alt": 8.94,
+   "sun_alt": -6.8,
+   "phase": 170.3,
+   "illum": 0.99,
+   "minutes": 18,
+   "ut_mid": "1880-06-21T21:24Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-11-18",
+   "date_julian": "1880-11-06",
+   "lmt_start": "19:38",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:08",
+   "az": 81.4,
+   "alt": 23.17,
+   "sun_alt": -34.6,
+   "phase": 201.7,
+   "illum": 0.96,
+   "minutes": 32,
+   "ut_mid": "1880-11-18T19:54Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-12-15",
+   "date_julian": "1880-12-03",
+   "lmt_start": "17:32",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:04",
+   "az": 81.2,
+   "alt": 22.97,
+   "sun_alt": -16.4,
+   "phase": 170.1,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1880-12-15T17:48Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-03-02",
+   "date_julian": "1882-02-18",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:26",
+   "az": 105.6,
+   "alt": 25.08,
+   "sun_alt": -6.7,
+   "phase": 155.4,
+   "illum": 0.95,
+   "minutes": 8,
+   "ut_mid": "1882-03-02T18:24Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-05-11",
+   "date_julian": "1881-04-29",
+   "lmt_start": "20:26",
+   "lmt_mid": "20:30",
+   "lmt_end": "20:32",
+   "az": 155.1,
+   "alt": 21.08,
+   "sun_alt": -6.6,
+   "phase": 153.1,
+   "illum": 0.95,
+   "minutes": 8,
+   "ut_mid": "1881-05-11T20:30Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-05-22",
+   "date_julian": "1880-05-10",
+   "lmt_start": "20:46",
+   "lmt_mid": "20:48",
+   "lmt_end": "20:50",
+   "az": 155.2,
+   "alt": 14.65,
+   "sun_alt": -6.4,
+   "phase": 160.0,
+   "illum": 0.97,
+   "minutes": 6,
+   "ut_mid": "1880-05-22T20:48Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-02-05",
+   "date_julian": "1882-01-24",
+   "lmt_start": "19:46",
+   "lmt_mid": "19:48",
+   "lmt_end": "19:48",
+   "az": 88.1,
+   "alt": -0.11,
+   "sun_alt": -26.3,
+   "phase": 208.0,
+   "illum": 0.94,
+   "minutes": 4,
+   "ut_mid": "1882-02-05T19:48Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-07-28",
+   "date_julian": "1882-07-16",
+   "lmt_start": "20:42",
+   "lmt_mid": "20:44",
+   "lmt_end": "20:44",
+   "az": 155.3,
+   "alt": 14.84,
+   "sun_alt": -6.3,
+   "phase": 156.4,
+   "illum": 0.96,
+   "minutes": 4,
+   "ut_mid": "1882-07-28T20:44Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-03-13",
+   "date_julian": "1881-03-01",
+   "lmt_start": "18:40",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:40",
+   "az": 111.8,
+   "alt": 25.22,
+   "sun_alt": -6.2,
+   "phase": 155.0,
+   "illum": 0.95,
+   "minutes": 2,
+   "ut_mid": "1881-03-13T18:40Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Signature with date, lower right, reads 1882."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 176,
+  "expected_by_chance": 90.01,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 3.0,
+ "confidence": "undatable"
+}

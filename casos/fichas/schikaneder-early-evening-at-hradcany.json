@@ -1,0 +1,133 @@
+{
+ "id": "schikaneder-early-evening-at-hradcany",
+ "wikidata": "Q142221980",
+ "title": "Early Evening at Hradčany",
+ "artist": "Jakub Schikaneder",
+ "year_text": "1909-1913",
+ "museum": "National Gallery Prague",
+ "page_url": "https://sbirky.ngprague.cz/dielo/CZE:NG.O_13999",
+ "image": {
+  "local": "datos/img/1280/80/Q142221980.jpg",
+  "commons_file": "1912 Schikaneder Abend in Hradčany Nationalgalerie Prag anagoria.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1912_Schikaneder_Abend_in_Hradčany_Nationalgalerie_Prag_anagoria.jpg",
+  "licence": "Public domain",
+  "credit": "National Gallery Prague, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A woman in a shawl stands by a Prague parapet under a pale disc and a winter sunset sky. The church looks like St Nicholas in the Lesser Town, but the view seems to be assembled in the studio.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Pale cream disc low in an orange-pink hazy sky. Upper two thirds sharp; the bottom is cut by a ragged, roughly horizontal edge in an orange cloud band. This looks like haze or cloud, not a terminator, so the phase is unknown (could be near full). A terminator lit from above is not expected with the Sun below the horizon. A dimmed Sun cannot be ruled out, but there is snow or frost and the direction is WNW-NW.",
+  "phase": null
+ },
+ "source_batch": "S04-ciudades",
+ "site": {
+  "place": "Charles Bridge, south pavement facing the north parapet near the statue of St Anthony of Padua (composite view)",
+  "observer": {
+   "lat": 50.08671,
+   "lon": 14.40995,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Statue of a saint holding a child on the right: St Anthony of Padua is on the north side and holds Jesus. The dome with lantern is read as St Nicholas in Mala Strana. The layout does not fit exactly (see weak points).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_statues_on_Charles_Bridge",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1030
+  ],
+  "target": {
+   "x": 285.0,
+   "y": 237.0
+  },
+  "horizon_y": 570.0,
+  "azimuth": 298,
+  "azimuth_err": 20,
+  "how": "From the bridge St Nicholas bears 287 deg and the Moon is 1-2 deg to its right (about 288). Aligning the dome with St Vitus west towers instead needs a viewpoint near the National Theatre embankment, giving about 317. Range covers both.",
+  "altitude": 9,
+  "altitude_err": 5,
+  "landmarks_used": [
+   {
+    "name": "St Nicholas (Mala Strana), dome lantern",
+    "x": 218.0,
+    "lat": 50.08797,
+    "lon": 14.40342,
+    "source": "https://www.openstreetmap.org/"
+   },
+   {
+    "name": "Statue with child (read as St Anthony of Padua)",
+    "x": 1030.0,
+    "lat": 50.08671,
+    "lon": 14.40982,
+    "source": "https://www.openstreetmap.org/"
+   }
+  ]
+ },
+ "window": {
+  "start": "1909-01-01",
+  "end": "1913-12-31",
+  "why": "National Gallery Prague dates it 1909-1913 (seen in search result; the object page did not load). The 1912 in the input is not confirmed.",
+  "sources": [
+   {
+    "url": "https://sbirky.ngprague.cz/en/katalog?author=Jakub+Schikaneder",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://eclecticlight.co/2018/02/04/twilight-of-the-soul-jakub-schikaneder-2/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Patches of snow on the road and pavement.",
+   "source": "https://sbirky.ngprague.cz/en/katalog?author=Jakub+Schikaneder",
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Gallery title says early evening (V podvecer); a morning reading is geometrically possible for a near-full Moon in this direction, so test both dawn and dusk.",
+   "source": "https://sbirky.ngprague.cz/en/katalog?author=Jakub+Schikaneder",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "From Charles Bridge the St Nicholas belfry should appear left of the dome, not right.",
+  "Statue identification rests on the figure holding a child; the ball-topped posts are not matched. St Joseph on Radnicke schody is another candidate not verified.",
+  "No image of the statues was compared.",
+  "Phase cannot be read."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://sbirky.ngprague.cz/en/katalog?author=Jakub+Schikaneder",
+   "what_it_supports": "Title Early Evening at Hradcany, 1909-1913"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_statues_on_Charles_Bridge",
+   "what_it_supports": "St Anthony of Padua holds Jesus, north side"
+  },
+  {
+   "url": "https://www.openstreetmap.org/",
+   "what_it_supports": "Coordinates of statues and St Nicholas"
+  }
+ ],
+ "why_undatable": "The statue and the dome do not line up as they do from any spot we tried in Prague: the view seems to be put together in the studio.",
+ "artist_dates": "1855-1924",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,154 @@
+{
+ "id": "fahlcrantz-view-of-uppsala-landscape-by-moonlight",
+ "wikidata": "Q18599104",
+ "title": "View of Uppsala, Landscape by Moonlight",
+ "artist": "Carl Johan Fahlcrantz",
+ "year_text": "1820",
+ "museum": "Nationalmuseum",
+ "page_url": "https://collection.nationalmuseum.se/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=19014&viewType=detailView",
+ "image": {
+  "local": "datos/img/1280/04/Q18599104.jpg",
+  "commons_file": "View of Uppsala. Landscape by Moonlight (Carl Johan Fahlcrantz) - Nationalmuseum - 19014.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Uppsala._Landscape_by_Moonlight_(Carl_Johan_Fahlcrantz)_-_Nationalmuseum_-_19014.tif",
+  "licence": "Public domain",
+  "credit": "Nationalmuseum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Carl Johan Fahlcrantz painted this 1820 moonlit view of Uppsala from Östra Ågatan beside the Kvarnfallet rapids, looking southwest past Domtrapphuset toward Uppsala Cathedral with its pre-1885 baroque tower cupolas. Although the architecture accurately fixes a south-southwest view around 195°, Fahlcrantz painted multiple romantic studio versions of this motif from pencil sketches with no documentary date narrower than 1820, and the short distance to the cathedral makes the Moon's azimuth highly sensitive to exact standing position.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Distinct small pale yellowish-white full lunar disc emerging through a break in swirling dark clouds on the left (x=71, y=182), illuminating the clouds and the foaming waterfall Kvarnfallet below.",
+  "phase": "full"
+ },
+ "source_batch": "R12-dahl-viajes",
+ "site": {
+  "place": "Östra Ågatan beside Kvarnfallet on the east bank of the Fyrisån river, Uppsala, Sweden",
+  "observer": {
+   "lat": 59.8595,
+   "lon": 17.6363,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Bukowskis's catalogue note on Fahlcrantz's 1820 Uppsala moonlight series identifies the vantage point as Östra Ågatan by Kvarnfallet on the Fyrisån river. Looking southwest from Östra Ågatan (59.8595, 17.6363) places the foaming weir Kvarnfallet in the foreground, Domtrapphuset with its round cupola tower to the left of the cathedral (x=183), the cathedral's east choir in the center-right (x=290), and the cathedral's twin west towers (shown with Carl Hårleman's 1748 baroque cupolas, removed in 1885–1893) on the far right (x=435).",
+  "sources": [
+   {
+    "url": "https://www.bukowskis.com/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   974
+  ],
+  "target": {
+   "x": 181.8,
+   "y": 465.3
+  },
+  "horizon_y": 754.1,
+  "azimuth": 195,
+  "azimuth_err": 20,
+  "how": "From Östra Ågatan just north/east of Kvarnfallet (59.8595, 17.6363), true bearings are ~206° to Domtrapphuset (x=183), ~219° to the cathedral east choir (x=290), and ~234° to the cathedral west towers (x=435), matching the pixel ratios (~0.11°/px, HFOV ~55°). Extrapolating 112 px left of Domtrapphuset puts the Moon (x=71) near ~195° (SSW). Because the cathedral is only ~200–270 m away, shifting the observer by ±60 m along Östra Ågatan changes the Moon's azimuth by ±15°–20°.",
+  "altitude": 11.0,
+  "altitude_err": 4.0,
+  "landmarks_used": [
+   {
+    "name": "Domtrapphuset (round cupola tower, S:t Eriks gränd 15)",
+    "x": 468.5,
+    "lat": 59.85828,
+    "lon": 17.6351,
+    "source": "https://sv.wikipedia.org/wiki/Domtrapphuset"
+   },
+   {
+    "name": "Uppsala Cathedral (east choir ridge)",
+    "x": 742.4,
+    "lat": 59.8581,
+    "lon": 17.634,
+    "source": "https://en.wikipedia.org/wiki/Uppsala_Cathedral"
+   },
+   {
+    "name": "Uppsala Cathedral (twin west towers, Hårleman cupolas)",
+    "x": 1113.6,
+    "lat": 59.8581,
+    "lon": 17.6324,
+    "source": "https://en.wikipedia.org/wiki/Uppsala_Cathedral"
+   }
+  ]
+ },
+ "window": {
+  "start": "1820-01-01",
+  "end": "1820-12-31",
+  "why": "Dated 1820 in Nationalmuseum Stockholm (NM 2010). No letter, diary, or dated study narrows the observation to a specific month or night; Fahlcrantz produced multiple romantic moonlight versions of this Uppsala motif from sketchbook pencil drawings.",
+  "sources": [
+   {
+    "url": "https://collection.nationalmuseum.se/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=19014&viewType=detailView",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.bukowskis.com/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The Fyrisån river at Kvarnfallet is completely ice-free with leafy trees visible on the far left bank, pointing away from deep midwinter freeze.",
+   "source": "https://collection.nationalmuseum.se/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=19014&viewType=detailView",
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Uppsala Cathedral is shown with Carl Hårleman's 1748 baroque tower cupolas, replaced by tall Gothic spires in 1885–1893, consistent with the 1820 date.",
+   "source": "https://www.bukowskis.com/",
+   "supports": {
+    "after": "1748-01-01",
+    "before": "1885-01-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Romantic studio veduta (one of several versions painted by Fahlcrantz from sketchbook pencil drawings) with no record tying the moonlit sky to an actual observed night.",
+  "No documentary window narrower than the full year 1820.",
+  "Because Uppsala Cathedral and Domtrapphuset are only 150–270 m from Östra Ågatan, a ±60 m standing-spot uncertainty shifts the Moon's azimuth by ±15°–20°."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collection.nationalmuseum.se/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=19014&viewType=detailView",
+   "what_it_supports": "Nationalmuseum Stockholm catalogue entry (NM 2010 / object 19014), title, date 1820, dimensions 34 x 45 cm."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q18599104",
+   "what_it_supports": "Wikidata entry for View of Uppsala. Landscape by Moonlight."
+  },
+  {
+   "url": "https://sv.wikipedia.org/wiki/Domtrapphuset",
+   "what_it_supports": "Coordinates (59.85828° N, 17.63510° E) and round cupola tower of Domtrapphuset."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Uppsala_Cathedral",
+   "what_it_supports": "Coordinates and architectural history of Uppsala Cathedral."
+  },
+  {
+   "url": "https://www.bukowskis.com/",
+   "what_it_supports": "Identification of vantage point (Östra Ågatan vid Kvarnfallet), Domtrapphuset, Hårleman tower cupolas, and multiple versions from pencil sketches."
+  }
+ ],
+ "why_undatable": "The cathedral gives the direction of the full Moon, but nothing gives the month. Fahlcrantz painted the same view several times, and 12 nights of 1820 fit.",
+ "artist_dates": "1774-1861",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

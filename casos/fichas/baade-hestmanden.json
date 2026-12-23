@@ -1,0 +1,96 @@
+{
+ "id": "baade-hestmanden",
+ "wikidata": "Q19829713",
+ "title": "Hestmanden",
+ "artist": "Knud Baade",
+ "year_text": "1834",
+ "museum": "",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Baade_Hestmanden.jpg",
+ "image": {
+  "local": "datos/img/1280/13/Q19829713.jpg",
+  "commons_file": "Baade Hestmanden.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Baade_Hestmanden.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The Sun hangs low beside Hestmannen, the 'horseman' mountain on the Arctic Circle that Baade visited in 1834. Without knowing which side he saw it from, the direction of the Sun cannot be measured.",
+ "sky": {
+  "body": "sun",
+  "light": "dusk_or_night",
+  "why_phase": "Pale yellow disc low between two mountains, under cloud, orange sky and reflection on the sea. Could be a setting, midnight or rising Sun; the colour argues against the Moon."
+ },
+ "source_batch": "S01-dresde-noruega",
+ "site": {
+  "place": "Sea level near Hestmannoey, Helgeland; side of the island not established",
+  "certainty": "weak",
+  "how_identified": "The left peak with a knob is taken to be Hestmannen from the title. The right peak was not identified.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   933
+  ],
+  "target": {
+   "x": 828.0,
+   "y": 460.0
+  },
+  "horizon_y": 640.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Not determined: observer side unknown and no second identified peak.",
+  "altitude": 8,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1834-05-01",
+  "end": "1834-09-30",
+  "why": "Baade's only northern journey was in 1834 (Trondheim, Helgeland coast, Bodoe; visited Hestmannen). The months are an assumption about the sailing season.",
+  "sources": [
+   {
+    "url": "https://nkl.snl.no/Knud_Baade",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://nbl.snl.no/Knud_Baade",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "1834 journey along Helgeland to Bodoe, visiting Alstahaug, Hestmannen and Traena",
+   "source": "https://nkl.snl.no/Knud_Baade",
+   "supports": {
+    "after": "1834-01-01",
+    "before": "1834-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "A later, larger 'Bird Mountain, Hestmandoe' (1844) repeats the subject, showing it was reused as a studio motif",
+   "source": "https://artsandculture.google.com/asset/bird-mountain-hestmand%C3%B8/-gG_S-ehwq-7mw",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No direction.",
+  "Peaks look exaggerated and the composition arranged.",
+  "No travel dates or diary found."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://nkl.snl.no/Knud_Baade",
+   "what_it_supports": "1834 journey and places"
+  },
+  {
+   "url": "https://nbl.snl.no/Knud_Baade",
+   "what_it_supports": "journey to Bodoe 1834"
+  }
+ ],
+ "why_undatable": "Baade sailed past this mountain on the Arctic Circle in 1834. We could not find out from which side he drew it, so the Sun has no direction.",
+ "artist_dates": "1808-1879",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,90 @@
+{
+ "id": "ancher-a-evening-scene-with-a-view-over-the-o",
+ "wikidata": "Q134548830",
+ "title": "Evening View over the Sea",
+ "artist": "Michael Ancher",
+ "year_text": "undated; '1897' is not supported",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q134548830",
+ "image": {
+  "local": "datos/img/1280/30/Q134548830.jpg",
+  "commons_file": "Michael Ancher - Udsigt over havet, aftenstemning.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Ancher_-_Udsigt_over_havet,_aftenstemning.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "An undated sketch of a bright Sun over the sea. It cannot be dated from the sky.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Glaring Sun with a halo, clearly above the sea and a mauve haze bank, strong yellow reflection. It is too dazzling to be the Moon."
+ },
+ "source_batch": "S03-skagen",
+ "site": {
+  "place": "Sea beach, probably Skagen (assumption)",
+  "observer": {
+   "lat": 57.73,
+   "lon": 10.6,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Auction title says only 'view over the ocean'.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   1006
+  ],
+  "target": {
+   "x": 670.0,
+   "y": 360.0
+  },
+  "horizon_y": 605.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Unknown beach and facing.",
+  "altitude": 9,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1874-01-01",
+  "end": "1927-09-19",
+  "why": "Signed only 'M.A.', no date in the auction entry; Commons gives 1867-1927. Start year is an assumption about when Ancher began working at Skagen.",
+  "sources": [
+   {
+    "url": "https://bruun-rasmussen.dk/m/lots/0A10A26A20A2",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Michael_Ancher_-_Udsigt_over_havet,_aftenstemning.png",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed M.A., no date; estate of Helga Ancher; 29.5 x 37 cm",
+   "source": "https://bruun-rasmussen.dk/m/lots/0A10A26A20A2",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No year, place or facing."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://bruun-rasmussen.dk/m/lots/0A10A26A20A2",
+   "what_it_supports": "signature, provenance, no date"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Michael_Ancher_-_Udsigt_over_havet,_aftenstemning.png",
+   "what_it_supports": "image, date range"
+  }
+ ],
+ "why_undatable": "Only sea and Sun, and no reliable year for the picture.",
+ "artist_dates": "1849-1927",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

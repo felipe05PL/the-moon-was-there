@@ -1,0 +1,142 @@
+{
+ "id": "dahl-larvik-by-moonlight",
+ "wikidata": "Q21973862",
+ "title": "Larvik by Moonlight",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1839",
+ "museum": "National Museum of Art, Architecture and Design",
+ "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00034",
+ "image": {
+  "local": "datos/img/1280/62/Q21973862.jpg",
+  "commons_file": "Johan Christian Dahl - Larvik by Moonlight - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Larvik_by_Moonlight_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "National Museum of Art, Architecture and Design, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Johan Christian Dahl painted this monumental harbor view of Larvik in 1839 from drawings made during his 1834 coastal voyage to Norway, looking east-southeast from the timber yards of Langestrand past Larvik Church and Tollerodden into Larviksfjorden. Because it was composed in the studio five years later—originally intended for the Royal Palace in Christiania—with a cloud-veiled Moon of indistinct phase, the sky likely reflects studio atmosphere rather than a single documented night.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Pale white lunar glow mostly veiled behind wispy cloud strata just right of the Tollerodden headland, casting a broad silvery reflection on the calm harbor water; disc shape and phase are obscured by cloud.",
+  "phase": null
+ },
+ "source_batch": "R12-dahl-viajes",
+ "site": {
+  "place": "West shore of Larvik inner harbor (Langestrand / Fritzøe timber yards), Larvik, Norway",
+  "observer": {
+   "lat": 59.047,
+   "lon": 10.0255,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Larvik kirke (1677) has an unusual north-south orientation with its bell tower at the north end and choir to the south. In the painting the church tower sits on the left and the nave extends right toward the rocky headland of Tollerodden, proving the observer stood west of Tollerodden (on the Langestrand/Fritzøe shore, stacked with timber logs) looking east-southeast across Larvik harbor and out into Larviksfjorden.",
+  "sources": [
+   {
+    "url": "https://no.wikipedia.org/wiki/Larvik_kirke",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   816
+  ],
+  "target": {
+   "x": 773.1,
+   "y": 350.4
+  },
+  "horizon_y": 511.6,
+  "azimuth": 132,
+  "azimuth_err": 15,
+  "how": "From the Langestrand shore (59.0470, 10.0255), Larvik kirke (x=41) lies at 92.3° and Tollerodden's southern rocky point (x=275) lies at 121.3° (scale ~0.124°/px, HFOV ~62°). Placing the Moon at x=302 (27 px right of Tollerodden's point) gives ~125° from 59.0470, 10.0255 or ~139° if standing ~150 m further northeast near Farriselva mouth; midpoint 132° ± 15°.",
+  "altitude": 8.0,
+  "altitude_err": 3.0,
+  "landmarks": [
+   {
+    "name": "Larvik kirke (spire tip)",
+    "x": 105.0,
+    "lat": 59.0468,
+    "lon": 10.0353,
+    "source": "https://no.wikipedia.org/wiki/Larvik_kirke"
+   },
+   {
+    "name": "Tollerodden (southern rocky point jutting into Larviksfjorden)",
+    "x": 704.0,
+    "lat": 59.0445,
+    "lon": 10.0335,
+    "source": "https://no.wikipedia.org/wiki/Tollerodden"
+   }
+  ]
+ },
+ "window": {
+  "start": "1834-06-15",
+  "end": "1834-10-10",
+  "why": "Nasjonalmuseet notes this large 1839 studio canvas was painted from sketches Dahl made during his 1834 Norwegian journey, when dated drawings place him at Larvik on 17 June 1834 (NG.K&H.B.02360) and again on his return on 3 October 1834.",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00034",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K&H.B.02360",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dahl made dated sketches in Larvik on 17 June 1834 ('Innseiling til Larvik', NG.K&H.B.02360) and again on 3 October 1834 on his return journey.",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.K&H.B.02360",
+   "supports": {
+    "months": [
+     6,
+     10
+    ],
+    "after": "1834-06-15",
+    "before": "1834-10-10"
+   },
+   "independent": true
+  },
+  {
+   "text": "Trees around Larvik church, Tollerodden, and foreground shrubs are in full green summer foliage, matching the museum's description of a calm summer evening and favoring his June 1834 visit over October.",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00034",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Monumental studio canvas (99.5 x 156 cm) painted in 1839, five years after Dahl's 1834 sketches in Larvik, in the tradition of Dutch moonlight harbor scenes.",
+  "The Moon is heavily veiled behind clouds so its exact disc edge and phase cannot be determined.",
+  "Standing spot along the Langestrand shoreline could shift by 150–200 m, giving ±15° azimuth uncertainty."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00034",
+   "what_it_supports": "Nasjonalmuseet Oslo catalogue entry for Larvik by Moonlight (1839), based on 1834 sketches."
+  },
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K&H.B.02360",
+   "what_it_supports": "Dated Larvik drawing (17 June 1834) placing Dahl in Larvik."
+  },
+  {
+   "url": "https://no.wikipedia.org/wiki/Larvik_kirke",
+   "what_it_supports": "North-south orientation (tower on north end, choir south) and coordinates of Larvik kirke."
+  },
+  {
+   "url": "https://no.wikipedia.org/wiki/Tollerodden",
+   "what_it_supports": "Location and geography of Tollerodden headland."
+  }
+ ],
+ "why_undatable": "Painted in 1839 from sketches made in 1834. Dated drawings put Dahl in Larvik on 17 June and 3 October of that year. In June the Moon was up, but higher and further to the right than here, and in October it had almost gone. Clouds hide its shape, so no other night can be tested.",
+ "artist_dates": "1788-1857",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

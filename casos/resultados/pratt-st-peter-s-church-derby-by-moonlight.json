@@ -1,0 +1,9567 @@
+{
+ "id": "pratt-st-peter-s-church-derby-by-moonlight",
+ "computed_at": "2026-12-23T22:37",
+ "constraint": {
+  "lat": 52.9205,
+  "lon": -1.4771,
+  "start": "1850-01-01",
+  "end": "1865-12-31",
+  "body": "moon",
+  "az": 90,
+  "az_tol": 30,
+  "alt": [
+   11,
+   25
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 5
+ },
+ "measurement": null,
+ "n_sky_only": 477,
+ "n_after_clues": 140,
+ "lunations": [
+  [
+   "1850-08-24"
+  ],
+  [
+   "1850-09-20",
+   "1850-09-21",
+   "1850-09-22",
+   "1850-09-23"
+  ],
+  [
+   "1850-10-18",
+   "1850-10-19",
+   "1850-10-20",
+   "1850-10-21",
+   "1850-10-22"
+  ],
+  [
+   "1851-09-11",
+   "1851-09-12"
+  ],
+  [
+   "1851-10-08",
+   "1851-10-09",
+   "1851-10-10",
+   "1851-10-11"
+  ],
+  [
+   "1852-08-31"
+  ],
+  [
+   "1852-09-27",
+   "1852-09-28",
+   "1852-09-29"
+  ],
+  [
+   "1852-10-25",
+   "1852-10-26",
+   "1852-10-27",
+   "1852-10-28",
+   "1852-10-29"
+  ],
+  [
+   "1853-09-17",
+   "1853-09-18"
+  ],
+  [
+   "1853-10-14",
+   "1853-10-15",
+   "1853-10-16",
+   "1853-10-17",
+   "1853-10-18"
+  ],
+  [
+   "1854-09-07",
+   "1854-09-08"
+  ],
+  [
+   "1854-10-05",
+   "1854-10-06",
+   "1854-10-07"
+  ],
+  [
+   "1855-08-28"
+  ],
+  [
+   "1855-09-25",
+   "1855-09-26",
+   "1855-09-27"
+  ],
+  [
+   "1855-10-23",
+   "1855-10-24",
+   "1855-10-25",
+   "1855-10-26"
+  ],
+  [
+   "1856-08-17"
+  ],
+  [
+   "1856-09-14",
+   "1856-09-15"
+  ],
+  [
+   "1856-10-12",
+   "1856-10-13",
+   "1856-10-14",
+   "1856-10-15"
+  ],
+  [
+   "1857-09-04",
+   "1857-09-05"
+  ],
+  [
+   "1857-10-02",
+   "1857-10-03",
+   "1857-10-04"
+  ],
+  [
+   "1857-10-31"
+  ],
+  [
+   "1858-08-25",
+   "1858-08-26"
+  ],
+  [
+   "1858-09-21",
+   "1858-09-22",
+   "1858-09-23",
+   "1858-09-24"
+  ],
+  [
+   "1858-10-20",
+   "1858-10-21",
+   "1858-10-22",
+   "1858-10-23"
+  ],
+  [
+   "1859-08-15"
+  ],
+  [
+   "1859-09-11",
+   "1859-09-12",
+   "1859-09-13"
+  ],
+  [
+   "1859-10-09",
+   "1859-10-10",
+   "1859-10-11",
+   "1859-10-12",
+   "1859-10-13"
+  ],
+  [
+   "1860-08-03"
+  ],
+  [
+   "1860-08-31",
+   "1860-09-01",
+   "1860-09-02"
+  ],
+  [
+   "1860-09-27",
+   "1860-09-28",
+   "1860-09-29",
+   "1860-09-30",
+   "1860-10-01"
+  ],
+  [
+   "1860-10-27",
+   "1860-10-28",
+   "1860-10-29",
+   "1860-10-30",
+   "1860-10-31"
+  ],
+  [
+   "1861-08-21",
+   "1861-08-22"
+  ],
+  [
+   "1861-09-17",
+   "1861-09-18",
+   "1861-09-19",
+   "1861-09-20"
+  ],
+  [
+   "1861-10-16",
+   "1861-10-17",
+   "1861-10-18",
+   "1861-10-19",
+   "1861-10-20"
+  ],
+  [
+   "1862-08-10",
+   "1862-08-11"
+  ],
+  [
+   "1862-09-07",
+   "1862-09-08",
+   "1862-09-09"
+  ],
+  [
+   "1862-10-05",
+   "1862-10-06",
+   "1862-10-07",
+   "1862-10-08",
+   "1862-10-09"
+  ],
+  [
+   "1863-08-28",
+   "1863-08-29",
+   "1863-08-30"
+  ],
+  [
+   "1863-09-25",
+   "1863-09-26",
+   "1863-09-27",
+   "1863-09-28"
+  ],
+  [
+   "1863-10-24",
+   "1863-10-25",
+   "1863-10-26",
+   "1863-10-27",
+   "1863-10-28"
+  ],
+  [
+   "1864-08-18"
+  ],
+  [
+   "1864-09-14",
+   "1864-09-15",
+   "1864-09-16",
+   "1864-09-17"
+  ],
+  [
+   "1864-10-13",
+   "1864-10-14",
+   "1864-10-15",
+   "1864-10-16"
+  ],
+  [
+   "1865-08-08"
+  ],
+  [
+   "1865-09-05",
+   "1865-09-06"
+  ],
+  [
+   "1865-10-03",
+   "1865-10-04",
+   "1865-10-05",
+   "1865-10-06"
+  ]
+ ],
+ "runs": [
+  [
+   "1850-08-24",
+   "1850-08-24",
+   1
+  ],
+  [
+   "1850-09-20",
+   "1850-09-23",
+   4
+  ],
+  [
+   "1850-10-18",
+   "1850-10-22",
+   5
+  ],
+  [
+   "1851-09-11",
+   "1851-09-12",
+   2
+  ],
+  [
+   "1851-10-08",
+   "1851-10-11",
+   4
+  ],
+  [
+   "1852-08-31",
+   "1852-08-31",
+   1
+  ],
+  [
+   "1852-09-27",
+   "1852-09-29",
+   3
+  ],
+  [
+   "1852-10-25",
+   "1852-10-29",
+   5
+  ],
+  [
+   "1853-09-17",
+   "1853-09-18",
+   2
+  ],
+  [
+   "1853-10-14",
+   "1853-10-18",
+   5
+  ],
+  [
+   "1854-09-07",
+   "1854-09-08",
+   2
+  ],
+  [
+   "1854-10-05",
+   "1854-10-07",
+   3
+  ],
+  [
+   "1855-08-28",
+   "1855-08-28",
+   1
+  ],
+  [
+   "1855-09-25",
+   "1855-09-27",
+   3
+  ],
+  [
+   "1855-10-23",
+   "1855-10-26",
+   4
+  ],
+  [
+   "1856-08-17",
+   "1856-08-17",
+   1
+  ],
+  [
+   "1856-09-14",
+   "1856-09-15",
+   2
+  ],
+  [
+   "1856-10-12",
+   "1856-10-15",
+   4
+  ],
+  [
+   "1857-09-04",
+   "1857-09-05",
+   2
+  ],
+  [
+   "1857-10-02",
+   "1857-10-04",
+   3
+  ],
+  [
+   "1857-10-31",
+   "1857-10-31",
+   1
+  ],
+  [
+   "1858-08-25",
+   "1858-08-26",
+   2
+  ],
+  [
+   "1858-09-21",
+   "1858-09-24",
+   4
+  ],
+  [
+   "1858-10-20",
+   "1858-10-23",
+   4
+  ],
+  [
+   "1859-08-15",
+   "1859-08-15",
+   1
+  ],
+  [
+   "1859-09-11",
+   "1859-09-13",
+   3
+  ],
+  [
+   "1859-10-09",
+   "1859-10-13",
+   5
+  ],
+  [
+   "1860-08-03",
+   "1860-08-03",
+   1
+  ],
+  [
+   "1860-08-31",
+   "1860-09-02",
+   3
+  ],
+  [
+   "1860-09-27",
+   "1860-10-01",
+   5
+  ],
+  [
+   "1860-10-27",
+   "1860-10-31",
+   5
+  ],
+  [
+   "1861-08-21",
+   "1861-08-22",
+   2
+  ],
+  [
+   "1861-09-17",
+   "1861-09-20",
+   4
+  ],
+  [
+   "1861-10-16",
+   "1861-10-20",
+   5
+  ],
+  [
+   "1862-08-10",
+   "1862-08-11",
+   2
+  ],
+  [
+   "1862-09-07",
+   "1862-09-09",
+   3
+  ],
+  [
+   "1862-10-05",
+   "1862-10-09",
+   5
+  ],
+  [
+   "1863-08-28",
+   "1863-08-30",
+   3
+  ],
+  [
+   "1863-09-25",
+   "1863-09-28",
+   4
+  ],
+  [
+   "1863-10-24",
+   "1863-10-28",
+   5
+  ],
+  [
+   "1864-08-18",
+   "1864-08-18",
+   1
+  ],
+  [
+   "1864-09-14",
+   "1864-09-17",
+   4
+  ],
+  [
+   "1864-10-13",
+   "1864-10-16",
+   4
+  ],
+  [
+   "1865-08-08",
+   "1865-08-08",
+   1
+  ],
+  [
+   "1865-09-05",
+   "1865-09-06",
+   2
+  ],
+  [
+   "1865-10-03",
+   "1865-10-06",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1863-10-26",
+   "date_julian": "1863-10-14",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:15",
+   "az": 90.4,
+   "alt": 17.94,
+   "sun_alt": -16.3,
+   "phase": 180.3,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1863-10-26T18:35Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-10-18",
+   "date_julian": "1853-10-06",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:40",
+   "az": 90.7,
+   "alt": 17.9,
+   "sun_alt": -26.6,
+   "phase": 200.4,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1853-10-18T20:00Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-10-12",
+   "date_julian": "1859-09-30",
+   "lmt_start": "18:15",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:45",
+   "az": 89.4,
+   "alt": 18.08,
+   "sun_alt": -16.4,
+   "phase": 189.5,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1859-10-12T19:05Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-10-22",
+   "date_julian": "1858-10-10",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:15",
+   "az": 89.1,
+   "alt": 18.2,
+   "sun_alt": -15.2,
+   "phase": 181.8,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1858-10-22T18:35Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-10-25",
+   "date_julian": "1855-10-13",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:55",
+   "lmt_end": "19:40",
+   "az": 90.2,
+   "alt": 17.74,
+   "sun_alt": -19.8,
+   "phase": 186.4,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1855-10-25T19:00Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-10-14",
+   "date_julian": "1856-10-02",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 91.2,
+   "alt": 18.05,
+   "sun_alt": -20.3,
+   "phase": 192.1,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1856-10-14T19:25Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-10-01",
+   "date_julian": "1860-09-19",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:35",
+   "lmt_end": "20:20",
+   "az": 88.6,
+   "alt": 17.67,
+   "sun_alt": -17.9,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1860-10-01T19:40Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-10-18",
+   "date_julian": "1861-10-06",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:10",
+   "az": 91.6,
+   "alt": 18.35,
+   "sun_alt": -14.0,
+   "phase": 180.0,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1861-10-18T18:35Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1864-10-16",
+   "date_julian": "1864-10-04",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:35",
+   "az": 88.4,
+   "alt": 17.91,
+   "sun_alt": -25.3,
+   "phase": 201.3,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1864-10-16T19:55Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-10-28",
+   "date_julian": "1860-10-16",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:30",
+   "az": 93.9,
+   "alt": 19.72,
+   "sun_alt": -11.8,
+   "phase": 168.5,
+   "illum": 0.99,
+   "minutes": 75,
+   "ut_mid": "1860-10-28T18:00Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-10-08",
+   "date_julian": "1862-09-26",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:15",
+   "lmt_end": "20:00",
+   "az": 91.9,
+   "alt": 18.03,
+   "sun_alt": -17.4,
+   "phase": 191.0,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1862-10-08T19:20Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1857-10-04",
+   "date_julian": "1857-09-22",
+   "lmt_start": "18:55",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:25",
+   "az": 92.5,
+   "alt": 17.74,
+   "sun_alt": -19.6,
+   "phase": 196.5,
+   "illum": 0.98,
+   "minutes": 95,
+   "ut_mid": "1857-10-04T19:45Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1865-10-06",
+   "date_julian": "1865-09-24",
+   "lmt_start": "19:45",
+   "lmt_mid": "20:30",
+   "lmt_end": "21:15",
+   "az": 93.0,
+   "alt": 18.17,
+   "sun_alt": -27.2,
+   "phase": 207.2,
+   "illum": 0.94,
+   "minutes": 95,
+   "ut_mid": "1865-10-06T20:35Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-10-22",
+   "date_julian": "1850-10-10",
+   "lmt_start": "19:25",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:55",
+   "az": 93.4,
+   "alt": 18.11,
+   "sun_alt": -29.9,
+   "phase": 201.1,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1850-10-22T20:15Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-10-29",
+   "date_julian": "1852-10-17",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:45",
+   "lmt_end": "20:30",
+   "az": 87.4,
+   "alt": 18.22,
+   "sun_alt": -28.6,
+   "phase": 199.9,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1852-10-29T19:50Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-10-28",
+   "date_julian": "1852-10-16",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 93.6,
+   "alt": 17.87,
+   "sun_alt": -24.6,
+   "phase": 188.8,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1852-10-28T19:25Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-09-28",
+   "date_julian": "1863-09-16",
+   "lmt_start": "19:15",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:45",
+   "az": 93.6,
+   "alt": 17.71,
+   "sun_alt": -20.0,
+   "phase": 200.6,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1863-09-28T20:05Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-09-24",
+   "date_julian": "1858-09-12",
+   "lmt_start": "19:20",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:50",
+   "az": 94.4,
+   "alt": 17.86,
+   "sun_alt": -19.3,
+   "phase": 201.4,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1858-09-24T20:10Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-10-09",
+   "date_julian": "1862-09-27",
+   "lmt_start": "18:55",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:25",
+   "az": 85.2,
+   "alt": 17.69,
+   "sun_alt": -21.3,
+   "phase": 202.6,
+   "illum": 0.96,
+   "minutes": 95,
+   "ut_mid": "1862-10-09T19:45Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-10-27",
+   "date_julian": "1863-10-15",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:50",
+   "az": 85.1,
+   "alt": 17.99,
+   "sun_alt": -21.9,
+   "phase": 192.9,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1863-10-27T19:10Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1864-10-15",
+   "date_julian": "1864-10-03",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:15",
+   "lmt_end": "20:00",
+   "az": 94.9,
+   "alt": 18.25,
+   "sun_alt": -19.9,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1864-10-15T19:20Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-09-27",
+   "date_julian": "1855-09-15",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:35",
+   "lmt_end": "21:20",
+   "az": 95.3,
+   "alt": 17.81,
+   "sun_alt": -24.3,
+   "phase": 207.1,
+   "illum": 0.95,
+   "minutes": 95,
+   "ut_mid": "1855-09-27T20:40Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-09-20",
+   "date_julian": "1861-09-08",
+   "lmt_start": "19:20",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:45",
+   "az": 96.5,
+   "alt": 18.42,
+   "sun_alt": -17.9,
+   "phase": 199.6,
+   "illum": 0.97,
+   "minutes": 90,
+   "ut_mid": "1861-09-20T20:10Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-10-29",
+   "date_julian": "1860-10-17",
+   "lmt_start": "17:20",
+   "lmt_mid": "18:05",
+   "lmt_end": "18:50",
+   "az": 84.4,
+   "alt": 18.02,
+   "sun_alt": -13.5,
+   "phase": 179.7,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1860-10-29T18:10Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-10-19",
+   "date_julian": "1861-10-07",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:35",
+   "az": 84.4,
+   "alt": 17.8,
+   "sun_alt": -17.4,
+   "phase": 191.0,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1861-10-19T18:55Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-10-07",
+   "date_julian": "1854-09-25",
+   "lmt_start": "19:25",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:55",
+   "az": 96.8,
+   "alt": 18.1,
+   "sun_alt": -24.8,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1854-10-07T20:15Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-09-30",
+   "date_julian": "1860-09-18",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 97.1,
+   "alt": 18.0,
+   "sun_alt": -15.4,
+   "phase": 188.1,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1860-09-30T19:25Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-10-25",
+   "date_julian": "1863-10-13",
+   "lmt_start": "17:25",
+   "lmt_mid": "18:05",
+   "lmt_end": "18:45",
+   "az": 98.2,
+   "alt": 18.53,
+   "sun_alt": -12.2,
+   "phase": 167.6,
+   "illum": 0.99,
+   "minutes": 85,
+   "ut_mid": "1863-10-25T18:10Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-10-28",
+   "date_julian": "1863-10-16",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:45",
+   "lmt_end": "20:30",
+   "az": 81.4,
+   "alt": 17.93,
+   "sun_alt": -28.1,
+   "phase": 205.2,
+   "illum": 0.95,
+   "minutes": 95,
+   "ut_mid": "1863-10-28T19:50Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-10-26",
+   "date_julian": "1855-10-14",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 81.2,
+   "alt": 17.91,
+   "sun_alt": -23.8,
+   "phase": 199.8,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1855-10-26T19:25Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-10-15",
+   "date_julian": "1856-10-03",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:45",
+   "lmt_end": "20:30",
+   "az": 81.3,
+   "alt": 18.16,
+   "sun_alt": -24.3,
+   "phase": 206.4,
+   "illum": 0.95,
+   "minutes": 95,
+   "ut_mid": "1856-10-15T19:50Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1857-10-31",
+   "date_julian": "1857-10-19",
+   "lmt_start": "17:15",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:30",
+   "az": 101.0,
+   "alt": 19.46,
+   "sun_alt": -12.5,
+   "phase": 161.8,
+   "illum": 0.98,
+   "minutes": 80,
+   "ut_mid": "1857-10-31T18:00Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-10-11",
+   "date_julian": "1859-09-29",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:45",
+   "lmt_end": "19:30",
+   "az": 98.8,
+   "alt": 18.26,
+   "sun_alt": -13.8,
+   "phase": 177.6,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1859-10-11T18:50Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-10-17",
+   "date_julian": "1861-10-05",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:55",
+   "az": 100.9,
+   "alt": 19.62,
+   "sun_alt": -12.2,
+   "phase": 168.9,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1861-10-17T18:25Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1864-09-17",
+   "date_julian": "1864-09-05",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:30",
+   "lmt_end": "20:55",
+   "az": 94.8,
+   "alt": 15.69,
+   "sun_alt": -20.1,
+   "phase": 207.8,
+   "illum": 0.94,
+   "minutes": 60,
+   "ut_mid": "1864-09-17T20:35Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-10-13",
+   "date_julian": "1859-10-01",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 80.9,
+   "alt": 17.64,
+   "sun_alt": -19.7,
+   "phase": 201.6,
+   "illum": 0.96,
+   "minutes": 95,
+   "ut_mid": "1859-10-13T19:25Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-10-17",
+   "date_julian": "1853-10-05",
+   "lmt_start": "18:55",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:25",
+   "az": 99.3,
+   "alt": 18.28,
+   "sun_alt": -24.1,
+   "phase": 189.1,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1853-10-17T19:45Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-10-21",
+   "date_julian": "1858-10-09",
+   "lmt_start": "17:35",
+   "lmt_mid": "18:20",
+   "lmt_end": "19:00",
+   "az": 100.9,
+   "alt": 19.19,
+   "sun_alt": -13.4,
+   "phase": 168.7,
+   "illum": 0.99,
+   "minutes": 90,
+   "ut_mid": "1858-10-21T18:25Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-10-21",
+   "date_julian": "1850-10-09",
+   "lmt_start": "18:55",
+   "lmt_mid": "19:45",
+   "lmt_end": "20:30",
+   "az": 100.9,
+   "alt": 18.48,
+   "sun_alt": -26.0,
+   "phase": 188.5,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1850-10-21T19:50Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-10-07",
+   "date_julian": "1862-09-25",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:55",
+   "lmt_end": "19:40",
+   "az": 99.9,
+   "alt": 18.38,
+   "sun_alt": -14.0,
+   "phase": 179.1,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1862-10-07T19:00Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1865-10-05",
+   "date_julian": "1865-09-23",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:40",
+   "az": 100.1,
+   "alt": 18.39,
+   "sun_alt": -22.1,
+   "phase": 192.7,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1865-10-05T20:00Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-10-23",
+   "date_julian": "1858-10-11",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:55",
+   "lmt_end": "19:40",
+   "az": 80.1,
+   "alt": 18.17,
+   "sun_alt": -19.3,
+   "phase": 195.3,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1858-10-23T19:00Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-10-27",
+   "date_julian": "1860-10-15",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:15",
+   "az": 104.5,
+   "alt": 21.29,
+   "sun_alt": -10.7,
+   "phase": 157.5,
+   "illum": 0.96,
+   "minutes": 60,
+   "ut_mid": "1860-10-27T17:55Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-10-11",
+   "date_julian": "1851-09-29",
+   "lmt_start": "19:35",
+   "lmt_mid": "20:20",
+   "lmt_end": "21:05",
+   "az": 100.8,
+   "alt": 18.19,
+   "sun_alt": -27.5,
+   "phase": 197.5,
+   "illum": 0.98,
+   "minutes": 95,
+   "ut_mid": "1851-10-11T20:25Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-10-27",
+   "date_julian": "1852-10-15",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:50",
+   "az": 101.8,
+   "alt": 18.29,
+   "sun_alt": -22.1,
+   "phase": 177.9,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1852-10-27T19:10Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-10-20",
+   "date_julian": "1861-10-08",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 79.3,
+   "alt": 17.88,
+   "sun_alt": -22.2,
+   "phase": 202.1,
+   "illum": 0.96,
+   "minutes": 95,
+   "ut_mid": "1861-10-20T19:25Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-10-24",
+   "date_julian": "1855-10-12",
+   "lmt_start": "17:55",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:25",
+   "az": 101.4,
+   "alt": 17.96,
+   "sun_alt": -17.2,
+   "phase": 172.9,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1855-10-24T18:45Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-10-30",
+   "date_julian": "1860-10-18",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:20",
+   "az": 78.7,
+   "alt": 18.28,
+   "sun_alt": -18.4,
+   "phase": 191.2,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1860-10-30T18:40Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-09-27",
+   "date_julian": "1863-09-15",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:35",
+   "lmt_end": "20:20",
+   "az": 101.8,
+   "alt": 17.91,
+   "sun_alt": -16.2,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1863-09-27T19:40Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1864-10-14",
+   "date_julian": "1864-10-02",
+   "lmt_start": "17:55",
+   "lmt_mid": "18:45",
+   "lmt_end": "19:30",
+   "az": 102.8,
+   "alt": 18.46,
+   "sun_alt": -15.1,
+   "phase": 173.4,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1864-10-14T18:50Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-10-13",
+   "date_julian": "1856-10-01",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:50",
+   "az": 103.3,
+   "alt": 18.16,
+   "sun_alt": -17.7,
+   "phase": 177.7,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1856-10-13T19:10Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-09-02",
+   "date_julian": "1860-08-21",
+   "lmt_start": "20:15",
+   "lmt_mid": "21:00",
+   "lmt_end": "21:45",
+   "az": 103.3,
+   "alt": 18.26,
+   "sun_alt": -18.0,
+   "phase": 207.3,
+   "illum": 0.94,
+   "minutes": 95,
+   "ut_mid": "1860-09-02T21:05Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1857-10-03",
+   "date_julian": "1857-09-21",
+   "lmt_start": "18:45",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:15",
+   "az": 105.2,
+   "alt": 18.31,
+   "sun_alt": -17.8,
+   "phase": 182.5,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1857-10-03T19:35Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-09-19",
+   "date_julian": "1861-09-07",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:35",
+   "az": 105.1,
+   "alt": 18.48,
+   "sun_alt": -15.5,
+   "phase": 188.4,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1861-09-19T19:55Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-09-13",
+   "date_julian": "1859-09-01",
+   "lmt_start": "19:40",
+   "lmt_mid": "20:25",
+   "lmt_end": "21:10",
+   "az": 105.1,
+   "alt": 18.24,
+   "sun_alt": -17.7,
+   "phase": 196.9,
+   "illum": 0.98,
+   "minutes": 95,
+   "ut_mid": "1859-09-13T20:30Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-09-09",
+   "date_julian": "1862-08-28",
+   "lmt_start": "19:45",
+   "lmt_mid": "20:30",
+   "lmt_end": "21:15",
+   "az": 104.5,
+   "alt": 18.16,
+   "sun_alt": -16.9,
+   "phase": 198.8,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1862-09-09T20:35Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-09-23",
+   "date_julian": "1858-09-11",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:40",
+   "az": 105.8,
+   "alt": 18.18,
+   "sun_alt": -17.6,
+   "phase": 188.6,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1858-09-23T20:00Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-09-23",
+   "date_julian": "1850-09-11",
+   "lmt_start": "20:30",
+   "lmt_mid": "21:20",
+   "lmt_end": "22:05",
+   "az": 106.3,
+   "alt": 18.72,
+   "sun_alt": -28.1,
+   "phase": 207.6,
+   "illum": 0.94,
+   "minutes": 100,
+   "ut_mid": "1850-09-23T21:25Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-09-29",
+   "date_julian": "1860-09-17",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:55",
+   "az": 106.5,
+   "alt": 18.34,
+   "sun_alt": -13.6,
+   "phase": 177.1,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1860-09-29T19:15Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-10-31",
+   "date_julian": "1860-10-19",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:55",
+   "az": 74.2,
+   "alt": 18.1,
+   "sun_alt": -23.9,
+   "phase": 202.9,
+   "illum": 0.96,
+   "minutes": 100,
+   "ut_mid": "1860-10-31T19:15Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-09-29",
+   "date_julian": "1852-09-17",
+   "lmt_start": "19:55",
+   "lmt_mid": "20:45",
+   "lmt_end": "21:30",
+   "az": 107.9,
+   "alt": 18.58,
+   "sun_alt": -26.6,
+   "phase": 197.6,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1852-09-29T20:50Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-10-06",
+   "date_julian": "1854-09-24",
+   "lmt_start": "19:10",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:45",
+   "az": 108.0,
+   "alt": 18.58,
+   "sun_alt": -23.1,
+   "phase": 186.6,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1854-10-06T20:05Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-08-30",
+   "date_julian": "1863-08-18",
+   "lmt_start": "20:25",
+   "lmt_mid": "21:15",
+   "lmt_end": "22:00",
+   "az": 106.9,
+   "alt": 18.45,
+   "sun_alt": -18.3,
+   "phase": 207.5,
+   "illum": 0.94,
+   "minutes": 100,
+   "ut_mid": "1863-08-30T21:20Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1864-09-16",
+   "date_julian": "1864-09-04",
+   "lmt_start": "19:30",
+   "lmt_mid": "20:20",
+   "lmt_end": "21:05",
+   "az": 106.9,
+   "alt": 18.41,
+   "sun_alt": -18.5,
+   "phase": 193.8,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1864-09-16T20:25Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1865-10-04",
+   "date_julian": "1865-09-22",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:25",
+   "lmt_end": "20:10",
+   "az": 108.5,
+   "alt": 18.48,
+   "sun_alt": -17.5,
+   "phase": 178.2,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1865-10-04T19:30Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-09-26",
+   "date_julian": "1855-09-14",
+   "lmt_start": "19:35",
+   "lmt_mid": "20:25",
+   "lmt_end": "21:10",
+   "az": 107.8,
+   "alt": 18.29,
+   "sun_alt": -22.6,
+   "phase": 193.4,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1855-09-26T20:30Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-10-20",
+   "date_julian": "1850-10-08",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:25",
+   "lmt_end": "20:10",
+   "az": 109.3,
+   "alt": 18.79,
+   "sun_alt": -22.8,
+   "phase": 176.1,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1850-10-20T19:30Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-10-10",
+   "date_julian": "1851-09-28",
+   "lmt_start": "19:15",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:50",
+   "az": 109.3,
+   "alt": 18.56,
+   "sun_alt": -25.1,
+   "phase": 186.3,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1851-10-10T20:10Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-10-16",
+   "date_julian": "1853-10-04",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:15",
+   "az": 109.3,
+   "alt": 18.72,
+   "sun_alt": -22.3,
+   "phase": 177.6,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1853-10-16T19:35Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-10-10",
+   "date_julian": "1859-09-28",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:20",
+   "az": 110.0,
+   "alt": 19.03,
+   "sun_alt": -12.7,
+   "phase": 166.0,
+   "illum": 0.99,
+   "minutes": 85,
+   "ut_mid": "1859-10-10T18:45Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-10-06",
+   "date_julian": "1862-09-24",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:45",
+   "lmt_end": "19:25",
+   "az": 110.3,
+   "alt": 19.5,
+   "sun_alt": -12.2,
+   "phase": 167.1,
+   "illum": 0.99,
+   "minutes": 85,
+   "ut_mid": "1862-10-06T18:50Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-10-24",
+   "date_julian": "1863-10-12",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:25",
+   "az": 110.4,
+   "alt": 21.21,
+   "sun_alt": -11.2,
+   "phase": 154.7,
+   "illum": 0.95,
+   "minutes": 60,
+   "ut_mid": "1863-10-24T18:05Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-09-15",
+   "date_julian": "1856-09-03",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:35",
+   "az": 109.6,
+   "alt": 18.35,
+   "sun_alt": -21.8,
+   "phase": 198.2,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1856-09-15T20:55Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-10-26",
+   "date_julian": "1852-10-14",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:35",
+   "az": 110.1,
+   "alt": 18.11,
+   "sun_alt": -19.5,
+   "phase": 166.9,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1852-10-26T18:55Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-10-16",
+   "date_julian": "1861-10-04",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:15",
+   "lmt_end": "18:45",
+   "az": 111.6,
+   "alt": 20.87,
+   "sun_alt": -11.1,
+   "phase": 157.9,
+   "illum": 0.96,
+   "minutes": 65,
+   "ut_mid": "1861-10-16T18:20Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-08-22",
+   "date_julian": "1861-08-10",
+   "lmt_start": "20:40",
+   "lmt_mid": "21:20",
+   "lmt_end": "21:55",
+   "az": 108.8,
+   "alt": 17.12,
+   "sun_alt": -16.2,
+   "phase": 207.7,
+   "illum": 0.94,
+   "minutes": 80,
+   "ut_mid": "1861-08-22T21:25Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1864-10-13",
+   "date_julian": "1864-10-01",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:25",
+   "lmt_end": "18:55",
+   "az": 113.1,
+   "alt": 19.29,
+   "sun_alt": -11.7,
+   "phase": 159.3,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1864-10-13T18:30Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1857-09-05",
+   "date_julian": "1857-08-24",
+   "lmt_start": "20:25",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:50",
+   "az": 111.2,
+   "alt": 17.78,
+   "sun_alt": -20.1,
+   "phase": 202.1,
+   "illum": 0.96,
+   "minutes": 90,
+   "ut_mid": "1857-09-05T21:15Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-10-20",
+   "date_julian": "1858-10-08",
+   "lmt_start": "17:35",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:40",
+   "az": 112.4,
+   "alt": 19.1,
+   "sun_alt": -11.5,
+   "phase": 155.9,
+   "illum": 0.96,
+   "minutes": 70,
+   "ut_mid": "1858-10-20T18:15Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-09-26",
+   "date_julian": "1863-09-14",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:15",
+   "lmt_end": "19:55",
+   "az": 111.3,
+   "alt": 18.15,
+   "sun_alt": -12.9,
+   "phase": 174.1,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1863-09-26T19:20Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1865-09-06",
+   "date_julian": "1865-08-25",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:30",
+   "az": 110.6,
+   "alt": 17.02,
+   "sun_alt": -18.3,
+   "phase": 198.2,
+   "illum": 0.98,
+   "minutes": 85,
+   "ut_mid": "1865-09-06T20:55Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-08-26",
+   "date_julian": "1858-08-14",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:30",
+   "lmt_end": "22:10",
+   "az": 111.3,
+   "alt": 17.06,
+   "sun_alt": -18.5,
+   "phase": 207.4,
+   "illum": 0.94,
+   "minutes": 85,
+   "ut_mid": "1858-08-26T21:35Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-09-01",
+   "date_julian": "1860-08-20",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:20",
+   "az": 110.6,
+   "alt": 16.74,
+   "sun_alt": -15.3,
+   "phase": 196.2,
+   "illum": 0.98,
+   "minutes": 85,
+   "ut_mid": "1860-09-01T20:45Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-09-08",
+   "date_julian": "1854-08-27",
+   "lmt_start": "20:55",
+   "lmt_mid": "21:35",
+   "lmt_end": "22:10",
+   "az": 112.3,
+   "alt": 17.38,
+   "sun_alt": -23.7,
+   "phase": 206.7,
+   "illum": 0.95,
+   "minutes": 80,
+   "ut_mid": "1854-09-08T21:40Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-09-22",
+   "date_julian": "1850-09-10",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:25",
+   "az": 112.2,
+   "alt": 17.25,
+   "sun_alt": -24.3,
+   "phase": 195.5,
+   "illum": 0.98,
+   "minutes": 80,
+   "ut_mid": "1850-09-22T20:55Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-09-08",
+   "date_julian": "1862-08-27",
+   "lmt_start": "19:25",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:40",
+   "az": 112.1,
+   "alt": 16.84,
+   "sun_alt": -13.3,
+   "phase": 186.4,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1862-09-08T20:10Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-09-12",
+   "date_julian": "1851-08-31",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:30",
+   "lmt_end": "22:05",
+   "az": 112.4,
+   "alt": 16.76,
+   "sun_alt": -24.7,
+   "phase": 205.4,
+   "illum": 0.95,
+   "minutes": 80,
+   "ut_mid": "1851-09-12T21:35Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-10-23",
+   "date_julian": "1855-10-11",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:55",
+   "az": 111.8,
+   "alt": 16.53,
+   "sun_alt": -13.9,
+   "phase": 159.0,
+   "illum": 0.97,
+   "minutes": 75,
+   "ut_mid": "1855-10-23T18:25Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-09-18",
+   "date_julian": "1861-09-06",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:25",
+   "lmt_end": "20:00",
+   "az": 111.6,
+   "alt": 16.58,
+   "sun_alt": -11.6,
+   "phase": 176.9,
+   "illum": 1.0,
+   "minutes": 75,
+   "ut_mid": "1861-09-18T19:30Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-09-18",
+   "date_julian": "1853-09-06",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:55",
+   "lmt_end": "21:30",
+   "az": 112.0,
+   "alt": 16.38,
+   "sun_alt": -23.4,
+   "phase": 197.3,
+   "illum": 0.98,
+   "minutes": 75,
+   "ut_mid": "1853-09-18T21:00Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-09-12",
+   "date_julian": "1859-08-31",
+   "lmt_start": "19:30",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:35",
+   "az": 112.9,
+   "alt": 16.44,
+   "sun_alt": -14.7,
+   "phase": 185.4,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1859-09-12T20:10Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-08-29",
+   "date_julian": "1863-08-17",
+   "lmt_start": "20:05",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:10",
+   "az": 113.6,
+   "alt": 16.29,
+   "sun_alt": -14.0,
+   "phase": 193.7,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1863-08-29T20:45Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1864-09-15",
+   "date_julian": "1864-09-03",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:10",
+   "az": 113.2,
+   "alt": 16.21,
+   "sun_alt": -12.7,
+   "phase": 179.2,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1864-09-15T19:45Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-09-28",
+   "date_julian": "1860-09-16",
+   "lmt_start": "18:25",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:15",
+   "az": 113.8,
+   "alt": 16.71,
+   "sun_alt": -10.2,
+   "phase": 166.1,
+   "illum": 0.99,
+   "minutes": 55,
+   "ut_mid": "1860-09-28T18:55Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-10-19",
+   "date_julian": "1850-10-07",
+   "lmt_start": "18:15",
+   "lmt_mid": "18:45",
+   "lmt_end": "19:15",
+   "az": 113.2,
+   "alt": 15.78,
+   "sun_alt": -16.5,
+   "phase": 163.9,
+   "illum": 0.98,
+   "minutes": 65,
+   "ut_mid": "1850-10-19T18:50Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-09-28",
+   "date_julian": "1852-09-16",
+   "lmt_start": "19:40",
+   "lmt_mid": "20:15",
+   "lmt_end": "20:45",
+   "az": 113.1,
+   "alt": 16.07,
+   "sun_alt": -22.3,
+   "phase": 186.4,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1852-09-28T20:20Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-10-12",
+   "date_julian": "1856-09-30",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:10",
+   "az": 113.3,
+   "alt": 15.82,
+   "sun_alt": -13.6,
+   "phase": 163.3,
+   "illum": 0.98,
+   "minutes": 65,
+   "ut_mid": "1856-10-12T18:45Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-10-09",
+   "date_julian": "1851-09-27",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:00",
+   "az": 113.4,
+   "alt": 15.7,
+   "sun_alt": -19.8,
+   "phase": 175.0,
+   "illum": 1.0,
+   "minutes": 65,
+   "ut_mid": "1851-10-09T19:35Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-09-22",
+   "date_julian": "1858-09-10",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:30",
+   "lmt_end": "19:55",
+   "az": 113.7,
+   "alt": 15.59,
+   "sun_alt": -13.7,
+   "phase": 176.0,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1858-09-22T19:35Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1865-10-03",
+   "date_julian": "1865-09-21",
+   "lmt_start": "18:15",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:05",
+   "az": 113.7,
+   "alt": 15.86,
+   "sun_alt": -10.4,
+   "phase": 163.6,
+   "illum": 0.98,
+   "minutes": 55,
+   "ut_mid": "1865-10-03T18:45Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-10-15",
+   "date_julian": "1853-10-03",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:55",
+   "lmt_end": "19:20",
+   "az": 114.2,
+   "alt": 15.18,
+   "sun_alt": -16.8,
+   "phase": 165.8,
+   "illum": 0.98,
+   "minutes": 55,
+   "ut_mid": "1853-10-15T19:00Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1857-10-02",
+   "date_julian": "1857-09-20",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:30",
+   "az": 114.5,
+   "alt": 15.78,
+   "sun_alt": -13.8,
+   "phase": 168.7,
+   "illum": 0.99,
+   "minutes": 60,
+   "ut_mid": "1857-10-02T19:10Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-10-25",
+   "date_julian": "1852-10-13",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:15",
+   "lmt_end": "18:40",
+   "az": 114.2,
+   "alt": 14.79,
+   "sun_alt": -13.9,
+   "phase": 155.7,
+   "illum": 0.96,
+   "minutes": 55,
+   "ut_mid": "1852-10-25T18:20Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-10-05",
+   "date_julian": "1854-09-23",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:25",
+   "lmt_end": "19:50",
+   "az": 114.2,
+   "alt": 14.92,
+   "sun_alt": -17.7,
+   "phase": 173.5,
+   "illum": 1.0,
+   "minutes": 55,
+   "ut_mid": "1854-10-05T19:30Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-08-21",
+   "date_julian": "1861-08-09",
+   "lmt_start": "20:30",
+   "lmt_mid": "20:55",
+   "lmt_end": "21:15",
+   "az": 115.4,
+   "alt": 15.01,
+   "sun_alt": -13.2,
+   "phase": 196.1,
+   "illum": 0.98,
+   "minutes": 50,
+   "ut_mid": "1861-08-21T21:00Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-08-11",
+   "date_julian": "1862-07-30",
+   "lmt_start": "21:05",
+   "lmt_mid": "21:30",
+   "lmt_end": "21:55",
+   "az": 114.3,
+   "alt": 14.77,
+   "sun_alt": -13.6,
+   "phase": 205.8,
+   "illum": 0.95,
+   "minutes": 55,
+   "ut_mid": "1862-08-11T21:35Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-09-25",
+   "date_julian": "1855-09-13",
+   "lmt_start": "19:25",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:10",
+   "az": 115.3,
+   "alt": 14.49,
+   "sun_alt": -17.5,
+   "phase": 179.1,
+   "illum": 1.0,
+   "minutes": 50,
+   "ut_mid": "1855-09-25T19:55Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1864-08-18",
+   "date_julian": "1864-08-06",
+   "lmt_start": "20:40",
+   "lmt_mid": "21:05",
+   "lmt_end": "21:25",
+   "az": 115.2,
+   "alt": 14.51,
+   "sun_alt": -13.4,
+   "phase": 198.9,
+   "illum": 0.97,
+   "minutes": 50,
+   "ut_mid": "1864-08-18T21:10Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1865-09-05",
+   "date_julian": "1865-08-24",
+   "lmt_start": "19:45",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:25",
+   "az": 115.6,
+   "alt": 14.24,
+   "sun_alt": -12.3,
+   "phase": 183.7,
+   "illum": 1.0,
+   "minutes": 45,
+   "ut_mid": "1865-09-05T20:10Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-09-21",
+   "date_julian": "1850-09-09",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:30",
+   "az": 115.7,
+   "alt": 14.15,
+   "sun_alt": -18.8,
+   "phase": 183.6,
+   "illum": 1.0,
+   "minutes": 45,
+   "ut_mid": "1850-09-21T20:15Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-08-31",
+   "date_julian": "1852-08-19",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:40",
+   "lmt_end": "21:55",
+   "az": 115.8,
+   "alt": 13.89,
+   "sun_alt": -21.4,
+   "phase": 205.7,
+   "illum": 0.95,
+   "minutes": 40,
+   "ut_mid": "1852-08-31T21:45Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-10-09",
+   "date_julian": "1859-09-27",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:15",
+   "lmt_end": "18:30",
+   "az": 116.7,
+   "alt": 16.38,
+   "sun_alt": -8.6,
+   "phase": 154.5,
+   "illum": 0.95,
+   "minutes": 35,
+   "ut_mid": "1859-10-09T18:20Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-08-15",
+   "date_julian": "1859-08-03",
+   "lmt_start": "21:10",
+   "lmt_mid": "21:30",
+   "lmt_end": "21:45",
+   "az": 116.1,
+   "alt": 13.84,
+   "sun_alt": -14.8,
+   "phase": 204.1,
+   "illum": 0.96,
+   "minutes": 40,
+   "ut_mid": "1859-08-15T21:35Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-09-11",
+   "date_julian": "1851-08-30",
+   "lmt_start": "20:35",
+   "lmt_mid": "20:55",
+   "lmt_end": "21:10",
+   "az": 116.3,
+   "alt": 13.85,
+   "sun_alt": -20.5,
+   "phase": 194.2,
+   "illum": 0.98,
+   "minutes": 40,
+   "ut_mid": "1851-09-11T21:00Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-09-14",
+   "date_julian": "1856-09-02",
+   "lmt_start": "19:55",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:25",
+   "az": 116.3,
+   "alt": 13.66,
+   "sun_alt": -16.4,
+   "phase": 183.6,
+   "illum": 1.0,
+   "minutes": 35,
+   "ut_mid": "1856-09-14T20:15Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-08-31",
+   "date_julian": "1860-08-19",
+   "lmt_start": "19:55",
+   "lmt_mid": "20:15",
+   "lmt_end": "20:30",
+   "az": 116.8,
+   "alt": 14.21,
+   "sun_alt": -11.9,
+   "phase": 185.2,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1860-08-31T20:20Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-08-25",
+   "date_julian": "1858-08-13",
+   "lmt_start": "20:45",
+   "lmt_mid": "21:00",
+   "lmt_end": "21:10",
+   "az": 117.7,
+   "alt": 13.53,
+   "sun_alt": -15.0,
+   "phase": 195.1,
+   "illum": 0.98,
+   "minutes": 30,
+   "ut_mid": "1858-08-25T21:05Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-10-05",
+   "date_julian": "1862-09-23",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:30",
+   "az": 117.7,
+   "alt": 17.96,
+   "sun_alt": -8.0,
+   "phase": 154.7,
+   "illum": 0.95,
+   "minutes": 25,
+   "ut_mid": "1862-10-05T18:25Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-10-18",
+   "date_julian": "1850-10-06",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:20",
+   "az": 117.7,
+   "alt": 13.32,
+   "sun_alt": -10.9,
+   "phase": 152.1,
+   "illum": 0.94,
+   "minutes": 25,
+   "ut_mid": "1850-10-18T18:15Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1857-09-04",
+   "date_julian": "1857-08-23",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:30",
+   "lmt_end": "20:40",
+   "az": 116.9,
+   "alt": 12.95,
+   "sun_alt": -15.1,
+   "phase": 188.5,
+   "illum": 0.99,
+   "minutes": 25,
+   "ut_mid": "1857-09-04T20:35Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-09-07",
+   "date_julian": "1862-08-26",
+   "lmt_start": "19:15",
+   "lmt_mid": "19:30",
+   "lmt_end": "19:40",
+   "az": 117.7,
+   "alt": 13.9,
+   "sun_alt": -8.1,
+   "phase": 173.5,
+   "illum": 1.0,
+   "minutes": 30,
+   "ut_mid": "1862-09-07T19:35Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-09-27",
+   "date_julian": "1852-09-15",
+   "lmt_start": "19:30",
+   "lmt_mid": "19:40",
+   "lmt_end": "19:50",
+   "az": 117.2,
+   "alt": 12.78,
+   "sun_alt": -17.1,
+   "phase": 175.1,
+   "illum": 1.0,
+   "minutes": 25,
+   "ut_mid": "1852-09-27T19:45Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-09-17",
+   "date_julian": "1853-09-05",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:30",
+   "az": 117.0,
+   "alt": 12.86,
+   "sun_alt": -18.7,
+   "phase": 185.1,
+   "illum": 1.0,
+   "minutes": 25,
+   "ut_mid": "1853-09-17T20:25Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-09-17",
+   "date_julian": "1861-09-05",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:05",
+   "az": 118.2,
+   "alt": 14.44,
+   "sun_alt": -7.6,
+   "phase": 165.4,
+   "illum": 0.98,
+   "minutes": 20,
+   "ut_mid": "1861-09-17T19:05Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-10-08",
+   "date_julian": "1851-09-26",
+   "lmt_start": "18:45",
+   "lmt_mid": "18:55",
+   "lmt_end": "19:05",
+   "az": 117.4,
+   "alt": 12.76,
+   "sun_alt": -14.3,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 25,
+   "ut_mid": "1851-10-08T19:00Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-09-07",
+   "date_julian": "1854-08-26",
+   "lmt_start": "20:45",
+   "lmt_mid": "20:55",
+   "lmt_end": "21:05",
+   "az": 117.6,
+   "alt": 13.0,
+   "sun_alt": -19.1,
+   "phase": 193.3,
+   "illum": 0.99,
+   "minutes": 25,
+   "ut_mid": "1854-09-07T21:00Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-09-25",
+   "date_julian": "1863-09-13",
+   "lmt_start": "18:35",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:45",
+   "az": 118.0,
+   "alt": 15.87,
+   "sun_alt": -7.4,
+   "phase": 160.2,
+   "illum": 0.97,
+   "minutes": 15,
+   "ut_mid": "1863-09-25T18:45Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1865-08-08",
+   "date_julian": "1865-07-27",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:30",
+   "lmt_end": "21:35",
+   "az": 118.1,
+   "alt": 12.85,
+   "sun_alt": -12.9,
+   "phase": 202.7,
+   "illum": 0.96,
+   "minutes": 20,
+   "ut_mid": "1865-08-08T21:35Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-08-28",
+   "date_julian": "1855-08-16",
+   "lmt_start": "21:10",
+   "lmt_mid": "21:20",
+   "lmt_end": "21:25",
+   "az": 118.4,
+   "alt": 12.39,
+   "sun_alt": -18.1,
+   "phase": 199.1,
+   "illum": 0.97,
+   "minutes": 20,
+   "ut_mid": "1855-08-28T21:25Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-09-11",
+   "date_julian": "1859-08-30",
+   "lmt_start": "19:25",
+   "lmt_mid": "19:35",
+   "lmt_end": "19:40",
+   "az": 118.3,
+   "alt": 12.99,
+   "sun_alt": -10.2,
+   "phase": 174.1,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1859-09-11T19:40Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-08-28",
+   "date_julian": "1863-08-16",
+   "lmt_start": "19:45",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:00",
+   "az": 118.4,
+   "alt": 12.67,
+   "sun_alt": -8.0,
+   "phase": 179.5,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1863-08-28T20:00Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-08-24",
+   "date_julian": "1850-08-12",
+   "lmt_start": "21:25",
+   "lmt_mid": "21:35",
+   "lmt_end": "21:40",
+   "az": 118.7,
+   "alt": 12.6,
+   "sun_alt": -18.2,
+   "phase": 202.4,
+   "illum": 0.96,
+   "minutes": 20,
+   "ut_mid": "1850-08-24T21:40Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-10-14",
+   "date_julian": "1853-10-02",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:20",
+   "az": 119.1,
+   "alt": 11.62,
+   "sun_alt": -11.2,
+   "phase": 153.7,
+   "illum": 0.95,
+   "minutes": 5,
+   "ut_mid": "1853-10-14T18:25Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-09-21",
+   "date_julian": "1858-09-09",
+   "lmt_start": "18:55",
+   "lmt_mid": "18:55",
+   "lmt_end": "18:55",
+   "az": 119.1,
+   "alt": 11.42,
+   "sun_alt": -8.2,
+   "phase": 163.7,
+   "illum": 0.98,
+   "minutes": 5,
+   "ut_mid": "1858-09-21T19:00Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-08-10",
+   "date_julian": "1862-07-29",
+   "lmt_start": "20:50",
+   "lmt_mid": "20:50",
+   "lmt_end": "20:50",
+   "az": 119.1,
+   "alt": 11.2,
+   "sun_alt": -9.2,
+   "phase": 192.6,
+   "illum": 0.99,
+   "minutes": 5,
+   "ut_mid": "1862-08-10T20:55Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-08-03",
+   "date_julian": "1860-07-22",
+   "lmt_start": "21:35",
+   "lmt_mid": "21:40",
+   "lmt_end": "21:40",
+   "az": 119.5,
+   "alt": 11.76,
+   "sun_alt": -12.5,
+   "phase": 204.1,
+   "illum": 0.96,
+   "minutes": 10,
+   "ut_mid": "1860-08-03T21:45Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1864-09-14",
+   "date_julian": "1864-09-02",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:00",
+   "az": 119.4,
+   "alt": 13.81,
+   "sun_alt": -6.6,
+   "phase": 164.5,
+   "illum": 0.98,
+   "minutes": 5,
+   "ut_mid": "1864-09-14T19:05Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-09-20",
+   "date_julian": "1850-09-08",
+   "lmt_start": "19:30",
+   "lmt_mid": "19:35",
+   "lmt_end": "19:35",
+   "az": 120.0,
+   "alt": 11.75,
+   "sun_alt": -13.6,
+   "phase": 172.0,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1850-09-20T19:40Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-08-17",
+   "date_julian": "1856-08-05",
+   "lmt_start": "21:40",
+   "lmt_mid": "21:40",
+   "lmt_end": "21:40",
+   "az": 119.8,
+   "alt": 11.53,
+   "sun_alt": -16.5,
+   "phase": 203.0,
+   "illum": 0.96,
+   "minutes": 5,
+   "ut_mid": "1856-08-17T21:45Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-09-27",
+   "date_julian": "1860-09-15",
+   "lmt_start": "18:25",
+   "lmt_mid": "18:25",
+   "lmt_end": "18:25",
+   "az": 119.9,
+   "alt": 14.14,
+   "sun_alt": -6.1,
+   "phase": 155.0,
+   "illum": 0.95,
+   "minutes": 5,
+   "ut_mid": "1860-09-27T18:30Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Trees in full leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-11-19",
+   "date_julian": "1850-11-07",
+   "lmt_start": "17:55",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:25",
+   "az": 89.6,
+   "alt": 17.97,
+   "sun_alt": -23.1,
+   "phase": 181.2,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1850-11-19T18:45Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-02-03",
+   "date_julian": "1855-01-22",
+   "lmt_start": "19:35",
+   "lmt_mid": "20:20",
+   "lmt_end": "21:05",
+   "az": 90.1,
+   "alt": 18.04,
+   "sun_alt": -31.5,
+   "phase": 198.5,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1855-02-03T20:25Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-11-03",
+   "date_julian": "1865-10-22",
+   "lmt_start": "18:15",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:45",
+   "az": 90.2,
+   "alt": 18.06,
+   "sun_alt": -23.1,
+   "phase": 186.5,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1865-11-03T19:05Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-01-28",
+   "date_julian": "1850-01-16",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:35",
+   "az": 91.5,
+   "alt": 18.57,
+   "sun_alt": -28.4,
+   "phase": 191.1,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1850-01-28T19:55Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-02-13",
+   "date_julian": "1854-02-01",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:25",
+   "az": 90.0,
+   "alt": 18.15,
+   "sun_alt": -22.9,
+   "phase": 188.2,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1854-02-13T19:45Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-02-20",
+   "date_julian": "1856-02-08",
+   "lmt_start": "18:15",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:45",
+   "az": 89.3,
+   "alt": 18.02,
+   "sun_alt": -15.1,
+   "phase": 178.8,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1856-02-20T19:05Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-01-06",
+   "date_julian": "1862-12-25",
+   "lmt_start": "19:20",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:50",
+   "az": 89.4,
+   "alt": 18.07,
+   "sun_alt": -35.1,
+   "phase": 198.5,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1863-01-06T20:10Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-11-09",
+   "date_julian": "1851-10-28",
+   "lmt_start": "18:25",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:55",
+   "az": 89.0,
+   "alt": 17.93,
+   "sun_alt": -25.8,
+   "phase": 189.5,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1851-11-09T19:15Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-02-06",
+   "date_julian": "1852-01-25",
+   "lmt_start": "19:20",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:55",
+   "az": 91.9,
+   "alt": 18.54,
+   "sun_alt": -29.3,
+   "phase": 194.5,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1852-02-06T20:15Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-01-23",
+   "date_julian": "1864-01-11",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:45",
+   "lmt_end": "19:30",
+   "az": 89.1,
+   "alt": 17.82,
+   "sun_alt": -19.8,
+   "phase": 178.6,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1864-01-23T18:50Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-01-12",
+   "date_julian": "1864-12-31",
+   "lmt_start": "18:45",
+   "lmt_mid": "19:35",
+   "lmt_end": "20:20",
+   "az": 90.7,
+   "alt": 18.23,
+   "sun_alt": -29.5,
+   "phase": 190.0,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1865-01-12T19:40Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-02-15",
+   "date_julian": "1851-02-03",
+   "lmt_start": "17:55",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:25",
+   "az": 88.9,
+   "alt": 18.15,
+   "sun_alt": -13.4,
+   "phase": 174.8,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1851-02-15T18:45Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-11-25",
+   "date_julian": "1852-11-13",
+   "lmt_start": "17:05",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:35",
+   "az": 89.6,
+   "alt": 18.31,
+   "sun_alt": -16.4,
+   "phase": 168.7,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1852-11-25T17:55Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-02-23",
+   "date_julian": "1853-02-11",
+   "lmt_start": "18:25",
+   "lmt_mid": "19:15",
+   "lmt_end": "20:00",
+   "az": 92.2,
+   "alt": 18.44,
+   "sun_alt": -16.4,
+   "phase": 180.0,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1853-02-23T19:20Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-11-04",
+   "date_julian": "1854-10-23",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:15",
+   "az": 91.2,
+   "alt": 17.83,
+   "sun_alt": -18.7,
+   "phase": 178.8,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1854-11-04T18:35Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-12-06",
+   "date_julian": "1851-11-24",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:15",
+   "lmt_end": "17:55",
+   "az": 92.2,
+   "alt": 18.42,
+   "sun_alt": -12.0,
+   "phase": 157.3,
+   "illum": 0.96,
+   "minutes": 85,
+   "ut_mid": "1851-12-06T17:20Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-02-13",
+   "date_julian": "1862-02-01",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:05",
+   "az": 94.6,
+   "alt": 19.85,
+   "sun_alt": -12.3,
+   "phase": 168.4,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1862-02-13T18:35Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-02-09",
+   "date_julian": "1857-01-28",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:35",
+   "az": 91.9,
+   "alt": 18.27,
+   "sun_alt": -25.4,
+   "phase": 189.8,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1857-02-09T19:55Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-11-01",
+   "date_julian": "1857-10-20",
+   "lmt_start": "17:20",
+   "lmt_mid": "18:05",
+   "lmt_end": "18:50",
+   "az": 88.1,
+   "alt": 18.26,
+   "sun_alt": -14.2,
+   "phase": 176.0,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1857-11-01T18:10Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-01-16",
+   "date_julian": "1862-01-04",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:25",
+   "lmt_end": "20:10",
+   "az": 88.1,
+   "alt": 18.38,
+   "sun_alt": -27.3,
+   "phase": 188.7,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1862-01-16T19:30Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-11-12",
+   "date_julian": "1864-10-31",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:45",
+   "lmt_end": "18:30",
+   "az": 91.7,
+   "alt": 18.32,
+   "sun_alt": -13.8,
+   "phase": 166.9,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1864-11-12T17:50Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-12-01",
+   "date_julian": "1865-11-19",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:15",
+   "az": 87.6,
+   "alt": 17.7,
+   "sun_alt": -13.9,
+   "phase": 165.5,
+   "illum": 0.98,
+   "minutes": 95,
+   "ut_mid": "1865-12-01T17:35Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-02-16",
+   "date_julian": "1859-02-04",
+   "lmt_start": "17:55",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:05",
+   "az": 89.9,
+   "alt": 19.67,
+   "sun_alt": -11.6,
+   "phase": 170.7,
+   "illum": 0.99,
+   "minutes": 75,
+   "ut_mid": "1859-02-16T18:35Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-11-05",
+   "date_julian": "1862-10-24",
+   "lmt_start": "17:05",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:30",
+   "az": 89.0,
+   "alt": 18.92,
+   "sun_alt": -12.9,
+   "phase": 171.2,
+   "illum": 0.99,
+   "minutes": 90,
+   "ut_mid": "1862-11-05T17:55Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-12-17",
+   "date_julian": "1850-12-05",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:15",
+   "lmt_end": "17:55",
+   "az": 87.6,
+   "alt": 18.57,
+   "sun_alt": -12.0,
+   "phase": 160.1,
+   "illum": 0.97,
+   "minutes": 85,
+   "ut_mid": "1850-12-17T17:20Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-11-23",
+   "date_julian": "1863-11-11",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:15",
+   "lmt_end": "17:45",
+   "az": 89.5,
+   "alt": 19.85,
+   "sun_alt": -11.0,
+   "phase": 160.5,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1863-11-23T17:20Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-01-26",
+   "date_julian": "1853-01-14",
+   "lmt_start": "19:30",
+   "lmt_mid": "20:15",
+   "lmt_end": "21:00",
+   "az": 86.9,
+   "alt": 17.89,
+   "sun_alt": -32.6,
+   "phase": 199.9,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1853-01-26T20:20Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-01-30",
+   "date_julian": "1858-01-18",
+   "lmt_start": "19:40",
+   "lmt_mid": "20:30",
+   "lmt_end": "21:15",
+   "az": 93.6,
+   "alt": 18.19,
+   "sun_alt": -33.8,
+   "phase": 199.3,
+   "illum": 0.97,
+   "minutes": 100,
+   "ut_mid": "1858-01-30T20:35Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-11-08",
+   "date_julian": "1859-10-27",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:25",
+   "lmt_end": "17:50",
+   "az": 97.0,
+   "alt": 21.12,
+   "sun_alt": -9.8,
+   "phase": 157.4,
+   "illum": 0.96,
+   "minutes": 55,
+   "ut_mid": "1859-11-08T17:30Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-02-06",
+   "date_julian": "1860-01-25",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:20",
+   "az": 87.3,
+   "alt": 18.4,
+   "sun_alt": -15.0,
+   "phase": 175.3,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1860-02-06T18:40Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-01-26",
+   "date_julian": "1861-01-14",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:55",
+   "lmt_end": "19:40",
+   "az": 87.2,
+   "alt": 18.45,
+   "sun_alt": -20.5,
+   "phase": 181.0,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1861-01-26T19:00Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-02-02",
+   "date_julian": "1863-01-21",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:05",
+   "lmt_end": "18:40",
+   "az": 89.2,
+   "alt": 19.47,
+   "sun_alt": -11.4,
+   "phase": 166.9,
+   "illum": 0.99,
+   "minutes": 75,
+   "ut_mid": "1863-02-02T18:10Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-02-25",
+   "date_julian": "1850-02-13",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:45",
+   "lmt_end": "19:20",
+   "az": 95.8,
+   "alt": 19.53,
+   "sun_alt": -11.4,
+   "phase": 170.3,
+   "illum": 0.99,
+   "minutes": 75,
+   "ut_mid": "1850-02-25T18:50Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-12-02",
+   "date_julian": "1854-11-20",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:40",
+   "az": 88.8,
+   "alt": 20.03,
+   "sun_alt": -11.1,
+   "phase": 158.8,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1854-12-02T17:15Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-11-11",
+   "date_julian": "1856-10-30",
+   "lmt_start": "16:55",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:25",
+   "az": 86.0,
+   "alt": 17.81,
+   "sun_alt": -12.8,
+   "phase": 171.1,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1856-11-11T17:45Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-11-15",
+   "date_julian": "1861-11-03",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:15",
+   "lmt_end": "17:40",
+   "az": 90.3,
+   "alt": 20.93,
+   "sun_alt": -9.8,
+   "phase": 160.2,
+   "illum": 0.97,
+   "minutes": 55,
+   "ut_mid": "1861-11-15T17:20Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-01-27",
+   "date_julian": "1850-01-15",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:15",
+   "az": 85.7,
+   "alt": 18.04,
+   "sun_alt": -16.6,
+   "phase": 176.3,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1850-01-27T18:35Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-01-18",
+   "date_julian": "1851-01-06",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:40",
+   "az": 86.6,
+   "alt": 18.47,
+   "sun_alt": -31.4,
+   "phase": 196.0,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1851-01-18T20:00Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-11-14",
+   "date_julian": "1853-11-02",
+   "lmt_start": "17:15",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:45",
+   "az": 93.3,
+   "alt": 17.79,
+   "sun_alt": -16.3,
+   "phase": 169.1,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1853-11-14T18:05Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-11-15",
+   "date_julian": "1853-11-03",
+   "lmt_start": "17:35",
+   "lmt_mid": "18:20",
+   "lmt_end": "19:05",
+   "az": 85.8,
+   "alt": 17.72,
+   "sun_alt": -19.5,
+   "phase": 180.2,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1853-11-15T18:25Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-02-03",
+   "date_julian": "1863-01-22",
+   "lmt_start": "18:15",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:45",
+   "az": 93.5,
+   "alt": 17.94,
+   "sun_alt": -19.5,
+   "phase": 178.4,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1863-02-03T19:05Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-11-13",
+   "date_julian": "1864-11-01",
+   "lmt_start": "17:35",
+   "lmt_mid": "18:25",
+   "lmt_end": "19:10",
+   "az": 86.6,
+   "alt": 18.3,
+   "sun_alt": -20.0,
+   "phase": 180.5,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1864-11-13T18:30Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-01-11",
+   "date_julian": "1864-12-30",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:15",
+   "az": 85.9,
+   "alt": 17.89,
+   "sun_alt": -19.8,
+   "phase": 177.9,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1865-01-11T18:35Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-11-04",
+   "date_julian": "1865-10-23",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:45",
+   "lmt_end": "20:30",
+   "az": 85.7,
+   "alt": 17.77,
+   "sun_alt": -30.1,
+   "phase": 201.0,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1865-11-04T19:50Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-12-07",
+   "date_julian": "1851-11-25",
+   "lmt_start": "16:55",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:25",
+   "az": 85.4,
+   "alt": 17.78,
+   "sun_alt": -15.6,
+   "phase": 169.2,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1851-12-07T17:45Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-11-22",
+   "date_julian": "1855-11-10",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:25",
+   "lmt_end": "18:05",
+   "az": 86.4,
+   "alt": 18.72,
+   "sun_alt": -12.3,
+   "phase": 165.9,
+   "illum": 0.99,
+   "minutes": 85,
+   "ut_mid": "1855-11-22T17:30Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-01-20",
+   "date_julian": "1859-01-08",
+   "lmt_start": "20:10",
+   "lmt_mid": "21:00",
+   "lmt_end": "21:45",
+   "az": 94.5,
+   "alt": 18.58,
+   "sun_alt": -40.5,
+   "phase": 206.6,
+   "illum": 0.95,
+   "minutes": 100,
+   "ut_mid": "1859-01-20T21:05Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-11-04",
+   "date_julian": "1862-10-23",
+   "lmt_start": "17:05",
+   "lmt_mid": "17:35",
+   "lmt_end": "18:05",
+   "az": 97.6,
+   "alt": 20.47,
+   "sun_alt": -10.4,
+   "phase": 159.7,
+   "illum": 0.97,
+   "minutes": 65,
+   "ut_mid": "1862-11-04T17:40Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-12-26",
+   "date_julian": "1863-12-14",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:40",
+   "az": 86.4,
+   "alt": 18.18,
+   "sun_alt": -35.1,
+   "phase": 198.9,
+   "illum": 0.97,
+   "minutes": 100,
+   "ut_mid": "1863-12-26T20:00Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-02-09",
+   "date_julian": "1865-01-28",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:15",
+   "az": 94.5,
+   "alt": 18.55,
+   "sun_alt": -13.3,
+   "phase": 169.8,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1865-02-09T18:35Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-01-16",
+   "date_julian": "1854-01-04",
+   "lmt_start": "19:55",
+   "lmt_mid": "20:30",
+   "lmt_end": "21:00",
+   "az": 82.8,
+   "alt": 16.62,
+   "sun_alt": -37.0,
+   "phase": 207.8,
+   "illum": 0.94,
+   "minutes": 70,
+   "ut_mid": "1854-01-16T20:35Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-11-21",
+   "date_julian": "1855-11-09",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:15",
+   "lmt_end": "17:45",
+   "az": 98.2,
+   "alt": 20.2,
+   "sun_alt": -10.7,
+   "phase": 152.8,
+   "illum": 0.94,
+   "minutes": 65,
+   "ut_mid": "1855-11-21T17:20Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-11-20",
+   "date_julian": "1850-11-08",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 84.7,
+   "alt": 18.12,
+   "sun_alt": -29.3,
+   "phase": 194.5,
+   "illum": 0.98,
+   "minutes": 95,
+   "ut_mid": "1850-11-20T19:25Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-11-09",
+   "date_julian": "1859-10-28",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:35",
+   "lmt_end": "18:10",
+   "az": 86.3,
+   "alt": 19.52,
+   "sun_alt": -11.5,
+   "phase": 169.5,
+   "illum": 0.99,
+   "minutes": 75,
+   "ut_mid": "1859-11-09T17:40Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-01-17",
+   "date_julian": "1862-01-05",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:25",
+   "az": 96.4,
+   "alt": 18.57,
+   "sun_alt": -38.2,
+   "phase": 201.3,
+   "illum": 0.97,
+   "minutes": 100,
+   "ut_mid": "1862-01-17T20:45Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-01-22",
+   "date_julian": "1864-01-10",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:30",
+   "az": 85.5,
+   "alt": 18.62,
+   "sun_alt": -11.9,
+   "phase": 167.2,
+   "illum": 0.99,
+   "minutes": 85,
+   "ut_mid": "1864-01-22T17:55Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-01-24",
+   "date_julian": "1864-01-12",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:35",
+   "az": 95.4,
+   "alt": 18.18,
+   "sun_alt": -29.4,
+   "phase": 189.9,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1864-01-24T19:55Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-12-14",
+   "date_julian": "1864-12-02",
+   "lmt_start": "18:55",
+   "lmt_mid": "19:45",
+   "lmt_end": "20:30",
+   "az": 84.6,
+   "alt": 18.3,
+   "sun_alt": -34.4,
+   "phase": 198.5,
+   "illum": 0.97,
+   "minutes": 100,
+   "ut_mid": "1864-12-14T19:50Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-01-13",
+   "date_julian": "1865-01-01",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:25",
+   "az": 96.4,
+   "alt": 18.37,
+   "sun_alt": -39.0,
+   "phase": 201.8,
+   "illum": 0.96,
+   "minutes": 100,
+   "ut_mid": "1865-01-13T20:45Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-02-16",
+   "date_julian": "1851-02-04",
+   "lmt_start": "19:15",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:50",
+   "az": 96.8,
+   "alt": 18.44,
+   "sun_alt": -25.9,
+   "phase": 189.9,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1851-02-16T20:10Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-11-08",
+   "date_julian": "1851-10-27",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:45",
+   "lmt_end": "19:30",
+   "az": 95.7,
+   "alt": 18.01,
+   "sun_alt": -21.8,
+   "phase": 177.8,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1851-11-08T18:50Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-11-10",
+   "date_julian": "1851-10-29",
+   "lmt_start": "18:55",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:25",
+   "az": 83.3,
+   "alt": 17.66,
+   "sun_alt": -30.5,
+   "phase": 201.5,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1851-11-10T19:45Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-03-05",
+   "date_julian": "1852-02-22",
+   "lmt_start": "18:25",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:45",
+   "az": 96.7,
+   "alt": 19.04,
+   "sun_alt": -12.1,
+   "phase": 173.9,
+   "illum": 1.0,
+   "minutes": 85,
+   "ut_mid": "1852-03-05T19:10Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-11-24",
+   "date_julian": "1852-11-12",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:10",
+   "az": 96.9,
+   "alt": 18.42,
+   "sun_alt": -13.3,
+   "phase": 157.7,
+   "illum": 0.96,
+   "minutes": 90,
+   "ut_mid": "1852-11-24T17:35Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-01-23",
+   "date_julian": "1856-01-11",
+   "lmt_start": "19:15",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:50",
+   "az": 84.5,
+   "alt": 18.39,
+   "sun_alt": -31.9,
+   "phase": 199.0,
+   "illum": 0.97,
+   "minutes": 100,
+   "ut_mid": "1856-01-23T20:10Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-12-11",
+   "date_julian": "1864-11-29",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:45",
+   "az": 86.2,
+   "alt": 19.49,
+   "sun_alt": -11.4,
+   "phase": 160.2,
+   "illum": 0.97,
+   "minutes": 75,
+   "ut_mid": "1864-12-11T17:15Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-12-02",
+   "date_julian": "1865-11-20",
+   "lmt_start": "17:35",
+   "lmt_mid": "18:25",
+   "lmt_end": "19:10",
+   "az": 85.3,
+   "alt": 18.44,
+   "sun_alt": -22.2,
+   "phase": 179.9,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1865-12-02T18:30Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-02-05",
+   "date_julian": "1852-01-24",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:35",
+   "az": 84.9,
+   "alt": 18.53,
+   "sun_alt": -17.5,
+   "phase": 180.0,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1852-02-05T18:55Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-03-03",
+   "date_julian": "1855-02-19",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 96.1,
+   "alt": 18.15,
+   "sun_alt": -15.1,
+   "phase": 178.8,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1855-03-03T19:25Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-11-19",
+   "date_julian": "1858-11-07",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:35",
+   "az": 87.6,
+   "alt": 20.71,
+   "sun_alt": -9.7,
+   "phase": 161.1,
+   "illum": 0.97,
+   "minutes": 55,
+   "ut_mid": "1858-11-19T17:15Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-01-27",
+   "date_julian": "1861-01-15",
+   "lmt_start": "19:30",
+   "lmt_mid": "20:20",
+   "lmt_end": "21:05",
+   "az": 97.1,
+   "alt": 18.61,
+   "sun_alt": -33.0,
+   "phase": 195.2,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1861-01-27T20:25Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-12-03",
+   "date_julian": "1865-11-21",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 83.9,
+   "alt": 18.15,
+   "sun_alt": -30.5,
+   "phase": 194.1,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1865-12-03T19:25Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-12-30",
+   "date_julian": "1865-12-18",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:15",
+   "lmt_end": "17:45",
+   "az": 86.4,
+   "alt": 19.91,
+   "sun_alt": -10.9,
+   "phase": 159.2,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1865-12-30T17:20Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-12-31",
+   "date_julian": "1865-12-19",
+   "lmt_start": "17:15",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:45",
+   "az": 83.8,
+   "alt": 17.89,
+   "sun_alt": -17.2,
+   "phase": 173.0,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1865-12-31T18:05Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-11-18",
+   "date_julian": "1850-11-06",
+   "lmt_start": "17:25",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:55",
+   "az": 96.4,
+   "alt": 18.17,
+   "sun_alt": -18.4,
+   "phase": 168.2,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1850-11-18T18:15Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-11-05",
+   "date_julian": "1854-10-24",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:55",
+   "lmt_end": "19:40",
+   "az": 83.6,
+   "alt": 18.29,
+   "sun_alt": -22.7,
+   "phase": 190.9,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1854-11-05T19:00Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-01-19",
+   "date_julian": "1859-01-07",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:15",
+   "az": 83.8,
+   "alt": 18.53,
+   "sun_alt": -27.5,
+   "phase": 191.7,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1859-01-19T19:35Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-01-05",
+   "date_julian": "1862-12-24",
+   "lmt_start": "18:15",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:45",
+   "az": 83.6,
+   "alt": 17.84,
+   "sun_alt": -25.5,
+   "phase": 187.1,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1863-01-05T19:05Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-11-02",
+   "date_julian": "1865-10-21",
+   "lmt_start": "17:35",
+   "lmt_mid": "18:20",
+   "lmt_end": "19:05",
+   "az": 96.3,
+   "alt": 18.04,
+   "sun_alt": -16.8,
+   "phase": 171.9,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1865-11-02T18:25Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-12-04",
+   "date_julian": "1865-11-22",
+   "lmt_start": "19:35",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:20",
+   "az": 80.9,
+   "alt": 14.92,
+   "sun_alt": -36.6,
+   "phase": 207.8,
+   "illum": 0.94,
+   "minutes": 50,
+   "ut_mid": "1865-12-04T20:05Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-01-26",
+   "date_julian": "1850-01-14",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:45",
+   "lmt_end": "18:05",
+   "az": 87.9,
+   "alt": 21.82,
+   "sun_alt": -10.1,
+   "phase": 161.7,
+   "illum": 0.97,
+   "minutes": 50,
+   "ut_mid": "1850-01-26T17:50Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-11-26",
+   "date_julian": "1852-11-14",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:15",
+   "lmt_end": "19:00",
+   "az": 83.3,
+   "alt": 18.12,
+   "sun_alt": -20.2,
+   "phase": 179.8,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1852-11-26T18:20Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-11-29",
+   "date_julian": "1857-11-17",
+   "lmt_start": "16:35",
+   "lmt_mid": "16:55",
+   "lmt_end": "17:10",
+   "az": 88.5,
+   "alt": 22.32,
+   "sun_alt": -8.8,
+   "phase": 155.0,
+   "illum": 0.95,
+   "minutes": 40,
+   "ut_mid": "1857-11-29T17:00Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-01-29",
+   "date_julian": "1858-01-17",
+   "lmt_start": "18:15",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:50",
+   "az": 83.2,
+   "alt": 18.0,
+   "sun_alt": -21.4,
+   "phase": 185.5,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1858-01-29T19:10Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-01-10",
+   "date_julian": "1864-12-29",
+   "lmt_start": "16:55",
+   "lmt_mid": "17:35",
+   "lmt_end": "18:15",
+   "az": 84.0,
+   "alt": 18.64,
+   "sun_alt": -12.0,
+   "phase": 165.6,
+   "illum": 0.98,
+   "minutes": 85,
+   "ut_mid": "1865-01-10T17:40Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-01-29",
+   "date_julian": "1850-01-17",
+   "lmt_start": "20:20",
+   "lmt_mid": "21:05",
+   "lmt_end": "21:50",
+   "az": 97.6,
+   "alt": 18.04,
+   "sun_alt": -39.0,
+   "phase": 205.6,
+   "illum": 0.95,
+   "minutes": 95,
+   "ut_mid": "1850-01-29T21:10Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-03-13",
+   "date_julian": "1854-03-01",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:25",
+   "az": 101.0,
+   "alt": 22.17,
+   "sun_alt": -10.0,
+   "phase": 168.5,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1854-03-13T19:10Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-02-02",
+   "date_julian": "1855-01-21",
+   "lmt_start": "18:25",
+   "lmt_mid": "19:15",
+   "lmt_end": "20:00",
+   "az": 83.1,
+   "alt": 18.43,
+   "sun_alt": -22.0,
+   "phase": 187.1,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1855-02-02T19:20Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-11-10",
+   "date_julian": "1856-10-29",
+   "lmt_start": "16:55",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:05",
+   "az": 98.9,
+   "alt": 19.22,
+   "sun_alt": -11.1,
+   "phase": 157.0,
+   "illum": 0.96,
+   "minutes": 75,
+   "ut_mid": "1856-11-10T17:35Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-02-08",
+   "date_julian": "1857-01-27",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:20",
+   "az": 83.0,
+   "alt": 18.29,
+   "sun_alt": -14.3,
+   "phase": 177.4,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1857-02-08T18:40Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-01-09",
+   "date_julian": "1859-12-28",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:25",
+   "az": 82.4,
+   "alt": 17.98,
+   "sun_alt": -30.9,
+   "phase": 196.4,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1860-01-09T19:45Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-12-29",
+   "date_julian": "1860-12-17",
+   "lmt_start": "19:10",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:45",
+   "az": 83.0,
+   "alt": 18.55,
+   "sun_alt": -35.5,
+   "phase": 201.4,
+   "illum": 0.97,
+   "minutes": 100,
+   "ut_mid": "1860-12-29T20:05Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-11-14",
+   "date_julian": "1864-11-02",
+   "lmt_start": "18:25",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:55",
+   "az": 83.2,
+   "alt": 18.05,
+   "sun_alt": -27.0,
+   "phase": 193.9,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1864-11-14T19:15Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-12-18",
+   "date_julian": "1850-12-06",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:40",
+   "az": 82.6,
+   "alt": 18.03,
+   "sun_alt": -17.7,
+   "phase": 173.8,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1850-12-18T18:00Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-02-22",
+   "date_julian": "1853-02-10",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:25",
+   "lmt_end": "18:40",
+   "az": 89.7,
+   "alt": 22.33,
+   "sun_alt": -9.1,
+   "phase": 166.7,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1853-02-22T18:30Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-12-13",
+   "date_julian": "1853-12-01",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:05",
+   "lmt_end": "17:35",
+   "az": 84.5,
+   "alt": 20.03,
+   "sun_alt": -10.7,
+   "phase": 160.1,
+   "illum": 0.97,
+   "minutes": 65,
+   "ut_mid": "1853-12-13T17:10Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-02-12",
+   "date_julian": "1854-01-31",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:15",
+   "az": 83.7,
+   "alt": 18.96,
+   "sun_alt": -13.3,
+   "phase": 176.0,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1854-02-12T18:40Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-02-21",
+   "date_julian": "1856-02-09",
+   "lmt_start": "19:25",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:55",
+   "az": 98.4,
+   "alt": 18.02,
+   "sun_alt": -25.3,
+   "phase": 190.2,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1856-02-21T20:15Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-03-09",
+   "date_julian": "1857-02-25",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:35",
+   "az": 101.4,
+   "alt": 20.54,
+   "sun_alt": -11.0,
+   "phase": 170.1,
+   "illum": 0.99,
+   "minutes": 65,
+   "ut_mid": "1857-03-09T19:10Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-02-07",
+   "date_julian": "1860-01-26",
+   "lmt_start": "19:15",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:50",
+   "az": 98.2,
+   "alt": 18.25,
+   "sun_alt": -28.3,
+   "phase": 190.4,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1860-02-07T20:10Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-11-06",
+   "date_julian": "1862-10-25",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:15",
+   "lmt_end": "19:00",
+   "az": 82.7,
+   "alt": 18.06,
+   "sun_alt": -16.9,
+   "phase": 182.6,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1862-11-06T18:20Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-11-24",
+   "date_julian": "1863-11-12",
+   "lmt_start": "16:55",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:25",
+   "az": 82.8,
+   "alt": 17.99,
+   "sun_alt": -14.7,
+   "phase": 172.6,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1863-11-24T17:45Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-11-11",
+   "date_julian": "1864-10-30",
+   "lmt_start": "16:55",
+   "lmt_mid": "17:25",
+   "lmt_end": "17:55",
+   "az": 101.2,
+   "alt": 20.33,
+   "sun_alt": -10.6,
+   "phase": 153.4,
+   "illum": 0.95,
+   "minutes": 65,
+   "ut_mid": "1864-11-11T17:30Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-11-15",
+   "date_julian": "1864-11-03",
+   "lmt_start": "19:15",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:50",
+   "az": 82.6,
+   "alt": 18.41,
+   "sun_alt": -35.3,
+   "phase": 207.0,
+   "illum": 0.95,
+   "minutes": 100,
+   "ut_mid": "1864-11-15T20:10Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-01-17",
+   "date_julian": "1851-01-05",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:20",
+   "az": 81.6,
+   "alt": 17.82,
+   "sun_alt": -19.6,
+   "phase": 181.2,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1851-01-17T18:40Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-01-08",
+   "date_julian": "1851-12-27",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:40",
+   "az": 81.4,
+   "alt": 17.94,
+   "sun_alt": -33.4,
+   "phase": 200.6,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1852-01-08T20:00Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-03-02",
+   "date_julian": "1855-02-18",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:55",
+   "az": 93.4,
+   "alt": 22.42,
+   "sun_alt": -9.3,
+   "phase": 167.4,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1855-03-02T18:45Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-12-25",
+   "date_julian": "1863-12-13",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:55",
+   "lmt_end": "19:40",
+   "az": 82.5,
+   "alt": 18.08,
+   "sun_alt": -26.1,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1863-12-25T19:00Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-12-12",
+   "date_julian": "1864-11-30",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:35",
+   "az": 82.5,
+   "alt": 18.16,
+   "sun_alt": -17.1,
+   "phase": 173.1,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1864-12-12T17:55Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-12-13",
+   "date_julian": "1864-12-01",
+   "lmt_start": "17:55",
+   "lmt_mid": "18:45",
+   "lmt_end": "19:30",
+   "az": 82.5,
+   "alt": 18.18,
+   "sun_alt": -25.3,
+   "phase": 186.0,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1864-12-13T18:50Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-02-19",
+   "date_julian": "1856-02-07",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:35",
+   "az": 86.9,
+   "alt": 22.19,
+   "sun_alt": -9.3,
+   "phase": 167.5,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1856-02-19T18:25Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-12-08",
+   "date_julian": "1851-11-26",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:20",
+   "lmt_end": "19:05",
+   "az": 81.3,
+   "alt": 18.25,
+   "sun_alt": -21.6,
+   "phase": 181.5,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1851-12-08T18:25Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-02-14",
+   "date_julian": "1854-02-02",
+   "lmt_start": "20:05",
+   "lmt_mid": "20:55",
+   "lmt_end": "21:40",
+   "az": 99.1,
+   "alt": 18.28,
+   "sun_alt": -33.4,
+   "phase": 200.6,
+   "illum": 0.97,
+   "minutes": 100,
+   "ut_mid": "1854-02-14T21:00Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-12-08",
+   "date_julian": "1862-11-26",
+   "lmt_start": "19:20",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:55",
+   "az": 81.3,
+   "alt": 18.27,
+   "sun_alt": -38.2,
+   "phase": 207.3,
+   "illum": 0.94,
+   "minutes": 100,
+   "ut_mid": "1862-12-08T20:15Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-12-19",
+   "date_julian": "1850-12-07",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:35",
+   "az": 80.7,
+   "alt": 18.25,
+   "sun_alt": -25.8,
+   "phase": 187.9,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1850-12-19T18:55Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-12-20",
+   "date_julian": "1850-12-08",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:35",
+   "az": 80.5,
+   "alt": 17.83,
+   "sun_alt": -34.9,
+   "phase": 202.2,
+   "illum": 0.96,
+   "minutes": 95,
+   "ut_mid": "1850-12-20T19:55Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-01-16",
+   "date_julian": "1851-01-04",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:15",
+   "az": 82.4,
+   "alt": 19.67,
+   "sun_alt": -11.7,
+   "phase": 166.6,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1851-01-16T17:45Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-01-25",
+   "date_julian": "1853-01-13",
+   "lmt_start": "18:15",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:50",
+   "az": 81.1,
+   "alt": 18.32,
+   "sun_alt": -22.2,
+   "phase": 186.9,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1853-01-25T19:10Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-02-27",
+   "date_julian": "1858-02-15",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:25",
+   "lmt_end": "20:10",
+   "az": 99.4,
+   "alt": 18.14,
+   "sun_alt": -16.9,
+   "phase": 178.7,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1858-02-27T19:30Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-02-17",
+   "date_julian": "1859-02-05",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:35",
+   "az": 99.5,
+   "alt": 18.21,
+   "sun_alt": -23.4,
+   "phase": 185.3,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1859-02-17T19:55Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-11-26",
+   "date_julian": "1860-11-14",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:20",
+   "az": 85.2,
+   "alt": 21.84,
+   "sun_alt": -9.3,
+   "phase": 159.6,
+   "illum": 0.97,
+   "minutes": 45,
+   "ut_mid": "1860-11-26T17:05Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-11-16",
+   "date_julian": "1861-11-04",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:10",
+   "az": 82.3,
+   "alt": 19.02,
+   "sun_alt": -12.2,
+   "phase": 171.2,
+   "illum": 0.99,
+   "minutes": 85,
+   "ut_mid": "1861-11-16T17:35Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-01-15",
+   "date_julian": "1862-01-03",
+   "lmt_start": "17:25",
+   "lmt_mid": "18:15",
+   "lmt_end": "19:00",
+   "az": 81.7,
+   "alt": 18.36,
+   "sun_alt": -16.9,
+   "phase": 176.3,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1862-01-15T18:20Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-11-25",
+   "date_julian": "1863-11-13",
+   "lmt_start": "17:35",
+   "lmt_mid": "18:25",
+   "lmt_end": "19:10",
+   "az": 80.6,
+   "alt": 18.19,
+   "sun_alt": -21.6,
+   "phase": 184.6,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1863-11-25T18:30Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-11-16",
+   "date_julian": "1853-11-04",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:35",
+   "az": 80.4,
+   "alt": 18.28,
+   "sun_alt": -24.2,
+   "phase": 191.3,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1853-11-16T18:55Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-12-24",
+   "date_julian": "1863-12-12",
+   "lmt_start": "17:10",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:45",
+   "az": 80.5,
+   "alt": 18.24,
+   "sun_alt": -18.0,
+   "phase": 176.0,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1863-12-24T18:05Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-02-21",
+   "date_julian": "1864-02-09",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:30",
+   "az": 100.8,
+   "alt": 18.82,
+   "sun_alt": -13.3,
+   "phase": 170.0,
+   "illum": 0.99,
+   "minutes": 90,
+   "ut_mid": "1864-02-21T18:55Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-02-10",
+   "date_julian": "1865-01-29",
+   "lmt_start": "18:45",
+   "lmt_mid": "19:35",
+   "lmt_end": "20:20",
+   "az": 100.7,
+   "alt": 18.67,
+   "sun_alt": -22.8,
+   "phase": 181.5,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1865-02-10T19:40Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-02-04",
+   "date_julian": "1852-01-23",
+   "lmt_start": "17:35",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:20",
+   "az": 84.7,
+   "alt": 21.97,
+   "sun_alt": -10.3,
+   "phase": 166.1,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1852-02-04T18:05Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-12-24",
+   "date_julian": "1852-12-12",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:05",
+   "lmt_end": "17:30",
+   "az": 83.4,
+   "alt": 20.65,
+   "sun_alt": -10.1,
+   "phase": 159.4,
+   "illum": 0.97,
+   "minutes": 60,
+   "ut_mid": "1852-12-24T17:10Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-12-04",
+   "date_julian": "1862-11-22",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:05",
+   "lmt_end": "17:35",
+   "az": 82.7,
+   "alt": 20.1,
+   "sun_alt": -10.5,
+   "phase": 162.6,
+   "illum": 0.98,
+   "minutes": 65,
+   "ut_mid": "1862-12-04T17:10Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-11-26",
+   "date_julian": "1863-11-14",
+   "lmt_start": "18:25",
+   "lmt_mid": "19:15",
+   "lmt_end": "20:00",
+   "az": 80.1,
+   "alt": 18.3,
+   "sun_alt": -29.3,
+   "phase": 196.4,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1863-11-26T19:20Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-02-26",
+   "date_julian": "1850-02-14",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:40",
+   "az": 101.5,
+   "alt": 18.22,
+   "sun_alt": -21.6,
+   "phase": 184.5,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1850-02-26T20:00Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-02-24",
+   "date_julian": "1853-02-12",
+   "lmt_start": "19:45",
+   "lmt_mid": "20:35",
+   "lmt_end": "21:20",
+   "az": 101.4,
+   "alt": 18.21,
+   "sun_alt": -27.8,
+   "phase": 193.9,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1853-02-24T20:40Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-12-03",
+   "date_julian": "1854-11-21",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:20",
+   "lmt_end": "18:05",
+   "az": 78.8,
+   "alt": 17.71,
+   "sun_alt": -12.6,
+   "phase": 170.5,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1854-12-03T17:25Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-02-26",
+   "date_julian": "1858-02-14",
+   "lmt_start": "18:15",
+   "lmt_mid": "18:35",
+   "lmt_end": "18:50",
+   "az": 95.0,
+   "alt": 22.81,
+   "sun_alt": -9.6,
+   "phase": 165.5,
+   "illum": 0.98,
+   "minutes": 40,
+   "ut_mid": "1858-02-26T18:40Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-11-07",
+   "date_julian": "1862-10-26",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:35",
+   "az": 78.8,
+   "alt": 17.8,
+   "sun_alt": -22.5,
+   "phase": 193.9,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1862-11-07T18:55Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-02-04",
+   "date_julian": "1863-01-23",
+   "lmt_start": "19:20",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:55",
+   "az": 101.5,
+   "alt": 18.13,
+   "sun_alt": -29.7,
+   "phase": 190.3,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1863-02-04T20:15Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-12-23",
+   "date_julian": "1863-12-11",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:15",
+   "lmt_end": "17:50",
+   "az": 81.2,
+   "alt": 19.22,
+   "sun_alt": -11.6,
+   "phase": 164.4,
+   "illum": 0.98,
+   "minutes": 80,
+   "ut_mid": "1863-12-23T17:20Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-03-16",
+   "date_julian": "1851-03-04",
+   "lmt_start": "18:45",
+   "lmt_mid": "19:15",
+   "lmt_end": "19:40",
+   "az": 104.9,
+   "alt": 21.19,
+   "sun_alt": -10.7,
+   "phase": 169.4,
+   "illum": 0.99,
+   "minutes": 60,
+   "ut_mid": "1851-03-16T19:20Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-01-05",
+   "date_julian": "1851-12-24",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:15",
+   "lmt_end": "17:40",
+   "az": 83.0,
+   "alt": 20.99,
+   "sun_alt": -10.1,
+   "phase": 160.7,
+   "illum": 0.97,
+   "minutes": 60,
+   "ut_mid": "1852-01-05T17:20Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-01-25",
+   "date_julian": "1861-01-13",
+   "lmt_start": "17:15",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:20",
+   "az": 82.4,
+   "alt": 20.49,
+   "sun_alt": -11.0,
+   "phase": 167.4,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1861-01-25T17:55Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-02-14",
+   "date_julian": "1862-02-02",
+   "lmt_start": "18:45",
+   "lmt_mid": "19:35",
+   "lmt_end": "20:25",
+   "az": 101.2,
+   "alt": 18.1,
+   "sun_alt": -21.9,
+   "phase": 181.4,
+   "illum": 1.0,
+   "minutes": 105,
+   "ut_mid": "1862-02-14T19:40Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-01-04",
+   "date_julian": "1862-12-23",
+   "lmt_start": "17:15",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:45",
+   "az": 79.6,
+   "alt": 17.85,
+   "sun_alt": -16.7,
+   "phase": 175.7,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1863-01-04T18:05Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-11-27",
+   "date_julian": "1852-11-15",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:45",
+   "lmt_end": "19:30",
+   "az": 78.2,
+   "alt": 17.7,
+   "sun_alt": -24.9,
+   "phase": 191.1,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1852-11-27T18:50Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-01-15",
+   "date_julian": "1854-01-03",
+   "lmt_start": "18:45",
+   "lmt_mid": "19:35",
+   "lmt_end": "20:20",
+   "az": 79.1,
+   "alt": 18.39,
+   "sun_alt": -29.0,
+   "phase": 196.0,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1854-01-15T19:40Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-11-03",
+   "date_julian": "1854-10-22",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:15",
+   "lmt_end": "19:00",
+   "az": 101.0,
+   "alt": 18.0,
+   "sun_alt": -16.2,
+   "phase": 166.5,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1854-11-03T18:20Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-01-05",
+   "date_julian": "1854-12-24",
+   "lmt_start": "19:25",
+   "lmt_mid": "20:15",
+   "lmt_end": "21:00",
+   "az": 78.2,
+   "alt": 17.98,
+   "sun_alt": -36.8,
+   "phase": 207.2,
+   "illum": 0.94,
+   "minutes": 100,
+   "ut_mid": "1855-01-05T20:20Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-02-10",
+   "date_julian": "1857-01-29",
+   "lmt_start": "20:15",
+   "lmt_mid": "21:05",
+   "lmt_end": "21:50",
+   "az": 102.1,
+   "alt": 18.23,
+   "sun_alt": -35.8,
+   "phase": 201.9,
+   "illum": 0.96,
+   "minutes": 100,
+   "ut_mid": "1857-02-10T21:10Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-01-01",
+   "date_julian": "1857-12-20",
+   "lmt_start": "19:25",
+   "lmt_mid": "20:15",
+   "lmt_end": "21:00",
+   "az": 79.3,
+   "alt": 18.25,
+   "sun_alt": -37.3,
+   "phase": 206.8,
+   "illum": 0.95,
+   "minutes": 100,
+   "ut_mid": "1858-01-01T20:20Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-01-07",
+   "date_julian": "1851-12-26",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:35",
+   "az": 78.9,
+   "alt": 18.52,
+   "sun_alt": -23.7,
+   "phase": 186.9,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1852-01-07T18:55Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-11-02",
+   "date_julian": "1857-10-21",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:15",
+   "az": 78.1,
+   "alt": 17.83,
+   "sun_alt": -18.3,
+   "phase": 190.5,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1857-11-02T18:35Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-02-24",
+   "date_julian": "1861-02-12",
+   "lmt_start": "18:25",
+   "lmt_mid": "19:15",
+   "lmt_end": "20:00",
+   "az": 102.6,
+   "alt": 18.61,
+   "sun_alt": -16.1,
+   "phase": 174.6,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1861-02-24T19:20Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-12-07",
+   "date_julian": "1862-11-25",
+   "lmt_start": "18:25",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:55",
+   "az": 77.9,
+   "alt": 17.89,
+   "sun_alt": -29.1,
+   "phase": 196.0,
+   "illum": 0.98,
+   "minutes": 95,
+   "ut_mid": "1862-12-07T19:15Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-12-22",
+   "date_julian": "1863-12-10",
+   "lmt_start": "16:35",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:05",
+   "az": 86.6,
+   "alt": 22.38,
+   "sun_alt": -8.3,
+   "phase": 152.8,
+   "illum": 0.94,
+   "minutes": 35,
+   "ut_mid": "1863-12-22T16:55Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-01-25",
+   "date_julian": "1864-01-13",
+   "lmt_start": "20:05",
+   "lmt_mid": "20:55",
+   "lmt_end": "21:40",
+   "az": 102.3,
+   "alt": 18.25,
+   "sun_alt": -38.7,
+   "phase": 201.3,
+   "illum": 0.97,
+   "minutes": 100,
+   "ut_mid": "1864-01-25T21:00Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-01-11",
+   "date_julian": "1856-12-30",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:25",
+   "az": 78.5,
+   "alt": 18.31,
+   "sun_alt": -30.4,
+   "phase": 198.0,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1857-01-11T19:45Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-12-18",
+   "date_julian": "1861-12-06",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 78.5,
+   "alt": 18.19,
+   "sun_alt": -30.4,
+   "phase": 196.5,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1861-12-18T19:25Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-12-09",
+   "date_julian": "1851-11-27",
+   "lmt_start": "18:15",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:50",
+   "az": 78.4,
+   "alt": 18.19,
+   "sun_alt": -28.4,
+   "phase": 194.1,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1851-12-09T19:10Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-01-06",
+   "date_julian": "1851-12-25",
+   "lmt_start": "16:55",
+   "lmt_mid": "17:45",
+   "lmt_end": "18:30",
+   "az": 77.5,
+   "alt": 17.93,
+   "sun_alt": -14.2,
+   "phase": 173.5,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1852-01-06T17:50Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-12-28",
+   "date_julian": "1852-12-16",
+   "lmt_start": "19:20",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:55",
+   "az": 78.2,
+   "alt": 18.31,
+   "sun_alt": -37.1,
+   "phase": 206.8,
+   "illum": 0.95,
+   "minutes": 100,
+   "ut_mid": "1852-12-28T20:15Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-11-13",
+   "date_julian": "1853-11-01",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:45",
+   "lmt_end": "18:30",
+   "az": 101.9,
+   "alt": 17.89,
+   "sun_alt": -13.9,
+   "phase": 157.8,
+   "illum": 0.96,
+   "minutes": 95,
+   "ut_mid": "1853-11-13T17:50Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-01-22",
+   "date_julian": "1856-01-10",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:55",
+   "lmt_end": "19:40",
+   "az": 77.3,
+   "alt": 18.21,
+   "sun_alt": -21.6,
+   "phase": 187.3,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1856-01-22T19:00Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-03-06",
+   "date_julian": "1860-02-23",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:45",
+   "az": 106.2,
+   "alt": 19.86,
+   "sun_alt": -12.5,
+   "phase": 169.6,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1860-03-06T19:15Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-11-08",
+   "date_julian": "1862-10-27",
+   "lmt_start": "18:45",
+   "lmt_mid": "19:35",
+   "lmt_end": "20:20",
+   "az": 77.3,
+   "alt": 18.1,
+   "sun_alt": -29.4,
+   "phase": 205.1,
+   "illum": 0.95,
+   "minutes": 100,
+   "ut_mid": "1862-11-08T19:40Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-12-05",
+   "date_julian": "1862-11-23",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:15",
+   "az": 77.3,
+   "alt": 17.82,
+   "sun_alt": -14.1,
+   "phase": 173.7,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1862-12-05T17:35Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-01-03",
+   "date_julian": "1862-12-22",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:50",
+   "az": 80.2,
+   "alt": 20.12,
+   "sun_alt": -11.1,
+   "phase": 164.6,
+   "illum": 0.98,
+   "minutes": 70,
+   "ut_mid": "1863-01-03T17:25Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-11-07",
+   "date_julian": "1851-10-26",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:25",
+   "lmt_end": "19:10",
+   "az": 103.4,
+   "alt": 18.06,
+   "sun_alt": -18.6,
+   "phase": 166.4,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1851-11-07T18:30Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-12-10",
+   "date_julian": "1851-11-28",
+   "lmt_start": "19:10",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:45",
+   "az": 77.9,
+   "alt": 18.27,
+   "sun_alt": -36.7,
+   "phase": 207.0,
+   "illum": 0.95,
+   "minutes": 100,
+   "ut_mid": "1851-12-10T20:05Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-11-23",
+   "date_julian": "1855-11-11",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:35",
+   "az": 77.9,
+   "alt": 18.28,
+   "sun_alt": -16.1,
+   "phase": 179.0,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1855-11-23T17:55Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-11-12",
+   "date_julian": "1856-10-31",
+   "lmt_start": "17:25",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:55",
+   "az": 77.2,
+   "alt": 17.95,
+   "sun_alt": -17.5,
+   "phase": 185.4,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1856-11-12T18:15Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-11-10",
+   "date_julian": "1859-10-29",
+   "lmt_start": "17:05",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:40",
+   "az": 77.6,
+   "alt": 18.19,
+   "sun_alt": -14.7,
+   "phase": 182.0,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1859-11-10T18:00Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-12-06",
+   "date_julian": "1862-11-24",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:20",
+   "lmt_end": "19:05",
+   "az": 77.2,
+   "alt": 18.25,
+   "sun_alt": -21.6,
+   "phase": 184.9,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1862-12-06T18:25Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-02-08",
+   "date_julian": "1865-01-27",
+   "lmt_start": "17:40",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:10",
+   "az": 94.9,
+   "alt": 22.56,
+   "sun_alt": -8.3,
+   "phase": 158.2,
+   "illum": 0.96,
+   "minutes": 35,
+   "ut_mid": "1865-02-08T18:00Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-11-01",
+   "date_julian": "1865-10-20",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:35",
+   "az": 105.6,
+   "alt": 19.21,
+   "sun_alt": -12.7,
+   "phase": 157.5,
+   "illum": 0.96,
+   "minutes": 90,
+   "ut_mid": "1865-11-01T18:00Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-12-25",
+   "date_julian": "1852-12-13",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:25",
+   "lmt_end": "18:10",
+   "az": 76.5,
+   "alt": 18.03,
+   "sun_alt": -12.8,
+   "phase": 170.7,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1852-12-25T17:30Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-01-24",
+   "date_julian": "1853-01-12",
+   "lmt_start": "17:15",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:40",
+   "az": 77.4,
+   "alt": 18.67,
+   "sun_alt": -12.7,
+   "phase": 174.1,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1853-01-24T18:05Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-12-14",
+   "date_julian": "1853-12-02",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:20",
+   "lmt_end": "18:05",
+   "az": 76.6,
+   "alt": 17.77,
+   "sun_alt": -12.8,
+   "phase": 171.0,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1853-12-14T17:25Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-11-06",
+   "date_julian": "1854-10-25",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 76.6,
+   "alt": 17.76,
+   "sun_alt": -26.7,
+   "phase": 202.6,
+   "illum": 0.96,
+   "minutes": 95,
+   "ut_mid": "1854-11-06T19:25Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-11-20",
+   "date_julian": "1858-11-08",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:10",
+   "az": 77.4,
+   "alt": 19.02,
+   "sun_alt": -12.8,
+   "phase": 174.9,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1858-11-20T17:35Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-11-17",
+   "date_julian": "1861-11-05",
+   "lmt_start": "17:10",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:45",
+   "az": 77.4,
+   "alt": 18.38,
+   "sun_alt": -16.8,
+   "phase": 182.3,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1861-11-17T18:05Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-01-14",
+   "date_julian": "1862-01-02",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:30",
+   "lmt_end": "17:55",
+   "az": 81.0,
+   "alt": 21.22,
+   "sun_alt": -10.6,
+   "phase": 164.4,
+   "illum": 0.98,
+   "minutes": 60,
+   "ut_mid": "1862-01-14T17:35Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-11-17",
+   "date_julian": "1850-11-05",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:45",
+   "lmt_end": "18:30",
+   "az": 104.0,
+   "alt": 18.17,
+   "sun_alt": -14.5,
+   "phase": 155.5,
+   "illum": 0.96,
+   "minutes": 95,
+   "ut_mid": "1850-11-17T17:50Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-11-28",
+   "date_julian": "1852-11-16",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:15",
+   "az": 76.1,
+   "alt": 18.35,
+   "sun_alt": -31.8,
+   "phase": 202.6,
+   "illum": 0.96,
+   "minutes": 100,
+   "ut_mid": "1852-11-28T19:35Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-02-01",
+   "date_julian": "1855-01-20",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:15",
+   "lmt_end": "18:55",
+   "az": 78.0,
+   "alt": 19.21,
+   "sun_alt": -13.2,
+   "phase": 175.8,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1855-02-01T18:20Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-03-14",
+   "date_julian": "1854-03-02",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:45",
+   "az": 105.4,
+   "alt": 18.21,
+   "sun_alt": -17.0,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 105,
+   "ut_mid": "1854-03-14T20:00Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-11-27",
+   "date_julian": "1860-11-15",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:55",
+   "az": 77.6,
+   "alt": 19.76,
+   "sun_alt": -12.2,
+   "phase": 171.2,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1860-11-27T17:25Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-12-28",
+   "date_julian": "1860-12-16",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:30",
+   "az": 76.0,
+   "alt": 17.87,
+   "sun_alt": -23.5,
+   "phase": 188.0,
+   "illum": 1.0,
+   "minutes": 105,
+   "ut_mid": "1860-12-28T18:45Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-12-15",
+   "date_julian": "1861-12-03",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:20",
+   "az": 79.5,
+   "alt": 21.41,
+   "sun_alt": -10.0,
+   "phase": 162.1,
+   "illum": 0.98,
+   "minutes": 50,
+   "ut_mid": "1861-12-15T17:05Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-11-27",
+   "date_julian": "1863-11-15",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:40",
+   "lmt_end": "19:55",
+   "az": 75.9,
+   "alt": 14.17,
+   "sun_alt": -33.1,
+   "phase": 207.8,
+   "illum": 0.94,
+   "minutes": 40,
+   "ut_mid": "1863-11-27T19:45Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-11-21",
+   "date_julian": "1850-11-09",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:35",
+   "lmt_end": "19:50",
+   "az": 75.5,
+   "alt": 13.47,
+   "sun_alt": -31.7,
+   "phase": 207.9,
+   "illum": 0.94,
+   "minutes": 35,
+   "ut_mid": "1850-11-21T19:40Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-02-17",
+   "date_julian": "1851-02-05",
+   "lmt_start": "20:40",
+   "lmt_mid": "21:30",
+   "lmt_end": "22:20",
+   "az": 105.9,
+   "alt": 18.35,
+   "sun_alt": -37.2,
+   "phase": 204.9,
+   "illum": 0.95,
+   "minutes": 105,
+   "ut_mid": "1851-02-17T21:35Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-12-26",
+   "date_julian": "1852-12-14",
+   "lmt_start": "17:20",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:55",
+   "az": 74.6,
+   "alt": 17.86,
+   "sun_alt": -19.2,
+   "phase": 182.4,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1852-12-26T18:15Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-12-27",
+   "date_julian": "1852-12-15",
+   "lmt_start": "18:15",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:50",
+   "az": 75.0,
+   "alt": 17.91,
+   "sun_alt": -27.4,
+   "phase": 194.4,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1852-12-27T19:10Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-11-17",
+   "date_julian": "1853-11-05",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:05",
+   "az": 75.4,
+   "alt": 17.89,
+   "sun_alt": -28.9,
+   "phase": 202.3,
+   "illum": 0.96,
+   "minutes": 95,
+   "ut_mid": "1853-11-17T19:25Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-01-28",
+   "date_julian": "1858-01-16",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:30",
+   "az": 77.5,
+   "alt": 19.89,
+   "sun_alt": -11.1,
+   "phase": 171.5,
+   "illum": 0.99,
+   "minutes": 75,
+   "ut_mid": "1858-01-28T18:00Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-01-08",
+   "date_julian": "1859-12-27",
+   "lmt_start": "17:25",
+   "lmt_mid": "18:15",
+   "lmt_end": "19:05",
+   "az": 74.9,
+   "alt": 17.95,
+   "sun_alt": -18.3,
+   "phase": 181.7,
+   "illum": 1.0,
+   "minutes": 105,
+   "ut_mid": "1860-01-08T18:20Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-12-17",
+   "date_julian": "1861-12-05",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:20",
+   "lmt_end": "19:05",
+   "az": 75.6,
+   "alt": 18.33,
+   "sun_alt": -21.4,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1861-12-17T18:25Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-03-06",
+   "date_julian": "1852-02-23",
+   "lmt_start": "19:40",
+   "lmt_mid": "20:30",
+   "lmt_end": "21:15",
+   "az": 106.3,
+   "alt": 18.64,
+   "sun_alt": -24.1,
+   "phase": 189.0,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1852-03-06T20:35Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-03-20",
+   "date_julian": "1856-03-08",
+   "lmt_start": "18:55",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:00",
+   "az": 109.3,
+   "alt": 20.72,
+   "sun_alt": -11.6,
+   "phase": 170.8,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1856-03-20T19:35Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-02-20",
+   "date_julian": "1864-02-08",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:15",
+   "lmt_end": "18:25",
+   "az": 100.1,
+   "alt": 22.95,
+   "sun_alt": -8.3,
+   "phase": 158.8,
+   "illum": 0.97,
+   "minutes": 30,
+   "ut_mid": "1864-02-20T18:20Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-01-23",
+   "date_julian": "1853-01-11",
+   "lmt_start": "17:15",
+   "lmt_mid": "17:30",
+   "lmt_end": "17:40",
+   "az": 81.1,
+   "alt": 22.99,
+   "sun_alt": -8.6,
+   "phase": 162.0,
+   "illum": 0.98,
+   "minutes": 30,
+   "ut_mid": "1853-01-23T17:35Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-03-04",
+   "date_julian": "1855-02-20",
+   "lmt_start": "19:45",
+   "lmt_mid": "20:35",
+   "lmt_end": "21:20",
+   "az": 106.5,
+   "alt": 18.5,
+   "sun_alt": -25.6,
+   "phase": 190.5,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1855-03-04T20:40Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-11-30",
+   "date_julian": "1857-11-18",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:45",
+   "az": 76.7,
+   "alt": 19.53,
+   "sun_alt": -11.0,
+   "phase": 169.4,
+   "illum": 0.99,
+   "minutes": 75,
+   "ut_mid": "1857-11-30T17:15Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-01-18",
+   "date_julian": "1859-01-06",
+   "lmt_start": "17:10",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:45",
+   "az": 75.1,
+   "alt": 18.28,
+   "sun_alt": -14.1,
+   "phase": 176.6,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1859-01-18T18:05Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-12-08",
+   "date_julian": "1859-11-26",
+   "lmt_start": "16:35",
+   "lmt_mid": "16:55",
+   "lmt_end": "17:10",
+   "az": 79.6,
+   "alt": 22.25,
+   "sun_alt": -9.3,
+   "phase": 161.5,
+   "illum": 0.97,
+   "minutes": 40,
+   "ut_mid": "1859-12-08T17:00Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-02-11",
+   "date_julian": "1865-01-30",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:25",
+   "az": 107.6,
+   "alt": 18.6,
+   "sun_alt": -32.1,
+   "phase": 193.0,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1865-02-11T20:45Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-03-24",
+   "date_julian": "1853-03-12",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:20",
+   "az": 108.9,
+   "alt": 19.39,
+   "sun_alt": -12.0,
+   "phase": 174.0,
+   "illum": 1.0,
+   "minutes": 85,
+   "ut_mid": "1853-03-24T19:45Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-01-14",
+   "date_julian": "1854-01-02",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:15",
+   "az": 74.6,
+   "alt": 18.14,
+   "sun_alt": -19.3,
+   "phase": 184.3,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1854-01-14T18:35Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-12-04",
+   "date_julian": "1854-11-22",
+   "lmt_start": "17:05",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:40",
+   "az": 74.0,
+   "alt": 18.02,
+   "sun_alt": -17.8,
+   "phase": 182.1,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1854-12-04T18:00Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-12-21",
+   "date_julian": "1855-12-09",
+   "lmt_start": "16:35",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:05",
+   "az": 79.2,
+   "alt": 22.25,
+   "sun_alt": -8.3,
+   "phase": 158.9,
+   "illum": 0.97,
+   "minutes": 35,
+   "ut_mid": "1855-12-21T16:55Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-12-10",
+   "date_julian": "1856-11-28",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:25",
+   "az": 77.4,
+   "alt": 20.85,
+   "sun_alt": -10.0,
+   "phase": 164.7,
+   "illum": 0.98,
+   "minutes": 55,
+   "ut_mid": "1856-12-10T17:05Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-11-18",
+   "date_julian": "1861-11-06",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:25",
+   "az": 74.8,
+   "alt": 18.14,
+   "sun_alt": -23.0,
+   "phase": 193.4,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1861-11-18T18:45Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-11-19",
+   "date_julian": "1861-11-07",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:15",
+   "az": 74.6,
+   "alt": 18.26,
+   "sun_alt": -30.7,
+   "phase": 204.8,
+   "illum": 0.95,
+   "minutes": 100,
+   "ut_mid": "1861-11-19T19:35Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-03-04",
+   "date_julian": "1863-02-20",
+   "lmt_start": "18:25",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:55",
+   "az": 107.5,
+   "alt": 18.51,
+   "sun_alt": -13.3,
+   "phase": 170.4,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1863-03-04T19:15Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-12-15",
+   "date_julian": "1853-12-03",
+   "lmt_start": "17:10",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:45",
+   "az": 73.7,
+   "alt": 18.12,
+   "sun_alt": -18.5,
+   "phase": 182.0,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1853-12-15T18:05Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-12-16",
+   "date_julian": "1861-12-04",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:25",
+   "lmt_end": "18:10",
+   "az": 74.5,
+   "alt": 18.25,
+   "sun_alt": -13.4,
+   "phase": 173.2,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1861-12-16T17:30Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-02-22",
+   "date_julian": "1864-02-10",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:40",
+   "az": 108.0,
+   "alt": 18.68,
+   "sun_alt": -22.8,
+   "phase": 181.4,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1864-02-22T20:00Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-01-09",
+   "date_julian": "1864-12-28",
+   "lmt_start": "16:55",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:20",
+   "az": 88.9,
+   "alt": 23.21,
+   "sun_alt": -8.6,
+   "phase": 153.4,
+   "illum": 0.95,
+   "minutes": 30,
+   "ut_mid": "1865-01-09T17:15Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-01-04",
+   "date_julian": "1854-12-23",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:10",
+   "lmt_end": "20:00",
+   "az": 73.1,
+   "alt": 17.77,
+   "sun_alt": -27.1,
+   "phase": 195.9,
+   "illum": 0.98,
+   "minutes": 105,
+   "ut_mid": "1855-01-04T19:15Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-02-07",
+   "date_julian": "1857-01-26",
+   "lmt_start": "17:40",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:05",
+   "az": 82.0,
+   "alt": 23.22,
+   "sun_alt": -8.6,
+   "phase": 165.0,
+   "illum": 0.98,
+   "minutes": 30,
+   "ut_mid": "1857-02-07T18:00Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-12-27",
+   "date_julian": "1860-12-15",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:20",
+   "az": 72.2,
+   "alt": 17.69,
+   "sun_alt": -13.3,
+   "phase": 175.0,
+   "illum": 1.0,
+   "minutes": 105,
+   "ut_mid": "1860-12-27T17:35Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-01-21",
+   "date_julian": "1864-01-09",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:25",
+   "lmt_end": "17:35",
+   "az": 88.5,
+   "alt": 23.36,
+   "sun_alt": -8.5,
+   "phase": 156.1,
+   "illum": 0.96,
+   "minutes": 30,
+   "ut_mid": "1864-01-21T17:30Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-12-17",
+   "date_julian": "1853-12-05",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:25",
+   "az": 73.2,
+   "alt": 18.4,
+   "sun_alt": -33.5,
+   "phase": 204.5,
+   "illum": 0.96,
+   "minutes": 100,
+   "ut_mid": "1853-12-17T19:45Z",
+   "fit": 0.46,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-03-10",
+   "date_julian": "1857-02-26",
+   "lmt_start": "19:15",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:50",
+   "az": 109.1,
+   "alt": 18.36,
+   "sun_alt": -19.5,
+   "phase": 181.8,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1857-03-10T20:10Z",
+   "fit": 0.46,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-11-11",
+   "date_julian": "1859-10-30",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:20",
+   "az": 72.6,
+   "alt": 18.29,
+   "sun_alt": -21.0,
+   "phase": 195.0,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1859-11-11T18:40Z",
+   "fit": 0.46,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-12-11",
+   "date_julian": "1859-11-29",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:25",
+   "lmt_end": "20:10",
+   "az": 72.6,
+   "alt": 18.22,
+   "sun_alt": -31.4,
+   "phase": 202.4,
+   "illum": 0.96,
+   "minutes": 100,
+   "ut_mid": "1859-12-11T19:30Z",
+   "fit": 0.46,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-01-13",
+   "date_julian": "1854-01-01",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:20",
+   "az": 73.8,
+   "alt": 19.2,
+   "sun_alt": -12.2,
+   "phase": 172.9,
+   "illum": 1.0,
+   "minutes": 85,
+   "ut_mid": "1854-01-13T17:45Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-01-31",
+   "date_julian": "1855-01-19",
+   "lmt_start": "17:25",
+   "lmt_mid": "17:40",
+   "lmt_end": "17:50",
+   "az": 78.7,
+   "alt": 23.06,
+   "sun_alt": -8.3,
+   "phase": 164.7,
+   "illum": 0.98,
+   "minutes": 30,
+   "ut_mid": "1855-01-31T17:45Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-01-21",
+   "date_julian": "1856-01-09",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:35",
+   "az": 73.4,
+   "alt": 19.18,
+   "sun_alt": -12.8,
+   "phase": 175.5,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1856-01-21T18:00Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-02-22",
+   "date_julian": "1856-02-10",
+   "lmt_start": "20:35",
+   "lmt_mid": "21:25",
+   "lmt_end": "22:10",
+   "az": 109.3,
+   "alt": 18.45,
+   "sun_alt": -35.1,
+   "phase": 201.6,
+   "illum": 0.96,
+   "minutes": 100,
+   "ut_mid": "1856-02-22T21:30Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-01-10",
+   "date_julian": "1856-12-29",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:20",
+   "lmt_end": "19:10",
+   "az": 71.4,
+   "alt": 17.63,
+   "sun_alt": -18.6,
+   "phase": 184.9,
+   "illum": 1.0,
+   "minutes": 105,
+   "ut_mid": "1857-01-10T18:25Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-12-21",
+   "date_julian": "1858-12-09",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:55",
+   "az": 72.3,
+   "alt": 18.19,
+   "sun_alt": -28.7,
+   "phase": 197.9,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1858-12-21T19:15Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-11-28",
+   "date_julian": "1860-11-16",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:35",
+   "az": 72.3,
+   "alt": 17.9,
+   "sun_alt": -16.7,
+   "phase": 183.1,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1860-11-28T17:55Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-12-16",
+   "date_julian": "1853-12-04",
+   "lmt_start": "17:55",
+   "lmt_mid": "18:45",
+   "lmt_end": "19:30",
+   "az": 72.2,
+   "alt": 18.08,
+   "sun_alt": -25.2,
+   "phase": 193.2,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1853-12-16T18:50Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-01-12",
+   "date_julian": "1853-12-31",
+   "lmt_start": "16:55",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:25",
+   "az": 77.5,
+   "alt": 22.13,
+   "sun_alt": -8.2,
+   "phase": 161.8,
+   "illum": 0.98,
+   "minutes": 35,
+   "ut_mid": "1854-01-12T17:15Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-02-11",
+   "date_julian": "1854-01-30",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:10",
+   "az": 84.0,
+   "alt": 23.52,
+   "sun_alt": -8.3,
+   "phase": 164.4,
+   "illum": 0.98,
+   "minutes": 30,
+   "ut_mid": "1854-02-11T18:05Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-01-01",
+   "date_julian": "1854-12-20",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:05",
+   "lmt_end": "17:20",
+   "az": 77.3,
+   "alt": 22.53,
+   "sun_alt": -9.3,
+   "phase": 162.1,
+   "illum": 0.98,
+   "minutes": 40,
+   "ut_mid": "1855-01-01T17:10Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-11-03",
+   "date_julian": "1857-10-22",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:10",
+   "lmt_end": "20:00",
+   "az": 71.2,
+   "alt": 17.85,
+   "sun_alt": -24.6,
+   "phase": 205.1,
+   "illum": 0.95,
+   "minutes": 105,
+   "ut_mid": "1857-11-03T19:15Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-12-31",
+   "date_julian": "1857-12-19",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:40",
+   "az": 71.9,
+   "alt": 17.97,
+   "sun_alt": -24.6,
+   "phase": 192.4,
+   "illum": 0.99,
+   "minutes": 105,
+   "ut_mid": "1857-12-31T18:55Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-11-29",
+   "date_julian": "1860-11-17",
+   "lmt_start": "17:55",
+   "lmt_mid": "18:45",
+   "lmt_end": "19:30",
+   "az": 72.0,
+   "alt": 18.18,
+   "sun_alt": -25.0,
+   "phase": 195.4,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1860-11-29T18:50Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-12-26",
+   "date_julian": "1860-12-14",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:20",
+   "az": 76.6,
+   "alt": 21.85,
+   "sun_alt": -9.2,
+   "phase": 162.6,
+   "illum": 0.98,
+   "minutes": 45,
+   "ut_mid": "1860-12-26T17:05Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-11-24",
+   "date_julian": "1855-11-12",
+   "lmt_start": "17:35",
+   "lmt_mid": "18:25",
+   "lmt_end": "19:10",
+   "az": 71.8,
+   "alt": 17.99,
+   "sun_alt": -21.5,
+   "phase": 191.9,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1855-11-24T18:30Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-02-27",
+   "date_julian": "1850-02-15",
+   "lmt_start": "20:25",
+   "lmt_mid": "21:15",
+   "lmt_end": "22:00",
+   "az": 110.1,
+   "alt": 18.15,
+   "sun_alt": -32.2,
+   "phase": 198.6,
+   "illum": 0.97,
+   "minutes": 100,
+   "ut_mid": "1850-02-27T21:20Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-03-17",
+   "date_julian": "1851-03-05",
+   "lmt_start": "19:30",
+   "lmt_mid": "20:15",
+   "lmt_end": "21:00",
+   "az": 109.2,
+   "alt": 17.45,
+   "sun_alt": -19.0,
+   "phase": 184.1,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1851-03-17T20:20Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-12-05",
+   "date_julian": "1854-11-23",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:25",
+   "az": 70.7,
+   "alt": 17.9,
+   "sun_alt": -23.8,
+   "phase": 193.6,
+   "illum": 0.99,
+   "minutes": 105,
+   "ut_mid": "1854-12-05T18:40Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-11-13",
+   "date_julian": "1856-11-01",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:40",
+   "az": 70.8,
+   "alt": 17.9,
+   "sun_alt": -23.8,
+   "phase": 199.6,
+   "illum": 0.97,
+   "minutes": 105,
+   "ut_mid": "1856-11-13T18:55Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-01-03",
+   "date_julian": "1854-12-22",
+   "lmt_start": "17:20",
+   "lmt_mid": "18:10",
+   "lmt_end": "19:00",
+   "az": 70.2,
+   "alt": 17.68,
+   "sun_alt": -18.3,
+   "phase": 184.5,
+   "illum": 1.0,
+   "minutes": 105,
+   "ut_mid": "1855-01-03T18:15Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-11-21",
+   "date_julian": "1858-11-09",
+   "lmt_start": "17:15",
+   "lmt_mid": "18:05",
+   "lmt_end": "18:55",
+   "az": 70.2,
+   "alt": 17.76,
+   "sun_alt": -18.1,
+   "phase": 189.1,
+   "illum": 0.99,
+   "minutes": 105,
+   "ut_mid": "1858-11-21T18:10Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-12-09",
+   "date_julian": "1859-11-27",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:20",
+   "lmt_end": "18:00",
+   "az": 71.9,
+   "alt": 19.1,
+   "sun_alt": -12.8,
+   "phase": 174.6,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1859-12-09T17:25Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-01-07",
+   "date_julian": "1859-12-26",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:45",
+   "az": 74.6,
+   "alt": 21.08,
+   "sun_alt": -10.5,
+   "phase": 167.5,
+   "illum": 0.99,
+   "minutes": 60,
+   "ut_mid": "1860-01-07T17:25Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-02-05",
+   "date_julian": "1863-01-24",
+   "lmt_start": "20:35",
+   "lmt_mid": "21:20",
+   "lmt_end": "22:05",
+   "az": 109.9,
+   "alt": 17.85,
+   "sun_alt": -39.3,
+   "phase": 202.4,
+   "illum": 0.96,
+   "minutes": 95,
+   "ut_mid": "1863-02-05T21:25Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-12-06",
+   "date_julian": "1854-11-24",
+   "lmt_start": "18:35",
+   "lmt_mid": "19:25",
+   "lmt_end": "20:10",
+   "az": 70.0,
+   "alt": 18.07,
+   "sun_alt": -31.4,
+   "phase": 205.0,
+   "illum": 0.95,
+   "minutes": 100,
+   "ut_mid": "1854-12-06T19:30Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-01-02",
+   "date_julian": "1854-12-21",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:25",
+   "lmt_end": "18:05",
+   "az": 71.1,
+   "alt": 18.84,
+   "sun_alt": -11.9,
+   "phase": 173.2,
+   "illum": 1.0,
+   "minutes": 85,
+   "ut_mid": "1855-01-02T17:30Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-12-25",
+   "date_julian": "1855-12-13",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:05",
+   "az": 70.0,
+   "alt": 15.3,
+   "sun_alt": -33.0,
+   "phase": 207.8,
+   "illum": 0.94,
+   "minutes": 60,
+   "ut_mid": "1855-12-25T19:45Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-11-30",
+   "date_julian": "1860-11-18",
+   "lmt_start": "18:55",
+   "lmt_mid": "19:25",
+   "lmt_end": "19:50",
+   "az": 69.9,
+   "alt": 15.12,
+   "sun_alt": -31.2,
+   "phase": 207.8,
+   "illum": 0.94,
+   "minutes": 60,
+   "ut_mid": "1860-11-30T19:30Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-12-24",
+   "date_julian": "1855-12-12",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:55",
+   "lmt_end": "19:40",
+   "az": 69.8,
+   "alt": 18.08,
+   "sun_alt": -26.2,
+   "phase": 195.9,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1855-12-24T19:00Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-12-13",
+   "date_julian": "1856-12-01",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:20",
+   "az": 69.0,
+   "alt": 17.6,
+   "sun_alt": -32.1,
+   "phase": 206.0,
+   "illum": 0.95,
+   "minutes": 105,
+   "ut_mid": "1856-12-13T19:35Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-02-28",
+   "date_julian": "1858-02-16",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:45",
+   "lmt_end": "21:25",
+   "az": 110.7,
+   "alt": 17.64,
+   "sun_alt": -28.0,
+   "phase": 191.7,
+   "illum": 0.99,
+   "minutes": 90,
+   "ut_mid": "1858-02-28T20:50Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-02-08",
+   "date_julian": "1860-01-27",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:35",
+   "lmt_end": "22:15",
+   "az": 110.2,
+   "alt": 17.67,
+   "sun_alt": -40.5,
+   "phase": 205.5,
+   "illum": 0.95,
+   "minutes": 90,
+   "ut_mid": "1860-02-08T21:40Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-02-23",
+   "date_julian": "1861-02-11",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:30",
+   "az": 98.3,
+   "alt": 23.16,
+   "sun_alt": -8.0,
+   "phase": 160.4,
+   "illum": 0.97,
+   "minutes": 25,
+   "ut_mid": "1861-02-23T18:25Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-03-11",
+   "date_julian": "1865-02-27",
+   "lmt_start": "18:45",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:10",
+   "az": 111.2,
+   "alt": 17.72,
+   "sun_alt": -14.2,
+   "phase": 173.2,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1865-03-11T19:35Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-12-22",
+   "date_julian": "1855-12-10",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:15",
+   "lmt_end": "17:50",
+   "az": 72.0,
+   "alt": 19.72,
+   "sun_alt": -11.7,
+   "phase": 171.3,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1855-12-22T17:20Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-12-10",
+   "date_julian": "1859-11-28",
+   "lmt_start": "17:20",
+   "lmt_mid": "18:10",
+   "lmt_end": "19:00",
+   "az": 69.5,
+   "alt": 17.74,
+   "sun_alt": -20.1,
+   "phase": 188.3,
+   "illum": 0.99,
+   "minutes": 105,
+   "ut_mid": "1859-12-10T18:15Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-02-15",
+   "date_julian": "1862-02-03",
+   "lmt_start": "20:05",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:30",
+   "az": 110.3,
+   "alt": 17.17,
+   "sun_alt": -32.5,
+   "phase": 194.8,
+   "illum": 0.98,
+   "minutes": 90,
+   "ut_mid": "1862-02-15T20:55Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-03-10",
+   "date_julian": "1865-02-26",
+   "lmt_start": "18:35",
+   "lmt_mid": "18:55",
+   "lmt_end": "19:15",
+   "az": 110.4,
+   "alt": 21.96,
+   "sun_alt": -9.2,
+   "phase": 162.0,
+   "illum": 0.98,
+   "minutes": 45,
+   "ut_mid": "1865-03-10T19:00Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-01-20",
+   "date_julian": "1856-01-08",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:30",
+   "az": 75.4,
+   "alt": 23.09,
+   "sun_alt": -8.0,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 25,
+   "ut_mid": "1856-01-20T17:25Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-12-01",
+   "date_julian": "1857-11-19",
+   "lmt_start": "16:55",
+   "lmt_mid": "17:45",
+   "lmt_end": "18:35",
+   "az": 69.2,
+   "alt": 17.83,
+   "sun_alt": -16.1,
+   "phase": 184.1,
+   "illum": 1.0,
+   "minutes": 105,
+   "ut_mid": "1857-12-01T17:50Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-12-19",
+   "date_julian": "1858-12-07",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:05",
+   "lmt_end": "17:30",
+   "az": 72.7,
+   "alt": 20.93,
+   "sun_alt": -10.5,
+   "phase": 168.2,
+   "illum": 0.99,
+   "minutes": 60,
+   "ut_mid": "1858-12-19T17:10Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-03-17",
+   "date_julian": "1859-03-05",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:15",
+   "lmt_end": "19:35",
+   "az": 111.8,
+   "alt": 22.02,
+   "sun_alt": -10.4,
+   "phase": 165.3,
+   "illum": 0.98,
+   "minutes": 50,
+   "ut_mid": "1859-03-17T19:20Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-11-06",
+   "date_julian": "1851-10-25",
+   "lmt_start": "17:20",
+   "lmt_mid": "18:05",
+   "lmt_end": "18:45",
+   "az": 110.8,
+   "alt": 17.51,
+   "sun_alt": -15.3,
+   "phase": 155.1,
+   "illum": 0.95,
+   "minutes": 90,
+   "ut_mid": "1851-11-06T18:10Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-11-02",
+   "date_julian": "1854-10-21",
+   "lmt_start": "17:20",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:40",
+   "az": 111.0,
+   "alt": 17.4,
+   "sun_alt": -13.7,
+   "phase": 154.0,
+   "illum": 0.95,
+   "minutes": 85,
+   "ut_mid": "1854-11-02T18:05Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-11-25",
+   "date_julian": "1855-11-13",
+   "lmt_start": "18:25",
+   "lmt_mid": "19:15",
+   "lmt_end": "20:00",
+   "az": 69.3,
+   "alt": 18.43,
+   "sun_alt": -29.2,
+   "phase": 204.5,
+   "illum": 0.95,
+   "minutes": 100,
+   "ut_mid": "1855-11-25T19:20Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-12-11",
+   "date_julian": "1856-11-29",
+   "lmt_start": "16:35",
+   "lmt_mid": "17:25",
+   "lmt_end": "18:15",
+   "az": 68.9,
+   "alt": 17.84,
+   "sun_alt": -13.5,
+   "phase": 178.5,
+   "illum": 1.0,
+   "minutes": 105,
+   "ut_mid": "1856-12-11T17:30Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-01-09",
+   "date_julian": "1856-12-28",
+   "lmt_start": "16:55",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:00",
+   "az": 71.5,
+   "alt": 20.55,
+   "sun_alt": -11.4,
+   "phase": 171.7,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1857-01-09T17:35Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-02-18",
+   "date_julian": "1859-02-06",
+   "lmt_start": "20:30",
+   "lmt_mid": "21:15",
+   "lmt_end": "21:55",
+   "az": 111.0,
+   "alt": 17.27,
+   "sun_alt": -35.0,
+   "phase": 199.8,
+   "illum": 0.97,
+   "minutes": 90,
+   "ut_mid": "1859-02-18T21:20Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-02-25",
+   "date_julian": "1853-02-13",
+   "lmt_start": "21:10",
+   "lmt_mid": "21:35",
+   "lmt_end": "21:55",
+   "az": 107.0,
+   "alt": 14.69,
+   "sun_alt": -35.2,
+   "phase": 207.8,
+   "illum": 0.94,
+   "minutes": 50,
+   "ut_mid": "1853-02-25T21:40Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-12-23",
+   "date_julian": "1855-12-11",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:40",
+   "az": 68.5,
+   "alt": 18.08,
+   "sun_alt": -17.4,
+   "phase": 183.7,
+   "illum": 1.0,
+   "minutes": 95,
+   "ut_mid": "1855-12-23T18:00Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-12-30",
+   "date_julian": "1857-12-18",
+   "lmt_start": "16:45",
+   "lmt_mid": "17:35",
+   "lmt_end": "18:20",
+   "az": 68.7,
+   "alt": 18.43,
+   "sun_alt": -13.7,
+   "phase": 177.7,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1857-12-30T17:40Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-12-20",
+   "date_julian": "1858-12-08",
+   "lmt_start": "17:05",
+   "lmt_mid": "17:55",
+   "lmt_end": "18:40",
+   "az": 69.5,
+   "alt": 18.68,
+   "sun_alt": -17.6,
+   "phase": 182.9,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1858-12-20T18:00Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-12-29",
+   "date_julian": "1857-12-17",
+   "lmt_start": "16:40",
+   "lmt_mid": "16:55",
+   "lmt_end": "17:10",
+   "az": 73.4,
+   "alt": 22.25,
+   "sun_alt": -8.2,
+   "phase": 163.2,
+   "illum": 0.98,
+   "minutes": 35,
+   "ut_mid": "1857-12-29T17:00Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-11-22",
+   "date_julian": "1858-11-10",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:55",
+   "az": 69.1,
+   "alt": 18.67,
+   "sun_alt": -28.1,
+   "phase": 203.8,
+   "illum": 0.96,
+   "minutes": 100,
+   "ut_mid": "1858-11-22T19:15Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-12-12",
+   "date_julian": "1856-11-30",
+   "lmt_start": "17:45",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:15",
+   "az": 68.5,
+   "alt": 18.71,
+   "sun_alt": -23.1,
+   "phase": 192.4,
+   "illum": 0.99,
+   "minutes": 95,
+   "ut_mid": "1856-12-12T18:35Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-12-02",
+   "date_julian": "1857-11-20",
+   "lmt_start": "18:05",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:35",
+   "az": 67.9,
+   "alt": 18.29,
+   "sun_alt": -25.9,
+   "phase": 199.0,
+   "illum": 0.97,
+   "minutes": 95,
+   "ut_mid": "1857-12-02T18:55Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-01-17",
+   "date_julian": "1859-01-05",
+   "lmt_start": "17:05",
+   "lmt_mid": "17:15",
+   "lmt_end": "17:25",
+   "az": 76.6,
+   "alt": 23.5,
+   "sun_alt": -7.9,
+   "phase": 161.9,
+   "illum": 0.98,
+   "minutes": 25,
+   "ut_mid": "1859-01-17T17:20Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-02-14",
+   "date_julian": "1851-02-02",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:05",
+   "az": 90.8,
+   "alt": 23.65,
+   "sun_alt": -7.6,
+   "phase": 160.3,
+   "illum": 0.97,
+   "minutes": 20,
+   "ut_mid": "1851-02-14T18:05Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-03-03",
+   "date_julian": "1863-02-19",
+   "lmt_start": "18:25",
+   "lmt_mid": "18:35",
+   "lmt_end": "18:45",
+   "az": 106.6,
+   "alt": 23.61,
+   "sun_alt": -8.3,
+   "phase": 158.6,
+   "illum": 0.97,
+   "minutes": 25,
+   "ut_mid": "1863-03-03T18:40Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-03-27",
+   "date_julian": "1850-03-15",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:30",
+   "az": 112.0,
+   "alt": 16.4,
+   "sun_alt": -13.3,
+   "phase": 178.2,
+   "illum": 1.0,
+   "minutes": 75,
+   "ut_mid": "1850-03-27T20:00Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-02-05",
+   "date_julian": "1860-01-24",
+   "lmt_start": "17:35",
+   "lmt_mid": "17:45",
+   "lmt_end": "17:50",
+   "az": 85.4,
+   "alt": 23.7,
+   "sun_alt": -7.8,
+   "phase": 160.8,
+   "illum": 0.97,
+   "minutes": 20,
+   "ut_mid": "1860-02-05T17:50Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-02-25",
+   "date_julian": "1861-02-13",
+   "lmt_start": "19:55",
+   "lmt_mid": "20:30",
+   "lmt_end": "21:05",
+   "az": 111.4,
+   "alt": 16.29,
+   "sun_alt": -26.8,
+   "phase": 189.3,
+   "illum": 0.99,
+   "minutes": 75,
+   "ut_mid": "1861-02-25T20:35Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-01-15",
+   "date_julian": "1851-01-03",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:15",
+   "az": 88.7,
+   "alt": 23.78,
+   "sun_alt": -7.6,
+   "phase": 152.7,
+   "illum": 0.94,
+   "minutes": 20,
+   "ut_mid": "1851-01-15T17:15Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-02-12",
+   "date_julian": "1865-01-31",
+   "lmt_start": "20:55",
+   "lmt_mid": "21:30",
+   "lmt_end": "22:05",
+   "az": 111.6,
+   "alt": 16.34,
+   "sun_alt": -38.5,
+   "phase": 204.3,
+   "illum": 0.96,
+   "minutes": 75,
+   "ut_mid": "1865-02-12T21:35Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-04-01",
+   "date_julian": "1855-03-20",
+   "lmt_start": "19:15",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:05",
+   "az": 114.3,
+   "alt": 18.97,
+   "sun_alt": -9.9,
+   "phase": 171.0,
+   "illum": 0.99,
+   "minutes": 55,
+   "ut_mid": "1855-04-01T19:45Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-01-02",
+   "date_julian": "1862-12-21",
+   "lmt_start": "16:45",
+   "lmt_mid": "16:55",
+   "lmt_end": "17:00",
+   "az": 84.4,
+   "alt": 23.84,
+   "sun_alt": -7.8,
+   "phase": 153.7,
+   "illum": 0.95,
+   "minutes": 20,
+   "ut_mid": "1863-01-02T17:00Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-02-23",
+   "date_julian": "1864-02-11",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:45",
+   "lmt_end": "21:20",
+   "az": 112.2,
+   "alt": 16.19,
+   "sun_alt": -29.6,
+   "phase": 192.7,
+   "illum": 0.99,
+   "minutes": 75,
+   "ut_mid": "1864-02-23T20:50Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-03-26",
+   "date_julian": "1850-03-14",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:20",
+   "lmt_end": "19:35",
+   "az": 112.6,
+   "alt": 22.47,
+   "sun_alt": -8.6,
+   "phase": 164.8,
+   "illum": 0.98,
+   "minutes": 35,
+   "ut_mid": "1850-03-26T19:25Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-03-21",
+   "date_julian": "1856-03-09",
+   "lmt_start": "19:35",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:40",
+   "az": 112.9,
+   "alt": 16.12,
+   "sun_alt": -16.9,
+   "phase": 181.9,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1856-03-21T20:15Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-03-05",
+   "date_julian": "1863-02-21",
+   "lmt_start": "19:30",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:35",
+   "az": 112.6,
+   "alt": 15.78,
+   "sun_alt": -21.1,
+   "phase": 182.7,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1863-03-05T20:10Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-03-15",
+   "date_julian": "1854-03-03",
+   "lmt_start": "20:25",
+   "lmt_mid": "21:00",
+   "lmt_end": "21:30",
+   "az": 113.0,
+   "alt": 15.83,
+   "sun_alt": -25.4,
+   "phase": 194.1,
+   "illum": 0.98,
+   "minutes": 70,
+   "ut_mid": "1854-03-15T21:05Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-03-05",
+   "date_julian": "1855-02-21",
+   "lmt_start": "21:00",
+   "lmt_mid": "21:30",
+   "lmt_end": "22:00",
+   "az": 112.9,
+   "alt": 15.65,
+   "sun_alt": -32.3,
+   "phase": 202.2,
+   "illum": 0.96,
+   "minutes": 65,
+   "ut_mid": "1855-03-05T21:35Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-03-14",
+   "date_julian": "1862-03-02",
+   "lmt_start": "18:45",
+   "lmt_mid": "19:05",
+   "lmt_end": "19:20",
+   "az": 114.2,
+   "alt": 22.79,
+   "sun_alt": -9.7,
+   "phase": 161.3,
+   "illum": 0.97,
+   "minutes": 40,
+   "ut_mid": "1862-03-14T19:10Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-03-07",
+   "date_julian": "1852-02-24",
+   "lmt_start": "21:05",
+   "lmt_mid": "21:40",
+   "lmt_end": "22:10",
+   "az": 113.2,
+   "alt": 15.79,
+   "sun_alt": -32.5,
+   "phase": 203.9,
+   "illum": 0.96,
+   "minutes": 70,
+   "ut_mid": "1852-03-07T21:45Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-03-07",
+   "date_julian": "1860-02-24",
+   "lmt_start": "19:45",
+   "lmt_mid": "20:15",
+   "lmt_end": "20:45",
+   "az": 113.1,
+   "alt": 15.62,
+   "sun_alt": -21.7,
+   "phase": 184.5,
+   "illum": 1.0,
+   "minutes": 65,
+   "ut_mid": "1860-03-07T20:20Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-03-15",
+   "date_julian": "1862-03-03",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:35",
+   "lmt_end": "20:00",
+   "az": 113.5,
+   "alt": 15.38,
+   "sun_alt": -13.8,
+   "phase": 174.7,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1862-03-15T19:40Z",
+   "fit": 0.68,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-04-03",
+   "date_julian": "1852-03-22",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:00",
+   "az": 115.0,
+   "alt": 20.8,
+   "sun_alt": -9.1,
+   "phase": 168.8,
+   "illum": 0.99,
+   "minutes": 45,
+   "ut_mid": "1852-04-03T19:45Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-03-18",
+   "date_julian": "1859-03-06",
+   "lmt_start": "19:25",
+   "lmt_mid": "19:55",
+   "lmt_end": "20:20",
+   "az": 114.0,
+   "alt": 15.08,
+   "sun_alt": -15.9,
+   "phase": 179.0,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1859-03-18T20:00Z",
+   "fit": 0.7,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1853-03-25",
+   "date_julian": "1853-03-13",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:05",
+   "az": 114.4,
+   "alt": 15.29,
+   "sun_alt": -19.8,
+   "phase": 188.3,
+   "illum": 0.99,
+   "minutes": 60,
+   "ut_mid": "1853-03-25T20:45Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-03-28",
+   "date_julian": "1858-03-16",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:35",
+   "lmt_end": "19:55",
+   "az": 115.6,
+   "alt": 16.17,
+   "sun_alt": -10.2,
+   "phase": 171.9,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1858-03-28T19:40Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-03-12",
+   "date_julian": "1865-02-28",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:15",
+   "lmt_end": "20:40",
+   "az": 114.1,
+   "alt": 14.78,
+   "sun_alt": -20.3,
+   "phase": 184.4,
+   "illum": 1.0,
+   "minutes": 55,
+   "ut_mid": "1865-03-12T20:20Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-03-11",
+   "date_julian": "1857-02-27",
+   "lmt_start": "20:30",
+   "lmt_mid": "20:55",
+   "lmt_end": "21:15",
+   "az": 114.8,
+   "alt": 14.74,
+   "sun_alt": -26.0,
+   "phase": 193.3,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1857-03-11T21:00Z",
+   "fit": 0.75,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-03-18",
+   "date_julian": "1851-03-06",
+   "lmt_start": "20:55",
+   "lmt_mid": "21:20",
+   "lmt_end": "21:40",
+   "az": 114.8,
+   "alt": 14.34,
+   "sun_alt": -27.0,
+   "phase": 198.7,
+   "illum": 0.97,
+   "minutes": 50,
+   "ut_mid": "1851-03-18T21:25Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-03-22",
+   "date_julian": "1864-03-10",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:30",
+   "lmt_end": "19:50",
+   "az": 114.8,
+   "alt": 14.39,
+   "sun_alt": -11.0,
+   "phase": 173.1,
+   "illum": 1.0,
+   "minutes": 50,
+   "ut_mid": "1864-03-22T19:35Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-03-25",
+   "date_julian": "1861-03-13",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:20",
+   "lmt_end": "19:35",
+   "az": 116.2,
+   "alt": 15.48,
+   "sun_alt": -8.8,
+   "phase": 168.8,
+   "illum": 0.99,
+   "minutes": 35,
+   "ut_mid": "1861-03-25T19:25Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-02-01",
+   "date_julian": "1863-01-20",
+   "lmt_start": "17:30",
+   "lmt_mid": "17:35",
+   "lmt_end": "17:40",
+   "az": 90.4,
+   "alt": 24.17,
+   "sun_alt": -7.3,
+   "phase": 155.7,
+   "illum": 0.96,
+   "minutes": 15,
+   "ut_mid": "1863-02-01T17:40Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1852-04-04",
+   "date_julian": "1852-03-23",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:40",
+   "az": 115.5,
+   "alt": 13.76,
+   "sun_alt": -14.2,
+   "phase": 183.6,
+   "illum": 1.0,
+   "minutes": 45,
+   "ut_mid": "1852-04-04T20:25Z",
+   "fit": 0.79,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-03-21",
+   "date_julian": "1864-03-09",
+   "lmt_start": "18:55",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:20",
+   "az": 117.3,
+   "alt": 20.98,
+   "sun_alt": -8.4,
+   "phase": 161.8,
+   "illum": 0.97,
+   "minutes": 30,
+   "ut_mid": "1864-03-21T19:15Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-04-12",
+   "date_julian": "1854-03-31",
+   "lmt_start": "19:35",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:00",
+   "az": 117.5,
+   "alt": 14.35,
+   "sun_alt": -8.1,
+   "phase": 174.6,
+   "illum": 1.0,
+   "minutes": 30,
+   "ut_mid": "1854-04-12T19:55Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-02-24",
+   "date_julian": "1864-02-12",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:35",
+   "lmt_end": "21:50",
+   "az": 116.3,
+   "alt": 13.52,
+   "sun_alt": -35.7,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 35,
+   "ut_mid": "1864-02-24T21:40Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1850-03-28",
+   "date_julian": "1850-03-16",
+   "lmt_start": "20:35",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:05",
+   "az": 115.9,
+   "alt": 13.15,
+   "sun_alt": -20.2,
+   "phase": 191.4,
+   "illum": 0.99,
+   "minutes": 35,
+   "ut_mid": "1850-03-28T20:55Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-01-08",
+   "date_julian": "1856-12-27",
+   "lmt_start": "16:50",
+   "lmt_mid": "16:55",
+   "lmt_end": "16:55",
+   "az": 76.0,
+   "alt": 24.53,
+   "sun_alt": -6.8,
+   "phase": 158.4,
+   "illum": 0.97,
+   "minutes": 10,
+   "ut_mid": "1857-01-08T17:00Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-03-01",
+   "date_julian": "1858-02-17",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:35",
+   "lmt_end": "21:50",
+   "az": 115.8,
+   "alt": 13.12,
+   "sun_alt": -34.0,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 35,
+   "ut_mid": "1858-03-01T21:40Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-03-27",
+   "date_julian": "1858-03-15",
+   "lmt_start": "19:05",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:15",
+   "az": 115.9,
+   "alt": 23.94,
+   "sun_alt": -6.9,
+   "phase": 159.6,
+   "illum": 0.97,
+   "minutes": 15,
+   "ut_mid": "1858-03-27T19:15Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1855-04-02",
+   "date_julian": "1855-03-21",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:15",
+   "lmt_end": "20:30",
+   "az": 116.3,
+   "alt": 13.11,
+   "sun_alt": -14.3,
+   "phase": 182.8,
+   "illum": 1.0,
+   "minutes": 35,
+   "ut_mid": "1855-04-02T20:20Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1859-11-12",
+   "date_julian": "1859-10-31",
+   "lmt_start": "18:35",
+   "lmt_mid": "18:45",
+   "lmt_end": "18:55",
+   "az": 62.9,
+   "alt": 12.81,
+   "sun_alt": -22.7,
+   "phase": 207.9,
+   "illum": 0.94,
+   "minutes": 25,
+   "ut_mid": "1859-11-12T18:50Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-12-18",
+   "date_julian": "1858-12-06",
+   "lmt_start": "16:35",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:40",
+   "az": 81.5,
+   "alt": 24.79,
+   "sun_alt": -7.2,
+   "phase": 153.9,
+   "illum": 0.95,
+   "minutes": 10,
+   "ut_mid": "1858-12-18T16:45Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1851-04-15",
+   "date_julian": "1851-04-03",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:10",
+   "az": 116.9,
+   "alt": 12.48,
+   "sun_alt": -8.7,
+   "phase": 178.6,
+   "illum": 1.0,
+   "minutes": 25,
+   "ut_mid": "1851-04-15T20:05Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1863-03-06",
+   "date_julian": "1863-02-22",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:00",
+   "lmt_end": "21:10",
+   "az": 117.4,
+   "alt": 12.74,
+   "sun_alt": -28.3,
+   "phase": 195.2,
+   "illum": 0.98,
+   "minutes": 25,
+   "ut_mid": "1863-03-06T21:05Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1865-03-13",
+   "date_julian": "1865-03-01",
+   "lmt_start": "20:55",
+   "lmt_mid": "21:05",
+   "lmt_end": "21:10",
+   "az": 118.0,
+   "alt": 12.49,
+   "sun_alt": -26.6,
+   "phase": 195.6,
+   "illum": 0.98,
+   "minutes": 20,
+   "ut_mid": "1865-03-13T21:10Z",
+   "fit": 0.9,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1857-04-08",
+   "date_julian": "1857-03-27",
+   "lmt_start": "19:30",
+   "lmt_mid": "19:40",
+   "lmt_end": "19:45",
+   "az": 118.3,
+   "alt": 12.37,
+   "sun_alt": -7.8,
+   "phase": 173.8,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1857-04-08T19:45Z",
+   "fit": 0.91,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1861-02-26",
+   "date_julian": "1861-02-14",
+   "lmt_start": "21:25",
+   "lmt_mid": "21:35",
+   "lmt_end": "21:40",
+   "az": 118.0,
+   "alt": 12.29,
+   "sun_alt": -34.9,
+   "phase": 204.0,
+   "illum": 0.96,
+   "minutes": 20,
+   "ut_mid": "1861-02-26T21:40Z",
+   "fit": 0.91,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1856-03-22",
+   "date_julian": "1856-03-10",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:00",
+   "lmt_end": "21:05",
+   "az": 118.5,
+   "alt": 12.69,
+   "sun_alt": -23.1,
+   "phase": 193.1,
+   "illum": 0.99,
+   "minutes": 20,
+   "ut_mid": "1856-03-22T21:05Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1854-03-16",
+   "date_julian": "1854-03-04",
+   "lmt_start": "21:50",
+   "lmt_mid": "21:55",
+   "lmt_end": "22:00",
+   "az": 118.2,
+   "alt": 11.73,
+   "sun_alt": -31.2,
+   "phase": 207.2,
+   "illum": 0.94,
+   "minutes": 15,
+   "ut_mid": "1854-03-16T22:00Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-02-12",
+   "date_julian": "1862-01-31",
+   "lmt_start": "17:50",
+   "lmt_mid": "17:50",
+   "lmt_end": "17:50",
+   "az": 93.5,
+   "alt": 24.59,
+   "sun_alt": -6.6,
+   "phase": 155.9,
+   "illum": 0.96,
+   "minutes": 5,
+   "ut_mid": "1862-02-12T17:55Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1864-03-23",
+   "date_julian": "1864-03-11",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:25",
+   "lmt_end": "20:25",
+   "az": 119.7,
+   "alt": 12.21,
+   "sun_alt": -18.3,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1864-03-23T20:30Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1862-03-16",
+   "date_julian": "1862-03-04",
+   "lmt_start": "20:35",
+   "lmt_mid": "20:40",
+   "lmt_end": "20:40",
+   "az": 119.9,
+   "alt": 12.19,
+   "sun_alt": -22.6,
+   "phase": 188.7,
+   "illum": 0.99,
+   "minutes": 10,
+   "ut_mid": "1862-03-16T20:45Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1858-03-29",
+   "date_julian": "1858-03-17",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:20",
+   "az": 119.5,
+   "alt": 11.17,
+   "sun_alt": -16.1,
+   "phase": 184.1,
+   "illum": 1.0,
+   "minutes": 5,
+   "ut_mid": "1858-03-29T20:25Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1860-03-08",
+   "date_julian": "1860-02-25",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:20",
+   "lmt_end": "21:20",
+   "az": 119.8,
+   "alt": 11.31,
+   "sun_alt": -29.9,
+   "phase": 199.3,
+   "illum": 0.97,
+   "minutes": 5,
+   "ut_mid": "1860-03-08T21:25Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 887,
+  "expected_by_chance": 384.25,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 16.0,
+ "confidence": "undatable"
+}

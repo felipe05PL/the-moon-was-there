@@ -1,0 +1,122 @@
+{
+ "id": "astrup-spring-night-in-the-garden",
+ "wikidata": "Q115783818",
+ "title": "Spring Night in the Garden",
+ "artist": "Nikolai Astrup",
+ "year_text": "1909",
+ "museum": "Sparebankstiftelsen DNB’s collection",
+ "page_url": "https://www.wikidata.org/wiki/Q115783818",
+ "image": {
+  "local": "datos/img/1280/18/Q115783818.jpg",
+  "commons_file": "N Astrup-Vårnatt i hagen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:N_Astrup-Vårnatt_i_hagen.jpg",
+  "licence": "Public domain",
+  "credit": "Sparebankstiftelsen DNB’s collection, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full Moon rises over a snowy mountain while two people plant a garden in Astrup's Jolster. He repeated the scene for years, so it cannot be pinned to one night. It is a different canvas of the same composed evening as the Bergen version, not a record of a second one.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Pale yellow disc above the snow mountain with a column of reflection in the lake; a Moon, evening sky still bright.",
+  "phase": "full"
+ },
+ "source_batch": "S02-noruega-suecia",
+ "site": {
+  "place": "Garden near the old Alhus parsonage, Jolster, looking across Jolstravatnet",
+  "observer": {
+   "lat": 61.5308,
+   "lon": 6.2341,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Recurring motif tied by writers to the gardens of Astrup's childhood parsonage (seen only in search summaries); coordinates are those of Alhus church. Exact garden not identified.",
+  "sources": [
+   {
+    "url": "https://ws.geonorge.no/stedsnavn/v1/navn?sok=%C3%85lhus%20kyrkje",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1049
+  ],
+  "target": {
+   "x": 456.0,
+   "y": 178.0
+  },
+  "horizon_y": null,
+  "azimuth": 160,
+  "azimuth_err": 40,
+  "how": "From the north shore at Alhus the lake and the high ground lie to the south. The green hill and snow mountain were not identified peak by peak.",
+  "altitude": 11,
+  "altitude_err": 6
+ },
+ "window": {
+  "start": "1903-05-01",
+  "end": "1909-06-30",
+  "why": "The same composition already exists in a canvas catalogued as 1903; this version is dated 1909. Apple blossom places the scene in late spring.",
+  "sources": [
+   {
+    "url": "https://nikolai-astrup.no/en/artwork/6724",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://nikolai-astrup.no/en/artwork/4149",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Apple tree in full blossom, fresh leaves, snow still on the far mountain, people planting",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "A 1903 canvas of the same title and motif is in the artist's catalogue site",
+   "source": "https://nikolai-astrup.no/en/artwork/6724",
+   "independent": true
+  },
+  {
+   "text": "Astrup sold this canvas in 1909",
+   "source": "https://nikolai-astrup.no/en/artwork/4149",
+   "supports": {
+    "before": "1909-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Motif repeated over years, painted as a remembered or composed scene",
+  "Mountains not identified; viewpoint and direction are assumptions",
+  "Astrup reshapes topography",
+  "No letter found that ties the picture to a particular evening"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://nikolai-astrup.no/en/artwork/4149",
+   "what_it_supports": "1909 version, sold by Astrup in 1909; lists the other versions"
+  },
+  {
+   "url": "https://nikolai-astrup.no/en/artwork/6724",
+   "what_it_supports": "Earlier version catalogued 1903"
+  },
+  {
+   "url": "https://eclecticlight.co/2017/03/06/nikolai-astrup-dark-sunlight-2-1906-10/",
+   "what_it_supports": "Garden-by-the-lake moonlight series; old parsonage demolished 1907"
+  }
+ ],
+ "why_undatable": "Astrup painted this garden, this apple tree and this full Moon again and again from 1903 on. It is a remembered evening, not one night.",
+ "artist_dates": "1880-1928",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

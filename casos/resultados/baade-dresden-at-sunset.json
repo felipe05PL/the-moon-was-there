@@ -1,0 +1,4760 @@
+{
+ "id": "baade-dresden-at-sunset",
+ "computed_at": "2026-12-23T22:37",
+ "constraint": {
+  "lat": 51.0578,
+  "lon": 13.75,
+  "start": "1836-08-01",
+  "end": "1838-12-31",
+  "body": "sun",
+  "az": 234.0,
+  "az_tol": 9.27846970141089,
+  "alt": [
+   6.6751190503186635,
+   11.924880949681338
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 234.0,
+  "alt": 9.3,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.17,
+  "scale_px_per_deg": 30.65,
+  "field_of_view_deg": 40.0,
+  "residuals_deg": [
+   -0.19,
+   -0.03,
+   0.22
+  ],
+  "n_landmarks": 3
+ },
+ "n_sky_only": 223,
+ "n_after_clues": 63,
+ "lunations": [
+  [
+   "1836-10-11",
+   "1836-10-12",
+   "1836-10-13",
+   "1836-10-14",
+   "1836-10-15",
+   "1836-10-16",
+   "1836-10-17",
+   "1836-10-18",
+   "1836-10-19",
+   "1836-10-20",
+   "1836-10-21",
+   "1836-10-22",
+   "1836-10-23",
+   "1836-10-24",
+   "1836-10-25",
+   "1836-10-26",
+   "1836-10-27",
+   "1836-10-28",
+   "1836-10-29",
+   "1836-10-30",
+   "1836-10-31"
+  ],
+  [
+   "1837-10-11",
+   "1837-10-12",
+   "1837-10-13",
+   "1837-10-14",
+   "1837-10-15",
+   "1837-10-16",
+   "1837-10-17",
+   "1837-10-18",
+   "1837-10-19",
+   "1837-10-20",
+   "1837-10-21",
+   "1837-10-22",
+   "1837-10-23",
+   "1837-10-24",
+   "1837-10-25",
+   "1837-10-26",
+   "1837-10-27",
+   "1837-10-28",
+   "1837-10-29",
+   "1837-10-30",
+   "1837-10-31"
+  ],
+  [
+   "1838-10-11",
+   "1838-10-12",
+   "1838-10-13",
+   "1838-10-14",
+   "1838-10-15",
+   "1838-10-16",
+   "1838-10-17",
+   "1838-10-18",
+   "1838-10-19",
+   "1838-10-20",
+   "1838-10-21",
+   "1838-10-22",
+   "1838-10-23",
+   "1838-10-24",
+   "1838-10-25",
+   "1838-10-26",
+   "1838-10-27",
+   "1838-10-28",
+   "1838-10-29",
+   "1838-10-30",
+   "1838-10-31"
+  ]
+ ],
+ "runs": [
+  [
+   "1836-10-11",
+   "1836-10-31",
+   21
+  ],
+  [
+   "1837-10-11",
+   "1837-10-31",
+   21
+  ],
+  [
+   "1838-10-11",
+   "1838-10-31",
+   21
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1837-10-30",
+   "date_julian": "1837-10-18",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:44",
+   "az": 234.2,
+   "alt": 9.24,
+   "sun_alt": 9.2,
+   "phase": 13.5,
+   "illum": 0.01,
+   "minutes": 40,
+   "ut_mid": "1837-10-30T14:31Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-30",
+   "date_julian": "1838-10-18",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 234.2,
+   "alt": 9.3,
+   "sun_alt": 9.3,
+   "phase": 146.2,
+   "illum": 0.92,
+   "minutes": 42,
+   "ut_mid": "1838-10-30T14:31Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-31",
+   "date_julian": "1837-10-19",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:22",
+   "lmt_end": "15:42",
+   "az": 233.2,
+   "alt": 9.46,
+   "sun_alt": 9.5,
+   "phase": 25.8,
+   "illum": 0.05,
+   "minutes": 42,
+   "ut_mid": "1837-10-31T14:27Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-31",
+   "date_julian": "1838-10-19",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 233.6,
+   "alt": 9.27,
+   "sun_alt": 9.3,
+   "phase": 160.2,
+   "illum": 0.97,
+   "minutes": 42,
+   "ut_mid": "1838-10-31T14:29Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-30",
+   "date_julian": "1836-10-18",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 233.7,
+   "alt": 9.42,
+   "sun_alt": 9.4,
+   "phase": 248.1,
+   "illum": 0.69,
+   "minutes": 42,
+   "ut_mid": "1836-10-30T14:29Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-29",
+   "date_julian": "1836-10-17",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 234.3,
+   "alt": 9.45,
+   "sun_alt": 9.5,
+   "phase": 237.3,
+   "illum": 0.77,
+   "minutes": 42,
+   "ut_mid": "1836-10-29T14:31Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-31",
+   "date_julian": "1836-10-19",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:22",
+   "lmt_end": "15:42",
+   "az": 233.1,
+   "alt": 9.39,
+   "sun_alt": 9.4,
+   "phase": 259.0,
+   "illum": 0.6,
+   "minutes": 42,
+   "ut_mid": "1836-10-31T14:27Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-29",
+   "date_julian": "1837-10-17",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:46",
+   "az": 234.8,
+   "alt": 9.27,
+   "sun_alt": 9.3,
+   "phase": 1.5,
+   "illum": 0.0,
+   "minutes": 40,
+   "ut_mid": "1837-10-29T14:33Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-29",
+   "date_julian": "1838-10-17",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:48",
+   "az": 234.8,
+   "alt": 9.34,
+   "sun_alt": 9.3,
+   "phase": 132.5,
+   "illum": 0.84,
+   "minutes": 42,
+   "ut_mid": "1838-10-29T14:33Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-28",
+   "date_julian": "1836-10-16",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:48",
+   "az": 235.3,
+   "alt": 9.23,
+   "sun_alt": 9.2,
+   "phase": 226.4,
+   "illum": 0.84,
+   "minutes": 40,
+   "ut_mid": "1836-10-28T14:35Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-28",
+   "date_julian": "1837-10-16",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:50",
+   "az": 235.4,
+   "alt": 9.3,
+   "sun_alt": 9.3,
+   "phase": 349.7,
+   "illum": 0.01,
+   "minutes": 42,
+   "ut_mid": "1837-10-28T14:35Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-28",
+   "date_julian": "1838-10-16",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:50",
+   "az": 235.4,
+   "alt": 9.37,
+   "sun_alt": 9.4,
+   "phase": 119.0,
+   "illum": 0.74,
+   "minutes": 42,
+   "ut_mid": "1838-10-28T14:35Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-27",
+   "date_julian": "1836-10-15",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:50",
+   "az": 235.9,
+   "alt": 9.26,
+   "sun_alt": 9.3,
+   "phase": 215.3,
+   "illum": 0.91,
+   "minutes": 40,
+   "ut_mid": "1836-10-27T14:37Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-27",
+   "date_julian": "1837-10-15",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:52",
+   "az": 235.9,
+   "alt": 9.33,
+   "sun_alt": 9.3,
+   "phase": 338.2,
+   "illum": 0.04,
+   "minutes": 42,
+   "ut_mid": "1837-10-27T14:37Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-27",
+   "date_julian": "1838-10-15",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:52",
+   "az": 236.4,
+   "alt": 9.15,
+   "sun_alt": 9.1,
+   "phase": 105.8,
+   "illum": 0.64,
+   "minutes": 40,
+   "ut_mid": "1838-10-27T14:39Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-26",
+   "date_julian": "1836-10-14",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:52",
+   "az": 236.5,
+   "alt": 9.3,
+   "sun_alt": 9.3,
+   "phase": 204.0,
+   "illum": 0.96,
+   "minutes": 40,
+   "ut_mid": "1836-10-26T14:39Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-26",
+   "date_julian": "1837-10-14",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:54",
+   "az": 236.5,
+   "alt": 9.37,
+   "sun_alt": 9.4,
+   "phase": 326.9,
+   "illum": 0.08,
+   "minutes": 42,
+   "ut_mid": "1837-10-26T14:39Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-26",
+   "date_julian": "1838-10-14",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:54",
+   "az": 237.0,
+   "alt": 9.18,
+   "sun_alt": 9.2,
+   "phase": 93.0,
+   "illum": 0.53,
+   "minutes": 40,
+   "ut_mid": "1838-10-26T14:41Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-25",
+   "date_julian": "1836-10-13",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:54",
+   "az": 237.1,
+   "alt": 9.34,
+   "sun_alt": 9.3,
+   "phase": 192.6,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1836-10-25T14:41Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-25",
+   "date_julian": "1837-10-13",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:56",
+   "az": 237.5,
+   "alt": 9.15,
+   "sun_alt": 9.1,
+   "phase": 315.8,
+   "illum": 0.14,
+   "minutes": 40,
+   "ut_mid": "1837-10-25T14:43Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-25",
+   "date_julian": "1838-10-13",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:56",
+   "az": 237.6,
+   "alt": 9.22,
+   "sun_alt": 9.2,
+   "phase": 80.5,
+   "illum": 0.42,
+   "minutes": 40,
+   "ut_mid": "1838-10-25T14:43Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-24",
+   "date_julian": "1836-10-12",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:40",
+   "lmt_end": "15:58",
+   "az": 238.1,
+   "alt": 9.11,
+   "sun_alt": 9.1,
+   "phase": 180.8,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1836-10-24T14:45Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-24",
+   "date_julian": "1837-10-12",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:40",
+   "lmt_end": "15:58",
+   "az": 238.1,
+   "alt": 9.19,
+   "sun_alt": 9.2,
+   "phase": 304.9,
+   "illum": 0.21,
+   "minutes": 40,
+   "ut_mid": "1837-10-24T14:45Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-24",
+   "date_julian": "1838-10-12",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:40",
+   "lmt_end": "15:58",
+   "az": 238.1,
+   "alt": 9.26,
+   "sun_alt": 9.3,
+   "phase": 68.4,
+   "illum": 0.32,
+   "minutes": 40,
+   "ut_mid": "1838-10-24T14:45Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-23",
+   "date_julian": "1836-10-11",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:00",
+   "az": 238.6,
+   "alt": 9.15,
+   "sun_alt": 9.2,
+   "phase": 168.8,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1836-10-23T14:47Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-23",
+   "date_julian": "1837-10-11",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:00",
+   "az": 238.7,
+   "alt": 9.23,
+   "sun_alt": 9.2,
+   "phase": 294.0,
+   "illum": 0.3,
+   "minutes": 40,
+   "ut_mid": "1837-10-23T14:47Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-23",
+   "date_julian": "1838-10-11",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:00",
+   "az": 238.7,
+   "alt": 9.3,
+   "sun_alt": 9.3,
+   "phase": 56.5,
+   "illum": 0.22,
+   "minutes": 40,
+   "ut_mid": "1838-10-23T14:47Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-22",
+   "date_julian": "1836-10-10",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:02",
+   "az": 239.2,
+   "alt": 9.2,
+   "sun_alt": 9.2,
+   "phase": 156.6,
+   "illum": 0.96,
+   "minutes": 40,
+   "ut_mid": "1836-10-22T14:49Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-22",
+   "date_julian": "1837-10-10",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:02",
+   "az": 239.3,
+   "alt": 9.27,
+   "sun_alt": 9.3,
+   "phase": 283.2,
+   "illum": 0.39,
+   "minutes": 40,
+   "ut_mid": "1837-10-22T14:49Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-22",
+   "date_julian": "1838-10-10",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:02",
+   "az": 239.3,
+   "alt": 9.35,
+   "sun_alt": 9.3,
+   "phase": 44.9,
+   "illum": 0.15,
+   "minutes": 38,
+   "ut_mid": "1838-10-22T14:49Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-21",
+   "date_julian": "1836-10-09",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:02",
+   "az": 239.4,
+   "alt": 9.51,
+   "sun_alt": 9.5,
+   "phase": 144.1,
+   "illum": 0.91,
+   "minutes": 38,
+   "ut_mid": "1836-10-21T14:49Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-21",
+   "date_julian": "1837-10-09",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:02",
+   "az": 239.8,
+   "alt": 9.31,
+   "sun_alt": 9.3,
+   "phase": 272.3,
+   "illum": 0.48,
+   "minutes": 36,
+   "ut_mid": "1837-10-21T14:51Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-21",
+   "date_julian": "1838-10-09",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:02",
+   "az": 239.9,
+   "alt": 9.39,
+   "sun_alt": 9.4,
+   "phase": 33.5,
+   "illum": 0.08,
+   "minutes": 36,
+   "ut_mid": "1838-10-21T14:51Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-20",
+   "date_julian": "1836-10-08",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:02",
+   "az": 240.0,
+   "alt": 9.55,
+   "sun_alt": 9.6,
+   "phase": 131.4,
+   "illum": 0.83,
+   "minutes": 34,
+   "ut_mid": "1836-10-20T14:51Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-20",
+   "date_julian": "1837-10-08",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:00",
+   "az": 240.0,
+   "alt": 9.63,
+   "sun_alt": 9.6,
+   "phase": 261.2,
+   "illum": 0.58,
+   "minutes": 32,
+   "ut_mid": "1837-10-20T14:51Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-20",
+   "date_julian": "1838-10-08",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:00",
+   "az": 240.0,
+   "alt": 9.71,
+   "sun_alt": 9.7,
+   "phase": 22.2,
+   "illum": 0.04,
+   "minutes": 32,
+   "ut_mid": "1838-10-20T14:51Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-19",
+   "date_julian": "1836-10-07",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:00",
+   "az": 240.1,
+   "alt": 9.87,
+   "sun_alt": 9.9,
+   "phase": 118.6,
+   "illum": 0.74,
+   "minutes": 30,
+   "ut_mid": "1836-10-19T14:51Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-19",
+   "date_julian": "1837-10-07",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:00",
+   "az": 240.2,
+   "alt": 9.95,
+   "sun_alt": 10.0,
+   "phase": 249.9,
+   "illum": 0.67,
+   "minutes": 30,
+   "ut_mid": "1837-10-19T14:51Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-19",
+   "date_julian": "1838-10-07",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:00",
+   "az": 240.2,
+   "alt": 10.03,
+   "sun_alt": 10.0,
+   "phase": 11.2,
+   "illum": 0.01,
+   "minutes": 30,
+   "ut_mid": "1838-10-19T14:51Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-18",
+   "date_julian": "1836-10-06",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:00",
+   "az": 240.7,
+   "alt": 9.93,
+   "sun_alt": 9.9,
+   "phase": 105.6,
+   "illum": 0.63,
+   "minutes": 28,
+   "ut_mid": "1836-10-18T14:53Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-18",
+   "date_julian": "1837-10-06",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:00",
+   "az": 240.8,
+   "alt": 10.0,
+   "sun_alt": 10.0,
+   "phase": 238.4,
+   "illum": 0.76,
+   "minutes": 28,
+   "ut_mid": "1837-10-18T14:53Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-18",
+   "date_julian": "1838-10-06",
+   "lmt_start": "15:36",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:00",
+   "az": 240.8,
+   "alt": 10.08,
+   "sun_alt": 10.1,
+   "phase": 0.2,
+   "illum": 0.0,
+   "minutes": 26,
+   "ut_mid": "1838-10-18T14:53Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-17",
+   "date_julian": "1836-10-05",
+   "lmt_start": "15:36",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:58",
+   "az": 240.9,
+   "alt": 10.25,
+   "sun_alt": 10.3,
+   "phase": 92.5,
+   "illum": 0.52,
+   "minutes": 24,
+   "ut_mid": "1836-10-17T14:53Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-17",
+   "date_julian": "1837-10-05",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:58",
+   "az": 240.9,
+   "alt": 10.33,
+   "sun_alt": 10.3,
+   "phase": 226.5,
+   "illum": 0.84,
+   "minutes": 22,
+   "ut_mid": "1837-10-17T14:53Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-17",
+   "date_julian": "1838-10-05",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:58",
+   "az": 241.0,
+   "alt": 10.41,
+   "sun_alt": 10.4,
+   "phase": 349.3,
+   "illum": 0.01,
+   "minutes": 22,
+   "ut_mid": "1838-10-17T14:53Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-16",
+   "date_julian": "1836-10-04",
+   "lmt_start": "15:40",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:58",
+   "az": 241.5,
+   "alt": 10.31,
+   "sun_alt": 10.3,
+   "phase": 79.3,
+   "illum": 0.41,
+   "minutes": 20,
+   "ut_mid": "1836-10-16T14:55Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-16",
+   "date_julian": "1837-10-04",
+   "lmt_start": "15:40",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:58",
+   "az": 241.5,
+   "alt": 10.39,
+   "sun_alt": 10.4,
+   "phase": 214.3,
+   "illum": 0.91,
+   "minutes": 20,
+   "ut_mid": "1837-10-16T14:55Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-16",
+   "date_julian": "1838-10-04",
+   "lmt_start": "15:40",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:58",
+   "az": 241.5,
+   "alt": 10.47,
+   "sun_alt": 10.5,
+   "phase": 338.6,
+   "illum": 0.03,
+   "minutes": 20,
+   "ut_mid": "1838-10-16T14:55Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-15",
+   "date_julian": "1836-10-03",
+   "lmt_start": "15:42",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:56",
+   "az": 241.6,
+   "alt": 10.64,
+   "sun_alt": 10.6,
+   "phase": 66.0,
+   "illum": 0.3,
+   "minutes": 16,
+   "ut_mid": "1836-10-15T14:55Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-15",
+   "date_julian": "1837-10-03",
+   "lmt_start": "15:42",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:56",
+   "az": 241.7,
+   "alt": 10.72,
+   "sun_alt": 10.7,
+   "phase": 201.7,
+   "illum": 0.96,
+   "minutes": 16,
+   "ut_mid": "1837-10-15T14:55Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-15",
+   "date_julian": "1838-10-03",
+   "lmt_start": "15:42",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:56",
+   "az": 241.7,
+   "alt": 10.8,
+   "sun_alt": 10.8,
+   "phase": 327.8,
+   "illum": 0.08,
+   "minutes": 16,
+   "ut_mid": "1838-10-15T14:55Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-14",
+   "date_julian": "1836-10-02",
+   "lmt_start": "15:44",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:56",
+   "az": 241.8,
+   "alt": 10.98,
+   "sun_alt": 11.0,
+   "phase": 52.8,
+   "illum": 0.2,
+   "minutes": 14,
+   "ut_mid": "1836-10-14T14:55Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-14",
+   "date_julian": "1837-10-02",
+   "lmt_start": "15:44",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:56",
+   "az": 241.8,
+   "alt": 11.06,
+   "sun_alt": 11.1,
+   "phase": 188.7,
+   "illum": 0.99,
+   "minutes": 14,
+   "ut_mid": "1837-10-14T14:55Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-14",
+   "date_julian": "1838-10-02",
+   "lmt_start": "15:46",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:56",
+   "az": 242.3,
+   "alt": 10.86,
+   "sun_alt": 10.9,
+   "phase": 317.0,
+   "illum": 0.13,
+   "minutes": 12,
+   "ut_mid": "1838-10-14T14:57Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-13",
+   "date_julian": "1836-10-01",
+   "lmt_start": "15:46",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:56",
+   "az": 242.4,
+   "alt": 11.04,
+   "sun_alt": 11.0,
+   "phase": 39.6,
+   "illum": 0.11,
+   "minutes": 12,
+   "ut_mid": "1836-10-13T14:57Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-13",
+   "date_julian": "1837-10-01",
+   "lmt_start": "15:48",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:56",
+   "az": 242.4,
+   "alt": 11.12,
+   "sun_alt": 11.1,
+   "phase": 175.4,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1837-10-13T14:57Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-13",
+   "date_julian": "1838-10-01",
+   "lmt_start": "15:48",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:54",
+   "az": 242.5,
+   "alt": 11.2,
+   "sun_alt": 11.2,
+   "phase": 306.1,
+   "illum": 0.21,
+   "minutes": 8,
+   "ut_mid": "1838-10-13T14:57Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-12",
+   "date_julian": "1836-09-30",
+   "lmt_start": "15:50",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:54",
+   "az": 242.6,
+   "alt": 11.38,
+   "sun_alt": 11.4,
+   "phase": 26.5,
+   "illum": 0.05,
+   "minutes": 6,
+   "ut_mid": "1836-10-12T14:57Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-12",
+   "date_julian": "1837-09-30",
+   "lmt_start": "15:50",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:54",
+   "az": 242.6,
+   "alt": 11.46,
+   "sun_alt": 11.5,
+   "phase": 161.8,
+   "illum": 0.98,
+   "minutes": 6,
+   "ut_mid": "1837-10-12T14:57Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-12",
+   "date_julian": "1838-09-30",
+   "lmt_start": "15:50",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:54",
+   "az": 242.6,
+   "alt": 11.54,
+   "sun_alt": 11.5,
+   "phase": 295.0,
+   "illum": 0.29,
+   "minutes": 6,
+   "ut_mid": "1838-10-12T14:57Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-11",
+   "date_julian": "1836-09-29",
+   "lmt_start": "15:52",
+   "lmt_mid": "15:54",
+   "lmt_end": "15:54",
+   "az": 243.1,
+   "alt": 11.44,
+   "sun_alt": 11.4,
+   "phase": 13.5,
+   "illum": 0.01,
+   "minutes": 4,
+   "ut_mid": "1836-10-11T14:59Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-10-11",
+   "date_julian": "1837-09-29",
+   "lmt_start": "15:52",
+   "lmt_mid": "15:54",
+   "lmt_end": "15:54",
+   "az": 243.2,
+   "alt": 11.52,
+   "sun_alt": 11.5,
+   "phase": 148.2,
+   "illum": 0.92,
+   "minutes": 4,
+   "ut_mid": "1837-10-11T14:59Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-11",
+   "date_julian": "1838-09-29",
+   "lmt_start": "15:52",
+   "lmt_mid": "15:54",
+   "lmt_end": "15:54",
+   "az": 243.2,
+   "alt": 11.61,
+   "sun_alt": 11.6,
+   "phase": 283.8,
+   "illum": 0.38,
+   "minutes": 4,
+   "ut_mid": "1838-10-11T14:59Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'",
+    "Trees in full leaf, green banks, flowers"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-02-11",
+   "date_julian": "1837-01-30",
+   "lmt_start": "15:36",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:16",
+   "az": 234.0,
+   "alt": 9.26,
+   "sun_alt": 9.3,
+   "phase": 81.0,
+   "illum": 0.42,
+   "minutes": 42,
+   "ut_mid": "1837-02-11T15:01Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-11",
+   "date_julian": "1838-01-30",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:14",
+   "az": 233.5,
+   "alt": 9.44,
+   "sun_alt": 9.4,
+   "phase": 202.2,
+   "illum": 0.96,
+   "minutes": 42,
+   "ut_mid": "1838-02-11T14:59Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-12",
+   "date_julian": "1837-01-31",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:18",
+   "az": 234.6,
+   "alt": 9.29,
+   "sun_alt": 9.3,
+   "phase": 92.6,
+   "illum": 0.52,
+   "minutes": 42,
+   "ut_mid": "1837-02-12T15:03Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-12",
+   "date_julian": "1838-01-31",
+   "lmt_start": "15:36",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:16",
+   "az": 234.1,
+   "alt": 9.47,
+   "sun_alt": 9.5,
+   "phase": 213.0,
+   "illum": 0.92,
+   "minutes": 42,
+   "ut_mid": "1838-02-12T15:01Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-10",
+   "date_julian": "1837-01-29",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:14",
+   "az": 233.4,
+   "alt": 9.24,
+   "sun_alt": 9.2,
+   "phase": 69.2,
+   "illum": 0.32,
+   "minutes": 44,
+   "ut_mid": "1837-02-10T14:59Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-10",
+   "date_julian": "1838-01-29",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:12",
+   "az": 232.9,
+   "alt": 9.42,
+   "sun_alt": 9.4,
+   "phase": 191.4,
+   "illum": 0.99,
+   "minutes": 42,
+   "ut_mid": "1838-02-10T14:57Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-13",
+   "date_julian": "1838-02-01",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:18",
+   "az": 235.1,
+   "alt": 9.24,
+   "sun_alt": 9.2,
+   "phase": 223.8,
+   "illum": 0.86,
+   "minutes": 40,
+   "ut_mid": "1838-02-13T15:05Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-13",
+   "date_julian": "1837-02-01",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:20",
+   "az": 235.2,
+   "alt": 9.31,
+   "sun_alt": 9.3,
+   "phase": 103.8,
+   "illum": 0.62,
+   "minutes": 42,
+   "ut_mid": "1837-02-13T15:05Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-01",
+   "date_julian": "1838-10-20",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:22",
+   "lmt_end": "15:42",
+   "az": 233.1,
+   "alt": 9.25,
+   "sun_alt": 9.2,
+   "phase": 174.2,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1838-11-01T14:27Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-01",
+   "date_julian": "1836-10-20",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:20",
+   "lmt_end": "15:40",
+   "az": 232.6,
+   "alt": 9.36,
+   "sun_alt": 9.4,
+   "phase": 269.9,
+   "illum": 0.5,
+   "minutes": 42,
+   "ut_mid": "1836-11-01T14:25Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-01",
+   "date_julian": "1837-10-20",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:20",
+   "lmt_end": "15:40",
+   "az": 232.6,
+   "alt": 9.43,
+   "sun_alt": 9.4,
+   "phase": 38.3,
+   "illum": 0.11,
+   "minutes": 42,
+   "ut_mid": "1837-11-01T14:25Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-02",
+   "date_julian": "1838-10-21",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:20",
+   "lmt_end": "15:40",
+   "az": 232.5,
+   "alt": 9.22,
+   "sun_alt": 9.2,
+   "phase": 188.1,
+   "illum": 0.99,
+   "minutes": 44,
+   "ut_mid": "1838-11-02T14:25Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-09",
+   "date_julian": "1837-01-28",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:12",
+   "az": 232.8,
+   "alt": 9.21,
+   "sun_alt": 9.2,
+   "phase": 56.8,
+   "illum": 0.23,
+   "minutes": 44,
+   "ut_mid": "1837-02-09T14:57Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-09",
+   "date_julian": "1838-01-28",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:10",
+   "az": 232.3,
+   "alt": 9.39,
+   "sun_alt": 9.4,
+   "phase": 180.5,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1838-02-09T14:55Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-14",
+   "date_julian": "1838-02-02",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:20",
+   "az": 235.7,
+   "alt": 9.27,
+   "sun_alt": 9.3,
+   "phase": 234.8,
+   "illum": 0.79,
+   "minutes": 40,
+   "ut_mid": "1838-02-14T15:07Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-08",
+   "date_julian": "1837-01-27",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:08",
+   "az": 231.8,
+   "alt": 9.43,
+   "sun_alt": 9.4,
+   "phase": 44.0,
+   "illum": 0.14,
+   "minutes": 42,
+   "ut_mid": "1837-02-08T14:53Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-14",
+   "date_julian": "1837-02-02",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:22",
+   "az": 235.8,
+   "alt": 9.34,
+   "sun_alt": 9.3,
+   "phase": 114.8,
+   "illum": 0.71,
+   "minutes": 42,
+   "ut_mid": "1837-02-14T15:07Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-02",
+   "date_julian": "1837-10-21",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:18",
+   "lmt_end": "15:38",
+   "az": 232.0,
+   "alt": 9.4,
+   "sun_alt": 9.4,
+   "phase": 51.0,
+   "illum": 0.19,
+   "minutes": 42,
+   "ut_mid": "1837-11-02T14:23Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-02",
+   "date_julian": "1836-10-21",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:18",
+   "lmt_end": "15:38",
+   "az": 232.0,
+   "alt": 9.34,
+   "sun_alt": 9.3,
+   "phase": 281.0,
+   "illum": 0.41,
+   "minutes": 42,
+   "ut_mid": "1836-11-02T14:23Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-08",
+   "date_julian": "1838-01-27",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:08",
+   "az": 231.8,
+   "alt": 9.36,
+   "sun_alt": 9.4,
+   "phase": 169.5,
+   "illum": 0.99,
+   "minutes": 42,
+   "ut_mid": "1838-02-08T14:53Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-03",
+   "date_julian": "1838-10-22",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:18",
+   "lmt_end": "15:38",
+   "az": 231.9,
+   "alt": 9.2,
+   "sun_alt": 9.2,
+   "phase": 201.8,
+   "illum": 0.96,
+   "minutes": 44,
+   "ut_mid": "1838-11-03T14:23Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-03",
+   "date_julian": "1836-10-22",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:16",
+   "lmt_end": "15:36",
+   "az": 231.4,
+   "alt": 9.32,
+   "sun_alt": 9.3,
+   "phase": 292.2,
+   "illum": 0.31,
+   "minutes": 44,
+   "ut_mid": "1836-11-03T14:21Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-03",
+   "date_julian": "1837-10-22",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:16",
+   "lmt_end": "15:36",
+   "az": 231.4,
+   "alt": 9.38,
+   "sun_alt": 9.4,
+   "phase": 63.8,
+   "illum": 0.28,
+   "minutes": 42,
+   "ut_mid": "1837-11-03T14:21Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-15",
+   "date_julian": "1838-02-03",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:22",
+   "az": 236.4,
+   "alt": 9.29,
+   "sun_alt": 9.3,
+   "phase": 245.9,
+   "illum": 0.7,
+   "minutes": 40,
+   "ut_mid": "1838-02-15T15:09Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-07",
+   "date_julian": "1837-01-26",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:06",
+   "az": 231.2,
+   "alt": 9.4,
+   "sun_alt": 9.4,
+   "phase": 30.6,
+   "illum": 0.07,
+   "minutes": 42,
+   "ut_mid": "1837-02-07T14:51Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-15",
+   "date_julian": "1837-02-03",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:24",
+   "az": 236.4,
+   "alt": 9.36,
+   "sun_alt": 9.4,
+   "phase": 125.7,
+   "illum": 0.79,
+   "minutes": 42,
+   "ut_mid": "1837-02-15T15:09Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-07",
+   "date_julian": "1838-01-26",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:06",
+   "az": 231.2,
+   "alt": 9.33,
+   "sun_alt": 9.3,
+   "phase": 158.5,
+   "illum": 0.97,
+   "minutes": 44,
+   "ut_mid": "1838-02-07T14:51Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-16",
+   "date_julian": "1838-02-04",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:24",
+   "az": 237.0,
+   "alt": 9.31,
+   "sun_alt": 9.3,
+   "phase": 257.2,
+   "illum": 0.61,
+   "minutes": 40,
+   "ut_mid": "1838-02-16T15:11Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-04",
+   "date_julian": "1838-10-23",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:16",
+   "lmt_end": "15:36",
+   "az": 231.3,
+   "alt": 9.18,
+   "sun_alt": 9.2,
+   "phase": 215.1,
+   "illum": 0.91,
+   "minutes": 44,
+   "ut_mid": "1838-11-04T14:21Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-16",
+   "date_julian": "1837-02-04",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:26",
+   "az": 237.4,
+   "alt": 9.12,
+   "sun_alt": 9.1,
+   "phase": 136.6,
+   "illum": 0.86,
+   "minutes": 40,
+   "ut_mid": "1837-02-16T15:13Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-04",
+   "date_julian": "1836-10-23",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:14",
+   "lmt_end": "15:34",
+   "az": 230.8,
+   "alt": 9.3,
+   "sun_alt": 9.3,
+   "phase": 303.8,
+   "illum": 0.22,
+   "minutes": 44,
+   "ut_mid": "1836-11-04T14:19Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-06",
+   "date_julian": "1837-01-25",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:04",
+   "az": 230.7,
+   "alt": 9.36,
+   "sun_alt": 9.4,
+   "phase": 16.9,
+   "illum": 0.02,
+   "minutes": 44,
+   "ut_mid": "1837-02-06T14:49Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-04",
+   "date_julian": "1837-10-23",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:14",
+   "lmt_end": "15:34",
+   "az": 230.8,
+   "alt": 9.36,
+   "sun_alt": 9.4,
+   "phase": 76.8,
+   "illum": 0.39,
+   "minutes": 42,
+   "ut_mid": "1837-11-04T14:19Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-05",
+   "date_julian": "1838-10-24",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:14",
+   "lmt_end": "15:34",
+   "az": 230.7,
+   "alt": 9.16,
+   "sun_alt": 9.2,
+   "phase": 228.0,
+   "illum": 0.83,
+   "minutes": 44,
+   "ut_mid": "1838-11-05T14:19Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-05",
+   "date_julian": "1837-10-24",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:12",
+   "lmt_end": "15:32",
+   "az": 230.3,
+   "alt": 9.34,
+   "sun_alt": 9.3,
+   "phase": 89.9,
+   "illum": 0.5,
+   "minutes": 44,
+   "ut_mid": "1837-11-05T14:17Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-06",
+   "date_julian": "1838-01-25",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:04",
+   "az": 230.6,
+   "alt": 9.3,
+   "sun_alt": 9.3,
+   "phase": 147.3,
+   "illum": 0.92,
+   "minutes": 44,
+   "ut_mid": "1838-02-06T14:49Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-05",
+   "date_julian": "1836-10-24",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:12",
+   "lmt_end": "15:32",
+   "az": 230.2,
+   "alt": 9.28,
+   "sun_alt": 9.3,
+   "phase": 315.7,
+   "illum": 0.14,
+   "minutes": 44,
+   "ut_mid": "1836-11-05T14:17Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-05",
+   "date_julian": "1837-01-24",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:02",
+   "az": 230.1,
+   "alt": 9.33,
+   "sun_alt": 9.3,
+   "phase": 2.8,
+   "illum": 0.0,
+   "minutes": 44,
+   "ut_mid": "1837-02-05T14:47Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-05",
+   "date_julian": "1838-01-24",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:02",
+   "az": 230.1,
+   "alt": 9.27,
+   "sun_alt": 9.3,
+   "phase": 136.0,
+   "illum": 0.86,
+   "minutes": 44,
+   "ut_mid": "1838-02-05T14:47Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-17",
+   "date_julian": "1837-02-05",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:28",
+   "az": 238.1,
+   "alt": 9.14,
+   "sun_alt": 9.1,
+   "phase": 147.5,
+   "illum": 0.92,
+   "minutes": 40,
+   "ut_mid": "1837-02-17T15:15Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-17",
+   "date_julian": "1838-02-05",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:26",
+   "az": 237.6,
+   "alt": 9.33,
+   "sun_alt": 9.3,
+   "phase": 268.8,
+   "illum": 0.51,
+   "minutes": 40,
+   "ut_mid": "1838-02-17T15:13Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-18",
+   "date_julian": "1838-02-06",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:28",
+   "az": 238.2,
+   "alt": 9.35,
+   "sun_alt": 9.3,
+   "phase": 280.8,
+   "illum": 0.41,
+   "minutes": 38,
+   "ut_mid": "1838-02-18T15:15Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-06",
+   "date_julian": "1836-10-25",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:10",
+   "lmt_end": "15:30",
+   "az": 229.6,
+   "alt": 9.27,
+   "sun_alt": 9.3,
+   "phase": 328.0,
+   "illum": 0.08,
+   "minutes": 44,
+   "ut_mid": "1836-11-06T14:15Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-06",
+   "date_julian": "1837-10-25",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:10",
+   "lmt_end": "15:30",
+   "az": 229.7,
+   "alt": 9.33,
+   "sun_alt": 9.3,
+   "phase": 103.1,
+   "illum": 0.61,
+   "minutes": 44,
+   "ut_mid": "1837-11-06T14:15Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-06",
+   "date_julian": "1838-10-25",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:10",
+   "lmt_end": "15:32",
+   "az": 229.7,
+   "alt": 9.39,
+   "sun_alt": 9.4,
+   "phase": 240.5,
+   "illum": 0.75,
+   "minutes": 46,
+   "ut_mid": "1838-11-06T14:15Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-07",
+   "date_julian": "1838-10-26",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:10",
+   "lmt_end": "15:30",
+   "az": 229.6,
+   "alt": 9.14,
+   "sun_alt": 9.1,
+   "phase": 252.5,
+   "illum": 0.65,
+   "minutes": 44,
+   "ut_mid": "1838-11-07T14:15Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-04",
+   "date_julian": "1837-01-23",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:00",
+   "az": 229.5,
+   "alt": 9.3,
+   "sun_alt": 9.3,
+   "phase": 348.5,
+   "illum": 0.01,
+   "minutes": 44,
+   "ut_mid": "1837-02-04T14:45Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-18",
+   "date_julian": "1837-02-06",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:30",
+   "az": 238.7,
+   "alt": 9.15,
+   "sun_alt": 9.2,
+   "phase": 158.4,
+   "illum": 0.96,
+   "minutes": 40,
+   "ut_mid": "1837-02-18T15:17Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-04",
+   "date_julian": "1838-01-23",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:00",
+   "az": 229.5,
+   "alt": 9.23,
+   "sun_alt": 9.2,
+   "phase": 124.5,
+   "illum": 0.78,
+   "minutes": 44,
+   "ut_mid": "1838-02-04T14:45Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-07",
+   "date_julian": "1837-10-26",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:08",
+   "lmt_end": "15:28",
+   "az": 229.1,
+   "alt": 9.32,
+   "sun_alt": 9.3,
+   "phase": 116.3,
+   "illum": 0.72,
+   "minutes": 42,
+   "ut_mid": "1837-11-07T14:13Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-03",
+   "date_julian": "1837-01-22",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:40",
+   "lmt_end": "15:58",
+   "az": 229.4,
+   "alt": 9.03,
+   "sun_alt": 9.0,
+   "phase": 334.3,
+   "illum": 0.05,
+   "minutes": 40,
+   "ut_mid": "1837-02-03T14:45Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-07",
+   "date_julian": "1836-10-26",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:08",
+   "lmt_end": "15:28",
+   "az": 229.1,
+   "alt": 9.26,
+   "sun_alt": 9.3,
+   "phase": 340.7,
+   "illum": 0.03,
+   "minutes": 42,
+   "ut_mid": "1836-11-07T14:13Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-19",
+   "date_julian": "1837-02-07",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:32",
+   "az": 239.3,
+   "alt": 9.17,
+   "sun_alt": 9.2,
+   "phase": 169.4,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1837-02-19T15:19Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-19",
+   "date_julian": "1838-02-07",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:30",
+   "az": 238.9,
+   "alt": 9.36,
+   "sun_alt": 9.4,
+   "phase": 293.3,
+   "illum": 0.3,
+   "minutes": 38,
+   "ut_mid": "1838-02-19T15:17Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-03",
+   "date_julian": "1838-01-22",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:40",
+   "lmt_end": "15:58",
+   "az": 229.4,
+   "alt": 8.97,
+   "sun_alt": 9.0,
+   "phase": 112.8,
+   "illum": 0.69,
+   "minutes": 40,
+   "ut_mid": "1838-02-03T14:45Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-08",
+   "date_julian": "1836-10-27",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:08",
+   "lmt_end": "15:26",
+   "az": 228.9,
+   "alt": 9.02,
+   "sun_alt": 9.0,
+   "phase": 353.7,
+   "illum": 0.0,
+   "minutes": 38,
+   "ut_mid": "1836-11-08T14:13Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-08",
+   "date_julian": "1837-10-27",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:08",
+   "lmt_end": "15:26",
+   "az": 228.9,
+   "alt": 9.07,
+   "sun_alt": 9.1,
+   "phase": 129.5,
+   "illum": 0.82,
+   "minutes": 38,
+   "ut_mid": "1837-11-08T14:13Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-08",
+   "date_julian": "1838-10-27",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:10",
+   "lmt_end": "15:28",
+   "az": 229.4,
+   "alt": 8.9,
+   "sun_alt": 8.9,
+   "phase": 264.1,
+   "illum": 0.55,
+   "minutes": 40,
+   "ut_mid": "1838-11-08T14:15Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-02",
+   "date_julian": "1837-01-21",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:56",
+   "az": 228.9,
+   "alt": 9.0,
+   "sun_alt": 9.0,
+   "phase": 320.2,
+   "illum": 0.12,
+   "minutes": 38,
+   "ut_mid": "1837-02-02T14:43Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-02",
+   "date_julian": "1838-01-21",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:56",
+   "az": 228.8,
+   "alt": 8.94,
+   "sun_alt": 8.9,
+   "phase": 100.8,
+   "illum": 0.59,
+   "minutes": 38,
+   "ut_mid": "1838-02-02T14:43Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-20",
+   "date_julian": "1838-02-08",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:32",
+   "az": 239.5,
+   "alt": 9.38,
+   "sun_alt": 9.4,
+   "phase": 306.2,
+   "illum": 0.2,
+   "minutes": 38,
+   "ut_mid": "1838-02-20T15:19Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-09",
+   "date_julian": "1838-10-28",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:08",
+   "lmt_end": "15:26",
+   "az": 228.8,
+   "alt": 8.89,
+   "sun_alt": 8.9,
+   "phase": 275.3,
+   "illum": 0.45,
+   "minutes": 38,
+   "ut_mid": "1838-11-09T14:13Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-09",
+   "date_julian": "1837-10-28",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:08",
+   "lmt_end": "15:24",
+   "az": 228.8,
+   "alt": 8.84,
+   "sun_alt": 8.8,
+   "phase": 142.7,
+   "illum": 0.9,
+   "minutes": 36,
+   "ut_mid": "1837-11-09T14:13Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-20",
+   "date_julian": "1837-02-08",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:32",
+   "az": 239.5,
+   "alt": 9.45,
+   "sun_alt": 9.4,
+   "phase": 180.4,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1837-02-20T15:19Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-09",
+   "date_julian": "1836-10-28",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:08",
+   "lmt_end": "15:24",
+   "az": 228.7,
+   "alt": 8.78,
+   "sun_alt": 8.8,
+   "phase": 7.1,
+   "illum": 0.0,
+   "minutes": 36,
+   "ut_mid": "1836-11-09T14:13Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-01",
+   "date_julian": "1837-01-20",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:54",
+   "az": 228.7,
+   "alt": 8.74,
+   "sun_alt": 8.7,
+   "phase": 306.5,
+   "illum": 0.2,
+   "minutes": 36,
+   "ut_mid": "1837-02-01T14:43Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-01",
+   "date_julian": "1838-01-20",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:54",
+   "az": 228.7,
+   "alt": 8.68,
+   "sun_alt": 8.7,
+   "phase": 88.5,
+   "illum": 0.49,
+   "minutes": 36,
+   "ut_mid": "1838-02-01T14:43Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-21",
+   "date_julian": "1838-02-09",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:30",
+   "az": 239.7,
+   "alt": 9.66,
+   "sun_alt": 9.7,
+   "phase": 319.7,
+   "illum": 0.12,
+   "minutes": 34,
+   "ut_mid": "1838-02-21T15:19Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-10",
+   "date_julian": "1836-10-29",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:06",
+   "lmt_end": "15:22",
+   "az": 228.2,
+   "alt": 8.78,
+   "sun_alt": 8.8,
+   "phase": 20.6,
+   "illum": 0.03,
+   "minutes": 34,
+   "ut_mid": "1836-11-10T14:11Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-31",
+   "date_julian": "1837-01-19",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:52",
+   "az": 228.2,
+   "alt": 8.71,
+   "sun_alt": 8.7,
+   "phase": 293.2,
+   "illum": 0.3,
+   "minutes": 34,
+   "ut_mid": "1837-01-31T14:41Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-21",
+   "date_julian": "1837-02-09",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:30",
+   "az": 239.8,
+   "alt": 9.73,
+   "sun_alt": 9.7,
+   "phase": 191.6,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1837-02-21T15:19Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-10",
+   "date_julian": "1837-10-29",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:08",
+   "lmt_end": "15:24",
+   "az": 228.6,
+   "alt": 8.6,
+   "sun_alt": 8.6,
+   "phase": 155.8,
+   "illum": 0.96,
+   "minutes": 36,
+   "ut_mid": "1837-11-10T14:13Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-10",
+   "date_julian": "1838-10-29",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:08",
+   "lmt_end": "15:24",
+   "az": 228.7,
+   "alt": 8.66,
+   "sun_alt": 8.7,
+   "phase": 286.3,
+   "illum": 0.36,
+   "minutes": 36,
+   "ut_mid": "1838-11-10T14:13Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-31",
+   "date_julian": "1838-01-19",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:52",
+   "az": 228.2,
+   "alt": 8.65,
+   "sun_alt": 8.7,
+   "phase": 75.9,
+   "illum": 0.38,
+   "minutes": 34,
+   "ut_mid": "1838-01-31T14:41Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-11",
+   "date_julian": "1838-10-30",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:08",
+   "lmt_end": "15:22",
+   "az": 228.5,
+   "alt": 8.43,
+   "sun_alt": 8.4,
+   "phase": 297.2,
+   "illum": 0.27,
+   "minutes": 32,
+   "ut_mid": "1838-11-11T14:13Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-11",
+   "date_julian": "1837-10-30",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:08",
+   "lmt_end": "15:22",
+   "az": 228.5,
+   "alt": 8.38,
+   "sun_alt": 8.4,
+   "phase": 168.7,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1837-11-11T14:13Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-11",
+   "date_julian": "1836-10-30",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:06",
+   "lmt_end": "15:20",
+   "az": 228.0,
+   "alt": 8.56,
+   "sun_alt": 8.6,
+   "phase": 34.3,
+   "illum": 0.09,
+   "minutes": 30,
+   "ut_mid": "1836-11-11T14:11Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-30",
+   "date_julian": "1837-01-18",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:50",
+   "az": 228.1,
+   "alt": 8.45,
+   "sun_alt": 8.5,
+   "phase": 280.4,
+   "illum": 0.41,
+   "minutes": 30,
+   "ut_mid": "1837-01-30T14:41Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-30",
+   "date_julian": "1838-01-18",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:50",
+   "az": 228.1,
+   "alt": 8.39,
+   "sun_alt": 8.4,
+   "phase": 62.9,
+   "illum": 0.27,
+   "minutes": 30,
+   "ut_mid": "1838-01-30T14:41Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-22",
+   "date_julian": "1838-02-10",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:30",
+   "az": 240.4,
+   "alt": 9.67,
+   "sun_alt": 9.7,
+   "phase": 333.5,
+   "illum": 0.05,
+   "minutes": 32,
+   "ut_mid": "1838-02-22T15:21Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-22",
+   "date_julian": "1837-02-10",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:28",
+   "az": 240.0,
+   "alt": 10.01,
+   "sun_alt": 10.0,
+   "phase": 203.0,
+   "illum": 0.96,
+   "minutes": 30,
+   "ut_mid": "1837-02-22T15:19Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-12",
+   "date_julian": "1836-10-31",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:06",
+   "lmt_end": "15:20",
+   "az": 227.8,
+   "alt": 8.34,
+   "sun_alt": 8.3,
+   "phase": 48.0,
+   "illum": 0.17,
+   "minutes": 30,
+   "ut_mid": "1836-11-12T14:11Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-12",
+   "date_julian": "1837-10-31",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:06",
+   "lmt_end": "15:20",
+   "az": 227.9,
+   "alt": 8.39,
+   "sun_alt": 8.4,
+   "phase": 181.4,
+   "illum": 1.0,
+   "minutes": 30,
+   "ut_mid": "1837-11-12T14:11Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-12",
+   "date_julian": "1838-10-31",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:06",
+   "lmt_end": "15:20",
+   "az": 227.9,
+   "alt": 8.44,
+   "sun_alt": 8.4,
+   "phase": 307.9,
+   "illum": 0.19,
+   "minutes": 30,
+   "ut_mid": "1838-11-12T14:11Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-23",
+   "date_julian": "1838-02-11",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:28",
+   "az": 240.6,
+   "alt": 9.96,
+   "sun_alt": 10.0,
+   "phase": 347.6,
+   "illum": 0.01,
+   "minutes": 28,
+   "ut_mid": "1838-02-23T15:21Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-23",
+   "date_julian": "1837-02-11",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:28",
+   "az": 240.7,
+   "alt": 10.03,
+   "sun_alt": 10.0,
+   "phase": 214.5,
+   "illum": 0.91,
+   "minutes": 28,
+   "ut_mid": "1837-02-23T15:21Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-13",
+   "date_julian": "1838-11-01",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:06",
+   "lmt_end": "15:18",
+   "az": 227.7,
+   "alt": 8.22,
+   "sun_alt": 8.2,
+   "phase": 318.7,
+   "illum": 0.12,
+   "minutes": 28,
+   "ut_mid": "1838-11-13T14:11Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-29",
+   "date_julian": "1837-01-17",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:48",
+   "az": 228.0,
+   "alt": 8.2,
+   "sun_alt": 8.2,
+   "phase": 268.1,
+   "illum": 0.52,
+   "minutes": 28,
+   "ut_mid": "1837-01-29T14:41Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-29",
+   "date_julian": "1838-01-17",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:48",
+   "az": 228.0,
+   "alt": 8.14,
+   "sun_alt": 8.1,
+   "phase": 49.5,
+   "illum": 0.18,
+   "minutes": 28,
+   "ut_mid": "1838-01-29T14:41Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-28",
+   "date_julian": "1837-01-16",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:46",
+   "az": 227.5,
+   "alt": 8.18,
+   "sun_alt": 8.2,
+   "phase": 256.0,
+   "illum": 0.62,
+   "minutes": 26,
+   "ut_mid": "1837-01-28T14:39Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-13",
+   "date_julian": "1837-11-01",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:06",
+   "lmt_end": "15:18",
+   "az": 227.7,
+   "alt": 8.17,
+   "sun_alt": 8.2,
+   "phase": 193.8,
+   "illum": 0.99,
+   "minutes": 28,
+   "ut_mid": "1837-11-13T14:11Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-13",
+   "date_julian": "1836-11-01",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:06",
+   "lmt_end": "15:18",
+   "az": 227.7,
+   "alt": 8.12,
+   "sun_alt": 8.1,
+   "phase": 61.5,
+   "illum": 0.26,
+   "minutes": 26,
+   "ut_mid": "1836-11-13T14:11Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-28",
+   "date_julian": "1838-01-16",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:46",
+   "az": 227.5,
+   "alt": 8.12,
+   "sun_alt": 8.1,
+   "phase": 35.7,
+   "illum": 0.09,
+   "minutes": 26,
+   "ut_mid": "1838-01-28T14:39Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-14",
+   "date_julian": "1836-11-02",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:06",
+   "lmt_end": "15:16",
+   "az": 227.5,
+   "alt": 7.92,
+   "sun_alt": 7.9,
+   "phase": 74.9,
+   "illum": 0.37,
+   "minutes": 24,
+   "ut_mid": "1836-11-14T14:11Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-24",
+   "date_julian": "1837-02-12",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:26",
+   "az": 240.9,
+   "alt": 10.31,
+   "sun_alt": 10.3,
+   "phase": 226.1,
+   "illum": 0.85,
+   "minutes": 24,
+   "ut_mid": "1837-02-24T15:21Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-14",
+   "date_julian": "1837-11-02",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:06",
+   "lmt_end": "15:16",
+   "az": 227.5,
+   "alt": 7.96,
+   "sun_alt": 8.0,
+   "phase": 206.0,
+   "illum": 0.95,
+   "minutes": 24,
+   "ut_mid": "1837-11-14T14:11Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-24",
+   "date_julian": "1838-02-12",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:26",
+   "az": 240.8,
+   "alt": 10.24,
+   "sun_alt": 10.2,
+   "phase": 1.9,
+   "illum": 0.0,
+   "minutes": 24,
+   "ut_mid": "1838-02-24T15:21Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-14",
+   "date_julian": "1838-11-02",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:06",
+   "lmt_end": "15:16",
+   "az": 227.6,
+   "alt": 8.01,
+   "sun_alt": 8.0,
+   "phase": 329.5,
+   "illum": 0.07,
+   "minutes": 24,
+   "ut_mid": "1838-11-14T14:11Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-15",
+   "date_julian": "1838-11-03",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:14",
+   "az": 227.0,
+   "alt": 8.04,
+   "sun_alt": 8.0,
+   "phase": 340.5,
+   "illum": 0.03,
+   "minutes": 22,
+   "ut_mid": "1838-11-15T14:09Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-27",
+   "date_julian": "1837-01-15",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:44",
+   "az": 227.4,
+   "alt": 7.93,
+   "sun_alt": 7.9,
+   "phase": 244.3,
+   "illum": 0.72,
+   "minutes": 24,
+   "ut_mid": "1837-01-27T14:39Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-15",
+   "date_julian": "1837-11-03",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:14",
+   "az": 227.0,
+   "alt": 7.99,
+   "sun_alt": 8.0,
+   "phase": 217.8,
+   "illum": 0.9,
+   "minutes": 22,
+   "ut_mid": "1837-11-15T14:09Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-27",
+   "date_julian": "1838-01-15",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:44",
+   "az": 227.4,
+   "alt": 7.87,
+   "sun_alt": 7.9,
+   "phase": 21.7,
+   "illum": 0.04,
+   "minutes": 24,
+   "ut_mid": "1838-01-27T14:39Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-25",
+   "date_julian": "1838-02-13",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:26",
+   "az": 241.1,
+   "alt": 10.53,
+   "sun_alt": 10.5,
+   "phase": 16.1,
+   "illum": 0.02,
+   "minutes": 22,
+   "ut_mid": "1838-02-25T15:21Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-15",
+   "date_julian": "1836-11-03",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:14",
+   "az": 226.9,
+   "alt": 7.94,
+   "sun_alt": 7.9,
+   "phase": 88.0,
+   "illum": 0.48,
+   "minutes": 22,
+   "ut_mid": "1836-11-15T14:09Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-26",
+   "date_julian": "1837-01-14",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:42",
+   "az": 226.9,
+   "alt": 7.91,
+   "sun_alt": 7.9,
+   "phase": 232.9,
+   "illum": 0.8,
+   "minutes": 22,
+   "ut_mid": "1837-01-26T14:37Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-25",
+   "date_julian": "1837-02-13",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:26",
+   "az": 241.6,
+   "alt": 10.32,
+   "sun_alt": 10.3,
+   "phase": 238.0,
+   "illum": 0.76,
+   "minutes": 20,
+   "ut_mid": "1837-02-25T15:23Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-26",
+   "date_julian": "1838-01-14",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:42",
+   "az": 226.9,
+   "alt": 7.85,
+   "sun_alt": 7.9,
+   "phase": 7.5,
+   "illum": 0.0,
+   "minutes": 22,
+   "ut_mid": "1838-01-26T14:37Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-16",
+   "date_julian": "1836-11-04",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:12",
+   "az": 226.8,
+   "alt": 7.75,
+   "sun_alt": 7.7,
+   "phase": 100.9,
+   "illum": 0.59,
+   "minutes": 18,
+   "ut_mid": "1836-11-16T14:09Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-25",
+   "date_julian": "1837-01-13",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:40",
+   "az": 226.8,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 221.6,
+   "illum": 0.87,
+   "minutes": 18,
+   "ut_mid": "1837-01-25T14:37Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-16",
+   "date_julian": "1837-11-04",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:12",
+   "az": 226.8,
+   "alt": 7.79,
+   "sun_alt": 7.8,
+   "phase": 229.3,
+   "illum": 0.83,
+   "minutes": 18,
+   "ut_mid": "1837-11-16T14:09Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-25",
+   "date_julian": "1838-01-13",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:40",
+   "az": 226.8,
+   "alt": 7.61,
+   "sun_alt": 7.6,
+   "phase": 353.4,
+   "illum": 0.0,
+   "minutes": 18,
+   "ut_mid": "1838-01-25T14:37Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-16",
+   "date_julian": "1838-11-04",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:14",
+   "az": 226.8,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 351.6,
+   "illum": 0.01,
+   "minutes": 22,
+   "ut_mid": "1838-11-16T14:09Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-26",
+   "date_julian": "1838-02-14",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:24",
+   "az": 241.3,
+   "alt": 10.81,
+   "sun_alt": 10.8,
+   "phase": 30.2,
+   "illum": 0.07,
+   "minutes": 18,
+   "ut_mid": "1838-02-26T15:21Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-17",
+   "date_julian": "1838-11-05",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:12",
+   "az": 226.7,
+   "alt": 7.65,
+   "sun_alt": 7.6,
+   "phase": 2.9,
+   "illum": 0.0,
+   "minutes": 18,
+   "ut_mid": "1838-11-17T14:09Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-17",
+   "date_julian": "1836-11-05",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:10",
+   "az": 226.6,
+   "alt": 7.56,
+   "sun_alt": 7.6,
+   "phase": 113.4,
+   "illum": 0.7,
+   "minutes": 16,
+   "ut_mid": "1836-11-17T14:09Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-26",
+   "date_julian": "1837-02-14",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:24",
+   "az": 241.8,
+   "alt": 10.6,
+   "sun_alt": 10.6,
+   "phase": 250.1,
+   "illum": 0.67,
+   "minutes": 16,
+   "ut_mid": "1837-02-26T15:23Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-17",
+   "date_julian": "1837-11-05",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:12",
+   "az": 226.6,
+   "alt": 7.6,
+   "sun_alt": 7.6,
+   "phase": 240.6,
+   "illum": 0.75,
+   "minutes": 18,
+   "ut_mid": "1837-11-17T14:09Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-24",
+   "date_julian": "1837-01-12",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:38",
+   "az": 226.7,
+   "alt": 7.43,
+   "sun_alt": 7.4,
+   "phase": 210.5,
+   "illum": 0.93,
+   "minutes": 16,
+   "ut_mid": "1837-01-24T14:37Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-24",
+   "date_julian": "1838-01-12",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:38",
+   "az": 226.7,
+   "alt": 7.38,
+   "sun_alt": 7.4,
+   "phase": 339.5,
+   "illum": 0.03,
+   "minutes": 16,
+   "ut_mid": "1838-01-24T14:37Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-27",
+   "date_julian": "1838-02-15",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:24",
+   "az": 242.0,
+   "alt": 10.82,
+   "sun_alt": 10.8,
+   "phase": 43.9,
+   "illum": 0.14,
+   "minutes": 16,
+   "ut_mid": "1838-02-27T15:23Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-18",
+   "date_julian": "1838-11-06",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:10",
+   "az": 226.5,
+   "alt": 7.46,
+   "sun_alt": 7.5,
+   "phase": 14.4,
+   "illum": 0.02,
+   "minutes": 16,
+   "ut_mid": "1838-11-18T14:09Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-23",
+   "date_julian": "1837-01-11",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:36",
+   "az": 226.3,
+   "alt": 7.42,
+   "sun_alt": 7.4,
+   "phase": 199.5,
+   "illum": 0.97,
+   "minutes": 14,
+   "ut_mid": "1837-01-23T14:35Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-18",
+   "date_julian": "1837-11-06",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:10",
+   "az": 226.5,
+   "alt": 7.42,
+   "sun_alt": 7.4,
+   "phase": 251.7,
+   "illum": 0.66,
+   "minutes": 16,
+   "ut_mid": "1837-11-18T14:09Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-18",
+   "date_julian": "1836-11-06",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:10",
+   "az": 226.4,
+   "alt": 7.38,
+   "sun_alt": 7.4,
+   "phase": 125.8,
+   "illum": 0.79,
+   "minutes": 16,
+   "ut_mid": "1836-11-18T14:09Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-27",
+   "date_julian": "1837-02-15",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:22",
+   "az": 242.1,
+   "alt": 10.89,
+   "sun_alt": 10.9,
+   "phase": 262.5,
+   "illum": 0.56,
+   "minutes": 12,
+   "ut_mid": "1837-02-27T15:23Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-23",
+   "date_julian": "1838-01-11",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:36",
+   "az": 226.2,
+   "alt": 7.37,
+   "sun_alt": 7.4,
+   "phase": 326.0,
+   "illum": 0.09,
+   "minutes": 14,
+   "ut_mid": "1838-01-23T14:35Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-19",
+   "date_julian": "1838-11-07",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:08",
+   "az": 226.4,
+   "alt": 7.28,
+   "sun_alt": 7.3,
+   "phase": 26.1,
+   "illum": 0.05,
+   "minutes": 12,
+   "ut_mid": "1838-11-19T14:09Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-19",
+   "date_julian": "1836-11-07",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:08",
+   "az": 226.3,
+   "alt": 7.2,
+   "sun_alt": 7.2,
+   "phase": 137.8,
+   "illum": 0.87,
+   "minutes": 12,
+   "ut_mid": "1836-11-19T14:09Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-19",
+   "date_julian": "1837-11-07",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:04",
+   "lmt_end": "15:08",
+   "az": 226.3,
+   "alt": 7.24,
+   "sun_alt": 7.2,
+   "phase": 262.6,
+   "illum": 0.56,
+   "minutes": 12,
+   "ut_mid": "1837-11-19T14:09Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-22",
+   "date_julian": "1837-01-10",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:34",
+   "az": 226.2,
+   "alt": 7.19,
+   "sun_alt": 7.2,
+   "phase": 188.5,
+   "illum": 0.99,
+   "minutes": 12,
+   "ut_mid": "1837-01-22T14:35Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-22",
+   "date_julian": "1838-01-10",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:34",
+   "az": 226.2,
+   "alt": 7.14,
+   "sun_alt": 7.1,
+   "phase": 312.9,
+   "illum": 0.16,
+   "minutes": 12,
+   "ut_mid": "1838-01-22T14:35Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-02-28",
+   "date_julian": "1838-02-16",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:22",
+   "az": 242.3,
+   "alt": 11.1,
+   "sun_alt": 11.1,
+   "phase": 57.1,
+   "illum": 0.23,
+   "minutes": 10,
+   "ut_mid": "1838-02-28T15:23Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-20",
+   "date_julian": "1838-11-08",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:06",
+   "az": 225.8,
+   "alt": 7.33,
+   "sun_alt": 7.3,
+   "phase": 38.0,
+   "illum": 0.11,
+   "minutes": 10,
+   "ut_mid": "1838-11-20T14:07Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-02-28",
+   "date_julian": "1837-02-16",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:22",
+   "az": 242.3,
+   "alt": 11.17,
+   "sun_alt": 11.2,
+   "phase": 275.3,
+   "illum": 0.45,
+   "minutes": 10,
+   "ut_mid": "1837-02-28T15:23Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-20",
+   "date_julian": "1837-11-08",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:06",
+   "az": 225.7,
+   "alt": 7.29,
+   "sun_alt": 7.3,
+   "phase": 273.4,
+   "illum": 0.47,
+   "minutes": 10,
+   "ut_mid": "1837-11-20T14:07Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-20",
+   "date_julian": "1836-11-08",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:06",
+   "az": 225.7,
+   "alt": 7.25,
+   "sun_alt": 7.3,
+   "phase": 149.7,
+   "illum": 0.93,
+   "minutes": 10,
+   "ut_mid": "1836-11-20T14:07Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-21",
+   "date_julian": "1837-01-09",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:32",
+   "az": 225.7,
+   "alt": 7.19,
+   "sun_alt": 7.2,
+   "phase": 177.6,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1837-01-21T14:33Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-21",
+   "date_julian": "1838-01-09",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:32",
+   "az": 225.7,
+   "alt": 7.13,
+   "sun_alt": 7.1,
+   "phase": 300.3,
+   "illum": 0.25,
+   "minutes": 10,
+   "ut_mid": "1838-01-21T14:33Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-20",
+   "date_julian": "1837-01-08",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:30",
+   "az": 225.7,
+   "alt": 6.97,
+   "sun_alt": 7.0,
+   "phase": 166.8,
+   "illum": 0.99,
+   "minutes": 8,
+   "ut_mid": "1837-01-20T14:33Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-03-01",
+   "date_julian": "1838-02-17",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:20",
+   "az": 242.5,
+   "alt": 11.39,
+   "sun_alt": 11.4,
+   "phase": 70.0,
+   "illum": 0.33,
+   "minutes": 6,
+   "ut_mid": "1838-03-01T15:23Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-21",
+   "date_julian": "1838-11-09",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:06",
+   "az": 225.6,
+   "alt": 7.17,
+   "sun_alt": 7.2,
+   "phase": 50.1,
+   "illum": 0.18,
+   "minutes": 10,
+   "ut_mid": "1838-11-21T14:07Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-21",
+   "date_julian": "1836-11-09",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:04",
+   "az": 225.5,
+   "alt": 7.09,
+   "sun_alt": 7.1,
+   "phase": 161.3,
+   "illum": 0.97,
+   "minutes": 6,
+   "ut_mid": "1836-11-21T14:07Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-21",
+   "date_julian": "1837-11-09",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:06",
+   "az": 225.6,
+   "alt": 7.13,
+   "sun_alt": 7.1,
+   "phase": 284.3,
+   "illum": 0.38,
+   "minutes": 10,
+   "ut_mid": "1837-11-21T14:07Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-20",
+   "date_julian": "1838-01-08",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:30",
+   "az": 225.7,
+   "alt": 6.91,
+   "sun_alt": 6.9,
+   "phase": 288.3,
+   "illum": 0.34,
+   "minutes": 8,
+   "ut_mid": "1838-01-20T14:33Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-03-01",
+   "date_julian": "1837-02-17",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:20",
+   "az": 242.6,
+   "alt": 11.46,
+   "sun_alt": 11.5,
+   "phase": 288.3,
+   "illum": 0.34,
+   "minutes": 6,
+   "ut_mid": "1837-03-01T15:23Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-22",
+   "date_julian": "1837-11-10",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:04",
+   "az": 225.4,
+   "alt": 6.97,
+   "sun_alt": 7.0,
+   "phase": 295.2,
+   "illum": 0.29,
+   "minutes": 6,
+   "ut_mid": "1837-11-22T14:07Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-22",
+   "date_julian": "1838-11-10",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:04",
+   "az": 225.5,
+   "alt": 7.01,
+   "sun_alt": 7.0,
+   "phase": 62.4,
+   "illum": 0.27,
+   "minutes": 6,
+   "ut_mid": "1838-11-22T14:07Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-22",
+   "date_julian": "1836-11-10",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:04",
+   "az": 225.4,
+   "alt": 6.93,
+   "sun_alt": 6.9,
+   "phase": 172.7,
+   "illum": 1.0,
+   "minutes": 6,
+   "ut_mid": "1836-11-22T14:07Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-23",
+   "date_julian": "1838-11-11",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:02",
+   "az": 225.3,
+   "alt": 6.85,
+   "sun_alt": 6.9,
+   "phase": 74.9,
+   "illum": 0.37,
+   "minutes": 4,
+   "ut_mid": "1838-11-23T14:07Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-19",
+   "date_julian": "1837-01-07",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:28",
+   "az": 225.2,
+   "alt": 6.97,
+   "sun_alt": 7.0,
+   "phase": 155.9,
+   "illum": 0.96,
+   "minutes": 6,
+   "ut_mid": "1837-01-19T14:31Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-03-02",
+   "date_julian": "1837-02-18",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:20",
+   "az": 243.3,
+   "alt": 11.46,
+   "sun_alt": 11.5,
+   "phase": 301.8,
+   "illum": 0.24,
+   "minutes": 4,
+   "ut_mid": "1837-03-02T15:25Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-11-23",
+   "date_julian": "1837-11-11",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:02",
+   "az": 225.3,
+   "alt": 6.82,
+   "sun_alt": 6.8,
+   "phase": 306.3,
+   "illum": 0.2,
+   "minutes": 4,
+   "ut_mid": "1837-11-23T14:07Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-19",
+   "date_julian": "1838-01-07",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:28",
+   "az": 225.2,
+   "alt": 6.91,
+   "sun_alt": 6.9,
+   "phase": 276.6,
+   "illum": 0.44,
+   "minutes": 6,
+   "ut_mid": "1838-01-19T14:31Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-03-02",
+   "date_julian": "1838-02-18",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:20",
+   "az": 243.2,
+   "alt": 11.4,
+   "sun_alt": 11.4,
+   "phase": 82.4,
+   "illum": 0.43,
+   "minutes": 4,
+   "ut_mid": "1838-03-02T15:25Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1836-11-23",
+   "date_julian": "1836-11-11",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:02",
+   "az": 225.2,
+   "alt": 6.78,
+   "sun_alt": 6.8,
+   "phase": 184.0,
+   "illum": 1.0,
+   "minutes": 4,
+   "ut_mid": "1836-11-23T14:07Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-18",
+   "date_julian": "1837-01-06",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:26",
+   "az": 225.2,
+   "alt": 6.75,
+   "sun_alt": 6.8,
+   "phase": 145.1,
+   "illum": 0.91,
+   "minutes": 4,
+   "ut_mid": "1837-01-18T14:31Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-18",
+   "date_julian": "1838-01-06",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:26",
+   "az": 225.2,
+   "alt": 6.7,
+   "sun_alt": 6.7,
+   "phase": 265.3,
+   "illum": 0.54,
+   "minutes": 4,
+   "ut_mid": "1838-01-18T14:31Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-11-24",
+   "date_julian": "1838-11-12",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:02",
+   "lmt_end": "15:02",
+   "az": 225.1,
+   "alt": 6.71,
+   "sun_alt": 6.7,
+   "phase": 87.6,
+   "illum": 0.48,
+   "minutes": 4,
+   "ut_mid": "1838-11-24T14:07Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1837-01-17",
+   "date_julian": "1837-01-05",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:24",
+   "az": 224.7,
+   "alt": 6.76,
+   "sun_alt": 6.8,
+   "phase": 134.1,
+   "illum": 0.85,
+   "minutes": 2,
+   "ut_mid": "1837-01-17T14:29Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  },
+  {
+   "date": "1838-01-17",
+   "date_julian": "1838-01-05",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:24",
+   "az": 224.7,
+   "alt": 6.71,
+   "sun_alt": 6.7,
+   "phase": 254.2,
+   "illum": 0.64,
+   "minutes": 2,
+   "ut_mid": "1838-01-17T14:29Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Signed and dated 'Baade 1838'"
+   ],
+   "clues_against": [
+    "Trees in full leaf, green banks, flowers"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 884,
+  "expected_by_chance": 209.1,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 2.41,
+ "confidence": "approximate"
+}

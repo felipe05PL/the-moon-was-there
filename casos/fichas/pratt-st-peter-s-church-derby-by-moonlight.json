@@ -1,0 +1,111 @@
+{
+ "id": "pratt-st-peter-s-church-derby-by-moonlight",
+ "wikidata": "Q119081382",
+ "title": "St Peter's Church, Derby, by Moonlight",
+ "artist": "Henry Lark Pratt",
+ "year_text": "1860",
+ "museum": "Derby Museum and Art Gallery",
+ "page_url": "https://www.wikidata.org/wiki/Q119081382",
+ "image": {
+  "local": "datos/img/1280/82/Q119081382.jpg",
+  "commons_file": "Henry Lark I Pratt (1805-1873) - St Peter's Church, Derby, by Moonlight - 1979-329 - Derby Museum and Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Lark_I_Pratt_(1805-1873)_-_St_Peter's_Church,_Derby,_by_Moonlight_-_1979-329_-_Derby_Museum_and_Art_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Derby Museum and Art Gallery, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full Moon hangs over the path beside St Peter's church in Derby, with lit windows and a shop on the left. It is a faithful street view with a conventional Moon.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full pale-yellow disc among thin clouds over the churchyard path, left of the tower.",
+  "phase": "full"
+ },
+ "source_batch": "S07-calles",
+ "site": {
+  "place": "St Peter's Street, Derby, just west of St Peter's church",
+  "observer": {
+   "lat": 52.9205,
+   "lon": -1.4771,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Shop sign reads (S)HACKLETON; a draper James Shackleton is listed at 16 St Peter's Street in 1857; church with tower at the west end in front. Exact metre position is an assumption",
+  "sources": [
+   {
+    "url": "https://freepages.rootsweb.com/~claycross/history/116-149DerbyDirectory.htm",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   869
+  ],
+  "target": {
+   "x": 675.0,
+   "y": 347.0
+  },
+  "horizon_y": 690.0,
+  "azimuth": 90,
+  "azimuth_err": 30,
+  "how": "Looking east from the street into the churchyard; Moon about 230 px left of the tower",
+  "altitude": 18,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1850-01-01",
+  "end": "1865-12-31",
+  "why": "Art UK dates it c.1860; Shackleton listed there in 1857 (margin is an assumption)",
+  "sources": [
+   {
+    "url": "https://artuk.org/discover/artworks/st-peters-church-derby-by-moonlight-61017",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://freepages.rootsweb.com/~claycross/history/116-149DerbyDirectory.htm",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Moon is probably a picturesque addition",
+  "Year known only roughly",
+  "Tower pixel and coordinate are approximate (position inside the church outline assumed)"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://artuk.org/discover/artworks/st-peters-church-derby-by-moonlight-61017",
+   "what_it_supports": "date c.1860 (seen in search results)"
+  },
+  {
+   "url": "https://freepages.rootsweb.com/~claycross/history/116-149DerbyDirectory.htm",
+   "what_it_supports": "Shackleton, 16 St Peter's Street, 1857"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/55083513",
+   "what_it_supports": "church outline"
+  }
+ ],
+ "why_undatable": "The street is real and the Moon is possible, but the picture is only dated to around 1860, and 140 nights fit.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

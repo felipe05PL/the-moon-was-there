@@ -1,0 +1,110 @@
+{
+ "id": "baade-winter-evening-in-dresden",
+ "wikidata": "Q55411742",
+ "title": "Winter Evening in Dresden",
+ "artist": "Knud Baade",
+ "year_text": "1845",
+ "museum": "National Museum of Art, Architecture and Design",
+ "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02671",
+ "image": {
+  "local": "datos/img/1280/42/Q55411742.jpg",
+  "commons_file": "Knud Baade - Winter Evening in Dresden - NG.M.02671 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Knud_Baade_-_Winter_Evening_in_Dresden_-_NG.M.02671_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "licence": "Public domain",
+  "credit": "National Museum of Art, Architecture and Design, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A snowy Dresden night with the dome of the Frauenkirche, a thin crescent Moon, a star and a brilliantly lit building. The exact spot and the direction could not be established.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Thin crescent with faint earthshine-like halo. Bright limb on the LEFT / lower left. One bright star-like point at px (584,103) and one tiny reddish dot at (559,131), possibly a paint speck. A left-lit crescent is a waning, morning-sky Moon (Sun below lower left), which conflicts with the title 'evening' unless the painter reversed it."
+ },
+ "source_batch": "S01-dresde-noruega",
+ "site": {
+  "place": "Dresden, near the Frauenkirche; exact spot not found",
+  "certainty": "weak",
+  "how_identified": "Dome with open lantern taken to be the Frauenkirche. Low houses, beached boats, stacked timber and pollard trees suggest a riverside or timber yard; no second fixed point.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   1142
+  ],
+  "target": {
+   "x": 432.0,
+   "y": 266.0
+  },
+  "horizon_y": null,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Unknown: one landmark only. Relative clue: the Moon is about 170 px (roughly 5-9 deg, assumption) to the right, i.e. clockwise, of the bearing to the Frauenkirche.",
+  "altitude": 20,
+  "altitude_err": 10
+ },
+ "window": {
+  "start": "1843-09-01",
+  "end": "1845-12-31",
+  "why": "Dated 1845; Baade's second Dresden stay ran from autumn 1843 to 1845. Snow indicates a winter, most likely 1844-45 (assumption).",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02671",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://nkl.snl.no/Knud_Baade",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Snow on roofs and ground, bare trees",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02671",
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Title 'Winter Evening in Dresden', dated 1845",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02671",
+   "supports": {
+    "before": "1845-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "A large building with rows of brightly lit windows glows orange behind the trees. It reads as lit windows, not flames; neither the building nor an event was identified.",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02671",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No direction: only one landmark.",
+  "The crescent's lit side contradicts 'evening'.",
+  "No fire or illumination matching the lit building was found (brief search only).",
+  "The star may be decorative."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02671",
+   "what_it_supports": "title, date 1845, oil on paper 21.5 x 19 cm, gift of heirs 1880"
+  },
+  {
+   "url": "https://nkl.snl.no/Knud_Baade",
+   "what_it_supports": "Dresden autumn 1843 to 1845"
+  }
+ ],
+ "why_undatable": "The thin crescent is lit on its left side, as it is only before dawn, but the title says evening. We could not find the spot, or the building that shines behind the trees.",
+ "artist_dates": "1808-1879",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

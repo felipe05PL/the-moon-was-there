@@ -1,0 +1,1509 @@
+{
+ "how": "Two AI readers (Claude Sonnet and Claude Opus) described the sky of numbered pictures without titles, dates or events. Only labels on which both agree are used.",
+ "disagreements": [
+  [
+   "030",
+   "Q50900537",
+   "none",
+   null,
+   "unclear",
+   null
+  ],
+  [
+   "058",
+   "Q138456543",
+   "disc",
+   "round",
+   "disc",
+   null
+  ],
+  [
+   "064",
+   "Q105080089",
+   "none",
+   null,
+   "unclear",
+   null
+  ],
+  [
+   "143",
+   "Q60514853",
+   "none",
+   null,
+   "hidden",
+   null
+  ]
+ ],
+ "labels": {
+  "Q50884299": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "001"
+  },
+  "Q50856321": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "002"
+  },
+  "Q104370120": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "003"
+  },
+  "Q20440188": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "004"
+  },
+  "Q119033129": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "high, left",
+   "text": "A round white Moon among clouds, on the left",
+   "confidence": "sure",
+   "number": "005"
+  },
+  "Q50898633": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "006"
+  },
+  "Q50884325": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "007"
+  },
+  "Q52251058": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "008"
+  },
+  "Q3204090": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "009"
+  },
+  "Q50868845": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "010"
+  },
+  "Q23662302": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "011"
+  },
+  "Q106541883": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "012"
+  },
+  "Q17323711": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "013"
+  },
+  "Q129077850": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "weak",
+   "number": "014"
+  },
+  "Q140267485": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "015"
+  },
+  "Q104370842": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "016"
+  },
+  "Q50856495": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "017"
+  },
+  "Q139149374": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "018"
+  },
+  "Q131726310": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "019"
+  },
+  "Q10816070": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "high, right",
+   "text": "A round yellow Moon among clouds, on the right",
+   "confidence": "sure",
+   "number": "020"
+  },
+  "Q61747430": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "021"
+  },
+  "Q124615160": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "022"
+  },
+  "Q131726248": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "023"
+  },
+  "Q17320936": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "024"
+  },
+  "Q20443597": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "high, right",
+   "text": "A round pale Moon behind leaves, right of centre",
+   "confidence": "sure",
+   "number": "025"
+  },
+  "Q50883562": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "026"
+  },
+  "Q126208948": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "027"
+  },
+  "Q18688363": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "028"
+  },
+  "Q119033267": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "029"
+  },
+  "Q19595383": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "031"
+  },
+  "Q50860663": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "032"
+  },
+  "Q61747395": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "033"
+  },
+  "Q50884376": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "034"
+  },
+  "Q119033275": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "035"
+  },
+  "Q105661211": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "036"
+  },
+  "Q50876702": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "037"
+  },
+  "Q50894076": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "038"
+  },
+  "Q50856477": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "middle, right",
+   "text": "A Moon half sunk in a cloud bank, right",
+   "confidence": "sure",
+   "number": "039"
+  },
+  "Q23740732": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "040"
+  },
+  "Q131759621": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "041"
+  },
+  "Q28016542": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "042"
+  },
+  "Q50862688": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "043"
+  },
+  "Q66458497": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "044"
+  },
+  "Q20355067": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "045"
+  },
+  "Q52234738": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "046"
+  },
+  "Q21716453": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "047"
+  },
+  "Q119013820": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "048"
+  },
+  "Q52147687": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "049"
+  },
+  "Q20355010": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "050"
+  },
+  "Q104372527": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "051"
+  },
+  "Q50884397": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "052"
+  },
+  "Q20023102": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "053"
+  },
+  "Q50901146": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "054"
+  },
+  "Q119032915": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "055"
+  },
+  "Q104373402": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "056"
+  },
+  "Q133868107": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "057"
+  },
+  "Q104373534": {
+   "scene": "night",
+   "moon": "hidden",
+   "shape": null,
+   "lit_side": null,
+   "where": "high, centre",
+   "text": "Moonlit clouds behind a dome, no disc seen",
+   "confidence": "probable",
+   "number": "059"
+  },
+  "Q104371781": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "middle, left",
+   "text": "A small round white Moon beside clouds, left",
+   "confidence": "sure",
+   "number": "060"
+  },
+  "Q118984973": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "middle, right",
+   "text": "A white Moon resting on a cloud, right",
+   "confidence": "sure",
+   "number": "061"
+  },
+  "Q17791128": {
+   "scene": "night",
+   "moon": "hidden",
+   "shape": null,
+   "lit_side": null,
+   "where": "high, right",
+   "text": "Bright clouds behind a roof, no disc seen",
+   "confidence": "probable",
+   "number": "062"
+  },
+  "Q50888631": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "063"
+  },
+  "Q50856030": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "high, right",
+   "text": "A small yellow Moon among dark clouds, right",
+   "confidence": "probable",
+   "number": "065"
+  },
+  "Q111993115": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "066"
+  },
+  "Q105834488": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "067"
+  },
+  "Q104378774": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "068"
+  },
+  "Q50866447": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "weak",
+   "number": "069"
+  },
+  "Q119181653": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "070"
+  },
+  "Q22275118": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "071"
+  },
+  "Q107155748": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "072"
+  },
+  "Q115572011": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "073"
+  },
+  "Q110914548": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "074"
+  },
+  "Q28008485": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "high, right",
+   "text": "A round white Moon below small clouds, right",
+   "confidence": "sure",
+   "number": "075"
+  },
+  "Q17319672": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "076"
+  },
+  "Q119046140": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "077"
+  },
+  "Q119033110": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "078"
+  },
+  "Q50861867": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "079"
+  },
+  "Q119031735": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "080"
+  },
+  "Q104348896": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "081"
+  },
+  "Q509806": {
+   "scene": "dawn",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "082"
+  },
+  "Q138942452": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "083"
+  },
+  "Q19609606": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "084"
+  },
+  "Q106637300": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "085"
+  },
+  "Q123850935": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "crescent",
+   "lit_side": "right",
+   "where": "middle, left",
+   "text": "A thin crescent Moon in blue sky, left",
+   "confidence": "sure",
+   "number": "086"
+  },
+  "Q110819859": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "087"
+  },
+  "Q50869048": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "088"
+  },
+  "Q119045556": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "089"
+  },
+  "Q50903693": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "090"
+  },
+  "Q50884359": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "crescent",
+   "lit_side": "right",
+   "where": "middle, left",
+   "text": "A tiny thin crescent low on the left",
+   "confidence": "sure",
+   "number": "091"
+  },
+  "Q20202183": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "092"
+  },
+  "Q119013878": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "093"
+  },
+  "Q4198385": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "094"
+  },
+  "Q123046648": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "095"
+  },
+  "Q119810242": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "096"
+  },
+  "Q28029648": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "097"
+  },
+  "Q50905128": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "098"
+  },
+  "Q19967972": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "weak",
+   "number": "099"
+  },
+  "Q17780758": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "100"
+  },
+  "Q118128892": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "101"
+  },
+  "Q104371779": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "102"
+  },
+  "Q17792901": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "103"
+  },
+  "Q50883537": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "104"
+  },
+  "Q50904861": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "105"
+  },
+  "Q17334299": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "106"
+  },
+  "Q111721269": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "middle, left",
+   "text": "A yellow Moon half behind a cloud bank, left",
+   "confidence": "probable",
+   "number": "107"
+  },
+  "Q105661646": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "108"
+  },
+  "Q17324063": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "109"
+  },
+  "Q50861850": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "110"
+  },
+  "Q23754728": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "high, left",
+   "text": "A round Moon partly covered by cloud, left",
+   "confidence": "probable",
+   "number": "111"
+  },
+  "Q17324061": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "112"
+  },
+  "Q23756392": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "113"
+  },
+  "Q112914428": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "114"
+  },
+  "Q50887605": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "115"
+  },
+  "Q119050047": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "116"
+  },
+  "Q119146573": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "117"
+  },
+  "Q105660985": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "crescent",
+   "lit_side": null,
+   "where": "high, left",
+   "text": "A thin crescent, horns up, behind branches, left",
+   "confidence": "probable",
+   "number": "118"
+  },
+  "Q104373172": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "119"
+  },
+  "Q111644845": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "120"
+  },
+  "Q139089014": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "weak",
+   "number": "121"
+  },
+  "Q50893464": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "122"
+  },
+  "Q17324081": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "123"
+  },
+  "Q119045734": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "124"
+  },
+  "Q105661499": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "middle, left",
+   "text": "A Moon half hidden by a spire, left",
+   "confidence": "probable",
+   "number": "125"
+  },
+  "Q17323810": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "126"
+  },
+  "Q50865971": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "127"
+  },
+  "Q105079948": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "128"
+  },
+  "Q104377301": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "129"
+  },
+  "Q17812196": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "130"
+  },
+  "Q119046217": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "high, left",
+   "text": "A round pale Moon beside an arch, left",
+   "confidence": "sure",
+   "number": "131"
+  },
+  "Q10671628": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "132"
+  },
+  "Q50905099": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "133"
+  },
+  "Q119031762": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "gibbous",
+   "lit_side": "left",
+   "where": "middle, right",
+   "text": "A yellow Moon, not full, on the right",
+   "confidence": "probable",
+   "number": "134"
+  },
+  "Q7729569": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "135"
+  },
+  "Q126489570": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "136"
+  },
+  "Q41799513": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "137"
+  },
+  "Q115571545": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "138"
+  },
+  "Q119123419": {
+   "scene": "interior",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "139"
+  },
+  "Q78729075": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "140"
+  },
+  "Q17341569": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "141"
+  },
+  "Q119013352": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "142"
+  },
+  "Q55878617": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "144"
+  },
+  "Q119174952": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "145"
+  },
+  "Q94497747": {
+   "scene": "unclear",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "146"
+  },
+  "Q62613703": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "middle, left",
+   "text": "A small white Moon low behind cloud, left",
+   "confidence": "probable",
+   "number": "147"
+  },
+  "Q93162286": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "middle, right",
+   "text": "A small round Moon below clouds, far right",
+   "confidence": "sure",
+   "number": "148"
+  },
+  "Q50900841": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "149"
+  },
+  "Q50857843": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "150"
+  },
+  "Q50887987": {
+   "scene": "day",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "151"
+  }
+ }
+}

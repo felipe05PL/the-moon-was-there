@@ -1,0 +1,135 @@
+{
+ "id": "gierymski-villa-borghese",
+ "wikidata": "Q25835876",
+ "title": "Villa Borghese",
+ "artist": "Aleksander Gierymski",
+ "year_text": "1900",
+ "museum": "National Museum in Warsaw",
+ "page_url": "https://www.wikidata.org/wiki/Q25835876",
+ "image": {
+  "local": "datos/img/1280/76/Q25835876.jpg",
+  "commons_file": "Aleksander Gierymski - Villa Borghese - MP 4271 - National Museum in Warsaw.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aleksander_Gierymski_-_Villa_Borghese_-_MP_4271_-_National_Museum_in_Warsaw.jpg",
+  "licence": "Public domain",
+  "credit": "National Museum in Warsaw, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full Moon hangs in the pink evening sky over the twin gatehouses of Villa Borghese in Rome. Gierymski painted it in his last years in the city.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Sharp full disc, pale yellow, in a violet-pink dusk sky above the left gate; warm low light on the gate fronts.",
+  "phase": "full"
+ },
+ "source_batch": "S07-calles",
+ "site": {
+  "place": "Piazzale Flaminio, Rome, facing Canina's neoclassical Propylaea into Villa Borghese",
+  "observer": {
+   "lat": 41.91214,
+   "lon": 12.47618,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Two pedimented four-column lodges with eagles match the Propilei neoclassici at Piazzale Flaminio; trees behind show the view is into the park, so eastwards. Exact spot is an assumption",
+  "sources": [
+   {
+    "url": "https://www.sovraintendenzaroma.it/sites/default/files/storage/original/application/2058331de00408bbbc61abb9e4d52a4e.doc",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   710
+  ],
+  "target": {
+   "x": 205.0,
+   "y": 122.0
+  },
+  "horizon_y": 473.0,
+  "azimuth": 65,
+  "azimuth_err": 25,
+  "how": "View axis about 80 deg (both lodges show their left flanks, right one smaller); Moon about 17 deg left of the centre with assumed focal length",
+  "altitude": 14,
+  "altitude_err": 5,
+  "landmarks": [
+   {
+    "name": "North-western propylaeum",
+    "x": 355.0,
+    "lat": 41.9121778,
+    "lon": 12.4767219,
+    "source": "https://www.openstreetmap.org/way/113002284"
+   },
+   {
+    "name": "South-eastern propylaeum",
+    "x": 795.0,
+    "lat": 41.9120157,
+    "lon": 12.4768653,
+    "source": "https://www.openstreetmap.org/way/113002283"
+   }
+  ]
+ },
+ "window": {
+  "start": "1899-10-01",
+  "end": "1901-03-01",
+  "why": "Last settled in Rome late 1899; summer 1900 trip to Paris and several months in Verona; died March 1901",
+  "sources": [
+   {
+    "url": "https://niezlasztuka.net/o-sztuce/aleksander-gierymski-podroz-do-wloch/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.porta-polonica.de/pl/lexikon/gierymski-aleksander",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "One tree turned orange-red, the rest dense and olive: late summer or autumn look (assumption)",
+   "source": null,
+   "supports": {
+    "months": [
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Away from Rome in summer 1900 (Paris) and then for several months in Verona",
+   "source": "https://niezlasztuka.net/o-sztuce/aleksander-gierymski-podroz-do-wloch/",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "A dawn view from inside the park looking west is not fully excluded",
+  "Exact dates of the 1900 absence unknown",
+  "An 1899 study of a Villa Borghese tempietto shows he worked there earlier too, so window could open in 1899 or before"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://niezlasztuka.net/o-sztuce/aleksander-gierymski-podroz-do-wloch/",
+   "what_it_supports": "Rome stay and 1900 travel"
+  },
+  {
+   "url": "https://www.porta-polonica.de/pl/lexikon/gierymski-aleksander",
+   "what_it_supports": "death 6-8 March 1901"
+  },
+  {
+   "url": "https://www.sovraintendenzaroma.it/sites/default/files/storage/original/application/2058331de00408bbbc61abb9e4d52a4e.doc",
+   "what_it_supports": "propylaea description (seen in search results)"
+  },
+  {
+   "url": "https://www.openstreetmap.org/relation/2706404",
+   "what_it_supports": "propylaea coordinates"
+  }
+ ],
+ "why_undatable": "Both gatehouses still stand in Rome, so the Moon has a direction, but Gierymski lived there from late 1899 to his death in March 1901, and 21 evenings fit.",
+ "artist_dates": "1850-1901",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

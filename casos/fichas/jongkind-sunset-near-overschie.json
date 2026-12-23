@@ -1,0 +1,95 @@
+{
+ "id": "jongkind-sunset-near-overschie",
+ "wikidata": "Q19925687",
+ "title": "Sunset near Overschie",
+ "artist": "Johan Jongkind",
+ "year_text": "1867",
+ "museum": "Museum Boijmans Van Beuningen",
+ "page_url": "https://www.boijmans.nl/en/collection/artworks/113536/sunset-near-overschie",
+ "image": {
+  "local": "datos/img/1280/87/Q19925687.jpg",
+  "commons_file": "Johan Barthold Jongkind 008.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Barthold_Jongkind_008.jpg",
+  "licence": "Public domain",
+  "credit": "Museum Boijmans Van Beuningen, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A low golden disc sits beside the church tower of Overschie. It is unclear whether it is rising or setting, and the viewpoint cannot be fixed from one tower.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk_or_night",
+  "why_phase": "Large yellow disc just above the horizon, reflected in the water, in a bright yellow sky. Probably the Sun; the museum has used both sunrise and sunset, and a researcher proposed moonrise."
+ },
+ "source_batch": "S04-ciudades",
+ "site": {
+  "place": null,
+  "certainty": "weak",
+  "how_identified": null,
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   885
+  ],
+  "target": {
+   "x": 437.0,
+   "y": 662.0
+  },
+  "horizon_y": 720.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 3,
+  "altitude_err": 2
+ },
+ "window": {
+  "start": "1866-08-19",
+  "end": "1867-10-31",
+  "why": "Dated 1867; in Holland Aug-Oct 1866 and Aug-Oct 1867.",
+  "sources": [
+   {
+    "url": "http://saj.jongkind.online.fr/V1-2015/21-FR-BIOG.html",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://jongkind.fr/jongkind-en-hollande/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Boijmans title is disputed between sunrise and sunset.",
+   "source": "https://www.boijmans.nl/en/collection/artworks/113536/sunset-near-overschie",
+   "independent": true
+  },
+  {
+   "text": "Often stayed with his niece at Overschie.",
+   "source": "https://www.boijmans.nl/en/collection/artworks/113536/sunset-near-overschie",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Single landmark, no direction.",
+  "Jongkind repeated Overschie views from memory."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.boijmans.nl/en/collection/artworks/113536/sunset-near-overschie",
+   "what_it_supports": "Dated 1867, VdV 41, title dispute"
+  },
+  {
+   "url": "http://saj.jongkind.online.fr/V1-2015/21-FR-BIOG.html",
+   "what_it_supports": "Trip dates"
+  },
+  {
+   "url": "https://jongkind.fr/jongkind-en-hollande/",
+   "what_it_supports": "Overschie views"
+  }
+ ],
+ "why_undatable": "Even the museum has changed its mind between sunrise and sunset. One church tower is not enough to fix the direction.",
+ "artist_dates": "1819-1891",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

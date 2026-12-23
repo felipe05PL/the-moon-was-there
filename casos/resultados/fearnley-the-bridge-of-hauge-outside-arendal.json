@@ -1,0 +1,39 @@
+{
+ "id": "fearnley-the-bridge-of-hauge-outside-arendal",
+ "computed_at": "2026-12-23T22:44",
+ "constraint": {
+  "lat": 58.4039,
+  "lon": 8.6428,
+  "start": "1828-09-01",
+  "end": "1828-09-10",
+  "body": "moon",
+  "az": 350,
+  "az_tol": 35,
+  "alt": [
+   6.0,
+   18.0
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 7,
+  "expected_by_chance": 6.16,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.02,
+ "confidence": "no_match"
+}

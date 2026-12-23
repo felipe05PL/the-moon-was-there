@@ -1,0 +1,3405 @@
+{
+ "id": "schikaneder-early-evening-at-hradcany",
+ "computed_at": "2026-12-23T22:37",
+ "constraint": {
+  "lat": 50.08671,
+  "lon": 14.40995,
+  "start": "1909-01-01",
+  "end": "1913-12-31",
+  "body": "moon",
+  "az": 298,
+  "az_tol": 20,
+  "alt": [
+   3,
+   15
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 163,
+ "n_after_clues": 77,
+ "lunations": [
+  [
+   "1909-01-06",
+   "1909-01-07",
+   "1909-01-08"
+  ],
+  [
+   "1909-02-03",
+   "1909-02-04",
+   "1909-02-05",
+   "1909-02-06"
+  ],
+  [
+   "1909-03-04",
+   "1909-03-05",
+   "1909-03-06",
+   "1909-03-07"
+  ],
+  [
+   "1909-11-27",
+   "1909-11-28"
+  ],
+  [
+   "1909-12-26",
+   "1909-12-27",
+   "1909-12-28"
+  ],
+  [
+   "1910-01-24",
+   "1910-01-25",
+   "1910-01-26",
+   "1910-01-27"
+  ],
+  [
+   "1910-02-22",
+   "1910-02-23",
+   "1910-02-24"
+  ],
+  [
+   "1910-03-22",
+   "1910-03-23",
+   "1910-03-24"
+  ],
+  [
+   "1910-11-17",
+   "1910-11-18"
+  ],
+  [
+   "1910-12-16",
+   "1910-12-17"
+  ],
+  [
+   "1911-01-14",
+   "1911-01-15",
+   "1911-01-16"
+  ],
+  [
+   "1911-02-11",
+   "1911-02-12",
+   "1911-02-13",
+   "1911-02-14"
+  ],
+  [
+   "1911-03-12",
+   "1911-03-13",
+   "1911-03-14"
+  ],
+  [
+   "1911-03-31"
+  ],
+  [
+   "1911-11-06",
+   "1911-11-07"
+  ],
+  [
+   "1911-12-05",
+   "1911-12-06",
+   "1911-12-07"
+  ],
+  [
+   "1912-01-03",
+   "1912-01-04",
+   "1912-01-05"
+  ],
+  [
+   "1912-02-01",
+   "1912-02-02",
+   "1912-02-03",
+   "1912-02-04"
+  ],
+  [
+   "1912-03-01",
+   "1912-03-02",
+   "1912-03-03"
+  ],
+  [
+   "1912-03-30"
+  ],
+  [
+   "1912-11-24",
+   "1912-11-25"
+  ],
+  [
+   "1912-12-23",
+   "1912-12-24",
+   "1912-12-25"
+  ],
+  [
+   "1913-01-21",
+   "1913-01-22",
+   "1913-01-23",
+   "1913-01-24"
+  ],
+  [
+   "1913-02-19",
+   "1913-02-20",
+   "1913-02-21"
+  ],
+  [
+   "1913-03-20",
+   "1913-03-21"
+  ],
+  [
+   "1913-11-13",
+   "1913-11-14",
+   "1913-11-15"
+  ],
+  [
+   "1913-12-12",
+   "1913-12-13",
+   "1913-12-14"
+  ]
+ ],
+ "runs": [
+  [
+   "1909-01-06",
+   "1909-01-08",
+   3
+  ],
+  [
+   "1909-02-03",
+   "1909-02-06",
+   4
+  ],
+  [
+   "1909-03-04",
+   "1909-03-07",
+   4
+  ],
+  [
+   "1909-11-27",
+   "1909-11-28",
+   2
+  ],
+  [
+   "1909-12-26",
+   "1909-12-28",
+   3
+  ],
+  [
+   "1910-01-24",
+   "1910-01-27",
+   4
+  ],
+  [
+   "1910-02-22",
+   "1910-02-24",
+   3
+  ],
+  [
+   "1910-03-22",
+   "1910-03-24",
+   3
+  ],
+  [
+   "1910-11-17",
+   "1910-11-18",
+   2
+  ],
+  [
+   "1910-12-16",
+   "1910-12-17",
+   2
+  ],
+  [
+   "1911-01-14",
+   "1911-01-16",
+   3
+  ],
+  [
+   "1911-02-11",
+   "1911-02-14",
+   4
+  ],
+  [
+   "1911-03-12",
+   "1911-03-14",
+   3
+  ],
+  [
+   "1911-03-31",
+   "1911-03-31",
+   1
+  ],
+  [
+   "1911-11-06",
+   "1911-11-07",
+   2
+  ],
+  [
+   "1911-12-05",
+   "1911-12-07",
+   3
+  ],
+  [
+   "1912-01-03",
+   "1912-01-05",
+   3
+  ],
+  [
+   "1912-02-01",
+   "1912-02-04",
+   4
+  ],
+  [
+   "1912-03-01",
+   "1912-03-03",
+   3
+  ],
+  [
+   "1912-03-30",
+   "1912-03-30",
+   1
+  ],
+  [
+   "1912-11-24",
+   "1912-11-25",
+   2
+  ],
+  [
+   "1912-12-23",
+   "1912-12-25",
+   3
+  ],
+  [
+   "1913-01-21",
+   "1913-01-24",
+   4
+  ],
+  [
+   "1913-02-19",
+   "1913-02-21",
+   3
+  ],
+  [
+   "1913-03-20",
+   "1913-03-21",
+   2
+  ],
+  [
+   "1913-11-13",
+   "1913-11-15",
+   3
+  ],
+  [
+   "1913-12-12",
+   "1913-12-14",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1911-01-15",
+   "date_julian": "1911-01-02",
+   "lmt_start": "06:54",
+   "lmt_mid": "07:26",
+   "lmt_end": "07:56",
+   "az": 296.2,
+   "alt": 10.18,
+   "sun_alt": -4.1,
+   "phase": 184.6,
+   "illum": 1.0,
+   "minutes": 64,
+   "ut_mid": "1911-01-15T06:28Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-01-22",
+   "date_julian": "1913-01-09",
+   "lmt_start": "06:28",
+   "lmt_mid": "07:06",
+   "lmt_end": "07:42",
+   "az": 300.1,
+   "alt": 7.62,
+   "sun_alt": -6.2,
+   "phase": 174.4,
+   "illum": 1.0,
+   "minutes": 76,
+   "ut_mid": "1913-01-22T06:08Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-12-16",
+   "date_julian": "1910-12-03",
+   "lmt_start": "06:30",
+   "lmt_mid": "07:02",
+   "lmt_end": "07:34",
+   "az": 301.4,
+   "alt": 6.92,
+   "sun_alt": -7.1,
+   "phase": 177.1,
+   "illum": 1.0,
+   "minutes": 66,
+   "ut_mid": "1910-12-16T06:04Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-12-27",
+   "date_julian": "1909-12-14",
+   "lmt_start": "06:46",
+   "lmt_mid": "07:24",
+   "lmt_end": "08:00",
+   "az": 298.1,
+   "alt": 9.63,
+   "sun_alt": -4.9,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 76,
+   "ut_mid": "1909-12-27T06:26Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-12-06",
+   "date_julian": "1911-11-23",
+   "lmt_start": "06:22",
+   "lmt_mid": "07:04",
+   "lmt_end": "07:44",
+   "az": 299.3,
+   "alt": 9.05,
+   "sun_alt": -5.4,
+   "phase": 181.9,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1911-12-06T06:06Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-02-02",
+   "date_julian": "1912-01-20",
+   "lmt_start": "06:18",
+   "lmt_mid": "06:48",
+   "lmt_end": "07:18",
+   "az": 299.5,
+   "alt": 7.03,
+   "sun_alt": -7.2,
+   "phase": 169.3,
+   "illum": 0.99,
+   "minutes": 62,
+   "ut_mid": "1912-02-02T05:50Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-01-05",
+   "date_julian": "1911-12-23",
+   "lmt_start": "07:20",
+   "lmt_mid": "07:40",
+   "lmt_end": "08:00",
+   "az": 295.8,
+   "alt": 11.9,
+   "sun_alt": -2.7,
+   "phase": 190.3,
+   "illum": 0.99,
+   "minutes": 42,
+   "ut_mid": "1912-01-05T06:42Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-01-06",
+   "date_julian": "1908-12-24",
+   "lmt_start": "06:36",
+   "lmt_mid": "07:04",
+   "lmt_end": "07:32",
+   "az": 299.5,
+   "alt": 6.66,
+   "sun_alt": -7.8,
+   "phase": 176.1,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1909-01-06T06:06Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-11-25",
+   "date_julian": "1912-11-12",
+   "lmt_start": "06:42",
+   "lmt_mid": "07:06",
+   "lmt_end": "07:30",
+   "az": 296.3,
+   "alt": 11.57,
+   "sun_alt": -3.3,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 50,
+   "ut_mid": "1912-11-25T06:08Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-01-07",
+   "date_julian": "1908-12-25",
+   "lmt_start": "06:56",
+   "lmt_mid": "07:28",
+   "lmt_end": "08:00",
+   "az": 294.1,
+   "alt": 10.11,
+   "sun_alt": -4.3,
+   "phase": 187.7,
+   "illum": 1.0,
+   "minutes": 66,
+   "ut_mid": "1909-01-07T06:30Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-01-25",
+   "date_julian": "1910-01-12",
+   "lmt_start": "06:26",
+   "lmt_mid": "07:06",
+   "lmt_end": "07:44",
+   "az": 296.9,
+   "alt": 8.1,
+   "sun_alt": -5.8,
+   "phase": 177.1,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1910-01-25T06:08Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-01-14",
+   "date_julian": "1911-01-01",
+   "lmt_start": "06:34",
+   "lmt_mid": "07:02",
+   "lmt_end": "07:30",
+   "az": 304.1,
+   "alt": 6.37,
+   "sun_alt": -7.7,
+   "phase": 170.6,
+   "illum": 0.99,
+   "minutes": 58,
+   "ut_mid": "1911-01-14T06:04Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-02-12",
+   "date_julian": "1911-01-30",
+   "lmt_start": "06:04",
+   "lmt_mid": "06:28",
+   "lmt_end": "06:52",
+   "az": 298.4,
+   "alt": 6.31,
+   "sun_alt": -8.0,
+   "phase": 164.1,
+   "illum": 0.98,
+   "minutes": 50,
+   "ut_mid": "1911-02-12T05:30Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-28",
+   "date_julian": "1909-11-15",
+   "lmt_start": "06:52",
+   "lmt_mid": "07:14",
+   "lmt_end": "07:34",
+   "az": 292.0,
+   "alt": 11.81,
+   "sun_alt": -2.7,
+   "phase": 192.1,
+   "illum": 0.99,
+   "minutes": 44,
+   "ut_mid": "1909-11-28T06:16Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-11-14",
+   "date_julian": "1913-11-01",
+   "lmt_start": "06:04",
+   "lmt_mid": "06:38",
+   "lmt_end": "07:12",
+   "az": 293.5,
+   "alt": 9.88,
+   "sun_alt": -4.9,
+   "phase": 183.1,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1913-11-14T05:40Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-12-17",
+   "date_julian": "1910-12-04",
+   "lmt_start": "07:18",
+   "lmt_mid": "07:36",
+   "lmt_end": "07:54",
+   "az": 296.8,
+   "alt": 12.23,
+   "sun_alt": -2.5,
+   "phase": 191.5,
+   "illum": 0.99,
+   "minutes": 38,
+   "ut_mid": "1910-12-17T06:38Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-12-13",
+   "date_julian": "1913-11-30",
+   "lmt_start": "06:28",
+   "lmt_mid": "07:02",
+   "lmt_end": "07:36",
+   "az": 304.3,
+   "alt": 7.2,
+   "sun_alt": -6.8,
+   "phase": 175.5,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1913-12-13T06:04Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-02-04",
+   "date_julian": "1909-01-22",
+   "lmt_start": "06:14",
+   "lmt_mid": "06:36",
+   "lmt_end": "06:58",
+   "az": 297.4,
+   "alt": 6.11,
+   "sun_alt": -8.5,
+   "phase": 167.6,
+   "illum": 0.99,
+   "minutes": 46,
+   "ut_mid": "1909-02-04T05:38Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-01-04",
+   "date_julian": "1911-12-22",
+   "lmt_start": "06:36",
+   "lmt_mid": "07:14",
+   "lmt_end": "07:52",
+   "az": 303.9,
+   "alt": 7.69,
+   "sun_alt": -6.4,
+   "phase": 175.7,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1912-01-04T06:16Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-11-24",
+   "date_julian": "1912-11-11",
+   "lmt_start": "06:08",
+   "lmt_mid": "06:30",
+   "lmt_end": "06:52",
+   "az": 297.8,
+   "alt": 5.89,
+   "sun_alt": -8.4,
+   "phase": 174.3,
+   "illum": 1.0,
+   "minutes": 46,
+   "ut_mid": "1912-11-24T05:32Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-12-14",
+   "date_julian": "1913-12-01",
+   "lmt_start": "07:06",
+   "lmt_mid": "07:30",
+   "lmt_end": "07:52",
+   "az": 299.6,
+   "alt": 11.62,
+   "sun_alt": -3.0,
+   "phase": 187.9,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1913-12-14T06:32Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-12-24",
+   "date_julian": "1912-12-11",
+   "lmt_start": "06:42",
+   "lmt_mid": "07:20",
+   "lmt_end": "07:58",
+   "az": 302.1,
+   "alt": 9.63,
+   "sun_alt": -5.3,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1912-12-24T06:22Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-02-22",
+   "date_julian": "1910-02-09",
+   "lmt_start": "05:46",
+   "lmt_mid": "06:02",
+   "lmt_end": "06:18",
+   "az": 297.6,
+   "alt": 5.35,
+   "sun_alt": -9.3,
+   "phase": 157.3,
+   "illum": 0.96,
+   "minutes": 34,
+   "ut_mid": "1910-02-22T05:04Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-01-23",
+   "date_julian": "1913-01-10",
+   "lmt_start": "06:54",
+   "lmt_mid": "07:22",
+   "lmt_end": "07:48",
+   "az": 289.4,
+   "alt": 10.7,
+   "sun_alt": -3.7,
+   "phase": 188.7,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1913-01-23T06:24Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-12-26",
+   "date_julian": "1909-12-13",
+   "lmt_start": "06:36",
+   "lmt_mid": "06:52",
+   "lmt_end": "07:08",
+   "az": 302.4,
+   "alt": 5.19,
+   "sun_alt": -9.4,
+   "phase": 171.6,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1909-12-26T05:54Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-01-26",
+   "date_julian": "1910-01-13",
+   "lmt_start": "06:56",
+   "lmt_mid": "07:20",
+   "lmt_end": "07:44",
+   "az": 288.1,
+   "alt": 11.39,
+   "sun_alt": -3.5,
+   "phase": 189.3,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1910-01-26T06:22Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-02-05",
+   "date_julian": "1909-01-23",
+   "lmt_start": "06:14",
+   "lmt_mid": "06:52",
+   "lmt_end": "07:30",
+   "az": 290.1,
+   "alt": 8.77,
+   "sun_alt": -5.8,
+   "phase": 178.9,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1909-02-05T05:54Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-27",
+   "date_julian": "1909-11-14",
+   "lmt_start": "06:10",
+   "lmt_mid": "06:34",
+   "lmt_end": "06:58",
+   "az": 293.1,
+   "alt": 6.32,
+   "sun_alt": -8.3,
+   "phase": 178.2,
+   "illum": 1.0,
+   "minutes": 50,
+   "ut_mid": "1909-11-27T05:36Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-11-17",
+   "date_julian": "1910-11-04",
+   "lmt_start": "05:56",
+   "lmt_mid": "06:36",
+   "lmt_end": "07:16",
+   "az": 290.4,
+   "alt": 8.48,
+   "sun_alt": -5.9,
+   "phase": 183.1,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1910-11-17T05:38Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-02-03",
+   "date_julian": "1912-01-21",
+   "lmt_start": "06:32",
+   "lmt_mid": "07:04",
+   "lmt_end": "07:34",
+   "az": 288.7,
+   "alt": 9.92,
+   "sun_alt": -4.5,
+   "phase": 183.6,
+   "illum": 1.0,
+   "minutes": 64,
+   "ut_mid": "1912-02-03T06:06Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-01-24",
+   "date_julian": "1910-01-11",
+   "lmt_start": "06:28",
+   "lmt_mid": "06:44",
+   "lmt_end": "06:58",
+   "az": 303.9,
+   "alt": 4.89,
+   "sun_alt": -9.3,
+   "phase": 164.6,
+   "illum": 0.98,
+   "minutes": 32,
+   "ut_mid": "1910-01-24T05:46Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-11-07",
+   "date_julian": "1911-10-25",
+   "lmt_start": "06:08",
+   "lmt_mid": "06:34",
+   "lmt_end": "06:58",
+   "az": 286.9,
+   "alt": 11.02,
+   "sun_alt": -3.8,
+   "phase": 187.8,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1911-11-07T05:36Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-02-13",
+   "date_julian": "1911-01-31",
+   "lmt_start": "06:04",
+   "lmt_mid": "06:42",
+   "lmt_end": "07:18",
+   "az": 288.3,
+   "alt": 8.99,
+   "sun_alt": -5.5,
+   "phase": 177.4,
+   "illum": 1.0,
+   "minutes": 76,
+   "ut_mid": "1911-02-13T05:44Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-12-23",
+   "date_julian": "1912-12-10",
+   "lmt_start": "06:34",
+   "lmt_mid": "06:50",
+   "lmt_end": "07:04",
+   "az": 307.6,
+   "alt": 4.73,
+   "sun_alt": -9.5,
+   "phase": 167.2,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1912-12-23T05:52Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-02-20",
+   "date_julian": "1913-02-07",
+   "lmt_start": "05:50",
+   "lmt_mid": "06:16",
+   "lmt_end": "06:40",
+   "az": 290.5,
+   "alt": 6.46,
+   "sun_alt": -7.6,
+   "phase": 167.7,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1913-02-20T05:18Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-02-23",
+   "date_julian": "1910-02-10",
+   "lmt_start": "05:44",
+   "lmt_mid": "06:16",
+   "lmt_end": "06:48",
+   "az": 288.9,
+   "alt": 7.59,
+   "sun_alt": -6.8,
+   "phase": 169.2,
+   "illum": 0.99,
+   "minutes": 66,
+   "ut_mid": "1910-02-23T05:18Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-03-05",
+   "date_julian": "1909-02-20",
+   "lmt_start": "05:24",
+   "lmt_mid": "05:44",
+   "lmt_end": "06:04",
+   "az": 290.2,
+   "alt": 5.9,
+   "sun_alt": -8.7,
+   "phase": 159.1,
+   "illum": 0.97,
+   "minutes": 42,
+   "ut_mid": "1909-03-05T04:46Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-11-13",
+   "date_julian": "1913-10-31",
+   "lmt_start": "05:52",
+   "lmt_mid": "06:04",
+   "lmt_end": "06:16",
+   "az": 293.3,
+   "alt": 4.7,
+   "sun_alt": -9.9,
+   "phase": 171.4,
+   "illum": 0.99,
+   "minutes": 26,
+   "ut_mid": "1913-11-13T05:06Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-01-08",
+   "date_julian": "1908-12-26",
+   "lmt_start": "07:36",
+   "lmt_mid": "07:48",
+   "lmt_end": "07:58",
+   "az": 287.6,
+   "alt": 13.18,
+   "sun_alt": -1.5,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 24,
+   "ut_mid": "1909-01-08T06:50Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-03-02",
+   "date_julian": "1912-02-18",
+   "lmt_start": "05:30",
+   "lmt_mid": "05:54",
+   "lmt_end": "06:16",
+   "az": 288.9,
+   "alt": 6.31,
+   "sun_alt": -8.0,
+   "phase": 163.0,
+   "illum": 0.98,
+   "minutes": 48,
+   "ut_mid": "1912-03-02T04:56Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-01-16",
+   "date_julian": "1911-01-03",
+   "lmt_start": "07:34",
+   "lmt_mid": "07:44",
+   "lmt_end": "07:54",
+   "az": 286.7,
+   "alt": 13.48,
+   "sun_alt": -1.5,
+   "phase": 198.2,
+   "illum": 0.98,
+   "minutes": 22,
+   "ut_mid": "1911-01-16T06:46Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-12-25",
+   "date_julian": "1912-12-12",
+   "lmt_start": "07:40",
+   "lmt_mid": "07:50",
+   "lmt_end": "08:00",
+   "az": 295.3,
+   "alt": 13.36,
+   "sun_alt": -1.3,
+   "phase": 195.2,
+   "illum": 0.98,
+   "minutes": 22,
+   "ut_mid": "1912-12-25T06:52Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-01-21",
+   "date_julian": "1913-01-08",
+   "lmt_start": "06:30",
+   "lmt_mid": "06:42",
+   "lmt_end": "06:54",
+   "az": 308.7,
+   "alt": 4.44,
+   "sun_alt": -9.9,
+   "phase": 160.1,
+   "illum": 0.97,
+   "minutes": 26,
+   "ut_mid": "1913-01-21T05:44Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-03-13",
+   "date_julian": "1911-02-28",
+   "lmt_start": "05:08",
+   "lmt_mid": "05:30",
+   "lmt_end": "05:50",
+   "az": 287.4,
+   "alt": 5.94,
+   "sun_alt": -8.4,
+   "phase": 157.6,
+   "illum": 0.96,
+   "minutes": 44,
+   "ut_mid": "1911-03-13T04:32Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-12-28",
+   "date_julian": "1909-12-15",
+   "lmt_start": "07:42",
+   "lmt_mid": "07:52",
+   "lmt_end": "08:00",
+   "az": 292.3,
+   "alt": 13.35,
+   "sun_alt": -1.1,
+   "phase": 197.7,
+   "illum": 0.98,
+   "minutes": 20,
+   "ut_mid": "1909-12-28T06:54Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-03-23",
+   "date_julian": "1910-03-10",
+   "lmt_start": "04:46",
+   "lmt_mid": "05:02",
+   "lmt_end": "05:16",
+   "az": 287.4,
+   "alt": 5.1,
+   "sun_alt": -9.2,
+   "phase": 150.0,
+   "illum": 0.93,
+   "minutes": 32,
+   "ut_mid": "1910-03-23T04:04Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-02-19",
+   "date_julian": "1913-02-06",
+   "lmt_start": "05:52",
+   "lmt_mid": "06:02",
+   "lmt_end": "06:10",
+   "az": 301.8,
+   "alt": 4.18,
+   "sun_alt": -10.1,
+   "phase": 153.3,
+   "illum": 0.95,
+   "minutes": 20,
+   "ut_mid": "1913-02-19T05:04Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-02-06",
+   "date_julian": "1909-01-24",
+   "lmt_start": "06:44",
+   "lmt_mid": "07:06",
+   "lmt_end": "07:28",
+   "az": 282.2,
+   "alt": 11.0,
+   "sun_alt": -3.4,
+   "phase": 189.9,
+   "illum": 0.99,
+   "minutes": 46,
+   "ut_mid": "1909-02-06T06:08Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-03-01",
+   "date_julian": "1912-02-17",
+   "lmt_start": "05:32",
+   "lmt_mid": "05:40",
+   "lmt_end": "05:48",
+   "az": 299.8,
+   "alt": 4.26,
+   "sun_alt": -10.6,
+   "phase": 149.0,
+   "illum": 0.93,
+   "minutes": 18,
+   "ut_mid": "1912-03-01T04:42Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-03-12",
+   "date_julian": "1911-02-27",
+   "lmt_start": "05:10",
+   "lmt_mid": "05:18",
+   "lmt_end": "05:24",
+   "az": 297.6,
+   "alt": 4.02,
+   "sun_alt": -10.7,
+   "phase": 144.9,
+   "illum": 0.91,
+   "minutes": 16,
+   "ut_mid": "1911-03-12T04:20Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-11-06",
+   "date_julian": "1911-10-24",
+   "lmt_start": "05:40",
+   "lmt_mid": "05:52",
+   "lmt_end": "06:04",
+   "az": 285.4,
+   "alt": 4.86,
+   "sun_alt": -10.1,
+   "phase": 173.9,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1911-11-06T04:54Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-03-06",
+   "date_julian": "1909-02-21",
+   "lmt_start": "05:36",
+   "lmt_mid": "06:02",
+   "lmt_end": "06:26",
+   "az": 282.9,
+   "alt": 6.81,
+   "sun_alt": -5.5,
+   "phase": 170.1,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1909-03-06T05:04Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-02-24",
+   "date_julian": "1910-02-11",
+   "lmt_start": "06:20",
+   "lmt_mid": "06:38",
+   "lmt_end": "06:56",
+   "az": 281.6,
+   "alt": 7.85,
+   "sun_alt": -3.0,
+   "phase": 181.0,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1910-02-24T05:40Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-03-30",
+   "date_julian": "1912-03-17",
+   "lmt_start": "04:28",
+   "lmt_mid": "04:34",
+   "lmt_end": "04:40",
+   "az": 286.3,
+   "alt": 4.12,
+   "sun_alt": -10.9,
+   "phase": 143.7,
+   "illum": 0.9,
+   "minutes": 14,
+   "ut_mid": "1912-03-30T03:36Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-03-20",
+   "date_julian": "1913-03-07",
+   "lmt_start": "04:52",
+   "lmt_mid": "04:58",
+   "lmt_end": "05:02",
+   "az": 289.3,
+   "alt": 3.78,
+   "sun_alt": -10.9,
+   "phase": 147.2,
+   "illum": 0.92,
+   "minutes": 12,
+   "ut_mid": "1913-03-20T04:00Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-02-01",
+   "date_julian": "1912-01-19",
+   "lmt_start": "06:20",
+   "lmt_mid": "06:26",
+   "lmt_end": "06:32",
+   "az": 308.7,
+   "alt": 3.76,
+   "sun_alt": -10.8,
+   "phase": 154.8,
+   "illum": 0.95,
+   "minutes": 14,
+   "ut_mid": "1912-02-01T05:28Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-02-21",
+   "date_julian": "1913-02-08",
+   "lmt_start": "06:26",
+   "lmt_mid": "06:44",
+   "lmt_end": "07:02",
+   "az": 281.4,
+   "alt": 5.72,
+   "sun_alt": -2.9,
+   "phase": 182.2,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1913-02-21T05:46Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-03-04",
+   "date_julian": "1909-02-19",
+   "lmt_start": "05:26",
+   "lmt_mid": "05:32",
+   "lmt_end": "05:36",
+   "az": 298.3,
+   "alt": 3.53,
+   "sun_alt": -11.0,
+   "phase": 148.0,
+   "illum": 0.92,
+   "minutes": 12,
+   "ut_mid": "1909-03-04T04:34Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-02-14",
+   "date_julian": "1911-02-01",
+   "lmt_start": "06:56",
+   "lmt_mid": "07:06",
+   "lmt_end": "07:16",
+   "az": 280.0,
+   "alt": 9.15,
+   "sun_alt": -1.6,
+   "phase": 190.4,
+   "illum": 0.99,
+   "minutes": 22,
+   "ut_mid": "1911-02-14T06:08Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-03-03",
+   "date_julian": "1912-02-19",
+   "lmt_start": "06:10",
+   "lmt_mid": "06:24",
+   "lmt_end": "06:36",
+   "az": 280.6,
+   "alt": 5.06,
+   "sun_alt": -2.8,
+   "phase": 177.0,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1912-03-03T05:26Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-12-07",
+   "date_julian": "1911-11-24",
+   "lmt_start": "07:38",
+   "lmt_mid": "07:42",
+   "lmt_end": "07:44",
+   "az": 295.6,
+   "alt": 14.28,
+   "sun_alt": -0.4,
+   "phase": 196.5,
+   "illum": 0.98,
+   "minutes": 8,
+   "ut_mid": "1911-12-07T06:44Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-03-24",
+   "date_julian": "1910-03-11",
+   "lmt_start": "05:12",
+   "lmt_mid": "05:24",
+   "lmt_end": "05:34",
+   "az": 280.3,
+   "alt": 4.69,
+   "sun_alt": -5.4,
+   "phase": 161.5,
+   "illum": 0.97,
+   "minutes": 24,
+   "ut_mid": "1910-03-24T04:26Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-03-14",
+   "date_julian": "1911-03-01",
+   "lmt_start": "05:46",
+   "lmt_mid": "05:58",
+   "lmt_end": "06:08",
+   "az": 280.2,
+   "alt": 4.72,
+   "sun_alt": -3.5,
+   "phase": 170.3,
+   "illum": 0.99,
+   "minutes": 24,
+   "ut_mid": "1911-03-14T05:00Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-01-27",
+   "date_julian": "1910-01-14",
+   "lmt_start": "07:28",
+   "lmt_mid": "07:36",
+   "lmt_end": "07:42",
+   "az": 279.5,
+   "alt": 13.41,
+   "sun_alt": -1.1,
+   "phase": 201.3,
+   "illum": 0.97,
+   "minutes": 16,
+   "ut_mid": "1910-01-27T06:38Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-03-22",
+   "date_julian": "1910-03-09",
+   "lmt_start": "04:48",
+   "lmt_mid": "04:50",
+   "lmt_end": "04:52",
+   "az": 296.4,
+   "alt": 3.43,
+   "sun_alt": -11.5,
+   "phase": 138.4,
+   "illum": 0.87,
+   "minutes": 6,
+   "ut_mid": "1910-03-22T03:52Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-12-05",
+   "date_julian": "1911-11-22",
+   "lmt_start": "06:20",
+   "lmt_mid": "06:22",
+   "lmt_end": "06:24",
+   "az": 300.6,
+   "alt": 3.44,
+   "sun_alt": -11.5,
+   "phase": 167.5,
+   "illum": 0.99,
+   "minutes": 6,
+   "ut_mid": "1911-12-05T05:24Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-02-11",
+   "date_julian": "1911-01-29",
+   "lmt_start": "06:06",
+   "lmt_mid": "06:08",
+   "lmt_end": "06:10",
+   "az": 307.1,
+   "alt": 3.42,
+   "sun_alt": -11.4,
+   "phase": 150.6,
+   "illum": 0.94,
+   "minutes": 6,
+   "ut_mid": "1911-02-11T05:10Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-01-03",
+   "date_julian": "1911-12-21",
+   "lmt_start": "06:36",
+   "lmt_mid": "06:38",
+   "lmt_end": "06:40",
+   "az": 309.1,
+   "alt": 3.36,
+   "sun_alt": -11.7,
+   "phase": 161.0,
+   "illum": 0.97,
+   "minutes": 6,
+   "ut_mid": "1912-01-03T05:40Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1912-02-04",
+   "date_julian": "1912-01-22",
+   "lmt_start": "07:22",
+   "lmt_mid": "07:28",
+   "lmt_end": "07:32",
+   "az": 279.2,
+   "alt": 10.39,
+   "sun_alt": -0.7,
+   "phase": 197.8,
+   "illum": 0.98,
+   "minutes": 12,
+   "ut_mid": "1912-02-04T06:30Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-01-24",
+   "date_julian": "1913-01-11",
+   "lmt_start": "07:38",
+   "lmt_mid": "07:42",
+   "lmt_end": "07:46",
+   "az": 278.9,
+   "alt": 11.99,
+   "sun_alt": -0.7,
+   "phase": 203.1,
+   "illum": 0.96,
+   "minutes": 10,
+   "ut_mid": "1913-01-24T06:44Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-11-18",
+   "date_julian": "1910-11-05",
+   "lmt_start": "07:16",
+   "lmt_mid": "07:18",
+   "lmt_end": "07:18",
+   "az": 289.7,
+   "alt": 14.59,
+   "sun_alt": -0.0,
+   "phase": 197.7,
+   "illum": 0.98,
+   "minutes": 4,
+   "ut_mid": "1910-11-18T06:20Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-03-31",
+   "date_julian": "1911-03-18",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:28",
+   "az": 278.9,
+   "alt": 3.65,
+   "sun_alt": -8.9,
+   "phase": 16.6,
+   "illum": 0.02,
+   "minutes": 10,
+   "ut_mid": "1911-03-31T18:26Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-03-21",
+   "date_julian": "1913-03-08",
+   "lmt_start": "05:14",
+   "lmt_mid": "05:18",
+   "lmt_end": "05:22",
+   "az": 278.9,
+   "alt": 3.64,
+   "sun_alt": -7.3,
+   "phase": 161.5,
+   "illum": 0.97,
+   "minutes": 10,
+   "ut_mid": "1913-03-21T04:20Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-02-03",
+   "date_julian": "1909-01-21",
+   "lmt_start": "06:16",
+   "lmt_mid": "06:16",
+   "lmt_end": "06:16",
+   "az": 303.8,
+   "alt": 3.23,
+   "sun_alt": -11.9,
+   "phase": 156.3,
+   "illum": 0.96,
+   "minutes": 2,
+   "ut_mid": "1909-02-03T05:18Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-11-15",
+   "date_julian": "1913-11-02",
+   "lmt_start": "07:12",
+   "lmt_mid": "07:12",
+   "lmt_end": "07:12",
+   "az": 292.6,
+   "alt": 14.79,
+   "sun_alt": -0.2,
+   "phase": 195.0,
+   "illum": 0.98,
+   "minutes": 2,
+   "ut_mid": "1913-11-15T06:14Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-03-07",
+   "date_julian": "1909-02-22",
+   "lmt_start": "06:34",
+   "lmt_mid": "06:34",
+   "lmt_end": "06:34",
+   "az": 278.2,
+   "alt": 4.99,
+   "sun_alt": -0.0,
+   "phase": 181.2,
+   "illum": 1.0,
+   "minutes": 2,
+   "ut_mid": "1909-03-07T05:36Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-12-12",
+   "date_julian": "1913-11-29",
+   "lmt_start": "06:26",
+   "lmt_mid": "06:26",
+   "lmt_end": "06:26",
+   "az": 306.3,
+   "alt": 3.08,
+   "sun_alt": -12.0,
+   "phase": 163.2,
+   "illum": 0.98,
+   "minutes": 2,
+   "ut_mid": "1913-12-12T05:28Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Patches of snow on the road and pavement."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-06-07",
+   "date_julian": "1913-05-25",
+   "lmt_start": "21:14",
+   "lmt_mid": "21:38",
+   "lmt_end": "22:00",
+   "az": 295.0,
+   "alt": 11.5,
+   "sun_alt": -10.2,
+   "phase": 39.3,
+   "illum": 0.11,
+   "minutes": 48,
+   "ut_mid": "1913-06-07T20:40Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-05-17",
+   "date_julian": "1912-05-04",
+   "lmt_start": "19:40",
+   "lmt_mid": "20:06",
+   "lmt_end": "20:32",
+   "az": 301.8,
+   "alt": 6.2,
+   "sun_alt": -3.4,
+   "phase": 11.7,
+   "illum": 0.01,
+   "minutes": 54,
+   "ut_mid": "1912-05-17T19:08Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-05-07",
+   "date_julian": "1913-04-24",
+   "lmt_start": "19:26",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:54",
+   "az": 298.5,
+   "alt": 8.69,
+   "sun_alt": -6.1,
+   "phase": 17.4,
+   "illum": 0.02,
+   "minutes": 90,
+   "ut_mid": "1913-05-07T19:12Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-06-19",
+   "date_julian": "1909-06-06",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:26",
+   "az": 298.7,
+   "alt": 7.78,
+   "sun_alt": -4.6,
+   "phase": 22.7,
+   "illum": 0.04,
+   "minutes": 76,
+   "ut_mid": "1909-06-19T19:52Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-05-21",
+   "date_julian": "1909-05-08",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:54",
+   "lmt_end": "21:28",
+   "az": 295.7,
+   "alt": 9.92,
+   "sun_alt": -8.4,
+   "phase": 29.2,
+   "illum": 0.06,
+   "minutes": 70,
+   "ut_mid": "1909-05-21T19:56Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-06-09",
+   "date_julian": "1910-05-27",
+   "lmt_start": "20:42",
+   "lmt_mid": "21:22",
+   "lmt_end": "22:02",
+   "az": 298.9,
+   "alt": 9.25,
+   "sun_alt": -8.6,
+   "phase": 31.2,
+   "illum": 0.07,
+   "minutes": 82,
+   "ut_mid": "1910-06-09T20:24Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-06-27",
+   "date_julian": "1911-06-14",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:46",
+   "lmt_end": "21:18",
+   "az": 302.0,
+   "alt": 7.1,
+   "sun_alt": -4.0,
+   "phase": 18.1,
+   "illum": 0.02,
+   "minutes": 68,
+   "ut_mid": "1911-06-27T19:48Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-06-17",
+   "date_julian": "1912-06-04",
+   "lmt_start": "20:58",
+   "lmt_mid": "21:34",
+   "lmt_end": "22:10",
+   "az": 295.4,
+   "alt": 9.73,
+   "sun_alt": -9.1,
+   "phase": 36.5,
+   "illum": 0.1,
+   "minutes": 74,
+   "ut_mid": "1912-06-17T20:36Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-06-08",
+   "date_julian": "1910-05-26",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:38",
+   "lmt_end": "21:10",
+   "az": 302.4,
+   "alt": 7.08,
+   "sun_alt": -4.0,
+   "phase": 17.4,
+   "illum": 0.02,
+   "minutes": 66,
+   "ut_mid": "1910-06-08T19:40Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-04-30",
+   "date_julian": "1911-04-17",
+   "lmt_start": "19:54",
+   "lmt_mid": "20:18",
+   "lmt_end": "20:42",
+   "az": 292.0,
+   "alt": 11.36,
+   "sun_alt": -8.9,
+   "phase": 26.1,
+   "illum": 0.05,
+   "minutes": 50,
+   "ut_mid": "1911-04-30T19:20Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-05-29",
+   "date_julian": "1911-05-16",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:36",
+   "az": 301.8,
+   "alt": 8.64,
+   "sun_alt": -6.7,
+   "phase": 22.2,
+   "illum": 0.04,
+   "minutes": 94,
+   "ut_mid": "1911-05-29T19:52Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-06-16",
+   "date_julian": "1912-06-03",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:56",
+   "lmt_end": "21:40",
+   "az": 301.8,
+   "alt": 8.56,
+   "sun_alt": -5.4,
+   "phase": 22.0,
+   "illum": 0.04,
+   "minutes": 92,
+   "ut_mid": "1912-06-16T19:58Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-05-10",
+   "date_julian": "1910-04-27",
+   "lmt_start": "19:38",
+   "lmt_mid": "20:22",
+   "lmt_end": "21:04",
+   "az": 295.1,
+   "alt": 8.71,
+   "sun_alt": -7.0,
+   "phase": 22.2,
+   "illum": 0.04,
+   "minutes": 88,
+   "ut_mid": "1910-05-10T19:24Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-06-20",
+   "date_julian": "1909-06-07",
+   "lmt_start": "20:44",
+   "lmt_mid": "21:26",
+   "lmt_end": "22:08",
+   "az": 294.6,
+   "alt": 8.89,
+   "sun_alt": -8.2,
+   "phase": 34.9,
+   "illum": 0.09,
+   "minutes": 86,
+   "ut_mid": "1909-06-20T20:28Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-06-28",
+   "date_julian": "1911-06-15",
+   "lmt_start": "20:36",
+   "lmt_mid": "21:18",
+   "lmt_end": "22:00",
+   "az": 294.7,
+   "alt": 8.71,
+   "sun_alt": -7.4,
+   "phase": 32.3,
+   "illum": 0.08,
+   "minutes": 86,
+   "ut_mid": "1911-06-28T20:20Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-05-18",
+   "date_julian": "1912-05-05",
+   "lmt_start": "20:18",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:22",
+   "az": 300.0,
+   "alt": 10.56,
+   "sun_alt": -8.5,
+   "phase": 25.7,
+   "illum": 0.05,
+   "minutes": 66,
+   "ut_mid": "1912-05-18T19:52Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-07-05",
+   "date_julian": "1913-06-22",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:42",
+   "lmt_end": "21:12",
+   "az": 296.2,
+   "alt": 7.27,
+   "sun_alt": -3.9,
+   "phase": 21.8,
+   "illum": 0.04,
+   "minutes": 64,
+   "ut_mid": "1913-07-05T19:44Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-05-30",
+   "date_julian": "1911-05-17",
+   "lmt_start": "21:10",
+   "lmt_mid": "21:28",
+   "lmt_end": "21:46",
+   "az": 296.9,
+   "alt": 12.36,
+   "sun_alt": -10.4,
+   "phase": 36.7,
+   "illum": 0.1,
+   "minutes": 38,
+   "ut_mid": "1911-05-30T20:30Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-06-06",
+   "date_julian": "1913-05-24",
+   "lmt_start": "20:26",
+   "lmt_mid": "21:12",
+   "lmt_end": "21:58",
+   "az": 302.5,
+   "alt": 8.73,
+   "sun_alt": -7.9,
+   "phase": 25.9,
+   "illum": 0.05,
+   "minutes": 94,
+   "ut_mid": "1913-06-06T20:14Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-05-20",
+   "date_julian": "1909-05-07",
+   "lmt_start": "19:44",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:36",
+   "az": 296.7,
+   "alt": 6.44,
+   "sun_alt": -3.4,
+   "phase": 16.1,
+   "illum": 0.02,
+   "minutes": 54,
+   "ut_mid": "1909-05-20T19:12Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-07-08",
+   "date_julian": "1910-06-25",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:24",
+   "az": 294.0,
+   "alt": 8.16,
+   "sun_alt": -4.8,
+   "phase": 25.3,
+   "illum": 0.05,
+   "minutes": 76,
+   "ut_mid": "1910-07-08T19:50Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-06-05",
+   "date_julian": "1913-05-23",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:32",
+   "lmt_end": "21:02",
+   "az": 306.5,
+   "alt": 6.48,
+   "sun_alt": -3.6,
+   "phase": 12.6,
+   "illum": 0.01,
+   "minutes": 62,
+   "ut_mid": "1913-06-05T19:34Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-07-07",
+   "date_julian": "1910-06-24",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:28",
+   "lmt_end": "20:46",
+   "az": 302.3,
+   "alt": 5.42,
+   "sun_alt": -2.3,
+   "phase": 12.2,
+   "illum": 0.01,
+   "minutes": 38,
+   "ut_mid": "1910-07-07T19:30Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-07-15",
+   "date_julian": "1912-07-02",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:28",
+   "lmt_end": "20:52",
+   "az": 295.6,
+   "alt": 6.38,
+   "sun_alt": -3.2,
+   "phase": 18.1,
+   "illum": 0.02,
+   "minutes": 50,
+   "ut_mid": "1912-07-15T19:30Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-06-10",
+   "date_julian": "1910-05-28",
+   "lmt_start": "21:30",
+   "lmt_mid": "21:46",
+   "lmt_end": "22:02",
+   "az": 291.6,
+   "alt": 12.55,
+   "sun_alt": -10.6,
+   "phase": 44.4,
+   "illum": 0.14,
+   "minutes": 34,
+   "ut_mid": "1910-06-10T20:48Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-07-18",
+   "date_julian": "1909-07-05",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:40",
+   "az": 295.6,
+   "alt": 5.96,
+   "sun_alt": -2.5,
+   "phase": 15.9,
+   "illum": 0.02,
+   "minutes": 42,
+   "ut_mid": "1909-07-18T19:22Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-07-26",
+   "date_julian": "1911-07-13",
+   "lmt_start": "19:52",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:26",
+   "az": 295.2,
+   "alt": 5.35,
+   "sun_alt": -2.4,
+   "phase": 13.3,
+   "illum": 0.01,
+   "minutes": 36,
+   "ut_mid": "1911-07-26T19:12Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-06-21",
+   "date_julian": "1909-06-08",
+   "lmt_start": "21:22",
+   "lmt_mid": "21:46",
+   "lmt_end": "22:10",
+   "az": 287.4,
+   "alt": 11.11,
+   "sun_alt": -10.0,
+   "phase": 46.6,
+   "illum": 0.16,
+   "minutes": 50,
+   "ut_mid": "1909-06-21T20:48Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-06-15",
+   "date_julian": "1912-06-02",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:26",
+   "lmt_end": "20:40",
+   "az": 308.6,
+   "alt": 4.76,
+   "sun_alt": -2.0,
+   "phase": 7.6,
+   "illum": 0.0,
+   "minutes": 32,
+   "ut_mid": "1912-06-15T19:28Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-04-29",
+   "date_julian": "1911-04-16",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:34",
+   "lmt_end": "19:52",
+   "az": 291.6,
+   "alt": 5.49,
+   "sun_alt": -3.1,
+   "phase": 11.7,
+   "illum": 0.01,
+   "minutes": 40,
+   "ut_mid": "1911-04-29T18:36Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-06-29",
+   "date_julian": "1911-06-16",
+   "lmt_start": "21:10",
+   "lmt_mid": "21:40",
+   "lmt_end": "22:10",
+   "az": 285.6,
+   "alt": 10.24,
+   "sun_alt": -9.5,
+   "phase": 46.0,
+   "illum": 0.15,
+   "minutes": 62,
+   "ut_mid": "1911-06-29T20:42Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-05-08",
+   "date_julian": "1913-04-25",
+   "lmt_start": "20:36",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:00",
+   "az": 296.9,
+   "alt": 13.08,
+   "sun_alt": -10.5,
+   "phase": 30.1,
+   "illum": 0.07,
+   "minutes": 26,
+   "ut_mid": "1913-05-08T19:50Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-07-09",
+   "date_julian": "1910-06-26",
+   "lmt_start": "20:34",
+   "lmt_mid": "21:14",
+   "lmt_end": "21:54",
+   "az": 286.7,
+   "alt": 8.86,
+   "sun_alt": -7.7,
+   "phase": 38.0,
+   "illum": 0.11,
+   "minutes": 82,
+   "ut_mid": "1910-07-09T20:16Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-04-18",
+   "date_julian": "1912-04-05",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:08",
+   "az": 288.1,
+   "alt": 7.8,
+   "sun_alt": -5.6,
+   "phase": 16.3,
+   "illum": 0.02,
+   "minutes": 72,
+   "ut_mid": "1912-04-18T18:36Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-07-19",
+   "date_julian": "1909-07-06",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:36",
+   "lmt_end": "21:10",
+   "az": 287.7,
+   "alt": 7.96,
+   "sun_alt": -4.6,
+   "phase": 27.5,
+   "illum": 0.06,
+   "minutes": 72,
+   "ut_mid": "1909-07-19T19:38Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-07-04",
+   "date_julian": "1913-06-21",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:24",
+   "lmt_end": "20:36",
+   "az": 305.8,
+   "alt": 4.61,
+   "sun_alt": -1.7,
+   "phase": 8.0,
+   "illum": 0.0,
+   "minutes": 28,
+   "ut_mid": "1913-07-04T19:26Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-07-06",
+   "date_julian": "1913-06-23",
+   "lmt_start": "20:22",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:40",
+   "az": 286.5,
+   "alt": 8.6,
+   "sun_alt": -6.2,
+   "phase": 35.6,
+   "illum": 0.09,
+   "minutes": 80,
+   "ut_mid": "1913-07-06T20:04Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-06-18",
+   "date_julian": "1912-06-05",
+   "lmt_start": "21:34",
+   "lmt_mid": "21:52",
+   "lmt_end": "22:10",
+   "az": 285.2,
+   "alt": 12.17,
+   "sun_alt": -10.6,
+   "phase": 50.5,
+   "illum": 0.18,
+   "minutes": 38,
+   "ut_mid": "1912-06-18T20:54Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-04-08",
+   "date_julian": "1913-03-26",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:36",
+   "lmt_end": "19:58",
+   "az": 283.8,
+   "alt": 11.67,
+   "sun_alt": -8.5,
+   "phase": 23.2,
+   "illum": 0.04,
+   "minutes": 46,
+   "ut_mid": "1913-04-08T18:38Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-04-21",
+   "date_julian": "1909-04-08",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:24",
+   "az": 284.6,
+   "alt": 8.29,
+   "sun_alt": -6.9,
+   "phase": 21.7,
+   "illum": 0.04,
+   "minutes": 74,
+   "ut_mid": "1909-04-21T18:50Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-07-16",
+   "date_julian": "1912-07-03",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:42",
+   "lmt_end": "21:18",
+   "az": 284.4,
+   "alt": 8.51,
+   "sun_alt": -5.0,
+   "phase": 32.4,
+   "illum": 0.08,
+   "minutes": 74,
+   "ut_mid": "1912-07-16T19:44Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-05-28",
+   "date_julian": "1911-05-15",
+   "lmt_start": "19:54",
+   "lmt_mid": "20:06",
+   "lmt_end": "20:16",
+   "az": 304.4,
+   "alt": 4.2,
+   "sun_alt": -1.6,
+   "phase": 7.6,
+   "illum": 0.0,
+   "minutes": 24,
+   "ut_mid": "1911-05-28T19:08Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-06-18",
+   "date_julian": "1909-06-05",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:22",
+   "lmt_end": "20:32",
+   "az": 303.8,
+   "alt": 4.37,
+   "sun_alt": -1.4,
+   "phase": 10.3,
+   "illum": 0.01,
+   "minutes": 22,
+   "ut_mid": "1909-06-18T19:24Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-08-16",
+   "date_julian": "1909-08-03",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:36",
+   "az": 288.0,
+   "alt": 4.32,
+   "sun_alt": -1.7,
+   "phase": 8.7,
+   "illum": 0.01,
+   "minutes": 20,
+   "ut_mid": "1909-08-16T18:30Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-07-27",
+   "date_julian": "1911-07-14",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:22",
+   "lmt_end": "20:52",
+   "az": 284.2,
+   "alt": 7.5,
+   "sun_alt": -4.2,
+   "phase": 27.0,
+   "illum": 0.05,
+   "minutes": 64,
+   "ut_mid": "1911-07-27T19:24Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-08-06",
+   "date_julian": "1910-07-24",
+   "lmt_start": "19:36",
+   "lmt_mid": "19:58",
+   "lmt_end": "20:18",
+   "az": 285.8,
+   "alt": 5.98,
+   "sun_alt": -3.2,
+   "phase": 18.8,
+   "illum": 0.03,
+   "minutes": 44,
+   "ut_mid": "1910-08-06T19:00Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-04-19",
+   "date_julian": "1912-04-06",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:12",
+   "lmt_end": "20:20",
+   "az": 288.5,
+   "alt": 13.81,
+   "sun_alt": -10.7,
+   "phase": 29.6,
+   "illum": 0.07,
+   "minutes": 18,
+   "ut_mid": "1912-04-19T19:14Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-08-05",
+   "date_julian": "1910-07-23",
+   "lmt_start": "19:38",
+   "lmt_mid": "19:46",
+   "lmt_end": "19:54",
+   "az": 295.6,
+   "alt": 4.09,
+   "sun_alt": -1.3,
+   "phase": 6.4,
+   "illum": 0.0,
+   "minutes": 18,
+   "ut_mid": "1910-08-05T18:48Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-10-26",
+   "date_julian": "1912-10-13",
+   "lmt_start": "05:40",
+   "lmt_mid": "06:08",
+   "lmt_end": "06:34",
+   "az": 283.5,
+   "alt": 6.95,
+   "sun_alt": -5.0,
+   "phase": 181.3,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1912-10-26T05:10Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-08-03",
+   "date_julian": "1913-07-21",
+   "lmt_start": "19:40",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:02",
+   "az": 285.6,
+   "alt": 4.73,
+   "sun_alt": -1.8,
+   "phase": 17.4,
+   "illum": 0.02,
+   "minutes": 24,
+   "ut_mid": "1913-08-03T18:54Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-07-20",
+   "date_julian": "1909-07-07",
+   "lmt_start": "20:44",
+   "lmt_mid": "21:08",
+   "lmt_end": "21:32",
+   "az": 282.6,
+   "alt": 6.76,
+   "sun_alt": -8.4,
+   "phase": 39.0,
+   "illum": 0.11,
+   "minutes": 50,
+   "ut_mid": "1909-07-20T20:10Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-10-27",
+   "date_julian": "1912-10-14",
+   "lmt_start": "06:30",
+   "lmt_mid": "06:36",
+   "lmt_end": "06:42",
+   "az": 283.3,
+   "alt": 14.04,
+   "sun_alt": -0.9,
+   "phase": 193.8,
+   "illum": 0.99,
+   "minutes": 14,
+   "ut_mid": "1912-10-27T05:38Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-05-06",
+   "date_julian": "1913-04-23",
+   "lmt_start": "19:24",
+   "lmt_mid": "19:32",
+   "lmt_end": "19:38",
+   "az": 298.7,
+   "alt": 3.84,
+   "sun_alt": -1.1,
+   "phase": 5.0,
+   "illum": 0.0,
+   "minutes": 16,
+   "ut_mid": "1913-05-06T18:34Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-04-02",
+   "date_julian": "1909-03-20",
+   "lmt_start": "04:22",
+   "lmt_mid": "04:28",
+   "lmt_end": "04:32",
+   "az": 288.8,
+   "alt": 3.84,
+   "sun_alt": -10.8,
+   "phase": 139.6,
+   "illum": 0.88,
+   "minutes": 12,
+   "ut_mid": "1909-04-02T03:30Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-05-22",
+   "date_julian": "1909-05-09",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:26",
+   "lmt_end": "21:30",
+   "az": 291.8,
+   "alt": 13.85,
+   "sun_alt": -11.5,
+   "phase": 41.8,
+   "illum": 0.13,
+   "minutes": 12,
+   "ut_mid": "1909-05-22T20:28Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-04-11",
+   "date_julian": "1910-03-29",
+   "lmt_start": "19:32",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:04",
+   "az": 280.9,
+   "alt": 11.17,
+   "sun_alt": -9.6,
+   "phase": 26.8,
+   "illum": 0.05,
+   "minutes": 34,
+   "ut_mid": "1910-04-11T18:50Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-05-11",
+   "date_julian": "1910-04-28",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:00",
+   "lmt_end": "21:06",
+   "az": 292.6,
+   "alt": 14.11,
+   "sun_alt": -11.2,
+   "phase": 36.3,
+   "illum": 0.1,
+   "minutes": 14,
+   "ut_mid": "1910-05-11T20:02Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-04-07",
+   "date_julian": "1913-03-25",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:22",
+   "az": 282.3,
+   "alt": 6.11,
+   "sun_alt": -3.6,
+   "phase": 11.4,
+   "illum": 0.01,
+   "minutes": 44,
+   "ut_mid": "1913-04-07T18:04Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-08-13",
+   "date_julian": "1912-07-31",
+   "lmt_start": "19:22",
+   "lmt_mid": "19:32",
+   "lmt_end": "19:40",
+   "az": 284.3,
+   "alt": 4.32,
+   "sun_alt": -1.5,
+   "phase": 13.4,
+   "illum": 0.01,
+   "minutes": 20,
+   "ut_mid": "1912-08-13T18:34Z",
+   "fit": 0.72,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-04-10",
+   "date_julian": "1911-03-28",
+   "lmt_start": "04:02",
+   "lmt_mid": "04:10",
+   "lmt_end": "04:16",
+   "az": 284.4,
+   "alt": 3.92,
+   "sun_alt": -10.8,
+   "phase": 139.0,
+   "illum": 0.88,
+   "minutes": 16,
+   "ut_mid": "1911-04-10T03:12Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-07-10",
+   "date_julian": "1910-06-27",
+   "lmt_start": "21:32",
+   "lmt_mid": "21:46",
+   "lmt_end": "22:00",
+   "az": 280.6,
+   "alt": 7.55,
+   "sun_alt": -10.8,
+   "phase": 50.4,
+   "illum": 0.18,
+   "minutes": 30,
+   "ut_mid": "1910-07-10T20:48Z",
+   "fit": 0.74,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-08-24",
+   "date_julian": "1911-08-11",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:14",
+   "az": 283.7,
+   "alt": 3.92,
+   "sun_alt": -0.9,
+   "phase": 7.7,
+   "illum": 0.0,
+   "minutes": 14,
+   "ut_mid": "1911-08-24T18:10Z",
+   "fit": 0.75,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-07-14",
+   "date_julian": "1912-07-01",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:16",
+   "az": 306.0,
+   "alt": 3.74,
+   "sun_alt": -0.8,
+   "phase": 3.6,
+   "illum": 0.0,
+   "minutes": 14,
+   "ut_mid": "1912-07-14T19:12Z",
+   "fit": 0.75,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-10-29",
+   "date_julian": "1909-10-16",
+   "lmt_start": "06:04",
+   "lmt_mid": "06:22",
+   "lmt_end": "06:40",
+   "az": 281.4,
+   "alt": 5.67,
+   "sun_alt": -3.5,
+   "phase": 184.3,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1909-10-29T05:24Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-05-09",
+   "date_julian": "1910-04-26",
+   "lmt_start": "19:28",
+   "lmt_mid": "19:34",
+   "lmt_end": "19:38",
+   "az": 294.6,
+   "alt": 3.66,
+   "sun_alt": -0.8,
+   "phase": 7.7,
+   "illum": 0.0,
+   "minutes": 12,
+   "ut_mid": "1910-05-09T18:36Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-06-08",
+   "date_julian": "1913-05-26",
+   "lmt_start": "21:52",
+   "lmt_mid": "21:56",
+   "lmt_end": "22:00",
+   "az": 285.5,
+   "alt": 14.16,
+   "sun_alt": -11.6,
+   "phase": 52.7,
+   "illum": 0.2,
+   "minutes": 10,
+   "ut_mid": "1913-06-08T20:58Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-07-07",
+   "date_julian": "1913-06-24",
+   "lmt_start": "21:32",
+   "lmt_mid": "21:46",
+   "lmt_end": "22:00",
+   "az": 280.8,
+   "alt": 5.2,
+   "sun_alt": -10.5,
+   "phase": 49.6,
+   "illum": 0.18,
+   "minutes": 30,
+   "ut_mid": "1913-07-07T20:48Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-04-03",
+   "date_julian": "1909-03-21",
+   "lmt_start": "04:28",
+   "lmt_mid": "04:42",
+   "lmt_end": "04:54",
+   "az": 280.8,
+   "alt": 4.81,
+   "sun_alt": -8.4,
+   "phase": 150.5,
+   "illum": 0.94,
+   "minutes": 28,
+   "ut_mid": "1909-04-03T03:44Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-06-26",
+   "date_julian": "1911-06-13",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:16",
+   "lmt_end": "20:20",
+   "az": 309.1,
+   "alt": 3.65,
+   "sun_alt": -0.5,
+   "phase": 3.6,
+   "illum": 0.0,
+   "minutes": 10,
+   "ut_mid": "1911-06-26T19:18Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-06-22",
+   "date_julian": "1909-06-09",
+   "lmt_start": "21:54",
+   "lmt_mid": "22:04",
+   "lmt_end": "22:12",
+   "az": 279.8,
+   "alt": 12.69,
+   "sun_alt": -11.4,
+   "phase": 58.0,
+   "illum": 0.24,
+   "minutes": 20,
+   "ut_mid": "1909-06-22T21:06Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-08-17",
+   "date_julian": "1909-08-04",
+   "lmt_start": "19:34",
+   "lmt_mid": "19:46",
+   "lmt_end": "19:56",
+   "az": 280.5,
+   "alt": 4.66,
+   "sun_alt": -4.6,
+   "phase": 20.0,
+   "illum": 0.03,
+   "minutes": 24,
+   "ut_mid": "1909-08-17T18:48Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-04-22",
+   "date_julian": "1909-04-09",
+   "lmt_start": "20:22",
+   "lmt_mid": "20:24",
+   "lmt_end": "20:26",
+   "az": 284.0,
+   "alt": 14.44,
+   "sun_alt": -11.6,
+   "phase": 35.3,
+   "illum": 0.09,
+   "minutes": 6,
+   "ut_mid": "1909-04-22T19:26Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-04-20",
+   "date_julian": "1910-04-07",
+   "lmt_start": "03:38",
+   "lmt_mid": "03:40",
+   "lmt_end": "03:42",
+   "az": 284.4,
+   "alt": 3.46,
+   "sun_alt": -11.6,
+   "phase": 131.2,
+   "illum": 0.83,
+   "minutes": 6,
+   "ut_mid": "1910-04-20T02:42Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-10-15",
+   "date_julian": "1913-10-02",
+   "lmt_start": "05:48",
+   "lmt_mid": "05:58",
+   "lmt_end": "06:06",
+   "az": 279.9,
+   "alt": 4.37,
+   "sun_alt": -3.8,
+   "phase": 179.5,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1913-10-15T05:00Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1913-10-16",
+   "date_julian": "1913-10-03",
+   "lmt_start": "06:12",
+   "lmt_mid": "06:18",
+   "lmt_end": "06:24",
+   "az": 279.5,
+   "alt": 11.67,
+   "sun_alt": -0.9,
+   "phase": 190.7,
+   "illum": 0.99,
+   "minutes": 14,
+   "ut_mid": "1913-10-16T05:20Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-04-10",
+   "date_julian": "1910-03-28",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:16",
+   "az": 279.7,
+   "alt": 4.26,
+   "sun_alt": -3.8,
+   "phase": 12.3,
+   "illum": 0.01,
+   "minutes": 18,
+   "ut_mid": "1910-04-10T18:10Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-08-07",
+   "date_julian": "1910-07-25",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:28",
+   "lmt_end": "20:36",
+   "az": 279.5,
+   "alt": 4.42,
+   "sun_alt": -7.4,
+   "phase": 31.1,
+   "illum": 0.07,
+   "minutes": 18,
+   "ut_mid": "1910-08-07T19:30Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1912-07-17",
+   "date_julian": "1912-07-04",
+   "lmt_start": "21:24",
+   "lmt_mid": "21:32",
+   "lmt_end": "21:38",
+   "az": 279.6,
+   "alt": 4.07,
+   "sun_alt": -10.5,
+   "phase": 46.7,
+   "illum": 0.16,
+   "minutes": 16,
+   "ut_mid": "1912-07-17T20:34Z",
+   "fit": 0.9,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-07-28",
+   "date_julian": "1911-07-15",
+   "lmt_start": "21:00",
+   "lmt_mid": "21:06",
+   "lmt_end": "21:10",
+   "az": 279.2,
+   "alt": 3.86,
+   "sun_alt": -9.6,
+   "phase": 40.5,
+   "illum": 0.12,
+   "minutes": 12,
+   "ut_mid": "1911-07-28T20:08Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-07-17",
+   "date_julian": "1909-07-04",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:04",
+   "lmt_end": "20:04",
+   "az": 303.4,
+   "alt": 3.17,
+   "sun_alt": -0.3,
+   "phase": 4.1,
+   "illum": 0.0,
+   "minutes": 4,
+   "ut_mid": "1909-07-17T19:06Z",
+   "fit": 0.93,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-04-20",
+   "date_julian": "1909-04-07",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:02",
+   "az": 282.6,
+   "alt": 3.0,
+   "sun_alt": -0.4,
+   "phase": 7.6,
+   "illum": 0.0,
+   "minutes": 4,
+   "ut_mid": "1909-04-20T18:04Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-10-30",
+   "date_julian": "1909-10-17",
+   "lmt_start": "06:44",
+   "lmt_mid": "06:46",
+   "lmt_end": "06:46",
+   "az": 279.3,
+   "alt": 14.68,
+   "sun_alt": -0.1,
+   "phase": 198.5,
+   "illum": 0.97,
+   "minutes": 4,
+   "ut_mid": "1909-10-30T05:48Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1910-10-19",
+   "date_julian": "1910-10-06",
+   "lmt_start": "06:24",
+   "lmt_mid": "06:26",
+   "lmt_end": "06:28",
+   "az": 278.4,
+   "alt": 7.07,
+   "sun_alt": -0.3,
+   "phase": 188.8,
+   "illum": 0.99,
+   "minutes": 6,
+   "ut_mid": "1910-10-19T05:28Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-05-01",
+   "date_julian": "1909-04-18",
+   "lmt_start": "03:18",
+   "lmt_mid": "03:18",
+   "lmt_end": "03:18",
+   "az": 278.3,
+   "alt": 3.13,
+   "sun_alt": -11.0,
+   "phase": 131.1,
+   "illum": 0.83,
+   "minutes": 2,
+   "ut_mid": "1909-05-01T02:20Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1911-06-30",
+   "date_julian": "1911-06-17",
+   "lmt_start": "22:10",
+   "lmt_mid": "22:10",
+   "lmt_end": "22:10",
+   "az": 278.1,
+   "alt": 9.29,
+   "sun_alt": -12.0,
+   "phase": 59.4,
+   "illum": 0.25,
+   "minutes": 2,
+   "ut_mid": "1911-06-30T21:12Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  },
+  {
+   "date": "1909-07-21",
+   "date_julian": "1909-07-08",
+   "lmt_start": "21:42",
+   "lmt_mid": "21:42",
+   "lmt_end": "21:42",
+   "az": 278.0,
+   "alt": 4.53,
+   "sun_alt": -12.0,
+   "phase": 50.3,
+   "illum": 0.18,
+   "minutes": 2,
+   "ut_mid": "1909-07-21T20:44Z",
+   "fit": 1.0,
+   "clues_for": [],
+   "clues_against": [
+    "Patches of snow on the road and pavement."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 1008,
+  "expected_by_chance": 194.62,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 5.0,
+ "confidence": "undatable"
+}

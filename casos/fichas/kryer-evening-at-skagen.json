@@ -1,0 +1,100 @@
+{
+ "id": "kryer-evening-at-skagen",
+ "wikidata": "Q20422318",
+ "title": "Evening at Skagen",
+ "artist": "Peder Severin Krøyer",
+ "year_text": "1893",
+ "museum": "National Gallery of Denmark",
+ "page_url": "https://www.wikidata.org/wiki/Q20422318",
+ "image": {
+  "local": "datos/img/1280/18/Q20422318.jpg",
+  "commons_file": "Aftenstemning fra Skagen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aftenstemning_fra_Skagen.jpg",
+  "licence": "Public domain",
+  "credit": "National Gallery of Denmark, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The Sun sets behind distant dunes across the Skagen heath. The flowering heather suggests late summer 1893.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small yellow-white Sun just above a blue ridge of distant dunes, pink clouds, reflections in heath pools. A Moon is excluded by the glowing sunset sky."
+ },
+ "source_batch": "S03-skagen",
+ "site": {
+  "place": "Heath near Skagen (exact place unknown)",
+  "observer": {
+   "lat": 57.73,
+   "lon": 10.54,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title; heather heath with pools and dunes on the skyline. Coordinates approximate, not from a source.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   954
+  ],
+  "target": {
+   "x": 1030.0,
+   "y": 607.0
+  },
+  "horizon_y": 642.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Dune skyline cannot be identified; presumably towards the western quadrant if the title 'evening' is right.",
+  "altitude": 1.3,
+  "altitude_err": 1
+ },
+ "window": {
+  "start": "1893-01-01",
+  "end": "1893-12-31",
+  "why": "Signed 'SK 93'; flowering heather suggests summer.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Aftenstemning_fra_Skagen.jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signature 'SK 93' lower right",
+   "source": "https://commons.wikimedia.org/wiki/File:Aftenstemning_fra_Skagen.jpg",
+   "independent": true
+  },
+  {
+   "text": "Heather in pink bloom: probably August (assumption)",
+   "source": "https://commons.wikimedia.org/wiki/File:Aftenstemning_fra_Skagen.jpg",
+   "supports": {
+    "months": [
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No identifiable landmark.",
+  "SMK catalogue could not be reached (API timed out).",
+  "Kroyer's presence at Skagen on given days of 1893 not checked."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Aftenstemning_fra_Skagen.jpg",
+   "what_it_supports": "image, date 1893, SMK credit"
+  },
+  {
+   "url": "https://www.europeana.eu/en/item/2020903/KMS8272",
+   "what_it_supports": "inventory and year (seen in search results)"
+  }
+ ],
+ "why_undatable": "Heather in flower means August or September of 1893, but nothing on the skyline could be identified, so the Sun has no direction.",
+ "artist_dates": "1851-1909",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

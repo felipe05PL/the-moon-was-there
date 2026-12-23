@@ -1,0 +1,134 @@
+{
+ "id": "pether-god-s-house-tower-by-moonlight",
+ "wikidata": "Q119032352",
+ "title": "God's House Tower by Moonlight, Southampton",
+ "artist": "Abraham Pether",
+ "year_text": "1810 (Art UK); c.1830 in one caption",
+ "museum": "Hampshire County Council (FA1991.28)",
+ "page_url": "https://artuk.org/discover/artworks/gods-house-tower-by-moonlight-25629",
+ "image": {
+  "local": "datos/img/1280/52/Q119032352.jpg",
+  "commons_file": "Abraham Pether (1756-1812) - God's House Tower by Moonlight - FA1991.28 - Hampshire County Council.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Abraham_Pether_(1756-1812)_-_God's_House_Tower_by_Moonlight_-_FA1991.28_-_Hampshire_County_Council.jpg",
+  "licence": "Public domain",
+  "credit": "Hampshire County Council (FA1991.28), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Southampton's medieval gate and tower beside the water, with two men and a telescope. A full Moon shines over the water, apparently to the west or south-west.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full disc with faint markings, among clouds over open water; two men with a telescope observe by candlelight.",
+  "phase": "full"
+ },
+ "source_batch": "S06-pether",
+ "site": {
+  "place": "The gun Platform east-south-east of God's House Tower, looking west past the gatehouse along the old waterfront",
+  "observer": {
+   "lat": 50.8961,
+   "lon": -1.4023,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Reading of the layout: crenellated tower and gallery on the right, hip-roofed gatehouse with its east-west passage, sea on the left (south). My own reconstruction, not from a catalogue.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/God%27s_House_Tower",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   831
+  ],
+  "target": {
+   "x": 222.0,
+   "y": 339.0
+  },
+  "horizon_y": 505.0,
+  "azimuth": 260,
+  "azimuth_err": 20,
+  "how": "Gate arch bearing about 298 from the assumed spot; the Moon is about 35 deg left of it (f about 1000 px). Do not fit on the second landmark: it is too close to the observer.",
+  "altitude": 9,
+  "altitude_err": 2.5,
+  "landmarks_used": [
+   {
+    "name": "God's House gatehouse (arch)",
+    "x": 852.0,
+    "lat": 50.89631,
+    "lon": -1.402945,
+    "source": "https://overpass-api.de/api/interpreter"
+   },
+   {
+    "name": "God's House Tower (east tower), taken as the crenellated block at far right",
+    "x": 1185.0,
+    "lat": 50.89635,
+    "lon": -1.40258,
+    "source": "https://overpass-api.de/api/interpreter"
+   }
+  ]
+ },
+ "window": {
+  "start": "1805-01-01",
+  "end": "1812-04-13",
+  "why": "Abraham moved to Southampton about 1805 and died 13 April 1812.",
+  "sources": [
+   {
+    "url": "http://sotonopedia.wikidot.com/page-browse:pether-family",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://artuk.org/discover/artworks/gods-house-tower-by-moonlight-25629",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Painter living in Southampton from about 1805",
+   "source": "http://sotonopedia.wikidot.com/page-browse:pether-family",
+   "supports": {
+    "after": "1805-01-01"
+   },
+   "independent": true
+  },
+  {
+   "text": "Painter died 13 April 1812",
+   "source": "http://sotonopedia.wikidot.com/page-browse:pether-family",
+   "supports": {
+    "before": "1812-04-13"
+   },
+   "independent": true
+  },
+  {
+   "text": "A telescope is set up to observe the night sky",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewpoint and orientation are inferred; if the observer looked south (water to the east) the direction would be about 130 instead.",
+  "Attribution and date conflict (Abraham c.1810 versus a Henry c.1830 caption).",
+  "A Moon low in the west-south-west means near dawn; it may simply be placed for effect."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://artuk.org/discover/artworks/gods-house-tower-by-moonlight-25629",
+   "what_it_supports": "date 1810, size, collection (search result)"
+  },
+  {
+   "url": "http://sotonopedia.wikidot.com/page-browse:pether-family",
+   "what_it_supports": "Southampton residence, death date, conflicting caption"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/God%27s_House_Tower",
+   "what_it_supports": "layout of gate, tower, moat"
+  }
+ ],
+ "why_undatable": "Two men are looking at the sky with a telescope, by candlelight. But it is not certain which way the view faces, and at least 197 nights fit.",
+ "artist_dates": "1756-1812",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,116 @@
+{
+ "id": "sinding-mellom-dag-og-natt-lofoten",
+ "wikidata": "Q115784707",
+ "title": "Between Day and Night, Lofoten",
+ "artist": "Otto Sinding",
+ "year_text": "1894",
+ "museum": "Trondheim art museum",
+ "page_url": "https://www.wikidata.org/wiki/Q115784707",
+ "image": {
+  "local": "datos/img/1280/07/Q115784707.jpg",
+  "commons_file": "Otto Sinding - Mellom dag og natt. Lofoten - TKM-60-1895 - Trondheim kunstmuseum (cropped-2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Otto_Sinding_-_Mellom_dag_og_natt._Lofoten_-_TKM-60-1895_-_Trondheim_kunstmuseum_(cropped-2).jpg",
+  "licence": "Public domain",
+  "credit": "Trondheim art museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Otto Sinding's 1894 panorama 'Between Day and Night, Lofoten' shows a bright full Moon high above a snow-covered Lofoten mountain wall bathed in rose-tinted Arctic twilight. Because neither the specific island ridge nor Sinding's shoreline vantage point is identified—and Sinding had moved to Lysaker near Oslo in 1891, often painting Lofoten scenes from earlier 1880s studies—neither the viewing direction nor the exact winter of observation can be established.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Small bright yellowish-white full lunar disc high in a deep blue polar twilight sky (x=167, y=22) above snow-covered Lofoten peaks, casting silvery glitter straight below across dark fjord water.",
+  "phase": "full"
+ },
+ "source_batch": "R12-dahl-viajes",
+ "site": {
+  "place": "Unidentified coastal shoreline in the Lofoten archipelago, Nordland, Norway",
+  "observer": {
+   "lat": 68.2,
+   "lon": 14.0,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title and signature ('Otto Sinding 94') place the motif in the Lofoten islands, where Sinding painted extensively during his 1880s visits (including Svolvær and Reine). However, neither Trondheim kunstmuseum nor published catalogues identify the exact island ridge or shoreline viewpoint depicted here.",
+  "sources": [
+   {
+    "url": "https://snl.no/Otto_Sinding",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   640
+  ],
+  "target": {
+   "x": 427.5,
+   "y": 56.3
+  },
+  "horizon_y": 286.7,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Cannot be determined because the specific Lofoten mountain island and observer shoreline are not identified.",
+  "altitude": 12.0,
+  "altitude_err": 5.0
+ },
+ "window": {
+  "start": "1882-01-01",
+  "end": "1894-12-31",
+  "why": "Signed and dated 1894 (acquired by Trondheim kunstmuseum in 1895, TKM-60-1895). Sinding had settled permanently in Lysaker near Oslo in 1891, so his 1894 Lofoten winter canvases (such as this work and 'Vinter, Reine i Lofoten', 1894) may have been painted in the studio from his earlier 1880s Lofoten studies (1882–1886) rather than from nature in 1894.",
+  "sources": [
+   {
+    "url": "https://snl.no/Otto_Sinding",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q115784707",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Heavy snow cover blankets both the foreground coastal rocks and the entire mountain ridge down to sea level, and the title 'Mellom dag og natt' (Between day and night) evokes the Arctic winter twilight/polar night transition.",
+   "source": "https://www.wikidata.org/wiki/Q115784707",
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Signed 'Otto Sinding 94' lower right and entered Trondheim kunstmuseum's collection in 1895 (TKM-60-1895).",
+   "source": "https://www.wikidata.org/wiki/Q115784707",
+   "supports": {
+    "before": "1894-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The exact Lofoten island/mountain wall and coastal vantage point are not identified, leaving azimuth completely unknown.",
+  "Otto Sinding settled in Lysaker near Oslo in 1891; no record confirms he was in Lofoten in 1894 rather than painting this work in his studio from his 1882–1886 Lofoten studies.",
+  "No narrow documentary date window beyond winter months prior to completion in 1894."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q115784707",
+   "what_it_supports": "Wikidata record for Mellom dag og natt. Lofoten (1894, Trondheim kunstmuseum TKM-60-1895, 37.5 x 73.5 cm)."
+  },
+  {
+   "url": "https://snl.no/Otto_Sinding",
+   "what_it_supports": "Otto Sinding biography, 1880s Lofoten journeys, settlement in Lysaker in 1891, and 1894 works."
+  }
+ ],
+ "why_undatable": "The mountain could not be identified, so the full Moon has no direction, and the picture has no sure year.",
+ "artist_dates": "1842-1902",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

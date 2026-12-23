@@ -1,0 +1,136 @@
+{
+ "id": "baade-dresden-at-sunset",
+ "wikidata": "Q43221791",
+ "title": "Dresden at Sunset",
+ "artist": "Knud Baade",
+ "year_text": "1838",
+ "museum": "Nationalmuseum",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Knud_Andreassen_Baade_-_Dresden_i_solnedgang_(1838).jpg",
+ "image": {
+  "local": "datos/img/1280/91/Q43221791.jpg",
+  "commons_file": "Knud Andreassen Baade - Dresden i solnedgang (1838).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Knud_Andreassen_Baade_-_Dresden_i_solnedgang_(1838).jpg",
+  "licence": "Public domain",
+  "credit": "Nationalmuseum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Knud Baade looks across a bend of the Elbe at Dresden's church and palace towers as the sunset glows behind the hills. The towers give the direction of the glow fairly well.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Sun not visible: brightest orange-yellow glow just above the far hills, behind a low cloud bar. Sunset assumed from the museum title."
+ },
+ "source_batch": "S01-dresde-noruega",
+ "site": {
+  "place": "North (Neustadt) bank of the Elbe upstream of the Augustus Bridge, looking south-west",
+  "observer": {
+   "lat": 51.0578,
+   "lon": 13.75,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Least-squares fit of Frauenkirche, Hausmannsturm and Hofkirche tower positions; distance along the line of sight is poorly constrained (about 0.8-1.6 km).",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/23040896",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   934
+  ],
+  "target": {
+   "x": 800.0,
+   "y": 490.0
+  },
+  "horizon_y": 545.0,
+  "azimuth": 232,
+  "azimuth_err": 15,
+  "how": "Own pinhole fit on the three towers gives 228-237 deg for the glow at x=800, depending on focal length; widened because the glow need not be exactly above the Sun.",
+  "altitude": 1.5,
+  "altitude_err": 2,
+  "landmarks": [
+   {
+    "name": "Frauenkirche",
+    "x": 430.0,
+    "y": 422.0,
+    "height": 203,
+    "lat": 51.051955,
+    "lon": 13.741586,
+    "source": "https://www.openstreetmap.org/way/23040896"
+   },
+   {
+    "name": "Hausmannsturm, Residenzschloss",
+    "x": 975.0,
+    "y": 420.0,
+    "height": 212,
+    "lat": 51.053021,
+    "lon": 13.737043,
+    "source": "https://www.openstreetmap.org/way/23057821"
+   },
+   {
+    "name": "Hofkirche tower",
+    "x": 1044.0,
+    "y": 423.0,
+    "height": 195,
+    "lat": 51.053661,
+    "lon": 13.737874,
+    "source": "https://www.openstreetmap.org/way/219674329"
+   }
+  ]
+ },
+ "window": {
+  "start": "1836-08-01",
+  "end": "1838-12-31",
+  "why": "Signed 1838; Baade studied in Dresden from August 1836 to 1839.",
+  "sources": [
+   {
+    "url": "https://nkl.snl.no/Knud_Baade",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 'Baade 1838'",
+   "source": "https://commons.wikimedia.org/wiki/File:Knud_Andreassen_Baade_-_Dresden_i_solnedgang_(1838).jpg",
+   "supports": {
+    "before": "1838-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Trees in full leaf, green banks, flowers",
+   "source": "https://nkl.snl.no/Knud_Baade",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The Sun itself is hidden.",
+  "Towers fit with up to 15 px vertical error.",
+  "The season suggested by foliage and the fitted direction should be checked against each other by the program; studio licence is possible."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://nkl.snl.no/Knud_Baade",
+   "what_it_supports": "Dresden stay August 1836 to 1839"
+  }
+ ],
+ "why_undatable": "Three towers fix the direction of the glow: south-west, where the Sun sets in December and early January. But the trees are in full leaf. The sky and the season do not belong to the same day.",
+ "artist_dates": "1808-1879",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

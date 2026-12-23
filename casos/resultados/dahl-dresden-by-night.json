@@ -1,0 +1,960 @@
+{
+ "id": "dahl-dresden-by-night",
+ "computed_at": "2026-12-23T22:37",
+ "constraint": {
+  "lat": 51.0548,
+  "lon": 13.735,
+  "start": "1845-01-01",
+  "end": "1845-12-31",
+  "body": "moon",
+  "az": 100,
+  "az_tol": 45,
+  "alt": [
+   7,
+   19
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 45,
+ "n_after_clues": 21,
+ "lunations": [
+  [
+   "1845-05-20",
+   "1845-05-21",
+   "1845-05-22"
+  ],
+  [
+   "1845-06-19",
+   "1845-06-20",
+   "1845-06-21"
+  ],
+  [
+   "1845-07-18",
+   "1845-07-19",
+   "1845-07-20"
+  ],
+  [
+   "1845-08-16",
+   "1845-08-17",
+   "1845-08-18"
+  ],
+  [
+   "1845-09-14",
+   "1845-09-15",
+   "1845-09-16",
+   "1845-09-17"
+  ],
+  [
+   "1845-10-13",
+   "1845-10-14",
+   "1845-10-15",
+   "1845-10-16",
+   "1845-10-17"
+  ]
+ ],
+ "runs": [
+  [
+   "1845-05-20",
+   "1845-05-22",
+   3
+  ],
+  [
+   "1845-06-19",
+   "1845-06-21",
+   3
+  ],
+  [
+   "1845-07-18",
+   "1845-07-20",
+   3
+  ],
+  [
+   "1845-08-16",
+   "1845-08-18",
+   3
+  ],
+  [
+   "1845-09-14",
+   "1845-09-17",
+   4
+  ],
+  [
+   "1845-10-13",
+   "1845-10-17",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1845-09-16",
+   "date_julian": "1845-09-04",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:12",
+   "az": 99.4,
+   "alt": 13.14,
+   "sun_alt": -12.7,
+   "phase": 191.1,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1845-09-16T18:39Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-10-14",
+   "date_julian": "1845-10-02",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:38",
+   "az": 97.8,
+   "alt": 15.24,
+   "sun_alt": -10.3,
+   "phase": 171.4,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1845-10-14T17:19Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-09-15",
+   "date_julian": "1845-09-03",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:50",
+   "az": 110.1,
+   "alt": 14.91,
+   "sun_alt": -10.6,
+   "phase": 177.9,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1845-09-15T18:27Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-09-17",
+   "date_julian": "1845-09-05",
+   "lmt_start": "19:22",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:38",
+   "az": 91.8,
+   "alt": 13.05,
+   "sun_alt": -16.9,
+   "phase": 204.0,
+   "illum": 0.96,
+   "minutes": 78,
+   "ut_mid": "1845-09-17T19:05Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-08-18",
+   "date_julian": "1845-08-06",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:28",
+   "az": 112.5,
+   "alt": 13.4,
+   "sun_alt": -12.6,
+   "phase": 197.5,
+   "illum": 0.98,
+   "minutes": 84,
+   "ut_mid": "1845-08-18T19:53Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-10-15",
+   "date_julian": "1845-10-03",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:28",
+   "lmt_end": "19:06",
+   "az": 88.3,
+   "alt": 13.04,
+   "sun_alt": -12.8,
+   "phase": 183.9,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1845-10-15T17:33Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-10-16",
+   "date_julian": "1845-10-04",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:38",
+   "az": 82.7,
+   "alt": 13.0,
+   "sun_alt": -18.2,
+   "phase": 196.2,
+   "illum": 0.98,
+   "minutes": 80,
+   "ut_mid": "1845-10-16T18:05Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-08-17",
+   "date_julian": "1845-08-05",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:36",
+   "lmt_end": "21:10",
+   "az": 123.9,
+   "alt": 14.67,
+   "sun_alt": -10.9,
+   "phase": 183.7,
+   "illum": 1.0,
+   "minutes": 72,
+   "ut_mid": "1845-08-17T19:41Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-10-13",
+   "date_julian": "1845-10-01",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:14",
+   "az": 108.2,
+   "alt": 17.16,
+   "sun_alt": -8.0,
+   "phase": 158.6,
+   "illum": 0.97,
+   "minutes": 26,
+   "ut_mid": "1845-10-13T17:07Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-09-14",
+   "date_julian": "1845-09-02",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:14",
+   "lmt_end": "19:30",
+   "az": 122.1,
+   "alt": 16.73,
+   "sun_alt": -9.0,
+   "phase": 164.5,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1845-09-14T18:19Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-07-20",
+   "date_julian": "1845-07-08",
+   "lmt_start": "21:16",
+   "lmt_mid": "22:04",
+   "lmt_end": "22:50",
+   "az": 126.5,
+   "alt": 13.47,
+   "sun_alt": -12.9,
+   "phase": 203.0,
+   "illum": 0.96,
+   "minutes": 96,
+   "ut_mid": "1845-07-20T21:09Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-07-19",
+   "date_julian": "1845-07-07",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:38",
+   "lmt_end": "22:22",
+   "az": 135.3,
+   "alt": 13.06,
+   "sun_alt": -10.6,
+   "phase": 188.7,
+   "illum": 0.99,
+   "minutes": 90,
+   "ut_mid": "1845-07-19T20:43Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-08-16",
+   "date_julian": "1845-08-04",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:30",
+   "lmt_end": "20:56",
+   "az": 136.9,
+   "alt": 16.27,
+   "sun_alt": -9.8,
+   "phase": 169.7,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1845-08-16T19:35Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-06-21",
+   "date_julian": "1845-06-09",
+   "lmt_start": "22:20",
+   "lmt_mid": "22:52",
+   "lmt_end": "23:22",
+   "az": 134.9,
+   "alt": 10.82,
+   "sun_alt": -13.4,
+   "phase": 207.7,
+   "illum": 0.94,
+   "minutes": 64,
+   "ut_mid": "1845-06-21T21:57Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-06-20",
+   "date_julian": "1845-06-08",
+   "lmt_start": "21:42",
+   "lmt_mid": "22:08",
+   "lmt_end": "22:32",
+   "az": 139.8,
+   "alt": 9.82,
+   "sun_alt": -10.9,
+   "phase": 193.1,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1845-06-20T21:13Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-05-21",
+   "date_julian": "1845-05-09",
+   "lmt_start": "21:00",
+   "lmt_mid": "21:20",
+   "lmt_end": "21:40",
+   "az": 140.4,
+   "alt": 8.97,
+   "sun_alt": -10.3,
+   "phase": 182.6,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1845-05-21T20:25Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-05-22",
+   "date_julian": "1845-05-10",
+   "lmt_start": "22:10",
+   "lmt_mid": "22:26",
+   "lmt_end": "22:42",
+   "az": 141.4,
+   "alt": 8.55,
+   "sun_alt": -15.2,
+   "phase": 197.3,
+   "illum": 0.98,
+   "minutes": 34,
+   "ut_mid": "1845-05-22T21:31Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-07-18",
+   "date_julian": "1845-07-06",
+   "lmt_start": "20:56",
+   "lmt_mid": "21:06",
+   "lmt_end": "21:16",
+   "az": 142.8,
+   "alt": 12.59,
+   "sun_alt": -7.3,
+   "phase": 174.1,
+   "illum": 1.0,
+   "minutes": 22,
+   "ut_mid": "1845-07-18T20:11Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-06-19",
+   "date_julian": "1845-06-07",
+   "lmt_start": "21:12",
+   "lmt_mid": "21:20",
+   "lmt_end": "21:26",
+   "az": 143.7,
+   "alt": 9.77,
+   "sun_alt": -6.9,
+   "phase": 178.3,
+   "illum": 1.0,
+   "minutes": 16,
+   "ut_mid": "1845-06-19T20:25Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-05-20",
+   "date_julian": "1845-05-08",
+   "lmt_start": "20:38",
+   "lmt_mid": "20:42",
+   "lmt_end": "20:44",
+   "az": 144.4,
+   "alt": 13.14,
+   "sun_alt": -6.5,
+   "phase": 168.3,
+   "illum": 0.99,
+   "minutes": 8,
+   "ut_mid": "1845-05-20T19:47Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-10-17",
+   "date_julian": "1845-10-05",
+   "lmt_start": "18:56",
+   "lmt_mid": "18:56",
+   "lmt_end": "18:56",
+   "az": 71.2,
+   "alt": 7.01,
+   "sun_alt": -17.9,
+   "phase": 208.0,
+   "illum": 0.94,
+   "minutes": 2,
+   "ut_mid": "1845-10-17T18:01Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-02-22",
+   "date_julian": "1845-02-10",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:42",
+   "lmt_end": "20:22",
+   "az": 102.4,
+   "alt": 13.08,
+   "sun_alt": -21.1,
+   "phase": 186.0,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1845-02-22T18:47Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-01-25",
+   "date_julian": "1845-01-13",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:44",
+   "lmt_end": "21:24",
+   "az": 97.3,
+   "alt": 13.0,
+   "sun_alt": -37.6,
+   "phase": 205.6,
+   "illum": 0.95,
+   "minutes": 82,
+   "ut_mid": "1845-01-25T19:49Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-02-21",
+   "date_julian": "1845-02-09",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:10",
+   "az": 95.8,
+   "alt": 14.1,
+   "sun_alt": -11.3,
+   "phase": 173.5,
+   "illum": 1.0,
+   "minutes": 66,
+   "ut_mid": "1845-02-21T17:43Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-01-24",
+   "date_julian": "1845-01-12",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:14",
+   "az": 90.0,
+   "alt": 13.03,
+   "sun_alt": -27.3,
+   "phase": 193.5,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1845-01-24T18:41Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-02-23",
+   "date_julian": "1845-02-11",
+   "lmt_start": "20:14",
+   "lmt_mid": "20:58",
+   "lmt_end": "21:40",
+   "az": 111.4,
+   "alt": 13.33,
+   "sun_alt": -32.1,
+   "phase": 198.9,
+   "illum": 0.97,
+   "minutes": 88,
+   "ut_mid": "1845-02-23T20:03Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-11-12",
+   "date_julian": "1845-10-31",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:36",
+   "az": 88.3,
+   "alt": 15.97,
+   "sun_alt": -9.2,
+   "phase": 164.1,
+   "illum": 0.98,
+   "minutes": 40,
+   "ut_mid": "1845-11-12T16:23Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-03-23",
+   "date_julian": "1845-03-11",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:56",
+   "lmt_end": "20:40",
+   "az": 116.7,
+   "alt": 13.33,
+   "sun_alt": -15.3,
+   "phase": 179.3,
+   "illum": 1.0,
+   "minutes": 92,
+   "ut_mid": "1845-03-23T19:01Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-01-23",
+   "date_julian": "1845-01-11",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:08",
+   "az": 83.7,
+   "alt": 12.99,
+   "sun_alt": -17.1,
+   "phase": 181.5,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1845-01-23T17:35Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-11-13",
+   "date_julian": "1845-11-01",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:12",
+   "az": 80.2,
+   "alt": 13.12,
+   "sun_alt": -11.8,
+   "phase": 176.0,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1845-11-13T16:39Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-01-22",
+   "date_julian": "1845-01-10",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:06",
+   "az": 81.4,
+   "alt": 15.21,
+   "sun_alt": -10.0,
+   "phase": 169.9,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1845-01-22T16:47Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-03-22",
+   "date_julian": "1845-03-10",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:18",
+   "az": 113.3,
+   "alt": 17.19,
+   "sun_alt": -8.0,
+   "phase": 166.3,
+   "illum": 0.99,
+   "minutes": 26,
+   "ut_mid": "1845-03-22T18:11Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-12-15",
+   "date_julian": "1845-12-03",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:26",
+   "lmt_end": "20:06",
+   "az": 77.9,
+   "alt": 12.84,
+   "sun_alt": -31.6,
+   "phase": 201.8,
+   "illum": 0.96,
+   "minutes": 82,
+   "ut_mid": "1845-12-15T18:31Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-11-14",
+   "date_julian": "1845-11-02",
+   "lmt_start": "17:32",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:52",
+   "az": 76.7,
+   "alt": 12.89,
+   "sun_alt": -17.9,
+   "phase": 187.8,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1845-11-14T17:17Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-03-24",
+   "date_julian": "1845-03-12",
+   "lmt_start": "20:30",
+   "lmt_mid": "21:20",
+   "lmt_end": "22:08",
+   "az": 126.5,
+   "alt": 13.54,
+   "sun_alt": -26.2,
+   "phase": 192.9,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1845-03-24T20:25Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-12-14",
+   "date_julian": "1845-12-02",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:10",
+   "az": 75.4,
+   "alt": 12.75,
+   "sun_alt": -22.8,
+   "phase": 190.5,
+   "illum": 0.99,
+   "minutes": 82,
+   "ut_mid": "1845-12-14T17:35Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-11-15",
+   "date_julian": "1845-11-03",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:36",
+   "az": 74.9,
+   "alt": 12.81,
+   "sun_alt": -25.0,
+   "phase": 199.5,
+   "illum": 0.97,
+   "minutes": 82,
+   "ut_mid": "1845-11-15T18:01Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-12-12",
+   "date_julian": "1845-11-30",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:32",
+   "az": 77.9,
+   "alt": 14.97,
+   "sun_alt": -10.1,
+   "phase": 167.7,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1845-12-12T16:11Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-12-13",
+   "date_julian": "1845-12-01",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:20",
+   "az": 74.8,
+   "alt": 13.01,
+   "sun_alt": -15.1,
+   "phase": 179.1,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1845-12-13T16:45Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-04-21",
+   "date_julian": "1845-04-09",
+   "lmt_start": "19:46",
+   "lmt_mid": "20:30",
+   "lmt_end": "21:12",
+   "az": 134.1,
+   "alt": 14.78,
+   "sun_alt": -11.9,
+   "phase": 173.5,
+   "illum": 1.0,
+   "minutes": 88,
+   "ut_mid": "1845-04-21T19:35Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-03-25",
+   "date_julian": "1845-03-13",
+   "lmt_start": "21:50",
+   "lmt_mid": "22:38",
+   "lmt_end": "23:26",
+   "az": 134.1,
+   "alt": 12.6,
+   "sun_alt": -33.3,
+   "phase": 206.6,
+   "illum": 0.95,
+   "minutes": 98,
+   "ut_mid": "1845-03-25T21:43Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-12-11",
+   "date_julian": "1845-11-29",
+   "lmt_start": "16:38",
+   "lmt_mid": "16:44",
+   "lmt_end": "16:50",
+   "az": 83.8,
+   "alt": 18.05,
+   "sun_alt": -7.0,
+   "phase": 156.3,
+   "illum": 0.96,
+   "minutes": 14,
+   "ut_mid": "1845-12-11T15:49Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-04-22",
+   "date_julian": "1845-04-10",
+   "lmt_start": "20:48",
+   "lmt_mid": "21:28",
+   "lmt_end": "22:06",
+   "az": 136.5,
+   "alt": 11.49,
+   "sun_alt": -18.1,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1845-04-22T20:33Z",
+   "fit": 0.7,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-04-23",
+   "date_julian": "1845-04-11",
+   "lmt_start": "22:10",
+   "lmt_mid": "22:36",
+   "lmt_end": "23:00",
+   "az": 139.8,
+   "alt": 9.78,
+   "sun_alt": -23.3,
+   "phase": 201.7,
+   "illum": 0.96,
+   "minutes": 52,
+   "ut_mid": "1845-04-23T21:41Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  },
+  {
+   "date": "1845-11-11",
+   "date_julian": "1845-10-30",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:06",
+   "az": 97.8,
+   "alt": 18.77,
+   "sun_alt": -7.2,
+   "phase": 152.0,
+   "illum": 0.94,
+   "minutes": 4,
+   "ut_mid": "1845-11-11T16:11Z",
+   "fit": 0.91,
+   "clues_for": [],
+   "clues_against": [
+    "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 57,
+  "expected_by_chance": 29.78,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "undatable"
+}

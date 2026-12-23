@@ -1,0 +1,133 @@
+{
+ "id": "kroyer-badende-drenge-1908",
+ "computed_at": "2026-12-23T22:37",
+ "constraint": {
+  "lat": 57.718,
+  "lon": 10.595,
+  "start": "1908-08-01",
+  "end": "1908-08-31",
+  "body": "moon",
+  "az": 115,
+  "az_tol": 35,
+  "alt": [
+   -0.5,
+   7.7
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 4,
+ "n_after_clues": 4,
+ "lunations": [
+  [
+   "1908-08-10",
+   "1908-08-11",
+   "1908-08-12",
+   "1908-08-13"
+  ]
+ ],
+ "runs": [
+  [
+   "1908-08-10",
+   "1908-08-13",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1908-08-13",
+   "date_julian": "1908-07-31",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:20",
+   "lmt_end": "21:50",
+   "az": 116.3,
+   "alt": 2.75,
+   "sun_alt": -9.5,
+   "phase": 203.6,
+   "illum": 0.96,
+   "minutes": 62,
+   "ut_mid": "1908-08-13T20:37Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Inscription 'SK. Aug. 1908.' lower right",
+    "Boys bathing: summer"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-12",
+   "date_julian": "1908-07-30",
+   "lmt_start": "20:32",
+   "lmt_mid": "21:14",
+   "lmt_end": "21:54",
+   "az": 129.3,
+   "alt": 3.66,
+   "sun_alt": -8.7,
+   "phase": 189.3,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1908-08-12T20:31Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Inscription 'SK. Aug. 1908.' lower right",
+    "Boys bathing: summer"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-11",
+   "date_julian": "1908-07-29",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:54",
+   "lmt_end": "21:42",
+   "az": 139.5,
+   "alt": 3.57,
+   "sun_alt": -6.5,
+   "phase": 174.8,
+   "illum": 1.0,
+   "minutes": 98,
+   "ut_mid": "1908-08-11T20:11Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Inscription 'SK. Aug. 1908.' lower right",
+    "Boys bathing: summer"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-10",
+   "date_julian": "1908-07-28",
+   "lmt_start": "19:56",
+   "lmt_mid": "20:16",
+   "lmt_end": "20:36",
+   "az": 145.6,
+   "alt": 3.0,
+   "sun_alt": -2.3,
+   "phase": 160.2,
+   "illum": 0.97,
+   "minutes": 42,
+   "ut_mid": "1908-08-10T19:33Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Inscription 'SK. Aug. 1908.' lower right",
+    "Boys bathing: summer"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 4,
+  "expected_by_chance": 2.96,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.08,
+ "confidence": "shortlist"
+}

@@ -1,0 +1,106 @@
+{
+ "id": "gianni-view-of-the-grand-harbour-moonlight",
+ "wikidata": "Q119140051",
+ "title": "View of the Grand Harbour, Valletta, by Moonlight",
+ "artist": "Girolamo Gianni",
+ "year_text": "1885",
+ "museum": "Museum of the Order of St John",
+ "page_url": "https://www.wikidata.org/wiki/Q119140051",
+ "image": {
+  "local": "datos/img/1280/51/Q119140051.jpg",
+  "commons_file": "Girolamo Gianni (1837-1895) - View of the Grand Harbour, Moonlight - LDOSJ1903 - Museum of the Order of St John.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Girolamo_Gianni_(1837-1895)_-_View_of_the_Grand_Harbour,_Moonlight_-_LDOSJ1903_-_Museum_of_the_Order_of_St_John.jpg",
+  "licence": "Public domain",
+  "credit": "Museum of the Order of St John, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The Moon shines over the harbour entrance beside the walls of Valletta. The painter repeated such views many times, so no particular night can be singled out.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small pale disc with a warm glow among grey cloud, with a glitter path on the water; could in principle be a veiled low Sun, but the title says moonlight.",
+  "phase": "full"
+ },
+ "source_batch": "S07-calles",
+ "site": {
+  "place": "At sea north-west of Valletta, off Marsamxett/Tigne (assumed)",
+  "observer": {
+   "lat": 35.915,
+   "lon": 14.505,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Valletta seen with Fort St Elmo lighthouse at its left end and the Anglican spire further right, which means a view from the Marsamxett side",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   491
+  ],
+  "target": {
+   "x": 600.0,
+   "y": 128.0
+  },
+  "horizon_y": 355.0,
+  "azimuth": 128,
+  "azimuth_err": 30,
+  "how": "Moon about 155 px left of the St Elmo tower, seen from an assumed spot; panoramic view may be compressed",
+  "altitude": 14,
+  "altitude_err": 7,
+  "landmarks_used": [
+   {
+    "name": "Fort St Elmo lighthouse",
+    "x": 755.0,
+    "lat": 35.901984,
+    "lon": 14.5188059,
+    "source": "https://www.openstreetmap.org/relation/7893491"
+   },
+   {
+    "name": "St Paul's Pro-Cathedral spire",
+    "x": 1037.0,
+    "lat": 35.9006918,
+    "lon": 14.5120136,
+    "source": "https://www.openstreetmap.org/way/31233248"
+   }
+  ]
+ },
+ "window": {
+  "start": "1867-01-01",
+  "end": "1885-12-31",
+  "why": "Gianni lived in Malta from 1866-68; the picture is dated 1885",
+  "sources": [
+   {
+    "url": "https://www.christies.com.cn/en/lot/lot-1487176",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q119140051",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "Repeated studio-type composition",
+  "Identification of the landmarks made from a small image",
+  "Viewpoint at sea is a guess"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.christies.com.cn/en/lot/lot-1487176",
+   "what_it_supports": "Gianni biography and other Valletta views (seen in search results)"
+  },
+  {
+   "url": "https://www.openstreetmap.org/relation/7893491",
+   "what_it_supports": "Fort St Elmo"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/31233248",
+   "what_it_supports": "St Paul's"
+  }
+ ],
+ "why_undatable": "It looks like one of the harbour views that Gianni repeated in the studio for years, and 560 nights fit.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

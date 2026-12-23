@@ -1,5 +1,5 @@
 """Builds the static site: casos/ + examen/ + criba/ -> web/dist/. No external requests at view time. Usage: .venv/bin/python web/build.py"""
-import hashlib, json, html, math, pathlib, shutil, re, datetime as dt, collections, sys
+import hashlib, json, html, math, pathlib, shutil, re, datetime as dt, collections, sys, urllib.parse
 sys.path.insert(0, str(pathlib.Path(__file__).parent)); import encuadre
 from PIL import Image
 R = pathlib.Path(__file__).resolve().parents[1]; sys.path.insert(0, str(R)); S = R / "web/src"; D = R / "web/dist.tmp"; E = html.escape; NAME = "The Moon Was There"
@@ -20,7 +20,7 @@ def theirs(c): return c["category"] == "published" or c["conf"] == "reported"
 def conf(c, cls="phase"): return phase(CONF[c][1], cls) if CONF[c][1] >= 0 else f'<svg class="{cls}" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5.5 18.5L18.5 5.5" stroke="currentColor" stroke-width="1.6"/></svg>'
 SPEC = '{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}'
 def page(path, title, body, desc="", active="", scripts=""):
-    up = "../" * path.count("/"); nav = [("index.html#cases", "Paintings", "cases"), ("index.html#map", "Map", "map"), ("eclipses-and-comets.html", "Eclipses and comets", "eph"), ("oath.html", "Painters under oath", "oath"), ("undatable.html", "Undatable", "undatable"), ("method.html", "Method", "method")]
+    up = "../" * path.count("/"); nav = [("index.html#cases", "Paintings", "cases"), ("index.html#map", "Map", "map"), ("eclipses-and-comets.html", "Eclipses", "eph"), ("famous-nights.html", "Famous nights", "nights"), ("oath.html", "Painters under oath", "oath"), ("undatable.html", "Undatable", "undatable"), ("method.html", "Method", "method")]
     n = "".join(f'<a href="{up}{h}"{" aria-current=page" if k == active else ""}>{t}</a>' for h, t, k in nav)
     t = f'<!doctype html><html lang="en"><head><script>if(location.hash)document.documentElement.className="jump"</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="icon" href="{up}icon.svg"><meta name="theme-color" content="#17323f"><link rel="preload" href="{up}fonts/hanken-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="{up}css/style.css"><script src="{up}js/ui.js" data-base="{up}" defer></script><script type="speculationrules">{SPEC}</script></head><body><header class="wrap top"><a class="brand" href="{up}index.html">{NAME}</a><nav aria-label="Main">{n}</nav></header><main>{body}</main><footer><div class="wrap"><p>The date of a painted sky is not the date the painting was finished. Every date here is computed from measured positions; every assumption is listed on its page. Artworks are in the public domain. A few photographs of them are not, and carry the name of the photographer and the licence.</p><p>Ephemeris: Astronomy Engine (MIT). Stars: Yale Bright Star Catalogue. Coastlines: Natural Earth. Typefaces: Old Standard and Hanken Grotesk (OFL).</p></div></footer><div id="tip" role="status"></div></body></html>'
     f = D / path; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(t)
@@ -96,6 +96,7 @@ def licence(t):
     """Closed list: anything else stops the build, so nothing is published under the wrong terms."""
     t = (t or "").lower()
     if "by-sa 4.0" in t: return '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license">CC BY-SA 4.0</a>'
+    if "by 4.0" in t: return '<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener license">CC BY 4.0</a>'
     if "by 3.0" in t: return '<a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener license">CC BY 3.0</a>'
     if "cc0" in t: return "CC0"
     if "public domain" in t: return "Public domain"

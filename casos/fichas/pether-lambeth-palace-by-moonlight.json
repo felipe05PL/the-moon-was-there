@@ -1,0 +1,131 @@
+{
+ "id": "pether-lambeth-palace-by-moonlight",
+ "wikidata": "Q119080568",
+ "title": "Lambeth Palace by Moonlight",
+ "artist": "Henry Pether",
+ "year_text": "1852 (signed and dated, per collection entry)",
+ "museum": "Government Art Collection",
+ "page_url": "https://artcollection.dcms.gov.uk/?p=5891",
+ "image": {
+  "local": "datos/img/1280/68/Q119080568.jpg",
+  "commons_file": "Henry Pether (1800-1880) - Lambeth Palace by Moonlight - 12492 - Government Art Collection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_-_Lambeth_Palace_by_Moonlight_-_12492_-_Government_Art_Collection.jpg",
+  "licence": "Public domain",
+  "credit": "Government Art Collection, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Lambeth Palace seen from the riverbank to its north, with old Vauxhall Bridge ahead. A full Moon stands to the south-south-west, fairly low.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small sharp full disc, pale yellow-white, over the river with a glitter path below.",
+  "phase": "full"
+ },
+ "source_batch": "S06-pether",
+ "site": {
+  "place": "East bank of the Thames just north of Lambeth Palace (Bishop's Walk, before the Albert Embankment), looking upriver to the south",
+  "observer": {
+   "lat": 51.4975,
+   "lon": -0.1212,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Palace on the left with Lollards' Tower on the water, a many-arched bridge (Vauxhall) ahead, long turreted range on the far bank (Millbank Penitentiary). Exact spot on the old shoreline is assumed.",
+  "sources": [
+   {
+    "url": "https://artcollection.dcms.gov.uk/?p=5891",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   982
+  ],
+  "target": {
+   "x": 964.0,
+   "y": 490.0
+  },
+  "horizon_y": 745.0,
+  "azimuth": 201,
+  "azimuth_err": 6,
+  "how": "Pinhole fit, f about 1000 px (65 deg wide): bridge (bearing 200) and Penitentiary (212) give the image centre as bearing 183; the Moon is 324 px right of centre.",
+  "altitude": 13.5,
+  "altitude_err": 2.5,
+  "landmarks_used": [
+   {
+    "name": "Vauxhall Bridge (1816), middle of the visible arches",
+    "x": 945.0,
+    "lat": 51.4875132,
+    "lon": -0.1268176,
+    "source": "https://nominatim.openstreetmap.org/search?q=Vauxhall+Bridge%2C+London&format=json"
+   },
+   {
+    "name": "Millbank Penitentiary (Tate Britain site), turreted range",
+    "x": 1150.0,
+    "lat": 51.4911,
+    "lon": -0.1276,
+    "source": "https://overpass-api.de/api/interpreter"
+   },
+   {
+    "name": "Lambeth Palace, river-side tower block",
+    "x": 650.0,
+    "lat": 51.4955481,
+    "lon": -0.1200826,
+    "source": "https://nominatim.openstreetmap.org/search?q=Lambeth+Palace%2C+London&format=json"
+   }
+  ]
+ },
+ "window": {
+  "start": "1847-01-01",
+  "end": "1852-12-31",
+  "why": "Canvas dated 1852; the earliest bound is a loose assumption (Vauxhall Bridge and the pre-embankment shore only give upper limits far later).",
+  "sources": [
+   {
+    "url": "https://artcollection.dcms.gov.uk/?p=5891",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 1852",
+   "source": "https://artcollection.dcms.gov.uk/?p=5891",
+   "supports": {
+    "before": "1852-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Trees in full leaf",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Pether repeated a moonlight formula with a full Moon; nothing documents that he painted this sky from nature.",
+  "Observer on a shore that no longer exists; position assumed within about 80 m.",
+  "Palace wall and curved parapet may be arranged for composition."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://artcollection.dcms.gov.uk/?p=5891",
+   "what_it_supports": "title, date 1852, signature, subjects (seen in search results; page refused automated fetch)"
+  }
+ ],
+ "why_undatable": "The sky is possible: a full Moon can stand there. But Pether used the same low Moon over water in picture after picture, and 85 nights fit.",
+ "artist_dates": "1800-1880",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

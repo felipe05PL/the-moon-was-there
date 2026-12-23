@@ -1,0 +1,980 @@
+[
+ {
+  "event": "parliament-1834",
+  "name": "Burning of the Houses of Parliament",
+  "date": "1834-10-16",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Palace of Westminster, London",
+  "lat": 51.4992,
+  "lon": -0.1247,
+  "place_error_km": 1,
+  "scene_from": "18:00",
+  "scene_to": "27:00",
+  "hours_certainty": "documented",
+  "hours_why": "Flames seen at 18:00, roof flashover 18:30, fire near Westminster Hall nearly out about 03:00.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "A change in wind direction after midnight kept the flames from Westminster Hall.",
+   "source": "https://en.wikipedia.org/wiki/Burning_of_Parliament"
+  },
+  "story": "A furnace overloaded with old wooden tally sticks set the Houses of Parliament alight in the early evening. Huge crowds watched from the streets, bridges and river as most of the old palace burned through the night.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Burning_of_Parliament",
+    "supports": "date, hours, wind change, coordinates"
+   }
+  ]
+ },
+ {
+  "event": "great-fire-1666",
+  "name": "Great Fire of London, the night St Paul's burned",
+  "date": "1666-09-14",
+  "date_original": "1666-09-04 (Julian)",
+  "calendar_note": "Julian date plus 10 days.",
+  "place": "Old St Paul's Cathedral, City of London",
+  "lat": 51.51,
+  "lon": -0.09,
+  "place_error_km": 1,
+  "scene_from": "20:00",
+  "scene_to": "28:00",
+  "hours_certainty": "likely",
+  "hours_why": "Evelyn's 4 September entry has St Paul's burning; search summaries of retellings put the church ablaze around 20:00-21:00 (original wording not checked). Pepys went to Woolwich by moonlight early on 5 September.",
+  "moon_testimony": {
+   "text": "Pepys, early 5 Sept: 'by moone-light to see, the whole City almost on fire'.",
+   "source": "https://www.pepysdiary.com/diary/1666/09/05/"
+  },
+  "weather": {
+   "text": "Dry, warm, with a fierce east wind that began to abate on 5 September.",
+   "source": "https://www.gutenberg.org/cache/epub/42081/pg42081.txt"
+  },
+  "story": "On the third day of the Great Fire a strong east wind drove the flames across most of the City and into Old St Paul's Cathedral. Its stones burst and its lead roof ran molten down the streets.",
+  "sources": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/42081/pg42081.txt",
+    "supports": "Evelyn, 4 September: St Paul's burning, east wind"
+   },
+   {
+    "url": "https://www.pepysdiary.com/diary/1666/09/05/",
+    "supports": "Pepys: city on fire seen by moonlight"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+    "supports": "Tuesday 4 September greatest destruction; coordinates"
+   },
+   {
+    "url": "https://www.rmg.co.uk/stories/royal-history/great-fire-london",
+    "supports": "St Paul's surrounded by fire in the evening (seen in search results)"
+   }
+  ]
+ },
+ {
+  "event": "drury-lane-1809",
+  "name": "Drury Lane Theatre fire",
+  "date": "1809-02-24",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Theatre Royal, Drury Lane, London",
+  "lat": 51.5131,
+  "lon": -0.1203,
+  "place_error_km": 0.2,
+  "scene_from": "23:00",
+  "scene_to": "28:00",
+  "hours_certainty": "documented",
+  "hours_why": "Contemporary guidebooks quoted: discovered about 23:00, consumed by 04:00.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "Late on a Friday night in Lent, with no performance on, Sheridan's great theatre caught fire. By early morning it had burned to the ground, ruining its owner.",
+  "sources": [
+   {
+    "url": "https://www.regencyhistory.net/blog/drury-lane-theatre-burns-down-1809",
+    "supports": "date and hours"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Theatre_Royal,_Drury_Lane",
+    "supports": "date, coordinates"
+   }
+  ]
+ },
+ {
+  "event": "new-york-1835",
+  "name": "Great Fire of New York",
+  "date": "1835-12-16",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Merchant Street near Hanover and Wall Streets, Lower Manhattan",
+  "lat": 40.707,
+  "lon": -74.01,
+  "place_error_km": 0.5,
+  "scene_from": "21:00",
+  "scene_to": "30:00",
+  "hours_certainty": "documented",
+  "hours_why": "Broke out about 21:00 (NYPL map title, seen in search results); still burning at 03:00 when gunpowder was brought.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Intense cold and high northwest wind; frozen snow on the ground.",
+   "source": "https://en.wikipedia.org/wiki/Great_Fire_of_New_York"
+  },
+  "story": "A warehouse fire on a bitterly cold, windy night raced through the business district while water froze in the hoses. Hundreds of buildings were destroyed.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Great_Fire_of_New_York",
+    "supports": "gales, 03:00 gunpowder, coordinates"
+   },
+   {
+    "url": "https://digitalcollections.nypl.org/items/510d47e0-ce5b-a3d9-e040-e00a18064a99",
+    "supports": "broke out about 9 o'clock"
+   },
+   {
+    "url": "https://merrycoz.org/parleys/NYCFIRE.xhtml",
+    "supports": "eyewitness account: seen from Philadelphia about 22:00"
+   }
+  ]
+ },
+ {
+  "event": "hamburg-1842",
+  "name": "Great Fire of Hamburg (night of 5 May)",
+  "date": "1842-05-05",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Deichstrasse and St Nikolai, Hamburg",
+  "lat": 53.551,
+  "lon": 9.994,
+  "place_error_km": 0.5,
+  "scene_from": "20:00",
+  "scene_to": "28:00",
+  "hours_certainty": "likely",
+  "hours_why": "Fire began about 01:00 on 5 May and lasted to 8 May; the hours are the evening of 5 May shown by painters. St Nikolai tower fell about 17:00 that day.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Unusually dry, with strong and changeable wind.",
+   "source": "https://en.wikipedia.org/wiki/Great_Fire_of_Hamburg"
+  },
+  "story": "A fire that started in a warehouse street spread in dry, windy weather and by the afternoon had taken St Nikolai church. It burned for three days and destroyed about a third of the old town.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Hamburg",
+    "supports": "start, end, weather, coordinates"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Hamburger_Brand",
+    "supports": "01:00 start, church tower fall"
+   }
+  ]
+ },
+ {
+  "event": "foire-st-germain-1762",
+  "name": "Fire at the Foire Saint-Germain",
+  "date": "1762-03-16",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion. Coordinates are approximate.",
+  "place": "Foire Saint-Germain, near Saint-Sulpice, Paris",
+  "lat": 48.852,
+  "lon": 2.336,
+  "place_error_km": 0.3,
+  "scene_from": "27:00",
+  "scene_to": "30:00",
+  "hours_certainty": "documented",
+  "hours_why": "Barbier's journal: fire took hold at 03:00 on Wednesday 17 March; still burning at 14:00.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Cold and windy (Barbier).",
+   "source": "https://archive.org/download/chroniquedelar08barbuoft/chroniquedelar08barbuoft_djvu.txt"
+  },
+  "story": "In the small hours a fire broke out among the wooden stalls of the Saint-Germain fairground. Despite police, soldiers and monks, the whole fair was consumed.",
+  "sources": [
+   {
+    "url": "https://archive.org/download/chroniquedelar08barbuoft/chroniquedelar08barbuoft_djvu.txt",
+    "supports": "Barbier, March 1762: hour, weather, damage"
+   },
+   {
+    "url": "https://fr.wikipedia.org/wiki/Foire_Saint-Germain",
+    "supports": "night of 16-17 March 1762"
+   }
+  ]
+ },
+ {
+  "event": "opera-1781",
+  "name": "Fire of the Paris Opera at the Palais-Royal",
+  "date": "1781-06-08",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Palais-Royal opera house, Paris",
+  "lat": 48.8633,
+  "lon": 2.3369,
+  "place_error_km": 0.3,
+  "scene_from": "20:30",
+  "scene_to": "28:00",
+  "hours_certainty": "guess",
+  "hours_why": "A letter dated 9 June says the fire broke out last night, after the audience had left, and still burned at 10:00. No start hour found.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "The wind carried the flames away from houses opposite.",
+   "source": "https://www.cdss.org/elibrary/PacanNew/CITATION/C0151/C0151359.htm"
+  },
+  "story": "Just after a performance of Gluck's Orpheus, fire broke out in the Paris Opera. The building was destroyed and performers and staff died.",
+  "sources": [
+   {
+    "url": "https://www.cdss.org/elibrary/PacanNew/CITATION/C0151/C0151359.htm",
+    "supports": "letter: night of 8 June, audience gone, wind, still burning next morning"
+   },
+   {
+    "url": "https://www.bnf.fr/fr/mediatheque/hubert-robert-lincendie-de-lopera",
+    "supports": "date, performance"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Palais-Royal",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "chambre-comptes-1737",
+  "name": "Fire of the Chambre des comptes",
+  "date": "1737-10-26",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Cour de la Sainte-Chapelle, Palais de la Cite, Paris",
+  "lat": 48.8553,
+  "lon": 2.345,
+  "place_error_km": 0.2,
+  "scene_from": "26:00",
+  "scene_to": "30:00",
+  "hours_certainty": "documented",
+  "hours_why": "Barbier: fire took hold between 02:00 and 03:00 after Saturday 26 October; large blaze within two hours. His wording could also mean the night of 25-26; the date follows the usual night of 26-27.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Cold with a strong wind (Barbier).",
+   "source": "https://archive.org/download/chroniquedelar03barbuoft/chroniquedelar03barbuoft_djvu.txt"
+  },
+  "story": "Fire broke out at night in the empty offices of the royal accounting court. Centuries of archives burned, and half-charred papers blew across Paris.",
+  "sources": [
+   {
+    "url": "https://archive.org/download/chroniquedelar03barbuoft/chroniquedelar03barbuoft_djvu.txt",
+    "supports": "Barbier, October 1737: hour, weather, papers"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sainte-Chapelle",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "ambigu-1827",
+  "name": "Fire of the Theatre de l'Ambigu-Comique",
+  "date": "1827-07-13",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Boulevard du Temple, Paris",
+  "lat": 48.867,
+  "lon": 2.367,
+  "place_error_km": 0.5,
+  "scene_from": "22:00",
+  "scene_to": "27:00",
+  "hours_certainty": "guess",
+  "hours_why": "Sources give only 13 July 1827; no hour found. Whether it was the night of 12-13 or 13-14 is not verified.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "The popular Ambigu-Comique theatre on the Boulevard du Temple burned down in July 1827. A larger house was built nearby and opened the next year.",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Th%C3%A9%C3%A2tre_de_l%27Ambigu-Comique",
+    "supports": "date of fire"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Place_de_la_R%C3%A9publique_(Paris)",
+    "supports": "approximate coordinates"
+   }
+  ]
+ },
+ {
+  "event": "commune-1871",
+  "name": "Paris burning during the Commune (night of 24 May)",
+  "date": "1871-05-24",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Central Paris (Hotel de Ville, Tuileries)",
+  "lat": 48.8577,
+  "lon": 2.3477,
+  "place_error_km": 3,
+  "scene_from": "20:00",
+  "scene_to": "27:00",
+  "hours_certainty": "likely",
+  "hours_why": "Goncourt watched the city burning all that evening; the great fires were lit on the night of 23-24 and still burned.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Goncourt, Auteuil, 24 May: fire against the dark night, like a painted Vesuvius.",
+   "source": "https://www.gutenberg.org/ebooks/17238.txt.utf-8"
+  },
+  "story": "As government troops retook Paris, major public buildings were set on fire. On the night of 24 May the glow of the burning city could be seen from the outskirts.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Fires_in_the_Paris_Commune",
+    "supports": "fires, chronology, coordinates"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/17238.txt.utf-8",
+    "supports": "Goncourt journal, 24 May 1871"
+   }
+  ]
+ },
+ {
+  "event": "feb-1848",
+  "name": "Torchlight procession of the dead, boulevard des Capucines",
+  "date": "1848-02-23",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Boulevard des Capucines, Paris",
+  "lat": 48.8711,
+  "lon": 2.3336,
+  "place_error_km": 1,
+  "scene_from": "22:00",
+  "scene_to": "25:00",
+  "hours_certainty": "likely",
+  "hours_why": "Shooting after about 21:30; Daniel Stern describes the torchlit cart of bodies and barricades rebuilding as midnight neared.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Boulevards dimly lit by fading festive illuminations near midnight (Stern).",
+   "source": "https://fr.wikisource.org/wiki/Histoire_de_la_R%C3%A9volution_de_1848/Chapitre_9"
+  },
+  "story": "Soldiers fired into a crowd on the boulevard des Capucines, killing dozens. Workers carried the dead on a cart by torchlight through Paris, calling for revenge, and by morning the city was barricaded.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/French_Revolution_of_1848",
+    "supports": "shooting time, dead paraded"
+   },
+   {
+    "url": "https://fr.wikisource.org/wiki/Histoire_de_la_R%C3%A9volution_de_1848/Chapitre_9",
+    "supports": "torches, approach of midnight"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Boulevard_des_Capucines",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "pantheon-1830",
+  "name": "National Guard bivouac at the Pantheon",
+  "date": "1830-12-22",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Place du Pantheon, Paris",
+  "lat": 48.8461,
+  "lon": 2.3458,
+  "place_error_km": 0.2,
+  "scene_from": "20:00",
+  "scene_to": "30:00",
+  "hours_certainty": "guess",
+  "hours_why": "Raffet's work is titled night of 22-23 December; no hour recorded.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "After the trial of Charles X's ministers, Paris feared riots and the National Guard stayed out on the streets. Guardsmen spent the winter night around fires beside the Pantheon.",
+  "sources": [
+   {
+    "url": "https://download.osmand.net/wiki/File:Auguste_Raffet_-_Bivouac_place_du_Panth%C3%A9on,_dans_la_nuit_du_22_au_23_d%C3%A9cembre_1830_-_P493_-_Mus%C3%A9e_Carnavalet.jpg",
+    "supports": "title and date of the bivouac"
+   },
+   {
+    "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_des_ministres_de_Charles_X",
+    "supports": "trial 15-21 December"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Panth%C3%A9on",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "zeppelin-1916",
+  "name": "Zeppelin raid on Paris",
+  "date": "1916-01-29",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Belleville and Menilmontant, Paris",
+  "lat": 48.8661,
+  "lon": 2.3837,
+  "place_error_km": 1,
+  "scene_from": "21:00",
+  "scene_to": "24:00",
+  "hours_certainty": "guess",
+  "hours_why": "Sources say only the evening of 29 January; no bombing hour found.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Mist or fog hampered the defences (press, as seen in search results).",
+   "source": "https://paperspast.natlib.govt.nz/newspapers/FS19160131.2.9.5"
+  },
+  "story": "A German airship reached Paris on a misty winter evening and bombed the working-class east of the city. About two dozen people were killed.",
+  "sources": [
+   {
+    "url": "https://www.paris.fr/pages/images-d-archives-paris-bombardee-pendant-la-premiere-guerre-mondiale-6112",
+    "supports": "date, casualties (seen in search results)"
+   },
+   {
+    "url": "https://aircraftinvestigation.info/airplanes/Zeppelin_LZ49_LZ79.html",
+    "supports": "airship LZ79, districts"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/M%C3%A9nilmontant",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "notre-dame-1848",
+  "name": "Illumination of Notre-Dame, December 1848",
+  "date": "1848-12-10",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Notre-Dame de Paris",
+  "lat": 48.8531,
+  "lon": 2.35,
+  "place_error_km": 0.2,
+  "scene_from": "18:00",
+  "scene_to": "23:00",
+  "hours_certainty": "guess",
+  "hours_why": "No source for an illumination on 10 December. Champin's painting is titled as celebrating Louis-Napoleon's election, and 10 December was the first voting day, so the date is doubtful.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "France voted on 10-11 December 1848 in its first presidential election, won by Louis-Napoleon Bonaparte. A painting shows Notre-Dame lit up to celebrate his election, on a date not yet confirmed.",
+  "sources": [
+   {
+    "url": "https://bridgemanimages.com/it/champin/illumination-of-notre-dame-to-celebrate-the-election-of-prince-louis-napoleon-bonaparte-1808-73-to/oil-on-canvas/asset/216108",
+    "supports": "Champin painting title (seen in search results)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1848_French_presidential_election",
+    "supports": "election dates"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "nation-1899",
+  "name": "Night festival at the Place de la Nation",
+  "date": "1899-11-19",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Place de la Nation, Paris",
+  "lat": 48.8484,
+  "lon": 2.3959,
+  "place_error_km": 0.2,
+  "scene_from": "18:00",
+  "scene_to": "23:00",
+  "hours_certainty": "guess",
+  "hours_why": "Inauguration date documented; a night festival is shown in a period image, but no hours found.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "Dalou's monument The Triumph of the Republic was inaugurated before President Loubet with a huge procession of workers and societies. Festivities went on into the evening.",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Le_Triomphe_de_la_R%C3%A9publique",
+    "supports": "date, coordinates"
+   },
+   {
+    "url": "https://www.heritage-images.com/preview/fete-de-nuit-place-de-la-nation-a-loccasion-de-linauguration-du-monument-a-2931301",
+    "supports": "night festival image (seen in search results)"
+   }
+  ]
+ },
+ {
+  "event": "amsterdam-1652",
+  "name": "Fire of Amsterdam's old town hall",
+  "date": "1652-07-06",
+  "date_original": "7 July 1652, about 02:00",
+  "calendar_note": "Holland already used the Gregorian calendar.",
+  "place": "Dam square, Amsterdam",
+  "lat": 52.3731,
+  "lon": 4.8914,
+  "place_error_km": 0.1,
+  "scene_from": "26:00",
+  "scene_to": "29:00",
+  "hours_certainty": "documented",
+  "hours_why": "Van der Heyden: about two hours after midnight on 7 July 1652. The evening on which that night began is 6 July.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "In the small hours of 7 July the ramshackle old town hall on the Dam caught fire. Little could be done, and it was left a ruin while the new town hall rose beside it.",
+  "sources": [
+   {
+    "url": "https://dbnl.org/tekst/heyd010besc01_01/heyd010besc01_01_0008.php",
+    "supports": "date and hour"
+   },
+   {
+    "url": "https://nl.wikipedia.org/wiki/Paleis_op_de_Dam",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "anthonisdijk-1651",
+  "name": "Breach of the Sint Anthonisdijk",
+  "date": "1651-03-05",
+  "date_original": null,
+  "calendar_note": "Holland used the Gregorian calendar.",
+  "place": "Houtewael, near Diemen, east of Amsterdam",
+  "lat": 52.36,
+  "lon": 4.94,
+  "place_error_km": 3,
+  "scene_from": "21:00",
+  "scene_to": "30:00",
+  "hours_certainty": "guess",
+  "hours_why": "A Wikimedia caption says night of 5-6 March; a dealer's text says 5 March; no hour found. Coordinates approximate.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Severe storm surge.",
+   "source": "https://en.wikipedia.org/wiki/St._Peter%27s_flood"
+  },
+  "story": "A great storm surge broke the Sint Anthony dike east of Amsterdam. Water poured over much of Amstelland.",
+  "sources": [
+   {
+    "url": "https://www.goltzius.nl/product/het-doorbreken-van-de-st-anthonis-dijk-buiten-amsterdam-op-den-5e-maart-1651-2",
+    "supports": "date and place"
+   },
+   {
+    "url": "https://wiki.riteme.site/wiki/File:SA_2481-De_doorbraak_van_de_St._Anthonisdijk_in_1651-De_doorbraak_van_de_St._Anthonisdijk_bij_Houtewael_in_de_nacht_van_5_op_6_maart_1651.jpg",
+    "supports": "night of 5-6 March (seen in search results)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Diemen",
+    "supports": "approximate coordinates"
+   }
+  ]
+ },
+ {
+  "event": "antwerp-1576",
+  "name": "Fire of Antwerp town hall (Spanish Fury)",
+  "date": "1576-11-14",
+  "date_original": "1576-11-04 (Julian)",
+  "calendar_note": "Julian date plus 10 days.",
+  "place": "Grote Markt, Antwerp",
+  "lat": 51.2214,
+  "lon": 4.3992,
+  "place_error_km": 0.1,
+  "scene_from": "18:00",
+  "scene_to": "28:00",
+  "hours_certainty": "guess",
+  "hours_why": "Attack began 11:00 and the town hall was set alight during the fighting; no hour for the night scene found.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "Mutinous Spanish troops stormed Antwerp and set the new town hall and hundreds of houses on fire. Thousands of people died in the sack.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sack_of_Antwerp",
+    "supports": "date, 11:00 attack"
+   },
+   {
+    "url": "https://nl.wikipedia.org/wiki/Spaanse_Furie_(Antwerpen)",
+    "supports": "town hall set alight"
+   },
+   {
+    "url": "https://nl.wikipedia.org/wiki/Stadhuis_van_Antwerpen",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "san-marcuola-1789",
+  "name": "Oil depot fire at San Marcuola, Venice",
+  "date": "1789-11-28",
+  "date_original": null,
+  "calendar_note": "Gregorian; Venetian day reckoning not checked.",
+  "place": "San Marcuola, Cannaregio, Venice",
+  "lat": 45.4429,
+  "lon": 12.3287,
+  "place_error_km": 0.3,
+  "scene_from": "20:00",
+  "scene_to": "28:00",
+  "hours_certainty": "guess",
+  "hours_why": "Sources say it broke out at night; no hour found. A Rijksmuseum copy is inscribed 26 November, against the usual 28.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "A store of oil caught fire at night near the church of San Marcuola. Burning oil spread on the canal while crowds watched and men fought the flames from the roofs.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Fire_in_the_Oil_Depot_at_San_Marcuola",
+    "supports": "date, night"
+   },
+   {
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-3402",
+    "supports": "painting of the fire"
+   },
+   {
+    "url": "https://it.wikipedia.org/wiki/Chiesa_di_San_Marcuola",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "vesuvius-1771",
+  "name": "Vesuvius lava flow of May 1771",
+  "date": "1771-05-14",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Atrio del Cavallo, Vesuvius",
+  "lat": 40.8214,
+  "lon": 14.4261,
+  "place_error_km": 3,
+  "scene_from": "21:00",
+  "scene_to": "27:00",
+  "hours_certainty": "guess",
+  "hours_why": "Volaire inscribed the view as 14 May 1771; no hour. Fabris's plate of a night lava view is dated 11 May.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "A stream of lava poured down the flank of Vesuvius in May 1771. Visitors climbed by night to watch it, and painters recorded the glow.",
+  "sources": [
+   {
+    "url": "https://www.artic.edu/artworks/57996/the-eruption-of-vesuvius",
+    "supports": "inscription dated 14 May 1771"
+   },
+   {
+    "url": "https://www.monuments-nationaux.fr/en/view/content/9874601/full/1/11386836",
+    "supports": "eruption seen from Atrio del Cavallo"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "vesuvius-1774",
+  "name": "Vesuvius eruption, January 1774",
+  "date": null,
+  "date_original": "January 1774",
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Vesuvius, Naples",
+  "lat": 40.8214,
+  "lon": 14.4261,
+  "place_error_km": 5,
+  "scene_from": "20:00",
+  "scene_to": "28:00",
+  "hours_certainty": "guess",
+  "hours_why": "Only the month is established. A Christie's note (search summary) mentions 12 January 1774, not verified for Hackert's picture.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "Vesuvius was active in January 1774 and the painter Hackert made studies of the eruption. His paintings show glowing lava and onlookers at night.",
+  "sources": [
+   {
+    "url": "https://www.lyonandturnbull.com/stories/hackert-vesuvius-in-eruption-1774",
+    "supports": "Hackert witnessed January 1774 eruption (seen in search results)"
+   },
+   {
+    "url": "https://www.christies.com.cn/lot/lot-6117528",
+    "supports": "12 January 1774 mention (seen in search results)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "vesuvius-1820",
+  "name": "Vesuvius eruption, December 1820",
+  "date": "1820-12-20",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "View from Pizzofalcone, Naples",
+  "lat": 40.8358,
+  "lon": 14.2486,
+  "place_error_km": 2,
+  "scene_from": "18:00",
+  "scene_to": "24:00",
+  "hours_certainty": "guess",
+  "hours_why": "Dahl's view and journal entry are of 20 December, when he had climbed the volcano; no hour recorded.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "Vesuvius erupted in December 1820 while the Norwegian painter Dahl was in Naples. He climbed to see it and painted the scene.",
+  "sources": [
+   {
+    "url": "https://fondationcustodia.fr/90-Johan-Christian-Clausen-Dahl-1529",
+    "supports": "20 December 1820 painting and journal"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Naples",
+    "supports": "approximate coordinates"
+   }
+  ]
+ },
+ {
+  "event": "soufriere-1812",
+  "name": "Eruption of the Soufriere, St Vincent",
+  "date": "1812-04-30",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "La Soufriere, St Vincent",
+  "lat": 13.3333,
+  "lon": -61.1833,
+  "place_error_km": 10,
+  "scene_from": "19:00",
+  "scene_to": "29:00",
+  "hours_certainty": "documented",
+  "hours_why": "Planter Hugh Keane: flames burst out at 19:00; Turner's title says midnight; ash still falling 02:00-05:00.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Ash cloud; next morning it was too dark to see until past eight.",
+   "source": "https://www.naomiclifford.com/?p=1474"
+  },
+  "story": "After days of rumbling the Soufriere volcano burst into flame on the evening of 30 April. Ash darkened the island well into the next morning.",
+  "sources": [
+   {
+    "url": "https://www.naomiclifford.com/?p=1474",
+    "supports": "Keane: 7 o'clock start, darkness next morning"
+   },
+   {
+    "url": "https://blogs.egu.eu/network/volcanicdegassing/2014/07/08/an-eyewitness-account-of-the-1812-eruption-of-the-soufriere-of-st-vincent/",
+    "supports": "Keane diary and Turner's source"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/La_Soufri%C3%A8re_(Saint_Vincent)",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "chartres-1836",
+  "name": "Fire of Chartres Cathedral",
+  "date": "1836-06-04",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Chartres Cathedral",
+  "lat": 48.4478,
+  "lon": 1.4878,
+  "place_error_km": 0.1,
+  "scene_from": "20:00",
+  "scene_to": "28:00",
+  "hours_certainty": "documented",
+  "hours_why": "Seen about 15:30, roof lost by 19:00, south tower framing alight about 22:00 and fallen about 02:00; out at 10:00 on 5 June.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Wind spread the fire across the roof.",
+   "source": "https://fsspx.news/fr/news/lincendie-la-cathedrale-chartres-49290"
+  },
+  "story": "Workmen's carelessness set the cathedral's great timber roof alight on a June afternoon. Through the night the roof and belfries burned, but the stone vaults and stained glass survived.",
+  "sources": [
+   {
+    "url": "https://fsspx.news/fr/news/lincendie-la-cathedrale-chartres-49290",
+    "supports": "hourly course, wind"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chartres_Cathedral",
+    "supports": "date, damage, coordinates"
+   }
+  ]
+ },
+ {
+  "event": "stuwer-1833",
+  "name": "Stuwer's fireworks in the Prater",
+  "date": "1833-05-07",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Fireworks ground, Prater, Vienna",
+  "lat": 48.2161,
+  "lon": 16.3956,
+  "place_error_km": 1,
+  "scene_from": "20:00",
+  "scene_to": "23:00",
+  "hours_certainty": "guess",
+  "hours_why": "Date documented; no hour found. Fireworks imply after dusk.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "During one of the Stuwer family's popular firework shows in the Prater, part of the installation exploded, reportedly through arson. The crowd left as huts nearby burned.",
+  "sources": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Johann_Georg_Stuwer",
+    "supports": "date, explosion, Schindler painting"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Prater",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "dam-1834",
+  "name": "Evening feast on the Dam for the returning citizen guard",
+  "date": null,
+  "date_original": "September 1834",
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Dam square, Amsterdam",
+  "lat": 52.3731,
+  "lon": 4.8914,
+  "place_error_km": 0.1,
+  "scene_from": "18:00",
+  "scene_to": "23:00",
+  "hours_certainty": "guess",
+  "hours_why": "Only September 1834 is known; no day or hour found.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "In September 1834 the Dutch citizen guard came home on leave after years under arms. Towns welcomed them with feasts and entertainment.",
+  "sources": [
+   {
+    "url": "https://archive.spectator.co.uk/article/20th-september-1834/1/the-dutch-papers-are-filled-with-accounts-of-the-f",
+    "supports": "feasts for the returned militia, before 20 September (seen in search results)"
+   },
+   {
+    "url": "https://nl.wikipedia.org/wiki/Paleis_op_de_Dam",
+    "supports": "coordinates"
+   }
+  ]
+ },
+ {
+  "event": "titanic-1912",
+  "name": "Sinking of the Titanic",
+  "date": "1912-04-14",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "North Atlantic, wreck area",
+  "lat": 41.7256,
+  "lon": -49.9469,
+  "place_error_km": 5,
+  "scene_from": "23:40",
+  "scene_to": "26:20",
+  "hours_certainty": "documented",
+  "hours_why": "Struck the iceberg 23:40 and sank 02:20, ship's time.",
+  "moon_testimony": {
+   "text": "Air was clear but 'there was no moon'.",
+   "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+  },
+  "weather": {
+   "text": "Clear, with an exceptionally calm sea.",
+   "source": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic"
+  },
+  "story": "The liner Titanic struck an iceberg late on 14 April and sank less than three hours later. About 1,500 people died in the freezing sea.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+    "supports": "times, position, conditions"
+   }
+  ]
+ },
+ {
+  "event": "stockholm-1697",
+  "name": "Fire of Tre Kronor royal palace",
+  "date": "1697-05-17",
+  "date_original": "1697-05-07 (Julian)",
+  "calendar_note": "Julian date plus 10 days.",
+  "place": "Royal Palace, Stockholm",
+  "lat": 59.3258,
+  "lon": 18.0714,
+  "place_error_km": 0.1,
+  "scene_from": "20:00",
+  "scene_to": "24:00",
+  "hours_certainty": "guess",
+  "hours_why": "Fire began 14:00; how long it burned brightly into the night was not found.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "A fire starting in the attic one afternoon swept through Sweden's old royal castle. Most of it was destroyed, along with much of the royal library and archives.",
+  "sources": [
+   {
+    "url": "https://sv.wikipedia.org/wiki/Slottsbranden_1697",
+    "supports": "date, 14:00 start, coordinates"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Swedish_calendar",
+    "supports": "Julian calendar until 1700, ten days behind Gregorian"
+   }
+  ]
+ },
+ {
+  "event": "mechelen-1546",
+  "name": "Explosion of the Zandpoort, Mechelen",
+  "date": "1546-08-16",
+  "date_original": "1546-08-06 (Julian)",
+  "calendar_note": "Julian date plus 10 days.",
+  "place": "Zandpoort, Mechelen",
+  "lat": 51.0278,
+  "lon": 4.4806,
+  "place_error_km": 1,
+  "scene_from": "21:00",
+  "scene_to": "27:00",
+  "hours_certainty": "guess",
+  "hours_why": "Lightning struck during a night storm; no hour found. Sources give 6 August or the night of 7 August, so night of 6-7 is assumed.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Violent thunderstorm (city visitor site, seen in search results).",
+   "source": "https://visit.mechelen.be/zandpoort-en"
+  },
+  "story": "Lightning struck a city gate used as a gunpowder store. The blast destroyed the gate and hundreds of houses around it.",
+  "sources": [
+   {
+    "url": "https://nl.wikipedia.org/wiki/Stadsomwalling_van_Mechelen",
+    "supports": "6 August 1546, lightning, damage"
+   },
+   {
+    "url": "https://visit.mechelen.be/zandpoort-en",
+    "supports": "night storm (seen in search results)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mechelen",
+    "supports": "city coordinates"
+   }
+  ]
+ },
+ {
+  "event": "aurora-1838",
+  "name": "Aurora seen from Hellebaek",
+  "date": "1838-09-16",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "Hellebaek, Denmark",
+  "lat": 56.0694,
+  "lon": 12.5556,
+  "place_error_km": 2,
+  "scene_from": "21:00",
+  "scene_to": "26:00",
+  "hours_certainty": "guess",
+  "hours_why": "No source found for this aurora; date comes from the task brief only.",
+  "moon_testimony": null,
+  "weather": null,
+  "story": "An aurora is said to have been seen over the sound from Hellebaek on the night of 16 September 1838. No independent record was found.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Helleb%C3%A6k",
+    "supports": "coordinates only"
+   }
+  ]
+ },
+ {
+  "event": "meteors-1913",
+  "name": "Great Meteor Procession seen from Toronto",
+  "date": "1913-02-09",
+  "date_original": null,
+  "calendar_note": "Gregorian calendar in local use; no conversion.",
+  "place": "High Park area, Toronto",
+  "lat": 43.6468,
+  "lon": -79.463,
+  "place_error_km": 3,
+  "scene_from": "21:05",
+  "scene_to": "21:12",
+  "hours_certainty": "documented",
+  "hours_why": "Chant: first bodies well in view about 21:05 EST; a sound noted at 21:12.",
+  "moon_testimony": null,
+  "weather": {
+   "text": "Cloudy over much of the northeastern United States.",
+   "source": "https://en.wikipedia.org/wiki/1913_Great_Meteor_Procession"
+  },
+  "story": "A long train of bright fireballs crossed the sky slowly, one group after another, for several minutes. Observers as far apart as western Canada and Bermuda reported it.",
+  "sources": [
+   {
+    "url": "https://archive.org/download/cihm_88431/cihm_88431_djvu.txt",
+    "supports": "Chant's report: time at Toronto"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/1913_Great_Meteor_Procession",
+    "supports": "event, about 5 minutes, cloud elsewhere"
+   },
+   {
+    "url": "https://www.space.com/19410-100-year-meteor-mystery-photos.html",
+    "supports": "Hahn saw it near High Park (seen in search results)"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/High_Park",
+    "supports": "coordinates"
+   }
+  ]
+ }
+]

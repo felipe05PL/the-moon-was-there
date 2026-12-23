@@ -1,0 +1,113 @@
+{
+ "id": "mller-summer-evening-ryomgaard",
+ "wikidata": "Q124341787",
+ "title": "Summer Evening, Ryomgaard",
+ "artist": "Agnes Slott-Møller",
+ "year_text": "1911",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q124341787",
+ "image": {
+  "local": "datos/img/1280/87/Q124341787.jpg",
+  "commons_file": "Agnes Slott-Møller - Sommeraften. Ryomgaard - 1911.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Agnes_Slott-Møller_-_Sommeraften._Ryomgaard_-_1911.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A single bright point shines beside a gable on a summer evening at Ryomgaard in 1911. Without knowing which way the painter faced, it cannot be tested.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk",
+  "why_phase": "One small yellow-white point in a grey-blue twilight sky, between a roof and a gable; a bright planet or star. Lit windows, trees in full leaf."
+ },
+ "source_batch": "S03-skagen",
+ "site": {
+  "place": "Ryomgard, Djursland; the building painted is not identified",
+  "observer": {
+   "lat": 56.3775,
+   "lon": 10.5044,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title. Coordinates are those of Gammel Ryomgard manor. Its photographed fronts are red brick with round-headed windows and do not show the pale pilastered gable with a round window, so the picture may show another house or an altered or unphotographed side.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gammel_Ryomg%C3%A5rd",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1635
+  ],
+  "target": {
+   "x": 1004.0,
+   "y": 188.0
+  },
+  "horizon_y": null,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Unknown: facade not identified, so no facing. (The manor's long wing runs about WNW-ESE in OpenStreetMap, if it were the subject.)",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1911-05-01",
+  "end": "1911-09-30",
+  "why": "Signed 1911, titled 'summer evening', exhibited at Charlottenborg 1912.",
+  "sources": [
+   {
+    "url": "https://bruun-rasmussen.dk/m/lots/505A2770AB4E",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 1911; exhibited Charlottenborg 1912 no. 494",
+   "source": "https://bruun-rasmussen.dk/m/lots/505A2770AB4E",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "before": "1912-04-30"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Building and facing unidentified.",
+  "No record found of the painter's stay."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://bruun-rasmussen.dk/m/lots/505A2770AB4E",
+   "what_it_supports": "date, exhibition"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gammel_Ryomg%C3%A5rd",
+   "what_it_supports": "manor coordinates"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Gammel_Ryomg%C3%A5rd.jpg",
+   "what_it_supports": "present facade"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Gl._Ryomg%C3%A5rd2.JPG",
+   "what_it_supports": "other facade"
+  }
+ ],
+ "why_undatable": "A single point of light over the roof of the manor house. One star or planet, with no other to compare it with, cannot be named.",
+ "artist_dates": "1864-1937",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

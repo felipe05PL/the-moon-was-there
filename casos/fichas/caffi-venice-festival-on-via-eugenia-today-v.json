@@ -1,0 +1,150 @@
+{
+ "id": "caffi-venice-festival-on-via-eugenia-today-v",
+ "wikidata": "Q105882222",
+ "title": "Festival on Via Eugenia, Venice, at Night",
+ "artist": "Ippolito Caffi",
+ "year_text": "1866",
+ "museum": "",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Ippolito_Caffi_Festival_in_Venice.jpg",
+ "image": {
+  "local": "datos/img/1280/22/Q105882222.jpg",
+  "commons_file": "Ippolito Caffi Festival in Venice.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ippolito_Caffi_Festival_in_Venice.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Venetians crowd a street festival by the lagoon under a full Moon. It is probably the late-June feast of St Peter at Castello, painted around 1839-1840.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Clear full disc (radius about 21 px) among thin clouds above the lagoon, its light reflected on the water. Signed Caffi on the parapet.",
+  "phase": "full"
+ },
+ "source_batch": "S05-varios",
+ "site": {
+  "place": "Ponte della Veneta Marina, at the mouth of Via Garibaldi (Via Eugenia), Venice",
+  "observer": {
+   "lat": 45.43201,
+   "lon": 12.35061,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Bridge parapet, street and corner palazzo; bridge position from OpenStreetMap",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/#map=18/45.43201/12.35061",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   998
+  ],
+  "target": {
+   "x": 1128.0,
+   "y": 444.0
+  },
+  "horizon_y": 688.0,
+  "azimuth": 128,
+  "azimuth_err": 15,
+  "how": "Street axis bears about 81 deg at x=270 and the riva about 124 deg at x=960 (OSM), giving focal length about 915 px and image centre about 103 deg; Moon 488 px right of centre",
+  "altitude": 13,
+  "altitude_err": 4,
+  "landmarks": [
+   {
+    "name": "Far end of the visible stretch of Via Garibaldi (vanishing direction)",
+    "x": 270.0,
+    "y": 690.0,
+    "height": 1,
+    "lat": 45.43252,
+    "lon": 12.35555,
+    "source": "https://www.openstreetmap.org/#map=18/45.43201/12.35061"
+   },
+   {
+    "name": "Waterfront line of Riva dei Sette Martiri (vanishing direction)",
+    "x": 960.0,
+    "y": 688.0,
+    "height": 1,
+    "lat": 45.43083,
+    "lon": 12.35312,
+    "source": "https://www.openstreetmap.org/#map=18/45.43201/12.35061"
+   }
+  ]
+ },
+ "window": {
+  "start": "1837-06-22",
+  "end": "1841-07-06",
+  "why": "Version dated about 1839/40; a Caffi St Peter of Castello night festival was delivered at Christmas 1839; he lived in Rome but was often in Venice for months. Bounds are an assumption around those dates",
+  "sources": [
+   {
+    "url": "https://rim.univ-cotedazur.fr/items/show/1456",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://museorevoltella.it/opere/festa-notturna-a-venezia/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.treccani.it/enciclopedia/ippolito-caffi_(Dizionario-Biografico)/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Probably the festa of San Pietro di Castello (29 June; celebrated over the days around it). The link to this canvas is an assumption; the museum suggests it for the related Trieste version",
+   "source": "https://museorevoltella.it/opere/festa-notturna-a-venezia/",
+   "supports": {
+    "months": [
+     6,
+     7
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Caffi delivered 'La festa di S. Pietro di Castello' to Leone Hierschel at Christmas 1839 (possibly the Trieste version)",
+   "source": "https://museorevoltella.it/opere/festa-notturna-a-venezia/",
+   "supports": {
+    "before": "1839-12-25"
+   },
+   "independent": true
+  },
+  {
+   "text": "Street named Via Eugenia until 1866; '1866' in the batch is not the painting date",
+   "source": "https://rim.univ-cotedazur.fr/items/show/1456",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Festival identification not proven",
+  "Several versions exist; the Moon may be a repeated studio effect",
+  "Year of the observed feast unknown",
+  "The 29 June date is the saint's day; 19th-century programme not found"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://rim.univ-cotedazur.fr/items/show/1456",
+   "what_it_supports": "This 52 x 66 cm version dated 1839/1840"
+  },
+  {
+   "url": "https://museorevoltella.it/opere/festa-notturna-a-venezia/",
+   "what_it_supports": "San Pietro di Castello festival and Christmas 1839 delivery"
+  },
+  {
+   "url": "https://www.treccani.it/enciclopedia/ippolito-caffi_(Dizionario-Biografico)/",
+   "what_it_supports": "Often in Venice for months 1839-1843"
+  },
+  {
+   "url": "https://www.openstreetmap.org/#map=18/45.43201/12.35061",
+   "what_it_supports": "Street and bridge geometry"
+  }
+ ],
+ "why_undatable": "Another of Caffi's versions of the same festival. If it is the feast of Saint Peter, on 29 June, the real Moon only came close in 1839, and even then it was much lower than the one he painted.",
+ "artist_dates": "1809-1866",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

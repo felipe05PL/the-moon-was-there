@@ -1,0 +1,135 @@
+{
+ "id": "dahl-vesuvius-in-eruption-moonlight",
+ "wikidata": "Q25035764",
+ "title": "Vesuvius in Eruption, Moonlight",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1821",
+ "museum": "Thorvaldsen Museum",
+ "page_url": "http://www.thorvaldsensmuseum.dk/samlingerne/vaerk/B179",
+ "image": {
+  "local": "datos/img/1280/64/Q25035764.jpg",
+  "commons_file": "Johan Christian Clausen Dahl - Bugten ved Napoli i måneskin og Vesuv i udbrud - Thorvaldsens Museum - B179.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Clausen_Dahl_-_Bugten_ved_Napoli_i_måneskin_og_Vesuv_i_udbrud_-_Thorvaldsens_Museum_-_B179.tif",
+  "licence": "Public domain",
+  "credit": "Thorvaldsen Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Johan Christian Dahl painted this small moonlit view of the Bay of Naples and erupting Mount Vesuvius in 1821 following his stay in Naples during the December 1820 eruption. Because the Moon is completely hidden behind the foreground lateen sail and clouds, its phase and exact position cannot be measured, and the exact viewpoint along the Naples coast is unspecified.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "No lunar disc is directly visible: the Moon is hidden behind the tall lateen sail and clouds on the left (brightest diffuse glow around x=168, y=130), casting a silvery reflection across the Bay of Naples to the left of the erupting Mount Vesuvius.",
+  "phase": null
+ },
+ "source_batch": "R12-dahl-viajes",
+ "site": {
+  "place": "Shoreline of Naples (Chiaia / Mergellina / Posillipo), Bay of Naples, Italy",
+  "observer": {
+   "lat": 40.825,
+   "lon": 14.23,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Mount Vesuvius is seen across the Bay of Naples with the older ridge of Monte Somma to the left (north) and the active Vesuvius cone to the right (south), showing the observer stood on the western/northwestern shore of the bay around Naples (Santa Lucia, Chiaia, or Posillipo) looking east-southeast. No foreground architectural landmarks pinpoint the exact coastal spot.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   798
+  ],
+  "target": {
+   "x": 430.1,
+   "y": 333.6
+  },
+  "horizon_y": 500.4,
+  "azimuth": 75,
+  "azimuth_err": 25,
+  "how": "From Naples/Mergellina (40.825, 14.230), Vesuvius lies at ~91° (E) and Monte Somma at ~88°. The hidden Moon glow behind the sail (x=168) lies well to the left (north) of Vesuvius (x=420); depending on exact shoreline position along the Bay of Naples and how much Dahl widened the volcanic silhouette, this puts the Moon glow roughly around 75° ± 25° (ENE–E).",
+  "altitude": 8.0,
+  "altitude_err": 5.0,
+  "landmarks": [
+   {
+    "name": "Monte Somma (northern ridge of Vesuvius complex)",
+    "x": 908.8,
+    "y": 323.3,
+    "height": 1132,
+    "lat": 40.8295,
+    "lon": 14.4285,
+    "source": "https://en.wikipedia.org/wiki/Mount_Somma"
+   },
+   {
+    "name": "Mount Vesuvius (active volcanic cone summit)",
+    "x": 1075.2,
+    "y": 318.2,
+    "height": 1281,
+    "lat": 40.8214,
+    "lon": 14.426,
+    "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+   }
+  ]
+ },
+ "window": {
+  "start": "1820-12-20",
+  "end": "1821-02-28",
+  "why": "Dahl stayed in the Naples region from August 1820 until February 1821, witnessing the major eruption of Mount Vesuvius that began on 20 December 1820 and producing studies of the eruption through January 1821 before departing for Rome (where Thorvaldsen acquired works from him in 1821).",
+  "sources": [
+   {
+    "url": "http://www.thorvaldsensmuseum.dk/samlingerne/vaerk/B179",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Johan_Christian_Dahl",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Vesuvius is shown in active nocturnal eruption with glowing lava flows and a rising ash column; Dahl witnessed and climbed Vesuvius during the eruption beginning 20 December 1820 and painted eruption studies into January 1821.",
+   "source": "https://en.wikipedia.org/wiki/Johan_Christian_Dahl",
+   "supports": {
+    "months": [
+     12,
+     1,
+     2
+    ],
+    "after": "1820-12-20",
+    "before": "1821-02-28"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No lunar disc is visible—the Moon is completely concealed behind the sailboat's lateen sail and cloud banks, making both phase and exact pixel position unmeasurable.",
+  "No foreground landmarks identify the exact spot along the Naples/Posillipo shoreline (several kilometers of coastline fit Monte Somma left of Vesuvius).",
+  "Small 1821 cabinet oil painting (24.8 x 39.8 cm) likely composed in the studio in Naples or Rome from his December 1820–January 1821 eruption studies."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "http://www.thorvaldsensmuseum.dk/samlingerne/vaerk/B179",
+   "what_it_supports": "Thorvaldsens Museum catalogue entry (B179), title, date 1821, dimensions."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q25035764",
+   "what_it_supports": "Wikidata record linking Thorvaldsens Museum B179."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Johan_Christian_Dahl",
+   "what_it_supports": "Dahl's August 1820–February 1821 Naples stay and December 1820 Vesuvius eruption."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+   "what_it_supports": "Coordinates and morphology of Mount Vesuvius and Monte Somma."
+  }
+ ],
+ "why_undatable": "The Moon is behind the sail. The eruption gives the winter of 1820-21, but the shore he stood on is a guess, and 17 nights fit.",
+ "artist_dates": "1788-1857",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,366 @@
+{
+ "id": "dahl-view-of-stege-in-moonlight",
+ "computed_at": "2026-12-23T22:44",
+ "constraint": {
+  "lat": 54.9818,
+  "lon": 12.274,
+  "start": "1814-07-01",
+  "end": "1815-12-31",
+  "body": "moon",
+  "az": 102.4,
+  "az_tol": 11.669190203266051,
+  "alt": [
+   0.8269150752275909,
+   6.373084924772409
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 102.4,
+  "alt": 3.6,
+  "az_err": 8.4,
+  "alt_err": 1.7,
+  "fit_rms_deg": 3.32,
+  "scale_px_per_deg": 12.63,
+  "field_of_view_deg": 83.0,
+  "residuals_deg": [
+   -1.15,
+   5.63,
+   -0.24
+  ],
+  "n_landmarks": 3
+ },
+ "n_sky_only": 15,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [
+  {
+   "date": "1814-09-01",
+   "date_julian": "1814-08-20",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:24",
+   "lmt_end": "20:43",
+   "az": 103.6,
+   "alt": 3.68,
+   "sun_alt": -11.9,
+   "phase": 202.1,
+   "illum": 0.96,
+   "minutes": 44,
+   "ut_mid": "1814-09-01T19:34Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  },
+  {
+   "date": "1815-03-26",
+   "date_julian": "1815-03-14",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:32",
+   "lmt_end": "20:52",
+   "az": 106.1,
+   "alt": 3.67,
+   "sun_alt": -17.6,
+   "phase": 200.4,
+   "illum": 0.97,
+   "minutes": 44,
+   "ut_mid": "1815-03-26T19:42Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund.",
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ]
+  },
+  {
+   "date": "1815-09-19",
+   "date_julian": "1815-09-07",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:44",
+   "az": 98.3,
+   "alt": 3.57,
+   "sun_alt": -10.8,
+   "phase": 192.3,
+   "illum": 0.99,
+   "minutes": 42,
+   "ut_mid": "1815-09-19T18:34Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  },
+  {
+   "date": "1815-09-18",
+   "date_julian": "1815-09-06",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:13",
+   "lmt_end": "19:32",
+   "az": 107.5,
+   "alt": 3.81,
+   "sun_alt": -9.0,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1815-09-18T18:24Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  },
+  {
+   "date": "1814-09-28",
+   "date_julian": "1814-09-16",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:50",
+   "az": 108.4,
+   "alt": 4.72,
+   "sun_alt": -7.8,
+   "phase": 170.9,
+   "illum": 0.99,
+   "minutes": 26,
+   "ut_mid": "1814-09-28T17:48Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  },
+  {
+   "date": "1814-09-29",
+   "date_julian": "1814-09-17",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:04",
+   "az": 97.9,
+   "alt": 3.67,
+   "sun_alt": -9.3,
+   "phase": 183.2,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1814-09-29T17:56Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  },
+  {
+   "date": "1815-03-25",
+   "date_julian": "1815-03-13",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:26",
+   "az": 97.6,
+   "alt": 4.86,
+   "sun_alt": -7.9,
+   "phase": 186.6,
+   "illum": 1.0,
+   "minutes": 24,
+   "ut_mid": "1815-03-25T18:26Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund.",
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ]
+  },
+  {
+   "date": "1815-10-16",
+   "date_julian": "1815-10-04",
+   "lmt_start": "17:42",
+   "lmt_mid": "17:48",
+   "lmt_end": "17:52",
+   "az": 104.7,
+   "alt": 5.67,
+   "sun_alt": -6.9,
+   "phase": 161.5,
+   "illum": 0.97,
+   "minutes": 12,
+   "ut_mid": "1815-10-16T16:58Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  },
+  {
+   "date": "1814-08-31",
+   "date_julian": "1814-08-19",
+   "lmt_start": "19:46",
+   "lmt_mid": "20:02",
+   "lmt_end": "20:16",
+   "az": 110.9,
+   "alt": 2.94,
+   "sun_alt": -8.8,
+   "phase": 190.1,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1814-08-31T19:12Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  },
+  {
+   "date": "1814-10-27",
+   "date_julian": "1814-10-15",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:26",
+   "az": 95.8,
+   "alt": 5.65,
+   "sun_alt": -6.7,
+   "phase": 163.2,
+   "illum": 0.98,
+   "minutes": 10,
+   "ut_mid": "1814-10-27T16:32Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  },
+  {
+   "date": "1815-10-17",
+   "date_julian": "1815-10-05",
+   "lmt_start": "17:40",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:04",
+   "az": 94.1,
+   "alt": 4.62,
+   "sun_alt": -7.8,
+   "phase": 172.9,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1815-10-17T17:02Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  },
+  {
+   "date": "1815-08-21",
+   "date_julian": "1815-08-09",
+   "lmt_start": "20:30",
+   "lmt_mid": "20:43",
+   "lmt_end": "20:56",
+   "az": 111.4,
+   "alt": 2.6,
+   "sun_alt": -10.3,
+   "phase": 199.9,
+   "illum": 0.97,
+   "minutes": 28,
+   "ut_mid": "1815-08-21T19:54Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  },
+  {
+   "date": "1815-02-25",
+   "date_julian": "1815-02-13",
+   "lmt_start": "20:16",
+   "lmt_mid": "20:24",
+   "lmt_end": "20:32",
+   "az": 92.7,
+   "alt": 5.07,
+   "sun_alt": -25.4,
+   "phase": 207.1,
+   "illum": 0.95,
+   "minutes": 18,
+   "ut_mid": "1815-02-25T19:34Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund.",
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ]
+  },
+  {
+   "date": "1815-09-20",
+   "date_julian": "1815-09-08",
+   "lmt_start": "19:44",
+   "lmt_mid": "19:50",
+   "lmt_end": "19:56",
+   "az": 92.2,
+   "alt": 5.42,
+   "sun_alt": -14.6,
+   "phase": 203.9,
+   "illum": 0.96,
+   "minutes": 14,
+   "ut_mid": "1815-09-20T19:00Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  },
+  {
+   "date": "1814-09-30",
+   "date_julian": "1814-09-18",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:22",
+   "az": 91.9,
+   "alt": 5.74,
+   "sun_alt": -14.2,
+   "phase": 195.9,
+   "illum": 0.98,
+   "minutes": 12,
+   "ut_mid": "1814-09-30T18:28Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Trees in the foreground and along Stege town are in full leaf, consistent with summer/early autumn foliage."
+   ],
+   "clues_against": [
+    "Dahl visited Møn in July 1814 during his Copenhagen Academy years, producing on-site drawings of Møns Klint and Liselund."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 79,
+  "expected_by_chance": 11.36,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.5,
+ "confidence": "no_match"
+}

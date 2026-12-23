@@ -1,0 +1,39 @@
+{
+ "id": "munthe-evening-in-eggedal",
+ "computed_at": "2026-12-23T22:47",
+ "constraint": {
+  "lat": 60.2568,
+  "lon": 9.35155,
+  "start": "1888-06-01",
+  "end": "1888-09-15",
+  "body": "moon",
+  "az": 160,
+  "az_tol": 25,
+  "alt": [
+   -0.5,
+   9.5
+  ],
+  "phase": 42,
+  "phase_tol": 34,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 21,
+  "expected_by_chance": 8.65,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.29,
+ "confidence": "no_match"
+}

@@ -1,0 +1,109 @@
+{
+ "id": "kroyer-badende-drenge-1908",
+ "wikidata": "Q21092992",
+ "title": "Bathing Boys (Badende drenge)",
+ "artist": "Peder Severin Krøyer",
+ "year_text": "1908",
+ "museum": "Johannes Larsen Museet",
+ "page_url": "https://www.wikidata.org/wiki/Q21092992",
+ "image": {
+  "local": "datos/img/1280/92/Q21092992.jpg",
+  "commons_file": "Badende drenge.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Badende_drenge.jpg",
+  "licence": "Public domain",
+  "credit": "Johannes Larsen Museet, via Wikimedia Commons"
+ },
+ "category": "shortlist",
+ "summary": "An orange Moon has just come out of the sea while two boys bathe. Krøyer wrote \"SK. Aug. 1908\" in the corner: Skagen, August 1908. The month had one full Moon, and on four evenings, from 10 to 13 August, it came up over the sea around sunset, as he painted it.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Round orange disc about 37 x 38 px (no visible flattening or terminator), crossed by a thin cloud streak, long broken reflection; blue evening sky. Read as the rising Moon, not a setting Sun: the sky round it is cool and not glowing, and the boys' backs, facing the viewer, are lit, so the low light source is behind the painter, opposite the disc. Height: centre 45 px above the horizon = 0.046 of picture height = about 1.2 disc diameters (lower limb about 0.7), less than two diameters.",
+  "phase": "full"
+ },
+ "source_batch": "S03-skagen",
+ "site": {
+  "place": "Skagen Sonderstrand (south beach)",
+  "observer": {
+   "lat": 57.718,
+   "lon": 10.595,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Calm open sea with no land, rising disc over sea: east/south-east facing beach. Coordinates reused from the finished Kroyer 1899 case in this project; exact spot unknown.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   984
+  ],
+  "target": {
+   "x": 117.0,
+   "y": 460.0
+  },
+  "horizon_y": 505.0,
+  "azimuth": 115,
+  "azimuth_err": 35,
+  "how": "Seaward normal of the south beach (south-east, a judgement), disc left of picture centre. No landmarks.",
+  "altitude": 1.7,
+  "altitude_err": 1.5
+ },
+ "window": {
+  "start": "1908-08-01",
+  "end": "1908-08-31",
+  "why": "Inscribed 'SK. Aug. 1908' (re-read enlarged; last digit is an 8).",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Badende_drenge.jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Inscription 'SK. Aug. 1908.' lower right",
+   "source": "https://commons.wikimedia.org/wiki/File:Badende_drenge.jpg",
+   "supports": {
+    "months": [
+     8
+    ],
+    "after": "1908-08-01",
+    "before": "1908-08-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Boys bathing: summer",
+   "source": "https://commons.wikimedia.org/wiki/File:Badende_drenge.jpg",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No letter or diary found that places Kroyer at Skagen on particular days of August 1908; where he lodged that month was not confirmed.",
+  "'Aug. 1908' may be the month of finishing; he had painted the same motif in the 1890s and could be reworking it.",
+  "Azimuth is not measured.",
+  "\"August 1908\" may be the month he finished the canvas. He had painted the same subject before."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Badende_drenge.jpg",
+   "what_it_supports": "image, date 1908, credit to Johannes Larsen Museet"
+  },
+  {
+   "url": "https://biografiskleksikon.lex.dk/P.S._Kr%C3%B8yer",
+   "what_it_supports": "biography (nothing specific to August 1908)"
+  }
+ ],
+ "artist_dates": "1851-1909",
+ "headline": "Four August evenings at Skagen",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

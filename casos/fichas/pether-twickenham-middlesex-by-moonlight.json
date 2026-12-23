@@ -1,0 +1,108 @@
+{
+ "id": "pether-twickenham-middlesex-by-moonlight",
+ "wikidata": "Q119046484",
+ "title": "Twickenham, Middlesex, by Moonlight",
+ "artist": "Henry Pether",
+ "year_text": "1835",
+ "museum": "Orleans House Gallery",
+ "page_url": "https://en.wikipedia.org/wiki/Twickenham_by_Moonlight",
+ "image": {
+  "local": "datos/img/1280/84/Q119046484.jpg",
+  "commons_file": "Henry Pether (1800-1880) - Twickenham, Middlesex, by Moonlight - LDORL , 00067 - Orleans House Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_-_Twickenham,_Middlesex,_by_Moonlight_-_LDORL_,_00067_-_Orleans_House_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Orleans House Gallery, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The riverside at Twickenham with St Mary's church and Eel Pie Island. A full Moon rises over the reach downstream.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Full disc, warm white, among lit clouds.",
+  "phase": "full"
+ },
+ "source_batch": "S06-pether",
+ "site": {
+  "place": "Twickenham riverside (The Embankment) just upstream of St Mary's Church, looking east-north-east downstream",
+  "observer": {
+   "lat": 51.4459,
+   "lon": -0.3263,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "St Mary's tower on the left and Eel Pie Island on the right; exact spot on the shore is assumed.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Twickenham_by_Moonlight",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   833
+  ],
+  "target": {
+   "x": 840.0,
+   "y": 437.0
+  },
+  "horizon_y": 600.0,
+  "azimuth": 65,
+  "azimuth_err": 15,
+  "how": "Tower bearing from the assumed spot (30-45 deg) plus the 27 deg between tower and Moon in the picture (f about 1000 px). Only one landmark, so the error is large.",
+  "altitude": 9,
+  "altitude_err": 2.5
+ },
+ "window": {
+  "start": "1830-01-01",
+  "end": "1835-12-31",
+  "why": "Painting dated 1835; lower bound is an assumption.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Twickenham_by_Moonlight",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dated 1835",
+   "source": "https://en.wikipedia.org/wiki/Twickenham_by_Moonlight",
+   "supports": {
+    "before": "1835-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Full foliage and laundry out",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Pether repeated a moonlight formula with a full Moon; nothing documents that he painted this sky from nature.",
+  "One landmark only; direction depends on where on the shore he stood.",
+  "Whether the date is signed on the canvas was not confirmed."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Twickenham_by_Moonlight",
+   "what_it_supports": "date 1835, church tower left, Eel Pie Island right"
+  }
+ ],
+ "why_undatable": "The sky is possible: a full Moon can stand there. But Pether used the same low Moon over water in picture after picture, and here only one landmark is certain, the church tower.",
+ "artist_dates": "1800-1880",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,113 @@
+{
+ "id": "grimshaw-view-of-southwark-bridge-at-night",
+ "wikidata": "Q119137738",
+ "title": "View of Southwark Bridge at Night",
+ "artist": "John Atkinson Grimshaw",
+ "year_text": "1882",
+ "museum": "Ashmolean Museum",
+ "page_url": "https://artuk.org/discover/artworks/view-of-southwark-bridge-at-night-141647",
+ "image": {
+  "local": "datos/img/1280/38/Q119137738.jpg",
+  "commons_file": "John Atkinson Grimshaw (1836-1893) - View of Southwark Bridge at Night - WA2005.191 - Ashmolean Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_View_of_Southwark_Bridge_at_Night_-_WA2005.191_-_Ashmolean_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "Ashmolean Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full Moon hangs over Southwark Bridge on a hazy night. The bridge is recognisable, but it is not clear from which bank or in which direction Grimshaw was looking.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full round pale disc with halo in a hazy green sky, well above the bridge.",
+  "phase": "full"
+ },
+ "source_batch": "S04-ciudades",
+ "site": {
+  "place": "North bank of the Thames west of Southwark Bridge, looking downstream (ESE)",
+  "observer": {
+   "lat": 51.5106,
+   "lon": -0.099,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Three-arch bridge matches Rennie's Southwark Bridge. No St Paul's or other tower is firmly identified, so the bank is a reading of the composition: looking downstream, no large dome is expected and the south bank is on the right. The opposite reading (Bankside east of the bridge, looking upstream west) is not excluded.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Southwark_Bridge",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   759
+  ],
+  "target": {
+   "x": 611.0,
+   "y": 198.0
+  },
+  "horizon_y": 490.0,
+  "azimuth": 115,
+  "azimuth_err": 35,
+  "how": "Estimate from the assumed viewpoint: bridge centre bears about 123 deg, Moon is about 100 px (roughly 5 deg) left of it. If he in fact looked upstream the Moon would be near 285 deg instead. Do not treat as a measurement.",
+  "altitude": 15,
+  "altitude_err": 5,
+  "landmarks": [
+   {
+    "name": "Southwark Bridge, left pier (north pier if looking east)",
+    "x": 573.0,
+    "lat": 51.5092,
+    "lon": -0.0943,
+    "source": "https://en.wikipedia.org/wiki/Southwark_Bridge"
+   },
+   {
+    "name": "Southwark Bridge, right pier (south pier if looking east)",
+    "x": 842.0,
+    "lat": 51.5086,
+    "lon": -0.0945,
+    "source": "https://en.wikipedia.org/wiki/Southwark_Bridge"
+   }
+  ]
+ },
+ "window": {
+  "start": "1880-01-01",
+  "end": "1882-12-31",
+  "why": "Signed and dated 1882 (read on the canvas; Art UK gives 1882). Start of window is an assumption about his London visits.",
+  "sources": [
+   {
+    "url": "https://artuk.org/discover/artworks/view-of-southwark-bridge-at-night-141647",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signature with date, lower right, reads 1882.",
+   "source": "https://artuk.org/discover/artworks/view-of-southwark-bridge-at-night-141647",
+   "supports": {
+    "before": "1882-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Bank and viewing direction not established; the two readings differ by about 170 deg.",
+  "The distant square tower (px 963,465) is not identified.",
+  "The other Southwark Bridge case in casos/fichas (1884) places the Moon where it cannot be, so Grimshaw's Moons may be added freely."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://artuk.org/discover/artworks/view-of-southwark-bridge-at-night-141647",
+   "what_it_supports": "Title, 1882, oil on panel 29.3 x 49.5 cm, WA2005.191"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Southwark_Bridge",
+   "what_it_supports": "Southwark Bridge of 1819, three arches, position"
+  }
+ ],
+ "why_undatable": "We could not tell which bank he stood on. One reading points the full Moon east-south-east, the other west-north-west.",
+ "artist_dates": "1836-1893",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}
