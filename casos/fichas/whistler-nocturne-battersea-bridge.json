@@ -1,0 +1,91 @@
+{
+ "id": "whistler-nocturne-battersea-bridge",
+ "wikidata": "Q138461415",
+ "title": "Nocturne: Battersea Bridge",
+ "artist": "James McNeill Whistler",
+ "year_text": "c.1872",
+ "museum": "Freer Gallery of Art, Smithsonian Institution, Washington, D.C.",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/r/wa0002_5699.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Freer Gallery of Art, Smithsonian Institution, Washington, D.C., via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "This pastel on brown paper (Freer Gallery of Art, M.484) is a stylized decorative study for Whistler's 1872 folding screen of Old Battersea Bridge, modeled on Japanese woodblock prints and drawn from memory. Its oversized yellow Moon tucked beneath the bridge deck is a compositional invention rather than a dated sky observation.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Stylized, hugely oversized yellow circular Moon disc tucked directly beneath the sloping bridge deck in a blue pastel study on brown paper (18.4 x 28.1 cm, MacDonald M.484, acc. F1904.64a-c); the 256x256 WikiArt image is horizontally compressed.",
+  "phase": "full"
+ },
+ "source_batch": "R13-puertos-luna",
+ "site": {
+  "place": "River Thames near Old Battersea Bridge, London, United Kingdom",
+  "observer": {
+   "lat": 51.481,
+   "lon": -0.172,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Stylized studio pastel based on Whistler's memories of Old Battersea Bridge and Japanese ukiyo-e bridge prints (Hiroshige), made as a compositional study for his folding screen Blue and Silver: Screen, with Old Battersea Bridge.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nocturne:_Blue_and_Gold_%E2%80%93_Old_Battersea_Bridge",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 210,
+   "y": 81
+  },
+  "horizon_y": 182,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Not applicable: a stylized decorative studio study drawn from memory for a folding screen, not an observation of a real sky.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1872-01-01",
+  "end": "1873-12-31",
+  "why": "Catalogued by Margaret MacDonald (M.484) and the Freer Gallery of Art (F1904.64a-c) as 1872–1873, preparatory for the 1872 folding screen.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nocturne:_Blue_and_Gold_%E2%80%93_Old_Battersea_Bridge",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Pastel on brown paper (18.4 x 28.1 cm, MacDonald M.484, Freer Gallery F1904.64a-c), a compositional study for Whistler's decorative screen Blue and Silver: Screen, with Old Battersea Bridge (1872, Hunterian, Glasgow).",
+   "source": "https://en.wikipedia.org/wiki/Nocturne:_Blue_and_Gold_%E2%80%93_Old_Battersea_Bridge",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Whistler composed his Nocturnes from memory in the studio, and this pastel is explicitly a stylized Japanese-inspired design study for a decorative screen."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Nocturne:_Blue_and_Gold_%E2%80%93_Old_Battersea_Bridge",
+   "what_it_supports": "Whistler's Battersea Bridge nocturnes (c. 1872–1875), studio memory method, and Hiroshige ukiyo-e influence"
+  }
+ ],
+ "why_undatable": "A pastel design for a folding screen. The Moon hangs under the bridge because it looked right there.",
+ "artist_dates": "1834-1903",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

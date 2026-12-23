@@ -1,0 +1,167 @@
+{
+ "id": "grimshaw-southwark-bridge-1884",
+ "wikidata": "Q119139266",
+ "title": "The Thames by Moonlight with Southwark Bridge, London",
+ "artist": "John Atkinson Grimshaw",
+ "year_text": "1884",
+ "museum": "Guildhall Art Gallery",
+ "page_url": "https://en.wikipedia.org/wiki/The_Thames_by_Moonlight_with_Southwark_Bridge",
+ "image": {
+  "local": "datos/img/1280/66/Q119139266.jpg",
+  "commons_file": "John Atkinson Grimshaw (1836-1893) - The Thames by Moonlight with Southwark Bridge, London - 1781 - Guildhall Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_The_Thames_by_Moonlight_with_Southwark_Bridge,_London_-_1781_-_Guildhall_Art_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Guildhall Art Gallery, via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "Southwark Bridge and St Paul's are drawn so exactly that the painting works as a compass. It puts the full Moon in the north-west, well above the bridge. Grimshaw signed the canvas in 1884. In all of 1883 and 1884 the Moon never once stood above the horizon in that direction. It always set further to the left.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Crisp, circular pale-yellow full Moon (10 x 10 px in the undistorted 500x292 museum image) glowing with a pale green halo through broken nocturnal clouds above the left (south) arch of Southwark Bridge.",
+  "phase": "full"
+ },
+ "source_batch": "R14-grimshaw",
+ "site": {
+  "place": "Bankside wharves on the south bank of the Thames, between Cannon Street Railway Bridge and Southwark Bridge, London, England",
+  "observer": {
+   "lat": 51.5075,
+   "lon": -0.0931,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "A riverside brick warehouse recedes along the left (south) edge while Rennie's three-arch cast-iron Southwark Bridge (1819–1913) spans the middle distance and St Paul's Cathedral rises on the right with its twin western towers visible to the left of the dome. Standing on Bankside immediately west of Cannon Street Railway Bridge (~51.5075, -0.0931) excludes the 1866 railway bridge behind the viewer and matches both the horizontal alignment of St Paul's dome between Pier 1 and Pier 2 (predicted ratio 0.76 vs measured 0.78) and the horizontal/vertical angular scale (0.120°/px vs 0.122°/px).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Thames_by_Moonlight_with_Southwark_Bridge",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   749
+  ],
+  "target": {
+   "x": 427.5,
+   "y": 228.3
+  },
+  "horizon_y": 513.0,
+  "azimuth": 314.3,
+  "azimuth_err": 7.0,
+  "how": "From Bankside (51.5075, -0.0931), Southwark Bridge Pier 1 (x=228) lies at 321.6°, St Paul's dome (x=323) at 332.8°, and Pier 2 (x=350) at 336.3°, giving a uniform horizontal scale of 0.120°/px. The Moon (x=167, 61 px left of Pier 1) therefore sits at ~314.3° (NW); the ±7° margin covers ~±50 m variation in Bankside viewpoint.",
+  "altitude": 13.5,
+  "altitude_err": 3.0,
+  "landmarks": [
+   {
+    "name": "Southwark Bridge (1819) south-central pier (Pier 1)",
+    "x": 583.7,
+    "y": 500.2,
+    "height": 10,
+    "lat": 51.5086,
+    "lon": -0.0945,
+    "source": "https://en.wikipedia.org/wiki/Southwark_Bridge"
+   },
+   {
+    "name": "St Paul's Cathedral western towers",
+    "x": 745.0,
+    "y": 389.9,
+    "height": 80,
+    "lat": 51.5138,
+    "lon": -0.0992,
+    "source": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral"
+   },
+   {
+    "name": "St Paul's Cathedral dome cross",
+    "x": 826.9,
+    "y": 333.5,
+    "height": 126,
+    "lat": 51.5138,
+    "lon": -0.0983,
+    "source": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral"
+   },
+   {
+    "name": "Southwark Bridge (1819) north-central pier (Pier 2)",
+    "x": 896.0,
+    "y": 500.2,
+    "height": 10,
+    "lat": 51.5092,
+    "lon": -0.0943,
+    "source": "https://en.wikipedia.org/wiki/Southwark_Bridge"
+   }
+  ]
+ },
+ "window": {
+  "start": "1883-01-01",
+  "end": "1884-12-31",
+  "why": "Signed and dated 1884 (Guildhall Art Gallery, acc. 1781, 75 x 127 cm); Grimshaw made working visits to London in the early 1880s prior to leasing his Chelsea studio in 1885.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Thames_by_Moonlight_with_Southwark_Bridge",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q119139266",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Depicts John Rennie's original three-arch cast-iron Southwark Bridge (opened 1819, demolished 1913–1914).",
+   "source": "https://en.wikipedia.org/wiki/Southwark_Bridge",
+   "supports": {
+    "after": "1819-03-24",
+    "before": "1913-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Gas lamps illuminated along the bridge deck and dark Thames sailing barges moored along Bankside; no seasonal foliage or weather clues.",
+   "source": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_The_Thames_by_Moonlight_with_Southwark_Bridge,_London_-_1781_-_Guildhall_Art_Gallery.jpg",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Grimshaw is documented as relying on photography/camera obscura for architectural outlines while adding trademark moonlit skies in the studio.",
+  "The exact wharf along Bankside is inferred from landmark alignment rather than letters or sketches (~±50 m uncertainty).",
+  "No seasonal clues narrow the 1883–1884 window to specific months."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Thames_by_Moonlight_with_Southwark_Bridge",
+   "what_it_supports": "1884 date, 75 x 127 cm dimensions, Guildhall Art Gallery collection (acquired 1967), St Paul's and Southwark Bridge subject"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q119139266",
+   "what_it_supports": "Wikidata record and accession 1781"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_The_Thames_by_Moonlight_with_Southwark_Bridge,_London_-_1781_-_Guildhall_Art_Gallery.jpg",
+   "what_it_supports": "Undistorted 500x292 museum image"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Southwark_Bridge",
+   "what_it_supports": "Southwark Bridge coordinates (51.5089, -0.0944) and 1819–1913 three-arch history"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral",
+   "what_it_supports": "St Paul's Cathedral coordinates (51.5138, -0.0983) and 111 m height"
+  }
+ ],
+ "headline": "The Moon had already set",
+ "artist_dates": "1836-1893",
+ "real_sky": {
+  "ut": "1884-09-05T21:00Z",
+  "lat": 51.5075,
+  "lon": -0.0931,
+  "az": 325,
+  "alt": 10,
+  "fov": 55,
+  "ground": "water",
+  "caption": "The real sky over Southwark Bridge on 5 September 1884, an evening of full Moon. The Moon was in the south-east, behind the viewer."
+ },
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

@@ -1,0 +1,321 @@
+{
+ "id": "bille-helsingor-1876",
+ "computed_at": "2026-12-23T22:13",
+ "constraint": {
+  "lat": 56.0362,
+  "lon": 12.6152,
+  "start": "1876-01-01",
+  "end": "1876-12-31",
+  "body": "moon",
+  "az": 104.3,
+  "az_tol": 12.57338458808923,
+  "alt": [
+   4.217078599837775,
+   12.982921400162224
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 104.3,
+  "alt": 8.6,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.26,
+  "scale_px_per_deg": 9.29,
+  "field_of_view_deg": 100.5,
+  "residuals_deg": [
+   0.26,
+   -0.26
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 11,
+ "n_after_clues": 11,
+ "lunations": [
+  [
+   "1876-02-11"
+  ],
+  [
+   "1876-03-09",
+   "1876-03-10",
+   "1876-03-11"
+  ],
+  [
+   "1876-04-08"
+  ],
+  [
+   "1876-09-03",
+   "1876-09-04",
+   "1876-09-05"
+  ],
+  [
+   "1876-10-01",
+   "1876-10-02",
+   "1876-10-03"
+  ]
+ ],
+ "runs": [
+  [
+   "1876-02-11",
+   "1876-02-11",
+   1
+  ],
+  [
+   "1876-03-09",
+   "1876-03-11",
+   3
+  ],
+  [
+   "1876-04-08",
+   "1876-04-08",
+   1
+  ],
+  [
+   "1876-09-03",
+   "1876-09-05",
+   3
+  ],
+  [
+   "1876-10-01",
+   "1876-10-03",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1876-03-10",
+   "date_julian": "1876-02-27",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:08",
+   "az": 102.1,
+   "alt": 8.75,
+   "sun_alt": -14.4,
+   "phase": 186.6,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1876-03-10T18:45Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Signed and dated 'Carl Bille 1876' in lower right corner.",
+    "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1876-10-02",
+   "date_julian": "1876-09-20",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:46",
+   "az": 104.9,
+   "alt": 10.62,
+   "sun_alt": -8.4,
+   "phase": 171.3,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1876-10-02T17:39Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Signed and dated 'Carl Bille 1876' in lower right corner.",
+    "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1876-09-04",
+   "date_julian": "1876-08-23",
+   "lmt_start": "19:30",
+   "lmt_mid": "20:02",
+   "lmt_end": "20:34",
+   "az": 109.1,
+   "alt": 8.74,
+   "sun_alt": -10.1,
+   "phase": 190.6,
+   "illum": 0.99,
+   "minutes": 66,
+   "ut_mid": "1876-09-04T19:11Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Signed and dated 'Carl Bille 1876' in lower right corner.",
+    "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1876-09-05",
+   "date_julian": "1876-08-24",
+   "lmt_start": "19:38",
+   "lmt_mid": "20:08",
+   "lmt_end": "20:36",
+   "az": 98.1,
+   "alt": 9.12,
+   "sun_alt": -11.2,
+   "phase": 202.5,
+   "illum": 0.96,
+   "minutes": 60,
+   "ut_mid": "1876-09-05T19:17Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Signed and dated 'Carl Bille 1876' in lower right corner.",
+    "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1876-02-11",
+   "date_julian": "1876-01-30",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:46",
+   "lmt_end": "21:10",
+   "az": 97.1,
+   "alt": 9.73,
+   "sun_alt": -31.8,
+   "phase": 207.3,
+   "illum": 0.94,
+   "minutes": 52,
+   "ut_mid": "1876-02-11T19:55Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Signed and dated 'Carl Bille 1876' in lower right corner.",
+    "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1876-03-11",
+   "date_julian": "1876-02-28",
+   "lmt_start": "20:28",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:12",
+   "az": 111.9,
+   "alt": 6.95,
+   "sun_alt": -23.5,
+   "phase": 199.5,
+   "illum": 0.97,
+   "minutes": 46,
+   "ut_mid": "1876-03-11T19:59Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Signed and dated 'Carl Bille 1876' in lower right corner.",
+    "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1876-10-03",
+   "date_julian": "1876-09-21",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:52",
+   "az": 94.3,
+   "alt": 11.31,
+   "sun_alt": -10.1,
+   "phase": 183.5,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1876-10-03T17:49Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Signed and dated 'Carl Bille 1876' in lower right corner.",
+    "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1876-10-01",
+   "date_julian": "1876-09-19",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:28",
+   "az": 115.5,
+   "alt": 9.76,
+   "sun_alt": -6.9,
+   "phase": 159.3,
+   "illum": 0.97,
+   "minutes": 14,
+   "ut_mid": "1876-10-01T17:31Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Signed and dated 'Carl Bille 1876' in lower right corner.",
+    "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1876-03-09",
+   "date_julian": "1876-02-26",
+   "lmt_start": "18:34",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:40",
+   "az": 95.8,
+   "alt": 12.69,
+   "sun_alt": -6.7,
+   "phase": 173.4,
+   "illum": 1.0,
+   "minutes": 8,
+   "ut_mid": "1876-03-09T17:47Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Signed and dated 'Carl Bille 1876' in lower right corner.",
+    "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1876-09-03",
+   "date_julian": "1876-08-22",
+   "lmt_start": "19:34",
+   "lmt_mid": "19:38",
+   "lmt_end": "19:42",
+   "az": 116.0,
+   "alt": 5.86,
+   "sun_alt": -6.7,
+   "phase": 178.8,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1876-09-03T18:47Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Signed and dated 'Carl Bille 1876' in lower right corner.",
+    "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1876-04-08",
+   "date_julian": "1876-03-27",
+   "lmt_start": "19:38",
+   "lmt_mid": "19:40",
+   "lmt_end": "19:42",
+   "az": 116.4,
+   "alt": 5.45,
+   "sun_alt": -6.4,
+   "phase": 179.6,
+   "illum": 1.0,
+   "minutes": 6,
+   "ut_mid": "1876-04-08T18:49Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Signed and dated 'Carl Bille 1876' in lower right corner.",
+    "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural…"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 61,
+  "expected_by_chance": 11.4,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "shortlist"
+}

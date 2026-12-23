@@ -1,0 +1,1086 @@
+{
+ "id": "turner-petworth-tillington",
+ "computed_at": "2026-12-23T22:13",
+ "constraint": {
+  "lat": 50.9881,
+  "lon": -0.611,
+  "start": "1827-10-01",
+  "end": "1828-07-31",
+  "body": "sun",
+  "az": 268.0,
+  "az_tol": 8.0,
+  "alt": [
+   -0.5,
+   7.5
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 54,
+ "n_after_clues": 11,
+ "lunations": [
+  [
+   "1827-10-01",
+   "1827-10-02",
+   "1827-10-03",
+   "1827-10-04",
+   "1827-10-05",
+   "1827-10-06",
+   "1827-10-07",
+   "1827-10-08",
+   "1827-10-09",
+   "1827-10-10",
+   "1827-10-11"
+  ]
+ ],
+ "runs": [
+  [
+   "1827-10-01",
+   "1827-10-11",
+   11
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1827-10-01",
+   "date_julian": "1827-09-19",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:26",
+   "lmt_end": "17:40",
+   "az": 263.4,
+   "alt": 1.67,
+   "sun_alt": 1.7,
+   "phase": 137.4,
+   "illum": 0.87,
+   "minutes": 32,
+   "ut_mid": "1827-10-01T17:28Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1827-10-02",
+   "date_julian": "1827-09-20",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:38",
+   "az": 262.9,
+   "alt": 1.63,
+   "sun_alt": 1.6,
+   "phase": 150.3,
+   "illum": 0.93,
+   "minutes": 30,
+   "ut_mid": "1827-10-02T17:26Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1827-10-03",
+   "date_julian": "1827-09-21",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:36",
+   "az": 262.7,
+   "alt": 1.31,
+   "sun_alt": 1.3,
+   "phase": 163.0,
+   "illum": 0.98,
+   "minutes": 26,
+   "ut_mid": "1827-10-03T17:26Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1827-10-04",
+   "date_julian": "1827-09-22",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:34",
+   "az": 262.5,
+   "alt": 1.0,
+   "sun_alt": 1.0,
+   "phase": 175.5,
+   "illum": 1.0,
+   "minutes": 24,
+   "ut_mid": "1827-10-04T17:26Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1827-10-05",
+   "date_julian": "1827-09-23",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:32",
+   "az": 262.3,
+   "alt": 0.7,
+   "sun_alt": 0.7,
+   "phase": 187.8,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1827-10-05T17:26Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1827-10-06",
+   "date_julian": "1827-09-24",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:30",
+   "az": 261.8,
+   "alt": 0.67,
+   "sun_alt": 0.7,
+   "phase": 199.7,
+   "illum": 0.97,
+   "minutes": 18,
+   "ut_mid": "1827-10-06T17:24Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1827-10-07",
+   "date_julian": "1827-09-25",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:28",
+   "az": 261.6,
+   "alt": 0.37,
+   "sun_alt": 0.4,
+   "phase": 211.3,
+   "illum": 0.93,
+   "minutes": 16,
+   "ut_mid": "1827-10-07T17:24Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1827-10-08",
+   "date_julian": "1827-09-26",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:26",
+   "az": 261.4,
+   "alt": 0.08,
+   "sun_alt": 0.1,
+   "phase": 222.7,
+   "illum": 0.87,
+   "minutes": 12,
+   "ut_mid": "1827-10-08T17:24Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1827-10-09",
+   "date_julian": "1827-09-27",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:24",
+   "az": 260.8,
+   "alt": 0.06,
+   "sun_alt": 0.1,
+   "phase": 233.8,
+   "illum": 0.8,
+   "minutes": 10,
+   "ut_mid": "1827-10-09T17:22Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1827-10-10",
+   "date_julian": "1827-09-28",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:20",
+   "az": 260.6,
+   "alt": -0.22,
+   "sun_alt": -0.2,
+   "phase": 244.8,
+   "illum": 0.71,
+   "minutes": 4,
+   "ut_mid": "1827-10-10T17:22Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1827-10-11",
+   "date_julian": "1827-09-29",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:18",
+   "az": 260.1,
+   "alt": -0.24,
+   "sun_alt": -0.2,
+   "phase": 255.6,
+   "illum": 0.62,
+   "minutes": 2,
+   "ut_mid": "1827-10-11T17:20Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1828-03-23",
+   "date_julian": "1828-03-11",
+   "lmt_start": "17:26",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:18",
+   "az": 267.9,
+   "alt": 3.47,
+   "sun_alt": 3.5,
+   "phase": 93.5,
+   "illum": 0.53,
+   "minutes": 54,
+   "ut_mid": "1828-03-23T17:54Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-24",
+   "date_julian": "1828-03-12",
+   "lmt_start": "17:28",
+   "lmt_mid": "17:54",
+   "lmt_end": "18:20",
+   "az": 268.6,
+   "alt": 3.42,
+   "sun_alt": 3.4,
+   "phase": 104.4,
+   "illum": 0.62,
+   "minutes": 54,
+   "ut_mid": "1828-03-24T17:56Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-22",
+   "date_julian": "1828-03-10",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:18",
+   "az": 267.6,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 82.6,
+   "illum": 0.44,
+   "minutes": 56,
+   "ut_mid": "1828-03-22T17:54Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-25",
+   "date_julian": "1828-03-13",
+   "lmt_start": "17:30",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:22",
+   "az": 269.3,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 115.4,
+   "illum": 0.71,
+   "minutes": 54,
+   "ut_mid": "1828-03-25T17:58Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-21",
+   "date_julian": "1828-03-09",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:16",
+   "az": 266.9,
+   "alt": 3.28,
+   "sun_alt": 3.3,
+   "phase": 71.4,
+   "illum": 0.34,
+   "minutes": 54,
+   "ut_mid": "1828-03-21T17:52Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-26",
+   "date_julian": "1828-03-14",
+   "lmt_start": "17:32",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:24",
+   "az": 270.0,
+   "alt": 3.3,
+   "sun_alt": 3.3,
+   "phase": 126.3,
+   "illum": 0.8,
+   "minutes": 54,
+   "ut_mid": "1828-03-26T18:00Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-20",
+   "date_julian": "1828-03-08",
+   "lmt_start": "17:22",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:14",
+   "az": 266.2,
+   "alt": 3.33,
+   "sun_alt": 3.3,
+   "phase": 60.0,
+   "illum": 0.25,
+   "minutes": 54,
+   "ut_mid": "1828-03-20T17:50Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-27",
+   "date_julian": "1828-03-15",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:26",
+   "az": 270.7,
+   "alt": 3.25,
+   "sun_alt": 3.2,
+   "phase": 137.4,
+   "illum": 0.87,
+   "minutes": 54,
+   "ut_mid": "1828-03-27T18:02Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-19",
+   "date_julian": "1828-03-07",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:12",
+   "az": 265.5,
+   "alt": 3.38,
+   "sun_alt": 3.4,
+   "phase": 48.3,
+   "illum": 0.17,
+   "minutes": 54,
+   "ut_mid": "1828-03-19T17:48Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-28",
+   "date_julian": "1828-03-16",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:24",
+   "az": 271.0,
+   "alt": 3.49,
+   "sun_alt": 3.5,
+   "phase": 148.7,
+   "illum": 0.93,
+   "minutes": 52,
+   "ut_mid": "1828-03-28T18:02Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-18",
+   "date_julian": "1828-03-06",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:10",
+   "az": 265.2,
+   "alt": 3.13,
+   "sun_alt": 3.1,
+   "phase": 36.3,
+   "illum": 0.1,
+   "minutes": 52,
+   "ut_mid": "1828-03-18T17:48Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-29",
+   "date_julian": "1828-03-17",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:24",
+   "az": 271.3,
+   "alt": 3.73,
+   "sun_alt": 3.7,
+   "phase": 160.2,
+   "illum": 0.97,
+   "minutes": 50,
+   "ut_mid": "1828-03-29T18:02Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-17",
+   "date_julian": "1828-03-05",
+   "lmt_start": "17:22",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:10",
+   "az": 264.9,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 23.8,
+   "illum": 0.04,
+   "minutes": 50,
+   "ut_mid": "1828-03-17T17:48Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-30",
+   "date_julian": "1828-03-18",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:22",
+   "az": 271.6,
+   "alt": 3.98,
+   "sun_alt": 4.0,
+   "phase": 171.9,
+   "illum": 0.99,
+   "minutes": 46,
+   "ut_mid": "1828-03-30T18:02Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-16",
+   "date_julian": "1828-03-04",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:08",
+   "az": 264.6,
+   "alt": 2.63,
+   "sun_alt": 2.6,
+   "phase": 11.0,
+   "illum": 0.01,
+   "minutes": 46,
+   "ut_mid": "1828-03-16T17:48Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-31",
+   "date_julian": "1828-03-19",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:20",
+   "az": 271.9,
+   "alt": 4.22,
+   "sun_alt": 4.2,
+   "phase": 183.8,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1828-03-31T18:02Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-15",
+   "date_julian": "1828-03-03",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:06",
+   "az": 264.3,
+   "alt": 2.39,
+   "sun_alt": 2.4,
+   "phase": 357.8,
+   "illum": 0.0,
+   "minutes": 44,
+   "ut_mid": "1828-03-15T17:48Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-01",
+   "date_julian": "1828-03-20",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:18",
+   "az": 272.2,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 196.1,
+   "illum": 0.98,
+   "minutes": 38,
+   "ut_mid": "1828-04-01T18:02Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-14",
+   "date_julian": "1828-03-02",
+   "lmt_start": "17:26",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:04",
+   "az": 264.0,
+   "alt": 2.14,
+   "sun_alt": 2.1,
+   "phase": 344.3,
+   "illum": 0.02,
+   "minutes": 40,
+   "ut_mid": "1828-03-14T17:48Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-02",
+   "date_julian": "1828-03-21",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:16",
+   "az": 272.6,
+   "alt": 4.71,
+   "sun_alt": 4.7,
+   "phase": 208.5,
+   "illum": 0.94,
+   "minutes": 36,
+   "ut_mid": "1828-04-02T18:02Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-13",
+   "date_julian": "1828-03-01",
+   "lmt_start": "17:28",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:02",
+   "az": 263.7,
+   "alt": 1.9,
+   "sun_alt": 1.9,
+   "phase": 330.7,
+   "illum": 0.06,
+   "minutes": 36,
+   "ut_mid": "1828-03-13T17:48Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-03",
+   "date_julian": "1828-03-22",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:16",
+   "az": 272.9,
+   "alt": 4.95,
+   "sun_alt": 4.9,
+   "phase": 221.1,
+   "illum": 0.88,
+   "minutes": 34,
+   "ut_mid": "1828-04-03T18:02Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-12",
+   "date_julian": "1828-02-29",
+   "lmt_start": "17:30",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:00",
+   "az": 263.4,
+   "alt": 1.66,
+   "sun_alt": 1.7,
+   "phase": 317.0,
+   "illum": 0.13,
+   "minutes": 32,
+   "ut_mid": "1828-03-12T17:48Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-04",
+   "date_julian": "1828-03-23",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:14",
+   "az": 273.2,
+   "alt": 5.19,
+   "sun_alt": 5.2,
+   "phase": 233.9,
+   "illum": 0.79,
+   "minutes": 30,
+   "ut_mid": "1828-04-04T18:02Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-11",
+   "date_julian": "1828-02-28",
+   "lmt_start": "17:32",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:00",
+   "az": 263.1,
+   "alt": 1.42,
+   "sun_alt": 1.4,
+   "phase": 303.4,
+   "illum": 0.22,
+   "minutes": 30,
+   "ut_mid": "1828-03-11T17:48Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-05",
+   "date_julian": "1828-03-24",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:12",
+   "az": 273.4,
+   "alt": 5.43,
+   "sun_alt": 5.4,
+   "phase": 246.9,
+   "illum": 0.7,
+   "minutes": 26,
+   "ut_mid": "1828-04-05T18:02Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-10",
+   "date_julian": "1828-02-27",
+   "lmt_start": "17:32",
+   "lmt_mid": "17:46",
+   "lmt_end": "17:58",
+   "az": 262.8,
+   "alt": 1.18,
+   "sun_alt": 1.2,
+   "phase": 289.9,
+   "illum": 0.33,
+   "minutes": 28,
+   "ut_mid": "1828-03-10T17:48Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-06",
+   "date_julian": "1828-03-25",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:10",
+   "az": 273.7,
+   "alt": 5.67,
+   "sun_alt": 5.7,
+   "phase": 260.0,
+   "illum": 0.59,
+   "minutes": 22,
+   "ut_mid": "1828-04-06T18:02Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-09",
+   "date_julian": "1828-02-26",
+   "lmt_start": "17:34",
+   "lmt_mid": "17:46",
+   "lmt_end": "17:56",
+   "az": 262.5,
+   "alt": 0.94,
+   "sun_alt": 0.9,
+   "phase": 276.7,
+   "illum": 0.44,
+   "minutes": 24,
+   "ut_mid": "1828-03-09T17:48Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-07",
+   "date_julian": "1828-03-26",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:10",
+   "az": 274.0,
+   "alt": 5.91,
+   "sun_alt": 5.9,
+   "phase": 273.3,
+   "illum": 0.47,
+   "minutes": 22,
+   "ut_mid": "1828-04-07T18:02Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-08",
+   "date_julian": "1828-02-25",
+   "lmt_start": "17:36",
+   "lmt_mid": "17:46",
+   "lmt_end": "17:54",
+   "az": 262.2,
+   "alt": 0.71,
+   "sun_alt": 0.7,
+   "phase": 263.7,
+   "illum": 0.55,
+   "minutes": 20,
+   "ut_mid": "1828-03-08T17:48Z",
+   "fit": 0.72,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-08",
+   "date_julian": "1828-03-27",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:08",
+   "az": 274.3,
+   "alt": 6.15,
+   "sun_alt": 6.2,
+   "phase": 286.5,
+   "illum": 0.36,
+   "minutes": 18,
+   "ut_mid": "1828-04-08T18:02Z",
+   "fit": 0.74,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-07",
+   "date_julian": "1828-02-24",
+   "lmt_start": "17:38",
+   "lmt_mid": "17:46",
+   "lmt_end": "17:52",
+   "az": 261.9,
+   "alt": 0.48,
+   "sun_alt": 0.5,
+   "phase": 251.0,
+   "illum": 0.66,
+   "minutes": 16,
+   "ut_mid": "1828-03-07T17:48Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-09",
+   "date_julian": "1828-03-28",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:06",
+   "az": 274.6,
+   "alt": 6.39,
+   "sun_alt": 6.4,
+   "phase": 299.8,
+   "illum": 0.25,
+   "minutes": 14,
+   "ut_mid": "1828-04-09T18:02Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-06",
+   "date_julian": "1828-02-23",
+   "lmt_start": "17:38",
+   "lmt_mid": "17:44",
+   "lmt_end": "17:50",
+   "az": 261.2,
+   "alt": 0.52,
+   "sun_alt": 0.5,
+   "phase": 238.5,
+   "illum": 0.76,
+   "minutes": 14,
+   "ut_mid": "1828-03-06T17:46Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-10",
+   "date_julian": "1828-03-29",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:04",
+   "az": 274.9,
+   "alt": 6.63,
+   "sun_alt": 6.6,
+   "phase": 313.1,
+   "illum": 0.16,
+   "minutes": 10,
+   "ut_mid": "1828-04-10T18:02Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-05",
+   "date_julian": "1828-02-22",
+   "lmt_start": "17:40",
+   "lmt_mid": "17:44",
+   "lmt_end": "17:48",
+   "az": 261.0,
+   "alt": 0.3,
+   "sun_alt": 0.3,
+   "phase": 226.3,
+   "illum": 0.85,
+   "minutes": 10,
+   "ut_mid": "1828-03-05T17:46Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-11",
+   "date_julian": "1828-03-30",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:04",
+   "az": 275.2,
+   "alt": 6.87,
+   "sun_alt": 6.9,
+   "phase": 326.2,
+   "illum": 0.08,
+   "minutes": 10,
+   "ut_mid": "1828-04-11T18:02Z",
+   "fit": 0.9,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-04",
+   "date_julian": "1828-02-21",
+   "lmt_start": "17:42",
+   "lmt_mid": "17:46",
+   "lmt_end": "17:48",
+   "az": 261.1,
+   "alt": -0.18,
+   "sun_alt": -0.2,
+   "phase": 214.3,
+   "illum": 0.91,
+   "minutes": 8,
+   "ut_mid": "1828-03-04T17:48Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-12",
+   "date_julian": "1828-03-31",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:02",
+   "az": 275.5,
+   "alt": 7.11,
+   "sun_alt": 7.1,
+   "phase": 339.2,
+   "illum": 0.03,
+   "minutes": 6,
+   "ut_mid": "1828-04-12T18:02Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-03",
+   "date_julian": "1828-02-20",
+   "lmt_start": "17:42",
+   "lmt_mid": "17:44",
+   "lmt_end": "17:46",
+   "az": 260.4,
+   "alt": -0.15,
+   "sun_alt": -0.1,
+   "phase": 202.5,
+   "illum": 0.96,
+   "minutes": 6,
+   "ut_mid": "1828-03-03T17:46Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-04-13",
+   "date_julian": "1828-04-01",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:00",
+   "az": 275.8,
+   "alt": 7.34,
+   "sun_alt": 7.3,
+   "phase": 352.0,
+   "illum": 0.0,
+   "minutes": 2,
+   "ut_mid": "1828-04-13T18:02Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  },
+  {
+   "date": "1828-03-02",
+   "date_julian": "1828-02-19",
+   "lmt_start": "17:44",
+   "lmt_mid": "17:44",
+   "lmt_end": "17:44",
+   "az": 260.1,
+   "alt": -0.37,
+   "sun_alt": -0.4,
+   "phase": 190.8,
+   "illum": 0.99,
+   "minutes": 2,
+   "ut_mid": "1828-03-02T17:46Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Turner's stay at Petworth almost certainly took place in October and November 1827."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 306,
+  "expected_by_chance": 79.6,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.83,
+ "confidence": "shortlist"
+}

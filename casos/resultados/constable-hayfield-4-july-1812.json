@@ -1,0 +1,67 @@
+{
+ "id": "constable-hayfield-4-july-1812",
+ "computed_at": "2026-12-23T22:13",
+ "constraint": {
+  "lat": 51.9759,
+  "lon": 1.0168,
+  "start": "1812-07-04",
+  "end": "1812-07-04",
+  "body": "sun",
+  "az": 300.0,
+  "az_tol": 35.0,
+  "alt": [
+   -0.5,
+   11.0
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 1,
+ "n_after_clues": 1,
+ "lunations": [
+  [
+   "1812-07-04"
+  ]
+ ],
+ "runs": [
+  [
+   "1812-07-04",
+   "1812-07-04",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1812-07-04",
+   "date_julian": "1812-06-22",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:24",
+   "az": 302.0,
+   "alt": 4.74,
+   "sun_alt": 4.7,
+   "phase": 309.6,
+   "illum": 0.18,
+   "minutes": 94,
+   "ut_mid": "1812-07-04T19:33Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 2,
+  "expected_by_chance": 1.0,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.0,
+ "confidence": "shortlist"
+}

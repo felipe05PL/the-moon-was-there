@@ -1,0 +1,262 @@
+{
+ "id": "buysse-ghent-canal-spring-1902",
+ "computed_at": "2026-12-23T22:13",
+ "constraint": {
+  "lat": 51.093,
+  "lon": 3.727,
+  "start": "1902-03-01",
+  "end": "1902-06-21",
+  "body": "moon",
+  "az": 112.0,
+  "az_tol": 20.0,
+  "alt": [
+   6.0,
+   18.0
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 10,
+ "n_after_clues": 9,
+ "lunations": [
+  [
+   "1902-03-22",
+   "1902-03-23",
+   "1902-03-24",
+   "1902-03-25"
+  ],
+  [
+   "1902-04-21",
+   "1902-04-22",
+   "1902-04-23",
+   "1902-04-24"
+  ],
+  [
+   "1902-05-22"
+  ]
+ ],
+ "runs": [
+  [
+   "1902-03-22",
+   "1902-03-25",
+   4
+  ],
+  [
+   "1902-04-21",
+   "1902-04-24",
+   4
+  ],
+  [
+   "1902-05-22",
+   "1902-05-22",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1902-03-23",
+   "date_julian": "1902-03-10",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:04",
+   "az": 111.8,
+   "alt": 13.2,
+   "sun_alt": -11.6,
+   "phase": 176.0,
+   "illum": 1.0,
+   "minutes": 72,
+   "ut_mid": "1902-03-23T19:15Z",
+   "fit": 0.07,
+   "clues_for": [
+    "The painting's title explicitly names spring ('in Spring' / 'in de lente' / 'au printemps'), and the row of canal poplars shows bare to lightly budding crowns…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-03-24",
+   "date_julian": "1902-03-11",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:34",
+   "lmt_end": "21:18",
+   "az": 118.1,
+   "alt": 12.24,
+   "sun_alt": -20.5,
+   "phase": 188.2,
+   "illum": 0.99,
+   "minutes": 90,
+   "ut_mid": "1902-03-24T20:19Z",
+   "fit": 0.2,
+   "clues_for": [
+    "The painting's title explicitly names spring ('in Spring' / 'in de lente' / 'au printemps'), and the row of canal poplars shows bare to lightly budding crowns…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-03-25",
+   "date_julian": "1902-03-12",
+   "lmt_start": "20:58",
+   "lmt_mid": "21:36",
+   "lmt_end": "22:14",
+   "az": 123.7,
+   "alt": 11.15,
+   "sun_alt": -27.9,
+   "phase": 200.1,
+   "illum": 0.97,
+   "minutes": 78,
+   "ut_mid": "1902-03-25T21:21Z",
+   "fit": 0.44,
+   "clues_for": [
+    "The painting's title explicitly names spring ('in Spring' / 'in de lente' / 'au printemps'), and the row of canal poplars shows bare to lightly budding crowns…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-04-22",
+   "date_julian": "1902-04-09",
+   "lmt_start": "19:52",
+   "lmt_mid": "20:22",
+   "lmt_end": "20:50",
+   "az": 125.8,
+   "alt": 9.96,
+   "sun_alt": -10.8,
+   "phase": 180.6,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1902-04-22T20:07Z",
+   "fit": 0.58,
+   "clues_for": [
+    "The painting's title explicitly names spring ('in Spring' / 'in de lente' / 'au printemps'), and the row of canal poplars shows bare to lightly budding crowns…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-04-21",
+   "date_julian": "1902-04-08",
+   "lmt_start": "19:46",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:12",
+   "az": 129.0,
+   "alt": 15.71,
+   "sun_alt": -8.2,
+   "phase": 169.2,
+   "illum": 0.99,
+   "minutes": 28,
+   "ut_mid": "1902-04-21T19:45Z",
+   "fit": 0.7,
+   "clues_for": [
+    "The painting's title explicitly names spring ('in Spring' / 'in de lente' / 'au printemps'), and the row of canal poplars shows bare to lightly budding crowns…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-04-23",
+   "date_julian": "1902-04-10",
+   "lmt_start": "20:56",
+   "lmt_mid": "21:14",
+   "lmt_end": "21:30",
+   "az": 128.6,
+   "alt": 8.23,
+   "sun_alt": -16.6,
+   "phase": 192.1,
+   "illum": 0.99,
+   "minutes": 36,
+   "ut_mid": "1902-04-23T20:59Z",
+   "fit": 0.77,
+   "clues_for": [
+    "The painting's title explicitly names spring ('in Spring' / 'in de lente' / 'au printemps'), and the row of canal poplars shows bare to lightly budding crowns…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-04-24",
+   "date_julian": "1902-04-11",
+   "lmt_start": "21:58",
+   "lmt_mid": "22:04",
+   "lmt_end": "22:10",
+   "az": 130.4,
+   "alt": 6.78,
+   "sun_alt": -21.0,
+   "phase": 203.4,
+   "illum": 0.96,
+   "minutes": 14,
+   "ut_mid": "1902-04-24T21:49Z",
+   "fit": 0.91,
+   "clues_for": [
+    "The painting's title explicitly names spring ('in Spring' / 'in de lente' / 'au printemps'), and the row of canal poplars shows bare to lightly budding crowns…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-05-22",
+   "date_julian": "1902-05-09",
+   "lmt_start": "20:50",
+   "lmt_mid": "20:52",
+   "lmt_end": "20:52",
+   "az": 131.8,
+   "alt": 6.42,
+   "sun_alt": -7.3,
+   "phase": 184.5,
+   "illum": 1.0,
+   "minutes": 4,
+   "ut_mid": "1902-05-22T20:37Z",
+   "fit": 0.97,
+   "clues_for": [
+    "The painting's title explicitly names spring ('in Spring' / 'in de lente' / 'au printemps'), and the row of canal poplars shows bare to lightly budding crowns…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-03-22",
+   "date_julian": "1902-03-09",
+   "lmt_start": "18:52",
+   "lmt_mid": "18:52",
+   "lmt_end": "18:52",
+   "az": 110.8,
+   "alt": 17.92,
+   "sun_alt": -6.0,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 2,
+   "ut_mid": "1902-03-22T18:37Z",
+   "fit": 0.99,
+   "clues_for": [
+    "The painting's title explicitly names spring ('in Spring' / 'in de lente' / 'au printemps'), and the row of canal poplars shows bare to lightly budding crowns…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-06-21",
+   "date_julian": "1902-06-08",
+   "lmt_start": "21:12",
+   "lmt_mid": "21:12",
+   "lmt_end": "21:12",
+   "az": 131.8,
+   "alt": 6.34,
+   "sun_alt": -6.1,
+   "phase": 188.5,
+   "illum": 0.99,
+   "minutes": 2,
+   "ut_mid": "1902-06-21T20:57Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "The painting's title explicitly names spring ('in Spring' / 'in de lente' / 'au printemps'), and the row of canal poplars shows bare to lightly budding crowns…"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 20,
+  "expected_by_chance": 9.9,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.31,
+ "confidence": "shortlist"
+}

@@ -1,0 +1,148 @@
+{
+ "id": "grimshaw-park-row-1882",
+ "wikidata": "Q119137392",
+ "title": "Park Row, Leeds",
+ "artist": "John Atkinson Grimshaw",
+ "year_text": "1882",
+ "museum": "Leeds Art Gallery",
+ "page_url": "https://en.wikipedia.org/wiki/Park_Row,_Leeds_(painting)",
+ "image": {
+  "local": "datos/img/1280/92/Q119137392.jpg",
+  "commons_file": "John Atkinson Grimshaw (1836-1893) - Park Row, Leeds - LEEAG.PA.1987.0019 - Leeds Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Park_Row,_Leeds_-_LEEAG.PA.1987.0019_-_Leeds_Art_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Leeds Art Gallery, via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "Park Row runs almost due north. Grimshaw painted its bank, its hall and the spire of St Anne's as a commission in 1882, and hung a full Moon to the left of the spire. From Leeds the Moon can never be there. All through 1882 it was at least thirteen degrees below the ground whenever it passed the north.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright pale-yellow circular full Moon with a broad bluish-green halo breaking through dark nocturnal clouds high on the upper left, above Philosophical Hall and to the left of St Anne's Church spire. The 256x256 WikiArt thumbnail stretches the 76.2 x 63.5 cm portrait canvas horizontally (~1.2x), making the disc measure ~7 x 6 px.",
+  "phase": "full"
+ },
+ "source_batch": "R14-grimshaw",
+ "site": {
+  "place": "Park Row looking north near City Square, just south of Bond Street and Philosophical Hall, Leeds, West Yorkshire, England",
+  "observer": {
+   "lat": 53.79725,
+   "lon": -1.5473,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "The street looks north up Park Row with Sir George Gilbert Scott's Gothic Beckett's Bank (1863–1867, corner of Park Row and Bond Street) on the east (right) side, the projecting classical portico of Philosophical Hall (rebuilt 1862, 33 Park Row) on the west (left) side, and the spire of original St Anne's Church (1838–1904) straight ahead at the north end of the street.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Park_Row,_Leeds_(painting)",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1535
+  ],
+  "target": {
+   "x": 160.0,
+   "y": 413.7
+  },
+  "horizon_y": 1139.3,
+  "azimuth": 356.0,
+  "azimuth_err": 10.0,
+  "how": "Park Row runs nearly due north (bearing ~6° from City Square 53.79639, -1.54750 up past 33 Park Row toward the old St Anne's site at ~53.8001, -1.5468). With St Anne's spire at x=70 (~6°) and Beckett's Bank corner at x=223 (~28°–32°), the Moon at x=32 (38 px left of the spire) sits around ~356°–360° (virtually due north), recorded here to document its studio impossibility.",
+  "altitude": 18.0,
+  "altitude_err": 6.0,
+  "landmarks": [
+   {
+    "name": "Original St Anne's Church (1838–1904) spire tip",
+    "x": 350.0,
+    "lat": 53.8001,
+    "lon": -1.5468,
+    "source": "https://en.wikipedia.org/wiki/Leeds_Cathedral"
+   },
+   {
+    "name": "Beckett's Bank corner (Park Row and Bond Street, 1867–1964)",
+    "x": 1115.0,
+    "lat": 53.7978,
+    "lon": -1.5468,
+    "source": "https://en.wikipedia.org/wiki/Park_Row,_Leeds"
+   },
+   {
+    "name": "Philosophical Hall portico (33 Park Row, west side)",
+    "x": 235.0,
+    "lat": 53.79795,
+    "lon": -1.5472,
+    "source": "https://en.wikipedia.org/wiki/Park_Row,_Leeds"
+   }
+  ]
+ },
+ "window": {
+  "start": "1882-01-01",
+  "end": "1882-12-31",
+  "why": "Painted in 1882 on commission from the directors of Beckett's Bank and reviewed in The Leeds Mercury upon completion (Leeds Art Gallery, LEEAG.PA.1987.0019).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Park_Row,_Leeds_(painting)",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q119137392",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Commissioned by Beckett's Bank (built 1863–1867, demolished 1964) and shows original St Anne's Church (built 1838, demolished 1900–1904) and Philosophical Hall (rebuilt 1862, demolished 1966).",
+   "source": "https://en.wikipedia.org/wiki/Park_Row,_Leeds_(painting)",
+   "supports": {
+    "after": "1867-01-01",
+    "before": "1900-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Wet pavements and overcast nocturnal sky; no seasonal foliage or snow visible.",
+   "source": "https://en.wikipedia.org/wiki/Park_Row,_Leeds_(painting)",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The full Moon sits virtually due north (~356°) at ~18° elevation over Leeds (53.8° N), a well-known studio composition rather than an observed sky.",
+  "The 256x256 WikiArt image stretches the 76.2 x 63.5 cm portrait canvas horizontally by ~1.2x.",
+  "All three main historic landmarks have been demolished, and the exact height of the 1838 St Anne's spire is unverified, widening altitude uncertainty."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Park_Row,_Leeds_(painting)",
+   "what_it_supports": "1882 date, 76.2 x 63.5 cm dimensions, Beckett's Bank commission, Leeds Art Gallery collection, landmarks"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Park_Row,_Leeds",
+   "what_it_supports": "Park Row street orientation, Beckett's Bank and Philosophical Hall history"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Leeds_Cathedral",
+   "what_it_supports": "Original St Anne's Church (1838) site at north end of Park Row / Cookridge Street and demolition ~1900–1904"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q119137392",
+   "what_it_supports": "Wikidata record for Park Row, Leeds (1882)"
+  }
+ ],
+ "headline": "A Moon in the north",
+ "artist_dates": "1836-1893",
+ "real_sky": {
+  "ut": "1882-11-25T20:30Z",
+  "lat": 53.7985,
+  "lon": -1.5472,
+  "az": 1,
+  "alt": 12,
+  "fov": 45,
+  "ground": "land",
+  "caption": "The real northern sky over Park Row on 25 November 1882, an evening of full Moon. The Moon was high in the east, out of view to the right."
+ },
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

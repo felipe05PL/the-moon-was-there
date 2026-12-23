@@ -1,0 +1,134 @@
+{
+ "id": "curtis-san-giorgio-by-moonlight",
+ "wikidata": "Q110933986",
+ "title": "San Giorgio by Moonlight",
+ "artist": "Ralph Wormeley Curtis",
+ "year_text": "1880",
+ "museum": "",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Ralph_Curtis_-_San_Giorgio_by_Moonlight.jpg",
+ "image": {
+  "local": "datos/img/1280/86/Q110933986.jpg",
+  "commons_file": "Ralph Curtis - San Giorgio by Moonlight.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ralph_Curtis_-_San_Giorgio_by_Moonlight.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Ralph Wormeley Curtis sketched this atmospheric watercolor of San Giorgio Maggiore by moonlight from a white stone balustrade somewhere along Venice's Riva degli Schiavoni around 1880-1882. Because the exact balcony or bridge along the Riva is unidentified, the Moon is painted roughly five times real size in loose wash, and the date window spans three years, it cannot be narrowed to a specific night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Very large, pale white-cream round full Moon painted in loose watercolor wash just to the left of the San Giorgio Maggiore campanile, casting a broad silvery reflection across the water. Its painted diameter (~45 px, ~3° angular width relative to the campanile) is exaggerated roughly 5-6 times actual lunar size.",
+  "phase": "full"
+ },
+ "source_batch": "R15-italia",
+ "site": {
+  "place": "A balcony or bridge balustrade along the western-to-central Riva degli Schiavoni (near Hotel Danieli / Ponte del Vin / Ponte della Paglia), Venice, looking south-southeast toward San Giorgio Maggiore",
+  "observer": {
+   "lat": 45.4338,
+   "lon": 12.3428,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The silhouette places the Darsena east breakwater turret to the left, the San Giorgio Maggiore campanile in the center-right, and the main dome to the right with a Beacon-to-Campanile vs. Campanile-to-Dome spacing ratio of ~1.4, matching a vantage point along the western-to-central Riva degli Schiavoni; the exact balcony or bridge parapet cannot be uniquely identified.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Riva_degli_Schiavoni",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   864
+  ],
+  "target": {
+   "x": 732.2,
+   "y": 219.8
+  },
+  "horizon_y": 403.9,
+  "azimuth": 168.0,
+  "azimuth_err": 20.0,
+  "how": "The Moon sits ~3.5° east (left) of the San Giorgio Maggiore campanile. Because the observer's exact position along the Riva degli Schiavoni could span from Ponte della Paglia (campanile at 154°) past Hotel Danieli (164°) to the central Riva (180°-190°), the Moon's azimuth is only constrained to ~168° ± 20°.",
+  "altitude": 4.7,
+  "altitude_err": 2.5,
+  "landmarks": [
+   {
+    "name": "Campanile of San Giorgio Maggiore",
+    "x": 832.0,
+    "y": 143.1,
+    "height": 60.0,
+    "lat": 45.4294,
+    "lon": 12.3439,
+    "source": "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore"
+   },
+   {
+    "name": "Main dome of San Giorgio Maggiore",
+    "x": 985.6,
+    "y": 255.6,
+    "height": 45.0,
+    "lat": 45.4293,
+    "lon": 12.3433,
+    "source": "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore"
+   }
+  ]
+ },
+ "window": {
+  "start": "1880-01-01",
+  "end": "1882-12-31",
+  "why": "Cataloged as 1880 (Wikidata) or c. 1880-1882 (exhibition records), coinciding with Curtis's documented Venetian stays around Casa Jankovitz (1880) and his family's lease of Palazzo Barbaro (from 1881).",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q110933986",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ralph_Wormeley_Curtis",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Curtis socialized with Whistler and Frank Duveneck's circle around Casa Jankovitz on the Riva degli Schiavoni in 1880, spent summer 1880 in the Netherlands with Sargent and winter 1880-1881 in Florence, and was active in Venice again after his parents leased Palazzo Barbaro in 1881.",
+   "source": "https://en.wikipedia.org/wiki/Ralph_Wormeley_Curtis",
+   "supports": {
+    "after": "1880-01-01",
+    "before": "1882-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Exact balcony or bridge along the Riva degli Schiavoni is unknown, creating a ±20° uncertainty in azimuth.",
+  "The Moon is greatly oversized (~3° wide relative to the campanile) in a quick Whistler-inspired watercolor sketch.",
+  "No museum record, letter, or diary narrows the date beyond c. 1880-1882."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Ralph_Curtis_-_San_Giorgio_by_Moonlight.jpg",
+   "what_it_supports": "Image file, title, and artist"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q110933986",
+   "what_it_supports": "Wikidata entry and 1880 date"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ralph_Wormeley_Curtis",
+   "what_it_supports": "Biography, Venetian circle with Sargent and Whistler, and 1880-1882 Venetian period"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore",
+   "what_it_supports": "Coordinates and architectural layout of San Giorgio Maggiore"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Riva_degli_Schiavoni",
+   "what_it_supports": "Coordinates and location of the Riva degli Schiavoni waterfront"
+  }
+ ],
+ "why_undatable": "The Moon beside the bell tower would give a direction if we knew the balcony. We do not, and the date is only 1880 to 1882.",
+ "artist_dates": "1854-1922",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

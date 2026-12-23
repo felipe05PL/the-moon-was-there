@@ -10,6 +10,7 @@ def ok(d, add_weak=(), add_clues=(), drop_clues=(), **ch):
     c = json.load(open(R / f"casos/borradores/{d}.json")); n = c.pop("neon", None); m = c.pop("measured", None); c.pop("same_canvas", None)
     if ch.get("id"): c["id"] = ch["id"]
     merge(c, ch); c["clues"] = [q for i, q in enumerate(c["clues"]) if i not in drop_clues] + list(add_clues); c["weak_points"] = [w for w in c["weak_points"]][:4] + list(add_weak)
+    if c.get("site", {}).get("observer") and c["site"]["observer"].get("lat") is None: c["site"].pop("observer")   # place not found: say nothing
     for q in c["clues"]: q.setdefault("independent", True)
     c["researched_by"] = "Gemini Neon (place, documents and first measurement), checked by Claude"
     if c.get("image", {}).get("credit", "").startswith("via"): c["image"]["credit"] = "V" + c["image"]["credit"][1:]

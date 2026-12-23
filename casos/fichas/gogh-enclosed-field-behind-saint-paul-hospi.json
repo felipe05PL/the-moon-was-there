@@ -1,0 +1,106 @@
+{
+ "id": "gogh-enclosed-field-behind-saint-paul-hospi",
+ "wikidata": null,
+ "title": "Enclosed Field behind Saint-Paul Hospital",
+ "artist": "Vincent van Gogh",
+ "year_text": "1889",
+ "museum": "Staatliche Graphische Sammlung München",
+ "page_url": "https://vangoghworldwide.org/artwork/F1552",
+ "image": {
+  "local": "datos/img/r/wa0002_3191.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Staatliche Graphische Sammlung München, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "This black-chalk and reed-pen drawing (F1552, Munich) shows the rising sun over the Alpilles mountains and walled wheat field seen from Vincent van Gogh's barred asylum window at Saint-Paul-de-Mausole in November–December 1889. While the viewpoint and east-southeast sunrise orientation are securely documented, the hugely stylized sun disc, squashed WikiArt image, and slow winter sunrise drift allow only a seasonal window rather than a single day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Black-and-white reed-pen and black-chalk drawing (F1552 / JH1863) showing a large stylized circular solar disc (~13% of image width) with concentric radiating pen strokes directly above a rounded Alpilles hill behind the walled wheat field; clearly the rising Sun (paired with oil painting F737, December 1889). Note: WikiArt 256x256 image is horizontally squashed from the 47.4 x 62 cm landscape sheet."
+ },
+ "source_batch": "R03-pissarro-vangogh",
+ "site": {
+  "place": "Saint-Paul-de-Mausole asylum (Van Gogh's 2nd-floor east-facing room window), Saint-Rémy-de-Provence, France",
+  "observer": {
+   "lat": 43.77667,
+   "lon": 4.83516,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Van Gogh repeatedly drew and painted the walled wheat field directly outside his barred upper-floor window in the east wing of Saint-Paul-de-Mausole monastery (43.776668, 4.835159), looking east-southeast toward the Alpilles ridge.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Monastery_of_Saint-Paul_de_Mausole",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 154,
+   "y": 32
+  },
+  "horizon_y": 85,
+  "azimuth": 118,
+  "azimuth_err": 15,
+  "how": "Van Gogh's barred window on the east side of Saint-Paul-de-Mausole faces east-southeast across the enclosed field toward the Alpilles foothills; the rising Sun sits directly over the rounded central hill to the left of the steeper southeastern ridge (roughly 118° ± 15° ESE).",
+  "altitude": 12.0,
+  "altitude_err": 6.0
+ },
+ "window": {
+  "start": "1889-11-01",
+  "end": "1889-12-31",
+  "why": "Catalogue raisonné (F1552 / JH1863, Staatliche Graphische Sammlung Munich) dates this reed-pen drawing to November–December 1889, corresponding to the oil painting 'Enclosed Field with Rising Sun' (F737, December 1889) sent to Theo.",
+  "sources": [
+   {
+    "url": "https://vangoghworldwide.org/artwork/F1552",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737).",
+   "source": "https://vangoghworldwide.org/artwork/F1552",
+   "supports": {
+    "months": [
+     11,
+     12
+    ],
+    "after": "1889-11-01",
+    "before": "1889-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The drawn Sun is hugely exaggerated in angular diameter (~13% of image width) and stylistically placed in ink rather than optically measured.",
+  "WikiArt image (256x256) is horizontally squashed from the 47.4 x 62 cm landscape drawing.",
+  "Individual Alpilles ridge sub-peaks east-southeast of Saint-Paul-de-Mausole are not precisely surveyed here (Mont Gaussier lies further south at ~173°, so the rounded hill directly under the Sun is an eastern foothill spur).",
+  "Winter sunrise azimuth moves very slowly near the December solstice, preventing single-day dating from solar position alone."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://vangoghworldwide.org/artwork/F1552",
+   "what_it_supports": "Catalogue identification F1552 / JH1863, dimensions 474 x 620 mm, Staatliche Graphische Sammlung München, November–December 1889."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Monastery_of_Saint-Paul_de_Mausole",
+   "what_it_supports": "Exact coordinates of Saint-Paul-de-Mausole asylum (43.776668, 4.835159)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mont_Gaussier",
+   "what_it_supports": "Alpilles reference elevation (306 m) and nearby ridge coordinates (43.76667, 4.83694)."
+  }
+ ],
+ "why_undatable": "We know the window and the hills. In November and December the Sun rises in almost the same place for weeks, so it cannot choose the morning.",
+ "artist_dates": "1853-1890",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

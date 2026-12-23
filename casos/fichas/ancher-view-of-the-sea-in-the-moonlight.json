@@ -1,0 +1,109 @@
+{
+ "id": "ancher-view-of-the-sea-in-the-moonlight",
+ "wikidata": "Q131417407",
+ "title": "View of the Sea in the Moonlight",
+ "artist": "Michael Ancher",
+ "year_text": "1897",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q131417407",
+ "image": {
+  "local": "datos/img/1280/07/Q131417407.jpg",
+  "commons_file": "Michael Ancher - Kystparti i måneskin.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Ancher_-_Kystparti_i_måneskin.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Michael Ancher painted this quiet plein-air moonlight study of a calm bay, boulders, and a red-roofed coastal settlement beneath a long green headland in 1897. Because the headland does not match Skagen and no catalogue record identifies which Danish bay he depicted, the location and compass direction remain unknown.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Small pale yellow Moon disc high in a light blue-grey cloudy evening/twilight sky, slightly darkened or clipped on its lower-left edge (appearing gibbous lit on the right, or veiled by thin cloud), casting a vertical shimmering path down the calm sea."
+ },
+ "source_batch": "R10-dinamarca",
+ "site": {
+  "place": "Unidentified Danish coastal bay with a long green headland, red-roofed shoreline village, and boulders in shallow water (not flat sandy Skagen)",
+  "certainty": "weak",
+  "how_identified": "Although Michael Ancher lived in Skagen, the topography shown—a long smooth green hill/headland rising directly behind a strip of white and red-roofed houses and rounded dark boulders in the shallow foreground water—does not match flat sandy Skagen; it could be Frederikshavn/Pikkerbakken, Bornholm (his birthplace), or another Danish coastal bay, but no catalogue or auction text identifies the exact locality.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Michael_Ancher_-_Kystparti_i_m%C3%A5neskin.png",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   695
+  ],
+  "target": {
+   "x": 396.8,
+   "y": 159.0
+  },
+  "horizon_y": 415.5,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Because the headland and coastal village are unidentified, neither the observer position nor the viewing azimuth can be determined.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1897-01-01",
+  "end": "1897-12-31",
+  "why": "Dated 1897 (faint inscription at lower right and Wikidata/Wikimedia record); no specific month or trip itinerary is documented for this sketch.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q131417407",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Michael_Ancher_-_Kystparti_i_m%C3%A5neskin.png",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Green headland, calm ice-free water, and pale blue twilight sky suggest a warm-season evening (roughly May–September), though Danish coastal winters can also be snow-free.",
+   "source": "https://commons.wikimedia.org/wiki/File:Michael_Ancher_-_Kystparti_i_m%C3%A5neskin.png",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Exact coastal locality is unidentified (topography with green bluff and sea boulders contradicts the default Skagen assumption).",
+  "No known observer coordinates, landmarks, or viewing azimuth.",
+  "Moon's slightly irregular left edge could be thin cloud rather than a clear gibbous terminator.",
+  "No documentary date narrower than the year 1897."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q131417407",
+   "what_it_supports": "Work title, artist Michael Ancher, and 1897 date"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Michael_Ancher_-_Kystparti_i_m%C3%A5neskin.png",
+   "what_it_supports": "Public-domain image (3647 x 1980 px original) showing the headland, shoreline village, boulders, and Moon"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Michael_Ancher",
+   "what_it_supports": "Biographical context (Bornholm birth, Skagen residency)"
+  }
+ ],
+ "why_undatable": "Nobody has identified this bay, so we do not know which way it faces.",
+ "artist_dates": "1849-1927",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

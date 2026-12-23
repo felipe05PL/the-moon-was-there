@@ -1,0 +1,86 @@
+{
+ "id": "bryullov-cliffs-and-moon-at-night",
+ "wikidata": null,
+ "title": "Cliffs and Moon at Night",
+ "artist": "Karl Bryullov",
+ "year_text": "1824",
+ "museum": "State Russian Museum, St. Petersburg",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/r/wa0001_2744.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "State Russian Museum, St. Petersburg, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Karl Bryullov's 1824 watercolor is a Romantic studio fantasy of a cliff-top fortress, jagged sea stacks, and dramatic moonlight rather than a verifiable view of Ischia or any identified Italian coast. With no real location or compass direction, it cannot be dated astronomically.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright round full Moon shining through luminous clouds on the upper right above jagged sea stacks and a towering cliff-top medieval fortress, casting a strong glitter path across the water; the 256x256 WikiArt image is square-cropped/compressed."
+ },
+ "source_batch": "R15-italia",
+ "site": {
+  "place": null,
+  "certainty": "weak",
+  "how_identified": null,
+  "sources": []
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 215,
+   "y": 97
+  },
+  "horizon_y": 196,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1824-01-01",
+  "end": "1824-12-31",
+  "why": "Dated 1824 during Bryullov's early Italian period (settled in Rome from 1823; his documented trips south to Naples, Pompeii, and Ischia came later, beginning in 1827).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Karl_Bryullov",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Cataloged generically as Cliffs and Moon at Night (Скалы и луна ночью, watercolor on paper, 1824, State Russian Museum) with no real coastal site identified; the sheer cliff with flat crenellated battlements and three spiky sea stacks does not match Castello Aragonese on Ischia.",
+   "source": "https://en.wikipedia.org/wiki/Karl_Bryullov",
+   "supports": {
+    "after": "1824-01-01",
+    "before": "1824-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Pure Romantic studio composition with no identifiable real coastal fortress or coastline.",
+  "Bryullov was based in Rome in 1824 and did not travel south to Naples/Pompeii/Ischia until 1827.",
+  "WikiArt 256x256 image is compressed to a square."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Karl_Bryullov",
+   "what_it_supports": "Bryullov's 1823-1824 Rome residence and later 1827 Naples/Pompeii travels"
+  }
+ ],
+ "why_undatable": "The castle and the rocks match no known place, so there is no direction to measure.",
+ "artist_dates": "1799-1852",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

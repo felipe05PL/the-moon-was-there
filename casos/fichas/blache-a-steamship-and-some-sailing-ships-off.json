@@ -1,0 +1,127 @@
+{
+ "id": "blache-a-steamship-and-some-sailing-ships-off",
+ "wikidata": "Q133895026",
+ "title": "A Steamship and Some Sailing Ships off Kronborg Castle in the Moonlight",
+ "artist": "Christian Blache",
+ "year_text": "1888",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q133895026",
+ "image": {
+  "local": "datos/img/1280/26/Q133895026.jpg",
+  "commons_file": "Christian Blache - Damper og sejlskibe ud for Kronborg i måneskin.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Christian_Blache_-_Damper_og_sejlskibe_ud_for_Kronborg_i_måneskin.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Christian Blache painted this dramatic moonlit marine view of a steamship and full-rigged sailing vessels in the Øresund with Kronborg Castle and its northeast lighthouse silhouetted on the right. Because the viewpoint floats somewhere on open water north of Kronborg, the Moon is veiled by storm clouds, and the 59 x 94 cm studio marine painting has conflicting date metadata, it cannot be dated astronomically.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright pale-white Moon disc peeking out from beneath heavy dark nocturnal clouds at upper left, partially veiled along its top edge (phase unclear, lower limb looks round/bright), casting a wide bright reflection track across choppy Øresund water straight below it.",
+  "phase": null
+ },
+ "source_batch": "R10-dinamarca",
+ "site": {
+  "place": "Open water in the northern Øresund off Helsingør, north-northeast of Kronborg Castle",
+  "observer": {
+   "lat": 56.05,
+   "lon": 12.63,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Kronborg Castle appears on the right with its glowing Kronborg Fyr beacon (located in the northeast tower, 56.0393, 12.6223) on the left flank of the castle silhouette, the tall central Trumpeter's Tower (Trompetertårnet) in the center, the northwest corner spire on the right, and mainland Zealand extending off the right edge—placing the marine viewpoint on open water north/northeast of Kronborg looking south-southwest.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kronborg",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   799
+  ],
+  "target": {
+   "x": 442.9,
+   "y": 133.2
+  },
+  "horizon_y": 589.0,
+  "azimuth": 175.0,
+  "azimuth_err": 28.0,
+  "how": "From open water ~1–2 km NNE of Kronborg (~56.050, 12.630), Kronborg Castle (x=422) bears roughly 200°–230° (SSW–SW). The Moon at upper left (x=173, 249 px left of Kronborg) lies roughly 25°–45° eastward (counter-clockwise) of the castle over the Øresund, giving ~175° ± 28° (S–SSE).",
+  "altitude": 24.0,
+  "altitude_err": 9.0,
+  "landmarks": [
+   {
+    "name": "Kronborg Castle — Trumpeter's Tower (Trompetertårnet)",
+    "x": 1080.3,
+    "y": 471.2,
+    "height": 60,
+    "lat": 56.0389,
+    "lon": 12.6214,
+    "source": "https://en.wikipedia.org/wiki/Kronborg"
+   },
+   {
+    "name": "Kronborg Lighthouse (Kronborg Fyr, NE corner tower)",
+    "x": 1024.0,
+    "y": 525.0,
+    "height": 31,
+    "lat": 56.0393,
+    "lon": 12.6223,
+    "source": "https://en.wikipedia.org/wiki/Kronborg"
+   }
+  ]
+ },
+ "window": {
+  "start": "1888-01-01",
+  "end": "1888-12-31",
+  "why": "Input/Wikidata metadata dates this 59 x 94 cm Bruun Rasmussen canvas to 1888, though the signature 'Chr. Blache' at lower left shows no clearly legible year at 500 px and some secondary web aggregators (Picryl) list c. 1920.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q133895026",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Christian_Blache_-_Damper_og_sejlskibe_ud_for_Kronborg_i_m%C3%A5neskin.png",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Oil on canvas, 59 x 94 cm, signed lower left 'Chr. Blache' (Bruun Rasmussen auction record). Input/Wikidata gives year 1888, while Picryl metadata lists c. 1920.",
+   "source": "https://commons.wikimedia.org/wiki/File:Christian_Blache_-_Damper_og_sejlskibe_ud_for_Kronborg_i_m%C3%A5neskin.png",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Floating open-water observer position with no second shoreline landmark leaves azimuth uncertain by ±28°.",
+  "Moon is heavily obscured by dark storm clouds, making phase uncertain.",
+  "Large studio marine composition (59 x 94 cm) from Blache's standard Kronborg-in-moonlight repertoire rather than a dated plein-air observation.",
+  "Conflicting year metadata (1888 in Wikidata/input vs. c. 1920 on Picryl, with no legible year on the 500 px image)."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q133895026",
+   "what_it_supports": "Work title, Christian Blache attribution, and 1888 date metadata"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Christian_Blache_-_Damper_og_sejlskibe_ud_for_Kronborg_i_m%C3%A5neskin.png",
+   "what_it_supports": "Public-domain image showing Kronborg Castle, NE lighthouse beacon, ships, clouds, and 'Chr. Blache' signature"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kronborg",
+   "what_it_supports": "Coordinates (56.0390, 12.6215), Trumpeter's Tower (~60 m), and NE Kronborg Fyr lighthouse (31 m)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Christian_Blache",
+   "what_it_supports": "Artist biography and marine painting career (1838–1920)"
+  }
+ ],
+ "why_undatable": "Painted as if from a ship off Kronborg Castle. The spot on the water is unknown and the sources disagree about the year.",
+ "artist_dates": "1838-1920",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

@@ -1,0 +1,104 @@
+{
+ "id": "waldorp-view-of-a-bridge-of-the-seine-in-paris",
+ "wikidata": "Q17334992",
+ "title": "View of a Bridge over the Seine in Paris by Moonlight",
+ "artist": "Anthonie Waldorp",
+ "year_text": "1835",
+ "museum": "Rijksmuseum, Amsterdam",
+ "page_url": "https://www.rijksmuseum.nl/nl/collectie/SK-A-3849",
+ "image": {
+  "local": "datos/img/1280/92/Q17334992.jpg",
+  "commons_file": "Antonie Waldorp - Gezicht op een Seinebrug te Parijs bij maanlicht.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antonie_Waldorp_-_Gezicht_op_een_Seinebrug_te_Parijs_bij_maanlicht.jpg",
+  "licence": "Public domain",
+  "credit": "Rijksmuseum, Amsterdam, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Dutch Romantic painter Anthonie Waldorp painted this moonlit Paris bridge scene (Rijksmuseum SK-A-3849) in 1835, two years after his documented 1833 trip to Paris with Wijnand Nuijen. Because the bridge is unnamed and the dead-center full Moon belongs to a studio Romantic nocturne composed from earlier sketches and memory, it cannot be dated astronomically.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Round bright full Moon placed dead-center horizontally above the middle pier of a stone arched bridge in a dramatic golden-ochre break in dark Romantic clouds, casting a vertical reflection through the central arch.",
+  "phase": "full"
+ },
+ "source_batch": "R13-puertos-luna",
+ "site": {
+  "place": "Unidentified bridge on the River Seine, Paris, France (painted in studio in The Hague)",
+  "observer": {
+   "lat": 48.86,
+   "lon": 2.33,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "While the multi-arch stone bridge and domed floating bathhouse on the left recall the Pont Royal and Bains Vigier in 1830s Paris, even the Rijksmuseum leaves the bridge unnamed ('een Seinebrug'). Waldorp visited Paris with Wijnand Nuijen in 1833 and painted this Romantic panel in 1835 from memory and earlier sketches.",
+  "sources": [
+   {
+    "url": "https://nl.wikipedia.org/wiki/Anthonie_Waldorp",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1013
+  ],
+  "target": {
+   "x": 642.6,
+   "y": 273.7
+  },
+  "horizon_y": 772.5,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Cannot be determined: the specific Seine bridge is unidentified (and even if inspired by Pont Royal, the generic row of houses on the right does not establish an upstream vs. downstream direction), and the 1835 moonlight panel is a Romantic studio composition painted two years after Waldorp's 1833 Paris visit.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1833-01-01",
+  "end": "1835-12-31",
+  "why": "Oil on panel (35 x 43.9 cm, Rijksmuseum SK-A-3849, RKDimages 37326) dated 1835; Waldorp's documented trip to Paris with Wijnand Nuijen took place in 1833.",
+  "sources": [
+   {
+    "url": "https://www.rijksmuseum.nl/nl/collectie/SK-A-3849",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://nl.wikipedia.org/wiki/Anthonie_Waldorp",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Waldorp traveled to France, Belgium, and Germany with Wijnand Nuijen in 1833, encountering French Romanticism in Paris, while sharing a studio in The Hague (Loterijzaal, Binnenhof); this panel is dated 1835.",
+   "source": "https://nl.wikipedia.org/wiki/Anthonie_Waldorp",
+   "supports": {
+    "after": "1833-01-01",
+    "before": "1835-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Dated 1835, two years after Waldorp's documented 1833 visit to Paris, pointing to studio execution in The Hague in the French Romantic moonlight idiom.",
+  "The specific Seine bridge is unidentified in the Rijksmuseum and RKD catalogues, leaving observer position and compass bearing unconstrained."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.rijksmuseum.nl/nl/collectie/SK-A-3849",
+   "what_it_supports": "Rijksmuseum catalogue record SK-A-3849, Dutch title ('Gezicht op een Seinebrug te Parijs bij maanlicht'), 1835 date, oil on panel, 35 x 43.9 cm"
+  },
+  {
+   "url": "https://nl.wikipedia.org/wiki/Anthonie_Waldorp",
+   "what_it_supports": "Anthonie Waldorp's 1833 travel to Paris with Wijnand Nuijen and studio base in The Hague"
+  }
+ ],
+ "why_undatable": "Waldorp visited Paris in 1833 and painted this in 1835. Even the bridge has no name.",
+ "artist_dates": "1803-1866",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

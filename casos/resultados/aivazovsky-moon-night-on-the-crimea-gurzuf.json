@@ -1,0 +1,652 @@
+{
+ "id": "aivazovsky-moon-night-on-the-crimea-gurzuf",
+ "computed_at": "2026-12-23T22:13",
+ "constraint": {
+  "lat": 44.535,
+  "lon": 34.27,
+  "start": "1838-01-01",
+  "end": "1839-12-31",
+  "body": "moon",
+  "az": 65.8,
+  "az_tol": 20.357799488156868,
+  "alt": [
+   10.83469024362112,
+   16.56530975637888
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 65.8,
+  "alt": 13.7,
+  "az_err": 2.1,
+  "alt_err": 1.0,
+  "fit_rms_deg": 2.08,
+  "scale_px_per_deg": 13.0,
+  "field_of_view_deg": 81.3,
+  "residuals_deg": [
+   2.08,
+   -2.08
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 26,
+ "n_after_clues": 26,
+ "lunations": [
+  [
+   "1838-01-10",
+   "1838-01-11",
+   "1838-01-12"
+  ],
+  [
+   "1838-02-09",
+   "1838-02-10"
+  ],
+  [
+   "1838-10-04"
+  ],
+  [
+   "1838-11-01",
+   "1838-11-02",
+   "1838-11-03"
+  ],
+  [
+   "1838-11-30",
+   "1838-12-01",
+   "1838-12-02"
+  ],
+  [
+   "1838-12-30",
+   "1838-12-31",
+   "1839-01-01"
+  ],
+  [
+   "1839-01-29",
+   "1839-01-30",
+   "1839-01-31"
+  ],
+  [
+   "1839-02-27"
+  ],
+  [
+   "1839-10-22",
+   "1839-10-23"
+  ],
+  [
+   "1839-11-20",
+   "1839-11-21",
+   "1839-11-22"
+  ],
+  [
+   "1839-12-20",
+   "1839-12-21"
+  ]
+ ],
+ "runs": [
+  [
+   "1838-01-10",
+   "1838-01-12",
+   3
+  ],
+  [
+   "1838-02-09",
+   "1838-02-10",
+   2
+  ],
+  [
+   "1838-10-04",
+   "1838-10-04",
+   1
+  ],
+  [
+   "1838-11-01",
+   "1838-11-03",
+   3
+  ],
+  [
+   "1838-11-30",
+   "1838-12-02",
+   3
+  ],
+  [
+   "1838-12-30",
+   "1839-01-01",
+   3
+  ],
+  [
+   "1839-01-29",
+   "1839-01-31",
+   3
+  ],
+  [
+   "1839-02-27",
+   "1839-02-27",
+   1
+  ],
+  [
+   "1839-10-22",
+   "1839-10-23",
+   2
+  ],
+  [
+   "1839-11-20",
+   "1839-11-22",
+   3
+  ],
+  [
+   "1839-12-20",
+   "1839-12-21",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1838-01-10",
+   "date_julian": "1837-12-29",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:38",
+   "lmt_end": "17:54",
+   "az": 66.0,
+   "alt": 13.75,
+   "sun_alt": -9.6,
+   "phase": 178.1,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1838-01-10T15:20Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-12-31",
+   "date_julian": "1838-12-19",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:34",
+   "az": 66.2,
+   "alt": 13.61,
+   "sun_alt": -17.6,
+   "phase": 188.0,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1838-12-31T15:58Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-12-01",
+   "date_julian": "1838-11-19",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:32",
+   "lmt_end": "17:48",
+   "az": 66.6,
+   "alt": 13.72,
+   "sun_alt": -11.6,
+   "phase": 182.0,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1838-12-01T15:14Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-11-22",
+   "date_julian": "1839-11-10",
+   "lmt_start": "18:36",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:10",
+   "az": 64.8,
+   "alt": 13.81,
+   "sun_alt": -25.4,
+   "phase": 202.8,
+   "illum": 0.96,
+   "minutes": 36,
+   "ut_mid": "1839-11-22T16:36Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-12-20",
+   "date_julian": "1839-12-08",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:36",
+   "lmt_end": "17:52",
+   "az": 64.8,
+   "alt": 13.8,
+   "sun_alt": -12.0,
+   "phase": 181.5,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1839-12-20T15:18Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-12-21",
+   "date_julian": "1839-12-09",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:04",
+   "az": 66.9,
+   "alt": 13.8,
+   "sun_alt": -24.4,
+   "phase": 196.0,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1839-12-21T16:30Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-12-02",
+   "date_julian": "1838-11-20",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:44",
+   "az": 64.4,
+   "alt": 13.86,
+   "sun_alt": -21.4,
+   "phase": 195.8,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1838-12-02T16:10Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-12-30",
+   "date_julian": "1838-12-18",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:28",
+   "az": 65.3,
+   "alt": 14.77,
+   "sun_alt": -8.0,
+   "phase": 174.9,
+   "illum": 1.0,
+   "minutes": 24,
+   "ut_mid": "1838-12-30T15:00Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-11-21",
+   "date_julian": "1839-11-09",
+   "lmt_start": "17:38",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:12",
+   "az": 67.4,
+   "alt": 13.92,
+   "sun_alt": -15.0,
+   "phase": 188.0,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1839-11-21T15:38Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-11-03",
+   "date_julian": "1838-10-22",
+   "lmt_start": "18:40",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:14",
+   "az": 68.8,
+   "alt": 13.9,
+   "sun_alt": -23.2,
+   "phase": 203.1,
+   "illum": 0.96,
+   "minutes": 36,
+   "ut_mid": "1838-11-03T16:40Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-01-11",
+   "date_julian": "1837-12-30",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:56",
+   "az": 69.6,
+   "alt": 13.83,
+   "sun_alt": -20.1,
+   "phase": 189.8,
+   "illum": 0.99,
+   "minutes": 36,
+   "ut_mid": "1838-01-11T16:22Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-01-01",
+   "date_julian": "1838-12-20",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:42",
+   "az": 70.8,
+   "alt": 13.88,
+   "sun_alt": -29.9,
+   "phase": 200.9,
+   "illum": 0.97,
+   "minutes": 36,
+   "ut_mid": "1839-01-01T17:08Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-11-20",
+   "date_julian": "1839-11-08",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:24",
+   "az": 74.0,
+   "alt": 15.17,
+   "sun_alt": -8.0,
+   "phase": 173.3,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1839-11-20T14:58Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-01-29",
+   "date_julian": "1839-01-17",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:32",
+   "az": 73.9,
+   "alt": 13.69,
+   "sun_alt": -12.4,
+   "phase": 180.1,
+   "illum": 1.0,
+   "minutes": 34,
+   "ut_mid": "1839-01-29T15:58Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-01-12",
+   "date_julian": "1837-12-31",
+   "lmt_start": "19:26",
+   "lmt_mid": "19:42",
+   "lmt_end": "19:58",
+   "az": 74.6,
+   "alt": 13.72,
+   "sun_alt": -31.0,
+   "phase": 201.4,
+   "illum": 0.97,
+   "minutes": 34,
+   "ut_mid": "1838-01-12T17:24Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-11-02",
+   "date_julian": "1838-10-21",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:32",
+   "az": 74.8,
+   "alt": 13.76,
+   "sun_alt": -15.5,
+   "phase": 189.0,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1838-11-02T15:58Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-10-23",
+   "date_julian": "1839-10-11",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:54",
+   "az": 76.0,
+   "alt": 13.76,
+   "sun_alt": -16.9,
+   "phase": 194.2,
+   "illum": 0.98,
+   "minutes": 34,
+   "ut_mid": "1839-10-23T16:20Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-02-09",
+   "date_julian": "1838-01-28",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:36",
+   "lmt_end": "18:52",
+   "az": 78.8,
+   "alt": 13.83,
+   "sun_alt": -13.5,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1838-02-09T16:18Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-01-30",
+   "date_julian": "1839-01-18",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:40",
+   "az": 80.9,
+   "alt": 13.84,
+   "sun_alt": -24.3,
+   "phase": 192.4,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1839-01-30T17:06Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-11-01",
+   "date_julian": "1838-10-20",
+   "lmt_start": "17:28",
+   "lmt_mid": "17:44",
+   "lmt_end": "17:58",
+   "az": 83.2,
+   "alt": 13.9,
+   "sun_alt": -9.5,
+   "phase": 174.8,
+   "illum": 1.0,
+   "minutes": 32,
+   "ut_mid": "1838-11-01T15:26Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-11-30",
+   "date_julian": "1838-11-18",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:02",
+   "az": 73.9,
+   "alt": 16.31,
+   "sun_alt": -6.5,
+   "phase": 168.3,
+   "illum": 0.99,
+   "minutes": 4,
+   "ut_mid": "1838-11-30T14:44Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-10-22",
+   "date_julian": "1839-10-10",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:14",
+   "az": 84.0,
+   "alt": 13.19,
+   "sun_alt": -10.2,
+   "phase": 179.5,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1839-10-22T15:44Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-02-10",
+   "date_julian": "1838-01-29",
+   "lmt_start": "19:22",
+   "lmt_mid": "19:30",
+   "lmt_end": "19:38",
+   "az": 84.5,
+   "alt": 12.42,
+   "sun_alt": -22.9,
+   "phase": 192.4,
+   "illum": 0.99,
+   "minutes": 18,
+   "ut_mid": "1838-02-10T17:12Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1838-10-04",
+   "date_julian": "1838-09-22",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:10",
+   "az": 85.2,
+   "alt": 11.54,
+   "sun_alt": -16.2,
+   "phase": 195.4,
+   "illum": 0.98,
+   "minutes": 10,
+   "ut_mid": "1838-10-04T16:48Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-02-27",
+   "date_julian": "1839-02-15",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:20",
+   "az": 86.1,
+   "alt": 14.29,
+   "sun_alt": -6.5,
+   "phase": 172.3,
+   "illum": 1.0,
+   "minutes": 4,
+   "ut_mid": "1839-02-27T16:02Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-01-31",
+   "date_julian": "1839-01-19",
+   "lmt_start": "20:14",
+   "lmt_mid": "20:14",
+   "lmt_end": "20:14",
+   "az": 86.0,
+   "alt": 11.17,
+   "sun_alt": -33.0,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 2,
+   "ut_mid": "1839-01-31T17:56Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Large oil on canvas (101 x 136.5 cm, Nikanor Onatsky Regional Art Museum, Sumy), executed in 1839 during Aivazovsky's 1838-1839 Crimean stipend; Aivazovsky…"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 119,
+  "expected_by_chance": 31.8,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 2.0,
+ "confidence": "undatable"
+}

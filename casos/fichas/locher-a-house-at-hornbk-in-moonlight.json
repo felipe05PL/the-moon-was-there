@@ -1,0 +1,129 @@
+{
+ "id": "locher-a-house-at-hornbk-in-moonlight",
+ "wikidata": "Q117048698",
+ "title": "A House at Hornbæk in Moonlight",
+ "artist": "Carl Locher",
+ "year_text": "1886",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q117048698",
+ "image": {
+  "local": "datos/img/1280/98/Q117048698.jpg",
+  "commons_file": "Carl Locher - Hus ved Hornbæk i måneskin - 1886.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Hus_ved_Hornbæk_i_måneskin_-_1886.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Carl Locher painted this intimate nocturnal oil sketch of a Hornbæk cottage and leafy tree beneath a bright Moon in 1886, during his decade living in the seaside town. Because the individual cottage is unidentified, the compass direction is unknown, and the bright dot to the right may be a paint fleck rather than a planet or star.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright pale-yellow Moon disc in upper left of a dark grey-blue night sky above a leafy tree, slightly flattened on its lower-left rim (suggesting a waxing/gibbous phase lit on the right, though thick impasto brushwork makes exact phase uncertain). A crisp bright white speck appears to the upper right of the tree at [303, 76], which could be a bright star/planet or paint loss (a similar white fleck appears on the dark ground at [196, 333] and near the left margin).",
+  "phase": "gibbous_waxing"
+ },
+ "source_batch": "R10-dinamarca",
+ "site": {
+  "place": "Hornbæk, North Zealand, Denmark",
+  "observer": {
+   "lat": 56.0917,
+   "lon": 12.45,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Inscribed 'Hornbæk 86' at lower right and signed 'C. Locher' at lower left; Carl Locher lived and worked in Hornbæk from 1880 to 1889. The specific cottage depicted has not been identified.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hornb%C3%A6k",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1094
+  ],
+  "target": {
+   "x": 312.3,
+   "y": 233.1
+  },
+  "horizon_y": 650.8,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "The rural thatched/dark-roofed pink cottage and single large tree cannot be matched to a known mapped structure or street orientation in Hornbæk, so the viewing azimuth is completely unknown.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1886-05-01",
+  "end": "1886-10-31",
+  "why": "Inscribed 'Hornbæk 86' (1886), during Locher's 1880–1889 residency in Hornbæk; the large deciduous tree beside the cottage is in full dark leaf, restricting the scene to roughly May–October 1886.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Hus_ved_Hornb%C3%A6k_i_m%C3%A5neskin_-_1886.png",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Carl_Locher",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed lower left 'C. Locher' and inscribed lower right 'Hornbæk 86'.",
+   "source": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Hus_ved_Hornb%C3%A6k_i_m%C3%A5neskin_-_1886.png",
+   "supports": {
+    "after": "1886-01-01",
+    "before": "1886-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Large deciduous tree in full foliage points to late spring, summer, or early autumn in Denmark (roughly May–October).",
+   "source": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Hus_ved_Hornb%C3%A6k_i_m%C3%A5neskin_-_1886.png",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Unidentified private cottage gives no fixed landmark and zero azimuth constraint.",
+  "Bright white dot at [303, 76] is ambiguous and could be paint loss/speckling (matching a white fleck on the foreground ground) rather than a real star or planet.",
+  "Thick brushwork makes it uncertain whether the Moon is genuinely gibbous or roughly full.",
+  "No documentary date within 1886 beyond leafy foliage."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q117048698",
+   "what_it_supports": "Work record and attribution to Carl Locher"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Hus_ved_Hornb%C3%A6k_i_m%C3%A5neskin_-_1886.png",
+   "what_it_supports": "Public-domain image showing 'C. Locher' / 'Hornbæk 86' inscriptions, Moon, tree, and cottage"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hornb%C3%A6k",
+   "what_it_supports": "Coordinates of Hornbæk (56.0917, 12.4500)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Carl_Locher",
+   "what_it_supports": "Carl Locher's 1880–1889 residency in Hornbæk"
+  }
+ ],
+ "why_undatable": "The cottage in Hornbæk has not been identified, so the direction of the Moon is unknown.",
+ "artist_dates": "1851-1915",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

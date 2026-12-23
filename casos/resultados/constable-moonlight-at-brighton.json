@@ -1,0 +1,1407 @@
+{
+ "id": "constable-moonlight-at-brighton",
+ "computed_at": "2026-12-23T22:13",
+ "constraint": {
+  "lat": 50.8208,
+  "lon": -0.1375,
+  "start": "1824-05-01",
+  "end": "1825-12-31",
+  "body": "moon",
+  "az": 180.0,
+  "az_tol": 70.0,
+  "alt": [
+   7.0,
+   23.0
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 63,
+ "n_after_clues": 63,
+ "lunations": [
+  [
+   "1824-05-11",
+   "1824-05-12",
+   "1824-05-14",
+   "1824-05-15"
+  ],
+  [
+   "1824-06-09",
+   "1824-06-10",
+   "1824-06-12",
+   "1824-06-13",
+   "1824-06-14"
+  ],
+  [
+   "1824-07-08",
+   "1824-07-09",
+   "1824-07-11",
+   "1824-07-12",
+   "1824-07-13"
+  ],
+  [
+   "1824-08-07",
+   "1824-08-08",
+   "1824-08-09",
+   "1824-08-10",
+   "1824-08-11"
+  ],
+  [
+   "1824-09-06",
+   "1824-09-07",
+   "1824-09-08",
+   "1824-09-09"
+  ],
+  [
+   "1824-10-05",
+   "1824-10-06",
+   "1824-10-07"
+  ],
+  [
+   "1825-02-04",
+   "1825-02-05"
+  ],
+  [
+   "1825-03-04",
+   "1825-03-05",
+   "1825-03-06"
+  ],
+  [
+   "1825-04-01",
+   "1825-04-02",
+   "1825-04-03",
+   "1825-04-04",
+   "1825-04-05"
+  ],
+  [
+   "1825-04-30",
+   "1825-05-01",
+   "1825-05-03",
+   "1825-05-04"
+  ],
+  [
+   "1825-05-29",
+   "1825-05-30",
+   "1825-05-31",
+   "1825-06-02",
+   "1825-06-03"
+  ],
+  [
+   "1825-06-28",
+   "1825-06-29",
+   "1825-07-01",
+   "1825-07-02"
+  ],
+  [
+   "1825-07-27",
+   "1825-07-28",
+   "1825-07-29",
+   "1825-07-30",
+   "1825-07-31"
+  ],
+  [
+   "1825-08-26",
+   "1825-08-27",
+   "1825-08-28",
+   "1825-08-29",
+   "1825-08-30"
+  ],
+  [
+   "1825-09-24",
+   "1825-09-25",
+   "1825-09-26",
+   "1825-09-27"
+  ]
+ ],
+ "runs": [
+  [
+   "1824-05-11",
+   "1824-05-15",
+   4
+  ],
+  [
+   "1824-06-09",
+   "1824-06-14",
+   5
+  ],
+  [
+   "1824-07-08",
+   "1824-07-13",
+   5
+  ],
+  [
+   "1824-08-07",
+   "1824-08-11",
+   5
+  ],
+  [
+   "1824-09-06",
+   "1824-09-09",
+   4
+  ],
+  [
+   "1824-10-05",
+   "1824-10-07",
+   3
+  ],
+  [
+   "1825-02-04",
+   "1825-02-05",
+   2
+  ],
+  [
+   "1825-03-04",
+   "1825-03-06",
+   3
+  ],
+  [
+   "1825-04-01",
+   "1825-04-05",
+   5
+  ],
+  [
+   "1825-04-30",
+   "1825-05-04",
+   4
+  ],
+  [
+   "1825-05-29",
+   "1825-06-03",
+   5
+  ],
+  [
+   "1825-06-28",
+   "1825-07-02",
+   4
+  ],
+  [
+   "1825-07-27",
+   "1825-07-31",
+   5
+  ],
+  [
+   "1825-08-26",
+   "1825-08-30",
+   5
+  ],
+  [
+   "1825-09-24",
+   "1825-09-27",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1824-06-09",
+   "date_julian": "1824-05-28",
+   "lmt_start": "21:04",
+   "lmt_mid": "23:10",
+   "lmt_end": "01:16",
+   "az": 188.8,
+   "alt": 14.52,
+   "sun_alt": -14.9,
+   "phase": 160.6,
+   "illum": 0.97,
+   "minutes": 254,
+   "ut_mid": "1824-06-09T23:10Z",
+   "fit": 0.0,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-06-13",
+   "date_julian": "1824-06-01",
+   "lmt_start": "22:28",
+   "lmt_mid": "00:40",
+   "lmt_end": "02:52",
+   "az": 172.7,
+   "alt": 14.72,
+   "sun_alt": -14.9,
+   "phase": 196.3,
+   "illum": 0.98,
+   "minutes": 266,
+   "ut_mid": "1824-06-13T00:40Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-06-28",
+   "date_julian": "1825-06-16",
+   "lmt_start": "21:10",
+   "lmt_mid": "23:20",
+   "lmt_end": "01:30",
+   "az": 188.6,
+   "alt": 14.69,
+   "sun_alt": -14.8,
+   "phase": 161.9,
+   "illum": 0.98,
+   "minutes": 262,
+   "ut_mid": "1825-06-28T23:20Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-06-02",
+   "date_julian": "1825-05-21",
+   "lmt_start": "22:08",
+   "lmt_mid": "00:34",
+   "lmt_end": "03:00",
+   "az": 175.0,
+   "alt": 15.14,
+   "sun_alt": -16.1,
+   "phase": 193.2,
+   "illum": 0.99,
+   "minutes": 294,
+   "ut_mid": "1825-06-02T00:34Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-05-31",
+   "date_julian": "1825-05-19",
+   "lmt_start": "21:06",
+   "lmt_mid": "23:56",
+   "lmt_end": "02:46",
+   "az": 179.8,
+   "alt": 15.32,
+   "sun_alt": -16.7,
+   "phase": 180.0,
+   "illum": 1.0,
+   "minutes": 342,
+   "ut_mid": "1825-05-31T23:56Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-07-09",
+   "date_julian": "1824-06-27",
+   "lmt_start": "21:04",
+   "lmt_mid": "23:26",
+   "lmt_end": "01:48",
+   "az": 184.6,
+   "alt": 14.33,
+   "sun_alt": -15.8,
+   "phase": 166.5,
+   "illum": 0.99,
+   "minutes": 286,
+   "ut_mid": "1824-07-09T23:26Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-05-14",
+   "date_julian": "1824-05-02",
+   "lmt_start": "22:00",
+   "lmt_mid": "00:40",
+   "lmt_end": "03:18",
+   "az": 179.9,
+   "alt": 14.32,
+   "sun_alt": -19.4,
+   "phase": 191.3,
+   "illum": 0.99,
+   "minutes": 320,
+   "ut_mid": "1824-05-14T00:40Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-05-04",
+   "date_julian": "1825-04-22",
+   "lmt_start": "22:16",
+   "lmt_mid": "01:02",
+   "lmt_end": "03:46",
+   "az": 177.2,
+   "alt": 15.91,
+   "sun_alt": -21.3,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 332,
+   "ut_mid": "1825-05-04T01:02Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-06-29",
+   "date_julian": "1825-06-17",
+   "lmt_start": "21:10",
+   "lmt_mid": "23:54",
+   "lmt_end": "02:36",
+   "az": 183.4,
+   "alt": 15.87,
+   "sun_alt": -15.4,
+   "phase": 174.7,
+   "illum": 1.0,
+   "minutes": 328,
+   "ut_mid": "1825-06-29T23:54Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-05-12",
+   "date_julian": "1824-04-30",
+   "lmt_start": "20:42",
+   "lmt_mid": "23:44",
+   "lmt_end": "02:44",
+   "az": 179.6,
+   "alt": 16.61,
+   "sun_alt": -20.3,
+   "phase": 178.6,
+   "illum": 1.0,
+   "minutes": 364,
+   "ut_mid": "1824-05-12T23:44Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-07-11",
+   "date_julian": "1824-06-29",
+   "lmt_start": "21:02",
+   "lmt_mid": "00:00",
+   "lmt_end": "02:58",
+   "az": 181.0,
+   "alt": 16.55,
+   "sun_alt": -16.5,
+   "phase": 178.0,
+   "illum": 1.0,
+   "minutes": 358,
+   "ut_mid": "1824-07-11T00:00Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-06-03",
+   "date_julian": "1825-05-22",
+   "lmt_start": "22:52",
+   "lmt_mid": "00:56",
+   "lmt_end": "03:00",
+   "az": 166.9,
+   "alt": 15.68,
+   "sun_alt": -15.3,
+   "phase": 206.0,
+   "illum": 0.95,
+   "minutes": 250,
+   "ut_mid": "1825-06-03T00:56Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-06-12",
+   "date_julian": "1824-05-31",
+   "lmt_start": "21:48",
+   "lmt_mid": "00:20",
+   "lmt_end": "02:52",
+   "az": 180.1,
+   "alt": 13.7,
+   "sun_alt": -15.4,
+   "phase": 184.7,
+   "illum": 1.0,
+   "minutes": 306,
+   "ut_mid": "1824-06-12T00:20Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-05-30",
+   "date_julian": "1825-05-18",
+   "lmt_start": "20:52",
+   "lmt_mid": "23:26",
+   "lmt_end": "02:00",
+   "az": 186.7,
+   "alt": 16.64,
+   "sun_alt": -16.5,
+   "phase": 166.6,
+   "illum": 0.99,
+   "minutes": 310,
+   "ut_mid": "1825-05-30T23:26Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-06-10",
+   "date_julian": "1824-05-29",
+   "lmt_start": "21:04",
+   "lmt_mid": "23:30",
+   "lmt_end": "01:56",
+   "az": 180.9,
+   "alt": 13.65,
+   "sun_alt": -15.3,
+   "phase": 172.6,
+   "illum": 1.0,
+   "minutes": 294,
+   "ut_mid": "1824-06-10T23:30Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-07-27",
+   "date_julian": "1825-07-15",
+   "lmt_start": "20:40",
+   "lmt_mid": "23:08",
+   "lmt_end": "01:34",
+   "az": 189.9,
+   "alt": 16.64,
+   "sun_alt": -18.4,
+   "phase": 156.8,
+   "illum": 0.96,
+   "minutes": 296,
+   "ut_mid": "1825-07-27T23:08Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-05-15",
+   "date_julian": "1824-05-03",
+   "lmt_start": "23:06",
+   "lmt_mid": "01:16",
+   "lmt_end": "03:24",
+   "az": 175.7,
+   "alt": 13.37,
+   "sun_alt": -17.7,
+   "phase": 203.5,
+   "illum": 0.96,
+   "minutes": 260,
+   "ut_mid": "1824-05-15T01:16Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-06-14",
+   "date_julian": "1824-06-02",
+   "lmt_start": "22:54",
+   "lmt_mid": "00:20",
+   "lmt_end": "01:44",
+   "az": 156.4,
+   "alt": 14.23,
+   "sun_alt": -15.2,
+   "phase": 207.3,
+   "illum": 0.94,
+   "minutes": 172,
+   "ut_mid": "1824-06-14T00:20Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-07-08",
+   "date_julian": "1824-06-26",
+   "lmt_start": "21:04",
+   "lmt_mid": "22:54",
+   "lmt_end": "00:44",
+   "az": 189.1,
+   "alt": 13.03,
+   "sun_alt": -14.6,
+   "phase": 154.8,
+   "illum": 0.95,
+   "minutes": 222,
+   "ut_mid": "1824-07-08T22:54Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-07-01",
+   "date_julian": "1825-06-19",
+   "lmt_start": "21:22",
+   "lmt_mid": "00:10",
+   "lmt_end": "02:58",
+   "az": 174.3,
+   "alt": 17.85,
+   "sun_alt": -15.5,
+   "phase": 187.2,
+   "illum": 1.0,
+   "minutes": 338,
+   "ut_mid": "1825-07-01T00:10Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-05-03",
+   "date_julian": "1825-04-21",
+   "lmt_start": "20:54",
+   "lmt_mid": "00:12",
+   "lmt_end": "03:28",
+   "az": 179.4,
+   "alt": 18.43,
+   "sun_alt": -23.1,
+   "phase": 185.3,
+   "illum": 1.0,
+   "minutes": 396,
+   "ut_mid": "1825-05-03T00:12Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-08-07",
+   "date_julian": "1824-07-26",
+   "lmt_start": "20:20",
+   "lmt_mid": "23:12",
+   "lmt_end": "02:02",
+   "az": 187.6,
+   "alt": 18.31,
+   "sun_alt": -21.4,
+   "phase": 159.8,
+   "illum": 0.97,
+   "minutes": 344,
+   "ut_mid": "1824-08-07T23:12Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-07-12",
+   "date_julian": "1824-06-30",
+   "lmt_start": "21:20",
+   "lmt_mid": "00:14",
+   "lmt_end": "03:08",
+   "az": 172.9,
+   "alt": 19.34,
+   "sun_alt": -16.6,
+   "phase": 189.1,
+   "illum": 0.99,
+   "minutes": 350,
+   "ut_mid": "1824-07-12T00:14Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-04-05",
+   "date_julian": "1825-03-24",
+   "lmt_start": "22:00",
+   "lmt_mid": "01:26",
+   "lmt_end": "04:50",
+   "az": 177.9,
+   "alt": 20.1,
+   "sun_alt": -30.1,
+   "phase": 205.2,
+   "illum": 0.95,
+   "minutes": 412,
+   "ut_mid": "1825-04-05T01:26Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-05-29",
+   "date_julian": "1825-05-17",
+   "lmt_start": "21:24",
+   "lmt_mid": "23:26",
+   "lmt_end": "01:26",
+   "az": 200.8,
+   "alt": 17.45,
+   "sun_alt": -16.6,
+   "phase": 153.2,
+   "illum": 0.95,
+   "minutes": 244,
+   "ut_mid": "1825-05-29T23:26Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-07-28",
+   "date_julian": "1825-07-16",
+   "lmt_start": "20:38",
+   "lmt_mid": "23:44",
+   "lmt_end": "02:50",
+   "az": 186.5,
+   "alt": 19.74,
+   "sun_alt": -19.6,
+   "phase": 169.1,
+   "illum": 0.99,
+   "minutes": 374,
+   "ut_mid": "1825-07-28T23:44Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-05-11",
+   "date_julian": "1824-04-29",
+   "lmt_start": "20:22",
+   "lmt_mid": "23:20",
+   "lmt_end": "02:18",
+   "az": 186.7,
+   "alt": 19.9,
+   "sun_alt": -20.2,
+   "phase": 165.8,
+   "illum": 0.98,
+   "minutes": 358,
+   "ut_mid": "1824-05-11T23:20Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-07-02",
+   "date_julian": "1825-06-20",
+   "lmt_start": "21:50",
+   "lmt_mid": "00:24",
+   "lmt_end": "02:58",
+   "az": 164.9,
+   "alt": 19.93,
+   "sun_alt": -15.4,
+   "phase": 199.3,
+   "illum": 0.97,
+   "minutes": 310,
+   "ut_mid": "1825-07-02T00:24Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-08-08",
+   "date_julian": "1824-07-27",
+   "lmt_start": "20:18",
+   "lmt_mid": "23:46",
+   "lmt_end": "03:14",
+   "az": 185.1,
+   "alt": 22.14,
+   "sun_alt": -22.6,
+   "phase": 171.0,
+   "illum": 0.99,
+   "minutes": 418,
+   "ut_mid": "1824-08-08T23:46Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-05-01",
+   "date_julian": "1825-04-19",
+   "lmt_start": "20:04",
+   "lmt_mid": "23:32",
+   "lmt_end": "02:58",
+   "az": 184.0,
+   "alt": 22.23,
+   "sun_alt": -23.3,
+   "phase": 171.1,
+   "illum": 0.99,
+   "minutes": 416,
+   "ut_mid": "1825-05-01T23:32Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-07-29",
+   "date_julian": "1825-07-17",
+   "lmt_start": "20:36",
+   "lmt_mid": "22:02",
+   "lmt_end": "23:28",
+   "az": 149.2,
+   "alt": 18.19,
+   "sun_alt": -14.8,
+   "phase": 180.0,
+   "illum": 1.0,
+   "minutes": 174,
+   "ut_mid": "1825-07-29T22:02Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-07-30",
+   "date_julian": "1825-07-18",
+   "lmt_start": "00:54",
+   "lmt_mid": "02:16",
+   "lmt_end": "03:36",
+   "az": 212.3,
+   "alt": 18.38,
+   "sun_alt": -14.3,
+   "phase": 182.1,
+   "illum": 1.0,
+   "minutes": 164,
+   "ut_mid": "1825-07-30T02:16Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-04-04",
+   "date_julian": "1825-03-23",
+   "lmt_start": "01:44",
+   "lmt_mid": "03:10",
+   "lmt_end": "04:34",
+   "az": 217.6,
+   "alt": 16.63,
+   "sun_alt": -20.4,
+   "phase": 192.3,
+   "illum": 0.99,
+   "minutes": 172,
+   "ut_mid": "1825-04-04T03:10Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-04-03",
+   "date_julian": "1825-03-22",
+   "lmt_start": "20:28",
+   "lmt_mid": "21:54",
+   "lmt_end": "23:20",
+   "az": 139.8,
+   "alt": 16.69,
+   "sun_alt": -26.8,
+   "phase": 189.2,
+   "illum": 0.99,
+   "minutes": 174,
+   "ut_mid": "1825-04-03T21:54Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-09-06",
+   "date_julian": "1824-08-25",
+   "lmt_start": "23:32",
+   "lmt_mid": "00:54",
+   "lmt_end": "02:16",
+   "az": 221.5,
+   "alt": 16.5,
+   "sun_alt": -31.0,
+   "phase": 153.4,
+   "illum": 0.95,
+   "minutes": 166,
+   "ut_mid": "1824-09-06T00:54Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-08-26",
+   "date_julian": "1825-08-14",
+   "lmt_start": "19:40",
+   "lmt_mid": "20:28",
+   "lmt_end": "21:14",
+   "az": 144.4,
+   "alt": 19.3,
+   "sun_alt": -12.8,
+   "phase": 161.4,
+   "illum": 0.97,
+   "minutes": 96,
+   "ut_mid": "1825-08-26T20:28Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-08-09",
+   "date_julian": "1824-07-28",
+   "lmt_start": "20:16",
+   "lmt_mid": "21:24",
+   "lmt_end": "22:32",
+   "az": 138.7,
+   "alt": 17.02,
+   "sun_alt": -14.2,
+   "phase": 180.8,
+   "illum": 1.0,
+   "minutes": 138,
+   "ut_mid": "1824-08-09T21:24Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-08-27",
+   "date_julian": "1825-08-15",
+   "lmt_start": "00:32",
+   "lmt_mid": "01:48",
+   "lmt_end": "03:04",
+   "az": 224.9,
+   "alt": 16.28,
+   "sun_alt": -24.2,
+   "phase": 163.9,
+   "illum": 0.98,
+   "minutes": 154,
+   "ut_mid": "1825-08-27T01:48Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-08-10",
+   "date_julian": "1824-07-29",
+   "lmt_start": "01:56",
+   "lmt_mid": "02:56",
+   "lmt_end": "03:56",
+   "az": 222.3,
+   "alt": 17.73,
+   "sun_alt": -13.2,
+   "phase": 183.3,
+   "illum": 1.0,
+   "minutes": 122,
+   "ut_mid": "1824-08-10T02:56Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-07-31",
+   "date_julian": "1825-07-19",
+   "lmt_start": "02:56",
+   "lmt_mid": "03:18",
+   "lmt_end": "03:38",
+   "az": 217.9,
+   "alt": 21.0,
+   "sun_alt": -8.4,
+   "phase": 194.1,
+   "illum": 0.99,
+   "minutes": 44,
+   "ut_mid": "1825-07-31T03:18Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-09-07",
+   "date_julian": "1824-08-26",
+   "lmt_start": "01:14",
+   "lmt_mid": "02:20",
+   "lmt_end": "03:26",
+   "az": 233.5,
+   "alt": 15.71,
+   "sun_alt": -24.9,
+   "phase": 164.9,
+   "illum": 0.98,
+   "minutes": 134,
+   "ut_mid": "1824-09-07T02:20Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-04-02",
+   "date_julian": "1825-03-21",
+   "lmt_start": "19:12",
+   "lmt_mid": "20:12",
+   "lmt_end": "21:10",
+   "az": 126.7,
+   "alt": 16.75,
+   "sun_alt": -14.9,
+   "phase": 173.9,
+   "illum": 1.0,
+   "minutes": 120,
+   "ut_mid": "1825-04-02T20:12Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-08-28",
+   "date_julian": "1825-08-16",
+   "lmt_start": "02:06",
+   "lmt_mid": "03:12",
+   "lmt_end": "04:16",
+   "az": 236.1,
+   "alt": 15.55,
+   "sun_alt": -16.1,
+   "phase": 175.9,
+   "illum": 1.0,
+   "minutes": 132,
+   "ut_mid": "1825-08-28T03:12Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-07-13",
+   "date_julian": "1824-07-01",
+   "lmt_start": "02:16",
+   "lmt_mid": "02:44",
+   "lmt_end": "03:10",
+   "az": 199.4,
+   "alt": 21.87,
+   "sun_alt": -8.8,
+   "phase": 201.2,
+   "illum": 0.97,
+   "minutes": 56,
+   "ut_mid": "1824-07-13T02:44Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-08-11",
+   "date_julian": "1824-07-30",
+   "lmt_start": "03:28",
+   "lmt_mid": "03:44",
+   "lmt_end": "03:58",
+   "az": 226.1,
+   "alt": 21.32,
+   "sun_alt": -7.8,
+   "phase": 194.6,
+   "illum": 0.98,
+   "minutes": 32,
+   "ut_mid": "1824-08-11T03:44Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-03-06",
+   "date_julian": "1825-02-22",
+   "lmt_start": "03:50",
+   "lmt_mid": "04:50",
+   "lmt_end": "05:50",
+   "az": 237.4,
+   "alt": 15.48,
+   "sun_alt": -16.8,
+   "phase": 198.7,
+   "illum": 0.97,
+   "minutes": 122,
+   "ut_mid": "1825-03-06T04:50Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-09-24",
+   "date_julian": "1825-09-12",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:20",
+   "az": 127.7,
+   "alt": 19.93,
+   "sun_alt": -9.9,
+   "phase": 153.9,
+   "illum": 0.95,
+   "minutes": 50,
+   "ut_mid": "1825-09-24T18:56Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-03-05",
+   "date_julian": "1825-02-21",
+   "lmt_start": "20:24",
+   "lmt_mid": "21:16",
+   "lmt_end": "22:08",
+   "az": 121.0,
+   "alt": 16.74,
+   "sun_alt": -31.7,
+   "phase": 194.2,
+   "illum": 0.98,
+   "minutes": 106,
+   "ut_mid": "1825-03-05T21:16Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-09-25",
+   "date_julian": "1825-09-13",
+   "lmt_start": "01:14",
+   "lmt_mid": "02:02",
+   "lmt_end": "02:50",
+   "az": 239.9,
+   "alt": 17.1,
+   "sun_alt": -32.4,
+   "phase": 157.1,
+   "illum": 0.96,
+   "minutes": 98,
+   "ut_mid": "1825-09-25T02:02Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-09-08",
+   "date_julian": "1824-08-27",
+   "lmt_start": "02:36",
+   "lmt_mid": "03:20",
+   "lmt_end": "04:04",
+   "az": 240.5,
+   "alt": 17.47,
+   "sun_alt": -18.2,
+   "phase": 176.2,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1824-09-08T03:20Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-08-29",
+   "date_julian": "1825-08-17",
+   "lmt_start": "03:28",
+   "lmt_mid": "03:58",
+   "lmt_end": "04:28",
+   "az": 239.6,
+   "alt": 19.07,
+   "sun_alt": -10.4,
+   "phase": 187.4,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1825-08-29T03:58Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-04-30",
+   "date_julian": "1825-04-18",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:12",
+   "lmt_end": "20:20",
+   "az": 146.8,
+   "alt": 22.29,
+   "sun_alt": -7.5,
+   "phase": 155.2,
+   "illum": 0.95,
+   "minutes": 20,
+   "ut_mid": "1825-04-30T20:12Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-10-05",
+   "date_julian": "1824-09-23",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:48",
+   "az": 120.2,
+   "alt": 20.1,
+   "sun_alt": -9.5,
+   "phase": 153.5,
+   "illum": 0.95,
+   "minutes": 42,
+   "ut_mid": "1824-10-05T18:28Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-04-01",
+   "date_julian": "1825-03-20",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:24",
+   "az": 123.4,
+   "alt": 22.08,
+   "sun_alt": -7.3,
+   "phase": 159.1,
+   "illum": 0.97,
+   "minutes": 16,
+   "ut_mid": "1825-04-01T19:18Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-10-06",
+   "date_julian": "1824-09-24",
+   "lmt_start": "01:40",
+   "lmt_mid": "02:08",
+   "lmt_end": "02:34",
+   "az": 244.4,
+   "alt": 19.07,
+   "sun_alt": -35.3,
+   "phase": 157.0,
+   "illum": 0.96,
+   "minutes": 56,
+   "ut_mid": "1824-10-06T02:08Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-09-26",
+   "date_julian": "1825-09-14",
+   "lmt_start": "02:30",
+   "lmt_mid": "02:54",
+   "lmt_end": "03:18",
+   "az": 244.9,
+   "alt": 19.6,
+   "sun_alt": -26.7,
+   "phase": 168.5,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1825-09-26T02:54Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-09-09",
+   "date_julian": "1824-08-28",
+   "lmt_start": "03:52",
+   "lmt_mid": "04:12",
+   "lmt_end": "04:30",
+   "az": 246.0,
+   "alt": 20.13,
+   "sun_alt": -11.3,
+   "phase": 187.6,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1824-09-09T04:12Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-03-04",
+   "date_julian": "1825-02-20",
+   "lmt_start": "19:48",
+   "lmt_mid": "20:08",
+   "lmt_end": "20:28",
+   "az": 114.3,
+   "alt": 20.2,
+   "sun_alt": -22.4,
+   "phase": 179.2,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1825-03-04T20:08Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-02-05",
+   "date_julian": "1825-01-24",
+   "lmt_start": "05:22",
+   "lmt_mid": "05:38",
+   "lmt_end": "05:52",
+   "az": 246.8,
+   "alt": 20.51,
+   "sun_alt": -17.5,
+   "phase": 204.8,
+   "illum": 0.95,
+   "minutes": 32,
+   "ut_mid": "1825-02-05T05:38Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-02-04",
+   "date_julian": "1825-01-23",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:28",
+   "lmt_end": "21:34",
+   "az": 111.7,
+   "alt": 22.07,
+   "sun_alt": -41.6,
+   "phase": 200.0,
+   "illum": 0.97,
+   "minutes": 16,
+   "ut_mid": "1825-02-04T21:28Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1824-10-07",
+   "date_julian": "1824-09-25",
+   "lmt_start": "02:52",
+   "lmt_mid": "02:56",
+   "lmt_end": "03:00",
+   "az": 249.0,
+   "alt": 22.24,
+   "sun_alt": -29.7,
+   "phase": 168.4,
+   "illum": 0.99,
+   "minutes": 10,
+   "ut_mid": "1824-10-07T02:56Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-09-27",
+   "date_julian": "1825-09-15",
+   "lmt_start": "03:40",
+   "lmt_mid": "03:42",
+   "lmt_end": "03:44",
+   "az": 249.3,
+   "alt": 22.44,
+   "sun_alt": -20.4,
+   "phase": 179.8,
+   "illum": 1.0,
+   "minutes": 6,
+   "ut_mid": "1825-09-27T03:42Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-08-30",
+   "date_julian": "1825-08-18",
+   "lmt_start": "21:30",
+   "lmt_mid": "21:32",
+   "lmt_end": "21:34",
+   "az": 110.8,
+   "alt": 22.59,
+   "sun_alt": -21.7,
+   "phase": 206.5,
+   "illum": 0.95,
+   "minutes": 6,
+   "ut_mid": "1825-08-30T21:32Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 103,
+  "expected_by_chance": 69.34,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.67,
+ "confidence": "undatable"
+}

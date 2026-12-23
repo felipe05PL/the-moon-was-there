@@ -1,0 +1,281 @@
+{
+ "id": "grimshaw-battersea-bridge",
+ "computed_at": "2026-12-23T22:13",
+ "constraint": {
+  "lat": 51.4826,
+  "lon": -0.1688,
+  "start": "1884-01-01",
+  "end": "1885-10-31",
+  "body": "moon",
+  "az": 224.1,
+  "az_tol": 15.692354826475215,
+  "alt": [
+   19.258477013202715,
+   31.341522986797287
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 224.1,
+  "alt": 25.3,
+  "az_err": 1.1,
+  "alt_err": 1.7,
+  "fit_rms_deg": 1.07,
+  "scale_px_per_deg": 4.01,
+  "field_of_view_deg": 58.3,
+  "residuals_deg": [
+   0.3,
+   -1.01,
+   1.8,
+   -0.5
+  ],
+  "n_landmarks": 4
+ },
+ "n_sky_only": 9,
+ "n_after_clues": 9,
+ "lunations": [
+  [
+   "1884-07-10"
+  ],
+  [
+   "1884-08-08",
+   "1884-08-09"
+  ],
+  [
+   "1884-09-06",
+   "1884-09-07"
+  ],
+  [
+   "1885-07-28",
+   "1885-07-29"
+  ],
+  [
+   "1885-08-27",
+   "1885-08-28"
+  ]
+ ],
+ "runs": [
+  [
+   "1884-07-10",
+   "1884-07-10",
+   1
+  ],
+  [
+   "1884-08-08",
+   "1884-08-09",
+   2
+  ],
+  [
+   "1884-09-06",
+   "1884-09-07",
+   2
+  ],
+  [
+   "1885-07-28",
+   "1885-07-29",
+   2
+  ],
+  [
+   "1885-08-27",
+   "1885-08-28",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1884-08-09",
+   "date_julian": "1884-07-28",
+   "lmt_start": "03:20",
+   "lmt_mid": "04:00",
+   "lmt_end": "04:38",
+   "az": 219.2,
+   "alt": 26.56,
+   "sun_alt": -5.1,
+   "phase": 206.7,
+   "illum": 0.95,
+   "minutes": 80,
+   "ut_mid": "1884-08-09T04:00Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Depicts the wooden Old Battersea Bridge (1771), which was closed to vehicles in 1883 and demolished in autumn 1885 before being replaced by Bazalgette's cast-…",
+    "Chelsea Embankment stone parapet (completed 1874) appears in the right foreground."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1885-08-27",
+   "date_julian": "1885-08-15",
+   "lmt_start": "03:42",
+   "lmt_mid": "04:04",
+   "lmt_end": "04:26",
+   "az": 230.7,
+   "alt": 22.1,
+   "sun_alt": -8.9,
+   "phase": 196.4,
+   "illum": 0.98,
+   "minutes": 46,
+   "ut_mid": "1885-08-27T04:04Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Depicts the wooden Old Battersea Bridge (1771), which was closed to vehicles in 1883 and demolished in autumn 1885 before being replaced by Bazalgette's cast-…",
+    "Chelsea Embankment stone parapet (completed 1874) appears in the right foreground."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-08-08",
+   "date_julian": "1884-07-27",
+   "lmt_start": "03:00",
+   "lmt_mid": "03:24",
+   "lmt_end": "03:46",
+   "az": 220.3,
+   "alt": 21.62,
+   "sun_alt": -9.3,
+   "phase": 194.2,
+   "illum": 0.98,
+   "minutes": 48,
+   "ut_mid": "1884-08-08T03:24Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Depicts the wooden Old Battersea Bridge (1771), which was closed to vehicles in 1883 and demolished in autumn 1885 before being replaced by Bazalgette's cast-…",
+    "Chelsea Embankment stone parapet (completed 1874) appears in the right foreground."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-09-07",
+   "date_julian": "1884-08-26",
+   "lmt_start": "04:04",
+   "lmt_mid": "04:24",
+   "lmt_end": "04:42",
+   "az": 235.4,
+   "alt": 27.44,
+   "sun_alt": -8.9,
+   "phase": 202.0,
+   "illum": 0.96,
+   "minutes": 40,
+   "ut_mid": "1884-09-07T04:24Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Depicts the wooden Old Battersea Bridge (1771), which was closed to vehicles in 1883 and demolished in autumn 1885 before being replaced by Bazalgette's cast-…",
+    "Chelsea Embankment stone parapet (completed 1874) appears in the right foreground."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1885-07-29",
+   "date_julian": "1885-07-17",
+   "lmt_start": "03:16",
+   "lmt_mid": "03:44",
+   "lmt_end": "04:10",
+   "az": 215.4,
+   "alt": 21.82,
+   "sun_alt": -4.6,
+   "phase": 202.7,
+   "illum": 0.96,
+   "minutes": 56,
+   "ut_mid": "1885-07-29T03:44Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Depicts the wooden Old Battersea Bridge (1771), which was closed to vehicles in 1883 and demolished in autumn 1885 before being replaced by Bazalgette's cast-…",
+    "Chelsea Embankment stone parapet (completed 1874) appears in the right foreground."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1885-07-28",
+   "date_julian": "1885-07-16",
+   "lmt_start": "02:36",
+   "lmt_mid": "02:46",
+   "lmt_end": "02:54",
+   "az": 211.1,
+   "alt": 19.94,
+   "sun_alt": -10.8,
+   "phase": 191.2,
+   "illum": 0.99,
+   "minutes": 20,
+   "ut_mid": "1885-07-28T02:46Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Depicts the wooden Old Battersea Bridge (1771), which was closed to vehicles in 1883 and demolished in autumn 1885 before being replaced by Bazalgette's cast-…",
+    "Chelsea Embankment stone parapet (completed 1874) appears in the right foreground."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1885-08-28",
+   "date_julian": "1885-08-16",
+   "lmt_start": "03:58",
+   "lmt_mid": "04:02",
+   "lmt_end": "04:04",
+   "az": 221.1,
+   "alt": 30.78,
+   "sun_alt": -9.4,
+   "phase": 208.0,
+   "illum": 0.94,
+   "minutes": 8,
+   "ut_mid": "1885-08-28T04:02Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Depicts the wooden Old Battersea Bridge (1771), which was closed to vehicles in 1883 and demolished in autumn 1885 before being replaced by Bazalgette's cast-…",
+    "Chelsea Embankment stone parapet (completed 1874) appears in the right foreground."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-07-10",
+   "date_julian": "1884-06-28",
+   "lmt_start": "03:12",
+   "lmt_mid": "03:16",
+   "lmt_end": "03:18",
+   "az": 209.5,
+   "alt": 19.42,
+   "sun_alt": -4.7,
+   "phase": 199.7,
+   "illum": 0.97,
+   "minutes": 8,
+   "ut_mid": "1884-07-10T03:16Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Depicts the wooden Old Battersea Bridge (1771), which was closed to vehicles in 1883 and demolished in autumn 1885 before being replaced by Bazalgette's cast-…",
+    "Chelsea Embankment stone parapet (completed 1874) appears in the right foreground."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-09-06",
+   "date_julian": "1884-08-25",
+   "lmt_start": "04:02",
+   "lmt_mid": "04:04",
+   "lmt_end": "04:04",
+   "az": 239.7,
+   "alt": 19.79,
+   "sun_alt": -11.5,
+   "phase": 189.0,
+   "illum": 0.99,
+   "minutes": 4,
+   "ut_mid": "1884-09-06T04:04Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Depicts the wooden Old Battersea Bridge (1771), which was closed to vehicles in 1883 and demolished in autumn 1885 before being replaced by Bazalgette's cast-…",
+    "Chelsea Embankment stone parapet (completed 1874) appears in the right foreground."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 38,
+  "expected_by_chance": 7.02,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.83,
+ "confidence": "shortlist"
+}

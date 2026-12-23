@@ -1,0 +1,52 @@
+{
+ "id": "curtis-san-giorgio-by-moonlight",
+ "computed_at": "2026-12-23T22:13",
+ "constraint": {
+  "lat": 45.4338,
+  "lon": 12.3428,
+  "start": "1880-01-01",
+  "end": "1882-12-31",
+  "body": "moon",
+  "az": 167.7,
+  "az_tol": 12.191800523302549,
+  "alt": [
+   2.607417596432748,
+   7.992582403567251
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 167.7,
+  "alt": 5.3,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.56,
+  "scale_px_per_deg": 34.48,
+  "field_of_view_deg": 35.9,
+  "residuals_deg": [
+   0.56,
+   -0.56
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 169,
+  "expected_by_chance": 26.15,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 3.0,
+ "confidence": "no_match"
+}

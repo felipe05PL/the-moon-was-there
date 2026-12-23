@@ -1,0 +1,117 @@
+{
+ "id": "dreyer-bovbjerg-1843",
+ "wikidata": "Q140177491",
+ "title": "Moonlight. The West Coast of Jutland at Bovbjerg",
+ "artist": "Dankvart Dreyer",
+ "year_text": "1843",
+ "museum": "Hirschsprung Collection",
+ "page_url": "https://www.wikidata.org/wiki/Q140177491",
+ "image": {
+  "local": "datos/img/1280/91/Q140177491.jpg",
+  "commons_file": "Dankvart Dreyer - Moonlight. The west coast of Jutland at Bovbjerg - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dankvart_Dreyer_-_Moonlight._The_west_coast_of_Jutland_at_Bovbjerg_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Hirschsprung Collection, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "In 1843 Dankvart Dreyer crossed Jutland as far as the North Sea, where few Danish painters went. Here he looks south along the cliffs of Bovbjerg, with a small hazy full Moon over the water. A full Moon stands that low in the south only in the summer half of the year, and only for a few nights each month.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small hazy pale-yellow circular full Moon shining through thick brooding brownish-amber clouds high in a nocturnal sky, casting a vertical shimmering path down onto the shallow North Sea water and wet beach boulders directly below it.",
+  "phase": "full"
+ },
+ "source_batch": "R10-dinamarca",
+ "site": {
+  "place": "Beach at the foot of Bovbjerg Klint, West Jutland, Denmark, looking south along the coast toward Trans",
+  "observer": {
+   "lat": 56.5131,
+   "lon": 8.1196,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Dankvart Dreyer visited Bovbjerg and Trans in summer 1843, sketching the west-facing Jutland cliffs looking south toward Trans (documented in his 1843 SMK studies for 'Vestkysten af Jylland ved Bovbjerg og Trans'). With the steep glacial cliff on the left and the North Sea on the right, the viewer faces south along the Bovbjerg coastline.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bovbjerg",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   916
+  ],
+  "target": {
+   "x": 852.5,
+   "y": 220.0
+  },
+  "horizon_y": 550.1,
+  "azimuth": 195.0,
+  "azimuth_err": 22.0,
+  "how": "Along West Jutland at Bovbjerg (56.5131, 8.1196), the cliff coastline runs nearly due south (~180°–188°) toward Trans Kirke (56.4978, 8.1219). The Moon (x=333) sits seaward (to the right/west) of the distant cliff ridge and possible church silhouette (x=253) and inside the outermost coastal headland edge (x=427), indicating a south-southwest bearing of roughly 195° ± 22°.",
+  "altitude": 20.0,
+  "altitude_err": 7.0
+ },
+ "window": {
+  "start": "1843-05-01",
+  "end": "1843-10-31",
+  "why": "Dankvart Dreyer traveled to Bovbjerg and Trans on the west coast of Jutland during the summer season of 1843 (inscribing related studies 'Bovbjerg ved Lemvig. D. Dreyer 1843'); the Hirschsprung painting is dated 1843.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q140177491",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dankvart_Dreyer",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The museum dates the painting 1843.",
+   "source": "https://www.wikidata.org/wiki/Q140177491",
+   "independent": true
+  },
+  {
+   "text": "Dreyer reached the west coast of Jutland on his journey of 1843.",
+   "source": "https://en.wikipedia.org/wiki/Dankvart_Dreyer",
+   "supports": {
+    "after": "1843-01-01",
+    "before": "1843-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Exact observer position along the eroding Bovbjerg beach/cliff is uncertain by several hundred meters, and the tiny church silhouette on the distant ridge (possibly Trans Kirke) is tentative at 500 px.",
+  "Without two confirmed fixed landmarks, horizontal field of view and Moon azimuth carry ±22° uncertainty.",
+  "May be a Golden Age studio nocturne reworked from Dreyer's daytime 1843 pencil studies of Bovbjerg."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q140177491",
+   "what_it_supports": "Title, 1843 date, and Hirschsprung Collection provenance"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Dankvart_Dreyer_-_Moonlight._The_west_coast_of_Jutland_at_Bovbjerg_-_Google_Art_Project.jpg",
+   "what_it_supports": "Public-domain image showing Bovbjerg cliff on left, North Sea on right, distant coastline, boulders, and hazy full Moon"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bovbjerg",
+   "what_it_supports": "Coordinates of Bovbjerg Klint/Fyr (56.5131, 8.1196), 41 m cliff height, and West Jutland coast orientation"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dankvart_Dreyer",
+   "what_it_supports": "Dreyer's 1843 Jutland journey and artistic biography"
+  }
+ ],
+ "artist_dates": "1816-1852",
+ "assumptions": [
+  "He travelled between May and October. The month of the journey is not documented in the sources we could read."
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

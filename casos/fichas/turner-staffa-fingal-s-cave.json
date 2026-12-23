@@ -1,0 +1,109 @@
+{
+ "id": "turner-staffa-fingal-s-cave",
+ "wikidata": "Q23758119",
+ "title": "Staffa, Fingal's Cave",
+ "artist": "Joseph Mallord William Turner",
+ "year_text": "1832",
+ "museum": "Yale Center for British Art",
+ "page_url": "https://en.wikipedia.org/wiki/Staffa,_Fingal%27s_Cave",
+ "image": {
+  "local": "datos/img/1280/19/Q23758119.jpg",
+  "commons_file": "Joseph Mallord William Turner - Staffa, Fingal's Cave - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Staffa,_Fingal's_Cave_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Yale Center for British Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Turner painted this dramatic Royal Academy exhibition canvas in his London studio in 1831–1832 after braving stormy seas to visit Staffa aboard the paddle steamer Maid of Morven in late August 1831. Because the viewpoint is an unfixed moving ship at sea and Turner rearranged Staffa's cliffs and the setting Sun left-and-right for sublime effect, the painting cannot be astronomically dated to a specific evening.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Low fiery red-orange circular solar disc nearly touching the dark sea horizon at far right (x=231, y=186), casting a vertical shimmer on the waves and glowing through stormy rain-clouds across from the towering basalt cliffs of Staffa on the left; clearly the setting Sun. The 256x256 WikiArt image is horizontally squashed from the 90.8 x 121.3 cm canvas (YCBA B1978.43.14)."
+ },
+ "source_batch": "R06-ingleses-sol",
+ "site": {
+  "place": "At sea off the south end of Staffa, Inner Hebrides, Scotland (unfixed steamer viewpoint; studio composition)",
+  "observer": {
+   "lat": 56.4348,
+   "lon": -6.3405,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Inspired by Turner's stormy excursion aboard the paddle steamer Maid of Morven to Staffa in late August 1831 (recalled in his 16 August 1845 letter to James Lenox), but painted from sketches and memory in his Queen Anne Street studio in London.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Staffa,_Fingal%27s_Cave",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   947
+  ],
+  "target": {
+   "x": 1155.0,
+   "y": 688.1
+  },
+  "horizon_y": 725.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Cannot be measured reliably: Fingal's Cave sits at the southern end of Staffa facing south-southwest, so placing the island's cliffs on the left and open sea with a low setting Sun on the far right reflects Turner's documented studio rearrangement of left-right geography from an unfixed sea viewpoint for dramatic effect.",
+  "altitude": 1.5,
+  "altitude_err": 1.5
+ },
+ "window": {
+  "start": "1831-08-10",
+  "end": "1831-09-02",
+  "why": "During his 1831 Scottish tour for Sir Walter Scott's poetry illustrations, Turner stayed at Abbotsford until 9 August 1831, traveled west to Oban and Tobermory to visit Staffa aboard the paddle steamer Maid of Morven in late August, and wrote to Edward Finden from Oban on 2 September 1831; the finished oil was exhibited at the Royal Academy in 1832.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Staffa,_Fingal%27s_Cave",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Turner's 16 August 1845 letter to collector James Lenox recalls visiting Staffa in rough seas aboard the Maid of Morven with 'the sun getting towards the horizon, burst through the rain-clouds'.",
+   "source": "https://en.wikipedia.org/wiki/Staffa,_Fingal%27s_Cave",
+   "supports": {
+    "months": [
+     8,
+     9
+    ],
+    "after": "1831-08-10",
+    "before": "1831-09-02"
+   },
+   "independent": true
+  },
+  {
+   "text": "Exhibited at the Royal Academy Summer Exhibition in London in 1832 (Yale Center for British Art, B1978.43.14).",
+   "source": "https://en.wikipedia.org/wiki/Staffa,_Fingal%27s_Cave",
+   "supports": {
+    "before": "1832-05-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Large studio exhibition painting (90.8 x 121.3 cm) composed in London from rapid sketches and memory rather than painted from nature.",
+  "Turner rearranged the left-right geography of Staffa and the low Sun for compositional balance, preventing reliable azimuth measurement.",
+  "Observer position is an unfixed moving boat at sea, and historical records do not pin down the exact August/early September 1831 date of Turner's Maid of Morven excursion."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Staffa,_Fingal%27s_Cave",
+   "what_it_supports": "1831 Scottish tour and Maid of Morven voyage, 1832 Royal Academy exhibition, 1845 Lenox letter, Yale Center for British Art provenance (B1978.43.14), and studio composition liberties"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fingal%27s_Cave",
+   "what_it_supports": "Coordinates (56.4348 N, -6.3405 E) and geography of Fingal's Cave on Staffa"
+  }
+ ],
+ "why_undatable": "Turner sailed to Staffa once, by steamer, in the late summer of 1831. He painted this in London that winter, from a moving viewpoint, so the Sun cannot tell us which evening it was.",
+ "artist_dates": "1775-1851",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

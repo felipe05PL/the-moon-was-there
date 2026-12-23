@@ -1,0 +1,148 @@
+{
+ "id": "grimshaw-london-bridge-night",
+ "wikidata": null,
+ "title": "London Bridge Night",
+ "artist": "John Atkinson Grimshaw",
+ "year_text": "None",
+ "museum": null,
+ "page_url": null,
+ "image": {
+  "local": "datos/img/r/wa0003_4940.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Looking upstream across the Pool of London toward Rennie's London Bridge, Grimshaw frames a bright full Moon just to the left of St Paul's Cathedral dome above the shipping masts. Because this specific canvas lacks a documented date or museum record and belongs to a repeatedly painted studio nocturne series, the geometry (~301° WNW) is only approximate and strongly invites testing against real lunar limits.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright circular full Moon surrounded by a concentric greenish-yellow halo in a cloudy night sky, immediately above and slightly left of St Paul's Cathedral dome and the tall ship masts on the north side of the river. Horizontally compressed slightly (~4 x 6 px) in the 256x256 WikiArt thumbnail.",
+  "phase": "full"
+ },
+ "source_batch": "R14-grimshaw",
+ "site": {
+  "place": "Pool of London (mid-river off Custom House / Billingsgate, ~380 m downstream of London Bridge), London, England",
+  "observer": {
+   "lat": 51.5071,
+   "lon": -0.0825,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Looking upstream (WNW) toward John Rennie's five-arch stone London Bridge (1831–1967), with Southwark riverside warehouses on the left, moored square-rigged shipping along the north bank wharves on the right, St Paul's Cathedral dome rising immediately above the north end of London Bridge (x=178), and the Monument / City spires on the far right (x=238).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pool_of_London",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 168,
+   "y": 70
+  },
+  "horizon_y": 170,
+  "azimuth": 301.0,
+  "azimuth_err": 8.0,
+  "how": "From the Pool of London off Custom House (~51.5071, -0.0825), London Bridge center (x=116) lies at ~286.3°, St Paul's dome (x=178) at ~304.3°, and the Monument (x=238) at ~324.8° (~0.29°/px across the compressed 256 px width). The Moon (x=168, 10 px left of St Paul's dome) lies at ~301° (WNW); ±8° covers observer boat/quay uncertainty across the Pool.",
+  "altitude": 14.0,
+  "altitude_err": 5.0,
+  "landmarks": [
+   {
+    "name": "London Bridge (1831) center arch",
+    "x": 116,
+    "y": 158,
+    "height": 12,
+    "lat": 51.50806,
+    "lon": -0.08778,
+    "source": "https://en.wikipedia.org/wiki/London_Bridge"
+   },
+   {
+    "name": "St Paul's Cathedral dome cross",
+    "x": 178,
+    "y": 121,
+    "height": 126,
+    "lat": 51.5138,
+    "lon": -0.0983,
+    "source": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral"
+   },
+   {
+    "name": "Monument to the Great Fire of London (or adjacent City spire)",
+    "x": 238,
+    "y": 117,
+    "height": 72,
+    "lat": 51.51014,
+    "lon": -0.08594,
+    "source": "https://en.wikipedia.org/wiki/Monument_to_the_Great_Fire_of_London"
+   }
+  ]
+ },
+ "window": {
+  "start": "1882-01-01",
+  "end": "1887-12-31",
+  "why": "Undated in the input metadata, though Grimshaw's Pool of London / London Bridge nocturne series (e.g. London Bridge 1883, The Pool and London Bridge at Night 1884) was painted during his London visits and Chelsea studio years (1882–1887).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/John_Atkinson_Grimshaw",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/London_Bridge",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Shows John Rennie's five-arch granite London Bridge (opened 1831, dismantled 1967–1968).",
+   "source": "https://en.wikipedia.org/wiki/London_Bridge",
+   "supports": {
+    "after": "1831-08-01",
+    "before": "1893-10-13"
+   },
+   "independent": true
+  },
+  {
+   "text": "Belongs to Grimshaw's mid-1880s series of London Bridge and Pool of London nocturnes (many dated 1883–1884); no seasonal clues visible.",
+   "source": "https://en.wikipedia.org/wiki/John_Atkinson_Grimshaw",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No verified date, inscription, dimensions, or museum collection for this specific WikiArt canvas.",
+  "Grimshaw painted multiple repeated studio versions of London Bridge and the Pool of London from 1883–1885, making studio placement of the Moon very likely.",
+  "The 256x256 WikiArt image is horizontally compressed and St Paul's vertical scale appears slightly exaggerated relative to the bridge width."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/London_Bridge",
+   "what_it_supports": "London Bridge coordinates (51.50806, -0.08778) and 1831 five-arch structure"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral",
+   "what_it_supports": "St Paul's Cathedral coordinates (51.5138, -0.0983) and 111 m height"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Monument_to_the_Great_Fire_of_London",
+   "what_it_supports": "Monument coordinates (51.51014, -0.08594) and 61.6 m height"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pool_of_London",
+   "what_it_supports": "Pool of London location immediately downstream of London Bridge"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/John_Atkinson_Grimshaw",
+   "what_it_supports": "Grimshaw's 1880s London period and death date (13 October 1893)"
+  }
+ ],
+ "why_undatable": "Grimshaw painted this reach of the Thames many times and this version has no recorded date. The Moon also stands almost too far north to be real.",
+ "artist_dates": "1836-1893",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

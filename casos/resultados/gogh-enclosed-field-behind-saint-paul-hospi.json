@@ -1,0 +1,1269 @@
+{
+ "id": "gogh-enclosed-field-behind-saint-paul-hospi",
+ "computed_at": "2026-12-23T22:13",
+ "constraint": {
+  "lat": 43.77667,
+  "lon": 4.83516,
+  "start": "1889-11-01",
+  "end": "1889-12-31",
+  "body": "sun",
+  "az": 118,
+  "az_tol": 15,
+  "alt": [
+   6.0,
+   18.0
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 61,
+ "n_after_clues": 61,
+ "lunations": [
+  [
+   "1889-11-01",
+   "1889-11-02",
+   "1889-11-03",
+   "1889-11-04",
+   "1889-11-05",
+   "1889-11-06",
+   "1889-11-07",
+   "1889-11-08",
+   "1889-11-09",
+   "1889-11-10",
+   "1889-11-11",
+   "1889-11-12",
+   "1889-11-13",
+   "1889-11-14",
+   "1889-11-15",
+   "1889-11-16",
+   "1889-11-17",
+   "1889-11-18",
+   "1889-11-19",
+   "1889-11-20",
+   "1889-11-21",
+   "1889-11-22",
+   "1889-11-23",
+   "1889-11-24",
+   "1889-11-25",
+   "1889-11-26",
+   "1889-11-27",
+   "1889-11-28",
+   "1889-11-29",
+   "1889-11-30",
+   "1889-12-01",
+   "1889-12-02",
+   "1889-12-03",
+   "1889-12-04",
+   "1889-12-05",
+   "1889-12-06",
+   "1889-12-07",
+   "1889-12-08",
+   "1889-12-09",
+   "1889-12-10",
+   "1889-12-11",
+   "1889-12-12",
+   "1889-12-13",
+   "1889-12-14",
+   "1889-12-15",
+   "1889-12-16",
+   "1889-12-17",
+   "1889-12-18",
+   "1889-12-19",
+   "1889-12-20",
+   "1889-12-21",
+   "1889-12-22",
+   "1889-12-23",
+   "1889-12-24",
+   "1889-12-25",
+   "1889-12-26",
+   "1889-12-27",
+   "1889-12-28",
+   "1889-12-29",
+   "1889-12-30",
+   "1889-12-31"
+  ]
+ ],
+ "runs": [
+  [
+   "1889-11-01",
+   "1889-12-31",
+   61
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1889-11-01",
+   "date_julian": "1889-10-20",
+   "lmt_start": "07:18",
+   "lmt_mid": "07:58",
+   "lmt_end": "08:38",
+   "az": 124.4,
+   "alt": 12.36,
+   "sun_alt": 12.4,
+   "phase": 102.4,
+   "illum": 0.61,
+   "minutes": 82,
+   "ut_mid": "1889-11-01T07:38Z",
+   "fit": 0.27,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-02",
+   "date_julian": "1889-10-21",
+   "lmt_start": "07:20",
+   "lmt_mid": "08:00",
+   "lmt_end": "08:38",
+   "az": 125.0,
+   "alt": 12.41,
+   "sun_alt": 12.4,
+   "phase": 115.2,
+   "illum": 0.71,
+   "minutes": 80,
+   "ut_mid": "1889-11-02T07:40Z",
+   "fit": 0.28,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-03",
+   "date_julian": "1889-10-22",
+   "lmt_start": "07:20",
+   "lmt_mid": "08:00",
+   "lmt_end": "08:38",
+   "az": 125.2,
+   "alt": 12.17,
+   "sun_alt": 12.2,
+   "phase": 127.7,
+   "illum": 0.81,
+   "minutes": 80,
+   "ut_mid": "1889-11-03T07:40Z",
+   "fit": 0.32,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-04",
+   "date_julian": "1889-10-23",
+   "lmt_start": "07:22",
+   "lmt_mid": "08:00",
+   "lmt_end": "08:36",
+   "az": 125.4,
+   "alt": 11.92,
+   "sun_alt": 11.9,
+   "phase": 140.1,
+   "illum": 0.88,
+   "minutes": 76,
+   "ut_mid": "1889-11-04T07:40Z",
+   "fit": 0.34,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-05",
+   "date_julian": "1889-10-24",
+   "lmt_start": "07:24",
+   "lmt_mid": "08:00",
+   "lmt_end": "08:36",
+   "az": 125.5,
+   "alt": 11.68,
+   "sun_alt": 11.7,
+   "phase": 152.3,
+   "illum": 0.94,
+   "minutes": 74,
+   "ut_mid": "1889-11-05T07:40Z",
+   "fit": 0.35,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-06",
+   "date_julian": "1889-10-25",
+   "lmt_start": "07:24",
+   "lmt_mid": "08:00",
+   "lmt_end": "08:36",
+   "az": 125.7,
+   "alt": 11.43,
+   "sun_alt": 11.4,
+   "phase": 164.2,
+   "illum": 0.98,
+   "minutes": 74,
+   "ut_mid": "1889-11-06T07:40Z",
+   "fit": 0.39,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-07",
+   "date_julian": "1889-10-26",
+   "lmt_start": "07:26",
+   "lmt_mid": "08:00",
+   "lmt_end": "08:34",
+   "az": 125.9,
+   "alt": 11.19,
+   "sun_alt": 11.2,
+   "phase": 175.9,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1889-11-07T07:40Z",
+   "fit": 0.4,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-08",
+   "date_julian": "1889-10-27",
+   "lmt_start": "07:28",
+   "lmt_mid": "08:02",
+   "lmt_end": "08:34",
+   "az": 126.4,
+   "alt": 11.24,
+   "sun_alt": 11.2,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1889-11-08T07:42Z",
+   "fit": 0.42,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-09",
+   "date_julian": "1889-10-28",
+   "lmt_start": "07:30",
+   "lmt_mid": "08:02",
+   "lmt_end": "08:32",
+   "az": 126.6,
+   "alt": 11.0,
+   "sun_alt": 11.0,
+   "phase": 198.7,
+   "illum": 0.97,
+   "minutes": 64,
+   "ut_mid": "1889-11-09T07:42Z",
+   "fit": 0.45,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-10",
+   "date_julian": "1889-10-29",
+   "lmt_start": "07:30",
+   "lmt_mid": "08:02",
+   "lmt_end": "08:32",
+   "az": 126.8,
+   "alt": 10.77,
+   "sun_alt": 10.8,
+   "phase": 209.8,
+   "illum": 0.93,
+   "minutes": 64,
+   "ut_mid": "1889-11-10T07:42Z",
+   "fit": 0.46,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-11",
+   "date_julian": "1889-10-30",
+   "lmt_start": "07:32",
+   "lmt_mid": "08:02",
+   "lmt_end": "08:32",
+   "az": 126.9,
+   "alt": 10.53,
+   "sun_alt": 10.5,
+   "phase": 220.7,
+   "illum": 0.88,
+   "minutes": 62,
+   "ut_mid": "1889-11-11T07:42Z",
+   "fit": 0.49,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-12",
+   "date_julian": "1889-10-31",
+   "lmt_start": "07:34",
+   "lmt_mid": "08:02",
+   "lmt_end": "08:30",
+   "az": 127.1,
+   "alt": 10.3,
+   "sun_alt": 10.3,
+   "phase": 231.6,
+   "illum": 0.81,
+   "minutes": 58,
+   "ut_mid": "1889-11-12T07:42Z",
+   "fit": 0.5,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-13",
+   "date_julian": "1889-11-01",
+   "lmt_start": "07:36",
+   "lmt_mid": "08:04",
+   "lmt_end": "08:30",
+   "az": 127.6,
+   "alt": 10.35,
+   "sun_alt": 10.4,
+   "phase": 242.3,
+   "illum": 0.73,
+   "minutes": 56,
+   "ut_mid": "1889-11-13T07:44Z",
+   "fit": 0.51,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-14",
+   "date_julian": "1889-11-02",
+   "lmt_start": "07:36",
+   "lmt_mid": "08:04",
+   "lmt_end": "08:30",
+   "az": 127.7,
+   "alt": 10.12,
+   "sun_alt": 10.1,
+   "phase": 253.2,
+   "illum": 0.64,
+   "minutes": 56,
+   "ut_mid": "1889-11-14T07:44Z",
+   "fit": 0.55,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-15",
+   "date_julian": "1889-11-03",
+   "lmt_start": "07:38",
+   "lmt_mid": "08:04",
+   "lmt_end": "08:30",
+   "az": 127.8,
+   "alt": 9.9,
+   "sun_alt": 9.9,
+   "phase": 264.1,
+   "illum": 0.55,
+   "minutes": 54,
+   "ut_mid": "1889-11-15T07:44Z",
+   "fit": 0.55,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-16",
+   "date_julian": "1889-11-04",
+   "lmt_start": "07:40",
+   "lmt_mid": "08:04",
+   "lmt_end": "08:28",
+   "az": 128.0,
+   "alt": 9.67,
+   "sun_alt": 9.7,
+   "phase": 275.2,
+   "illum": 0.45,
+   "minutes": 50,
+   "ut_mid": "1889-11-16T07:44Z",
+   "fit": 0.58,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-17",
+   "date_julian": "1889-11-05",
+   "lmt_start": "07:42",
+   "lmt_mid": "08:06",
+   "lmt_end": "08:28",
+   "az": 128.4,
+   "alt": 9.73,
+   "sun_alt": 9.7,
+   "phase": 286.6,
+   "illum": 0.36,
+   "minutes": 48,
+   "ut_mid": "1889-11-17T07:46Z",
+   "fit": 0.59,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-18",
+   "date_julian": "1889-11-06",
+   "lmt_start": "07:42",
+   "lmt_mid": "08:06",
+   "lmt_end": "08:28",
+   "az": 128.6,
+   "alt": 9.51,
+   "sun_alt": 9.5,
+   "phase": 298.4,
+   "illum": 0.26,
+   "minutes": 48,
+   "ut_mid": "1889-11-18T07:46Z",
+   "fit": 0.6,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-19",
+   "date_julian": "1889-11-07",
+   "lmt_start": "07:44",
+   "lmt_mid": "08:06",
+   "lmt_end": "08:28",
+   "az": 128.7,
+   "alt": 9.29,
+   "sun_alt": 9.3,
+   "phase": 310.6,
+   "illum": 0.17,
+   "minutes": 46,
+   "ut_mid": "1889-11-19T07:46Z",
+   "fit": 0.63,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-20",
+   "date_julian": "1889-11-08",
+   "lmt_start": "07:46",
+   "lmt_mid": "08:06",
+   "lmt_end": "08:26",
+   "az": 128.7,
+   "alt": 9.08,
+   "sun_alt": 9.1,
+   "phase": 323.2,
+   "illum": 0.1,
+   "minutes": 42,
+   "ut_mid": "1889-11-20T07:46Z",
+   "fit": 0.64,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-21",
+   "date_julian": "1889-11-09",
+   "lmt_start": "07:46",
+   "lmt_mid": "08:06",
+   "lmt_end": "08:26",
+   "az": 128.8,
+   "alt": 8.87,
+   "sun_alt": 8.9,
+   "phase": 336.3,
+   "illum": 0.04,
+   "minutes": 42,
+   "ut_mid": "1889-11-21T07:46Z",
+   "fit": 0.66,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-22",
+   "date_julian": "1889-11-10",
+   "lmt_start": "07:48",
+   "lmt_mid": "08:08",
+   "lmt_end": "08:26",
+   "az": 129.3,
+   "alt": 8.94,
+   "sun_alt": 8.9,
+   "phase": 349.8,
+   "illum": 0.01,
+   "minutes": 40,
+   "ut_mid": "1889-11-22T07:48Z",
+   "fit": 0.68,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-23",
+   "date_julian": "1889-11-11",
+   "lmt_start": "07:50",
+   "lmt_mid": "08:08",
+   "lmt_end": "08:26",
+   "az": 129.4,
+   "alt": 8.73,
+   "sun_alt": 8.7,
+   "phase": 3.5,
+   "illum": 0.0,
+   "minutes": 38,
+   "ut_mid": "1889-11-23T07:48Z",
+   "fit": 0.68,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-24",
+   "date_julian": "1889-11-12",
+   "lmt_start": "07:52",
+   "lmt_mid": "08:10",
+   "lmt_end": "08:26",
+   "az": 129.8,
+   "alt": 8.8,
+   "sun_alt": 8.8,
+   "phase": 17.4,
+   "illum": 0.02,
+   "minutes": 36,
+   "ut_mid": "1889-11-24T07:50Z",
+   "fit": 0.71,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-25",
+   "date_julian": "1889-11-13",
+   "lmt_start": "07:52",
+   "lmt_mid": "08:10",
+   "lmt_end": "08:26",
+   "az": 129.9,
+   "alt": 8.6,
+   "sun_alt": 8.6,
+   "phase": 31.3,
+   "illum": 0.07,
+   "minutes": 36,
+   "ut_mid": "1889-11-25T07:50Z",
+   "fit": 0.72,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-26",
+   "date_julian": "1889-11-14",
+   "lmt_start": "07:54",
+   "lmt_mid": "08:10",
+   "lmt_end": "08:24",
+   "az": 129.9,
+   "alt": 8.41,
+   "sun_alt": 8.4,
+   "phase": 45.1,
+   "illum": 0.15,
+   "minutes": 32,
+   "ut_mid": "1889-11-26T07:50Z",
+   "fit": 0.74,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-27",
+   "date_julian": "1889-11-15",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:10",
+   "lmt_end": "08:24",
+   "az": 130.0,
+   "alt": 8.22,
+   "sun_alt": 8.2,
+   "phase": 58.6,
+   "illum": 0.24,
+   "minutes": 30,
+   "ut_mid": "1889-11-27T07:50Z",
+   "fit": 0.75,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-28",
+   "date_julian": "1889-11-16",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:10",
+   "lmt_end": "08:24",
+   "az": 130.0,
+   "alt": 8.03,
+   "sun_alt": 8.0,
+   "phase": 71.9,
+   "illum": 0.34,
+   "minutes": 30,
+   "ut_mid": "1889-11-28T07:50Z",
+   "fit": 0.75,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-29",
+   "date_julian": "1889-11-17",
+   "lmt_start": "07:58",
+   "lmt_mid": "08:12",
+   "lmt_end": "08:24",
+   "az": 130.4,
+   "alt": 8.12,
+   "sun_alt": 8.1,
+   "phase": 84.9,
+   "illum": 0.46,
+   "minutes": 28,
+   "ut_mid": "1889-11-29T07:52Z",
+   "fit": 0.78,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-30",
+   "date_julian": "1889-11-18",
+   "lmt_start": "07:58",
+   "lmt_mid": "08:12",
+   "lmt_end": "08:24",
+   "az": 130.5,
+   "alt": 7.94,
+   "sun_alt": 7.9,
+   "phase": 97.6,
+   "illum": 0.57,
+   "minutes": 28,
+   "ut_mid": "1889-11-30T07:52Z",
+   "fit": 0.78,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-01",
+   "date_julian": "1889-11-19",
+   "lmt_start": "08:00",
+   "lmt_mid": "08:12",
+   "lmt_end": "08:24",
+   "az": 130.5,
+   "alt": 7.76,
+   "sun_alt": 7.8,
+   "phase": 109.9,
+   "illum": 0.67,
+   "minutes": 26,
+   "ut_mid": "1889-12-01T07:52Z",
+   "fit": 0.8,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-02",
+   "date_julian": "1889-11-20",
+   "lmt_start": "08:02",
+   "lmt_mid": "08:14",
+   "lmt_end": "08:24",
+   "az": 130.9,
+   "alt": 7.86,
+   "sun_alt": 7.9,
+   "phase": 122.0,
+   "illum": 0.77,
+   "minutes": 24,
+   "ut_mid": "1889-12-02T07:54Z",
+   "fit": 0.81,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-03",
+   "date_julian": "1889-11-21",
+   "lmt_start": "08:02",
+   "lmt_mid": "08:14",
+   "lmt_end": "08:24",
+   "az": 130.9,
+   "alt": 7.69,
+   "sun_alt": 7.7,
+   "phase": 133.8,
+   "illum": 0.85,
+   "minutes": 24,
+   "ut_mid": "1889-12-03T07:54Z",
+   "fit": 0.81,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-04",
+   "date_julian": "1889-11-22",
+   "lmt_start": "08:04",
+   "lmt_mid": "08:14",
+   "lmt_end": "08:24",
+   "az": 130.9,
+   "alt": 7.53,
+   "sun_alt": 7.5,
+   "phase": 145.4,
+   "illum": 0.91,
+   "minutes": 22,
+   "ut_mid": "1889-12-04T07:54Z",
+   "fit": 0.83,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-05",
+   "date_julian": "1889-11-23",
+   "lmt_start": "08:04",
+   "lmt_mid": "08:14",
+   "lmt_end": "08:24",
+   "az": 130.9,
+   "alt": 7.37,
+   "sun_alt": 7.4,
+   "phase": 156.8,
+   "illum": 0.96,
+   "minutes": 22,
+   "ut_mid": "1889-12-05T07:54Z",
+   "fit": 0.83,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-06",
+   "date_julian": "1889-11-24",
+   "lmt_start": "08:06",
+   "lmt_mid": "08:16",
+   "lmt_end": "08:24",
+   "az": 131.3,
+   "alt": 7.49,
+   "sun_alt": 7.5,
+   "phase": 168.1,
+   "illum": 0.99,
+   "minutes": 20,
+   "ut_mid": "1889-12-06T07:56Z",
+   "fit": 0.84,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-07",
+   "date_julian": "1889-11-25",
+   "lmt_start": "08:08",
+   "lmt_mid": "08:16",
+   "lmt_end": "08:24",
+   "az": 131.2,
+   "alt": 7.34,
+   "sun_alt": 7.3,
+   "phase": 179.1,
+   "illum": 1.0,
+   "minutes": 18,
+   "ut_mid": "1889-12-07T07:56Z",
+   "fit": 0.86,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-08",
+   "date_julian": "1889-11-26",
+   "lmt_start": "08:08",
+   "lmt_mid": "08:16",
+   "lmt_end": "08:24",
+   "az": 131.2,
+   "alt": 7.2,
+   "sun_alt": 7.2,
+   "phase": 190.1,
+   "illum": 0.99,
+   "minutes": 18,
+   "ut_mid": "1889-12-08T07:56Z",
+   "fit": 0.86,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-09",
+   "date_julian": "1889-11-27",
+   "lmt_start": "08:10",
+   "lmt_mid": "08:18",
+   "lmt_end": "08:24",
+   "az": 131.6,
+   "alt": 7.33,
+   "sun_alt": 7.3,
+   "phase": 200.9,
+   "illum": 0.97,
+   "minutes": 16,
+   "ut_mid": "1889-12-09T07:58Z",
+   "fit": 0.87,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-10",
+   "date_julian": "1889-11-28",
+   "lmt_start": "08:10",
+   "lmt_mid": "08:18",
+   "lmt_end": "08:24",
+   "az": 131.5,
+   "alt": 7.19,
+   "sun_alt": 7.2,
+   "phase": 211.7,
+   "illum": 0.93,
+   "minutes": 16,
+   "ut_mid": "1889-12-10T07:58Z",
+   "fit": 0.88,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-11",
+   "date_julian": "1889-11-29",
+   "lmt_start": "08:12",
+   "lmt_mid": "08:18",
+   "lmt_end": "08:24",
+   "az": 131.5,
+   "alt": 7.06,
+   "sun_alt": 7.1,
+   "phase": 222.5,
+   "illum": 0.87,
+   "minutes": 14,
+   "ut_mid": "1889-12-11T07:58Z",
+   "fit": 0.88,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-31",
+   "date_julian": "1889-12-19",
+   "lmt_start": "08:22",
+   "lmt_mid": "08:28",
+   "lmt_end": "08:34",
+   "az": 131.6,
+   "alt": 7.05,
+   "sun_alt": 7.1,
+   "phase": 115.1,
+   "illum": 0.71,
+   "minutes": 14,
+   "ut_mid": "1889-12-31T08:08Z",
+   "fit": 0.88,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-12",
+   "date_julian": "1889-11-30",
+   "lmt_start": "08:12",
+   "lmt_mid": "08:20",
+   "lmt_end": "08:26",
+   "az": 131.8,
+   "alt": 7.21,
+   "sun_alt": 7.2,
+   "phase": 233.3,
+   "illum": 0.8,
+   "minutes": 16,
+   "ut_mid": "1889-12-12T08:00Z",
+   "fit": 0.89,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-13",
+   "date_julian": "1889-12-01",
+   "lmt_start": "08:12",
+   "lmt_mid": "08:20",
+   "lmt_end": "08:26",
+   "az": 131.8,
+   "alt": 7.09,
+   "sun_alt": 7.1,
+   "phase": 244.2,
+   "illum": 0.72,
+   "minutes": 16,
+   "ut_mid": "1889-12-13T08:00Z",
+   "fit": 0.89,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-14",
+   "date_julian": "1889-12-02",
+   "lmt_start": "08:14",
+   "lmt_mid": "08:20",
+   "lmt_end": "08:26",
+   "az": 131.7,
+   "alt": 6.98,
+   "sun_alt": 7.0,
+   "phase": 255.3,
+   "illum": 0.63,
+   "minutes": 14,
+   "ut_mid": "1889-12-14T08:00Z",
+   "fit": 0.89,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-30",
+   "date_julian": "1889-12-18",
+   "lmt_start": "08:22",
+   "lmt_mid": "08:28",
+   "lmt_end": "08:34",
+   "az": 131.7,
+   "alt": 7.06,
+   "sun_alt": 7.1,
+   "phase": 103.5,
+   "illum": 0.62,
+   "minutes": 14,
+   "ut_mid": "1889-12-30T08:08Z",
+   "fit": 0.89,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-15",
+   "date_julian": "1889-12-03",
+   "lmt_start": "08:14",
+   "lmt_mid": "08:20",
+   "lmt_end": "08:26",
+   "az": 131.7,
+   "alt": 6.87,
+   "sun_alt": 6.9,
+   "phase": 266.7,
+   "illum": 0.53,
+   "minutes": 14,
+   "ut_mid": "1889-12-15T08:00Z",
+   "fit": 0.9,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-17",
+   "date_julian": "1889-12-05",
+   "lmt_start": "08:16",
+   "lmt_mid": "08:22",
+   "lmt_end": "08:26",
+   "az": 131.9,
+   "alt": 6.94,
+   "sun_alt": 6.9,
+   "phase": 290.4,
+   "illum": 0.33,
+   "minutes": 12,
+   "ut_mid": "1889-12-17T08:02Z",
+   "fit": 0.9,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-18",
+   "date_julian": "1889-12-06",
+   "lmt_start": "08:16",
+   "lmt_mid": "08:22",
+   "lmt_end": "08:28",
+   "az": 131.8,
+   "alt": 6.85,
+   "sun_alt": 6.9,
+   "phase": 302.9,
+   "illum": 0.23,
+   "minutes": 14,
+   "ut_mid": "1889-12-18T08:02Z",
+   "fit": 0.9,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-25",
+   "date_julian": "1889-12-13",
+   "lmt_start": "08:20",
+   "lmt_mid": "08:26",
+   "lmt_end": "08:30",
+   "az": 131.9,
+   "alt": 6.93,
+   "sun_alt": 6.9,
+   "phase": 39.4,
+   "illum": 0.11,
+   "minutes": 12,
+   "ut_mid": "1889-12-25T08:06Z",
+   "fit": 0.9,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-26",
+   "date_julian": "1889-12-14",
+   "lmt_start": "08:20",
+   "lmt_mid": "08:26",
+   "lmt_end": "08:32",
+   "az": 131.8,
+   "alt": 6.89,
+   "sun_alt": 6.9,
+   "phase": 53.0,
+   "illum": 0.2,
+   "minutes": 14,
+   "ut_mid": "1889-12-26T08:06Z",
+   "fit": 0.9,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-27",
+   "date_julian": "1889-12-15",
+   "lmt_start": "08:20",
+   "lmt_mid": "08:26",
+   "lmt_end": "08:32",
+   "az": 131.7,
+   "alt": 6.85,
+   "sun_alt": 6.9,
+   "phase": 66.3,
+   "illum": 0.3,
+   "minutes": 14,
+   "ut_mid": "1889-12-27T08:06Z",
+   "fit": 0.9,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-29",
+   "date_julian": "1889-12-17",
+   "lmt_start": "08:20",
+   "lmt_mid": "08:28",
+   "lmt_end": "08:34",
+   "az": 131.8,
+   "alt": 7.07,
+   "sun_alt": 7.1,
+   "phase": 91.5,
+   "illum": 0.51,
+   "minutes": 16,
+   "ut_mid": "1889-12-29T08:08Z",
+   "fit": 0.9,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-16",
+   "date_julian": "1889-12-04",
+   "lmt_start": "08:16",
+   "lmt_mid": "08:22",
+   "lmt_end": "08:26",
+   "az": 132.0,
+   "alt": 7.04,
+   "sun_alt": 7.0,
+   "phase": 278.3,
+   "illum": 0.43,
+   "minutes": 12,
+   "ut_mid": "1889-12-16T08:02Z",
+   "fit": 0.91,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-20",
+   "date_julian": "1889-12-08",
+   "lmt_start": "08:18",
+   "lmt_mid": "08:24",
+   "lmt_end": "08:28",
+   "az": 132.1,
+   "alt": 6.96,
+   "sun_alt": 7.0,
+   "phase": 329.3,
+   "illum": 0.07,
+   "minutes": 12,
+   "ut_mid": "1889-12-20T08:04Z",
+   "fit": 0.91,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-21",
+   "date_julian": "1889-12-09",
+   "lmt_start": "08:18",
+   "lmt_mid": "08:24",
+   "lmt_end": "08:28",
+   "az": 132.0,
+   "alt": 6.88,
+   "sun_alt": 6.9,
+   "phase": 343.1,
+   "illum": 0.02,
+   "minutes": 12,
+   "ut_mid": "1889-12-21T08:04Z",
+   "fit": 0.91,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-22",
+   "date_julian": "1889-12-10",
+   "lmt_start": "08:18",
+   "lmt_mid": "08:24",
+   "lmt_end": "08:30",
+   "az": 131.9,
+   "alt": 6.82,
+   "sun_alt": 6.8,
+   "phase": 357.2,
+   "illum": 0.0,
+   "minutes": 14,
+   "ut_mid": "1889-12-22T08:04Z",
+   "fit": 0.91,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-24",
+   "date_julian": "1889-12-12",
+   "lmt_start": "08:20",
+   "lmt_mid": "08:26",
+   "lmt_end": "08:30",
+   "az": 132.0,
+   "alt": 6.97,
+   "sun_alt": 7.0,
+   "phase": 25.5,
+   "illum": 0.05,
+   "minutes": 12,
+   "ut_mid": "1889-12-24T08:06Z",
+   "fit": 0.91,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-28",
+   "date_julian": "1889-12-16",
+   "lmt_start": "08:20",
+   "lmt_mid": "08:26",
+   "lmt_end": "08:32",
+   "az": 131.6,
+   "alt": 6.83,
+   "sun_alt": 6.8,
+   "phase": 79.1,
+   "illum": 0.41,
+   "minutes": 14,
+   "ut_mid": "1889-12-28T08:06Z",
+   "fit": 0.91,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-19",
+   "date_julian": "1889-12-07",
+   "lmt_start": "08:18",
+   "lmt_mid": "08:24",
+   "lmt_end": "08:28",
+   "az": 132.1,
+   "alt": 7.03,
+   "sun_alt": 7.0,
+   "phase": 315.9,
+   "illum": 0.14,
+   "minutes": 12,
+   "ut_mid": "1889-12-19T08:04Z",
+   "fit": 0.92,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-12-23",
+   "date_julian": "1889-12-11",
+   "lmt_start": "08:20",
+   "lmt_mid": "08:26",
+   "lmt_end": "08:30",
+   "az": 132.1,
+   "alt": 7.03,
+   "sun_alt": 7.0,
+   "phase": 11.4,
+   "illum": 0.01,
+   "minutes": 12,
+   "ut_mid": "1889-12-23T08:06Z",
+   "fit": 0.92,
+   "clues_for": [
+    "The enclosed field shows furrowed/sprouting winter wheat or ploughed rows (no summer sheaves or reaper), matching late autumn / December 1889 (F1552 / F737)."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 62,
+  "expected_by_chance": 45.93,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.16,
+ "confidence": "undatable"
+}

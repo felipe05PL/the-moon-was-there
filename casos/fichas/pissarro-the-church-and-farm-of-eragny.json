@@ -1,0 +1,107 @@
+{
+ "id": "pissarro-the-church-and-farm-of-eragny",
+ "wikidata": null,
+ "title": "The Church and Farm of Eragny",
+ "artist": "Camille Pissarro",
+ "year_text": "1895",
+ "museum": "Musée d'Orsay, Paris",
+ "page_url": "https://www.wikiart.org/en/camille-pissarro/the-church-and-farm-of-eragny-1895",
+ "image": {
+  "local": "datos/img/r/wa0002_821.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Musée d'Orsay, Paris, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "This 1895 Musée d'Orsay landscape shows the church spire and farm of Éragny-sur-Epte with a bright afternoon or sunset sun high to the left over a cow pasture. Because Pissarro's exact vantage point around the church is unknown, the high sun repeats throughout the warm season, and the provided WikiArt image is squashed, it cannot be astronomically dated.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Bright yellow solar disc with glowing golden halo high in the upper-left sky above a wooded ridge and well left of the church spire; grazing cows cast long shadows toward lower-right, confirming sunlit late-afternoon/sunset light. Note: the WikiArt image (256x256) is horizontally squashed from the real 60 x 73.5 cm canvas."
+ },
+ "source_batch": "R03-pissarro-vangogh",
+ "site": {
+  "place": "Pasture near Église Saint-Martin d'Éragny-sur-Epte, Oise, France (exact spot unknown)",
+  "observer": {
+   "lat": 49.3147,
+   "lon": 1.7742,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Musée d'Orsay (RF 1937 59, 'Paysage à Éragny. Église et ferme d'Éragny') identifies the village church and farm of Éragny-sur-Epte (Q41784988), but does not specify Pissarro's standing spot; contrary to the first-look note, Pissarro's house window faced west toward Bazincourt, whereas looking NNW from his house toward Éragny church (~333°) would put the high Sun too far north, implying he stood in an unspecified meadow east or northeast of the church.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q41784988",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 49,
+   "y": 47
+  },
+  "horizon_y": 100,
+  "azimuth": 270,
+  "azimuth_err": 45,
+  "how": "Broadly westward late-afternoon/sunset light based on the setting Sun and cow shadows, but without knowing which pasture around the church Pissarro stood in, true azimuth cannot be measured better than ±45°.",
+  "altitude": 18.0,
+  "altitude_err": 8.0
+ },
+ "window": {
+  "start": "1895-01-01",
+  "end": "1895-12-31",
+  "why": "Signed and dated 'PISSARRO. 95' lower right; Musée d'Orsay / Joconde inventory RF 1937 59 dates it to 1895 (bequest of Antonin Personnaz, 1937; some secondary web pages misprint 1897).",
+  "sources": [
+   {
+    "url": "https://www.wikiart.org/en/camille-pissarro/the-church-and-farm-of-eragny-1895",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Full green summer foliage on all trees and cows grazing in a lush green pasture indicate late spring to early autumn (roughly May–September 1895).",
+   "source": "https://www.wikiart.org/en/camille-pissarro/the-church-and-farm-of-eragny-1895",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Exact standing spot in the pastures around Éragny church is undocumented, preventing a reliable azimuth measurement (error ±45°).",
+  "Only one geolocated landmark (church spire) is visible.",
+  "High late-afternoon Sun position repeats over many months and hours of the day.",
+  "WikiArt thumbnail (256x256) is squashed horizontally compared to the real 60 x 73.5 cm canvas."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/camille-pissarro/the-church-and-farm-of-eragny-1895",
+   "what_it_supports": "Title, 1895 date, Musée d'Orsay location."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q41784988",
+   "what_it_supports": "Coordinates of Église Saint-Martin d'Éragny-sur-Epte (49.3147, 1.7742)."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q22979957",
+   "what_it_supports": "Coordinates of Camille Pissarro's house in Éragny-sur-Epte (49.31333, 1.77528), confirming the church lies NNW of his property."
+  }
+ ],
+ "why_undatable": "The Sun is still high and the viewpoint is unknown. Any clear afternoon from May to September 1895 would do.",
+ "artist_dates": "1830-1903",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

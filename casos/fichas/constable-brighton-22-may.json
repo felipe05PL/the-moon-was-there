@@ -1,0 +1,103 @@
+{
+ "id": "constable-brighton-22-may",
+ "wikidata": "Q119040576",
+ "title": "Coast Scene at Brighton: Evening",
+ "artist": "John Constable",
+ "year_text": "22 May, possibly 1828",
+ "museum": "Victoria and Albert Museum",
+ "page_url": "https://collections.vam.ac.uk/item/O82720/",
+ "image": {
+  "local": "datos/img/1280/76/Q119040576.jpg",
+  "commons_file": "Constable - Coast Scene at Brighton, Evening, 1828, 155-1888.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Constable_-_Coast_Scene_at_Brighton,_Evening,_1828,_155-1888.jpg",
+  "licence": "Public domain",
+  "credit": "Victoria and Albert Museum, via Wikimedia Commons"
+ },
+ "category": "confirmed",
+ "summary": "On the back Constable wrote \"22 May\" in pencil. The museum adds the year as possibly 1828. He looked along the coast from Brighton to Shoreham, with the Sun low over the hills. On 22 May the real Sun at that height stood seven degrees to the right of where we measure his. That is within our margin. The Sun repeats every year, so it cannot choose between 1828 and his earlier summers in Brighton.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Clear, distinct circular pale-yellow solar disc hovering in a golden-orange band of evening sky beneath dark grey-violet clouds, above a low line of distant hills (South Downs) and a bright bay/foreshore to the left; clearly the setting Sun."
+ },
+ "source_batch": "R06-ingleses-sol",
+ "site": {
+  "place": "Western Brighton / Hove seafront lawn looking west-northwest toward Shoreham Bay, Sussex, England",
+  "observer": {
+   "lat": 50.828,
+   "lon": -0.155,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "V&A 155-1888 (also titled Shoreham Bay, Evening Sunset, Reynolds R.28.7) shows strollers on coastal grass with the bright bay/sea on the left and coastal terraces and the South Downs ahead and to the right, matching a view WNW along the coast from western Brighton or Hove toward Shoreham Bay.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Brighton_and_Hove",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1011
+  ],
+  "target": {
+   "x": 650.2,
+   "y": 519.6
+  },
+  "horizon_y": 732.0,
+  "azimuth": 286.0,
+  "azimuth_err": 15.0,
+  "how": "From western Brighton/Hove (50.828, -0.155), Shoreham-by-Sea bears ~269°–279° (278.8° from Brighton, 268.9° from Hove). In the 500x395 image the bay/shoreline stretches off to the left while the Sun (x=254) sits 56 px right (north) of the prominent downland rise (x=198) and inland over the downs, placing the Sun roughly WNW near ~286° ± 15°.",
+  "altitude": 8.0,
+  "altitude_err": 4.0
+ },
+ "window": {
+  "start": "1828-05-22",
+  "end": "1828-05-22",
+  "why": "Catalogued by Graham Reynolds (The Later Paintings and Drawings of John Constable, R.28.7, plate 681; V&A 155-1888, oil on paper 20 x 24.8 cm) as dated/inscribed May 22, 1828, during Constable's May 1828 stay in Brighton with his ailing wife Maria.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q119040576",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Constable_-_Coast_Scene_at_Brighton,_Evening,_1828,_155-1888.jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "\"22 May\", written in pencil on the back by the artist and repeated in ink by another hand.",
+   "source": "https://collections.vam.ac.uk/item/O82720/",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The spot on the seafront is not known, so the direction is good to about fifteen degrees.",
+  "The year is not in the inscription."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collections.vam.ac.uk/item/O82720/",
+   "what_it_supports": "Inscription, date and place"
+  }
+ ],
+ "date": "1828-05-22",
+ "headline": "22 May, probably 1828",
+ "artist_dates": "1776-1837",
+ "real_sky": {
+  "ut": "1828-05-22T18:48Z",
+  "lat": 50.828,
+  "lon": -0.155,
+  "az": 293,
+  "alt": 8,
+  "fov": 50,
+  "ground": "land",
+  "caption": "The real sky over Shoreham from Brighton on 22 May 1828, about ten minutes to seven, local time."
+ },
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

@@ -60,7 +60,7 @@ def load():
     L = [R / ((json.load(open(f)).get("image") or {}).get("local") or f"datos/img/casos/{f.stem}.jpg") for f in (R / "casos/fichas").glob("*.json")]
     with ThreadPoolExecutor(5) as ex: list(ex.map(encode, {p for p in L if p.exists() and usable(p)}))
     for f in sorted((R / "casos/fichas").glob("*.json")):
-        g = R / "casos/ajustes" / f.name; c = json.load(open(g if g.exists() else f)); r = J(f"casos/resultados/{c['id']}.json"); r = None if c["category"] in ("undatable", "impossible", "confirmed") or c.get("conf_fixed") else r; c["res"] = r; c["conf"] = c.get("conf_fixed") or (c["category"] if c["category"] in ("impossible", "confirmed") else None) or (r or {}).get("confidence") or ("undatable" if c["category"] == "undatable" else None); c["conf"] = c.get("conf_cap") or c["conf"]; c["pic"] = open_image(c) and picture(c["id"], (c.get("image") or {}).get("local") or f"datos/img/casos/{c['id']}.jpg", c.get("wikidata")); C.append(c)
+        g = R / "casos/ajustes" / f.name; c = json.load(open(g if g.exists() else f)); check_licence(c); r = J(f"casos/resultados/{c['id']}.json"); r = None if c["category"] in ("undatable", "impossible", "confirmed") or c.get("conf_fixed") else r; c["res"] = r; c["conf"] = c.get("conf_fixed") or (c["category"] if c["category"] in ("impossible", "confirmed") else None) or (r or {}).get("confidence") or ("undatable" if c["category"] == "undatable" else None); c["conf"] = c.get("conf_cap") or c["conf"]; c["pic"] = open_image(c) and picture(c["id"], (c.get("image") or {}).get("local") or f"datos/img/casos/{c['id']}.jpg", c.get("wikidata")); C.append(c)
     return C
 def public(c):
     """What the visitor downloads: no working paths, and no picture terms for pictures we do not publish."""
@@ -85,6 +85,13 @@ def card(c):
     if not c["pic"]: return ""
     ours = "" if theirs(c) else "ours"
     return f'<a class="work" href="cases/{c["id"]}.html" data-conf="{c["conf"]}" data-own="{ours or "theirs"}"><div class="pic">{img(c["pic"], c["title"] + " by " + c["artist"], "(max-width:560px) 42vw, (max-width:960px) 45vw, 370px", cap=720)}</div><div class="label"><h3>{E(c["title"])}</h3><div class="by">{E(c["artist"])}, {E(str(c.get("year_text") or ""))}</div><div class="when">{conf(c["conf"])}<span>{E(headline(c)) if c["conf"] not in ("undatable",) else "Cannot be dated"}<br><small>{CONF[c["conf"]][0]}{"" if ours or c["conf"] in ("impossible", "reported") else ", first dated by others"}</small></span></div></div></a>'
+LIC = json.load(open(R / "casos/licencias.json")) if (R / "casos/licencias.json").exists() else {}
+def check_licence(c):
+    """Every Commons picture must have been looked up (casos/licencias.json), and a CC BY file must say so on the page. Otherwise the build stops."""
+    i = c.get("image") or {}; n = (i.get("commons_file") or "").replace("_", " "); have = LIC.get(n)
+    if not n or not i.get("page"): return
+    if not have: raise SystemExit(f"licence not looked up: {c['id']}: {n}")
+    if have.lower().startswith("cc by") and have.lower() not in (i.get("licence") or "").lower(): raise SystemExit(f"licence is {have}, the case says {i.get('licence')}: {c['id']}")
 def licence(t):
     """Closed list: anything else stops the build, so nothing is published under the wrong terms."""
     t = (t or "").lower()

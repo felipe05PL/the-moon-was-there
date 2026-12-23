@@ -1,0 +1,139 @@
+{
+ "id": "bille-helsingor-1876",
+ "wikidata": "Q133423697",
+ "title": "The Port of Helsingør by Moonlight",
+ "artist": "Carl Bille",
+ "year_text": "1876",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q133423697",
+ "image": {
+  "local": "datos/img/1280/97/Q133423697.jpg",
+  "commons_file": "Carl Bille - Helsingør Havn i måneskin - 1876.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Bille_-_Helsingør_Havn_i_måneskin_-_1876.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A full Moon has just come up over the Sound. On the left horizon stands the tower of Kärnan in Helsingborg, in Sweden, and on the right the wooden pilot house at the end of the pier. Between them they give the Moon's direction, a little south of east. Bille signed the picture in 1876, and the Moon stood there on eleven nights of that year.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Large, bright yellow round full Moon sitting low just above the flat Øresund sea horizon at center, casting a strong vertical reflection path across the harbour water. Several tiny bright star-like points are scattered across the clear dark blue-green night sky (e.g. near [40,38], [218,65], [257,11], [346,97]), though they appear stylized/sparse rather than forming a recognizable constellation.",
+  "phase": "full"
+ },
+ "source_batch": "R10-dinamarca",
+ "site": {
+  "place": "Inner harbour basin / northern quay of Helsingør Havn (near today's Kulturværftet, 56.0381, 12.6150), looking out past Søndre Mole across the Øresund toward Helsingborg",
+  "observer": {
+   "lat": 56.0362,
+   "lon": 12.6152,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The two-story wooden Pilot and Quarantine House (Lods- og karantænehus, raised ca. 1859–1860 and demolished 1883) on the outer end of Søndre Mole appears at right foreground with a steamer moored beside it, while the Swedish coast and Kärnan tower in Helsingborg appear across the Øresund at left, fixing the vantage point inside Helsingør Harbour looking out through the harbour entrance.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Carl_Bille_-_Helsing%C3%B8r_Havn_i_m%C3%A5neskin_-_1876.png",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   877
+  ],
+  "target": {
+   "x": 627.2,
+   "y": 507.7
+  },
+  "horizon_y": 607.7,
+  "azimuth": 100.0,
+  "azimuth_err": 18.0,
+  "how": "From Helsingør inner harbour (56.0362, 12.6152), Kärnan across the Øresund lies at bearing ~75° (ENE, x=129) and the outer pierhead of Søndre Mole lies at roughly ~115°–135° (ESE–SE, x=351). The Moon (x=245) sits almost halfway horizontally (52%) between them, giving an azimuth of roughly 100° ± 18° (E–ESE), allowing for ~150 m uncertainty in the observer's exact inner-harbour position.",
+  "altitude": 7.0,
+  "altitude_err": 4.0,
+  "landmarks": [
+   {
+    "name": "Kärnan medieval tower, Helsingborg, Sweden",
+    "x": 330.2,
+    "y": 579.5,
+    "height": 70,
+    "lat": 56.04833,
+    "lon": 12.6975,
+    "source": "https://en.wikipedia.org/wiki/K%C3%A4rnan"
+   },
+   {
+    "name": "Historic wooden Pilot and Quarantine House (Lods- og karantænehus, 1859–1883) on outer Søndre Mole, Helsingør Harbour",
+    "x": 898.6,
+    "y": 451.3,
+    "height": 12,
+    "lat": 56.0348,
+    "lon": 12.618,
+    "source": "https://commons.wikimedia.org/wiki/File:Carl_Bille_-_Helsing%C3%B8r_Havn_i_m%C3%A5neskin_-_1876.png"
+   }
+  ]
+ },
+ "window": {
+  "start": "1876-01-01",
+  "end": "1876-12-31",
+  "why": "Signed and dated 'Carl Bille 1876' at lower right; the wooden two-story Pilot and Quarantine House shown on Søndre Mole stood in this form from ca. 1859–1860 until its demolition in 1883. No specific month in 1876 is documented.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Carl_Bille_-_Helsing%C3%B8r_Havn_i_m%C3%A5neskin_-_1876.png",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Carl_Bille",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 'Carl Bille 1876' in lower right corner.",
+   "source": "https://commons.wikimedia.org/wiki/File:Carl_Bille_-_Helsing%C3%B8r_Havn_i_m%C3%A5neskin_-_1876.png",
+   "supports": {
+    "after": "1876-01-01",
+    "before": "1876-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Shows the two-story wooden Pilot and Quarantine House on Søndre Mole (raised ca. 1859–1860, demolished and replaced in brick in 1883), confirming architectural accuracy for 1876.",
+   "source": "https://commons.wikimedia.org/wiki/File:Carl_Bille_-_Helsing%C3%B8r_Havn_i_m%C3%A5neskin_-_1876.png",
+   "supports": {
+    "after": "1859-01-01",
+    "before": "1883-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Exact observer position inside Helsingør Harbour is uncertain by ~150 m (and the 1839/1859 wooden Søndre Mole pierhead was demolished in 1942–1943 during ferry terminal rebuilding), giving ±18° azimuth uncertainty.",
+  "Carl Bille routinely composed finished moonlit marine paintings in the studio from harbor familiarity and sketches, and the Moon disc (~26 px) is enlarged with stylized stars.",
+  "No documentary date narrower than the signed year 1876.",
+  "The tower on the far shore is tiny in the picture. If it is not Kärnan, the direction moves."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q133423697",
+   "what_it_supports": "Work record, title, artist Carl Bille, and 1876 date"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Carl_Bille_-_Helsing%C3%B8r_Havn_i_m%C3%A5neskin_-_1876.png",
+   "what_it_supports": "Public-domain image showing 'Carl Bille 1876' signature, Kärnan on left horizon, wooden Søndre Mole Pilot House at right, low full Moon, and stars"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/K%C3%A4rnan",
+   "what_it_supports": "Coordinates (56.04833, 12.69750) and 35 m tower height on Helsingborg bluff"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Carl_Bille",
+   "what_it_supports": "Artist biography and marine painting practice"
+  }
+ ],
+ "artist_dates": "1815-1898",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

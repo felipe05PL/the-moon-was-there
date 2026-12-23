@@ -1,0 +1,122 @@
+{
+ "id": "constable-sketch-at-hampstead-evening",
+ "wikidata": "Q119033860",
+ "title": "Sketch at Hampstead: Evening",
+ "artist": "John Constable",
+ "year_text": "1820",
+ "museum": "Victoria and Albert Museum",
+ "page_url": "https://www.wikidata.org/wiki/Q119033860",
+ "image": {
+  "local": "datos/img/1280/60/Q119033860.jpg",
+  "commons_file": "Constable - Sketch at Hampstead, Evening, 1820, 159-1888.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Constable_-_Sketch_at_Hampstead,_Evening,_1820,_159-1888.jpg",
+  "licence": "Public domain",
+  "credit": "Victoria and Albert Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Constable painted this small oil-on-card sunset sketch on Hampstead Heath during his autumn 1820 stay, capturing the hazy Sun sinking behind golden-brown autumn trees above a distant blue plain. Because no identifiable building or distant spire appears on the flat horizon, the exact viewpoint and solar azimuth cannot be measured to narrow the date.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Bright pale-yellow hazy solar disc shining through fiery orange-red and dark blue-grey evening clouds above a flat blue distant plain, framed by autumn-tinted trees and bushes in the foreground; clearly the low setting Sun."
+ },
+ "source_batch": "R06-ingleses-sol",
+ "site": {
+  "place": "Hampstead Heath, London, England (exact ridge/spot unknown)",
+  "observer": {
+   "lat": 51.5603,
+   "lon": -0.1608,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "V&A title (159-1888, oil on card, 15.9 x 20.3 cm) and Constable's documented stay at Hampstead beginning 1 September 1820 place him on Hampstead Heath, but the exact vantage point is not pinned down.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hampstead_Heath",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   987
+  ],
+  "target": {
+   "x": 619.5,
+   "y": 452.6
+  },
+  "horizon_y": 649.5,
+  "azimuth": 260.0,
+  "azimuth_err": 40.0,
+  "how": "Broad westward sunset assumption looking out from the high ground of Hampstead Heath across the flat distant plain; no church spire (such as Harrow) or named building is distinguishable on the horizon.",
+  "altitude": 6.0,
+  "altitude_err": 4.0
+ },
+ "window": {
+  "start": "1820-09-01",
+  "end": "1820-11-30",
+  "why": "Constable spent July–August 1820 in Salisbury with John Fisher, settled his family in Hampstead on 1 September 1820, and sketched extensively on the Heath through the autumn (e.g., Fir Trees at Hampstead inscribed 2 October 1820). Golden-brown autumn foliage in the foreground supports a September–November 1820 window.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q119033860",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Constable_-_Sketch_at_Hampstead,_Evening,_1820,_159-1888.jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Golden-brown and russet autumn foliage on the foreground trees and shrubs indicates autumn.",
+   "source": "https://commons.wikimedia.org/wiki/File:Constable_-_Sketch_at_Hampstead,_Evening,_1820,_159-1888.jpg",
+   "supports": {
+    "months": [
+     9,
+     10,
+     11
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Constable moved his family to Hampstead on 1 September 1820 after returning from Salisbury, sketching Hampstead skies through the autumn.",
+   "source": "https://www.wikidata.org/wiki/Q119033860",
+   "supports": {
+    "months": [
+     9,
+     10,
+     11
+    ],
+    "after": "1820-09-01",
+    "before": "1820-11-30"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No identifiable landmarks appear on the distant horizon to establish compass bearing or angular scale.",
+  "Exact vantage point on Hampstead Heath is unknown.",
+  "No specific day inscription is documented for V&A 159-1888."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q119033860",
+   "what_it_supports": "Wikidata record for V&A 159-1888, Sketch at Hampstead, Evening (1820)"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Constable_-_Sketch_at_Hampstead,_Evening,_1820,_159-1888.jpg",
+   "what_it_supports": "Image of V&A 159-1888 showing hazy setting Sun and autumn foliage"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hampstead_Heath",
+   "what_it_supports": "Geographic coordinates of Hampstead Heath (51.5603 N, -0.1608 E)"
+  }
+ ],
+ "why_undatable": "The autumn trees say September to November 1820. Nothing on the horizon can be recognised, so the Sun cannot narrow it.",
+ "artist_dates": "1776-1837",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

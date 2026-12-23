@@ -1,0 +1,657 @@
+{
+ "id": "sdring-the-summer-spire-on-the-chalk-cliffs-o",
+ "computed_at": "2026-12-23T22:13",
+ "constraint": {
+  "lat": 54.9565,
+  "lon": 12.5505,
+  "start": "1829-05-01",
+  "end": "1831-12-31",
+  "body": "moon",
+  "az": 33.3,
+  "az_tol": 48.95804326155204,
+  "alt": [
+   8.527369131940885,
+   25.672630868059116
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 33.3,
+  "alt": 17.1,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.44,
+  "scale_px_per_deg": 23.19,
+  "field_of_view_deg": 51.4,
+  "residuals_deg": [
+   0.44,
+   -0.44
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 27,
+ "n_after_clues": 8,
+ "lunations": [
+  [
+   "1829-11-11",
+   "1829-11-12"
+  ],
+  [
+   "1830-11-01"
+  ],
+  [
+   "1830-11-29",
+   "1830-11-30"
+  ],
+  [
+   "1831-10-22"
+  ],
+  [
+   "1831-11-19",
+   "1831-11-20"
+  ]
+ ],
+ "runs": [
+  [
+   "1829-11-11",
+   "1829-11-12",
+   2
+  ],
+  [
+   "1830-11-01",
+   "1830-11-01",
+   1
+  ],
+  [
+   "1830-11-29",
+   "1830-11-30",
+   2
+  ],
+  [
+   "1831-10-22",
+   "1831-10-22",
+   1
+  ],
+  [
+   "1831-11-19",
+   "1831-11-20",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1830-11-30",
+   "date_julian": "1830-11-18",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:42",
+   "az": 77.2,
+   "alt": 12.04,
+   "sun_alt": -20.9,
+   "phase": 188.5,
+   "illum": 0.99,
+   "minutes": 54,
+   "ut_mid": "1830-11-30T17:25Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984).",
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1831-11-20",
+   "date_julian": "1831-11-08",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:00",
+   "az": 77.7,
+   "alt": 12.08,
+   "sun_alt": -22.7,
+   "phase": 193.7,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1831-11-20T17:45Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984).",
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1829-11-12",
+   "date_julian": "1829-10-31",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:36",
+   "az": 77.7,
+   "alt": 11.85,
+   "sun_alt": -26.6,
+   "phase": 202.9,
+   "illum": 0.96,
+   "minutes": 50,
+   "ut_mid": "1829-11-12T18:21Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984).",
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1829-11-11",
+   "date_julian": "1829-10-30",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:32",
+   "az": 79.5,
+   "alt": 10.63,
+   "sun_alt": -18.6,
+   "phase": 189.0,
+   "illum": 0.99,
+   "minutes": 30,
+   "ut_mid": "1829-11-11T17:27Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984).",
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-11-29",
+   "date_julian": "1830-11-17",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:32",
+   "az": 79.3,
+   "alt": 10.46,
+   "sun_alt": -12.7,
+   "phase": 173.8,
+   "illum": 1.0,
+   "minutes": 30,
+   "ut_mid": "1830-11-29T16:27Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984).",
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1831-11-19",
+   "date_julian": "1831-11-07",
+   "lmt_start": "17:30",
+   "lmt_mid": "17:40",
+   "lmt_end": "17:48",
+   "az": 80.5,
+   "alt": 9.98,
+   "sun_alt": -14.5,
+   "phase": 178.9,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1831-11-19T16:49Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984).",
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-11-01",
+   "date_julian": "1830-10-20",
+   "lmt_start": "18:36",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:50",
+   "az": 81.0,
+   "alt": 9.88,
+   "sun_alt": -19.9,
+   "phase": 194.9,
+   "illum": 0.98,
+   "minutes": 16,
+   "ut_mid": "1830-11-01T17:53Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984).",
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1831-10-22",
+   "date_julian": "1831-10-10",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:02",
+   "az": 82.0,
+   "alt": 8.63,
+   "sun_alt": -19.5,
+   "phase": 199.4,
+   "illum": 0.97,
+   "minutes": 2,
+   "ut_mid": "1831-10-22T18:11Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984).",
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1831-12-19",
+   "date_julian": "1831-12-07",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:50",
+   "az": 75.2,
+   "alt": 13.41,
+   "sun_alt": -20.8,
+   "phase": 187.3,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1831-12-19T17:23Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1831-12-20",
+   "date_julian": "1831-12-08",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:54",
+   "az": 75.4,
+   "alt": 13.29,
+   "sun_alt": -30.0,
+   "phase": 202.1,
+   "illum": 0.96,
+   "minutes": 74,
+   "ut_mid": "1831-12-20T18:27Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1830-12-29",
+   "date_julian": "1830-12-17",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:26",
+   "az": 76.3,
+   "alt": 12.85,
+   "sun_alt": -17.4,
+   "phase": 181.7,
+   "illum": 1.0,
+   "minutes": 64,
+   "ut_mid": "1830-12-29T17:05Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1830-12-01",
+   "date_julian": "1830-11-19",
+   "lmt_start": "18:44",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:46",
+   "az": 76.3,
+   "alt": 12.75,
+   "sun_alt": -29.7,
+   "phase": 203.0,
+   "illum": 0.96,
+   "minutes": 64,
+   "ut_mid": "1830-12-01T18:25Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1829-12-11",
+   "date_julian": "1829-11-29",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:14",
+   "az": 76.6,
+   "alt": 12.34,
+   "sun_alt": -25.7,
+   "phase": 195.2,
+   "illum": 0.98,
+   "minutes": 58,
+   "ut_mid": "1829-12-11T17:55Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1830-12-28",
+   "date_julian": "1830-12-16",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:24",
+   "az": 77.1,
+   "alt": 12.82,
+   "sun_alt": -9.7,
+   "phase": 167.4,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1830-12-28T16:07Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1831-12-18",
+   "date_julian": "1831-12-06",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:42",
+   "az": 76.7,
+   "alt": 12.77,
+   "sun_alt": -12.6,
+   "phase": 172.4,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1831-12-18T16:23Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1829-12-10",
+   "date_julian": "1829-11-28",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:18",
+   "az": 77.2,
+   "alt": 12.35,
+   "sun_alt": -17.9,
+   "phase": 181.9,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1829-12-10T17:01Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1830-01-08",
+   "date_julian": "1829-12-27",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:30",
+   "lmt_end": "17:56",
+   "az": 77.1,
+   "alt": 12.38,
+   "sun_alt": -12.4,
+   "phase": 174.4,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1830-01-08T16:39Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1830-12-30",
+   "date_julian": "1830-12-18",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:22",
+   "az": 77.0,
+   "alt": 12.24,
+   "sun_alt": -25.9,
+   "phase": 195.7,
+   "illum": 0.98,
+   "minutes": 56,
+   "ut_mid": "1830-12-30T18:05Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1829-12-12",
+   "date_julian": "1829-11-30",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:36",
+   "az": 74.8,
+   "alt": 10.07,
+   "sun_alt": -31.7,
+   "phase": 207.9,
+   "illum": 0.94,
+   "minutes": 20,
+   "ut_mid": "1829-12-12T18:37Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1831-01-27",
+   "date_julian": "1831-01-15",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:00",
+   "az": 77.8,
+   "alt": 11.71,
+   "sun_alt": -9.6,
+   "phase": 174.6,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1831-01-27T16:47Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1830-01-09",
+   "date_julian": "1829-12-28",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:44",
+   "az": 78.1,
+   "alt": 11.5,
+   "sun_alt": -19.8,
+   "phase": 187.0,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1830-01-09T17:33Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1829-12-09",
+   "date_julian": "1829-11-27",
+   "lmt_start": "16:38",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:16",
+   "az": 78.6,
+   "alt": 11.49,
+   "sun_alt": -10.6,
+   "phase": 168.3,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1829-12-09T16:07Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1830-01-07",
+   "date_julian": "1829-12-26",
+   "lmt_start": "16:40",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:02",
+   "az": 80.1,
+   "alt": 14.81,
+   "sun_alt": -7.6,
+   "phase": 161.7,
+   "illum": 0.97,
+   "minutes": 24,
+   "ut_mid": "1830-01-07T16:01Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1830-01-10",
+   "date_julian": "1829-12-29",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:28",
+   "az": 80.2,
+   "alt": 10.21,
+   "sun_alt": -27.4,
+   "phase": 199.3,
+   "illum": 0.97,
+   "minutes": 24,
+   "ut_mid": "1830-01-10T18:27Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1831-01-28",
+   "date_julian": "1831-01-16",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:48",
+   "az": 80.3,
+   "alt": 10.37,
+   "sun_alt": -17.8,
+   "phase": 188.0,
+   "illum": 1.0,
+   "minutes": 24,
+   "ut_mid": "1831-01-28T17:47Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1830-02-07",
+   "date_julian": "1830-01-26",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:04",
+   "az": 81.7,
+   "alt": 9.28,
+   "sun_alt": -10.1,
+   "phase": 178.7,
+   "illum": 1.0,
+   "minutes": 8,
+   "ut_mid": "1830-02-07T17:11Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  },
+  {
+   "date": "1831-12-17",
+   "date_julian": "1831-12-05",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:28",
+   "lmt_end": "16:32",
+   "az": 81.4,
+   "alt": 12.59,
+   "sun_alt": -6.7,
+   "phase": 157.7,
+   "illum": 0.96,
+   "minutes": 10,
+   "ut_mid": "1831-12-17T15:37Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Signed and dated 'F. Sødring 1831' at lower right; oil on canvas, 30 x 41.5 cm, Statens Museum for Kunst inv. KMS7240 (acquired 1984)."
+   ],
+   "clues_against": [
+    "Foreground cliff-top trees carry sparse brownish-green foliage (consistent with spring or autumn, roughly April–May or September–November, though Romantic…"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 153,
+  "expected_by_chance": 93.94,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 2.67,
+ "confidence": "undatable"
+}

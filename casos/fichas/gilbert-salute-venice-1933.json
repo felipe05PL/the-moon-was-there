@@ -1,0 +1,145 @@
+{
+ "id": "gilbert-salute-venice-1933",
+ "wikidata": "Q20488818",
+ "title": "Santa Maria della Salute, Venice",
+ "artist": "Cass Gilbert",
+ "year_text": "1933",
+ "museum": "Smithsonian American Art Museum",
+ "page_url": "https://americanart.si.edu/collections/search/artwork/?id=9062",
+ "image": {
+  "local": "datos/img/1280/18/Q20488818.jpg",
+  "commons_file": "SAAM-1962.13.72 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SAAM-1962.13.72_1.jpg",
+  "licence": "Public domain",
+  "credit": "Smithsonian American Art Museum, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Cass Gilbert, the architect of the Woolworth Building, drew this church with an architect's care and signed it in 1933, a year before he died. The dome and the bell towers fix his window across the Grand Canal. A pale full Moon stands to the left of the dome at dusk, almost due south and quite low. In Venice that only happens in summer, and the ten nights of 1933 that fit all fall between May and August.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Clean pale yellow round disc (~19 px wide, ~1.2° angular width relative to the dome) in the upper-left corner of a soft blue-violet watercolor sky with dusky clouds, while warm light glows inside the Salute's main portal. Catalog descriptions identify it as a moon in a twilight sky; because it stands ~17.5° high almost due south, it could not be a May-July midday Sun, though whether Gilbert observed a real moon or added it decoratively is unconfirmed.",
+  "phase": "full"
+ },
+ "source_batch": "R15-italia",
+ "site": {
+  "place": "Upper-floor window or terrace on the north bank of the Grand Canal between Palazzo Contarini Fasan and Hotel Europa & Regina (San Marco), Venice, looking due south across the canal at Santa Maria della Salute",
+  "observer": {
+   "lat": 45.43175,
+   "lon": 12.3347,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "In the watercolor the main dome sits center (x=150), the smaller choir dome sits 76 px right (x=226), and the western bell tower sits 144 px right (x=294), a 1.89 ratio that matches a vantage point on the north bank of the Grand Canal near 45.43175, 12.3347 (between Palazzo Contarini Fasan and Palazzo Tiepolo / Hotel Europa) with an isotropic ~0.064 deg/px scale and an adjacent palazzo corner in the lower right foreground.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1941
+  ],
+  "target": {
+   "x": 108.6,
+   "y": 361.0
+  },
+  "horizon_y": 1533.4,
+  "azimuth": 171.0,
+  "azimuth_err": 15.0,
+  "how": "From 45.43175, 12.3347 the main dome bears ~179°, choir dome ~185°, and west bell tower ~189° (~0.064 deg/px), placing the disc 122 px left of the main dome at ~171° SSE/S. Because shifting ±40 m east or west along the north Grand Canal hotel frontage changes the Salute bearing by ±15°, a ±15° margin is used.",
+  "altitude": 17.5,
+  "altitude_err": 3.5,
+  "landmarks": [
+   {
+    "name": "Santa Maria della Salute main dome (statue of the Virgin)",
+    "x": 581.8,
+    "y": 213.5,
+    "height": 58.0,
+    "lat": 45.430569,
+    "lon": 12.334731,
+    "source": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute"
+   },
+   {
+    "name": "Santa Maria della Salute choir dome",
+    "x": 876.6,
+    "y": 543.5,
+    "height": 38.0,
+    "lat": 45.43034,
+    "lon": 12.33454,
+    "source": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute"
+   },
+   {
+    "name": "Santa Maria della Salute west bell tower",
+    "x": 1140.4,
+    "y": 559.0,
+    "height": 37.0,
+    "lat": 45.4304,
+    "lon": 12.33441,
+    "source": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute"
+   }
+  ]
+ },
+ "window": {
+  "start": "1933-01-01",
+  "end": "1933-12-31",
+  "why": "Signed CG 1933.",
+  "sources": [
+   {
+    "url": "https://americanart.si.edu/collections/search/artwork/?id=9062",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.loc.gov/resource/ade.2a05240/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 'CG 1933' in red at bottom right; watercolor and pencil on paper, 45.5 x 30.3 cm, Smithsonian American Art Museum (acc. 1962.13.72).",
+   "source": "https://americanart.si.edu/collections/search/artwork/?id=9062",
+   "supports": {
+    "after": "1933-01-01",
+    "before": "1933-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The church is only 130 metres from the window, and nobody knows which window it was. A few steps change the Moon's direction by many degrees.",
+  "He seems to have been in Italy in May and in Paris in July 1933. We could not open the records that say so, and did not use them.",
+  "The pale disc may have been added later, to finish the picture."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://americanart.si.edu/collections/search/artwork/?id=9062",
+   "what_it_supports": "Title, artist, 1933 date, medium, dimensions, accession number 1962.13.72, SAAM collection"
+  },
+  {
+   "url": "https://www.loc.gov/resource/ade.2a05240/",
+   "what_it_supports": "Cass Gilbert's 1933 Italian sketchbook inscribed 'Naples, May 9, 1933'"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute",
+   "what_it_supports": "Coordinates, northeast facade orientation, and dome/campanile layout of Santa Maria della Salute"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Palazzo_Contarini_Fasan",
+   "what_it_supports": "Coordinates along the north bank of the Grand Canal facing Santa Maria della Salute"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Palazzo_Ferro_Fini",
+   "what_it_supports": "Coordinates of the historic Grand Hotel on the north bank opposite Santa Maria della Salute"
+  }
+ ],
+ "artist_dates": "1859-1934",
+ "margin_changes": [
+  "23 Dec 2026: the painter's position was lowered from probable to weak after a first calculation, because nobody knows which window he used. The margin grew from 20 to 36 degrees, the list from 4 nights to 10, and the label fell from Probable to Shortlist."
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

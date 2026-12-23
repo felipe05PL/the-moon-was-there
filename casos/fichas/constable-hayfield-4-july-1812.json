@@ -1,0 +1,108 @@
+{
+ "id": "constable-hayfield-4-july-1812",
+ "wikidata": "Q119032597",
+ "title": "A Hayfield near East Bergholt at Sunset",
+ "artist": "John Constable",
+ "year_text": "4 July 1812",
+ "museum": "Victoria and Albert Museum",
+ "page_url": "https://collections.vam.ac.uk/item/O82592/",
+ "image": {
+  "local": "datos/img/1280/97/Q119032597.jpg",
+  "commons_file": "Constable - A Hayfield near East Bergholt at Sunset, 1812, 121-1888.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Constable_-_A_Hayfield_near_East_Bergholt_at_Sunset,_1812,_121-1888.jpg",
+  "licence": "Public domain",
+  "credit": "Victoria and Albert Museum, via Wikimedia Commons"
+ },
+ "category": "confirmed",
+ "summary": "Constable wrote \"July 4 1812\" in oil in the corner. The museum says the view is towards the west. The Sun is in the right half of the picture, and early in July it does set well to the right of west. The check is a loose one, because the exact view is not known. Three days later he painted another sunset near the village and dated that one too.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Diffuse pale pink-white glow of the low setting Sun veiled by thin clouds just above dark silhouetted trees and haycocks in a salmon-pink evening sky; clearly sunset. The 256x256 WikiArt image is severely cropped/squashed from the panoramic 16 x 31.8 cm (2:1) V&A original (121-1888), cutting off or obscuring the artist's lower-right inscription 'July 4 1812'."
+ },
+ "source_batch": "R06-ingleses-sol",
+ "site": {
+  "place": "Hayfield on the slopes near East Bergholt above Dedham Vale, Suffolk, England (exact field unknown)",
+  "observer": {
+   "lat": 51.9759,
+   "lon": 1.0168,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "V&A 121-1888 (Reynolds R. 115) is catalogued as a hayfield near East Bergholt painted during Constable's July 1812 Suffolk stay, but the exact field cannot be pinpointed without landmarks.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/East_Bergholt",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   640
+  ],
+  "target": {
+   "x": 825.0,
+   "y": 217.5
+  },
+  "horizon_y": 362.5,
+  "azimuth": 300.0,
+  "azimuth_err": 35.0,
+  "how": "Broad west-northwest assumption for an early July sunset near East Bergholt; only silhouetted hedgerow trees, haycocks, and a generic distant hillside appear, providing no fixed compass reference.",
+  "altitude": 5.0,
+  "altitude_err": 4.0
+ },
+ "window": {
+  "start": "1812-07-04",
+  "end": "1812-07-04",
+  "why": "V&A 121-1888 (oil on paper laid on canvas, 16 x 31.8 cm, Isabel Constable bequest 1888) is inscribed by the artist with a brush in the lower-right corner 'July 4 1812'.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q119032597",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "\"July 4 1812\", written in oil by the artist at lower right.",
+   "source": "https://collections.vam.ac.uk/item/O82592/",
+   "independent": true
+  },
+  {
+   "text": "A second sunset, A Landscape near East Bergholt: Evening, is dated 7 July 1812 in the same way.",
+   "source": "https://collections.vam.ac.uk/item/O125099/",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Towards the west is all we know of the direction. Any evening of that summer would agree with it.",
+  "The disc itself is lost in the glow."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collections.vam.ac.uk/item/O82592/",
+   "what_it_supports": "Inscription, date and direction of the view"
+  },
+  {
+   "url": "https://collections.vam.ac.uk/item/O125099/",
+   "what_it_supports": "The sunset of 7 July 1812"
+  }
+ ],
+ "date": "1812-07-04",
+ "headline": "4 July 1812, as he wrote it",
+ "artist_dates": "1776-1837",
+ "real_sky": {
+  "ut": "1812-07-04T19:32Z",
+  "lat": 51.97,
+  "lon": 1.01,
+  "az": 290,
+  "alt": 8,
+  "fov": 60,
+  "ground": "land",
+  "caption": "The real western sky at East Bergholt on 4 July 1812, about twenty-five to eight in the evening, local time."
+ },
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

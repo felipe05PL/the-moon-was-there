@@ -1,0 +1,112 @@
+{
+ "id": "lepage-la-nuit-sur-la-lagune",
+ "wikidata": "Q134894407",
+ "title": "Night on the Lagoon (La nuit sur la lagune)",
+ "artist": "Jules Bastien-Lepage",
+ "year_text": "1880-1881",
+ "museum": "Musée Magnin, Dijon",
+ "page_url": "https://musee-magnin.fr/collection/objet/jules-bastien-lepage-la-nuit-sur-la-lagune",
+ "image": {
+  "local": "datos/img/1280/07/Q134894407.jpg",
+  "commons_file": "La nuit sur la lagune.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_nuit_sur_la_lagune.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Photo: Musée Magnin, Dijon, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Jules Bastien-Lepage painted this Whistler-inspired blue nocturne following his sole trip to Venice in September 1881, depicting a silhouetted lagoon island and campanile beneath a cloud-veiled Moon. Despite the tight one-month travel window, the generalized island silhouette cannot be pinned to a unique viewpoint or compass direction, and heavy clouds hide the Moon's phase.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright white lunar patch (~8-9 px wide) breaking through heavy blue-grey clouds high in the upper-left sky above a silhouetted lagoon island; cloud cover obscures its exact phase. The Musée Magnin notes it could represent either the Moon or a twilight Sun filtering through clouds in a near-monochrome blue nocturne.",
+  "phase": null
+ },
+ "source_batch": "R15-italia",
+ "site": {
+  "place": "Venetian Lagoon, Italy (exact standpoint unidentified)",
+  "observer": {
+   "lat": 45.43,
+   "lon": 12.34,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The silhouetted flat island with a tall slender campanile and small cupola, flanked by a second low island across a narrow channel, is generalized and not uniquely identified by the Musée Magnin (resembles San Giorgio Maggiore with Giudecca, or San Michele with Murano, or San Lazzaro/San Servolo); hence neither the observer's exact location nor viewing direction can be established.",
+  "sources": [
+   {
+    "url": "https://musee-magnin.fr/collection/objet/jules-bastien-lepage-la-nuit-sur-la-lagune",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1033
+  ],
+  "target": {
+   "x": 399.4,
+   "y": 127.8
+  },
+  "horizon_y": 567.6,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1881-09-01",
+  "end": "1881-09-30",
+  "why": "Although Wikidata gives 1880, the Musée Magnin catalog dates the panel 1880-1881 and specifies that Bastien-Lepage made his sole trip to Venice in September 1881, shortly after viewing Whistler's Venetian nocturnes at the Grosvenor Gallery in London in July 1881.",
+  "sources": [
+   {
+    "url": "https://musee-magnin.fr/collection/objet/jules-bastien-lepage-la-nuit-sur-la-lagune",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q134894407",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Oil on wood panel, 53 x 66 cm, Musée Magnin, Dijon (inv. 1938 F 28); executed following Bastien-Lepage's sole visit to Venice in September 1881 under the influence of Whistler's Venetian nocturnes exhibited at the Grosvenor Gallery in July 1881.",
+   "source": "https://musee-magnin.fr/collection/objet/jules-bastien-lepage-la-nuit-sur-la-lagune",
+   "supports": {
+    "months": [
+     9
+    ],
+    "after": "1881-09-01",
+    "before": "1881-09-30"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The silhouetted lagoon island and campanile are generalized and not securely identified, leaving the observer standpoint and azimuth completely unknown.",
+  "Heavy clouds obscure the lunar disc so the phase is unreadable (the museum catalog even notes it could be a twilight Sun or Moon).",
+  "The Musée Magnin notes it is a synthetic Whistler-influenced memory/impression executed after the September 1881 trip rather than a literal astronomical record."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://musee-magnin.fr/collection/objet/jules-bastien-lepage-la-nuit-sur-la-lagune",
+   "what_it_supports": "Title, inventory number 1938 F 28, dimensions 53 x 66 cm, September 1881 Venice trip, Whistler/Grosvenor Gallery July 1881 influence, synthetic impression"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q134894407",
+   "what_it_supports": "Wikidata record and Commons link"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:La_nuit_sur_la_lagune.jpg",
+   "what_it_supports": "Image file"
+  }
+ ],
+ "why_undatable": "Bastien-Lepage was in Venice only once, in September 1881, so the month is known. The clouds hide the shape of the Moon and the viewpoint is lost, so the night is not.",
+ "artist_dates": "1848-1884",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

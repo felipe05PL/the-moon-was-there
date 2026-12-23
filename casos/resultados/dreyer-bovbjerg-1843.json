@@ -1,0 +1,277 @@
+{
+ "id": "dreyer-bovbjerg-1843",
+ "computed_at": "2026-12-23T22:13",
+ "constraint": {
+  "lat": 56.5131,
+  "lon": 8.1196,
+  "start": "1843-05-01",
+  "end": "1843-10-31",
+  "body": "moon",
+  "az": 195.0,
+  "az_tol": 22.0,
+  "alt": [
+   13.0,
+   27.0
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 10,
+ "n_after_clues": 10,
+ "lunations": [
+  [
+   "1843-05-11",
+   "1843-05-12"
+  ],
+  [
+   "1843-07-13"
+  ],
+  [
+   "1843-08-08",
+   "1843-08-10",
+   "1843-08-11",
+   "1843-08-12"
+  ],
+  [
+   "1843-09-06",
+   "1843-09-08"
+  ],
+  [
+   "1843-10-06"
+  ]
+ ],
+ "runs": [
+  [
+   "1843-05-11",
+   "1843-05-12",
+   2
+  ],
+  [
+   "1843-07-13",
+   "1843-07-13",
+   1
+  ],
+  [
+   "1843-08-08",
+   "1843-08-12",
+   4
+  ],
+  [
+   "1843-09-06",
+   "1843-09-08",
+   2
+  ],
+  [
+   "1843-10-06",
+   "1843-10-06",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1843-09-06",
+   "date_julian": "1843-08-25",
+   "lmt_start": "22:06",
+   "lmt_mid": "23:32",
+   "lmt_end": "00:58",
+   "az": 195.5,
+   "alt": 21.51,
+   "sun_alt": -26.4,
+   "phase": 159.2,
+   "illum": 0.97,
+   "minutes": 174,
+   "ut_mid": "1843-09-06T22:59Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Dreyer reached the west coast of Jutland on his journey of 1843."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1843-08-10",
+   "date_julian": "1843-07-29",
+   "lmt_start": "23:24",
+   "lmt_mid": "00:52",
+   "lmt_end": "02:20",
+   "az": 195.4,
+   "alt": 18.38,
+   "sun_alt": -16.4,
+   "phase": 177.8,
+   "illum": 1.0,
+   "minutes": 178,
+   "ut_mid": "1843-08-10T00:19Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Dreyer reached the west coast of Jutland on his journey of 1843."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1843-05-11",
+   "date_julian": "1843-04-29",
+   "lmt_start": "23:04",
+   "lmt_mid": "23:44",
+   "lmt_end": "00:24",
+   "az": 206.1,
+   "alt": 15.95,
+   "sun_alt": -15.0,
+   "phase": 152.4,
+   "illum": 0.94,
+   "minutes": 82,
+   "ut_mid": "1843-05-11T23:11Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Dreyer reached the west coast of Jutland on his journey of 1843."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1843-08-11",
+   "date_julian": "1843-07-30",
+   "lmt_start": "00:10",
+   "lmt_mid": "01:34",
+   "lmt_end": "02:58",
+   "az": 195.4,
+   "alt": 23.25,
+   "sun_alt": -15.0,
+   "phase": 189.8,
+   "illum": 0.99,
+   "minutes": 170,
+   "ut_mid": "1843-08-11T01:01Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Dreyer reached the west coast of Jutland on his journey of 1843."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1843-07-13",
+   "date_julian": "1843-07-01",
+   "lmt_start": "00:42",
+   "lmt_mid": "01:30",
+   "lmt_end": "02:18",
+   "az": 185.0,
+   "alt": 16.61,
+   "sun_alt": -8.9,
+   "phase": 196.2,
+   "illum": 0.98,
+   "minutes": 98,
+   "ut_mid": "1843-07-13T00:57Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Dreyer reached the west coast of Jutland on his journey of 1843."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1843-09-08",
+   "date_julian": "1843-08-27",
+   "lmt_start": "23:54",
+   "lmt_mid": "00:44",
+   "lmt_end": "01:34",
+   "az": 203.9,
+   "alt": 25.15,
+   "sun_alt": -26.3,
+   "phase": 171.2,
+   "illum": 0.99,
+   "minutes": 102,
+   "ut_mid": "1843-09-08T00:11Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Dreyer reached the west coast of Jutland on his journey of 1843."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1843-08-08",
+   "date_julian": "1843-07-27",
+   "lmt_start": "22:34",
+   "lmt_mid": "23:34",
+   "lmt_end": "00:32",
+   "az": 187.7,
+   "alt": 14.85,
+   "sun_alt": -16.5,
+   "phase": 165.2,
+   "illum": 0.98,
+   "minutes": 120,
+   "ut_mid": "1843-08-08T23:01Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Dreyer reached the west coast of Jutland on his journey of 1843."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1843-08-12",
+   "date_julian": "1843-07-31",
+   "lmt_start": "02:48",
+   "lmt_mid": "03:08",
+   "lmt_end": "03:28",
+   "az": 210.0,
+   "alt": 25.76,
+   "sun_alt": -8.2,
+   "phase": 202.0,
+   "illum": 0.96,
+   "minutes": 42,
+   "ut_mid": "1843-08-12T02:35Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Dreyer reached the west coast of Jutland on his journey of 1843."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1843-05-12",
+   "date_julian": "1843-04-30",
+   "lmt_start": "22:26",
+   "lmt_mid": "23:16",
+   "lmt_end": "00:04",
+   "az": 185.1,
+   "alt": 14.37,
+   "sun_alt": -14.3,
+   "phase": 166.2,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1843-05-12T22:43Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Dreyer reached the west coast of Jutland on his journey of 1843."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1843-10-06",
+   "date_julian": "1843-09-24",
+   "lmt_start": "23:52",
+   "lmt_mid": "00:02",
+   "lmt_end": "00:10",
+   "az": 214.7,
+   "alt": 26.16,
+   "sun_alt": -37.8,
+   "phase": 152.6,
+   "illum": 0.94,
+   "minutes": 20,
+   "ut_mid": "1843-10-05T23:29Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Dreyer reached the west coast of Jutland on his journey of 1843."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 19,
+  "expected_by_chance": 8.79,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.5,
+ "confidence": "shortlist"
+}
