@@ -1,0 +1,142 @@
+{
+ "id": "aivazovsky-kerch",
+ "wikidata": null,
+ "title": "Kerch",
+ "artist": "Ivan Aivazovsky",
+ "year_text": "1839",
+ "museum": "Orenburg Regional Museum of Fine Arts",
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Young Ivan Aivazovsky painted this classical veduta of Kerch and Mount Mithridates in 1839 during his Crimean commission for the Imperial Academy of Arts, viewing the town from the northeast shore of Kerch Bay. Although Mount Mithridates and the bay fix a southwest direction (~225° ± 15°), Aivazovsky routinely staged luminous skies in the studio from memory, and a southwest low Sun contrasts with the warm-weather beach scene.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small pale-yellow low Sun glowing in a warm golden-pink mist above low hills across Kerch Bay, beneath a clear blue upper sky; could not be the Moon given the bright daylight blue sky, red flags, and crisp illuminated architecture. Note: 256x256 WikiArt image is squashed horizontally from the original 51 x 71 cm canvas."
+ },
+ "site": {
+  "place": "Northeast shore of Kerch Bay (near Karantin / Voykov shore), Crimea, looking southwest across Kerch Bay toward the town of Kerch and Mount Mithridates",
+  "observer": {
+   "lat": 45.362,
+   "lon": 36.51,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "To place the open water of Kerch Strait on the far left, the low southern cape/hills of Kerch Bay in the center-left, and Mount Mithridates (crowned by Stempkovsky's Chapel and the 1835 Museum of Antiquities) rising steeply on the right above Kerch's waterfront, the painter must stand along the northeast shore of Kerch Bay looking southwest.",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/Митридат_(гора,_Керчь)",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 113,
+   "y": 150
+  },
+  "horizon_y": 183,
+  "azimuth": 225.0,
+  "azimuth_err": 15.0,
+  "how": "From the northeast shore of Kerch Bay (~45.362, 36.510), Mount Mithridates (x=200) bears ~248° WSW (231°–258° depending on position along the shore) and the southern Ak-Burun headland (x=115) bears ~194°–204° SSW. The Sun at x=113 sits well left of Mount Mithridates above the distant southwestern ridge, around ~215°–235° SW; wide ±15° margin reflects the uncertain shoreline station and Aivazovsky's Romantic veduta compression.",
+  "altitude": 5.5,
+  "altitude_err": 3.0,
+  "landmarks_used": [
+   {
+    "name": "Mount Mithridates summit (Stempkovsky Chapel)",
+    "x": 200,
+    "y": 153,
+    "height": 91.4,
+    "lat": 45.3505,
+    "lon": 36.4706,
+    "source": "https://ru.wikipedia.org/wiki/Митридат_(гора,_Керчь)"
+   },
+   {
+    "name": "Kerch waterfront / Church of St. John the Baptist",
+    "x": 145,
+    "y": 178,
+    "height": 15.0,
+    "lat": 45.35139,
+    "lon": 36.47583,
+    "source": "https://ru.wikipedia.org/wiki/Церковь_Иоанна_Предтечи_(Керчь)"
+   },
+   {
+    "name": "Southern headland of Kerch Bay (Ak-Burun ridge)",
+    "x": 115,
+    "y": 167,
+    "height": 40.0,
+    "lat": 45.318,
+    "lon": 36.495,
+    "source": "https://ru.wikipedia.org/wiki/Митридат_(гора,_Керчь)"
+   }
+  ]
+ },
+ "window": {
+  "start": "1838-05-01",
+  "end": "1839-12-31",
+  "why": "Sent to Crimea for two years by the Imperial Academy of Arts in 1838 to paint southern coastal towns; this Kerch veduta is dated 1839 (51 x 71 cm, Orenburg Regional Museum of Fine Arts). No specific month is documented for the Kerch visit.",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/Митридат_(гора,_Керчь)",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/Церковь_Иоанна_Предтечи_(Керчь)",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Painted during Aivazovsky's 1838–1839 Academy pensioner sojourn in Crimea; shows the 1835 Kerch Museum of Antiquities peripteros on the slope of Mount Mithridates and Stempkovsky's Chapel on the summit.",
+   "source": "https://ru.wikipedia.org/wiki/Митридат_(гора,_Керчь)",
+   "supports": {
+    "after": "1838-05-01",
+    "before": "1839-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Warm golden daylight atmosphere and fishermen wading in the shallow surf suggest warm weather (spring–autumn), which creates an interesting tension with the southwestern (~225°) bearing of the Sun—likely indicating a studio-composed Romantic sunset.",
+   "source": "https://ru.wikipedia.org/wiki/Митридат_(гора,_Керчь)",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Aivazovsky famously composed his skies and lighting in the studio from memory rather than painting exact solar positions en plein air.",
+  "The exact observer point along the northeast shore of Kerch Bay is uncertain by ~1–2 km, creating a ±15° azimuth spread.",
+  "The 256x256 WikiArt image is squashed horizontally from the 51 x 71 cm canvas, and Aivazovsky noticeably exaggerated the vertical height of Mount Mithridates."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://ru.wikipedia.org/wiki/Митридат_(гора,_Керчь)",
+   "what_it_supports": "Coordinates (45.3483, 36.4672; summit 45.3505, 36.4706) and 91.4 m elevation of Mount Mithridates in Kerch"
+  },
+  {
+   "url": "https://ru.wikipedia.org/wiki/Церковь_Иоанна_Предтечи_(Керчь)",
+   "what_it_supports": "Coordinates (45.35139, 36.47583) of historic Kerch waterfront center"
+  }
+ ],
+ "why_undatable": "The Sun goes down in the south-west, as it does in late October, while people wade in the water as in summer. Aivazovsky composed his skies in the studio.",
+ "artist_dates": "1817-1900",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

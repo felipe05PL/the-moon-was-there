@@ -1,0 +1,107 @@
+{
+ "id": "munch-starry-night",
+ "wikidata": "Q18890925",
+ "title": "Starry Night",
+ "artist": "Edvard Munch",
+ "year_text": "1922–1924",
+ "museum": "Munch Museum (MUNCH), Oslo",
+ "page_url": "https://www.wikidata.org/wiki/Q18890925",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Edvard Munch painted Starry Night between 1922 and 1924 from the veranda steps of his Ekely estate in Oslo, looking out over deep winter snow toward the distant lights of the city. Although the standing spot is known, the sky consists of expressive swirling star-halos with no recognizable constellation, planet, or Moon phase, making astronomical dating impossible.",
+ "sky": {
+  "body": "stars",
+  "light": "night",
+  "why_phase": "Turbulent blue-green swirling night sky dotted with about nine glowing white haloed star spots and a larger circular pale swirl/ring at upper right (px [207, 16]); purely expressive brushwork with no identifiable constellation, planet, or lunar phase."
+ },
+ "site": {
+  "place": "Veranda steps of Ekely (Jarlsborgveien 14), Skøyen, Oslo, Norway",
+  "observer": {
+   "lat": 59.929194,
+   "lon": 10.670306,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Munch Museum (MM.M.00032, Woll M 1452) identifies the viewpoint as the top of the veranda steps at Munch's estate Ekely in Oslo, looking out over the snowy garden toward the lights of the city.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q18890925",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 207,
+   "y": 16
+  },
+  "horizon_y": 88,
+  "azimuth": 135,
+  "azimuth_err": 45,
+  "how": "Ekely lies west-northwest of central Oslo, so looking out from the veranda over the snowy garden toward the glowing lights of Kristiania/Oslo faces broadly southeast (~90°–180°), though no specific city landmark is identifiable in the simplified bands of light.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1922-11-01",
+  "end": "1924-04-30",
+  "why": "Cataloged by Munch Museum (MM.M.00032) and Gerd Woll (M 1452) as 1922–1924; deep snow covering the garden and hills restricts the scene to the winter seasons of 1922–23 or 1923–24 at Ekely.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q18890925",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Thick snow covering the entire garden slope and ridges around Ekely indicates winter months in Oslo (roughly November–March).",
+   "source": "https://www.wikidata.org/wiki/Q18890925",
+   "supports": {
+    "months": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Munch Museum notes the dark shadow on the veranda steps is cast by indoor light from inside the house rather than moonlight.",
+   "source": "https://www.wikidata.org/wiki/Q18890925",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The sky's swirling luminous circles are expressive/decorative rather than a mapped star field or identifiable planet/Moon.",
+  "No identifiable distant city landmarks in the stylized horizontal light bands to constrain azimuth or scale.",
+  "The provided WikiArt image (256x256 px) is vertically squashed from the original 120.5 x 100.5 cm portrait canvas."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q18890925",
+   "what_it_supports": "Wikidata Q18890925: Starry Night (Stjernenatt), 1922–1924, Munch Museum MM.M.00032, Woll M 1452, Ekely veranda setting."
+  },
+  {
+   "url": "https://no.wikipedia.org/wiki/Ekely",
+   "what_it_supports": "Coordinates and location of Edvard Munch's estate Ekely (59.929194° N, 10.670306° E) in Oslo."
+  }
+ ],
+ "why_undatable": "We know the very steps he stood on, at his house in Oslo. But the stars are halos that follow no constellation, and there is no Moon.",
+ "artist_dates": "1863-1944",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

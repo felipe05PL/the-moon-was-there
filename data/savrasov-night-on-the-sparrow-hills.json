@@ -1,0 +1,101 @@
+{
+ "id": "savrasov-night-on-the-sparrow-hills",
+ "wikidata": null,
+ "title": "Night on the Sparrow Hills",
+ "artist": "Aleksey Savrasov",
+ "year_text": "1881",
+ "museum": "State Art Museum of the Altai Krai, Barnaul",
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Aleksey Savrasov's 1881 nocturne on Moscow's Sparrow Hills is a lyrical mood landscape dominated by dramatic moonlit clouds and tall pines. Because the Moon itself is concealed behind the clouds and no identifiable Moscow landmarks appear to establish viewing direction, the scene cannot be astronomically dated.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "The Moon's disc is hidden behind thick towering cumulus clouds; only a bright silver-white patch of backlit cloud edge marks its approximate position above the pines, so neither its exact center nor its phase can be seen. Note: the 256x256 WikiArt image squashes a tall portrait canvas (~102.3 x 73.5 cm).",
+  "phase": null
+ },
+ "site": {
+  "place": "Sparrow Hills (Vorobyovy Gory), Moscow",
+  "observer": {
+   "lat": 55.71,
+   "lon": 37.543,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title places the scene on Sparrow Hills above the Moskva River in Moscow, but no identifiable buildings, spires, or bends fix the exact lookout point or viewing direction.",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/Воробьёвы_горы",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 140,
+   "y": 85
+  },
+  "horizon_y": 170,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "No identifiable Moscow landmarks appear on the distant horizon (only tall foreground pines, a generic dark slope, a cottage with lit windows, and a gleam of river water), so the azimuth cannot be determined.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1881-01-01",
+  "end": "1881-12-31",
+  "why": "Dated 1881 in the collection of the State Art Museum of the Altai Krai (Barnaul); no dated sketch, letter, or exhibition record narrows the month, though unfrozen river water and green pines/grass indicate snow-free months.",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/Воробьёвы_горы",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Ice-free river gleam and absence of snow indicate the snow-free months (spring–autumn).",
+   "source": "https://ru.wikipedia.org/wiki/Воробьёвы_горы",
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The lunar disc is completely hidden behind thick clouds, leaving its phase and exact coordinates unmeasurable.",
+  "Zero identifiable Moscow architectural landmarks appear in the landscape, making the azimuth unknown.",
+  "The 256x256 WikiArt image severely squashes the vertical 102.3 x 73.5 cm portrait canvas."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://ru.wikipedia.org/wiki/Воробьёвы_горы",
+   "what_it_supports": "Coordinates of Sparrow Hills (55.710, 37.543) in Moscow"
+  }
+ ],
+ "why_undatable": "The Moon is behind the clouds, and nothing on the skyline tells which way he was looking.",
+ "artist_dates": "1830-1897",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

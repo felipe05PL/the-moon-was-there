@@ -1,0 +1,126 @@
+{
+ "id": "repin-sunrise-over-the-western-dvina",
+ "wikidata": "Q105626889",
+ "title": "Sunrise over the Western Dvina",
+ "artist": "Ilya Repin",
+ "year_text": "1892",
+ "museum": "Kunsthalle Kiel",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Repin_sunrise_Dvina.jpg",
+ "image": {
+  "commons_file": "Repin sunrise Dvina.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Repin_sunrise_Dvina.jpg",
+  "licence": "Public domain",
+  "credit": "Kunsthalle Kiel, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Ilya Repin painted this glowing sunrise over the Western Dvina during his first summer at his newly bought Zdravnevo estate near Vitebsk in 1892. Because the opposite shoreline shows only featureless woods with no identifiable buildings or hills, the viewing direction cannot be measured precisely enough to date the morning.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Bright white-yellow rising Sun right above the dark forested opposite bank, with starburst rays radiating downward onto the river and a bright vertical glitter path on the water."
+ },
+ "site": {
+  "place": "Bank of the Western Dvina near Zdravnevo estate, Vitebsk Region, Belarus",
+  "observer": {
+   "lat": 55.3199,
+   "lon": 30.3374,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Literature associates this 1892 canvas with Repin's first summer at his newly bought Zdravnevo estate on the left bank of the Western Dvina north of Vitebsk, though no buildings or unique bends identify the exact vantage point on the shoreline.",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/Здравнёво_(музей-усадьба)",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   866
+  ],
+  "target": {
+   "x": 855.0,
+   "y": 297.2
+  },
+  "horizon_y": 384.3,
+  "azimuth": 65.0,
+  "azimuth_err": 35.0,
+  "how": "No identifiable fixed landmarks appear on the opposite wooded bank; the approximate east-northeast bearing is inferred solely from the title 'Sunrise' and summer season at latitude 55.3° N.",
+  "altitude": 2.5,
+  "altitude_err": 2.5
+ },
+ "window": {
+  "start": "1892-05-15",
+  "end": "1892-10-31",
+  "why": "Repin purchased the Zdravnevo estate in May 1892 (Julian; mid-May to early June Gregorian) and spent his first summer and early autumn there, writing from Zdravnevo on 10 June 1892 (Julian = 22 June 1892 Gregorian) and returning to St. Petersburg by autumn (documented back in St. Petersburg by 18 November 1892 Julian = 30 November 1892 Gregorian). The open water and leafy dark bank match the warm season.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q105626889",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/Здравнёво_(музей-усадьба)",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Repin bought Zdravnevo in May 1892 (Julian) and wrote letters from the estate in June–September 1892 (e.g., 10 June 1892 Julian = 22 June 1892 Gregorian).",
+   "source": "https://ru.wikipedia.org/wiki/Здравнёво_(музей-усадьба)",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "after": "1892-05-13",
+    "before": "1892-11-30"
+   },
+   "independent": true
+  },
+  {
+   "text": "Unfrozen river, dense dark foliage on the opposite bank, and figures outdoors on the shore indicate late spring to early autumn.",
+   "source": "https://commons.wikimedia.org/wiki/File:Repin_sunrise_Dvina.jpg",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Zero identifiable fixed landmarks on the opposite wooded bank make it impossible to measure the Sun's azimuth.",
+  "Zdravnevo lies on the left (southeast) bank of the generally southwest-flowing Western Dvina, so looking straight across from the estate faces northwest rather than east unless looking obliquely upstream or from a bend.",
+  "A low rising Sun over a river repeats across many mornings and cannot be narrowed without a measured bearing."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q105626889",
+   "what_it_supports": "Work identity, artist, 1892 date, Kunsthalle Kiel collection"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Repin_sunrise_Dvina.jpg",
+   "what_it_supports": "Public-domain image file and title"
+  },
+  {
+   "url": "https://ru.wikipedia.org/wiki/Здравнёво_(музей-усадьба)",
+   "what_it_supports": "Zdravnevo estate location on the left bank of the Western Dvina, coordinates, and 1892 purchase/summer stay"
+  }
+ ],
+ "why_undatable": "Repin had just bought a house by this river, near Vitebsk, in 1892. The far bank is only trees, so the Sun has no direction, and 139 mornings fit.",
+ "artist_dates": "1844-1930",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

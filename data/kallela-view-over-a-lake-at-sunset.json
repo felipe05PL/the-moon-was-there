@@ -1,0 +1,110 @@
+{
+ "id": "kallela-view-over-a-lake-at-sunset",
+ "wikidata": "Q96584286",
+ "title": "View over a Lake at Sunset",
+ "artist": "Akseli Gallen-Kallela",
+ "year_text": "circa 1905",
+ "museum": "Private collection (sold Sotheby's London, 9 July 2019, Lot 20)",
+ "page_url": "https://www.sothebys.com/en/buy/auction/2019/19th-century-european-paintings/akseli-gallen-kallela-view-over-a-lake-at-sunset",
+ "image": {
+  "commons_file": "View Over a Lake at Sunset.png",
+  "page": "https://commons.wikimedia.org/wiki/File:View_Over_a_Lake_at_Sunset.png",
+  "licence": "Public domain",
+  "credit": "Private collection (sold Sotheby's London, 9 July 2019, Lot 20), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Akseli Gallen-Kallela's View Over a Lake at Sunset shows a single bright evening star or planet (likely Venus) high to the left of a glowing Finnish lake sunset. Because neither the exact lake and island viewpoint nor the exact year (dated 'circa 1905' by Sotheby's, yet signed with his post-1907 name 'GALLEN-KALLELA') is established, the scene cannot be dated astronomically.",
+ "sky": {
+  "body": "venus",
+  "light": "sunset",
+  "why_phase": "Single bright yellowish-white four-pointed star or planet high in the clear pale green-blue upper-left sky above dramatic violet-blue sunset clouds and a yellow-pink sunset glow over the lake; likely Venus as Evening Star, though an artistic/generic evening star or bright star cannot be ruled out."
+ },
+ "site": {
+  "place": "Unidentified lake in the Finnish Lake District (possibly Lake Keitele or Lake Ruovesi), Finland",
+  "certainty": "weak",
+  "how_identified": "Sotheby's (9 July 2019, Lot 20; authenticated by the Finnish National Gallery in May 2018) dates the painting 'circa 1905' and broadly links it to Gallen-Kallela's visits to the Finnish lake regions such as Lake Keitele and Ruovesi, without identifying the specific lake or hilltop viewpoint.",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/buy/auction/2019/19th-century-european-paintings/akseli-gallen-kallela-view-over-a-lake-at-sunset",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1142
+  ],
+  "target": {
+   "x": 174.1,
+   "y": 89.6
+  },
+  "horizon_y": 627.3,
+  "azimuth": 285,
+  "azimuth_err": 45,
+  "how": "Looking toward the sunset glow across the lake in warm-season Finland places the general view west to northwest (~240°–330°), with the bright star/planet well to the left (south) of the brightest yellow horizon band on the right, but without identifying the lake or islands no precise bearing can be measured.",
+  "altitude": 20.0,
+  "altitude_err": 10.0
+ },
+ "window": {
+  "start": "1904-05-01",
+  "end": "1909-10-31",
+  "why": "Cataloged by Sotheby's as 'circa 1905' (linked to his 1904–1906 Lake Keitele / Ruovesi lake views), yet signed 'GALLEN-KALLELA' lower right—a hyphenated surname Axel Gallén formally adopted in 1907—meaning the painting was either executed around 1904–1906 and signed later, or painted in 1907–1909 before his departure for East Africa in May 1909.",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/buy/auction/2019/19th-century-european-paintings/akseli-gallen-kallela-view-over-a-lake-at-sunset",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Akseli_Gallen-Kallela",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Ice-free open lake water and green birch/conifer foliage indicate late spring, summer, or early autumn in Finland (May–October).",
+   "source": "https://www.sothebys.com/en/buy/auction/2019/19th-century-european-paintings/akseli-gallen-kallela-view-over-a-lake-at-sunset",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Signed 'GALLEN-KALLELA' lower right; the artist formally adopted the surname Gallen-Kallela in 1907 (earlier 1904–1906 Lake Keitele canvases are signed 'Axel Gallén').",
+   "source": "https://en.wikipedia.org/wiki/Akseli_Gallen-Kallela",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The specific Finnish lake and hilltop viewpoint are not identified in the Sotheby's 2019 catalogue or literature, preventing landmark triangulation of the islands.",
+  "Multi-year date uncertainty: cataloged as 'circa 1905' but signed 'GALLEN-KALLELA', a surname adopted in 1907.",
+  "A single bright star/planet (Venus) at an uncalibrated altitude and broad western azimuth repeats across multiple evening apparitions over a 5-year window."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.sothebys.com/en/buy/auction/2019/19th-century-european-paintings/akseli-gallen-kallela-view-over-a-lake-at-sunset",
+   "what_it_supports": "Sotheby's London 9 July 2019 Lot 20: View Over a Lake at Sunset, circa 1905, 49.5 x 55.5 cm, authenticated by Finnish National Gallery May 2018, Gösta Stenman provenance."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q96584286",
+   "what_it_supports": "Wikidata Q96584286 linking the painting title, artist, and Sotheby's sale."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Akseli_Gallen-Kallela",
+   "what_it_supports": "Biography and 1907 surname change from Axel Gallén to Akseli Gallen-Kallela."
+  }
+ ],
+ "why_undatable": "One bright star in the sunset, probably Venus. Neither the lake nor the year is certain.",
+ "artist_dates": "1865-1931",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}
