@@ -1,0 +1,120 @@
+{
+ "id": "menzel-friedrichsgracht-moonlight",
+ "title": "Mondschein über der Friedrichsgracht im alten Berlin",
+ "artist": "Adolph Menzel",
+ "artist_dates": "1815-1905",
+ "year_text": "c. 1855",
+ "museum": "Alte Nationalgalerie, Staatliche Museen zu Berlin",
+ "inventory": "A II 150",
+ "wikidata": "Q62060222",
+ "page_url": "https://smb.museum-digital.de/object/143520",
+ "image": {
+  "local": "datos/img/casos/menzel-friedrichsgracht-moonlight.jpg",
+  "commons_file": "1855_Menzel_Mondschein_über_der_Friedrichsgracht_anagoria.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:1855_Menzel_Mondschein_%C3%BCber_der_Friedrichsgracht_anagoria.JPG",
+  "licence": "Public domain",
+  "credit": "Photo: anagoria, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "why_undatable": "The year is only approximate, the Moon is a diffuse glow with no visible shape, and the museum says the viewpoint was imagined rather than painted on the spot.",
+ "summary": "A high Moon glows through mist over boats on a Berlin canal near Menzel's home. It cannot be dated: there is no phase to read, no firm year and no sign that he painted this particular night on the spot.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "lit_side": "not visible",
+  "why_phase": "No phase: the museum notes the Moon has no body, only light through haze",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Friedrichsgracht canal, Berlin-Cölln",
+  "country": "Germany",
+  "observer": {
+   "lat": 52.5124,
+   "lon": 13.4082,
+   "eye_m": 40
+  },
+  "certainty": "weak",
+  "how_identified": "Title; museum reports a proposed imagined viewpoint on the Roßstraße or Grünstraße bridge",
+  "sources": [
+   {
+    "url": "https://smb.museum-digital.de/object/143520",
+    "what_it_supports": "Bridges, view to the south, imagined standpoint, autumn inference",
+    "seen": "page"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Ro%C3%9Fstra%C3%9Fenbr%C3%BCcke+Berlin&format=json",
+    "what_it_supports": "Bridge coordinates",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1600
+  ],
+  "target": {
+   "x": 480,
+   "y": 58
+  },
+  "horizon_y": 640,
+  "horizon_how": "Rough convergence of quay and roof lines (assumption)",
+  "azimuth": 210,
+  "azimuth_err": 40,
+  "altitude": 22,
+  "altitude_err": 8,
+  "how": "Museum says the view looks south; the canal from Roßstraßenbrücke runs southwest. Altitude from about 580 px above eye level with a 40-60 degree horizontal field (assumption)."
+ },
+ "window": {
+  "start": "1847-01-01",
+  "end": "1860-12-31",
+  "why": "Museum: c. 1855; other listings give 1847 or around 1860",
+  "sources": [
+   {
+    "url": "https://smb.museum-digital.de/object/143520",
+    "what_it_supports": "c. 1855",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.meisterwerke-online.de/gemaelde/adolf-friedrich-erdmann-von-menzel/3347/friedrichsgracht-bei-mondschein.html",
+    "what_it_supports": "Gives 1847",
+    "seen": "snippet"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Autumn night inferred in 1917 from the high Moon and mist (Die Kunst für Alle 33, p. 103); a later opinion, not evidence",
+   "independent": false,
+   "source": "https://smb.museum-digital.de/object/143520"
+  }
+ ],
+ "already_dated": {
+  "by": "Die Kunst für Alle, 1917, as reported by the museum",
+  "result": "An autumn night (season only)",
+  "source": "https://smb.museum-digital.de/object/143520"
+ },
+ "painted_from_nature": "no",
+ "why_nature": "Museum: the implied viewpoint was not where he painted.",
+ "assumptions": [
+  "The eye is about 40 m above sea level, as on a bridge.",
+  "Field of view assumed"
+ ],
+ "weak_points": [
+  "Studio composition",
+  "No phase",
+  "Year uncertain by several years"
+ ],
+ "sources": [
+  {
+   "url": "https://smb.museum-digital.de/object/143520",
+   "what_it_supports": "Museum text by Claude Keisch, date, size 39.5 x 33 cm",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q62060222",
+   "what_it_supports": "Inventory, circa 1855",
+   "seen": "page"
+  }
+ ]
+}

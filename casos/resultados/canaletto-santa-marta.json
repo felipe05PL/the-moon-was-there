@@ -1,0 +1,2092 @@
+{
+ "id": "canaletto-santa-marta",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 45.4322,
+  "lon": 12.3133,
+  "start": "1755-07-28",
+  "end": "1763-07-28",
+  "body": "moon",
+  "az": 241,
+  "az_tol": 8,
+  "alt": [
+   9,
+   21
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 108,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [
+  {
+   "date": "1758-09-17",
+   "date_julian": "1758-09-06",
+   "lmt_start": "03:04",
+   "lmt_mid": "03:44",
+   "lmt_end": "04:22",
+   "az": 241.4,
+   "alt": 14.77,
+   "sun_alt": -19.9,
+   "phase": 176.9,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1758-09-17T02:54Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-04-19",
+   "date_julian": "1761-04-08",
+   "lmt_start": "03:08",
+   "lmt_mid": "03:46",
+   "lmt_end": "04:24",
+   "az": 240.8,
+   "alt": 15.07,
+   "sun_alt": -13.3,
+   "phase": 177.7,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1761-04-19T02:56Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-08-30",
+   "date_julian": "1757-08-19",
+   "lmt_start": "04:02",
+   "lmt_mid": "04:24",
+   "lmt_end": "04:44",
+   "az": 237.7,
+   "alt": 17.77,
+   "sun_alt": -9.3,
+   "phase": 191.7,
+   "illum": 0.99,
+   "minutes": 44,
+   "ut_mid": "1757-08-30T03:34Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1762-09-04",
+   "date_julian": "1762-08-24",
+   "lmt_start": "03:46",
+   "lmt_mid": "04:18",
+   "lmt_end": "04:50",
+   "az": 239.8,
+   "alt": 15.64,
+   "sun_alt": -11.4,
+   "phase": 187.1,
+   "illum": 1.0,
+   "minutes": 66,
+   "ut_mid": "1762-09-04T03:28Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-05-03",
+   "date_julian": "1757-04-22",
+   "lmt_start": "02:30",
+   "lmt_mid": "03:09",
+   "lmt_end": "03:48",
+   "az": 241.8,
+   "alt": 14.96,
+   "sun_alt": -14.3,
+   "phase": 167.6,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1757-05-03T02:20Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-10-05",
+   "date_julian": "1759-09-24",
+   "lmt_start": "02:02",
+   "lmt_mid": "02:42",
+   "lmt_end": "03:20",
+   "az": 241.4,
+   "alt": 15.06,
+   "sun_alt": -34.0,
+   "phase": 161.6,
+   "illum": 0.97,
+   "minutes": 80,
+   "ut_mid": "1759-10-05T01:52Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1763-03-30",
+   "date_julian": "1763-03-19",
+   "lmt_start": "04:04",
+   "lmt_mid": "04:38",
+   "lmt_end": "05:10",
+   "az": 240.0,
+   "alt": 15.13,
+   "sun_alt": -11.8,
+   "phase": 191.9,
+   "illum": 0.99,
+   "minutes": 68,
+   "ut_mid": "1763-03-30T03:48Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1755-09-19",
+   "date_julian": "1755-09-08",
+   "lmt_start": "02:10",
+   "lmt_mid": "02:48",
+   "lmt_end": "03:26",
+   "az": 241.6,
+   "alt": 15.49,
+   "sun_alt": -28.7,
+   "phase": 164.4,
+   "illum": 0.98,
+   "minutes": 78,
+   "ut_mid": "1755-09-19T01:58Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-04-13",
+   "date_julian": "1759-04-02",
+   "lmt_start": "03:50",
+   "lmt_mid": "04:18",
+   "lmt_end": "04:44",
+   "az": 240.1,
+   "alt": 16.66,
+   "sun_alt": -10.4,
+   "phase": 186.7,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1759-04-13T03:28Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1762-04-09",
+   "date_julian": "1762-03-29",
+   "lmt_start": "03:41",
+   "lmt_mid": "04:16",
+   "lmt_end": "04:50",
+   "az": 240.1,
+   "alt": 14.75,
+   "sun_alt": -11.9,
+   "phase": 185.8,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1762-04-09T03:26Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-04-15",
+   "date_julian": "1756-04-04",
+   "lmt_start": "03:26",
+   "lmt_mid": "04:02",
+   "lmt_end": "04:38",
+   "az": 241.8,
+   "alt": 15.48,
+   "sun_alt": -12.0,
+   "phase": 180.9,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1756-04-15T03:12Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-10-06",
+   "date_julian": "1756-09-25",
+   "lmt_start": "01:28",
+   "lmt_mid": "02:05",
+   "lmt_end": "02:42",
+   "az": 242.1,
+   "alt": 15.39,
+   "sun_alt": -39.5,
+   "phase": 153.1,
+   "illum": 0.95,
+   "minutes": 76,
+   "ut_mid": "1756-10-06T01:16Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-09-24",
+   "date_julian": "1760-09-13",
+   "lmt_start": "02:34",
+   "lmt_mid": "03:08",
+   "lmt_end": "03:41",
+   "az": 240.2,
+   "alt": 14.21,
+   "sun_alt": -27.4,
+   "phase": 168.2,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1760-09-24T02:18Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-09-14",
+   "date_julian": "1761-09-03",
+   "lmt_start": "03:09",
+   "lmt_mid": "03:44",
+   "lmt_end": "04:16",
+   "az": 240.4,
+   "alt": 13.95,
+   "sun_alt": -19.2,
+   "phase": 176.8,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1761-09-14T02:54Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-05-13",
+   "date_julian": "1756-05-02",
+   "lmt_start": "02:04",
+   "lmt_mid": "02:37",
+   "lmt_end": "03:09",
+   "az": 239.9,
+   "alt": 14.15,
+   "sun_alt": -15.8,
+   "phase": 161.2,
+   "illum": 0.97,
+   "minutes": 68,
+   "ut_mid": "1756-05-13T01:48Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-04-23",
+   "date_julian": "1758-04-12",
+   "lmt_start": "03:09",
+   "lmt_mid": "03:46",
+   "lmt_end": "04:22",
+   "az": 242.2,
+   "alt": 15.52,
+   "sun_alt": -12.1,
+   "phase": 176.3,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1758-04-23T02:56Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-04-29",
+   "date_julian": "1760-04-18",
+   "lmt_start": "02:34",
+   "lmt_mid": "03:09",
+   "lmt_end": "03:46",
+   "az": 242.1,
+   "alt": 15.57,
+   "sun_alt": -15.3,
+   "phase": 167.7,
+   "illum": 0.99,
+   "minutes": 74,
+   "ut_mid": "1760-04-29T02:20Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-05-21",
+   "date_julian": "1758-05-10",
+   "lmt_start": "01:48",
+   "lmt_mid": "02:22",
+   "lmt_end": "02:54",
+   "az": 239.9,
+   "alt": 13.97,
+   "sun_alt": -16.0,
+   "phase": 157.1,
+   "illum": 0.96,
+   "minutes": 68,
+   "ut_mid": "1758-05-21T01:32Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1755-08-22",
+   "date_julian": "1755-08-11",
+   "lmt_start": "03:32",
+   "lmt_mid": "04:02",
+   "lmt_end": "04:32",
+   "az": 239.3,
+   "alt": 14.23,
+   "sun_alt": -10.8,
+   "phase": 183.3,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1755-08-22T03:12Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-09-08",
+   "date_julian": "1756-08-28",
+   "lmt_start": "02:48",
+   "lmt_mid": "03:20",
+   "lmt_end": "03:52",
+   "az": 239.8,
+   "alt": 13.9,
+   "sun_alt": -21.4,
+   "phase": 172.0,
+   "illum": 1.0,
+   "minutes": 66,
+   "ut_mid": "1756-09-08T02:30Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-04-02",
+   "date_julian": "1760-03-22",
+   "lmt_start": "04:32",
+   "lmt_mid": "04:48",
+   "lmt_end": "05:04",
+   "az": 236.4,
+   "alt": 17.74,
+   "sun_alt": -8.8,
+   "phase": 198.0,
+   "illum": 0.98,
+   "minutes": 34,
+   "ut_mid": "1760-04-02T03:58Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-09-26",
+   "date_julian": "1757-09-15",
+   "lmt_start": "01:54",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:54",
+   "az": 239.2,
+   "alt": 13.68,
+   "sun_alt": -34.1,
+   "phase": 158.0,
+   "illum": 0.96,
+   "minutes": 62,
+   "ut_mid": "1757-09-26T01:34Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1762-10-01",
+   "date_julian": "1762-09-20",
+   "lmt_start": "01:50",
+   "lmt_mid": "02:20",
+   "lmt_end": "02:50",
+   "az": 239.3,
+   "alt": 13.66,
+   "sun_alt": -36.1,
+   "phase": 156.6,
+   "illum": 0.96,
+   "minutes": 62,
+   "ut_mid": "1762-10-01T01:30Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1762-05-06",
+   "date_julian": "1762-04-25",
+   "lmt_start": "01:42",
+   "lmt_mid": "02:14",
+   "lmt_end": "02:43",
+   "az": 243.2,
+   "alt": 15.97,
+   "sun_alt": -20.2,
+   "phase": 153.5,
+   "illum": 0.95,
+   "minutes": 64,
+   "ut_mid": "1762-05-06T01:24Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-10-12",
+   "date_julian": "1761-10-01",
+   "lmt_start": "01:52",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:54",
+   "az": 243.0,
+   "alt": 16.21,
+   "sun_alt": -38.7,
+   "phase": 157.0,
+   "illum": 0.96,
+   "minutes": 64,
+   "ut_mid": "1761-10-12T01:34Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-05-10",
+   "date_julian": "1759-04-29",
+   "lmt_start": "01:56",
+   "lmt_mid": "02:26",
+   "lmt_end": "02:56",
+   "az": 243.0,
+   "alt": 16.48,
+   "sun_alt": -18.0,
+   "phase": 156.4,
+   "illum": 0.96,
+   "minutes": 62,
+   "ut_mid": "1759-05-10T01:36Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-05-11",
+   "date_julian": "1759-04-30",
+   "lmt_start": "02:34",
+   "lmt_mid": "03:04",
+   "lmt_end": "03:32",
+   "az": 239.2,
+   "alt": 13.46,
+   "sun_alt": -13.2,
+   "phase": 167.8,
+   "illum": 0.99,
+   "minutes": 60,
+   "ut_mid": "1759-05-11T02:14Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-09-07",
+   "date_julian": "1759-08-27",
+   "lmt_start": "03:32",
+   "lmt_mid": "04:02",
+   "lmt_end": "04:30",
+   "az": 239.1,
+   "alt": 13.29,
+   "sun_alt": -14.6,
+   "phase": 181.6,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1759-09-07T03:12Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-09-09",
+   "date_julian": "1756-08-29",
+   "lmt_start": "03:46",
+   "lmt_mid": "04:13",
+   "lmt_end": "04:42",
+   "az": 243.3,
+   "alt": 16.73,
+   "sun_alt": -13.3,
+   "phase": 185.2,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1756-09-09T03:24Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1762-03-12",
+   "date_julian": "1762-03-01",
+   "lmt_start": "05:16",
+   "lmt_mid": "05:30",
+   "lmt_end": "05:43",
+   "az": 240.3,
+   "alt": 18.89,
+   "sun_alt": -8.8,
+   "phase": 206.1,
+   "illum": 0.95,
+   "minutes": 30,
+   "ut_mid": "1762-03-12T04:40Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-10-15",
+   "date_julian": "1758-10-04",
+   "lmt_start": "01:54",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:52",
+   "az": 243.5,
+   "alt": 16.58,
+   "sun_alt": -39.4,
+   "phase": 156.9,
+   "illum": 0.96,
+   "minutes": 60,
+   "ut_mid": "1758-10-15T01:34Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1755-09-18",
+   "date_julian": "1755-09-07",
+   "lmt_start": "01:30",
+   "lmt_mid": "01:58",
+   "lmt_end": "02:24",
+   "az": 238.7,
+   "alt": 13.09,
+   "sun_alt": -34.7,
+   "phase": 152.4,
+   "illum": 0.94,
+   "minutes": 56,
+   "ut_mid": "1755-09-18T01:08Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-09-27",
+   "date_julian": "1757-09-16",
+   "lmt_start": "02:54",
+   "lmt_mid": "03:22",
+   "lmt_end": "03:50",
+   "az": 243.3,
+   "alt": 16.92,
+   "sun_alt": -26.0,
+   "phase": 172.1,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1757-09-27T02:32Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-04-05",
+   "date_julian": "1757-03-25",
+   "lmt_start": "04:04",
+   "lmt_mid": "04:32",
+   "lmt_end": "04:58",
+   "az": 243.8,
+   "alt": 16.7,
+   "sun_alt": -10.6,
+   "phase": 187.0,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1757-04-05T03:42Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-03-18",
+   "date_julian": "1756-03-07",
+   "lmt_start": "05:00",
+   "lmt_mid": "05:16",
+   "lmt_end": "05:32",
+   "az": 242.2,
+   "alt": 18.33,
+   "sun_alt": -9.1,
+   "phase": 200.5,
+   "illum": 0.97,
+   "minutes": 34,
+   "ut_mid": "1756-03-18T04:26Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-03-22",
+   "date_julian": "1761-03-11",
+   "lmt_start": "04:48",
+   "lmt_mid": "05:08",
+   "lmt_end": "05:26",
+   "az": 243.0,
+   "alt": 17.7,
+   "sun_alt": -9.2,
+   "phase": 197.3,
+   "illum": 0.98,
+   "minutes": 40,
+   "ut_mid": "1761-03-22T04:18Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1763-04-26",
+   "date_julian": "1763-04-15",
+   "lmt_start": "02:05",
+   "lmt_mid": "02:32",
+   "lmt_end": "02:56",
+   "az": 244.2,
+   "alt": 16.72,
+   "sun_alt": -21.2,
+   "phase": 157.6,
+   "illum": 0.96,
+   "minutes": 52,
+   "ut_mid": "1763-04-26T01:42Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-05-17",
+   "date_julian": "1761-05-06",
+   "lmt_start": "02:00",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:48",
+   "az": 238.0,
+   "alt": 12.74,
+   "sun_alt": -16.5,
+   "phase": 159.1,
+   "illum": 0.97,
+   "minutes": 50,
+   "ut_mid": "1761-05-17T01:34Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1762-10-02",
+   "date_julian": "1762-09-21",
+   "lmt_start": "02:42",
+   "lmt_mid": "03:06",
+   "lmt_end": "03:30",
+   "az": 244.1,
+   "alt": 17.2,
+   "sun_alt": -29.7,
+   "phase": 167.9,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1762-10-02T02:16Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-04-30",
+   "date_julian": "1760-04-19",
+   "lmt_start": "03:22",
+   "lmt_mid": "03:46",
+   "lmt_end": "04:07",
+   "az": 237.9,
+   "alt": 12.58,
+   "sun_alt": -10.0,
+   "phase": 178.9,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1760-04-30T02:56Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1763-04-27",
+   "date_julian": "1763-04-16",
+   "lmt_start": "02:50",
+   "lmt_mid": "03:14",
+   "lmt_end": "03:35",
+   "az": 237.8,
+   "alt": 12.58,
+   "sun_alt": -15.6,
+   "phase": 171.9,
+   "illum": 0.99,
+   "minutes": 48,
+   "ut_mid": "1763-04-27T02:24Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-05-04",
+   "date_julian": "1757-04-23",
+   "lmt_start": "03:32",
+   "lmt_mid": "03:50",
+   "lmt_end": "04:06",
+   "az": 236.7,
+   "alt": 13.25,
+   "sun_alt": -8.5,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1757-05-04T03:00Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-03-26",
+   "date_julian": "1758-03-15",
+   "lmt_start": "04:46",
+   "lmt_mid": "05:02",
+   "lmt_end": "05:18",
+   "az": 243.5,
+   "alt": 18.31,
+   "sun_alt": -9.0,
+   "phase": 195.4,
+   "illum": 0.98,
+   "minutes": 34,
+   "ut_mid": "1758-03-26T04:12Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-04-24",
+   "date_julian": "1758-04-13",
+   "lmt_start": "04:00",
+   "lmt_mid": "04:12",
+   "lmt_end": "04:22",
+   "az": 235.5,
+   "alt": 14.97,
+   "sun_alt": -7.9,
+   "phase": 188.4,
+   "illum": 0.99,
+   "minutes": 24,
+   "ut_mid": "1758-04-24T03:22Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1762-05-07",
+   "date_julian": "1762-04-26",
+   "lmt_start": "02:30",
+   "lmt_mid": "02:52",
+   "lmt_end": "03:14",
+   "az": 237.4,
+   "alt": 12.46,
+   "sun_alt": -15.6,
+   "phase": 166.6,
+   "illum": 0.99,
+   "minutes": 46,
+   "ut_mid": "1762-05-07T02:02Z",
+   "fit": 0.46,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-08-27",
+   "date_julian": "1760-08-16",
+   "lmt_start": "04:04",
+   "lmt_mid": "04:22",
+   "lmt_end": "04:39",
+   "az": 236.9,
+   "alt": 12.76,
+   "sun_alt": -9.0,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1760-08-27T03:32Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-04-01",
+   "date_julian": "1760-03-21",
+   "lmt_start": "04:12",
+   "lmt_mid": "04:34",
+   "lmt_end": "04:54",
+   "az": 245.1,
+   "alt": 17.58,
+   "sun_alt": -11.5,
+   "phase": 186.8,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1760-04-01T03:44Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-08-29",
+   "date_julian": "1757-08-18",
+   "lmt_start": "03:20",
+   "lmt_mid": "03:41",
+   "lmt_end": "04:02",
+   "az": 237.5,
+   "alt": 12.07,
+   "sun_alt": -15.6,
+   "phase": 177.4,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1757-08-29T02:52Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-09-15",
+   "date_julian": "1761-09-04",
+   "lmt_start": "04:12",
+   "lmt_mid": "04:32",
+   "lmt_end": "04:52",
+   "az": 245.0,
+   "alt": 17.82,
+   "sun_alt": -11.6,
+   "phase": 189.1,
+   "illum": 0.99,
+   "minutes": 42,
+   "ut_mid": "1761-09-15T03:42Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1755-09-20",
+   "date_julian": "1755-09-09",
+   "lmt_start": "03:18",
+   "lmt_mid": "03:38",
+   "lmt_end": "03:56",
+   "az": 245.1,
+   "alt": 17.79,
+   "sun_alt": -21.5,
+   "phase": 176.3,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1755-09-20T02:48Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-09-08",
+   "date_julian": "1759-08-28",
+   "lmt_start": "04:36",
+   "lmt_mid": "04:46",
+   "lmt_end": "04:54",
+   "az": 241.0,
+   "alt": 19.38,
+   "sun_alt": -7.6,
+   "phase": 196.0,
+   "illum": 0.98,
+   "minutes": 20,
+   "ut_mid": "1759-09-08T03:56Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1755-08-21",
+   "date_julian": "1755-08-10",
+   "lmt_start": "02:54",
+   "lmt_mid": "03:12",
+   "lmt_end": "03:30",
+   "az": 236.9,
+   "alt": 11.68,
+   "sun_alt": -17.7,
+   "phase": 170.9,
+   "illum": 0.99,
+   "minutes": 38,
+   "ut_mid": "1755-08-21T02:22Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-09-25",
+   "date_julian": "1760-09-14",
+   "lmt_start": "03:44",
+   "lmt_mid": "04:02",
+   "lmt_end": "04:20",
+   "az": 245.1,
+   "alt": 18.27,
+   "sun_alt": -19.1,
+   "phase": 181.8,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1760-09-25T03:12Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-05-02",
+   "date_julian": "1757-04-21",
+   "lmt_start": "02:05",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:40",
+   "az": 245.6,
+   "alt": 18.06,
+   "sun_alt": -20.2,
+   "phase": 154.4,
+   "illum": 0.95,
+   "minutes": 36,
+   "ut_mid": "1757-05-02T01:34Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-09-16",
+   "date_julian": "1758-09-05",
+   "lmt_start": "02:22",
+   "lmt_mid": "02:40",
+   "lmt_end": "02:58",
+   "az": 236.7,
+   "alt": 11.64,
+   "sun_alt": -29.1,
+   "phase": 162.0,
+   "illum": 0.98,
+   "minutes": 38,
+   "ut_mid": "1758-09-16T01:50Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-09-07",
+   "date_julian": "1756-08-27",
+   "lmt_start": "02:05",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:40",
+   "az": 236.8,
+   "alt": 11.32,
+   "sun_alt": -28.6,
+   "phase": 158.6,
+   "illum": 0.97,
+   "minutes": 36,
+   "ut_mid": "1756-09-07T01:34Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-04-14",
+   "date_julian": "1756-04-03",
+   "lmt_start": "02:58",
+   "lmt_mid": "03:14",
+   "lmt_end": "03:28",
+   "az": 246.1,
+   "alt": 18.23,
+   "sun_alt": -19.4,
+   "phase": 166.7,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1756-04-14T02:24Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-05-14",
+   "date_julian": "1756-05-03",
+   "lmt_start": "03:14",
+   "lmt_mid": "03:32",
+   "lmt_end": "03:48",
+   "az": 236.7,
+   "alt": 11.36,
+   "sun_alt": -8.7,
+   "phase": 175.8,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1756-05-14T02:42Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-10-07",
+   "date_julian": "1756-09-26",
+   "lmt_start": "02:40",
+   "lmt_mid": "02:58",
+   "lmt_end": "03:14",
+   "az": 245.8,
+   "alt": 18.22,
+   "sun_alt": -32.3,
+   "phase": 165.8,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1756-10-07T02:08Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-04-12",
+   "date_julian": "1759-04-01",
+   "lmt_start": "03:34",
+   "lmt_mid": "03:50",
+   "lmt_end": "04:06",
+   "az": 245.8,
+   "alt": 18.29,
+   "sun_alt": -15.1,
+   "phase": 175.5,
+   "illum": 1.0,
+   "minutes": 34,
+   "ut_mid": "1759-04-12T03:00Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-04-20",
+   "date_julian": "1761-04-09",
+   "lmt_start": "04:07",
+   "lmt_mid": "04:20",
+   "lmt_end": "04:30",
+   "az": 235.5,
+   "alt": 12.31,
+   "sun_alt": -7.7,
+   "phase": 189.6,
+   "illum": 0.99,
+   "minutes": 24,
+   "ut_mid": "1761-04-20T03:30Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1762-09-03",
+   "date_julian": "1762-08-23",
+   "lmt_start": "03:20",
+   "lmt_mid": "03:38",
+   "lmt_end": "03:54",
+   "az": 236.6,
+   "alt": 11.3,
+   "sun_alt": -17.4,
+   "phase": 175.8,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1762-09-03T02:48Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-10-25",
+   "date_julian": "1757-10-14",
+   "lmt_start": "01:52",
+   "lmt_mid": "02:08",
+   "lmt_end": "02:22",
+   "az": 246.1,
+   "alt": 18.33,
+   "sun_alt": -44.5,
+   "phase": 152.8,
+   "illum": 0.94,
+   "minutes": 32,
+   "ut_mid": "1757-10-25T01:18Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-04-18",
+   "date_julian": "1761-04-07",
+   "lmt_start": "02:54",
+   "lmt_mid": "03:09",
+   "lmt_end": "03:24",
+   "az": 246.1,
+   "alt": 18.37,
+   "sun_alt": -18.7,
+   "phase": 165.6,
+   "illum": 0.98,
+   "minutes": 32,
+   "ut_mid": "1761-04-18T02:20Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-05-22",
+   "date_julian": "1758-05-11",
+   "lmt_start": "02:50",
+   "lmt_mid": "03:06",
+   "lmt_end": "03:20",
+   "az": 236.4,
+   "alt": 11.15,
+   "sun_alt": -10.8,
+   "phase": 169.6,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1758-05-22T02:16Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-03-08",
+   "date_julian": "1757-02-25",
+   "lmt_start": "05:37",
+   "lmt_mid": "05:46",
+   "lmt_end": "05:52",
+   "az": 244.9,
+   "alt": 19.59,
+   "sun_alt": -7.2,
+   "phase": 206.1,
+   "illum": 0.95,
+   "minutes": 16,
+   "ut_mid": "1757-03-08T04:56Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-04-22",
+   "date_julian": "1758-04-11",
+   "lmt_start": "02:50",
+   "lmt_mid": "03:06",
+   "lmt_end": "03:20",
+   "az": 246.1,
+   "alt": 18.44,
+   "sun_alt": -18.1,
+   "phase": 164.4,
+   "illum": 0.98,
+   "minutes": 32,
+   "ut_mid": "1758-04-22T02:16Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-06-01",
+   "date_julian": "1757-05-21",
+   "lmt_start": "02:18",
+   "lmt_mid": "02:34",
+   "lmt_end": "02:48",
+   "az": 236.2,
+   "alt": 11.04,
+   "sun_alt": -13.1,
+   "phase": 161.9,
+   "illum": 0.98,
+   "minutes": 32,
+   "ut_mid": "1757-06-01T01:44Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-09-18",
+   "date_julian": "1758-09-07",
+   "lmt_start": "04:28",
+   "lmt_mid": "04:44",
+   "lmt_end": "04:58",
+   "az": 246.2,
+   "alt": 18.53,
+   "sun_alt": -10.2,
+   "phase": 191.8,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1758-09-18T03:54Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1762-04-08",
+   "date_julian": "1762-03-28",
+   "lmt_start": "03:22",
+   "lmt_mid": "03:35",
+   "lmt_end": "03:50",
+   "az": 246.1,
+   "alt": 18.65,
+   "sun_alt": -18.5,
+   "phase": 172.3,
+   "illum": 1.0,
+   "minutes": 30,
+   "ut_mid": "1762-04-08T02:46Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-04-06",
+   "date_julian": "1757-03-26",
+   "lmt_start": "04:44",
+   "lmt_mid": "04:50",
+   "lmt_end": "04:56",
+   "az": 234.5,
+   "alt": 17.86,
+   "sun_alt": -7.2,
+   "phase": 199.9,
+   "illum": 0.97,
+   "minutes": 14,
+   "ut_mid": "1757-04-06T04:00Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-04-28",
+   "date_julian": "1760-04-17",
+   "lmt_start": "02:20",
+   "lmt_mid": "02:34",
+   "lmt_end": "02:46",
+   "az": 246.4,
+   "alt": 18.77,
+   "sun_alt": -20.1,
+   "phase": 156.4,
+   "illum": 0.96,
+   "minutes": 28,
+   "ut_mid": "1760-04-28T01:44Z",
+   "fit": 0.68,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-03-16",
+   "date_julian": "1759-03-05",
+   "lmt_start": "05:26",
+   "lmt_mid": "05:32",
+   "lmt_end": "05:37",
+   "az": 241.0,
+   "alt": 20.05,
+   "sun_alt": -7.2,
+   "phase": 205.9,
+   "illum": 0.95,
+   "minutes": 14,
+   "ut_mid": "1759-03-16T04:42Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-05-12",
+   "date_julian": "1759-05-01",
+   "lmt_start": "03:30",
+   "lmt_mid": "03:41",
+   "lmt_end": "03:54",
+   "az": 235.4,
+   "alt": 10.91,
+   "sun_alt": -7.9,
+   "phase": 179.2,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1759-05-12T02:52Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-09-13",
+   "date_julian": "1761-09-02",
+   "lmt_start": "02:40",
+   "lmt_mid": "02:52",
+   "lmt_end": "03:04",
+   "az": 235.5,
+   "alt": 10.83,
+   "sun_alt": -26.7,
+   "phase": 164.8,
+   "illum": 0.98,
+   "minutes": 26,
+   "ut_mid": "1761-09-13T02:02Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-10-06",
+   "date_julian": "1759-09-25",
+   "lmt_start": "03:30",
+   "lmt_mid": "03:41",
+   "lmt_end": "03:52",
+   "az": 246.8,
+   "alt": 18.96,
+   "sun_alt": -24.8,
+   "phase": 176.4,
+   "illum": 1.0,
+   "minutes": 24,
+   "ut_mid": "1759-10-06T02:52Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-09-23",
+   "date_julian": "1760-09-12",
+   "lmt_start": "02:00",
+   "lmt_mid": "02:11",
+   "lmt_end": "02:24",
+   "az": 235.5,
+   "alt": 10.76,
+   "sun_alt": -34.9,
+   "phase": 154.8,
+   "illum": 0.95,
+   "minutes": 26,
+   "ut_mid": "1760-09-23T01:22Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-05-28",
+   "date_julian": "1760-05-17",
+   "lmt_start": "02:11",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:34",
+   "az": 235.5,
+   "alt": 10.66,
+   "sun_alt": -14.6,
+   "phase": 160.2,
+   "illum": 0.97,
+   "minutes": 24,
+   "ut_mid": "1760-05-28T01:34Z",
+   "fit": 0.72,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1755-08-23",
+   "date_julian": "1755-08-12",
+   "lmt_start": "04:24",
+   "lmt_mid": "04:30",
+   "lmt_end": "04:34",
+   "az": 237.9,
+   "alt": 19.95,
+   "sun_alt": -6.6,
+   "phase": 195.3,
+   "illum": 0.98,
+   "minutes": 12,
+   "ut_mid": "1755-08-23T03:40Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1763-03-29",
+   "date_julian": "1763-03-18",
+   "lmt_start": "03:46",
+   "lmt_mid": "03:56",
+   "lmt_end": "04:06",
+   "az": 246.8,
+   "alt": 19.37,
+   "sun_alt": -19.0,
+   "phase": 177.4,
+   "illum": 1.0,
+   "minutes": 22,
+   "ut_mid": "1763-03-29T03:06Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-06-11",
+   "date_julian": "1756-05-31",
+   "lmt_start": "02:00",
+   "lmt_mid": "02:10",
+   "lmt_end": "02:18",
+   "az": 235.2,
+   "alt": 10.36,
+   "sun_alt": -14.7,
+   "phase": 156.6,
+   "illum": 0.96,
+   "minutes": 20,
+   "ut_mid": "1756-06-11T01:20Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1763-05-25",
+   "date_julian": "1763-05-14",
+   "lmt_start": "01:42",
+   "lmt_mid": "01:50",
+   "lmt_end": "01:58",
+   "az": 234.9,
+   "alt": 10.38,
+   "sun_alt": -18.3,
+   "phase": 153.0,
+   "illum": 0.95,
+   "minutes": 18,
+   "ut_mid": "1763-05-25T01:00Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-08-10",
+   "date_julian": "1756-07-30",
+   "lmt_start": "03:28",
+   "lmt_mid": "03:38",
+   "lmt_end": "03:46",
+   "az": 235.0,
+   "alt": 10.3,
+   "sun_alt": -11.8,
+   "phase": 177.4,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1756-08-10T02:48Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-08-19",
+   "date_julian": "1758-08-08",
+   "lmt_start": "03:50",
+   "lmt_mid": "03:58",
+   "lmt_end": "04:06",
+   "az": 234.8,
+   "alt": 10.34,
+   "sun_alt": -10.8,
+   "phase": 181.7,
+   "illum": 1.0,
+   "minutes": 18,
+   "ut_mid": "1758-08-19T03:08Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1755-10-18",
+   "date_julian": "1755-10-07",
+   "lmt_start": "02:11",
+   "lmt_mid": "02:22",
+   "lmt_end": "02:30",
+   "az": 247.4,
+   "alt": 19.45,
+   "sun_alt": -40.5,
+   "phase": 157.1,
+   "illum": 0.96,
+   "minutes": 20,
+   "ut_mid": "1755-10-18T01:32Z",
+   "fit": 0.79,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-04-16",
+   "date_julian": "1756-04-05",
+   "lmt_start": "04:28",
+   "lmt_mid": "04:32",
+   "lmt_end": "04:36",
+   "az": 233.9,
+   "alt": 15.75,
+   "sun_alt": -6.9,
+   "phase": 195.1,
+   "illum": 0.98,
+   "minutes": 10,
+   "ut_mid": "1756-04-16T03:42Z",
+   "fit": 0.79,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-03-27",
+   "date_julian": "1758-03-16",
+   "lmt_start": "05:10",
+   "lmt_mid": "05:14",
+   "lmt_end": "05:16",
+   "az": 234.1,
+   "alt": 19.53,
+   "sun_alt": -6.6,
+   "phase": 207.0,
+   "illum": 0.95,
+   "minutes": 8,
+   "ut_mid": "1758-03-27T04:24Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-09-06",
+   "date_julian": "1759-08-26",
+   "lmt_start": "02:54",
+   "lmt_mid": "03:02",
+   "lmt_end": "03:08",
+   "az": 234.9,
+   "alt": 9.85,
+   "sun_alt": -23.3,
+   "phase": 167.2,
+   "illum": 0.99,
+   "minutes": 16,
+   "ut_mid": "1759-09-06T02:12Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-04-04",
+   "date_julian": "1757-03-24",
+   "lmt_start": "03:40",
+   "lmt_mid": "03:48",
+   "lmt_end": "03:54",
+   "az": 247.8,
+   "alt": 19.61,
+   "sun_alt": -18.0,
+   "phase": 174.2,
+   "illum": 1.0,
+   "minutes": 16,
+   "ut_mid": "1757-04-04T02:58Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1755-08-20",
+   "date_julian": "1755-08-09",
+   "lmt_start": "02:10",
+   "lmt_mid": "02:16",
+   "lmt_end": "02:22",
+   "az": 234.3,
+   "alt": 10.09,
+   "sun_alt": -24.2,
+   "phase": 158.2,
+   "illum": 0.96,
+   "minutes": 14,
+   "ut_mid": "1755-08-20T01:26Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-03-17",
+   "date_julian": "1756-03-06",
+   "lmt_start": "04:30",
+   "lmt_mid": "04:36",
+   "lmt_end": "04:42",
+   "az": 247.8,
+   "alt": 20.02,
+   "sun_alt": -16.4,
+   "phase": 186.7,
+   "illum": 1.0,
+   "minutes": 14,
+   "ut_mid": "1756-03-17T03:46Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-08-11",
+   "date_julian": "1756-07-31",
+   "lmt_start": "04:13",
+   "lmt_mid": "04:16",
+   "lmt_end": "04:18",
+   "az": 233.8,
+   "alt": 15.48,
+   "sun_alt": -6.4,
+   "phase": 191.1,
+   "illum": 0.99,
+   "minutes": 6,
+   "ut_mid": "1756-08-11T03:26Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-03-04",
+   "date_julian": "1760-02-22",
+   "lmt_start": "05:52",
+   "lmt_mid": "05:56",
+   "lmt_end": "05:58",
+   "az": 247.4,
+   "alt": 20.09,
+   "sun_alt": -6.7,
+   "phase": 206.7,
+   "illum": 0.95,
+   "minutes": 8,
+   "ut_mid": "1760-03-04T05:06Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-09-28",
+   "date_julian": "1757-09-17",
+   "lmt_start": "04:13",
+   "lmt_mid": "04:20",
+   "lmt_end": "04:24",
+   "az": 248.0,
+   "alt": 19.97,
+   "sun_alt": -16.7,
+   "phase": 186.1,
+   "illum": 1.0,
+   "minutes": 12,
+   "ut_mid": "1757-09-28T03:30Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1757-08-28",
+   "date_julian": "1757-08-17",
+   "lmt_start": "02:34",
+   "lmt_mid": "02:37",
+   "lmt_end": "02:42",
+   "az": 234.0,
+   "alt": 9.69,
+   "sun_alt": -24.0,
+   "phase": 162.8,
+   "illum": 0.98,
+   "minutes": 10,
+   "ut_mid": "1757-08-28T01:48Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-10-23",
+   "date_julian": "1760-10-12",
+   "lmt_start": "02:37",
+   "lmt_mid": "02:42",
+   "lmt_end": "02:46",
+   "az": 248.0,
+   "alt": 20.14,
+   "sun_alt": -39.0,
+   "phase": 161.6,
+   "illum": 0.97,
+   "minutes": 10,
+   "ut_mid": "1760-10-23T01:52Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-10-13",
+   "date_julian": "1761-10-02",
+   "lmt_start": "03:08",
+   "lmt_mid": "03:12",
+   "lmt_end": "03:16",
+   "az": 247.8,
+   "alt": 20.31,
+   "sun_alt": -31.6,
+   "phase": 169.6,
+   "illum": 0.99,
+   "minutes": 10,
+   "ut_mid": "1761-10-13T02:22Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-05-18",
+   "date_julian": "1761-05-07",
+   "lmt_start": "02:58",
+   "lmt_mid": "03:02",
+   "lmt_end": "03:06",
+   "az": 233.8,
+   "alt": 9.7,
+   "sun_alt": -11.9,
+   "phase": 170.7,
+   "illum": 0.99,
+   "minutes": 10,
+   "ut_mid": "1761-05-18T02:12Z",
+   "fit": 0.9,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1755-09-21",
+   "date_julian": "1755-09-10",
+   "lmt_start": "04:22",
+   "lmt_mid": "04:24",
+   "lmt_end": "04:26",
+   "az": 248.2,
+   "alt": 20.54,
+   "sun_alt": -14.2,
+   "phase": 187.9,
+   "illum": 1.0,
+   "minutes": 6,
+   "ut_mid": "1755-09-21T03:34Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-10-16",
+   "date_julian": "1758-10-05",
+   "lmt_start": "03:20",
+   "lmt_mid": "03:22",
+   "lmt_end": "03:24",
+   "az": 248.3,
+   "alt": 20.49,
+   "sun_alt": -30.7,
+   "phase": 171.6,
+   "illum": 0.99,
+   "minutes": 6,
+   "ut_mid": "1758-10-16T02:32Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-03-15",
+   "date_julian": "1759-03-04",
+   "lmt_start": "05:10",
+   "lmt_mid": "05:11",
+   "lmt_end": "05:14",
+   "az": 248.4,
+   "alt": 20.43,
+   "sun_alt": -11.1,
+   "phase": 194.9,
+   "illum": 0.98,
+   "minutes": 6,
+   "ut_mid": "1759-03-15T04:22Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-04-14",
+   "date_julian": "1759-04-03",
+   "lmt_start": "04:39",
+   "lmt_mid": "04:42",
+   "lmt_end": "04:42",
+   "az": 233.6,
+   "alt": 15.73,
+   "sun_alt": -6.1,
+   "phase": 197.8,
+   "illum": 0.98,
+   "minutes": 4,
+   "ut_mid": "1759-04-14T03:52Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1758-03-25",
+   "date_julian": "1758-03-14",
+   "lmt_start": "04:26",
+   "lmt_mid": "04:28",
+   "lmt_end": "04:30",
+   "az": 248.5,
+   "alt": 20.37,
+   "sun_alt": -15.1,
+   "phase": 183.8,
+   "illum": 1.0,
+   "minutes": 6,
+   "ut_mid": "1758-03-25T03:38Z",
+   "fit": 0.93,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1759-06-09",
+   "date_julian": "1759-05-29",
+   "lmt_start": "02:20",
+   "lmt_mid": "02:22",
+   "lmt_end": "02:22",
+   "az": 233.7,
+   "alt": 9.18,
+   "sun_alt": -13.7,
+   "phase": 160.4,
+   "illum": 0.97,
+   "minutes": 4,
+   "ut_mid": "1759-06-09T01:32Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1756-09-10",
+   "date_julian": "1756-08-30",
+   "lmt_start": "04:58",
+   "lmt_mid": "04:58",
+   "lmt_end": "04:58",
+   "az": 245.5,
+   "alt": 20.84,
+   "sun_alt": -6.1,
+   "phase": 197.9,
+   "illum": 0.98,
+   "minutes": 2,
+   "ut_mid": "1756-09-10T04:08Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1760-08-26",
+   "date_julian": "1760-08-15",
+   "lmt_start": "03:28",
+   "lmt_mid": "03:30",
+   "lmt_end": "03:30",
+   "az": 233.4,
+   "alt": 9.1,
+   "sun_alt": -16.7,
+   "phase": 174.4,
+   "illum": 1.0,
+   "minutes": 4,
+   "ut_mid": "1760-08-26T02:40Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1762-04-10",
+   "date_julian": "1762-03-30",
+   "lmt_start": "04:48",
+   "lmt_mid": "04:48",
+   "lmt_end": "04:48",
+   "az": 233.1,
+   "alt": 12.3,
+   "sun_alt": -6.3,
+   "phase": 198.9,
+   "illum": 0.97,
+   "minutes": 2,
+   "ut_mid": "1762-04-10T03:58Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  },
+  {
+   "date": "1761-03-21",
+   "date_julian": "1761-03-10",
+   "lmt_start": "04:32",
+   "lmt_mid": "04:32",
+   "lmt_end": "04:32",
+   "az": 248.8,
+   "alt": 20.92,
+   "sun_alt": -15.7,
+   "phase": 184.9,
+   "illum": 1.0,
+   "minutes": 2,
+   "ut_mid": "1761-03-21T03:42Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 478,
+  "expected_by_chance": 100.68,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 8.0,
+ "confidence": "no_match"
+}

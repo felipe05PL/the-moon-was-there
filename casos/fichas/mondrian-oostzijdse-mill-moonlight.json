@@ -1,0 +1,168 @@
+{
+ "id": "mondrian-oostzijdse-mill-moonlight",
+ "title": "Oostzijdse Mill along the River Gein by Moonlight",
+ "artist": "Piet Mondrian",
+ "artist_dates": "1872-1944",
+ "year_text": "c. 1903",
+ "museum": "Rijksmuseum, Amsterdam",
+ "inventory": "SK-A-4987",
+ "wikidata": "Q18608141",
+ "page_url": "https://www.rijksmuseum.nl/en/collection/SK-A-4987",
+ "image": {
+  "local": "datos/img/casos/mondrian-oostzijdse-mill-moonlight.jpg",
+  "commons_file": "Oostzijdse molen aan het Gein bij maanlicht.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Oostzijdse_molen_aan_het_Gein_bij_maanlicht.jpg",
+  "licence": "Public domain",
+  "credit": "Rijksmuseum, Amsterdam"
+ },
+ "category": "site",
+ "summary": "A windmill that still stands on the river Gein, seen on a pale summer evening with the Moon half hidden by a strip of cloud. The mill and the side of the river fix a rough westward view, but the painting was probably finished in the studio and the year is uncertain.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Phase not recorded: a cloud band cuts the disk and only fragments show above and below; it looks roundish.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Bank of the Gein east-south-east of the Oostzijdse Molen (Gein-Zuid 14), near Abcoude",
+  "country": "Netherlands",
+  "observer": {
+   "lat": 52.27541,
+   "lon": 4.99623,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Museum identifies mill and river. Rijksmuseum Bulletin authors argue the painter was probably on the east bank side, same side as the mill, looking towards Abcoude, judged from the river bend and summer house. Distance about 110 m estimated from the mill's apparent size.",
+  "sources": [
+   {
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4987",
+    "what_it_supports": "subject: Oostzijdse Mill on the Gein near Abcoude, Moon partly behind cloud",
+    "seen": "page"
+   },
+   {
+    "url": "https://bulletin.rijksmuseum.nl/article/download/18746/20678/41728",
+    "what_it_supports": "probable viewpoint and direction; liberties taken with station, church towers and river bend",
+    "seen": "page"
+   },
+   {
+    "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=4.9880,52.2720,5.0030,52.2800",
+    "what_it_supports": "mill position 52.27572 N 4.99469 E and river course",
+    "seen": "page"
+   },
+   {
+    "url": "https://nl.wikipedia.org/wiki/Oostzijdse_Molen",
+    "what_it_supports": "mill built 1874, sail span 26.28 m",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1057
+  ],
+  "target": {
+   "x": 706,
+   "y": 152
+  },
+  "horizon_y": 400,
+  "horizon_how": "Distant flat horizon on the right of the picture, slightly above centre.",
+  "azimuth": 290,
+  "azimuth_err": 30,
+  "altitude": 11,
+  "altitude_err": 3,
+  "how": "Looking from the south bank with the river on the right means roughly west to north-west; bearing to the mill from the assumed spot is about 288 degrees and the Moon is about 4 degrees right of it. Altitude assumes a focal length of about 1300 px. No second landmark with a reliable position."
+ },
+ "window": {
+  "start": "1900-05-01",
+  "end": "1903-09-30",
+  "why": "Summer foliage. Bulletin authors place the sketch in summer 1903 and completion before July 1904; Welsh notes comparable Gein views in 1902-03. Earlier years kept because the picture is undated. He was in Brabant for 1904. Start is an assumption.",
+  "sources": [
+   {
+    "url": "https://bulletin.rijksmuseum.nl/article/download/18746/20678/41728",
+    "what_it_supports": "second half of 1903 proposed; wedding of first owners 8 July 1904; Uden stay from January 1904",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4987",
+    "what_it_supports": "c. 1903",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Pollard willows in full leaf, lush reeds with white flowers",
+   "independent": true,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "https://bulletin.rijksmuseum.nl/article/download/18746/20678/41728"
+  },
+  {
+   "text": "Family tradition: a wedding present for a couple married 8 July 1904",
+   "independent": true,
+   "supports": {
+    "before": "1904-07-08"
+   },
+   "source": "https://bulletin.rijksmuseum.nl/article/download/18746/20678/41728"
+  },
+  {
+   "text": "In September 1903 Mondrian travelled to Spain",
+   "independent": true,
+   "supports": {
+    "before": "1903-09-30"
+   },
+   "source": "https://bulletin.rijksmuseum.nl/article/download/18746/20678/41728"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1903 (autumn), only if it is the work shown as 'Avond' at Levende Meesters, Amsterdam, cat. 358; unproven",
+  "source": "https://bulletin.rijksmuseum.nl/article/download/18746/20678/41728"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Bulletin authors believe it was sketched outdoors in summer and worked up later in the studio.",
+ "assumptions": [
+  "Viewpoint and 110 m distance",
+  "Focal length",
+  "Disk is the Moon",
+  "Years 1900-1903"
+ ],
+ "weak_points": [
+  "Studio painting: the Moon's position and size may be invented",
+  "River bend probably exaggerated, station and church towers left out",
+  "The mill's cap turns, so it gives no direction; only one fixed landmark",
+  "If the wedding-gift tradition is wrong, 1905-06 is also possible",
+  "The Moon alone over several summers will give many candidate nights"
+ ],
+ "sources": [
+  {
+   "url": "https://www.rijksmuseum.nl/en/collection/SK-A-4987",
+   "what_it_supports": "museum data",
+   "seen": "page"
+  },
+  {
+   "url": "https://bulletin.rijksmuseum.nl/article/download/18746/20678/41728",
+   "what_it_supports": "Reynaerts and Tuijn article: viewpoint, season, dating",
+   "seen": "page"
+  },
+  {
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=4.9880,52.2720,5.0030,52.2800",
+   "what_it_supports": "geography",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q18608141",
+   "what_it_supports": "identification, catalogue addition A411b",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "The year is uncertain. Between 1900 and 1903, 49 nights fit."
+}

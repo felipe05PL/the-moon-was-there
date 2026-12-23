@@ -1,0 +1,56 @@
+{
+ "text": "Before dating anything new, the engine had to recover dates that others had already published. It was given only the measured position of the Sun, Moon or stars and the painter's possible dates, never the answer. Monet's 18 Thames canvases are the hardest test, because each has a measured azimuth and altitude.",
+ "cases": [
+  {
+   "title": "Moonrise (Wheat Sheaves and Rising Moon)",
+   "artist": "Vincent van Gogh",
+   "published": "13 July 1889, 21:08 (Olson, Doescher, Olson)",
+   "ours": "13 July 1889, 21:08",
+   "result": "Match. 13 June also touches the edge of our wider margin"
+  },
+  {
+   "title": "Eighteen London canvases",
+   "artist": "Claude Monet",
+   "published": "Baker and Thornes 2006; Khan 2007",
+   "ours": "The published day is on our list in 18 of 18; our best day is within one day in 18 of 18",
+   "result": "Match. Clock times agree to one minute in 17 of 18"
+  },
+  {
+   "title": "Starry Night over the Rhône",
+   "artist": "Vincent van Gogh",
+   "published": "26–28 September 1888, after 22:16 (Kim 2026)",
+   "ours": "Plough in the measured direction at 22:10–22:18",
+   "result": "Match in the hour. The sky alone cannot tell the day"
+  },
+  {
+   "title": "White House at Night",
+   "artist": "Vincent van Gogh",
+   "published": "16 June 1890, about 20:00 (Olson)",
+   "ours": "Venus in the west on all 70 evenings of his stay, 16 June included (20:06–21:21)",
+   "result": "Compatible. The day comes from a letter and the weather, not the sky"
+  },
+  {
+   "title": "Vigilia di Santa Marta",
+   "artist": "Canaletto",
+   "published": "29 July 1757 (Olson); disputed by Trainor",
+   "ours": "Of all the years from 1727 to 1763, only 1754, 1757 and 1762 have the Moon near there on that night, 74%, 94% and 61% lit. In 1757 it was setting, lower than we think Canaletto drew it",
+   "result": "Partial. 1757 is the best year, but by our measure the height does not fit"
+  },
+  {
+   "tag": "blind",
+   "title": "Houses of Parliament (W1607), measured blind",
+   "artist": "Claude Monet",
+   "published": "13 February 1900 (Baker and Thornes)",
+   "ours": "First try, from a small distorted photograph with the wrong catalogue number: 23 February to 15 March, 1900 or 1901",
+   "result": "Missed by ten days. We had put Monet 60 metres from his real spot. Since then every case carries an extra margin for that, and with it the window is 9 February to 30 March 1900, or 6 February to 30 March 1901"
+  },
+  {
+   "tag": "blind",
+   "title": "Houses of Parliament (W1596), measured blind",
+   "artist": "Claude Monet",
+   "published": "7 March 1900 (Baker and Thornes)",
+   "ours": "With the new margin: 24 February to 11 April 1900, or 24 February to 1 April 1901",
+   "result": "The published day is inside"
+  }
+ ]
+}

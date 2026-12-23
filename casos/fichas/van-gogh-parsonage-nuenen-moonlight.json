@@ -1,0 +1,178 @@
+{
+ "id": "van-gogh-parsonage-nuenen-moonlight",
+ "title": "The Parsonage at Nuenen by Moonlight",
+ "artist": "Vincent van Gogh",
+ "artist_dates": "1853-1890",
+ "year_text": "November 1885",
+ "museum": "Noordbrabants Museum, 's-Hertogenbosch",
+ "inventory": "99.110",
+ "wikidata": "Q26220163",
+ "page_url": "https://www.wikidata.org/wiki/Q26220163",
+ "image": {
+  "local": "datos/img/casos/van-gogh-parsonage-nuenen-moonlight.jpg",
+  "commons_file": "The Parsonage at Nuenen at Dusk, Seen from the Back by Vincent van Gogh.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Parsonage_at_Nuenen_at_Dusk,_Seen_from_the_Back_by_Vincent_van_Gogh.jpg",
+  "licence": "Public domain",
+  "credit": "Vincent van Gogh, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "The house where Van Gogh lived with his parents, seen from the garden, with an orange disc low behind the roofs. If the disc is the Moon and the direction is right, only three dawns of that autumn come close: 21, 22 and 23 November 1885. Even then the real Moon set a little to the left of the painted one. He left Nuenen for good on the 24th.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk_or_night",
+  "why_phase": "Phase not recorded: the roofline hides the lower part of the disk; the visible part looks round, so a thin crescent is unlikely but full vs gibbous cannot be told. Disk is much larger than the real 0.5 degrees.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Rear garden of the parsonage, Berg 26, Nuenen",
+  "country": "Netherlands",
+  "observer": {
+   "lat": 51.47634,
+   "lon": 5.5516,
+   "eye_m": 1.6
+  },
+  "certainty": "sure",
+  "how_identified": "Catalogue title plus match with 20th-century photos of the house: rear facade has five bays, central door, two chimneys and no shutters or dormer; the front has both shutters and a dormer. Exact spot in the garden (about 25-45 m south-east of the house) is estimated.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Overzicht_achterzijde_woonhuis_-_Nuenen_-_20338021_-_RCE.jpg",
+    "what_it_supports": "appearance of the rear facade, central door, side wing on the right",
+    "seen": "page"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Nuenen_-_20170183_-_RCE.jpg",
+    "what_it_supports": "front facade has shutters and dormer, unlike the painting",
+    "seen": "page"
+   },
+   {
+    "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=5.5495,51.4755,5.5527,51.4775",
+    "what_it_supports": "building footprint of the Pastorie: street front faces about 300 degrees, garden lies to the south-east",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   987
+  ],
+  "target": {
+   "x": 510,
+   "y": 341
+  },
+  "horizon_y": 530,
+  "horizon_how": "Estimated at about 1.6 m above the hidden foot of the rear facade, scaled from the facade width (14.7 m about 560 px). Assumption.",
+  "azimuth": 300,
+  "azimuth_err": 15,
+  "altitude": 7.8,
+  "altitude_err": 3,
+  "how": "Rear facade is seen nearly head-on, so the view is close to its inward normal (about 300 degrees, from the OSM footprint: street front bearing 30 degrees). The disk is right of the door; offset gives 295-310 depending on where the painter stood. Altitude uses an assumed focal length of about 1370 px (horizontal field about 50 degrees)."
+ },
+ "window": {
+  "start": "1885-10-01",
+  "end": "1885-11-23",
+  "why": "Catalogues date it November 1885; he left Nuenen for Antwerp on Tuesday 24 November. October is kept as a margin because no letter mentions the picture. Assumption for the start.",
+  "sources": [
+   {
+    "url": "http://www.vggallery.com/painting/p_0183.htm",
+    "what_it_supports": "F183 / JH952, Nuenen, November 1885",
+    "seen": "page"
+   },
+   {
+    "url": "https://vangoghletters.org/vg/letters/let543/letter.html",
+    "what_it_supports": "leaving next Tuesday; editors give 24 November 1885",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees are bare",
+   "independent": true,
+   "supports": {
+    "months": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "source": "painting"
+  },
+  {
+   "text": "Van Gogh left Nuenen on 24 November 1885",
+   "independent": true,
+   "supports": {
+    "before": "1885-11-24"
+   },
+   "source": "https://vangoghletters.org/vg/letters/let543/letter.html"
+  },
+  {
+   "text": "About 20 November he wrote that the cold had stopped outdoor work. That speaks against painting outside after that day, not against seeing the Moon",
+   "independent": true,
+   "supports": {
+    "before": "1885-11-21"
+   },
+   "source": "https://vangoghletters.org/vg/letters/let543/letter.html",
+   "strength": "weak"
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "No letter describing the picture was found (letters 532-551 checked for moon and parsonage words). A dim evening motif may have been finished indoors.",
+ "assumptions": [
+  "Title of the object and catalogue date November 1885 are correct",
+  "Disk is the Moon, as the title says",
+  "Focal length and eye level estimated",
+  "Window start 1 October is a chosen margin"
+ ],
+ "weak_points": [
+  "The match is poor. We measure the disc at 300 degrees, give or take 15, and in the dark that autumn the Moon never got past 294. A random direction would leave more nights than this one.",
+  "The picture is also titled \"The Parsonage at Nuenen at Dusk, Seen from the Back\". At dusk in late autumn neither the Sun nor a full Moon stands in that direction, so an evening reading would mean the disc was invented",
+  "The painter may have moved or added the Moon to sit in the notch between the roofs",
+  "The Moon's altitude is tied to the roofline, chosen for composition",
+  "Commons and Wikidata use two different English titles (dusk / moonlight)",
+  "The winter 1884-85 also had bare trees; excluded only on the catalogue date",
+  "The disc could be the setting Sun. In that direction the Sun sets only from mid-April to the end of August, which hardly fits bare trees"
+ ],
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q26220163",
+   "what_it_supports": "identification, inventory number, size 41 x 54.5 cm",
+   "seen": "page"
+  },
+  {
+   "url": "http://www.vggallery.com/painting/p_0183.htm",
+   "what_it_supports": "catalogue numbers and date November 1885",
+   "seen": "page"
+  },
+  {
+   "url": "https://vangoghletters.org/vg/letters/let543/letter.html",
+   "what_it_supports": "departure date",
+   "seen": "page"
+  },
+  {
+   "url": "https://vangoghletters.org/vg/letters/let544/letter.html",
+   "what_it_supports": "in Antwerp by about 26 November",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Overzicht_achterzijde_woonhuis_-_Nuenen_-_20338021_-_RCE.jpg",
+   "what_it_supports": "rear facade",
+   "seen": "page"
+  },
+  {
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=5.5495,51.4755,5.5527,51.4775",
+   "what_it_supports": "orientation of the house",
+   "seen": "page"
+  }
+ ],
+ "margin_changes": [
+  "23 Dec 2026, after the dates were computed: the letter about the cold was changed from a hard exclusion to a weak clue. This brought back 22 and 23 November 1885."
+ ],
+ "headline": "21 to 23 November 1885, if it is the Moon",
+ "conf_cap": "shortlist"
+}

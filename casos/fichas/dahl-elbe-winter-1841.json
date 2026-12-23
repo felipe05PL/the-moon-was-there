@@ -1,0 +1,126 @@
+{
+ "id": "dahl-elbe-winter-1841",
+ "wikidata": "Q57983718",
+ "title": "The Elbe in Moonlight",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1841",
+ "museum": "KODE Art museums and composer homes",
+ "page_url": "https://digitaltmuseum.no/021047904301/maneskinn-over-elben-maleri",
+ "image": {
+  "local": "datos/img/1280/18/Q57983718.jpg",
+  "commons_file": "Johan Christian Dahl - The Elbe in Moonlight - Måneskinn over Elben - KODE Art Museums and Composer Homes - RMS.M.00089.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_The_Elbe_in_Moonlight_-_Måneskinn_over_Elben_-_KODE_Art_Museums_and_Composer_Homes_-_RMS.M.00089.jpg",
+  "licence": "Public domain",
+  "credit": "KODE Art museums and composer homes, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Snow on the roofs, ice along the banks and a big orange Moon coming up behind Dresden. The painting is dated 1841 and the season is plain, so the full Moons of two winters are the candidates. No tower fixes the direction to better than 15 degrees.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Large, bright pale-yellow full Moon hovering low just above a band of dark haze over the distant hills, casting a bright reflection on the dark open water between icy riverbanks.",
+  "phase": "full"
+ },
+ "source_batch": "R11-dahl-dresde",
+ "site": {
+  "place": "Augustusbrücke looking upstream along the Elbe, Dresden, Germany",
+  "observer": {
+   "lat": 51.0552,
+   "lon": 13.7395,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Matches the upstream Elbe corridor seen in Dahl's 1824 view (Q57312688), but positioned slightly further out over the river: the stone bastion and row of bare Lombardy poplars on the Neustadt shore stand on the left, snow-covered Terrassenufer buildings and the edge of the Brühlsche Terrasse on the right, and the Elbhänge hills across the center.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/192544387",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   745
+  ],
+  "target": {
+   "x": 473.6,
+   "y": 314.9
+  },
+  "horizon_y": 440.3,
+  "azimuth": 78.0,
+  "azimuth_err": 15.0,
+  "how": "Looking upstream (ENE/E) from near the Augustusbrücke along the Elbe corridor toward Albertbrücke (bearing ~78°) and Loschwitz (bearing ~91°), with the Neustadt poplars left and Terrassenufer houses right; the Moon hangs over the left-center of the river channel.",
+  "altitude": 5.0,
+  "altitude_err": 2.5
+ },
+ "window": {
+  "start": "1840-12-01",
+  "end": "1841-12-31",
+  "why": "Dated 1841 (KODE RMS.M.00089, Bang 950); Dahl resided in Dresden throughout 1841. Snow and ice on the Elbe point specifically to winter months in 1841 (or possibly late 1840 if painted from a sketch).",
+  "sources": [
+   {
+    "url": "https://digitaltmuseum.no/021047904301/maneskinn-over-elben-maleri",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q57983718",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+   "source": "https://www.wikidata.org/wiki/Q57983718",
+   "supports": {
+    "after": "1841-01-01",
+    "before": "1841-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-winter.",
+   "source": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_The_Elbe_in_Moonlight_-_M%C3%A5neskinn_over_Elben_-_KODE_Art_Museums_and_Composer_Homes_-_RMS.M.00089.jpg",
+   "supports": {
+    "months": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No distant church spires fix the azimuth more tightly than ~±15°.",
+  "No month or day is inscribed; a winter 1840–41 scene could have been observed in late December 1840 or early 1841.",
+  "The Moon disc is painted markedly larger than its true half-degree angular size."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://digitaltmuseum.no/021047904301/maneskinn-over-elben-maleri",
+   "what_it_supports": "KODE Bergen catalog record (RMS.M.00089, 1841)"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q57983718",
+   "what_it_supports": "Title, date (1841), dimensions (14.5 x 23.3 cm), Bang no. 950"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_The_Elbe_in_Moonlight_-_M%C3%A5neskinn_over_Elben_-_KODE_Art_Museums_and_Composer_Homes_-_RMS.M.00089.jpg",
+   "what_it_supports": "Image showing winter snow, ice, poplars, and Terrassenufer buildings"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/192544387",
+   "what_it_supports": "Augustusbrücke position"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Albertbr%C3%BCcke_(Dresden)",
+   "what_it_supports": "Upstream Elbe bearing (~78°)"
+  }
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

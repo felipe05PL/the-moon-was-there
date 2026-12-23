@@ -1,0 +1,66 @@
+{
+ "id": "monet-havre-night",
+ "published_id": "monet-port-of-le-havre-night-effect",
+ "wikidata": "Q108479163",
+ "artist": "Claude Monet",
+ "title": "The Port of Le Havre, Night Effect",
+ "artist_dates": "1840-1926",
+ "year_text": "1872",
+ "museum": "Museum Barberini, Potsdam",
+ "date": "1872-11-14",
+ "headline": "14 November 1872",
+ "summary": "Monet painted the harbour lights from the same hotel window as Impression, Sunrise. Donald Olson placed this night one day after that famous morning. Our program adds that a full Moon was already up by six o'clock, to the left of this view. Its light is on the water, or it is the lamps: the picture does not say.",
+ "sky": {
+  "body": "moon",
+  "light": "night"
+ },
+ "site": {
+  "place": "Hôtel de l'Amirauté, Le Havre",
+  "observer": {
+   "lat": 49.4886,
+   "lon": 0.1079
+  },
+  "certainty": "sure",
+  "how_identified": "",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1872-11-14T19:59Z",
+  "lat": 49.4886,
+  "lon": 0.1079,
+  "ground": "water",
+  "fov": 60,
+  "caption": "The sky over Le Havre on 14 November 1872 at 8 pm.",
+  "az": 109.7,
+  "alt": 35.6
+ },
+ "clues": [
+  {
+   "text": "Full Moon, 100% lit, 36° up in the east-south-east at 8 pm."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "We read the date in a sample of the book, not its full argument."
+ ],
+ "already_dated": {
+  "by": "D. W. Olson, Investigating Art, History, and Literature with Astronomy",
+  "result": "14 November 1872"
+ },
+ "image": {
+  "local": "datos/img/1280/63/Q108479163.jpg",
+  "commons_file": "Monet - the-port-of-le-havre-night-effect.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monet_-_the-port-of-le-havre-night-effect.jpg",
+  "licence": "Public domain",
+  "credit": "Museum Barberini, Potsdam, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://content.e-bookshelf.de/media/reading/L-17794600-d67d2cdb93.pdf",
+   "what_it_supports": "14 November 1872",
+   "seen": "opened"
+  }
+ ]
+}

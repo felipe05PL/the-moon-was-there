@@ -1,0 +1,233 @@
+{
+ "id": "kroyer-boys-bathing-1899",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 57.718,
+  "lon": 10.595,
+  "start": "1899-06-01",
+  "end": "1899-08-31",
+  "body": "moon",
+  "az": 185,
+  "az_tol": 30,
+  "alt": [
+   1,
+   13
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 8,
+ "n_after_clues": 4,
+ "lunations": [
+  [
+   "1899-06-21",
+   "1899-06-22",
+   "1899-06-24",
+   "1899-06-25"
+  ]
+ ],
+ "runs": [
+  [
+   "1899-06-21",
+   "1899-06-25",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1899-06-22",
+   "date_julian": "1899-06-10",
+   "lmt_start": "21:30",
+   "lmt_mid": "23:48",
+   "lmt_end": "02:04",
+   "az": 185.6,
+   "alt": 7.37,
+   "sun_alt": -8.2,
+   "phase": 171.3,
+   "illum": 0.99,
+   "minutes": 276,
+   "ut_mid": "1899-06-22T23:05Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Letter of 22 June 1899: painting bathing boys after sunset; recent lovely evenings with the Moon mirrored in still sea; wind started 21 June",
+    "Oil study of the moonlit beach, same kind of view, signed 'SK 18 Juni 99': gibbous Moon lit on the right",
+    "Second moonlit beach study with long reflection signed 'SK Juni 99': gibbous Moon, right side lit",
+    "Letter of 14 July 1899: exceptional summer, nude children on the beach after sunset"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1899-06-21",
+   "date_julian": "1899-06-09",
+   "lmt_start": "21:02",
+   "lmt_mid": "23:02",
+   "lmt_end": "01:02",
+   "az": 189.1,
+   "alt": 7.46,
+   "sun_alt": -7.3,
+   "phase": 157.4,
+   "illum": 0.96,
+   "minutes": 242,
+   "ut_mid": "1899-06-21T22:19Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Letter of 22 June 1899: painting bathing boys after sunset; recent lovely evenings with the Moon mirrored in still sea; wind started 21 June",
+    "Oil study of the moonlit beach, same kind of view, signed 'SK 18 Juni 99': gibbous Moon lit on the right",
+    "Second moonlit beach study with long reflection signed 'SK Juni 99': gibbous Moon, right side lit",
+    "Letter of 14 July 1899: exceptional summer, nude children on the beach after sunset"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1899-06-24",
+   "date_julian": "1899-06-12",
+   "lmt_start": "22:34",
+   "lmt_mid": "00:48",
+   "lmt_end": "03:02",
+   "az": 185.1,
+   "alt": 8.81,
+   "sun_alt": -7.7,
+   "phase": 185.6,
+   "illum": 1.0,
+   "minutes": 270,
+   "ut_mid": "1899-06-24T00:05Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Letter of 22 June 1899: painting bathing boys after sunset; recent lovely evenings with the Moon mirrored in still sea; wind started 21 June",
+    "Oil study of the moonlit beach, same kind of view, signed 'SK 18 Juni 99': gibbous Moon lit on the right",
+    "Second moonlit beach study with long reflection signed 'SK Juni 99': gibbous Moon, right side lit",
+    "Letter of 14 July 1899: exceptional summer, nude children on the beach after sunset"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1899-06-25",
+   "date_julian": "1899-06-13",
+   "lmt_start": "23:38",
+   "lmt_mid": "01:20",
+   "lmt_end": "03:02",
+   "az": 178.5,
+   "alt": 11.97,
+   "sun_alt": -6.7,
+   "phase": 199.9,
+   "illum": 0.97,
+   "minutes": 206,
+   "ut_mid": "1899-06-25T00:37Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Letter of 22 June 1899: painting bathing boys after sunset; recent lovely evenings with the Moon mirrored in still sea; wind started 21 June",
+    "Oil study of the moonlit beach, same kind of view, signed 'SK 18 Juni 99': gibbous Moon lit on the right",
+    "Second moonlit beach study with long reflection signed 'SK Juni 99': gibbous Moon, right side lit",
+    "Letter of 14 July 1899: exceptional summer, nude children on the beach after sunset"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1899-07-20",
+   "date_julian": "1899-07-08",
+   "lmt_start": "22:24",
+   "lmt_mid": "23:34",
+   "lmt_end": "00:44",
+   "az": 199.7,
+   "alt": 6.15,
+   "sun_alt": -10.8,
+   "phase": 152.7,
+   "illum": 0.94,
+   "minutes": 142,
+   "ut_mid": "1899-07-20T22:51Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Letter of 14 July 1899: exceptional summer, nude children on the beach after sunset"
+   ],
+   "clues_against": [
+    "Letter of 22 June 1899: painting bathing boys after sunset; recent lovely evenings with the Moon mirrored in still sea; wind started 21 June",
+    "Oil study of the moonlit beach, same kind of view, signed 'SK 18 Juni 99': gibbous Moon lit on the right",
+    "Second moonlit beach study with long reflection signed 'SK Juni 99': gibbous Moon, right side lit"
+   ]
+  },
+  {
+   "date": "1899-07-21",
+   "date_julian": "1899-07-09",
+   "lmt_start": "21:16",
+   "lmt_mid": "23:30",
+   "lmt_end": "01:44",
+   "az": 185.2,
+   "alt": 10.12,
+   "sun_alt": -11.0,
+   "phase": 166.5,
+   "illum": 0.99,
+   "minutes": 270,
+   "ut_mid": "1899-07-21T22:47Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Letter of 14 July 1899: exceptional summer, nude children on the beach after sunset"
+   ],
+   "clues_against": [
+    "Letter of 22 June 1899: painting bathing boys after sunset; recent lovely evenings with the Moon mirrored in still sea; wind started 21 June",
+    "Oil study of the moonlit beach, same kind of view, signed 'SK 18 Juni 99': gibbous Moon lit on the right",
+    "Second moonlit beach study with long reflection signed 'SK Juni 99': gibbous Moon, right side lit"
+   ]
+  },
+  {
+   "date": "1899-07-23",
+   "date_julian": "1899-07-11",
+   "lmt_start": "01:18",
+   "lmt_mid": "01:58",
+   "lmt_end": "02:38",
+   "az": 205.8,
+   "alt": 11.27,
+   "sun_alt": -8.1,
+   "phase": 182.1,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1899-07-23T01:15Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Letter of 14 July 1899: exceptional summer, nude children on the beach after sunset"
+   ],
+   "clues_against": [
+    "Letter of 22 June 1899: painting bathing boys after sunset; recent lovely evenings with the Moon mirrored in still sea; wind started 21 June",
+    "Oil study of the moonlit beach, same kind of view, signed 'SK 18 Juni 99': gibbous Moon lit on the right",
+    "Second moonlit beach study with long reflection signed 'SK Juni 99': gibbous Moon, right side lit"
+   ]
+  },
+  {
+   "date": "1899-07-22",
+   "date_julian": "1899-07-10",
+   "lmt_start": "22:22",
+   "lmt_mid": "22:46",
+   "lmt_end": "23:08",
+   "az": 160.7,
+   "alt": 12.06,
+   "sun_alt": -9.7,
+   "phase": 180.2,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1899-07-22T22:03Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Letter of 14 July 1899: exceptional summer, nude children on the beach after sunset"
+   ],
+   "clues_against": [
+    "Letter of 22 June 1899: painting bathing boys after sunset; recent lovely evenings with the Moon mirrored in still sea; wind started 21 June",
+    "Oil study of the moonlit beach, same kind of view, signed 'SK 18 Juni 99': gibbous Moon lit on the right",
+    "Second moonlit beach study with long reflection signed 'SK Juni 99': gibbous Moon, right side lit"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 13,
+  "expected_by_chance": 6.92,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.25,
+ "confidence": "shortlist"
+}

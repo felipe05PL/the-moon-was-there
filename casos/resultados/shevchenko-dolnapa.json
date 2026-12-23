@@ -1,0 +1,244 @@
+{
+ "id": "shevchenko-dolnapa",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 44.37,
+  "lon": 51.4267,
+  "start": "1851-08-06",
+  "end": "1851-09-12",
+  "body": "moon",
+  "az": null,
+  "az_tol": 20,
+  "alt": [
+   6,
+   18
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 10,
+ "n_after_clues": 5,
+ "lunations": [
+  [
+   "1851-08-09",
+   "1851-08-10",
+   "1851-08-11",
+   "1851-08-12",
+   "1851-08-13"
+  ]
+ ],
+ "runs": [
+  [
+   "1851-08-09",
+   "1851-08-13",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1851-08-10",
+   "date_julian": "1851-07-29",
+   "lmt_start": "00:36",
+   "lmt_mid": "01:30",
+   "lmt_end": "02:22",
+   "az": 221.6,
+   "alt": 12.48,
+   "sun_alt": -26.3,
+   "phase": 157.9,
+   "illum": 0.96,
+   "minutes": 108,
+   "ut_mid": "1851-08-09T22:04Z",
+   "fit": 0.0,
+   "clues_for": [
+    "Chronicle places the watercolour in the first half of August Julian (13-27 August Gregorian)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-08-09",
+   "date_julian": "1851-07-28",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:22",
+   "az": 142.7,
+   "alt": 14.57,
+   "sun_alt": -5.5,
+   "phase": 155.3,
+   "illum": 0.95,
+   "minutes": 70,
+   "ut_mid": "1851-08-09T16:22Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Chronicle places the watercolour in the first half of August Julian (13-27 August Gregorian)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-08-11",
+   "date_julian": "1851-07-30",
+   "lmt_start": "01:42",
+   "lmt_mid": "02:32",
+   "lmt_end": "03:20",
+   "az": 225.0,
+   "alt": 12.36,
+   "sun_alt": -20.9,
+   "phase": 169.6,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1851-08-10T23:06Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Chronicle places the watercolour in the first half of August Julian (13-27 August Gregorian)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-08-12",
+   "date_julian": "1851-07-31",
+   "lmt_start": "02:50",
+   "lmt_mid": "03:36",
+   "lmt_end": "04:22",
+   "az": 229.8,
+   "alt": 12.36,
+   "sun_alt": -12.9,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 94,
+   "ut_mid": "1851-08-12T00:10Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Chronicle places the watercolour in the first half of August Julian (13-27 August Gregorian)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-08-13",
+   "date_julian": "1851-08-01",
+   "lmt_start": "04:00",
+   "lmt_mid": "04:30",
+   "lmt_end": "05:00",
+   "az": 233.5,
+   "alt": 13.84,
+   "sun_alt": -5.0,
+   "phase": 192.5,
+   "illum": 0.99,
+   "minutes": 62,
+   "ut_mid": "1851-08-13T01:04Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Chronicle places the watercolour in the first half of August Julian (13-27 August Gregorian)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-09-09",
+   "date_julian": "1851-08-28",
+   "lmt_start": "01:50",
+   "lmt_mid": "02:34",
+   "lmt_end": "03:16",
+   "az": 234.0,
+   "alt": 12.08,
+   "sun_alt": -28.4,
+   "phase": 162.5,
+   "illum": 0.98,
+   "minutes": 88,
+   "ut_mid": "1851-09-08T23:08Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Chronicle places the watercolour in the first half of August Julian (13-27 August Gregorian)."
+   ]
+  },
+  {
+   "date": "1851-09-10",
+   "date_julian": "1851-08-29",
+   "lmt_start": "02:58",
+   "lmt_mid": "03:38",
+   "lmt_end": "04:16",
+   "az": 240.2,
+   "alt": 12.09,
+   "sun_alt": -19.5,
+   "phase": 173.9,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1851-09-10T00:12Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Chronicle places the watercolour in the first half of August Julian (13-27 August Gregorian)."
+   ]
+  },
+  {
+   "date": "1851-09-11",
+   "date_julian": "1851-08-30",
+   "lmt_start": "04:04",
+   "lmt_mid": "04:42",
+   "lmt_end": "05:18",
+   "az": 247.1,
+   "alt": 11.92,
+   "sun_alt": -9.2,
+   "phase": 185.2,
+   "illum": 1.0,
+   "minutes": 76,
+   "ut_mid": "1851-09-11T01:16Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Chronicle places the watercolour in the first half of August Julian (13-27 August Gregorian)."
+   ]
+  },
+  {
+   "date": "1851-09-12",
+   "date_julian": "1851-08-31",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:14",
+   "az": 102.1,
+   "alt": 11.92,
+   "sun_alt": -24.1,
+   "phase": 203.4,
+   "illum": 0.96,
+   "minutes": 70,
+   "ut_mid": "1851-09-12T17:14Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Chronicle places the watercolour in the first half of August Julian (13-27 August Gregorian)."
+   ]
+  },
+  {
+   "date": "1851-09-08",
+   "date_julian": "1851-08-27",
+   "lmt_start": "18:28",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:54",
+   "az": 128.2,
+   "alt": 12.43,
+   "sun_alt": -8.4,
+   "phase": 159.2,
+   "illum": 0.97,
+   "minutes": 88,
+   "ut_mid": "1851-09-08T15:46Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Chronicle places the watercolour in the first half of August Julian (13-27 August Gregorian)."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 10,
+  "expected_by_chance": null,
+  "p_at_least_one": null
+ },
+ "years_searched": 0.1,
+ "confidence": "shortlist"
+}

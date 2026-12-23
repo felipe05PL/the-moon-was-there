@@ -1,0 +1,179 @@
+{
+ "id": "grimshaw-hampstead-heath-street",
+ "title": "View of Heath Street by Night",
+ "artist": "John Atkinson Grimshaw",
+ "artist_dates": "1836-1893",
+ "year_text": "1882",
+ "museum": "Tate Britain",
+ "inventory": "T00626",
+ "page_url": "https://en.wikipedia.org/wiki/View_of_Heath_Street_by_Night",
+ "image": {
+  "local": "datos/img/casos/heath-commons.jpg",
+  "commons_file": "John Atkinson Grimshaw (1836-1893) - View of Heath Street by Night - T00626 - Tate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_View_of_Heath_Street_by_Night_-_T00626_-_Tate.jpg",
+  "licence": "Public domain",
+  "credit": "Tate, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "The trees on Heath Street are bare, yet the full Moon hangs low in the south, about 15 degrees up. From London a full Moon is that low in the south only in the summer months. Three April nights in 1881 and 1882 just squeeze in, with the last bare trees and the Moon higher than painted. Grimshaw may also have joined a summer Moon to a winter street, as he did in Leeds.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "lit_side": "whole disc (slightly ragged, haze)",
+  "why_phase": "Round disc with no clear terminator; a gibbous Moon near full cannot be excluded.",
+  "light": "dusk_or_night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Heath Street, Hampstead, by The Mount, looking south",
+  "country": "England",
+  "observer": {
+   "lat": 51.5583,
+   "lon": -0.17852,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title names the street. The raised walled pavement on the right matches The Mount on the west side, with a railed terrace on the left (east); the ramp meets the street further on, so the view is southwards. The exact spot is assumed.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/View_of_Heath_Street_by_Night",
+    "what_it_supports": "title, date 1882, Tate",
+    "seen": "page"
+   },
+   {
+    "url": "https://overpass-api.de/api/interpreter",
+    "what_it_supports": "Heath Street, The Mount and building outlines",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1536,
+   1058
+  ],
+  "target": {
+   "x": 238,
+   "y": 278
+  },
+  "horizon_y": 730,
+  "horizon_how": "assumption: heads of distant walkers and the far street, allowing for the downhill slope; 700-760",
+  "azimuth": 168,
+  "azimuth_err": 8,
+  "altitude": 15,
+  "altitude_err": 4,
+  "how": "Three points (far end of the street, corner of the block south of The Mount, far end of its north face) solved with motor/medir.py for observers 51.5582-51.5585 give azimuth 162-170 deg, altitude 11-18 deg, field of view 38-60 deg.",
+  "landmarks_crosscheck": [
+   {
+    "name": "Heath Street, far straight stretch (vanishing point)",
+    "x": 400,
+    "lat": 51.557,
+    "lon": -0.17831,
+    "source": "https://overpass-api.de/api/interpreter",
+    "assumption": true
+   },
+   {
+    "name": "North-east corner of the block just south of The Mount junction",
+    "x": 610,
+    "lat": 51.55767,
+    "lon": -0.17853,
+    "source": "https://overpass-api.de/api/interpreter",
+    "assumption": true
+   },
+   {
+    "name": "North face of that block where The Mount's ramp passes it",
+    "x": 835,
+    "lat": 51.55769,
+    "lon": -0.17867,
+    "source": "https://overpass-api.de/api/interpreter",
+    "assumption": true
+   }
+  ]
+ },
+ "window": {
+  "start": "1881-01-01",
+  "end": "1882-12-31",
+  "why": "Signed and dated 1882; the year before is allowed.",
+  "sources": [
+   {
+    "url": "https://victorianweb.org/painting/grimshaw/paintings/15.html",
+    "what_it_supports": "date 1882, size 368 x 537 mm",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees are completely bare, so late autumn to early spring.",
+   "independent": true,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "source": "image"
+  },
+  {
+   "text": "Wet road and umbrellas: it has just rained.",
+   "independent": true,
+   "source": "image"
+  },
+  {
+   "text": "No clock face is visible.",
+   "independent": true,
+   "source": "image"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1882",
+  "source": "https://victorianweb.org/painting/grimshaw/paintings/15.html"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "No letter or diary found.",
+ "assumptions": [
+  "Observer on the east pavement near 51.5583",
+  "Buildings at the junction stood where today's outlines are",
+  "Phase full",
+  "Moon placed faithfully"
+ ],
+ "weak_points": [
+  "All three nights sit at the edge of the margins.",
+  "The standpoint is known to within tens of metres, and the corner buildings used are modern outlines.",
+  "Grimshaw often placed the Moon for effect."
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/View_of_Heath_Street_by_Night",
+   "what_it_supports": "identity and image",
+   "seen": "page"
+  },
+  {
+   "url": "https://victorianweb.org/painting/grimshaw/paintings/15.html",
+   "what_it_supports": "date, size, inventory",
+   "seen": "page"
+  },
+  {
+   "url": "https://overpass-api.de/api/interpreter",
+   "what_it_supports": "coordinates",
+   "seen": "page"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "headline": "Three nights in April, or none",
+ "notes_log": [
+  "2026-12-23: lowered by hand from probable to shortlist: the best fits without the season clue are June and July; April nights are at the edge."
+ ],
+ "wikidata": "Q28551844",
+ "frame": {
+  "x": 0.141,
+  "y": 0.239,
+  "hy": 0.68,
+  "how": "Read on the published copy, whose edges differ from the one measured."
+ }
+}

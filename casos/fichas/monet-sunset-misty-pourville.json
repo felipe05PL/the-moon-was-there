@@ -1,0 +1,188 @@
+{
+ "id": "monet-sunset-misty-pourville",
+ "wikidata": "Q104696638",
+ "title": "Sunset, Misty Weather, Pourville (Soleil couchant, temps brumeux, Pourville)",
+ "artist": "Claude Monet",
+ "year_text": "1882",
+ "museum": "Private collection",
+ "page_url": "https://www.wikidata.org/wiki/Q104696638",
+ "image": {
+  "local": "datos/img/1280/38/Q104696638.jpg",
+  "commons_file": "'Soleil couchant, temp brumeux, Pourville' by Claude Monet, 1882. Oil on canvas.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:'Soleil_couchant,_temp_brumeux,_Pourville'_by_Claude_Monet,_1882._Oil_on_canvas.jpg",
+  "licence": "Public domain",
+  "credit": "Private collection, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A red Sun sinks into the haze just in front of the headland west of Pourville beach. It sets behind that stretch of cliff in the days around the equinoxes, and Monet was there for both of them in 1882.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Distinct small red-orange circular solar disc ringed by a soft pinkish halo, hovering low above the receding coastal cliffs of Varengeville and Pointe d'Ailly in hazy, broken clouds; clearly the setting Sun."
+ },
+ "source_batch": "R02-monet-costa",
+ "site": {
+  "place": "Shingle beach at Pourville-sur-Mer (Hautot-sur-Mer), Seine-Maritime, France",
+  "observer": {
+   "lat": 49.916,
+   "lon": 1.028,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Monet lodged directly on the shingle beach at Pourville from 15 February 1882 ('on the shingle itself, and the waves beat at the foot of the house') and painted this identical western cliff sequence toward Varengeville and Pointe d'Ailly across W777, W781, and W782.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hautot-sur-Mer",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1057
+  ],
+  "target": {
+   "x": 605.1,
+   "y": 499.5
+  },
+  "horizon_y": 677.6,
+  "azimuth": 270.0,
+  "azimuth_err": 6.0,
+  "how": "From Pourville beach (49.916, 1.028), the seaward tip of Pointe d'Ailly (49.920, 0.954) bears 274.8 deg (272.8 deg from east beach 49.9175, 1.033). In this un-squashed 330x273 image (60x73 cm canvas), the solar disc (x=156) lies 21 px left (south) of the Pointe d'Ailly tip (x=177), placing the Sun ~3-4 deg south of the headland near ~270 deg.",
+  "altitude": 5.5,
+  "altitude_err": 2.5,
+  "landmarks": [
+   {
+    "name": "Pointe d'Ailly / Cap d'Ailly seaward headland tip",
+    "x": 686.5,
+    "y": 677.6,
+    "height": 30,
+    "lat": 49.92,
+    "lon": 0.954,
+    "source": "https://fr.wikipedia.org/wiki/Pointe_d%27Ailly"
+   },
+   {
+    "name": "Varengeville-sur-Mer / Petit Ailly cliff headland drop",
+    "x": 531.4,
+    "y": 588.5,
+    "height": 60,
+    "lat": 49.9179,
+    "lon": 0.9864,
+    "source": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer"
+   },
+   {
+    "name": "Gorge des Moutiers / east Varengeville cliff notch",
+    "x": 201.7,
+    "y": 441.4,
+    "height": 70,
+    "lat": 49.9158,
+    "lon": 1.0078,
+    "source": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer"
+   }
+  ]
+ },
+ "window": {
+  "start": "1882-02-15",
+  "end": "1882-10-10",
+  "why": "Signed 'Claude Monet 82' lower left (Wildenstein W782). Documented Pourville campaigns in 1882 ran from 15 February to mid-April 1882 and from mid-June to early October 1882 (absent late April to early June).",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q104696638",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Claude_Monet",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+   "source": "https://www.wikidata.org/wiki/Q104696638",
+   "supports": {
+    "after": "1882-02-15",
+    "before": "1882-10-15"
+   },
+   "independent": true
+  },
+  {
+   "text": "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October 1882 (not in Pourville late April to early June).",
+   "source": "https://en.wikipedia.org/wiki/Hautot-sur-Mer",
+   "supports": {
+    "months": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "after": "1882-02-15",
+    "before": "1882-10-15"
+   },
+   "independent": true
+  },
+  {
+   "text": "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+   "source": "https://www.wikidata.org/wiki/Q104696638",
+   "supports": {
+    "before": "1886-04-10"
+   },
+   "independent": true
+  },
+  {
+   "text": "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October.",
+   "independent": true,
+   "supports": {
+    "months": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "not_between": [
+     "1882-04-21",
+     "1882-06-09"
+    ]
+   },
+   "source": "https://www.christies.com.cn/lot/lot-5584708"
+  }
+ ],
+ "weak_points": [
+  "Sunset azimuth alone moves ~0.4 deg/day, so ±6 deg uncertainty spans roughly two weeks in spring (around the equinox) and two weeks in autumn.",
+  "Monet wrote in April 1882 that some Pourville canvases required multiple sittings, which could blur the exact day.",
+  "Exact observer position along Pourville's ~800 m beach is only known within a few hundred meters."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q104696638",
+   "what_it_supports": "Wikidata record for Soleil couchant, temps brumeux, Pourville (W782, 1882)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Claude_Monet",
+   "what_it_supports": "Wildenstein W782 catalogue listing (1882, 60x73 cm, private collection)"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pointe_d%27Ailly",
+   "what_it_supports": "Coordinates and cliff height (~30 m) of Pointe d'Ailly"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer",
+   "what_it_supports": "Varengeville coastal cliff geography west of Pourville"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hautot-sur-Mer",
+   "what_it_supports": "Pourville-sur-Mer (Hautot-sur-Mer) location and Monet's 1882 Pourville stays"
+  }
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

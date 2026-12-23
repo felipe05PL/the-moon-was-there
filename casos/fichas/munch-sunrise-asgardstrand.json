@@ -1,0 +1,71 @@
+{
+ "id": "munch-sunrise-asgardstrand",
+ "published_id": "munch-sunrise-in-asgardstrand-1893",
+ "wikidata": "Q18891007",
+ "artist": "Edvard Munch",
+ "title": "Sunrise in Åsgårdstrand",
+ "artist_dates": "1863-1944",
+ "year_text": "1893",
+ "museum": "Private collection",
+ "date": "1893-09-03",
+ "headline": "3 September 1893, 5.30 am",
+ "summary": "Munch saw this sunrise from an upper floor in Åsgårdstrand. Donald Olson's team used the direction of the rising Sun to reach 3 September 1893. In our program the Sun was 3° up, a little north of east, at the time they give.",
+ "sky": {
+  "body": "sun",
+  "light": "sunrise"
+ },
+ "site": {
+  "place": "Soelberggården, Åsgårdstrand",
+  "observer": {
+   "lat": 59.35,
+   "lon": 10.471
+  },
+  "certainty": "sure",
+  "how_identified": "",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1893-09-03T04:48Z",
+  "lat": 59.35,
+  "lon": 10.471,
+  "ground": "water",
+  "fov": 60,
+  "caption": "The Sun over the Oslofjord on 3 September 1893 at 5.30 am.",
+  "az": 79.9,
+  "alt": 6
+ },
+ "clues": [
+  {
+   "text": "The Sun was 3.0° up at azimuth 80°."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "The direction of sunrise moves by less than a degree a day, so other clues must choose the exact morning."
+ ],
+ "already_dated": {
+  "by": "Donald W. Olson and colleagues, Texas State University, Griffith Observer, August 2009",
+  "result": "3 September 1893, 5.30 am"
+ },
+ "image": {
+  "local": "datos/img/1280/07/Q18891007.jpg",
+  "commons_file": "Munch - Soloppgang I Åsgårdstrand (Sunrise in Åsgårdstrand), Lot 16.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Munch_-_Soloppgang_I_Åsgårdstrand_(Sunrise_in_Åsgårdstrand),_Lot_16.jpg",
+  "licence": "Public domain",
+  "credit": "Auction photograph, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://www.smithsonianmag.com/science-nature/forensic-astronomer-tackles-three-more-munch-paintings-14643438/",
+   "what_it_supports": "date, time",
+   "seen": "snippet"
+  }
+ ],
+ "frame": {
+  "x": 0.339,
+  "y": 0.24,
+  "hy": 0.275
+ }
+}

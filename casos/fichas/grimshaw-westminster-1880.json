@@ -1,0 +1,187 @@
+{
+ "id": "grimshaw-westminster-1880",
+ "title": "Reflections on the Thames, Westminster",
+ "artist": "John Atkinson Grimshaw",
+ "artist_dates": "1836-1893",
+ "year_text": "1880",
+ "museum": "Leeds Art Gallery",
+ "inventory": "LEEAG.PA.1900.0181",
+ "wikidata": "Q110724954",
+ "page_url": "https://victorianweb.org/painting/grimshaw/paintings/21.html",
+ "image": {
+  "local": "datos/img/casos/grimshaw-westminster-1880.jpg",
+  "commons_file": "John Atkinson Grimshaw (1836-1893) - Reflections on the Thames, Westminster, London - LEEAG.PA.1900.0181 - Leeds Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Reflections_on_the_Thames,_Westminster,_London_-_LEEAG.PA.1900.0181_-_Leeds_Art_Gallery.jpg",
+  "licence": "Public domain painting (artist died 1893); check the Commons file page before publishing",
+  "credit": "Leeds Art Gallery, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A bright Moon hangs over the Thames beyond Westminster Bridge, seen from the Victoria Embankment with the Houses of Parliament and the Big Ben tower on the right. The place is clear, but the painter rearranged the buildings somewhat and the clock hands cannot be read, so only an approximate direction can be given.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "lit_side": "whole disc (not resolvable)",
+  "why_phase": "A small bright round spot with a halo; no terminator can be seen at this resolution, so a gibbous Moon cannot be excluded.",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Victoria Embankment, looking south to Westminster Bridge",
+  "country": "England",
+  "observer": {
+   "lat": 51.5033,
+   "lon": -0.1231,
+   "eye_m": 7
+  },
+  "certainty": "sure",
+  "how_identified": "River wall, bridge and Clock Tower fix the viewpoint as the Embankment north of the bridge. The distance along it (about 51.5025 to 51.5040) is an estimate.",
+  "sources": [
+   {
+    "url": "https://victorianweb.org/painting/grimshaw/paintings/21.html",
+    "what_it_supports": "title, accession, size",
+    "seen": "page"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "coordinates of the buildings",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   475
+  ],
+  "target": {
+   "x": 267,
+   "y": 140
+  },
+  "horizon_y": 292,
+  "horizon_how": "assumption: heads of distant walkers on the pavement and the level of the bridge deck; about 8 px uncertainty",
+  "azimuth": 155,
+  "azimuth_err": 15,
+  "altitude": 18,
+  "altitude_err": 6,
+  "how": "From Nominatim bearings of the Clock Tower (x 624) and the east end of Westminster Bridge (x 148), seen from 51.5033,-0.1231, the focal length is about 445 px and the Moon is at roughly 155 deg, 18 deg up. Trial observer positions from 51.5025 to 51.5040 give 148-160 deg; other landmark choices give 140-164 deg."
+ },
+ "landmarks_checked_do_not_fit_as_a_set": [
+  {
+   "name": "Elizabeth (Clock) Tower, dial centre",
+   "x": 624,
+   "y": 176,
+   "lat": 51.50069,
+   "lon": -0.12458,
+   "source": "https://nominatim.openstreetmap.org/",
+   "note": "reliable identification"
+  },
+  {
+   "name": "Westminster Bridge, east (Surrey) end",
+   "x": 148,
+   "y": 295,
+   "lat": 51.5007,
+   "lon": -0.11998,
+   "source": "https://nominatim.openstreetmap.org/",
+   "note": "approximate pixel"
+  },
+  {
+   "name": "Westminster Bridge, west end",
+   "x": 456,
+   "y": 290,
+   "lat": 51.50099,
+   "lon": -0.12358,
+   "source": "https://nominatim.openstreetmap.org/",
+   "note": "end hidden behind the embankment curve"
+  },
+  {
+   "name": "Victoria Tower (assumed to be the square tower with lantern)",
+   "x": 586,
+   "y": 160,
+   "lat": 51.49833,
+   "lon": -0.12536,
+   "source": "https://nominatim.openstreetmap.org/",
+   "note": "does not fit the map: it should nearly align with the central spire from this bank"
+  }
+ ],
+ "window": {
+  "start": "1878-12-01",
+  "end": "1880-12-31",
+  "why": "assumption: white globe lamps along the Embankment look like the electric lights first lit in December 1878; the picture is dated 1880 (one site says 1879). If the lamps are gas, the start is not constrained by them.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Victoria_Embankment",
+    "what_it_supports": "electric lighting from December 1878 until June 1884",
+    "seen": "snippet"
+   },
+   {
+    "url": "https://victorianweb.org/painting/grimshaw/paintings/21.html",
+    "what_it_supports": "Victorian Web gives 1879 where others give 1880",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The plane trees are completely bare, so late autumn to early spring.",
+   "independent": true,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "source": "image"
+  },
+  {
+   "text": "Big Ben's dial is lit, but no hands are legible at the largest size found (1000 px wide; the Commons original is only 800 px), so no hour is recorded.",
+   "independent": true,
+   "source": "image"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1880",
+  "source": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Reflections_on_the_Thames,_Westminster,_London_-_LEEAG.PA.1900.0181_-_Leeds_Art_Gallery.jpg"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "No letter, diary or sketch date found; the finish suggests studio work.",
+ "assumptions": [
+  "Observer position along the Embankment and eye height",
+  "Lamps are the 1878 electric lights",
+  "Phase full",
+  "Moon placed faithfully"
+ ],
+ "weak_points": [
+  "The buildings are not mutually consistent with the map (heights exaggerated, palace towers shifted)",
+  "The Moon may be placed for composition",
+  "Clock hands unreadable; a higher-resolution image from Leeds could change this",
+  "No astronomical dating by Olson or others found in one search"
+ ],
+ "sources": [
+  {
+   "url": "https://victorianweb.org/painting/grimshaw/paintings/21.html",
+   "what_it_supports": "accession, date 1879, 1000 px image used to inspect the clock",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Reflections_on_the_Thames,_Westminster,_London_-_LEEAG.PA.1900.0181_-_Leeds_Art_Gallery.jpg",
+   "what_it_supports": "image used for measurement",
+   "seen": "snippet",
+   "assumption": true
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/",
+   "what_it_supports": "coordinates",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Victoria_Embankment",
+   "what_it_supports": "electric lamps",
+   "seen": "snippet"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "corinth-walchensee-moonlight",
+ "title": "Der Walchensee bei Mondschein (The Walchensee by Moonlight)",
+ "artist": "Lovis Corinth",
+ "artist_dates": "1858-1925",
+ "year_text": "1920",
+ "museum": "Städtische Galerie im Lenbachhaus, Munich (permanent loan, Gabriele Münter- und Johannes Eichner-Stiftung)",
+ "inventory": "AK 10",
+ "page_url": "https://www.lenbachhaus.de/digital/sammlung-online/detail/der-walchensee-bei-mondschein-30030993",
+ "image": {
+  "local": "datos/img/casos/corinth-walchensee-moonlight.jpg",
+  "page": "https://www.lenbachhaus.de/digital/sammlung-online/detail/der-walchensee-bei-mondschein-30030993",
+  "licence": "CC0 1.0",
+  "credit": "Städtische Galerie im Lenbachhaus und Kunstbau München"
+ },
+ "category": "site",
+ "summary": "Lit windows in Urfeld and a broad path of light on the lake, painted from the hillside where Corinth had his house. The Moon itself is outside the frame; only its reflection gives the direction, so the night cannot be pinned down well.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk_or_night",
+  "lit_side": "not visible",
+  "why_phase": "No phase: the Moon is outside the picture. A strong reflection suggests a fairly bright Moon, which is only an impression.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Urfeld on the Walchensee, on or near Corinth's hillside property",
+  "country": "Germany",
+  "observer": {
+   "lat": 47.617,
+   "lon": 11.343,
+   "eye_m": 830
+  },
+  "certainty": "probable",
+  "how_identified": "Signed and dated 1920 view over the lake with Urfeld roofs below; the artist's house and viewpoint hill are documented",
+  "sources": [
+   {
+    "url": "https://sothebys.com/en/auctions/ecatalogue/2010/impressionist-modern-art-evening-sale-l10006/lot.31.html",
+    "what_it_supports": "Kanzel, a small hill on Corinth's Urfeld property, was a viewpoint for his lake pictures",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2010/impressionist-modern-art-day-sale-l10007/lot.122.html",
+    "what_it_supports": "Junimond (1920) shows the daily view from the villa terrace",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.lenbachhaus.de/fileadmin/Redaktion/Ausstellungen/2025/03_Landschaft/Ausstellungstexte_DE.pdf",
+    "what_it_supports": "Family house built 1919 in Urfeld; he painted night scenes there",
+    "seen": "page"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Urfeld+Walchensee&format=json",
+    "what_it_supports": "Coordinates of Urfeld",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   941
+  ],
+  "target": {
+   "x": 1025
+  },
+  "horizon_y": 150,
+  "horizon_how": "Rough: near the far end of the lake, high in the picture (assumption)",
+  "azimuth": 140,
+  "azimuth_err": 20,
+  "altitude": 18,
+  "altitude_err": 14,
+  "how": "The Moon stands above its reflection (x about 1025). The dark slope with shore road at left is read as the east shore running to the Sachenbach point (tip at x about 900), which from Urfeld lies at bearing about 125-130 (OpenStreetMap lake outline); the glade is a little to the right. Altitude is a loose estimate from the length of the reflection; the Moon is above the frame."
+ },
+ "window": {
+  "start": "1920-04-01",
+  "end": "1920-10-31",
+  "why": "Dated 1920; green and ochre slopes without snow cover suggest spring to autumn (assumption). Family also stayed in winter around 1920/21.",
+  "sources": [
+   {
+    "url": "https://www.lenbachhaus.de/digital/sammlung-online/detail/der-walchensee-bei-mondschein-30030993",
+    "what_it_supports": "Signed and dated 1920",
+    "seen": "page"
+   },
+   {
+    "url": "https://walchenseemuseum.de/lovis-corinth-leben/",
+    "what_it_supports": "Caption: family at Walchensee in winter about 1920/21",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Meadow and trees show no snow cover; a white patch on a far summit may be snow or cloud",
+   "independent": true,
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "source": "image (assumption)"
+  },
+  {
+   "text": "Museum text: Corinth prepared colours and layout indoors so he could paint night scenes in very little light",
+   "independent": true,
+   "source": "https://www.lenbachhaus.de/fileadmin/Redaktion/Ausstellungen/2025/03_Landschaft/Ausstellungstexte_DE.pdf"
+  }
+ ],
+ "painted_from_nature": "partly",
+ "why_nature": "Museum says night pictures were prepared indoors and painted outdoors in very low light.",
+ "already_dated": null,
+ "assumptions": [
+  "Exact house position not found; observer coordinates are a point in Urfeld above the north shore (assumption)",
+  "Eye height is in metres above sea level and estimated.",
+  "Left shore identified from shape only; expressionist drawing, not surveyed",
+  "Bright Moon assumed from the reflection"
+ ],
+ "weak_points": [
+  "Moon not visible: no phase, altitude barely constrained",
+  "Azimuth rests on a reading of the shoreline",
+  "No month or day documented; many nights will fit",
+  "Do not confuse with Walchensee, Junimond (1920, Berend-Corinth 809, private), which shows the Moon and was exhibited as Mondenschein or Walchensee bei Mondschein"
+ ],
+ "sources": [
+  {
+   "url": "https://www.lenbachhaus.de/digital/sammlung-online/detail/der-walchensee-bei-mondschein-30030993",
+   "what_it_supports": "Title, date, size 79.4 x 106.8 cm, inventory, CC0 image",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.lenbachhaus.de/fileadmin/Redaktion/Ausstellungen/2025/03_Landschaft/Ausstellungstexte_DE.pdf",
+   "what_it_supports": "Night painting method",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2010/impressionist-modern-art-day-sale-l10007/lot.122.html",
+   "what_it_supports": "Related 1920 moonlit picture Junimond",
+   "seen": "page"
+  },
+  {
+   "url": "https://overpass-api.de/api/interpreter",
+   "what_it_supports": "Lake outline used for bearings (OpenStreetMap)",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "We only know the year, 1920. Between April and October of that year, 80 nights fit."
+}

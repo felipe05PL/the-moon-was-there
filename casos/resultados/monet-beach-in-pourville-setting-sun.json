@@ -1,0 +1,1214 @@
+{
+ "id": "monet-beach-in-pourville-setting-sun",
+ "computed_at": "2026-12-23T18:45",
+ "constraint": {
+  "lat": 49.916,
+  "lon": 1.028,
+  "start": "1882-02-15",
+  "end": "1882-10-10",
+  "body": "sun",
+  "az": 279.9,
+  "az_tol": 4.004996878900159,
+  "alt": [
+   2.9751190503186624,
+   8.224880949681337
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 279.9,
+  "alt": 5.6,
+  "az_err": 2.3,
+  "alt_err": 1.0,
+  "fit_rms_deg": 0.6,
+  "scale_px_per_deg": 62.52,
+  "field_of_view_deg": 20.3,
+  "residuals_deg": [
+   0.54,
+   -0.88,
+   0.19
+  ],
+  "n_landmarks": 3
+ },
+ "n_sky_only": 52,
+ "n_after_clues": 42,
+ "lunations": [
+  [
+   "1882-04-05",
+   "1882-04-06",
+   "1882-04-07",
+   "1882-04-08",
+   "1882-04-09",
+   "1882-04-10",
+   "1882-04-11",
+   "1882-04-12",
+   "1882-04-13",
+   "1882-04-14",
+   "1882-04-15",
+   "1882-04-16",
+   "1882-04-17",
+   "1882-04-18",
+   "1882-04-19",
+   "1882-04-20"
+  ],
+  [
+   "1882-08-12",
+   "1882-08-13",
+   "1882-08-14",
+   "1882-08-15",
+   "1882-08-16",
+   "1882-08-17",
+   "1882-08-18",
+   "1882-08-19",
+   "1882-08-20",
+   "1882-08-21",
+   "1882-08-22",
+   "1882-08-23",
+   "1882-08-24",
+   "1882-08-25",
+   "1882-08-26",
+   "1882-08-27",
+   "1882-08-28",
+   "1882-08-29",
+   "1882-08-30",
+   "1882-08-31",
+   "1882-09-01",
+   "1882-09-02",
+   "1882-09-03",
+   "1882-09-04",
+   "1882-09-05",
+   "1882-09-06"
+  ]
+ ],
+ "runs": [
+  [
+   "1882-04-05",
+   "1882-04-20",
+   16
+  ],
+  [
+   "1882-08-12",
+   "1882-09-06",
+   26
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1882-04-17",
+   "date_julian": "1882-04-05",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:32",
+   "az": 280.0,
+   "alt": 5.62,
+   "sun_alt": 5.6,
+   "phase": 358.1,
+   "illum": 0.0,
+   "minutes": 34,
+   "ut_mid": "1882-04-17T18:11Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-25",
+   "date_julian": "1882-08-13",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:34",
+   "az": 279.9,
+   "alt": 5.69,
+   "sun_alt": 5.7,
+   "phase": 136.3,
+   "illum": 0.86,
+   "minutes": 34,
+   "ut_mid": "1882-08-25T18:13Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-16",
+   "date_julian": "1882-04-04",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:30",
+   "az": 279.4,
+   "alt": 5.71,
+   "sun_alt": 5.7,
+   "phase": 344.4,
+   "illum": 0.02,
+   "minutes": 34,
+   "ut_mid": "1882-04-16T18:09Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-26",
+   "date_julian": "1882-08-14",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:32",
+   "az": 279.4,
+   "alt": 5.7,
+   "sun_alt": 5.7,
+   "phase": 149.9,
+   "illum": 0.93,
+   "minutes": 34,
+   "ut_mid": "1882-08-26T18:11Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-18",
+   "date_julian": "1882-04-06",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:34",
+   "az": 280.7,
+   "alt": 5.54,
+   "sun_alt": 5.5,
+   "phase": 11.5,
+   "illum": 0.01,
+   "minutes": 34,
+   "ut_mid": "1882-04-18T18:13Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-24",
+   "date_julian": "1882-08-12",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:36",
+   "az": 280.5,
+   "alt": 5.68,
+   "sun_alt": 5.7,
+   "phase": 123.2,
+   "illum": 0.77,
+   "minutes": 34,
+   "ut_mid": "1882-08-24T18:15Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-15",
+   "date_julian": "1882-04-03",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:30",
+   "az": 279.1,
+   "alt": 5.48,
+   "sun_alt": 5.5,
+   "phase": 330.5,
+   "illum": 0.06,
+   "minutes": 34,
+   "ut_mid": "1882-04-15T18:09Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-27",
+   "date_julian": "1882-08-15",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:30",
+   "az": 279.2,
+   "alt": 5.39,
+   "sun_alt": 5.4,
+   "phase": 163.9,
+   "illum": 0.98,
+   "minutes": 32,
+   "ut_mid": "1882-08-27T18:11Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-19",
+   "date_julian": "1882-04-07",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:32",
+   "az": 280.9,
+   "alt": 5.77,
+   "sun_alt": 5.8,
+   "phase": 24.6,
+   "illum": 0.05,
+   "minutes": 30,
+   "ut_mid": "1882-04-19T18:13Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-23",
+   "date_julian": "1882-08-11",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:36",
+   "az": 281.0,
+   "alt": 5.67,
+   "sun_alt": 5.7,
+   "phase": 110.7,
+   "illum": 0.68,
+   "minutes": 32,
+   "ut_mid": "1882-08-23T18:17Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-28",
+   "date_julian": "1882-08-16",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:28",
+   "az": 278.7,
+   "alt": 5.39,
+   "sun_alt": 5.4,
+   "phase": 178.1,
+   "illum": 1.0,
+   "minutes": 30,
+   "ut_mid": "1882-08-28T18:09Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-14",
+   "date_julian": "1882-04-02",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:28",
+   "az": 278.8,
+   "alt": 5.25,
+   "sun_alt": 5.3,
+   "phase": 316.7,
+   "illum": 0.14,
+   "minutes": 30,
+   "ut_mid": "1882-04-14T18:09Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-22",
+   "date_julian": "1882-08-10",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:36",
+   "az": 281.2,
+   "alt": 5.96,
+   "sun_alt": 6.0,
+   "phase": 98.5,
+   "illum": 0.57,
+   "minutes": 30,
+   "ut_mid": "1882-08-22T18:17Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-20",
+   "date_julian": "1882-04-08",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:32",
+   "az": 281.2,
+   "alt": 5.99,
+   "sun_alt": 6.0,
+   "phase": 37.2,
+   "illum": 0.1,
+   "minutes": 30,
+   "ut_mid": "1882-04-20T18:13Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-29",
+   "date_julian": "1882-08-17",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:26",
+   "az": 278.5,
+   "alt": 5.08,
+   "sun_alt": 5.1,
+   "phase": 192.5,
+   "illum": 0.99,
+   "minutes": 26,
+   "ut_mid": "1882-08-29T18:09Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-13",
+   "date_julian": "1882-04-01",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:26",
+   "az": 278.5,
+   "alt": 5.02,
+   "sun_alt": 5.0,
+   "phase": 303.0,
+   "illum": 0.23,
+   "minutes": 26,
+   "ut_mid": "1882-04-13T18:09Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-21",
+   "date_julian": "1882-08-09",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:34",
+   "az": 281.4,
+   "alt": 6.25,
+   "sun_alt": 6.3,
+   "phase": 86.8,
+   "illum": 0.47,
+   "minutes": 26,
+   "ut_mid": "1882-08-21T18:17Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-30",
+   "date_julian": "1882-08-18",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:24",
+   "az": 278.3,
+   "alt": 4.77,
+   "sun_alt": 4.8,
+   "phase": 206.7,
+   "illum": 0.95,
+   "minutes": 24,
+   "ut_mid": "1882-08-30T18:09Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-12",
+   "date_julian": "1882-03-31",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:24",
+   "az": 278.2,
+   "alt": 4.79,
+   "sun_alt": 4.8,
+   "phase": 289.5,
+   "illum": 0.33,
+   "minutes": 24,
+   "ut_mid": "1882-04-12T18:09Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-20",
+   "date_julian": "1882-08-08",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:34",
+   "az": 281.9,
+   "alt": 6.23,
+   "sun_alt": 6.2,
+   "phase": 75.4,
+   "illum": 0.37,
+   "minutes": 24,
+   "ut_mid": "1882-08-20T18:19Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-31",
+   "date_julian": "1882-08-19",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:22",
+   "az": 278.1,
+   "alt": 4.45,
+   "sun_alt": 4.5,
+   "phase": 220.7,
+   "illum": 0.88,
+   "minutes": 20,
+   "ut_mid": "1882-08-31T18:09Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-19",
+   "date_julian": "1882-08-07",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:32",
+   "az": 282.1,
+   "alt": 6.51,
+   "sun_alt": 6.5,
+   "phase": 64.3,
+   "illum": 0.28,
+   "minutes": 20,
+   "ut_mid": "1882-08-19T18:19Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-11",
+   "date_julian": "1882-03-30",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:24",
+   "az": 278.0,
+   "alt": 4.56,
+   "sun_alt": 4.6,
+   "phase": 276.3,
+   "illum": 0.45,
+   "minutes": 22,
+   "ut_mid": "1882-04-11T18:09Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-10",
+   "date_julian": "1882-03-29",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:22",
+   "az": 277.7,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 263.4,
+   "illum": 0.56,
+   "minutes": 18,
+   "ut_mid": "1882-04-10T18:09Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-09-01",
+   "date_julian": "1882-08-20",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:20",
+   "az": 277.6,
+   "alt": 4.45,
+   "sun_alt": 4.4,
+   "phase": 234.2,
+   "illum": 0.79,
+   "minutes": 18,
+   "ut_mid": "1882-09-01T18:07Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-18",
+   "date_julian": "1882-08-06",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:32",
+   "az": 282.3,
+   "alt": 6.79,
+   "sun_alt": 6.8,
+   "phase": 53.3,
+   "illum": 0.2,
+   "minutes": 18,
+   "ut_mid": "1882-08-18T18:19Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-09-02",
+   "date_julian": "1882-08-21",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:18",
+   "az": 277.4,
+   "alt": 4.13,
+   "sun_alt": 4.1,
+   "phase": 247.4,
+   "illum": 0.69,
+   "minutes": 14,
+   "ut_mid": "1882-09-02T18:07Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-09",
+   "date_julian": "1882-03-28",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:20",
+   "az": 277.4,
+   "alt": 4.1,
+   "sun_alt": 4.1,
+   "phase": 250.8,
+   "illum": 0.66,
+   "minutes": 14,
+   "ut_mid": "1882-04-09T18:09Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-17",
+   "date_julian": "1882-08-05",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:30",
+   "az": 282.4,
+   "alt": 7.07,
+   "sun_alt": 7.1,
+   "phase": 42.4,
+   "illum": 0.13,
+   "minutes": 14,
+   "ut_mid": "1882-08-17T18:19Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-16",
+   "date_julian": "1882-08-04",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:30",
+   "az": 283.0,
+   "alt": 7.03,
+   "sun_alt": 7.0,
+   "phase": 31.5,
+   "illum": 0.07,
+   "minutes": 12,
+   "ut_mid": "1882-08-16T18:21Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-09-03",
+   "date_julian": "1882-08-22",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:16",
+   "az": 277.2,
+   "alt": 3.81,
+   "sun_alt": 3.8,
+   "phase": 260.1,
+   "illum": 0.59,
+   "minutes": 12,
+   "ut_mid": "1882-09-03T18:07Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-08",
+   "date_julian": "1882-03-27",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:18",
+   "az": 277.1,
+   "alt": 3.87,
+   "sun_alt": 3.9,
+   "phase": 238.5,
+   "illum": 0.76,
+   "minutes": 12,
+   "ut_mid": "1882-04-08T18:09Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-15",
+   "date_julian": "1882-08-03",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:30",
+   "az": 283.1,
+   "alt": 7.3,
+   "sun_alt": 7.3,
+   "phase": 20.7,
+   "illum": 0.03,
+   "minutes": 10,
+   "ut_mid": "1882-08-15T18:21Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-07",
+   "date_julian": "1882-03-26",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:18",
+   "az": 276.8,
+   "alt": 3.64,
+   "sun_alt": 3.6,
+   "phase": 226.4,
+   "illum": 0.84,
+   "minutes": 10,
+   "ut_mid": "1882-04-07T18:09Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-09-04",
+   "date_julian": "1882-08-23",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:14",
+   "az": 276.7,
+   "alt": 3.79,
+   "sun_alt": 3.8,
+   "phase": 272.4,
+   "illum": 0.48,
+   "minutes": 10,
+   "ut_mid": "1882-09-04T18:05Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-06",
+   "date_julian": "1882-03-25",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:16",
+   "az": 276.5,
+   "alt": 3.41,
+   "sun_alt": 3.4,
+   "phase": 214.6,
+   "illum": 0.91,
+   "minutes": 6,
+   "ut_mid": "1882-04-06T18:09Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-14",
+   "date_julian": "1882-08-02",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:28",
+   "az": 283.3,
+   "alt": 7.56,
+   "sun_alt": 7.6,
+   "phase": 9.7,
+   "illum": 0.01,
+   "minutes": 8,
+   "ut_mid": "1882-08-14T18:21Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-09-05",
+   "date_julian": "1882-08-24",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:12",
+   "az": 276.5,
+   "alt": 3.47,
+   "sun_alt": 3.5,
+   "phase": 284.3,
+   "illum": 0.38,
+   "minutes": 6,
+   "ut_mid": "1882-09-05T18:05Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-13",
+   "date_julian": "1882-08-01",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:28",
+   "az": 283.5,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 358.7,
+   "illum": 0.0,
+   "minutes": 6,
+   "ut_mid": "1882-08-13T18:21Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-05",
+   "date_julian": "1882-03-24",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:14",
+   "az": 276.2,
+   "alt": 3.17,
+   "sun_alt": 3.2,
+   "phase": 203.0,
+   "illum": 0.96,
+   "minutes": 2,
+   "ut_mid": "1882-04-05T18:09Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-12",
+   "date_julian": "1882-07-31",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:26",
+   "az": 283.6,
+   "alt": 8.08,
+   "sun_alt": 8.1,
+   "phase": 347.6,
+   "illum": 0.01,
+   "minutes": 2,
+   "ut_mid": "1882-08-12T18:21Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-09-06",
+   "date_julian": "1882-08-25",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:10",
+   "az": 276.3,
+   "alt": 3.14,
+   "sun_alt": 3.1,
+   "phase": 295.9,
+   "illum": 0.28,
+   "minutes": 4,
+   "ut_mid": "1882-09-06T18:05Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…",
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-04-21",
+   "date_julian": "1882-04-09",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:30",
+   "az": 281.4,
+   "alt": 6.21,
+   "sun_alt": 6.2,
+   "phase": 49.5,
+   "illum": 0.18,
+   "minutes": 26,
+   "ut_mid": "1882-04-21T18:13Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…"
+   ],
+   "clues_against": [
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ]
+  },
+  {
+   "date": "1882-04-22",
+   "date_julian": "1882-04-10",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:28",
+   "az": 281.7,
+   "alt": 6.43,
+   "sun_alt": 6.4,
+   "phase": 61.3,
+   "illum": 0.26,
+   "minutes": 22,
+   "ut_mid": "1882-04-22T18:13Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…"
+   ],
+   "clues_against": [
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ]
+  },
+  {
+   "date": "1882-04-23",
+   "date_julian": "1882-04-11",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:28",
+   "az": 282.0,
+   "alt": 6.65,
+   "sun_alt": 6.7,
+   "phase": 72.9,
+   "illum": 0.35,
+   "minutes": 22,
+   "ut_mid": "1882-04-23T18:13Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…"
+   ],
+   "clues_against": [
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ]
+  },
+  {
+   "date": "1882-04-24",
+   "date_julian": "1882-04-12",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:26",
+   "az": 282.2,
+   "alt": 6.87,
+   "sun_alt": 6.9,
+   "phase": 84.1,
+   "illum": 0.45,
+   "minutes": 18,
+   "ut_mid": "1882-04-24T18:13Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…"
+   ],
+   "clues_against": [
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ]
+  },
+  {
+   "date": "1882-04-25",
+   "date_julian": "1882-04-13",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:24",
+   "az": 282.4,
+   "alt": 7.09,
+   "sun_alt": 7.1,
+   "phase": 95.2,
+   "illum": 0.55,
+   "minutes": 14,
+   "ut_mid": "1882-04-25T18:13Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…"
+   ],
+   "clues_against": [
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ]
+  },
+  {
+   "date": "1882-04-26",
+   "date_julian": "1882-04-14",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:24",
+   "az": 283.1,
+   "alt": 7.0,
+   "sun_alt": 7.0,
+   "phase": 106.1,
+   "illum": 0.64,
+   "minutes": 12,
+   "ut_mid": "1882-04-26T18:15Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…"
+   ],
+   "clues_against": [
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ]
+  },
+  {
+   "date": "1882-04-27",
+   "date_julian": "1882-04-15",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:22",
+   "az": 282.9,
+   "alt": 7.52,
+   "sun_alt": 7.5,
+   "phase": 117.0,
+   "illum": 0.73,
+   "minutes": 10,
+   "ut_mid": "1882-04-27T18:13Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…"
+   ],
+   "clues_against": [
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ]
+  },
+  {
+   "date": "1882-04-28",
+   "date_julian": "1882-04-16",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:20",
+   "az": 283.2,
+   "alt": 7.73,
+   "sun_alt": 7.7,
+   "phase": 128.0,
+   "illum": 0.81,
+   "minutes": 6,
+   "ut_mid": "1882-04-28T18:13Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…"
+   ],
+   "clues_against": [
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ]
+  },
+  {
+   "date": "1882-04-29",
+   "date_julian": "1882-04-17",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:20",
+   "az": 283.8,
+   "alt": 7.64,
+   "sun_alt": 7.6,
+   "phase": 139.0,
+   "illum": 0.88,
+   "minutes": 4,
+   "ut_mid": "1882-04-29T18:15Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…"
+   ],
+   "clues_against": [
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ]
+  },
+  {
+   "date": "1882-04-30",
+   "date_julian": "1882-04-18",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:18",
+   "az": 283.6,
+   "alt": 8.15,
+   "sun_alt": 8.2,
+   "phase": 150.1,
+   "illum": 0.93,
+   "minutes": 2,
+   "ut_mid": "1882-04-30T18:13Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+    "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at…"
+   ],
+   "clues_against": [
+    "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 239,
+  "expected_by_chance": 49.34,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.65,
+ "confidence": "approximate"
+}

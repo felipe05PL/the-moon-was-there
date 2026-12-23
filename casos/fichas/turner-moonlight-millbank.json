@@ -1,0 +1,223 @@
+{
+ "id": "turner-moonlight-millbank",
+ "title": "Moonlight, a Study at Millbank",
+ "artist": "Joseph Mallord William Turner",
+ "artist_dates": "1775-1851",
+ "year_text": "exhibited 1797",
+ "museum": "Tate, London",
+ "inventory": "N00459",
+ "wikidata": "Q28540927",
+ "page_url": "https://www.tate.org.uk/art/artworks/turner-moonlight-a-study-at-millbank-n00459",
+ "image": {
+  "local": "datos/img/casos/turner-moonlight-millbank.jpg",
+  "commons_file": "Joseph Mallord William Turner (1775-1851) - Moonlight, a Study at Millbank - N00459 - National Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_(1775-1851)_-_Moonlight,_a_Study_at_Millbank_-_N00459_-_National_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "J.M.W. Turner, Tate (Turner Bequest 1856), via Art UK / Wikimedia Commons"
+ },
+ "category": "published",
+ "summary": "A full Moon hangs low over the Thames, with one bright point of light above it and to the right. The skyline is too vague to give a direction. But a full Moon beside a bright \"star\" is rare enough to test. From Millbank, in the years before the picture was shown in 1797, two evenings fit equally well: 19 August 1796, with Jupiter, and 5 December 1794, with Saturn. The first was proposed by Mark Edwards in 2005.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "whole disc",
+  "why_phase": "The painted disc is round and evenly lit: 39 px wide by 38 px high in the local image.",
+  "other_bodies": [
+   {
+    "body": "unidentified bright planet or star",
+    "x": 527.2,
+    "y": 358.6,
+    "diameter_px": 5,
+    "offset_from_moon_px": {
+     "right": 56.3,
+     "up": 121.2
+    },
+    "angle_above_horizontal_deg": 65,
+    "angle_err_deg": 8,
+    "separation_px": 133.6,
+    "separation_in_painted_moon_diameters": 3.5,
+    "separation_deg_estimate": [
+     3.8,
+     6.7
+    ],
+    "separation_how": "Assumes 20-35 px per degree, i.e. a painted field of view of about 34-62 degrees. If instead the Moon were drawn at its true size the separation would be only 1.8 degrees, but painters usually enlarge the Moon.",
+    "assumption": true,
+    "note": "Single deliberate-looking white dot, the only one of its kind in the sky. Present both in the Art UK/Commons image and in Tate's current web image (same angle, 66 degrees). Edwards reports it was missing from Tate's 2005 postcard, catalogue and website, although he saw it on the panel itself. Tate's published texts do not mention it; Tate's subject index lists 'star'."
+   }
+  ]
+ },
+ "site": {
+  "place": "Millbank, west bank of the Thames, London, near the present Tate Britain",
+  "country": "United Kingdom",
+  "observer": {
+   "lat": 51.4901,
+   "lon": -0.1272,
+   "eye_m": 4
+  },
+  "certainty": "probable",
+  "how_identified": "Turner's own exhibition title names Millbank; Tate's label places the viewpoint near Tate Britain. The coordinates are the river edge of the Millbank walk by Tate Britain on Horwood's plan of 1792-99. The view fits: the near bank with trees and a jetty is on the left, open water runs out of the picture on the right, and a built-up shore (Lambeth) closes the river. The spot along the 1.2 km walk is not known.",
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/2018/https://www.tate.org.uk/art/artworks/turner-moonlight-a-study-at-millbank-n00459/text-catalogue-entry",
+    "what_it_supports": "Tate label and Butlin & Joll no. 2: Thames view from a position near Tate Britain; exhibited R.A. 1797 (136)",
+    "seen": "page"
+   },
+   {
+    "url": "http://www.romanticlondon.org/horwoodplan/{z}/{x}/{y}.png (viewer: https://www.romanticlondon.org/explore-horwoods-plan/)",
+    "what_it_supports": "River bank, Lambeth and Vauxhall waterfront in the 1790s",
+    "seen": "map tiles"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   926
+  ],
+  "target": {
+   "x": 470.9,
+   "y": 479.8
+  },
+  "horizon_y": 566,
+  "horizon_how": "The far waterline is at about y=577 and the low roofs at y=555; for an eye 4-5 m above the water and a shore several hundred metres away, eye level lies about 8-11 px above that waterline. Error about 10 px.",
+  "azimuth": 85,
+  "azimuth_err": 40,
+  "altitude": 3.5,
+  "altitude_err": 1.5,
+  "how": "No landmark is secure, so only a broad compass direction is given. From the west bank the river lies to the east. The near bank on the left means Turner looked partly downstream (the Moon, well right of that bank, is then no further north than about 45 degrees); looking square across the river gives about 120 degrees. Altitude: 86 px above eye level at an assumed 20-35 px per degree. Tested and rejected: reading the block at x=417-442, the twin shafts at x=541 and the block at x=600 as Lollards' Tower, Morton's Tower and St Mary's, Lambeth. Their spacing fits but their sizes are wrong by a factor of about five."
+ },
+ "window": {
+  "start": "1794-05-01",
+  "end": "1797-04-15",
+  "why": "Latest: the picture was in the Royal Academy exhibition that opened on 1 May 1797, and pictures had to be handed in some weeks earlier (mid-April is an assumption). Earliest: Turner first showed an oil in spring 1796, but Andrew Wilton (Tate, 2013) thinks this small panel is an earlier trial in oil, so the window opens two years before that (assumption). Most likely part: from 1795 to April 1797.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://chronicle250.com/1797",
+    "what_it_supports": "1797 exhibition dates, 1 May to 17 June",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/studies-near-brighton-and-wilson-sketchbooks-and-related-works-r1149937",
+    "what_it_supports": "Wilton: unlikely that the Millbank panel was done after Fishermen at Sea; it looks like a trial",
+    "seen": "page"
+   },
+   {
+    "url": "https://web.archive.org/web/2018/https://www.tate.org.uk/art/artworks/turner-moonlight-a-study-at-millbank-n00459/text-catalogue-entry",
+    "what_it_supports": "Exh. R.A. 1797 (136)",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The trees on the left bank are painted as full, dense crowns, so in leaf: roughly late April to early November. Weak, because they are dark silhouettes and foliage can be a studio habit.",
+   "independent": true,
+   "strength": "weak",
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "source": "observation of the image"
+  },
+  {
+   "text": "Tate's chronology: Turner toured South Wales in June-July 1795 and was on the Isle of Wight in August-September 1795; he is thought to have gone to Brighton to recover from illness in summer 1796. He may have been away from London at those times.",
+   "independent": true,
+   "source": "https://www.tate.org.uk/art/research-publications/jmw-turner/chronology-r1109229"
+  },
+  {
+   "text": "Men with poles on a jetty and boats under sail and oar suggest evening rather than the small hours.",
+   "independent": true,
+   "strength": "weak",
+   "source": "observation of the image"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1797-05-01",
+  "source": "https://chronicle250.com/1797"
+ },
+ "already_dated": {
+  "by": "Mark Edwards (Coventry and Warwickshire Astronomical Society, 2005-06); also Donald W. Olson (2018 book), whose result we could not read",
+  "result": "Edwards takes the dot to be Jupiter and proposes moonrise on 19 August 1796, about 8:35 pm GMT, looking towards azimuth 115 degrees. He searched only 1796-1797. Olson's chapter cites Edwards, posts by Peter Nockolds (HASTRO-L, February 2005) and the London weather tables for August and December 1796.",
+  "source": "https://covastro.org.uk/wp-content/uploads/2024/05/MIRA-74.pdf",
+  "other_sources": [
+   "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_1"
+  ],
+  "measured_before_reading": "The pixel positions of the Moon and the dot were measured before Edwards's article was read. The azimuth range was set afterwards, from the map alone."
+ },
+ "painted_from_nature": "unknown",
+ "why_nature": "Turner called it a 'study' and Tate's label stresses its uncontrived naturalism, but it is an oil on mahogany and no document says it was painted on the spot.",
+ "assumptions": [
+  "The dot is a real sky object and not damage or a stray fleck of paint",
+  "The scale is 20-35 px per degree",
+  "The Moon is over the far (Lambeth) bank, so it is rising",
+  "Pictures for the 1797 exhibition had been handed in by mid-April"
+ ],
+ "weak_points": [
+  "Two evenings fit equally well: 19 August 1796 with Jupiter beside the Moon, and 5 December 1794 with Saturn. Only the leaves on the trees speak for August, and that clue is weak.",
+  "The direction is only good to about 40 degrees, so it hardly restricts the date: the result rests on the full Moon and the bright point beside it",
+  "On 15 September 1796 Jupiter also stood near a full Moon, but closer than painted.",
+  "The dot was missing from older Tate reproductions, which leaves some doubt about whether it is original paint",
+  "The Moon is drawn too large for the skyline (about 2-3.5 times), so distances in the sky are uncertain while the angle of the Moon-dot line is safer",
+  "Edwards's published date assumes the picture was made after January 1796; Wilton's opinion would allow earlier years",
+  "The leaf clue is weak and should not be used on its own to reject a winter night"
+ ],
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/2018/https://www.tate.org.uk/art/artworks/turner-moonlight-a-study-at-millbank-n00459/text-catalogue-entry",
+   "what_it_supports": "Tate label and catalogue entry",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/studies-near-brighton-and-wilson-sketchbooks-and-related-works-r1149937",
+   "what_it_supports": "Place of the panel in Turner's early oils",
+   "seen": "page"
+  },
+  {
+   "url": "https://chronicle250.com/1797",
+   "what_it_supports": "Exhibition dates",
+   "seen": "page"
+  },
+  {
+   "url": "https://covastro.org.uk/wp-content/uploads/2024/05/MIRA-74.pdf",
+   "what_it_supports": "Earlier astronomical dating; dot missing from Tate reproductions",
+   "seen": "page"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_1",
+   "what_it_supports": "Reference list of Olson's chapter on Monet, Turner and Madox Brown",
+   "seen": "abstract and references only"
+  }
+ ],
+ "pair": {
+  "sep": [
+   1,
+   10
+  ],
+  "angle": 65,
+  "angle_err": 8,
+  "how": "Angle of the line from the Moon to the bright dot, measured in the picture before any date was computed. The search accepts twice the stated error."
+ },
+ "headline": "19 August 1796 (Edwards) or 5 December 1794 (ours)",
+ "published_id": "turner-moonlight-millbank-1797",
+ "conf_cap": "shortlist",
+ "real_sky": {
+  "ut": "1796-08-19T20:37Z",
+  "lat": 51.49,
+  "lon": -0.127,
+  "az": 118,
+  "alt": 9,
+  "fov": 45,
+  "ground": "water",
+  "caption": "The sky computed for Millbank on 19 August 1796, soon after moonrise, with Jupiter beside the Moon."
+ }
+}

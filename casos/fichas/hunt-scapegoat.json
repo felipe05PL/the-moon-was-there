@@ -1,0 +1,130 @@
+{
+ "id": "hunt-scapegoat",
+ "title": "The Scapegoat",
+ "artist": "William Holman Hunt",
+ "artist_dates": "1827-1910",
+ "year_text": "1854-56",
+ "museum": "Lady Lever Art Gallery, Port Sunlight",
+ "wikidata": null,
+ "page_url": "https://en.wikipedia.org/wiki/The_Scapegoat_(painting)",
+ "image": {
+  "local": "datos/img/casos/hunt-scapegoat.jpg",
+  "commons_file": "William Holman Hunt - The Scapegoat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_The_Scapegoat.jpg",
+  "licence": "Public domain",
+  "credit": "William Holman Hunt, Lady Lever Art Gallery (via Wikimedia Commons)"
+ },
+ "category": "site",
+ "summary": "Hunt camped by the Dead Sea to paint this in November 1854. In the picture the full Moon rises over the far shore as the sun sets. That happened on 2, 3 and 4 December, and 3 December fits best. By his own account he arrived about 16 November and stayed a fortnight, which would have ended a few days too early. Either he stayed longer than he remembered, or he added the Moon.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "sunset",
+  "lit_side": "whole disc",
+  "why_phase": "Round disc, upper left, in both the Lady Lever and the smaller Manchester version; its reflection shows in the water. Hunt painted the glow at sunset.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Salt shore on the eastern side of Jebel Usdum (Mount Sodom), near its northern spur, Dead Sea",
+  "country": "Israel (mountains across are in Jordan)",
+  "observer": {
+   "lat": 31.12,
+   "lon": 35.4,
+   "eye_m": 1.5
+  },
+  "certainty": "probable",
+  "how_identified": "Hunt: camp at Wady Zuara, turned slightly right to the spur of Oosdoom about a mile off, then a furlong beyond to the sea margin; a later note says he painted on the eastern side of Oosdoom. Coordinates are our reading of that description (assumption).",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://archive.org/details/preraphaelitismp0001whol",
+    "what_it_supports": "Pre-Raphaelitism vol. 1, ch. XVII, pp. 473, 490-491 note: route to the painting spot",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1920,
+   1178
+  ],
+  "target": {
+   "x": 90,
+   "y": 48
+  },
+  "horizon_y": 335,
+  "horizon_how": "Far shoreline, about level with the eye of a low observer",
+  "azimuth": 70,
+  "azimuth_err": 35,
+  "altitude": 9,
+  "altitude_err": 4,
+  "how": "Assumption: from the west shore looking across the sea the view centres roughly east (90, +/-30). The Moon is 870 px left of centre; with an assumed horizontal field of 40-70 degrees that is about 17-30 degrees further north. Altitude from the pixel height above the horizon with the same assumed field. No ridge was identified, and Hunt names none for the far side.",
+  "assumption": true
+ },
+ "window": {
+  "start": "1854-11-16",
+  "end": "1854-12-05",
+  "why": "He hired his muleteer in Jerusalem on 13 November 1854 and set out after that. Counting the legs via Hebron he reached Usdum on 16 November at the earliest; his remark that the day after his second day there was a Sunday points to 17 November (inference). He speaks of a stay of about a fortnight and Arabs were told he had been there twelve days; no departure date is printed. End padded to 5 December.",
+  "sources": [
+   {
+    "url": "https://archive.org/details/preraphaelitismp0001whol",
+    "what_it_supports": "pp. 463-495: departure 13 November, days at Usdum, length of stay",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "First evening after sketching at the shore, late, before sleep: the Moon was 'still low, but bright' (p. 476). Arrival 16 or 17 November, inferred.",
+   "independent": false,
+   "source": "https://archive.org/details/preraphaelitismp0001whol"
+  },
+  {
+   "text": "He sat until sunset and until stars appeared; each evening he painted the sunset glow (pp. 474, 482).",
+   "independent": false,
+   "source": "https://archive.org/details/preraphaelitismp0001whol"
+  },
+  {
+   "text": "The day after his first full working day was a Sunday (p. 477), which would put arrival on Friday 17 November; the travel legs alone allow 16 November (inference).",
+   "independent": false,
+   "source": "https://archive.org/details/preraphaelitismp0001whol",
+   "assumption": true
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1856, Royal Academy exhibition (finished in London)",
+  "source": "https://en.wikipedia.org/wiki/The_Scapegoat_(painting)"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Mountains, sea and middle distance were completed on the spot (p. 489); the goat, parts of the foreground, clouds and details were done in Jerusalem and London. Whether the Moon was painted on the spot is not stated.",
+ "assumptions": [
+  "Observer coordinates read from a verbal description",
+  "View centre roughly east; field of view guessed",
+  "Arrival and departure days inferred"
+ ],
+ "weak_points": [
+  "His arrival is inferred from the stages of the journey, and no source we opened gives the day he left.",
+  "In his memoir, printed in 1905, he recalls a low, bright Moon late on his first evening. On 16 and 17 November the Moon was a thin waning crescent that rose before dawn. So the memoir is wrong about the Moon or about the dates.",
+  "The direction is estimated, with no named ridge to measure from.",
+  "He worked there for two weeks and finished the sky in Jerusalem, so the sky may be a mixture of evenings."
+ ],
+ "sources": [
+  {
+   "url": "https://archive.org/details/preraphaelitismp0001whol",
+   "what_it_supports": "Hunt's own account of the November 1854 stay",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Scapegoat_(painting)",
+   "what_it_supports": "Two versions, on-site work, exhibition 1856",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Holman-Hunt-Scapegoat-(Manchester).jpg",
+   "what_it_supports": "Manchester version also shows a full disc (image viewed)",
+   "seen": "image"
+  }
+ ],
+ "headline": "2–4 December 1854, if he was still there"
+}

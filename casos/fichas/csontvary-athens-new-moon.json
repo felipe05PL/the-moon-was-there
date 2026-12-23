@@ -1,0 +1,126 @@
+{
+ "id": "csontvary-athens-new-moon",
+ "title": "Coaching in Athens at New Moon (Sétakocsizás újholdnál Athénban)",
+ "artist": "Tivadar Csontváry Kosztka",
+ "artist_dates": "1853-1919",
+ "year_text": "1904",
+ "museum": "Csontváry Museum (Janus Pannonius Museum), Pécs",
+ "wikidata": "Q141204517",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Drive_at_New_Moon_in_Athens.jpg",
+ "image": {
+  "local": "datos/img/casos/csontvary-athens-new-moon.jpg",
+  "commons_file": "Drive at New Moon in Athens.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Drive_at_New_Moon_in_Athens.jpg",
+  "licence": "Public domain",
+  "credit": "Tivadar Csontváry Kosztka, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A thin crescent Moon hangs in a pink evening sky above the Acropolis while carriages pass a lit house in Athens. The painter was in the city in autumn 1904, so the young Moon can in principle be matched to a few evenings, although the exact viewpoint is uncertain and the scene may be partly composed.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waxing",
+  "light": "dusk",
+  "lit_side": "right (lower right); the dark disc is visible (earthshine)",
+  "why_phase": "Thin crescent lit on the right in a twilight sky with pink glow on the right side; the title says new moon. A thin crescent lit on the west side in the evening is waxing.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Athens, east of the Acropolis (Amalias Avenue / Hadrian's Arch area)",
+  "country": "Greece",
+  "observer": {
+   "lat": 37.9702,
+   "lon": 23.7335
+  },
+  "certainty": "weak",
+  "how_identified": "City from title and artist's account. Viewpoint inferred from the picture: the Parthenon appears as two column groups with a gap, the rock drops off at the right, and the sky glow and young crescent require a roughly westward view. This fits a view from east or east-south-east of the Acropolis. The house has not been identified. Coordinates are an assumption.",
+  "sources": [
+   {
+    "url": "https://mek.oszk.hu/01300/01368/html/eletrajz.htm",
+    "what_it_supports": "Artist's autobiography passage: left the Carpathians in September for Athens, then went to Taormina",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1751
+  ],
+  "target": {
+   "x": 793,
+   "y": 330
+  },
+  "horizon_y": 1380,
+  "horizon_how": "assumption: about the height of the carriage riders' heads, for a standing observer at street level",
+  "azimuth": 270,
+  "azimuth_err": 35,
+  "altitude": 18,
+  "altitude_err": 12,
+  "how": "Assumption, not measured from landmarks. Azimuth: westward, from the twilight glow, an evening young Moon and the Acropolis seen from its east side. Altitude: rough scale from the Parthenon's painted width (about 605 px for a 70 m temple, foreshortened) against a viewing distance of 300-600 m; the focal length is very uncertain."
+ },
+ "window": {
+  "start": "1904-09-01",
+  "end": "1904-12-31",
+  "why": "The autobiography says he had to leave the Carpathians in September and went to Athens, where news of his father's death reached him; the father died on 13 October 1904. He then went to Taormina, where he stayed until summer 1905. The departure date from Athens was not found, so the end is an assumption.",
+  "sources": [
+   {
+    "url": "https://mek.oszk.hu/01300/01368/html/eletrajz.htm",
+    "what_it_supports": "September departure for Athens; news of father's death in Athens; on to Taormina",
+    "seen": "page"
+   },
+   {
+    "url": "https://real-j.mtak.hu/30005/1/jaszsagi_evkonyv_2022.pdf",
+    "what_it_supports": "Kosztka László died 13 October 1904 (death register)",
+    "seen": "pdf"
+   },
+   {
+    "url": "https://ojs3.mtak.hu/index.php/mba/article/download/16357/13461",
+    "what_it_supports": "Order Jerusalem, Tatra, Athens, Taormina (until summer 1905); three Athens paintings",
+    "seen": "pdf"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Artist was in Athens around mid-October 1904 (news of his father's death of 13 October reached him there).",
+   "independent": true,
+   "supports": {
+    "months": [
+     9,
+     10,
+     11
+    ]
+   },
+   "source": "https://mek.oszk.hu/01300/01368/html/eletrajz.htm"
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "The buildings look observed, but a twilight scene with moving carriages must have been finished from memory or studies; the Moon is drawn larger than life and as a neat disc.",
+ "assumptions": [
+  "Observer position and eye level",
+  "Azimuth and altitude estimates",
+  "End of Athens stay",
+  "The Moon was seen during this stay and in roughly this part of the sky"
+ ],
+ "weak_points": [
+  "The viewpoint is inferred from a simplified Acropolis; the house is unidentified and the composition may be assembled from separate views",
+  "The white blossoming shrub in the foreground does not obviously suit autumn",
+  "Crescent shape and position may be decorative",
+  "Athens departure date unknown; he may have left before the end of the year",
+  "A companion painting of the Olympian Zeus temple is said by a secondary source to show a full Moon; not used here"
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_works_by_Tivadar_Csontv%C3%A1ry_Kosztka",
+   "what_it_supports": "Year 1904, 92.5 x 70 cm, Janus Pannonius Museum",
+   "seen": "page"
+  },
+  {
+   "url": "https://ojs3.mtak.hu/index.php/mba/article/download/16357/13461",
+   "what_it_supports": "Athens paintings; full-moon temple picture",
+   "seen": "pdf"
+  }
+ ],
+ "headline": "One of three new Moons, September to November 1904"
+}

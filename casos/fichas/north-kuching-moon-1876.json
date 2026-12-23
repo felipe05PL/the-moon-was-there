@@ -1,0 +1,118 @@
+{
+ "id": "north-kuching-moon-1876",
+ "title": "Moonlight View from the Istana, Sarawak, Borneo",
+ "artist": "Marianne North",
+ "artist_dates": "1830-1890",
+ "year_text": "1876",
+ "museum": "Marianne North Gallery, Royal Botanic Gardens, Kew",
+ "inventory": "MN540",
+ "wikidata": "Q119122200",
+ "image": {
+  "local": "datos/img/casos/north-kuching-moon-1876.jpg",
+  "commons_file": "Marianne North (1830-1890) - Moonlight View from the Istana, Sarawak, Borneo - MN540 - Marianne North Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marianne_North_(1830-1890)_-_Moonlight_View_from_the_Istana,_Sarawak,_Borneo_-_MN540_-_Marianne_North_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Marianne North, Royal Botanic Gardens, Kew, via Art UK / Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Marianne North stayed in Kuching for about six weeks in 1876, but we could not find which weeks. From February to July, fifteen evenings fit the Moon over the river.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk",
+  "lit_side": "whole disc",
+  "why_phase": "Pale round disc in a light grey evening sky; lamps already lit along the river. It could be a day or two from full."
+ },
+ "site": {
+  "place": "The Astana (Istana), north bank of the Sarawak River, Kuching",
+  "country": "Malaysia",
+  "observer": {
+   "lat": 1.5604,
+   "lon": 110.344,
+   "eye_m": 20
+  },
+  "certainty": "sure",
+  "how_identified": "The title names the Istana and both North and Ranee Margaret describe her stay there. Coordinates are approximate and were not checked on a map service.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://archive.org/details/recollectionsofh01nortuoft",
+    "what_it_supports": "North stayed at the Rajah's palace on the river bank opposite the town",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/76658",
+    "what_it_supports": "Ranee Margaret: Miss North stayed about six weeks at the Astana",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   235
+  ],
+  "target": {
+   "x": 179,
+   "y": 16
+  },
+  "horizon_y": 140,
+  "horizon_how": "Far bank of the river, raised slightly for eye level. Error about 25 px.",
+  "azimuth": 120,
+  "azimuth_err": 60,
+  "altitude": 18,
+  "altitude_err": 10,
+  "how": "No landmark measured. From the north bank the river and town lie south; an evening full Moon is in the eastern sky, so east to south. Altitude assumes 12-25 px per degree."
+ },
+ "window": {
+  "start": "1876-02-01",
+  "end": "1876-07-31",
+  "why": "North reached Singapore on 19 January 1876, spent time there (including a fortnight at Government House) before sailing to Kuching, stayed about six weeks, then went on to Java. The exact months in Sarawak were not found, so the range is generous.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://archive.org/details/recollectionsofh01nortuoft",
+    "what_it_supports": "Landed at Singapore 19 January 1876; Borneo and Java chapter, 1876",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/76658",
+    "what_it_supports": "Stay of about six weeks",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "North painted this during a single stay of about six weeks in Sarawak in 1876.",
+   "independent": true,
+   "source": "https://www.gutenberg.org/ebooks/76658"
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "North painted on the spot by habit, but a moonlit view was probably finished from memory.",
+ "assumptions": [
+  "Astana coordinates",
+  "Arrival no earlier than February and departure by July 1876",
+  "Field of view behind the altitude estimate"
+ ],
+ "weak_points": [
+  "The months of the stay are not documented here",
+  "The Moon may have been placed for effect",
+  "The direction is very wide"
+ ],
+ "sources": [
+  {
+   "url": "https://archive.org/details/recollectionsofh01nortuoft",
+   "what_it_supports": "Autobiography, chapter VII",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.gutenberg.org/ebooks/76658",
+   "what_it_supports": "My Life in Sarawak, chapter XVII",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "Marianne North stayed in Kuching for about six weeks in 1876, but we could not find which weeks. From February to July, fifteen evenings fit the Moon over the river."
+}

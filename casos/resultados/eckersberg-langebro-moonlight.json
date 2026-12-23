@@ -1,0 +1,268 @@
+{
+ "id": "eckersberg-langebro-moonlight",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 55.67116,
+  "lon": 12.58012,
+  "start": "1836-01-01",
+  "end": "1836-11-10",
+  "body": "moon",
+  "az": 101.5,
+  "az_tol": 6,
+  "alt": [
+   16.0,
+   29.0
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 10,
+ "n_after_clues": 3,
+ "lunations": [
+  [
+   "1836-10-23",
+   "1836-10-24",
+   "1836-10-25"
+  ]
+ ],
+ "runs": [
+  [
+   "1836-10-23",
+   "1836-10-25",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1836-10-24",
+   "date_julian": "1836-10-12",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:52",
+   "az": 101.4,
+   "alt": 21.72,
+   "sun_alt": -23.3,
+   "phase": 182.7,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1836-10-24T18:33Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon.",
+    "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+    "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-25",
+   "date_julian": "1836-10-13",
+   "lmt_start": "19:58",
+   "lmt_mid": "20:14",
+   "lmt_end": "20:30",
+   "az": 99.0,
+   "alt": 26.59,
+   "sun_alt": -30.3,
+   "phase": 194.8,
+   "illum": 0.98,
+   "minutes": 34,
+   "ut_mid": "1836-10-25T19:23Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon.",
+    "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-10-23",
+   "date_julian": "1836-10-11",
+   "lmt_start": "18:34",
+   "lmt_mid": "18:42",
+   "lmt_end": "18:50",
+   "az": 105.5,
+   "alt": 17.19,
+   "sun_alt": -17.2,
+   "phase": 170.4,
+   "illum": 0.99,
+   "minutes": 18,
+   "ut_mid": "1836-10-23T17:51Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon.",
+    "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+    "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-02-04",
+   "date_julian": "1836-01-23",
+   "lmt_start": "20:58",
+   "lmt_mid": "21:26",
+   "lmt_end": "21:52",
+   "az": 101.6,
+   "alt": 21.96,
+   "sun_alt": -39.0,
+   "phase": 204.6,
+   "illum": 0.95,
+   "minutes": 56,
+   "ut_mid": "1836-02-04T20:35Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+    "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+   ],
+   "clues_against": [
+    "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+   ]
+  },
+  {
+   "date": "1836-03-02",
+   "date_julian": "1836-02-19",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:52",
+   "az": 101.7,
+   "alt": 24.49,
+   "sun_alt": -15.6,
+   "phase": 172.2,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1836-03-02T18:35Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+    "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+   ],
+   "clues_against": [
+    "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+   ]
+  },
+  {
+   "date": "1836-09-26",
+   "date_julian": "1836-09-14",
+   "lmt_start": "20:26",
+   "lmt_mid": "20:46",
+   "lmt_end": "21:04",
+   "az": 103.4,
+   "alt": 18.93,
+   "sun_alt": -23.8,
+   "phase": 202.8,
+   "illum": 0.96,
+   "minutes": 40,
+   "ut_mid": "1836-09-26T19:55Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+    "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+   ],
+   "clues_against": [
+    "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+   ]
+  },
+  {
+   "date": "1836-03-03",
+   "date_julian": "1836-02-20",
+   "lmt_start": "19:44",
+   "lmt_mid": "20:04",
+   "lmt_end": "20:24",
+   "az": 103.2,
+   "alt": 18.62,
+   "sun_alt": -20.4,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1836-03-03T19:13Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+    "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+   ],
+   "clues_against": [
+    "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+   ]
+  },
+  {
+   "date": "1836-02-03",
+   "date_julian": "1836-01-22",
+   "lmt_start": "20:26",
+   "lmt_mid": "20:44",
+   "lmt_end": "21:00",
+   "az": 99.5,
+   "alt": 26.8,
+   "sun_alt": -34.0,
+   "phase": 192.3,
+   "illum": 0.99,
+   "minutes": 36,
+   "ut_mid": "1836-02-03T19:53Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+    "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+   ],
+   "clues_against": [
+    "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+   ]
+  },
+  {
+   "date": "1836-03-01",
+   "date_julian": "1836-02-18",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:32",
+   "lmt_end": "18:40",
+   "az": 97.4,
+   "alt": 27.69,
+   "sun_alt": -8.2,
+   "phase": 159.7,
+   "illum": 0.97,
+   "minutes": 18,
+   "ut_mid": "1836-03-01T17:41Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+    "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+   ],
+   "clues_against": [
+    "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+   ]
+  },
+  {
+   "date": "1836-03-31",
+   "date_julian": "1836-03-19",
+   "lmt_start": "18:44",
+   "lmt_mid": "18:48",
+   "lmt_end": "18:52",
+   "az": 106.5,
+   "alt": 16.64,
+   "sun_alt": -1.9,
+   "phase": 164.8,
+   "illum": 0.98,
+   "minutes": 10,
+   "ut_mid": "1836-03-31T17:57Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+    "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+   ],
+   "clues_against": [
+    "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 36,
+  "expected_by_chance": 10.33,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.86,
+ "confidence": "probable"
+}

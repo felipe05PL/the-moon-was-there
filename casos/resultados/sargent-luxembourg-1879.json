@@ -1,0 +1,274 @@
+{
+ "id": "sargent-luxembourg-1879",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 48.847296,
+  "lon": 2.336518,
+  "start": "1879-01-01",
+  "end": "1879-10-13",
+  "body": "moon",
+  "az": 107.7,
+  "az_tol": 10.182828683622255,
+  "alt": [
+   3.3979171185828116,
+   13.002082881417188
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 107.7,
+  "alt": 8.2,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.14,
+  "scale_px_per_deg": 43.13,
+  "field_of_view_deg": 42.5,
+  "residuals_deg": [
+   -0.2,
+   0.12,
+   0.07
+  ],
+  "n_landmarks": 3
+ },
+ "n_sky_only": 10,
+ "n_after_clues": 7,
+ "lunations": [
+  [
+   "1879-08-02",
+   "1879-08-03"
+  ],
+  [
+   "1879-08-30",
+   "1879-08-31",
+   "1879-09-01"
+  ],
+  [
+   "1879-09-28",
+   "1879-09-29"
+  ]
+ ],
+ "runs": [
+  [
+   "1879-08-02",
+   "1879-08-03",
+   2
+  ],
+  [
+   "1879-08-30",
+   "1879-09-01",
+   3
+  ],
+  [
+   "1879-09-28",
+   "1879-09-29",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1879-08-31",
+   "date_julian": "1879-08-19",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:46",
+   "az": 108.9,
+   "alt": 8.25,
+   "sun_alt": -5.1,
+   "phase": 180.1,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1879-08-31T19:06Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-09-28",
+   "date_julian": "1879-09-16",
+   "lmt_start": "17:46",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:08",
+   "az": 106.9,
+   "alt": 11.39,
+   "sun_alt": -2.1,
+   "phase": 161.2,
+   "illum": 0.97,
+   "minutes": 24,
+   "ut_mid": "1879-09-28T17:48Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-08-03",
+   "date_julian": "1879-07-22",
+   "lmt_start": "20:24",
+   "lmt_mid": "20:44",
+   "lmt_end": "21:04",
+   "az": 112.1,
+   "alt": 6.65,
+   "sun_alt": -9.4,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 42,
+   "ut_mid": "1879-08-03T20:34Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-09-01",
+   "date_julian": "1879-08-20",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:38",
+   "lmt_end": "19:58",
+   "az": 101.2,
+   "alt": 9.32,
+   "sun_alt": -8.8,
+   "phase": 192.0,
+   "illum": 0.99,
+   "minutes": 42,
+   "ut_mid": "1879-09-01T19:28Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-08-30",
+   "date_julian": "1879-08-18",
+   "lmt_start": "18:46",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:00",
+   "az": 116.7,
+   "alt": 7.28,
+   "sun_alt": -1.3,
+   "phase": 167.9,
+   "illum": 0.99,
+   "minutes": 16,
+   "ut_mid": "1879-08-30T18:44Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-09-29",
+   "date_julian": "1879-09-17",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:22",
+   "az": 98.7,
+   "alt": 11.83,
+   "sun_alt": -5.5,
+   "phase": 172.8,
+   "illum": 1.0,
+   "minutes": 14,
+   "ut_mid": "1879-09-29T18:06Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-08-02",
+   "date_julian": "1879-07-21",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:06",
+   "lmt_end": "20:08",
+   "az": 117.2,
+   "alt": 3.71,
+   "sun_alt": -4.2,
+   "phase": 186.6,
+   "illum": 1.0,
+   "minutes": 6,
+   "ut_mid": "1879-08-02T19:56Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-04-06",
+   "date_julian": "1879-03-25",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:20",
+   "lmt_end": "19:38",
+   "az": 114.2,
+   "alt": 6.02,
+   "sun_alt": -7.0,
+   "phase": 178.1,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1879-04-06T19:10Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+   ]
+  },
+  {
+   "date": "1879-03-08",
+   "date_julian": "1879-02-24",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:04",
+   "az": 98.5,
+   "alt": 6.48,
+   "sun_alt": -11.4,
+   "phase": 183.3,
+   "illum": 1.0,
+   "minutes": 8,
+   "ut_mid": "1879-03-08T18:52Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+   ]
+  },
+  {
+   "date": "1879-04-05",
+   "date_julian": "1879-03-24",
+   "lmt_start": "18:36",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:38",
+   "az": 112.2,
+   "alt": 12.91,
+   "sun_alt": -0.5,
+   "phase": 163.4,
+   "illum": 0.98,
+   "minutes": 4,
+   "ut_mid": "1879-04-05T18:28Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 40,
+  "expected_by_chance": 6.82,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.78,
+ "confidence": "shortlist"
+}

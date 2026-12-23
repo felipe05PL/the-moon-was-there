@@ -1,0 +1,144 @@
+{
+ "id": "drachmann-skagen-1907",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 57.73,
+  "lon": 10.62,
+  "start": "1907-01-01",
+  "end": "1907-01-31",
+  "body": "moon",
+  "az": null,
+  "az_tol": 23.83857812763862,
+  "alt": [
+   0,
+   80
+  ],
+  "phase": 318,
+  "phase_tol": 34,
+  "sun_alt": [
+   -90,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "spot_shift_deg": [
+   13.0,
+   0.0
+  ]
+ },
+ "n_sky_only": 5,
+ "n_after_clues": 5,
+ "lunations": [
+  [
+   "1907-01-09",
+   "1907-01-10",
+   "1907-01-11",
+   "1907-01-12",
+   "1907-01-13"
+  ]
+ ],
+ "runs": [
+  [
+   "1907-01-09",
+   "1907-01-13",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1907-01-09",
+   "date_julian": "1906-12-27",
+   "lmt_start": "02:12",
+   "lmt_mid": "05:28",
+   "lmt_end": "08:42",
+   "az": 150.7,
+   "alt": 18.39,
+   "sun_alt": -23.3,
+   "phase": 290.3,
+   "illum": 0.33,
+   "minutes": 392,
+   "ut_mid": "1907-01-09T04:45Z",
+   "fit": 0.46,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1907-01-10",
+   "date_julian": "1906-12-28",
+   "lmt_start": "03:40",
+   "lmt_mid": "06:10",
+   "lmt_end": "08:40",
+   "az": 149.2,
+   "alt": 13.32,
+   "sun_alt": -17.7,
+   "phase": 304.1,
+   "illum": 0.22,
+   "minutes": 302,
+   "ut_mid": "1907-01-10T05:27Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1907-01-11",
+   "date_julian": "1906-12-29",
+   "lmt_start": "05:08",
+   "lmt_mid": "06:54",
+   "lmt_end": "08:40",
+   "az": 147.3,
+   "alt": 8.88,
+   "sun_alt": -12.0,
+   "phase": 318.2,
+   "illum": 0.13,
+   "minutes": 214,
+   "ut_mid": "1907-01-11T06:11Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1907-01-12",
+   "date_julian": "1906-12-30",
+   "lmt_start": "06:32",
+   "lmt_mid": "07:36",
+   "lmt_end": "08:38",
+   "az": 144.0,
+   "alt": 5.16,
+   "sun_alt": -6.8,
+   "phase": 332.5,
+   "illum": 0.06,
+   "minutes": 128,
+   "ut_mid": "1907-01-12T06:53Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1907-01-13",
+   "date_julian": "1906-12-31",
+   "lmt_start": "07:46",
+   "lmt_mid": "08:12",
+   "lmt_end": "08:38",
+   "az": 138.7,
+   "alt": 2.12,
+   "sun_alt": -2.7,
+   "phase": 346.9,
+   "illum": 0.01,
+   "minutes": 54,
+   "ut_mid": "1907-01-13T07:29Z",
+   "fit": 0.9,
+   "clues_for": [],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 5,
+  "expected_by_chance": null,
+  "p_at_least_one": null
+ },
+ "years_searched": 0.08,
+ "confidence": "shortlist"
+}

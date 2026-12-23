@@ -1,0 +1,72 @@
+{
+ "id": "friedrich-evening-star",
+ "published_id": "friedrich-evening-star",
+ "wikidata": "Q18603187",
+ "artist": "Caspar David Friedrich",
+ "title": "The Evening Star",
+ "artist_dates": "1774-1840",
+ "year_text": "about 1830",
+ "museum": "Goethe House, Frankfurt",
+ "date": "1833-03-01",
+ "headline": "March 1833",
+ "summary": "A family walks home to Dresden under one small star. Friedrich's title names it: the evening star, Venus. Donald Olson chose March 1833, when Venus stood highest at dusk and Friedrich's son was the right age. Our program confirms a brilliant Venus 28° up in the west-south-west.",
+ "sky": {
+  "body": "venus",
+  "light": "dusk"
+ },
+ "site": {
+  "place": "Fields outside Dresden",
+  "observer": {
+   "lat": 51.05,
+   "lon": 13.74
+  },
+  "certainty": "weak",
+  "how_identified": "The towers of Dresden are on the horizon. The exact field is not known.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1833-03-01T18:05Z",
+  "lat": 51.05,
+  "lon": 13.74,
+  "ground": "land",
+  "fov": 60,
+  "caption": "Venus over Dresden on 1 March 1833 at 7 pm.",
+  "az": 253.6,
+  "alt": 28.4
+ },
+ "clues": [
+  {
+   "text": "1 March, 7 pm: Venus at azimuth 254°, 28° up, magnitude -4.5."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "Venus is an evening star for months at a time, in many years. The year rests on the boy's age.",
+  "Museums usually say about 1830."
+ ],
+ "already_dated": {
+  "by": "D. W. Olson, Celestial Sleuthing (2026)",
+  "result": "March 1833"
+ },
+ "image": {
+  "local": "datos/img/1280/87/Q18603187.jpg",
+  "commons_file": "Caspar David Friedrich - Der Abendstern (ca.1830).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Der_Abendstern_(ca.1830).jpg",
+  "licence": "Public domain",
+  "credit": "Goethe House, Frankfurt, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://www.smithsonianmag.com/arts-culture/how-astronomers-art-historians-working-together-identify-inspiration-behind-famous-works-art-180989649/",
+   "what_it_supports": "March 1833, Venus",
+   "seen": "opened"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-032-09989-1_2",
+   "what_it_supports": "abstract",
+   "seen": "opened"
+  }
+ ]
+}

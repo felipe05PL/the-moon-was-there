@@ -1,0 +1,499 @@
+{
+ "id": "corinth-walchensee-johannisnacht",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 47.617,
+  "lon": 11.343,
+  "start": "1920-05-01",
+  "end": "1920-09-30",
+  "body": "moon",
+  "az": 175,
+  "az_tol": 35,
+  "alt": [
+   12,
+   32
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 23,
+ "n_after_clues": 6,
+ "lunations": [
+  [
+   "1920-06-01",
+   "1920-06-03",
+   "1920-06-04"
+  ],
+  [
+   "1920-06-28",
+   "1920-06-29",
+   "1920-06-30"
+  ]
+ ],
+ "runs": [
+  [
+   "1920-06-01",
+   "1920-06-04",
+   3
+  ],
+  [
+   "1920-06-28",
+   "1920-06-30",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1920-06-30",
+   "date_julian": "1920-06-17",
+   "lmt_start": "20:52",
+   "lmt_mid": "23:20",
+   "lmt_end": "01:48",
+   "az": 174.1,
+   "alt": 21.91,
+   "sun_alt": -18.0,
+   "phase": 175.4,
+   "illum": 1.0,
+   "minutes": 298,
+   "ut_mid": "1920-06-30T22:34Z",
+   "fit": 0.0,
+   "clues_for": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1920-06-04",
+   "date_julian": "1920-05-22",
+   "lmt_start": "22:56",
+   "lmt_mid": "01:24",
+   "lmt_end": "03:50",
+   "az": 174.4,
+   "alt": 22.37,
+   "sun_alt": -16.9,
+   "phase": 205.1,
+   "illum": 0.95,
+   "minutes": 296,
+   "ut_mid": "1920-06-04T00:38Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1920-06-28",
+   "date_julian": "1920-06-15",
+   "lmt_start": "20:00",
+   "lmt_mid": "22:06",
+   "lmt_end": "00:12",
+   "az": 179.5,
+   "alt": 21.82,
+   "sun_alt": -13.8,
+   "phase": 153.1,
+   "illum": 0.95,
+   "minutes": 254,
+   "ut_mid": "1920-06-28T21:20Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1920-06-01",
+   "date_julian": "1920-05-19",
+   "lmt_start": "21:20",
+   "lmt_mid": "23:48",
+   "lmt_end": "02:16",
+   "az": 174.4,
+   "alt": 21.41,
+   "sun_alt": -19.7,
+   "phase": 182.6,
+   "illum": 1.0,
+   "minutes": 298,
+   "ut_mid": "1920-06-01T23:02Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1920-06-03",
+   "date_julian": "1920-05-21",
+   "lmt_start": "22:08",
+   "lmt_mid": "00:36",
+   "lmt_end": "03:04",
+   "az": 174.4,
+   "alt": 21.41,
+   "sun_alt": -19.1,
+   "phase": 193.9,
+   "illum": 0.99,
+   "minutes": 298,
+   "ut_mid": "1920-06-02T23:50Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1920-06-29",
+   "date_julian": "1920-06-16",
+   "lmt_start": "20:06",
+   "lmt_mid": "22:34",
+   "lmt_end": "01:02",
+   "az": 174.6,
+   "alt": 21.33,
+   "sun_alt": -15.8,
+   "phase": 164.2,
+   "illum": 0.98,
+   "minutes": 298,
+   "ut_mid": "1920-06-29T21:48Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1920-05-05",
+   "date_julian": "1920-04-22",
+   "lmt_start": "22:36",
+   "lmt_mid": "01:04",
+   "lmt_end": "03:32",
+   "az": 174.4,
+   "alt": 21.94,
+   "sun_alt": -24.0,
+   "phase": 201.4,
+   "illum": 0.97,
+   "minutes": 298,
+   "ut_mid": "1920-05-05T00:18Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-05-31",
+   "date_julian": "1920-05-18",
+   "lmt_start": "20:34",
+   "lmt_mid": "23:00",
+   "lmt_end": "01:26",
+   "az": 174.3,
+   "alt": 22.35,
+   "sun_alt": -18.7,
+   "phase": 171.3,
+   "illum": 0.99,
+   "minutes": 294,
+   "ut_mid": "1920-05-31T22:14Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-07-28",
+   "date_julian": "1920-07-15",
+   "lmt_start": "19:40",
+   "lmt_mid": "22:06",
+   "lmt_end": "00:30",
+   "az": 174.5,
+   "alt": 22.89,
+   "sun_alt": -17.7,
+   "phase": 156.9,
+   "illum": 0.96,
+   "minutes": 292,
+   "ut_mid": "1920-07-28T21:20Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-05-04",
+   "date_julian": "1920-04-21",
+   "lmt_start": "21:52",
+   "lmt_mid": "00:16",
+   "lmt_end": "02:40",
+   "az": 174.3,
+   "alt": 23.49,
+   "sun_alt": -26.0,
+   "phase": 190.1,
+   "illum": 0.99,
+   "minutes": 290,
+   "ut_mid": "1920-05-03T23:30Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-07-02",
+   "date_julian": "1920-06-19",
+   "lmt_start": "21:44",
+   "lmt_mid": "00:08",
+   "lmt_end": "02:32",
+   "az": 174.2,
+   "alt": 23.44,
+   "sun_alt": -18.8,
+   "phase": 186.7,
+   "illum": 1.0,
+   "minutes": 290,
+   "ut_mid": "1920-07-01T23:22Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-05-30",
+   "date_julian": "1920-05-17",
+   "lmt_start": "19:50",
+   "lmt_mid": "22:14",
+   "lmt_end": "00:36",
+   "az": 174.5,
+   "alt": 24.23,
+   "sun_alt": -16.2,
+   "phase": 160.0,
+   "illum": 0.97,
+   "minutes": 288,
+   "ut_mid": "1920-05-30T21:28Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-07-29",
+   "date_julian": "1920-07-16",
+   "lmt_start": "20:30",
+   "lmt_mid": "22:52",
+   "lmt_end": "01:14",
+   "az": 174.1,
+   "alt": 24.93,
+   "sun_alt": -21.2,
+   "phase": 168.3,
+   "illum": 0.99,
+   "minutes": 286,
+   "ut_mid": "1920-07-29T22:06Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-07-03",
+   "date_julian": "1920-06-20",
+   "lmt_start": "22:34",
+   "lmt_mid": "00:56",
+   "lmt_end": "03:16",
+   "az": 174.4,
+   "alt": 25.83,
+   "sun_alt": -17.9,
+   "phase": 198.1,
+   "illum": 0.98,
+   "minutes": 284,
+   "ut_mid": "1920-07-03T00:10Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-05-02",
+   "date_julian": "1920-04-19",
+   "lmt_start": "21:10",
+   "lmt_mid": "23:30",
+   "lmt_end": "01:50",
+   "az": 174.4,
+   "alt": 25.94,
+   "sun_alt": -26.1,
+   "phase": 178.6,
+   "illum": 1.0,
+   "minutes": 282,
+   "ut_mid": "1920-05-02T22:44Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-07-30",
+   "date_julian": "1920-07-17",
+   "lmt_start": "21:22",
+   "lmt_mid": "23:40",
+   "lmt_end": "01:56",
+   "az": 174.4,
+   "alt": 27.8,
+   "sun_alt": -23.2,
+   "phase": 179.8,
+   "illum": 1.0,
+   "minutes": 276,
+   "ut_mid": "1920-07-30T22:54Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-05-01",
+   "date_julian": "1920-04-18",
+   "lmt_start": "20:30",
+   "lmt_mid": "22:44",
+   "lmt_end": "00:58",
+   "az": 174.3,
+   "alt": 29.15,
+   "sun_alt": -24.6,
+   "phase": 166.9,
+   "illum": 0.99,
+   "minutes": 270,
+   "ut_mid": "1920-05-01T21:58Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-08-27",
+   "date_julian": "1920-08-14",
+   "lmt_start": "20:08",
+   "lmt_mid": "22:22",
+   "lmt_end": "00:34",
+   "az": 174.4,
+   "alt": 30.0,
+   "sun_alt": -27.9,
+   "phase": 161.0,
+   "illum": 0.97,
+   "minutes": 268,
+   "ut_mid": "1920-08-27T21:36Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-08-01",
+   "date_julian": "1920-07-19",
+   "lmt_start": "22:16",
+   "lmt_mid": "00:26",
+   "lmt_end": "02:36",
+   "az": 174.3,
+   "alt": 31.3,
+   "sun_alt": -23.6,
+   "phase": 191.5,
+   "illum": 0.99,
+   "minutes": 262,
+   "ut_mid": "1920-07-31T23:40Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-08-28",
+   "date_julian": "1920-08-15",
+   "lmt_start": "21:02",
+   "lmt_mid": "21:42",
+   "lmt_end": "22:20",
+   "az": 150.3,
+   "alt": 29.26,
+   "sun_alt": -24.5,
+   "phase": 172.2,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1920-08-28T20:56Z",
+   "fit": 0.72,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-09-25",
+   "date_julian": "1920-09-12",
+   "lmt_start": "19:46",
+   "lmt_mid": "20:06",
+   "lmt_end": "20:24",
+   "az": 145.3,
+   "alt": 30.24,
+   "sun_alt": -22.2,
+   "phase": 152.6,
+   "illum": 0.94,
+   "minutes": 40,
+   "ut_mid": "1920-09-25T19:20Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-08-29",
+   "date_julian": "1920-08-16",
+   "lmt_start": "00:42",
+   "lmt_mid": "00:58",
+   "lmt_end": "01:14",
+   "az": 205.7,
+   "alt": 30.98,
+   "sun_alt": -31.0,
+   "phase": 173.8,
+   "illum": 1.0,
+   "minutes": 34,
+   "ut_mid": "1920-08-29T00:12Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  },
+  {
+   "date": "1920-08-02",
+   "date_julian": "1920-07-20",
+   "lmt_start": "03:08",
+   "lmt_mid": "03:12",
+   "lmt_end": "03:14",
+   "az": 209.2,
+   "alt": 31.61,
+   "sun_alt": -11.8,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 8,
+   "ut_mid": "1920-08-02T02:26Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Title Walchensee-Johannisnacht, already used in the 1920 Berlin Secession catalogue: Saint John's Eve, 23 June"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 30,
+  "expected_by_chance": 19.75,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.42,
+ "confidence": "shortlist"
+}

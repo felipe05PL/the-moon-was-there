@@ -1,0 +1,146 @@
+{
+ "id": "ivanov-albano-new-moon",
+ "title": "Olive Trees by the Cemetery in Albano. New Moon",
+ "artist": "Alexander Ivanov",
+ "artist_dates": "1806-1858",
+ "year_text": "1842-1846",
+ "museum": "State Tretyakov Gallery, Moscow",
+ "page_url": "https://www.wikiart.org/en/alexander-ivanov/olive-trees-by-the-cemetery-in-albano-new-moon-1824",
+ "image": {
+  "local": "datos/img/casos/ivanov-albano-new-moon.jpg",
+  "page": "https://es.gallerix.ru/storeroom/1471499184/N/1311485443/",
+  "licence": "Public domain (painting; 2D reproduction)",
+  "credit": "Alexander Ivanov, Tretyakov Gallery; reproduction via Gallerix"
+ },
+ "category": "site",
+ "summary": "A very thin young Moon hangs in a clear blue sky above olive trees beside Albano's cemetery, with the plain and the sea beyond. The place is known from the title, but the viewing direction is only approximate and Ivanov's exact days there are not documented, so several evenings are likely to fit.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waxing",
+  "light": "day",
+  "lit_side": "upper right (bright limb about 30 deg above horizontal, measured on an 800 px reproduction); horns point down-left",
+  "why_phase": "Thin crescent, title says young month, sky toward the western sea with a low warm sun from the right; assumption: evening side, hence waxing.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Beside the 1833 cemetery at Santa Maria della Stella, Albano Laziale",
+  "country": "Italy",
+  "observer": {
+   "lat": 41.7245,
+   "lon": 12.6632,
+   "eye_m": 370
+  },
+  "certainty": "probable",
+  "how_identified": "Title names the cemetery of Albano. The historic cemetery by Santa Maria della Stella was consecrated in 1833 (assumption: it is the one meant). The distant sea fits a view from there. Exact spot and eye height are assumptions.",
+  "sources": [
+   {
+    "url": "https://www.italia.it/en/lazio/albano-laziale/church-of-the-star-and-the-cholera-cemetery",
+    "what_it_supports": "Historic cemetery next to Santa Maria della Stella, consecrated 1833",
+    "seen": "page"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Via+della+Stella%2C+Albano+Laziale",
+    "what_it_supports": "Coordinates of Via della Stella",
+    "seen": "page"
+   },
+   {
+    "url": "http://www.tg-m.ru/catalog/artists/414",
+    "what_it_supports": "Tretyakov magazine catalogue: title and size 42.5 x 62.5 cm",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   545
+  ],
+  "target": {
+   "x": 197,
+   "y": 40
+  },
+  "horizon_y": 270,
+  "horizon_how": "Sea horizon seen behind the trees",
+  "azimuth": 220,
+  "azimuth_err": 40,
+  "altitude": 16,
+  "altitude_err": 5,
+  "how": "Assumption: the sea across the width of the picture means a view toward the Tyrrhenian coast, centre about 235 deg (+-35). Moon is about 15 deg left of centre and 16 deg up for an assumed 55 deg horizontal field of view. No landmark identified; the small tower on the plain is unidentified."
+ },
+ "window": {
+  "start": "1842-01-01",
+  "end": "1846-12-31",
+  "why": "Published date range 1842-46; the 1824 on some sites predates Ivanov's arrival in Italy (assumption) and the cemetery itself.",
+  "sources": [
+   {
+    "url": "https://www.freeart.com/gallery/i/ivanov/ivanovbio.html",
+    "what_it_supports": "Gives the range 1842-1846",
+    "seen": "page"
+   },
+   {
+    "url": "https://echofm.online/archive/tretiakovka/43129",
+    "what_it_supports": "Ivanov lived in Albano in summer 1845",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Ivanov is documented living in Albano in summer 1845 (late August and September mentioned), painting outdoors.",
+   "independent": true,
+   "strength": "weak",
+   "supports": {
+    "after": "1845-06-01",
+    "before": "1845-10-31"
+   },
+   "source": "https://echofm.online/archive/tretiakovka/43129"
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "yes",
+ "why_nature": "Detailed light and terrain of a named spot; described as a landscape study for The Appearance of Christ.",
+ "assumptions": [
+  "View direction toward the sea, 235 deg centre",
+  "55 deg field of view",
+  "Waxing (evening) crescent",
+  "Cemetery identification and eye height",
+  "The Moon was painted where and as seen"
+ ],
+ "weak_points": [
+  "Lit limb points up and to the right: with a low Sun this is hard to reconcile; it needs the Sun higher than the Moon, or the orientation is not faithful",
+  "Direction error 40 deg",
+  "The Moon may have been added from another day",
+  "Stays in Albano in 1842-44 and 1846 not checked",
+  "Reproduction only 800 px; moon is a few pixels wide",
+  "1824 vs 1842-46 not settled by a museum page",
+  "The years 1842 to 1846 come from a picture site and a radio programme, not from a museum."
+ ],
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/alexander-ivanov/olive-trees-by-the-cemetery-in-albano-new-moon-1824",
+   "what_it_supports": "Title, holder; lists 1824 (considered wrong)",
+   "seen": "page"
+  },
+  {
+   "url": "https://es.gallerix.ru/storeroom/1471499184/N/1311485443/",
+   "what_it_supports": "Image reproduction",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.freeart.com/gallery/i/ivanov/ivanovbio.html",
+   "what_it_supports": "Date range 1842-1846",
+   "seen": "page"
+  },
+  {
+   "url": "https://echofm.online/archive/tretiakovka/43129",
+   "what_it_supports": "Albano stay summer 1845",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.italia.it/en/lazio/albano-laziale/church-of-the-star-and-the-cholera-cemetery",
+   "what_it_supports": "Cemetery",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "Painted some time between 1842 and 1846, and the direction is only rough: 118 nights fit."
+}

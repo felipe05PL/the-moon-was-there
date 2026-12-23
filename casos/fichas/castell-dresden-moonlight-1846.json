@@ -1,0 +1,197 @@
+{
+ "id": "castell-dresden-moonlight-1846",
+ "wikidata": "Q137948042",
+ "title": "View of Dresden by Moonlight (Ansicht auf Dresden, Mondschein)",
+ "artist": "Johann Anton Castell",
+ "year_text": "1846",
+ "museum": "Private collection",
+ "page_url": "https://www.wikidata.org/wiki/Q137948042",
+ "image": {
+  "local": "datos/img/1280/42/Q137948042.jpg",
+  "commons_file": "Johann Anton Castell - Ansicht auf Dresden, Mondschein (1846).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johann_Anton_Castell_-_Ansicht_auf_Dresden,_Mondschein_(1846).jpg",
+  "licence": "Public domain",
+  "credit": "Private collection, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Three towers line up so exactly that we know where the painter stood: on the bank of the Elbe, a mile below the town. The full Moon has just come up beside the Frauenkirche. Castell signed it in 1846, and the trees are in leaf. Eight nights of the summers of 1845 and 1846 fit.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Crisp, small golden-yellow circular full Moon shining in a clear opening between backlit clouds just above the Augustus Bridge and slightly left of the Frauenkirche, casting a vertical reflection on the Elbe.",
+  "phase": "full"
+ },
+ "source_batch": "R11-dahl-dresde",
+ "site": {
+  "place": "South-west Elbe shore of the Ostragehege, Dresden, Germany",
+  "observer": {
+   "lat": 51.0645,
+   "lon": 13.7245,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Pinhole resection from Frauenkirche, Hofkirche, and Hausmannsturm (rms 0.03° in azimuth, 0.14° in altitude) places the painter on the rocky south-west Elbe bank in the Ostragehege ~1.5 km northwest of Dresden Altstadt; the north abutment of the Augustusbrücke (x=125) and the dome of the First Semperoper (x=353) also align cleanly.",
+  "sources": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Ostragehege",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   881
+  ],
+  "target": {
+   "x": 591.4,
+   "y": 463.5
+  },
+  "horizon_y": 576.2,
+  "azimuth": 136.8,
+  "azimuth_err": 2.0,
+  "how": "Pinhole resection from Frauenkirche, Hofkirche, and Hausmannsturm (confirmed by Augustusbrücke and Semperoper) gives Moon azimuth 136.8°–137.2° across the entire plausible Ostragehege riverbank strip (51.062°–51.066°N, 13.722°–13.728°E).",
+  "altitude": 3.5,
+  "altitude_err": 1.5,
+  "landmarks": [
+   {
+    "name": "Augustusbrücke, north abutment (Neustadt end)",
+    "x": 320.0,
+    "y": 573.7,
+    "height": 118,
+    "lat": 51.0566,
+    "lon": 13.7405,
+    "source": "https://www.openstreetmap.org/way/192544387"
+   },
+   {
+    "name": "Frauenkirche, top of lantern",
+    "x": 675.8,
+    "y": 486.6,
+    "height": 203,
+    "lat": 51.051955,
+    "lon": 13.741586,
+    "source": "https://www.openstreetmap.org/way/23040896"
+   },
+   {
+    "name": "Hofkirche (Catholic cathedral), top of tower",
+    "x": 765.4,
+    "y": 476.4,
+    "height": 195,
+    "lat": 51.053661,
+    "lon": 13.737874,
+    "source": "https://www.openstreetmap.org/way/219674329"
+   },
+   {
+    "name": "Hausmannsturm, Residenzschloss",
+    "x": 870.4,
+    "y": 448.2,
+    "height": 212,
+    "lat": 51.053021,
+    "lon": 13.737043,
+    "source": "https://www.openstreetmap.org/way/23057821"
+   },
+   {
+    "name": "First Semperoper (Royal Court Theatre), dome",
+    "x": 903.7,
+    "y": 525.0,
+    "height": 145,
+    "lat": 51.05444,
+    "lon": 13.73528,
+    "source": "https://de.wikipedia.org/wiki/Semperoper"
+   }
+  ]
+ },
+ "window": {
+  "start": "1845-01-01",
+  "end": "1846-12-31",
+  "why": "Signed with monogram 'JAC' and dated 1846 (oil on canvas, 52 x 74.5 cm, sold at Grisebach 2018); Castell lived and worked in Dresden as a pupil of Dahl. Starting in 1845 allows for a study made the preceding year (assumption).",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q137948042",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Johann_Anton_Castell_-_Ansicht_auf_Dresden,_Mondschein_(1846).jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed with ligature monogram and dated 1846 lower right.",
+   "source": "https://www.wikidata.org/wiki/Q137948042",
+   "supports": {
+    "before": "1846-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does not yet span the foreground river.",
+   "source": "https://de.wikipedia.org/wiki/Semperoper",
+   "supports": {
+    "after": "1841-04-12",
+    "before": "1852-04-19"
+   },
+   "independent": true
+  },
+  {
+   "text": "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year.",
+   "source": "https://commons.wikimedia.org/wiki/File:Johann_Anton_Castell_-_Ansicht_auf_Dresden,_Mondschein_(1846).jpg",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "A 52 x 74.5 cm oil on canvas is studio work; the skyline is topographically exact, but Castell may have placed the Moon for compositional balance over the river.",
+  "No letter, diary, or exhibition date narrows the 1846 date to a specific month, and an earlier sketch from 1841–1845 cannot be excluded.",
+  "A small spire peeking through trees at x=382 does not match the exact bearing of Sophienkirche (predicted near x=420) and was excluded from the fit."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q137948042",
+   "what_it_supports": "Title, artist (Johann Anton Castell), date (1846)"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Johann_Anton_Castell_-_Ansicht_auf_Dresden,_Mondschein_(1846).jpg",
+   "what_it_supports": "Image and Grisebach 2018 provenance/dimensions (52 x 74.5 cm)"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Johann_Anton_Castell",
+   "what_it_supports": "Castell's biography in Dresden as a pupil of Dahl"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Ostragehege",
+   "what_it_supports": "Location of the Ostragehege Elbe riverbank"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/23040896",
+   "what_it_supports": "Frauenkirche coordinates and height"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/219674329",
+   "what_it_supports": "Hofkirche coordinates and height"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/23057821",
+   "what_it_supports": "Hausmannsturm coordinates and height"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/192544387",
+   "what_it_supports": "Augustusbrücke coordinates"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Semperoper",
+   "what_it_supports": "First Semperoper coordinates and 1841 completion date"
+  }
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

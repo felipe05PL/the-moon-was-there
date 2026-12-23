@@ -1,0 +1,183 @@
+{
+ "id": "boggs-quai-seine-moonlight-1898",
+ "title": "Quai à la Seine, Paris, au Clair de Lune",
+ "artist": "Frank Myers Boggs",
+ "artist_dates": "1855-1926",
+ "year_text": "1898",
+ "museum": "Museum of Fine Arts, Houston",
+ "inventory": "85.159",
+ "wikidata": "Q28039933",
+ "page_url": "https://emuseum.mfah.org/objects/9153/quai-a-la-seine-paris-au-clair-de-lune",
+ "image": {
+  "local": "datos/img/casos/boggs-quai-seine-moonlight-1898.jpg",
+  "commons_file": "Frank Boggs - Quai à la Seine, Paris, au Clair de Lune - 85.159 - Museum of Fine Arts, Houston.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frank_Boggs_-_Quai_à_la_Seine,_Paris,_au_Clair_de_Lune_-_85.159_-_Museum_of_Fine_Arts,_Houston.jpg",
+  "licence": "Public domain",
+  "credit": "Museum of Fine Arts, Houston, via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "Boggs wrote \"Paris\", a day that looks like 13 or 15, then \"Fév 1898\". The bridge and Notre-Dame show that his Moon hangs in the west-north-west. But on both of those nights the Moon rose after midnight in the south-east, and at dawn it was still low in the south, only about half lit. He put it where the picture needed it, or remembered another night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "lit_side": "not visible",
+  "why_phase": "A bright round patch half veiled by clouds with a strong reflection on the river. The exact phase cannot be read; a Moon near full is likely but assumed.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Port Henri-IV (right bank), looking west-north-west across the Pont de Sully to Notre-Dame",
+  "country": "France",
+  "observer": {
+   "lat": 48.8482,
+   "lon": 2.3631,
+   "eye_m": 37
+  },
+  "certainty": "probable",
+  "how_identified": "Three arches and two piers match the southern half of the Pont de Sully; Notre-Dame towers and spire stand behind it, seen from the east. The line of sight runs from the Port Henri-IV area. The fit is good in bearing, but the best observer line falls a few tens of metres into the river, so position is approximate.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/146497601",
+    "what_it_supports": "Pont de Sully south bridge geometry",
+    "seen": "api"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/201611269",
+    "what_it_supports": "Notre-Dame south tower",
+    "seen": "api"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/201754180",
+    "what_it_supports": "Notre-Dame north tower",
+    "seen": "api"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/4271508",
+    "what_it_supports": "Port Henri IV lower quay",
+    "seen": "api"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   3200,
+   2638
+  ],
+  "target": {
+   "x": 1685,
+   "y": 347
+  },
+  "horizon_y": 1573,
+  "horizon_how": "about bridge-deck and skyline level (assumption)",
+  "azimuth": 303,
+  "azimuth_err": 5,
+  "altitude": 18,
+  "altitude_err": 6,
+  "how": "Pinhole fit with motor/medir.py on five points (two towers, spire, two bridge piers): azimuth 303-305 for observer points along the best-fit line, field of view 30-53 degrees, altitude 13-21. Azimuth also checked from the Port Henri-IV against the spire bearing (299 degrees) plus the pixel offset. Margins set before any date was computed.",
+  "landmarks_used_for_fit": [
+   {
+    "name": "Notre-Dame south tower",
+    "x": 1389,
+    "y": 1347,
+    "lat": 48.853115,
+    "lon": 2.349125,
+    "height": 104
+   },
+   {
+    "name": "Notre-Dame north tower",
+    "x": 1493,
+    "y": 1347,
+    "lat": 48.853337,
+    "lon": 2.349287,
+    "height": 104
+   },
+   {
+    "name": "Notre-Dame spire",
+    "x": 1451,
+    "y": 1253,
+    "lat": 48.85299,
+    "lon": 2.349957,
+    "height": 128
+   },
+   {
+    "name": "Pont de Sully pier, left",
+    "x": 1131,
+    "lat": 48.84959,
+    "lon": 2.357698
+   },
+   {
+    "name": "Pont de Sully pier, right",
+    "x": 1552,
+    "lat": 48.849772,
+    "lon": 2.358299
+   }
+  ]
+ },
+ "window": {
+  "start": "1898-01-01",
+  "end": "1898-12-31",
+  "why": "Year written on the canvas.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q28039933",
+    "what_it_supports": "Dated 1898",
+    "seen": "api"
+   },
+   {
+    "url": "https://artsandculture.google.com/asset/LgHHyu5feLGkcw",
+    "what_it_supports": "Museum image of the signed and dated canvas",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The inscription at the bottom left reads \"Paris\", a two-digit day beginning with 1, \"Fév\" and 1898, in a photograph 3,200 pixels wide.",
+   "independent": true,
+   "source": "https://commons.wikimedia.org/wiki/File:Frank_Boggs_-_Quai_%C3%A0_la_Seine,_Paris,_au_Clair_de_Lune_-_85.159_-_Museum_of_Fine_Arts,_Houston.jpg"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1898",
+  "source": "date on the canvas"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Accurate bridge and cathedral; the dated inscription suggests a particular evening, but working method is not documented.",
+ "assumptions": [
+  "The bright disc is the Moon and was near full",
+  "The month reading FEV (February) is probable, not certain",
+  "Tower height 69 m and spire about 93 m above a ground of about 35 m"
+ ],
+ "weak_points": [
+  "The day is hard to read. But on no night from 12 to 19 February did the Moon come within 70 degrees of the painted direction before sunrise.",
+  "The date may be the day he finished the picture, not the night he saw."
+ ],
+ "sources": [
+  {
+   "url": "https://emuseum.mfah.org/objects/9153/quai-a-la-seine-paris-au-clair-de-lune",
+   "what_it_supports": "MFAH record: title, 1898, accession 85.159",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://artsandculture.google.com/asset/LgHHyu5feLGkcw",
+   "what_it_supports": "Museum image",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/146497601",
+   "what_it_supports": "Bridge geometry",
+   "seen": "api"
+  }
+ ],
+ "headline": "The Moon was on the other side of the sky",
+ "real_sky": {
+  "ut": "1898-02-15T05:40Z",
+  "lat": 48.848,
+  "lon": 2.363,
+  "az": 155,
+  "alt": 7,
+  "fov": 60,
+  "ground": "land",
+  "caption": "The real sky on 15 February 1898 before dawn, looking south-south-east. The Moon had risen about an hour and a half earlier."
+ }
+}

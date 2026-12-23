@@ -1,0 +1,174 @@
+{
+ "id": "homer-summer-night-1890",
+ "title": "Summer Night",
+ "artist": "Winslow Homer",
+ "artist_dates": "1836-1910",
+ "year_text": "1890",
+ "museum": "Musée d'Orsay, Paris",
+ "page_url": "https://www.musee-orsay.fr/en/artworks/nuit-dete-9444",
+ "image": {
+  "local": "datos/img/casos/homer-summer-night-1890.jpg",
+  "commons_file": "Winslow Homer - Summer Night (1890).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Summer_Night_(1890).jpg",
+  "licence": "Public domain (artist died 1910)",
+  "credit": "Winslow Homer, Musée d'Orsay, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Two young women waltz above the sea at Prouts Neck, Maine, while friends watch the glitter of a Moon that is outside the picture. The tiny red dot on the horizon is taken to be the lighthouse on Wood Island, which gives a compass direction; the Moon's height and phase cannot be seen, so the date can only be narrowed loosely.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "The Moon is not in the picture, so no phase is given. It was bright enough to make a broad glitter on the sea.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Lawn and rocks in front of Winslow Homer's studio, Prouts Neck, Scarborough, Maine",
+  "country": "United States",
+  "observer": {
+   "lat": 43.52755,
+   "lon": -70.3203,
+   "eye_m": 10
+  },
+  "certainty": "sure",
+  "how_identified": "Downes (1911) says it is a virtually literal transcript of a scene Homer saw in front of his studio; only the platform is invented (the girls danced on the lawn). Coordinates are those used for the Wood Island Light case; eye height is an estimate.",
+  "sources": [
+   {
+    "url": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt",
+    "what_it_supports": "Downes, pp. 159-161: scene in front of the studio, girls on the lawn, platform invented",
+    "seen": "page"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Winslow_Homer_Studio",
+    "what_it_supports": "Studio coordinates (taken from the existing case file)",
+    "seen": "API"
+   },
+   {
+    "url": "https://news.harvard.edu/gazette/story/2017/03/winslow-homers-summer-night-examined-at-harvard-art-museums",
+    "what_it_supports": "Painted at Prouts Neck; red dot is a lighthouse",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   939
+  ],
+  "target": {
+   "x": 610,
+   "y": -150
+  },
+  "horizon_y": 324,
+  "horizon_how": "Sea horizon, visible across the picture.",
+  "azimuth": 164,
+  "azimuth_err": 9,
+  "altitude": 24,
+  "altitude_err": 13,
+  "how": "Heading fixed by the red light (x=1180, y=325), taken as Wood Island Light, bearing 185.1 degrees from the studio. The glitter on the horizon spans about x=380-840, centre about x=610. With an assumed horizontal field of view of 45 degrees the glitter is 20 degrees left of the light (azimuth 165); 35 to 55 degrees gives 169 to 160. The error also allows for the uncertain centre of the broad glitter. Altitude is not measurable: the Moon is above the frame (more than about 12 degrees at 45 degrees of view) and a path reaching the horizon suggests it is not very high (assumption).",
+  "landmarks_used": [
+   {
+    "name": "Wood Island Light (red dot)",
+    "x": 1180,
+    "y": 325,
+    "lat": 43.45681,
+    "lon": -70.32902,
+    "height": 21.5,
+    "source": "https://uslhs.org/gr/light_lists/lighthouse_list.php?id=106 ; https://nominatim.openstreetmap.org/",
+    "identification": "probable",
+    "assumption": true
+   }
+  ]
+ },
+ "window": {
+  "start": "1890-06-01",
+  "end": "1890-10-31",
+  "why": "Signed and dated 1890 and shown in New York in winter 1891 (reviewed 1 February 1891). Downes places the scene among the summer colony; June to October of 1890 is an assumption, and the memory could be older.",
+  "sources": [
+   {
+    "url": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt",
+    "what_it_supports": "Exhibited at Reichard's, New York, winter 1891; Trumble review of 1 February 1891; summer colony",
+    "seen": "page"
+   },
+   {
+    "url": "https://winslowhomer.org/a-summer-night.jsp",
+    "what_it_supports": "Debut at Reichard's in 1891; offered to Potter Palmer December 1891",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+   "independent": true,
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt"
+  },
+  {
+   "text": "LACMA: Homer left a moonlit gathering on the rocks and finished, on his porch, the charcoal drawing behind this painting. A date for that drawing would settle the question (none found).",
+   "independent": true,
+   "source": "https://collections.lacma.org/node/225629"
+  },
+  {
+   "text": "The finished painting was on show by January 1891.",
+   "independent": true,
+   "supports": {
+    "before": "1891-02-01"
+   },
+   "source": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1891 (winter), Reichard & Co., New York; canvas dated 1890",
+  "source": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Based on a real scene and a charcoal drawing made on the spot; the platform was added.",
+ "assumptions": [
+  "The red dot is Wood Island Light (its light showed a red flash)",
+  "Horizontal field of view about 45 degrees",
+  "The scene was seen in summer 1890",
+  "The centre of the glitter gives the Moon's azimuth"
+ ],
+ "weak_points": [
+  "Only one landmark: the scale of the picture, and so the Moon's direction, rests on an assumed field of view",
+  "Moon altitude and phase are unseen",
+  "The year of the scene is inferred from the signature; the composition may combine memories",
+  "The glitter is broad and broken by the wave, so its centre is soft"
+ ],
+ "sources": [
+  {
+   "url": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt",
+   "what_it_supports": "Downes 1911, pp. 159-161",
+   "seen": "page"
+  },
+  {
+   "url": "https://collections.lacma.org/node/225629",
+   "what_it_supports": "Charcoal drawing made on the studio porch after a moonlit gathering",
+   "seen": "page"
+  },
+  {
+   "url": "https://news.harvard.edu/gazette/story/2017/03/winslow-homers-summer-night-examined-at-harvard-art-museums",
+   "what_it_supports": "Painted 1890 at Prouts Neck; lighthouse red dot; early title Buffalo Gals",
+   "seen": "page"
+  },
+  {
+   "url": "https://winslowhomer.org/a-summer-night.jsp",
+   "what_it_supports": "Exhibition and ownership history",
+   "seen": "page"
+  },
+  {
+   "url": "https://uslhs.org/gr/light_lists/lighthouse_list.php?id=106",
+   "what_it_supports": "Wood Island Light red flash (as cited in the existing case file; not reopened)",
+   "seen": "cited"
+  }
+ ],
+ "why_undatable": "The Moon is outside the picture. Its glitter gives the direction, but without a phase 31 nights of that summer fit."
+}

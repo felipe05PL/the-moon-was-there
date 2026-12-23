@@ -1,0 +1,54 @@
+{
+ "id": "dahl-frederiksborg-moonlight-nivaagaard",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 55.9305,
+  "lon": 12.3022,
+  "start": "1817-05-20",
+  "end": "1817-10-30",
+  "body": "moon",
+  "az": 343.4,
+  "az_tol": 12.806248474865697,
+  "alt": [
+   1.5038490028505658,
+   6.6961509971494335
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 343.4,
+  "alt": 4.1,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.18,
+  "scale_px_per_deg": 37.14,
+  "field_of_view_deg": 33.5,
+  "residuals_deg": [
+   0.12,
+   -0.11,
+   0.22,
+   -0.24
+  ],
+  "n_landmarks": 4
+ },
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 132,
+  "expected_by_chance": 16.79,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.45,
+ "confidence": "no_match"
+}

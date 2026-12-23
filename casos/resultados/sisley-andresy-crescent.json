@@ -1,0 +1,385 @@
+{
+ "id": "sisley-andresy-crescent",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 48.981,
+  "lon": 2.06,
+  "start": "1875-06-01",
+  "end": "1875-09-30",
+  "body": "moon",
+  "az": 180,
+  "az_tol": 90,
+  "alt": [
+   17,
+   33
+  ],
+  "phase": 318,
+  "phase_tol": 34,
+  "sun_alt": [
+   0,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 14,
+ "n_after_clues": 14,
+ "lunations": [
+  [
+   "1875-06-01",
+   "1875-06-02",
+   "1875-06-03"
+  ],
+  [
+   "1875-06-28",
+   "1875-06-29",
+   "1875-06-30"
+  ],
+  [
+   "1875-07-27"
+  ],
+  [
+   "1875-08-28",
+   "1875-08-29",
+   "1875-08-30"
+  ],
+  [
+   "1875-09-25",
+   "1875-09-26",
+   "1875-09-27",
+   "1875-09-28"
+  ]
+ ],
+ "runs": [
+  [
+   "1875-06-01",
+   "1875-06-03",
+   3
+  ],
+  [
+   "1875-06-28",
+   "1875-06-30",
+   3
+  ],
+  [
+   "1875-07-27",
+   "1875-07-27",
+   1
+  ],
+  [
+   "1875-08-28",
+   "1875-08-30",
+   3
+  ],
+  [
+   "1875-09-25",
+   "1875-09-28",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1875-09-28",
+   "date_julian": "1875-09-16",
+   "lmt_start": "13:50",
+   "lmt_mid": "14:44",
+   "lmt_end": "15:38",
+   "az": 242.5,
+   "alt": 25.44,
+   "sun_alt": 26.8,
+   "phase": 349.1,
+   "illum": 0.01,
+   "minutes": 110,
+   "ut_mid": "1875-09-28T14:35Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-09-27",
+   "date_julian": "1875-09-15",
+   "lmt_start": "13:44",
+   "lmt_mid": "14:36",
+   "lmt_end": "15:26",
+   "az": 254.1,
+   "alt": 25.01,
+   "sun_alt": 28.2,
+   "phase": 337.1,
+   "illum": 0.04,
+   "minutes": 104,
+   "ut_mid": "1875-09-27T14:27Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-06-28",
+   "date_julian": "1875-06-16",
+   "lmt_start": "10:58",
+   "lmt_mid": "11:50",
+   "lmt_end": "12:40",
+   "az": 260.1,
+   "alt": 25.0,
+   "sun_alt": 64.2,
+   "phase": 294.5,
+   "illum": 0.29,
+   "minutes": 104,
+   "ut_mid": "1875-06-28T11:41Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-06-01",
+   "date_julian": "1875-05-20",
+   "lmt_start": "04:08",
+   "lmt_mid": "04:58",
+   "lmt_end": "05:46",
+   "az": 100.0,
+   "alt": 25.33,
+   "sun_alt": 7.4,
+   "phase": 321.4,
+   "illum": 0.11,
+   "minutes": 100,
+   "ut_mid": "1875-06-01T04:49Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-08-30",
+   "date_julian": "1875-08-18",
+   "lmt_start": "06:28",
+   "lmt_mid": "07:10",
+   "lmt_end": "07:50",
+   "az": 98.1,
+   "alt": 26.67,
+   "sun_alt": 18.3,
+   "phase": 351.3,
+   "illum": 0.01,
+   "minutes": 84,
+   "ut_mid": "1875-08-30T07:01Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-09-26",
+   "date_julian": "1875-09-14",
+   "lmt_start": "13:28",
+   "lmt_mid": "14:10",
+   "lmt_end": "14:50",
+   "az": 262.4,
+   "alt": 26.3,
+   "sun_alt": 31.6,
+   "phase": 324.7,
+   "illum": 0.09,
+   "minutes": 84,
+   "ut_mid": "1875-09-26T14:01Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-06-29",
+   "date_julian": "1875-06-17",
+   "lmt_start": "04:02",
+   "lmt_mid": "04:06",
+   "lmt_end": "04:10",
+   "az": 102.2,
+   "alt": 32.21,
+   "sun_alt": 0.7,
+   "phase": 303.6,
+   "illum": 0.22,
+   "minutes": 10,
+   "ut_mid": "1875-06-29T03:57Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-08-29",
+   "date_julian": "1875-08-17",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:52",
+   "az": 265.5,
+   "alt": 28.5,
+   "sun_alt": 31.6,
+   "phase": 343.1,
+   "illum": 0.02,
+   "minutes": 52,
+   "ut_mid": "1875-08-29T15:19Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-06-02",
+   "date_julian": "1875-05-21",
+   "lmt_start": "05:26",
+   "lmt_mid": "05:50",
+   "lmt_end": "06:12",
+   "az": 94.6,
+   "alt": 29.3,
+   "sun_alt": 15.4,
+   "phase": 335.9,
+   "illum": 0.04,
+   "minutes": 48,
+   "ut_mid": "1875-06-02T05:41Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-09-25",
+   "date_julian": "1875-09-13",
+   "lmt_start": "13:04",
+   "lmt_mid": "13:22",
+   "lmt_end": "13:38",
+   "az": 266.9,
+   "alt": 29.87,
+   "sun_alt": 36.6,
+   "phase": 311.9,
+   "illum": 0.17,
+   "minutes": 36,
+   "ut_mid": "1875-09-25T13:13Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-06-30",
+   "date_julian": "1875-06-18",
+   "lmt_start": "04:22",
+   "lmt_mid": "04:32",
+   "lmt_end": "04:42",
+   "az": 91.9,
+   "alt": 31.18,
+   "sun_alt": 3.9,
+   "phase": 317.5,
+   "illum": 0.13,
+   "minutes": 22,
+   "ut_mid": "1875-06-30T04:23Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-07-27",
+   "date_julian": "1875-07-15",
+   "lmt_start": "11:26",
+   "lmt_mid": "11:36",
+   "lmt_end": "11:44",
+   "az": 268.4,
+   "alt": 31.17,
+   "sun_alt": 59.7,
+   "phase": 291.4,
+   "illum": 0.32,
+   "minutes": 20,
+   "ut_mid": "1875-07-27T11:27Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-08-28",
+   "date_julian": "1875-08-16",
+   "lmt_start": "14:28",
+   "lmt_mid": "14:32",
+   "lmt_end": "14:36",
+   "az": 269.0,
+   "alt": 32.21,
+   "sun_alt": 39.8,
+   "phase": 329.7,
+   "illum": 0.07,
+   "minutes": 10,
+   "ut_mid": "1875-08-28T14:23Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-06-03",
+   "date_julian": "1875-05-22",
+   "lmt_start": "06:50",
+   "lmt_mid": "06:50",
+   "lmt_end": "06:50",
+   "az": 90.3,
+   "alt": 32.69,
+   "sun_alt": 25.1,
+   "phase": 350.7,
+   "illum": 0.01,
+   "minutes": 2,
+   "ut_mid": "1875-06-03T06:41Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Trees in full dark-green leaf, dusty path, light summer clothing",
+    "Auction essay: painted during the summer, river at low water (specialist's reading)",
+    "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 27,
+  "expected_by_chance": 20.38,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.33,
+ "confidence": "undatable"
+}

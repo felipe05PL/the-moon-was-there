@@ -1,0 +1,117 @@
+{
+ "id": "kroyer-evening-skagen-1898",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 57.718,
+  "lon": 10.595,
+  "start": "1898-05-01",
+  "end": "1898-09-30",
+  "body": "moon",
+  "az": 160,
+  "az_tol": 35,
+  "alt": [
+   2,
+   14
+  ],
+  "phase": 116.35936131375519,
+  "phase_tol": 7.696436428812717,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 3,
+ "n_after_clues": 3,
+ "lunations": [
+  [
+   "1898-07-28"
+  ],
+  [
+   "1898-08-26"
+  ],
+  [
+   "1898-09-24"
+  ]
+ ],
+ "runs": [
+  [
+   "1898-07-28",
+   "1898-07-28",
+   1
+  ],
+  [
+   "1898-08-26",
+   "1898-08-26",
+   1
+  ],
+  [
+   "1898-09-24",
+   "1898-09-24",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1898-09-24",
+   "date_julian": "1898-09-12",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:22",
+   "az": 168.7,
+   "alt": 10.08,
+   "sun_alt": -6.1,
+   "phase": 111.5,
+   "illum": 0.68,
+   "minutes": 92,
+   "ut_mid": "1898-09-24T17:55Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1898-08-26",
+   "date_julian": "1898-08-14",
+   "lmt_start": "19:14",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:44",
+   "az": 185.4,
+   "alt": 6.27,
+   "sun_alt": -5.7,
+   "phase": 115.7,
+   "illum": 0.72,
+   "minutes": 92,
+   "ut_mid": "1898-08-26T19:17Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1898-07-28",
+   "date_julian": "1898-07-16",
+   "lmt_start": "20:24",
+   "lmt_mid": "20:38",
+   "lmt_end": "20:50",
+   "az": 192.3,
+   "alt": 5.99,
+   "sun_alt": -1.5,
+   "phase": 119.5,
+   "illum": 0.75,
+   "minutes": 28,
+   "ut_mid": "1898-07-28T19:55Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 6,
+  "expected_by_chance": 3.35,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.42,
+ "confidence": "shortlist"
+}

@@ -1,0 +1,418 @@
+{
+ "id": "juel-little-belt-moonrise",
+ "title": "The Crossing over the Little Belt at Snoghøj. Moonrise",
+ "artist": "Jens Juel",
+ "artist_dates": "1745–1802",
+ "year_text": "1787",
+ "museum": "Statens Museum for Kunst, Copenhagen",
+ "inventory": "KMSsp868",
+ "wikidata": "Q20440411",
+ "page_url": "https://open.smk.dk/artwork/image/KMSsp868",
+ "image": {
+  "local": "datos/img/casos/juel-little-belt-moonrise.jpg",
+  "hires": "datos/img/casos/juel-little-belt-moonrise_3840.jpg",
+  "commons_file": "Jens Juel - Et måneskinsstykke. Overfarten over Lillebælt ved Snoghøj (1787).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jens_Juel_-_Et_m%C3%A5neskinsstykke._Overfarten_over_Lilleb%C3%A6lt_ved_Snogh%C3%B8j_(1787).jpg",
+  "licence": "Public domain",
+  "credit": "Statens Museum for Kunst, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A full Moon hangs over the ferry landing at Snoghøj, looking across the Little Belt to Middelfart. The real geography fixes the direction roughly to the south-east, and tiny dots in the sky, including a tight cluster, may be real stars. The night Juel saw it is not documented.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk",
+  "lit_side": "full disc",
+  "why_phase": "Round disc with no visible terminator. Pink band low on the horizon indicates twilight.",
+  "moon_diameter_px": 42,
+  "other_bodies": [
+   {
+    "name": "tight cluster of about 9 painted dots, possibly the Pleiades",
+    "assumption": true,
+    "why": "compact group spanning about 17 x 12 px (about 0.7-0.9 deg) with a tail to lower left; identification by eye, not verified",
+    "centre": {
+     "x": 1025.7,
+     "y": 131.6
+    },
+    "dots_px": [
+     [
+      1025.0,
+      127.7
+     ],
+     [
+      1029.3,
+      126.8
+     ],
+     [
+      1031.5,
+      128.9
+     ],
+     [
+      1022.5,
+      131.9
+     ],
+     [
+      1027.2,
+      131.0
+     ],
+     [
+      1032.0,
+      132.8
+     ],
+     [
+      1025.7,
+      135.8
+     ],
+     [
+      1020.5,
+      136.3
+     ],
+     [
+      1016.5,
+      138.8
+     ]
+    ],
+    "offset_from_moon_px": [
+     339,
+     -261
+    ],
+    "approx_separation_deg": 17.5,
+    "separation_range_deg": [
+     14,
+     23
+    ]
+   },
+   {
+    "name": "isolated painted dots, possibly stars (not identified)",
+    "assumption": true,
+    "why": "round bright dabs, mostly in clear sky gaps; could include paint damage or dirt; need SMK high-resolution scan",
+    "dots_px_x_y_area_contrast": [
+     [
+      337.3,
+      278.7,
+      30,
+      204
+     ],
+     [
+      434.3,
+      245.0,
+      24,
+      202
+     ],
+     [
+      969.8,
+      155.5,
+      21,
+      200
+     ],
+     [
+      47.8,
+      290.0,
+      23,
+      169
+     ],
+     [
+      484.2,
+      308.2,
+      19,
+      194
+     ],
+     [
+      1233.0,
+      80.8,
+      15,
+      208
+     ],
+     [
+      1271.3,
+      61.0,
+      24,
+      126
+     ],
+     [
+      298.3,
+      55.3,
+      14,
+      215
+     ],
+     [
+      361.7,
+      341.5,
+      14,
+      199
+     ],
+     [
+      192.7,
+      253.3,
+      13,
+      209
+     ],
+     [
+      281.8,
+      257.7,
+      13,
+      208
+     ],
+     [
+      27.0,
+      232.2,
+      13,
+      197
+     ],
+     [
+      80.5,
+      349.3,
+      14,
+      168
+     ],
+     [
+      37.7,
+      458.5,
+      8,
+      211
+     ],
+     [
+      311.8,
+      460.0,
+      8,
+      204
+     ],
+     [
+      867.5,
+      132.3,
+      9,
+      178
+     ],
+     [
+      1250.7,
+      243.0,
+      11,
+      136
+     ],
+     [
+      415.5,
+      234.7,
+      8,
+      177
+     ],
+     [
+      1059.2,
+      84.5,
+      6,
+      210
+     ],
+     [
+      1127.5,
+      410.8,
+      6,
+      203
+     ],
+     [
+      903.2,
+      408.8,
+      7,
+      173
+     ],
+     [
+      828.2,
+      121.8,
+      6,
+      198
+     ],
+     [
+      1224.2,
+      39.7,
+      7,
+      169
+     ],
+     [
+      127.8,
+      245.5,
+      8,
+      143
+     ],
+     [
+      270.8,
+      70.8,
+      7,
+      151
+     ],
+     [
+      254.5,
+      61.0,
+      7,
+      109
+     ],
+     [
+      6.2,
+      326.8,
+      6,
+      127
+     ],
+     [
+      226.5,
+      112.5,
+      6,
+      108
+     ],
+     [
+      0.5,
+      255.8,
+      6,
+      94
+     ]
+    ]
+   }
+  ]
+ },
+ "site": {
+  "place": "Snoghøj ferry landing, looking across to Middelfart",
+  "country": "Denmark",
+  "observer": {
+   "lat": 55.5199,
+   "lon": 9.715,
+   "eye_m": 6,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "Title names Snoghøj. From its old ferry landing the far town with a squat church tower falls where Middelfart lies (SSE), with a Jutland headland on the left. Exact standpoint and eye height assumed.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "Snoghøj old ferry road and Middelfart St Nicolai church coordinates",
+    "seen": "data"
+   },
+   {
+    "url": "https://overpass-api.de/api/interpreter",
+    "what_it_supports": "OSM coastline of the Little Belt",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   977
+  ],
+  "target": {
+   "x": 687,
+   "y": 392
+  },
+  "horizon_y": 610,
+  "horizon_how": "approximate eye level from the far waterline, standpoint somewhat above the pier",
+  "landmarks": [
+   {
+    "name": "Middelfart St Nicolai church (identification assumed)",
+    "x": 1072,
+    "y": 584,
+    "lat": 55.50669,
+    "lon": 9.72807,
+    "source": "https://nominatim.openstreetmap.org/",
+    "assumption": true
+   }
+  ],
+  "azimuth": 135,
+  "azimuth_err": 12,
+  "altitude": 9,
+  "altitude_err": 3.5,
+  "assumption": true,
+  "how": "Church bearing from observer 150.7 deg. Focal length assumed 1350 px (range 1000-1760, field of view 40-65 deg). Moon = 150.7 - [atan(432/f) - atan(47/f)] = 135 (+-4 from f, rest from standpoint and licence). Altitude = atan(218/f) = 7-12 deg. Only one landmark, so use azimuth, not a landmark fit."
+ },
+ "window": {
+  "start": "1780-05-01",
+  "end": "1787-12-31",
+  "why": "Painting dated 1787; Juel was back in Denmark from March 1780 and could have used an earlier study. No document found for a 1787 journey; 1787 is the natural first choice.",
+  "assumption": true,
+  "sources": [
+   "https://lex.dk/Jens_Juel_-_maler",
+   "https://biografiskleksikon.lex.dk/Jens_Juel_-_maler"
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf",
+   "independent": true,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "source": "datos/img/casos/juel-little-belt-moonrise.jpg"
+  },
+  {
+   "text": "Painting dated 1787",
+   "independent": true,
+   "supports": {
+    "before": "1787-12-31"
+   },
+   "source": "https://www.wikidata.org/wiki/Q20440411"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1787",
+  "source": "https://www.wikidata.org/wiki/Q20440411"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Museum text (seen as snippet) cites nature studies and also Dutch moonlight models.",
+ "assumptions": [
+  "Standpoint at the Snoghøj ferry landing",
+  "Far tower is Middelfart church",
+  "Field of view 40-65 deg",
+  "Painted dots are deliberate stars"
+ ],
+ "weak_points": [
+  "No record of when Juel was there",
+  "Studio moonlight piece in a Dutch manner; Moon drawn about 3 times too large and may be placed for composition",
+  "Star dots unverified; the cluster could be chance or damage",
+  "The windmill hill was not checked against an old map",
+  "Companion pictures of this moonlight piece were not identified (we could not read the SMK pages)",
+  "The cluster of dots cannot be the Pleiades: a Moon this low in the south-east is at least 39 degrees away from them"
+ ],
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q20440411",
+   "what_it_supports": "title, 1787, KMSsp868, 37.5 x 48.5 cm",
+   "seen": "page"
+  },
+  {
+   "url": "https://open.smk.dk/artwork/image/KMSsp868",
+   "what_it_supports": "moonlight piece; nature studies plus Dutch moonlit-landscape tradition",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://lex.dk/Jens_Juel_-_maler",
+   "what_it_supports": "painting listed at 1787; Juel's biography",
+   "seen": "page"
+  },
+  {
+   "url": "https://biografiskleksikon.lex.dk/Jens_Juel_-_maler",
+   "what_it_supports": "back in Copenhagen 1780; frequent visits to Funen childhood home before 1772",
+   "seen": "page"
+  },
+  {
+   "url": "https://kataloget.thorvaldsensmuseum.dk/en/B237",
+   "what_it_supports": "companion-like Little Belt views are other works, c. 1799, from Hindsgavl; Juel born near there",
+   "seen": "page"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/",
+   "what_it_supports": "Snoghøj old ferry road and Middelfart St Nicolai church coordinates",
+   "seen": "data"
+  },
+  {
+   "url": "https://overpass-api.de/api/interpreter",
+   "what_it_supports": "OSM coastline of the Little Belt",
+   "seen": "data"
+  }
+ ],
+ "why_undatable": "We found no record of when Juel stood there, and 87 evenings between 1780 and 1787 fit.",
+ "margin_changes": [
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ]
+}

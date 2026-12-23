@@ -1,0 +1,171 @@
+{
+ "id": "dahl-dresden-from-the-south-1827",
+ "wikidata": "Q57239133",
+ "title": "Dresden by Moonlight",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1827",
+ "museum": "KODE Art museums and composer homes",
+ "page_url": "https://digitaltmuseum.no/021047904229/dresden-i-maneskinn-maleri",
+ "image": {
+  "local": "datos/img/1280/33/Q57239133.jpg",
+  "commons_file": "Johan Christian Dahl - Dresden by Moonlight - KODE Art Museums and Composer Homes - BB.M.00393.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Dresden_by_Moonlight_-_KODE_Art_Museums_and_Composer_Homes_-_BB.M.00393.jpg",
+  "licence": "Public domain",
+  "credit": "KODE Art museums and composer homes, via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "The order of the towers says that Dahl looked at Dresden from the hills south of the town, almost due north. There he painted a low full Moon. No Moon ever stands there: seen from Dresden, the Moon is always below the horizon when it is due north. He moved it, or he put the skyline of one evening under the sky of another.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Round bright white Moon disc emerging from beneath a bank of dark clouds over the city skyline and reflected in a foreground pond; night scene with lit city windows.",
+  "phase": "full"
+ },
+ "source_batch": "R11-dahl-dresde",
+ "site": {
+  "place": "Heights south of Dresden Altstadt (Räcknitz / Südvorstadt area), Germany",
+  "observer": {
+   "lat": 51.032,
+   "lon": 13.739,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Geometric resection from the skyline order: Frauenkirche (right) sits to the right of Kreuzkirche (center), while neither Hofkirche nor Hausmannsturm lies between them—both appear closely paired just left of Kreuzkirche. This arrangement occurs only from due south of Dresden Altstadt (~1.5–2.6 km south, near Räcknitz/Südvorstadt). The signature at lower right reads left-to-right, ruling out a horizontally mirrored image.",
+  "sources": [
+   {
+    "url": "https://de.wikipedia.org/wiki/R%C3%A4cknitz",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   901
+  ],
+  "target": {
+   "x": 742.4,
+   "y": 230.4
+  },
+  "horizon_y": 501.7,
+  "azimuth": 1.3,
+  "azimuth_err": 3.5,
+  "how": "Pinhole resection from the four towers at ~51.032°N, 13.739°E fits the azimuths to 0.44° rms (varying from 0.3° to 1.7° over 1.4–2.6 km south of Altstadt), placing the Moon between Kreuzkirche and Frauenkirche nearly due north.",
+  "altitude": 4.5,
+  "altitude_err": 2.0,
+  "landmarks": [
+   {
+    "name": "Hausmannsturm, Residenzschloss",
+    "x": 506.9,
+    "y": 401.9,
+    "height": 212,
+    "lat": 51.053021,
+    "lon": 13.737043,
+    "source": "https://www.openstreetmap.org/way/23057821"
+   },
+   {
+    "name": "Hofkirche (Catholic cathedral), tower",
+    "x": 522.2,
+    "y": 404.4,
+    "height": 195,
+    "lat": 51.053661,
+    "lon": 13.737874,
+    "source": "https://www.openstreetmap.org/way/219674329"
+   },
+   {
+    "name": "Kreuzkirche, tower",
+    "x": 640.0,
+    "y": 424.9,
+    "height": 207,
+    "lat": 51.048748,
+    "lon": 13.738883,
+    "source": "https://www.openstreetmap.org/node/248966496"
+   },
+   {
+    "name": "Frauenkirche, top of lantern",
+    "x": 942.1,
+    "y": 386.5,
+    "height": 203,
+    "lat": 51.051955,
+    "lon": 13.741586,
+    "source": "https://www.openstreetmap.org/way/23040896"
+   }
+  ]
+ },
+ "window": {
+  "start": "1827-01-01",
+  "end": "1827-12-31",
+  "why": "Signed and dated 1827 lower right (KODE BB.M.00393, Bang 548); faint cursive date characters precede '1827 Dahl' but are too low-contrast in the 500 px image to read the day or month reliably.",
+  "sources": [
+   {
+    "url": "https://digitaltmuseum.no/021047904229/dresden-i-maneskinn-maleri",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q57239133",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 1827. Something is written before the year, but it cannot be read in the photograph.",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The two closely paired needle spires at x=198 and x=204 are very schematically drawn; identifying them as Hausmannsturm and Hofkirche fits the exact geometry from the south, though Hofkirche's Baroque belfry is simplified to a thin spire.",
+  "The exact pond in the foreground (south of Dresden) is not documented, leaving the observer's distance south of Altstadt uncertain by ~1 km (affecting altitude by ±2°).",
+  "Faint cursive inscription before '1827 Dahl' cannot be read reliably in the 500 px copy; a higher-resolution photograph may reveal the exact day and month."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://digitaltmuseum.no/021047904229/dresden-i-maneskinn-maleri",
+   "what_it_supports": "KODE Bergen catalog record (BB.M.00393, 1827)"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q57239133",
+   "what_it_supports": "Bang no. 548, dimensions (24 x 33 cm), signature 'JDahl 1827'"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Dresden_by_Moonlight_-_KODE_Art_Museums_and_Composer_Homes_-_BB.M.00393.jpg",
+   "what_it_supports": "Image and inscription visibility"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/23040896",
+   "what_it_supports": "Frauenkirche coordinates and height"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/248966496",
+   "what_it_supports": "Kreuzkirche coordinates"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/219674329",
+   "what_it_supports": "Hofkirche coordinates"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/23057821",
+   "what_it_supports": "Hausmannsturm coordinates and height"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/R%C3%A4cknitz",
+   "what_it_supports": "Coordinates of Räcknitz heights south of Dresden"
+  }
+ ],
+ "headline": "A Moon in the north",
+ "real_sky": {
+  "ut": "1827-10-05T20:30Z",
+  "lat": 51.032,
+  "lon": 13.739,
+  "az": 1,
+  "alt": 9,
+  "fov": 60,
+  "ground": "land",
+  "caption": "The real northern sky from the hills south of Dresden on an evening of full Moon, 5 October 1827. The Moon is behind the viewer."
+ },
+ "assumptions": [
+  "The two thin spires are the Hausmannsturm and the Hofkirche."
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

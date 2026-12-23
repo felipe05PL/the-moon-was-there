@@ -1,0 +1,129 @@
+{
+ "id": "rorbye-citadel-moonlight-1839",
+ "title": "View from the Citadel Ramparts in Copenhagen by Moonlight",
+ "artist": "Martinus Rørbye",
+ "artist_dates": "1803-1848",
+ "year_text": "1839",
+ "museum": "The Metropolitan Museum of Art, New York",
+ "inventory": "2007.164.7",
+ "wikidata": "Q20168233",
+ "page_url": "https://www.metmuseum.org/art/collection/search/438952",
+ "image": {
+  "local": "datos/img/casos/rorbye-citadel-moonlight-1839.jpg",
+  "page": "https://collectionapi.metmuseum.org/public/collection/v1/objects/438952",
+  "licence": "Public domain (Met Open Access, CC0)",
+  "credit": "The Metropolitan Museum of Art, gift of Eugene V. Thaw, 2007"
+ },
+ "category": "undatable",
+ "why_undatable": "The Moon is hidden behind the sentry box, so neither its phase nor its height can be seen, and no diary or work list found records the evening.",
+ "summary": "A soldier and two sailors look out over moonlit water from the ramparts of Copenhagen's citadel. The Moon itself is hidden behind the sentry box. Rørbye left Copenhagen on 29 August 1839, but we cannot single out a night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "lit_side": "not visible (Moon hidden)",
+  "why_phase": "Only the lit clouds and a bright path on the sea are seen.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Seaward rampart of Kastellet, Copenhagen",
+  "country": "Denmark",
+  "observer": {
+   "lat": 55.6917,
+   "lon": 12.5968,
+   "eye_m": 8
+  },
+  "certainty": "weak",
+  "assumption": true,
+  "how_identified": "The museum title names the citadel ramparts; the point on the seaward side is assumed.",
+  "sources": [
+   {
+    "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/438952",
+    "what_it_supports": "Title and date",
+    "seen": "api"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   3405,
+   4000
+  ],
+  "azimuth": 90,
+  "azimuth_err": 45,
+  "altitude": 11,
+  "altitude_err": 8,
+  "how": "Very rough: open water suggests the eastern side; the glitter path and lit clouds place the Moon behind the sentry box, a little above the sea. No landmark could be identified.",
+  "assumption": true
+ },
+ "window": {
+  "start": "1839-01-01",
+  "end": "1839-08-29",
+  "why": "Dated 1839; Rørbye left Copenhagen on 29 August 1839 for Italy and was away until 1841.",
+  "sources": [
+   {
+    "url": "https://roerbye.ktdk.dk/en/chronology/1839",
+    "what_it_supports": "Diary entry: departure 29 August 1839",
+    "seen": "page"
+   },
+   {
+    "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/438952",
+    "what_it_supports": "Date 1839",
+    "seen": "api"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and August 1839 as likely months.",
+   "independent": true,
+   "supports": {
+    "months": [
+     3,
+     4,
+     5,
+     6,
+     8
+    ]
+   },
+   "source": "https://roerbye.ktdk.dk/en/d/rfuk"
+  },
+  {
+   "text": "His own work list, which runs to July 1839, does not mention this picture. It does list an 1828 moonlight view from the citadel rampart, so the scene may rest on memory or older studies.",
+   "independent": true,
+   "source": "https://roerbye.ktdk.dk/en/d/rfuk"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1839",
+  "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/438952"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "Small studio-finished scene; no note about it was found.",
+ "assumptions": [
+  "The view faces east over the water",
+  "The observation, if any, was in 1839"
+ ],
+ "weak_points": [
+  "Moon hidden: phase unknown",
+  "No landmark fixes the direction",
+  "The Met's essay could not be read (only its API was used)"
+ ],
+ "sources": [
+  {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/438952",
+   "what_it_supports": "Object data and public-domain status",
+   "seen": "api"
+  },
+  {
+   "url": "https://roerbye.ktdk.dk/en/d/rfuk",
+   "what_it_supports": "Work list 1826-1839",
+   "seen": "page"
+  },
+  {
+   "url": "https://roerbye.ktdk.dk/en/chronology/1839",
+   "what_it_supports": "Departure 29 August 1839",
+   "seen": "page"
+  }
+ ]
+}

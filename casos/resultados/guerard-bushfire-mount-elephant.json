@@ -1,0 +1,44 @@
+{
+ "id": "guerard-bushfire-mount-elephant",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": -38.235,
+  "lon": 143.12,
+  "start": "1857-03-15",
+  "end": "1857-03-15",
+  "body": "moon",
+  "az": 346,
+  "az_tol": 20.003240059027686,
+  "alt": [
+   8.0,
+   20.0
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "spot_shift_deg": [
+   0.4,
+   0.0
+  ]
+ },
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 0,
+  "expected_by_chance": null,
+  "p_at_least_one": null
+ },
+ "years_searched": 0.0,
+ "confidence": "no_match"
+}

@@ -1,0 +1,1120 @@
+{
+ "id": "monet-soleil-d-hiver-a-lavacourt",
+ "computed_at": "2026-12-23T18:45",
+ "constraint": {
+  "lat": 49.065,
+  "lon": 1.701,
+  "start": "1879-12-01",
+  "end": "1880-01-20",
+  "body": "sun",
+  "az": 238.0,
+  "az_tol": 20.0,
+  "alt": [
+   -0.5,
+   8.5
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 51,
+ "n_after_clues": 51,
+ "lunations": [
+  [
+   "1879-12-01",
+   "1879-12-02",
+   "1879-12-03",
+   "1879-12-04",
+   "1879-12-05",
+   "1879-12-06",
+   "1879-12-07",
+   "1879-12-08",
+   "1879-12-09",
+   "1879-12-10",
+   "1879-12-11",
+   "1879-12-12",
+   "1879-12-13",
+   "1879-12-14",
+   "1879-12-15",
+   "1879-12-16",
+   "1879-12-17",
+   "1879-12-18",
+   "1879-12-19",
+   "1879-12-20",
+   "1879-12-21",
+   "1879-12-22",
+   "1879-12-23",
+   "1879-12-24",
+   "1879-12-25",
+   "1879-12-26",
+   "1879-12-27",
+   "1879-12-28",
+   "1879-12-29",
+   "1879-12-30",
+   "1879-12-31",
+   "1880-01-01",
+   "1880-01-02",
+   "1880-01-03",
+   "1880-01-04",
+   "1880-01-05",
+   "1880-01-06",
+   "1880-01-07",
+   "1880-01-08",
+   "1880-01-09",
+   "1880-01-10",
+   "1880-01-11",
+   "1880-01-12",
+   "1880-01-13",
+   "1880-01-14",
+   "1880-01-15",
+   "1880-01-16",
+   "1880-01-17",
+   "1880-01-18",
+   "1880-01-19",
+   "1880-01-20"
+  ]
+ ],
+ "runs": [
+  [
+   "1879-12-01",
+   "1880-01-20",
+   51
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1880-01-20",
+   "date_julian": "1880-01-08",
+   "lmt_start": "15:26",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:38",
+   "az": 232.7,
+   "alt": 4.11,
+   "sun_alt": 4.1,
+   "phase": 105.2,
+   "illum": 0.63,
+   "minutes": 74,
+   "ut_mid": "1880-01-20T15:55Z",
+   "fit": 0.2,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-19",
+   "date_julian": "1880-01-07",
+   "lmt_start": "15:24",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:36",
+   "az": 232.2,
+   "alt": 4.16,
+   "sun_alt": 4.2,
+   "phase": 94.2,
+   "illum": 0.54,
+   "minutes": 74,
+   "ut_mid": "1880-01-19T15:53Z",
+   "fit": 0.21,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-18",
+   "date_julian": "1880-01-06",
+   "lmt_start": "15:24",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:36",
+   "az": 232.2,
+   "alt": 3.95,
+   "sun_alt": 3.9,
+   "phase": 83.1,
+   "illum": 0.44,
+   "minutes": 74,
+   "ut_mid": "1880-01-18T15:53Z",
+   "fit": 0.23,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-17",
+   "date_julian": "1880-01-05",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:34",
+   "az": 231.7,
+   "alt": 4.0,
+   "sun_alt": 4.0,
+   "phase": 71.8,
+   "illum": 0.34,
+   "minutes": 74,
+   "ut_mid": "1880-01-17T15:51Z",
+   "fit": 0.24,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-15",
+   "date_julian": "1880-01-03",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:30",
+   "az": 230.9,
+   "alt": 4.1,
+   "sun_alt": 4.1,
+   "phase": 48.1,
+   "illum": 0.17,
+   "minutes": 74,
+   "ut_mid": "1880-01-15T15:47Z",
+   "fit": 0.26,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-16",
+   "date_julian": "1880-01-04",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:32",
+   "az": 231.3,
+   "alt": 4.05,
+   "sun_alt": 4.0,
+   "phase": 60.1,
+   "illum": 0.25,
+   "minutes": 74,
+   "ut_mid": "1880-01-16T15:49Z",
+   "fit": 0.26,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-13",
+   "date_julian": "1880-01-01",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:28",
+   "az": 230.4,
+   "alt": 3.97,
+   "sun_alt": 4.0,
+   "phase": 22.8,
+   "illum": 0.04,
+   "minutes": 76,
+   "ut_mid": "1880-01-13T15:45Z",
+   "fit": 0.28,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-14",
+   "date_julian": "1880-01-02",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:30",
+   "az": 230.9,
+   "alt": 3.91,
+   "sun_alt": 3.9,
+   "phase": 35.7,
+   "illum": 0.09,
+   "minutes": 76,
+   "ut_mid": "1880-01-14T15:47Z",
+   "fit": 0.28,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-11",
+   "date_julian": "1879-12-30",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:26",
+   "az": 229.6,
+   "alt": 4.09,
+   "sun_alt": 4.1,
+   "phase": 356.0,
+   "illum": 0.0,
+   "minutes": 78,
+   "ut_mid": "1880-01-11T15:41Z",
+   "fit": 0.3,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-12",
+   "date_julian": "1879-12-31",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:26",
+   "az": 230.0,
+   "alt": 4.03,
+   "sun_alt": 4.0,
+   "phase": 9.6,
+   "illum": 0.01,
+   "minutes": 76,
+   "ut_mid": "1880-01-12T15:43Z",
+   "fit": 0.3,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-01",
+   "date_julian": "1879-11-19",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:06",
+   "az": 229.8,
+   "alt": 3.99,
+   "sun_alt": 4.0,
+   "phase": 210.2,
+   "illum": 0.93,
+   "minutes": 76,
+   "ut_mid": "1879-12-01T15:23Z",
+   "fit": 0.31,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-02",
+   "date_julian": "1879-11-20",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:06",
+   "az": 229.7,
+   "alt": 3.91,
+   "sun_alt": 3.9,
+   "phase": 221.3,
+   "illum": 0.88,
+   "minutes": 76,
+   "ut_mid": "1879-12-02T15:23Z",
+   "fit": 0.32,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-09",
+   "date_julian": "1879-12-28",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:22",
+   "az": 229.2,
+   "alt": 3.99,
+   "sun_alt": 4.0,
+   "phase": 328.5,
+   "illum": 0.07,
+   "minutes": 76,
+   "ut_mid": "1880-01-09T15:39Z",
+   "fit": 0.32,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-10",
+   "date_julian": "1879-12-29",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:24",
+   "az": 229.6,
+   "alt": 3.92,
+   "sun_alt": 3.9,
+   "phase": 342.3,
+   "illum": 0.02,
+   "minutes": 76,
+   "ut_mid": "1880-01-10T15:41Z",
+   "fit": 0.32,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-03",
+   "date_julian": "1879-11-21",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:06",
+   "az": 229.1,
+   "alt": 4.08,
+   "sun_alt": 4.1,
+   "phase": 232.5,
+   "illum": 0.8,
+   "minutes": 78,
+   "ut_mid": "1879-12-03T15:21Z",
+   "fit": 0.33,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-04",
+   "date_julian": "1879-11-22",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:06",
+   "az": 229.0,
+   "alt": 4.02,
+   "sun_alt": 4.0,
+   "phase": 243.9,
+   "illum": 0.72,
+   "minutes": 78,
+   "ut_mid": "1879-12-04T15:21Z",
+   "fit": 0.34,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-05",
+   "date_julian": "1879-11-23",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 228.4,
+   "alt": 4.2,
+   "sun_alt": 4.2,
+   "phase": 255.7,
+   "illum": 0.62,
+   "minutes": 78,
+   "ut_mid": "1879-12-05T15:19Z",
+   "fit": 0.34,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-07",
+   "date_julian": "1879-12-26",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:20",
+   "az": 228.5,
+   "alt": 4.15,
+   "sun_alt": 4.1,
+   "phase": 301.2,
+   "illum": 0.24,
+   "minutes": 78,
+   "ut_mid": "1880-01-07T15:35Z",
+   "fit": 0.34,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-08",
+   "date_julian": "1879-12-27",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:22",
+   "az": 228.9,
+   "alt": 4.07,
+   "sun_alt": 4.1,
+   "phase": 314.8,
+   "illum": 0.15,
+   "minutes": 78,
+   "ut_mid": "1880-01-08T15:37Z",
+   "fit": 0.34,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-06",
+   "date_julian": "1879-11-24",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 228.3,
+   "alt": 4.14,
+   "sun_alt": 4.1,
+   "phase": 267.7,
+   "illum": 0.52,
+   "minutes": 78,
+   "ut_mid": "1879-12-06T15:19Z",
+   "fit": 0.35,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-07",
+   "date_julian": "1879-11-25",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 228.1,
+   "alt": 4.1,
+   "sun_alt": 4.1,
+   "phase": 280.2,
+   "illum": 0.41,
+   "minutes": 78,
+   "ut_mid": "1879-12-07T15:19Z",
+   "fit": 0.36,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-08",
+   "date_julian": "1879-11-26",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 228.0,
+   "alt": 4.06,
+   "sun_alt": 4.1,
+   "phase": 293.1,
+   "illum": 0.3,
+   "minutes": 78,
+   "ut_mid": "1879-12-08T15:19Z",
+   "fit": 0.36,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-05",
+   "date_julian": "1879-12-24",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:18",
+   "az": 228.1,
+   "alt": 4.09,
+   "sun_alt": 4.1,
+   "phase": 274.7,
+   "illum": 0.46,
+   "minutes": 78,
+   "ut_mid": "1880-01-05T15:33Z",
+   "fit": 0.36,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-06",
+   "date_julian": "1879-12-25",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:20",
+   "az": 228.5,
+   "alt": 4.0,
+   "sun_alt": 4.0,
+   "phase": 287.8,
+   "illum": 0.35,
+   "minutes": 80,
+   "ut_mid": "1880-01-06T15:35Z",
+   "fit": 0.36,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-09",
+   "date_julian": "1879-11-27",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 227.8,
+   "alt": 4.03,
+   "sun_alt": 4.0,
+   "phase": 306.5,
+   "illum": 0.2,
+   "minutes": 80,
+   "ut_mid": "1879-12-09T15:19Z",
+   "fit": 0.37,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-03",
+   "date_julian": "1879-12-22",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:16",
+   "az": 227.8,
+   "alt": 4.04,
+   "sun_alt": 4.0,
+   "phase": 249.4,
+   "illum": 0.68,
+   "minutes": 80,
+   "ut_mid": "1880-01-03T15:31Z",
+   "fit": 0.37,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-04",
+   "date_julian": "1879-12-23",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:18",
+   "az": 228.2,
+   "alt": 3.94,
+   "sun_alt": 3.9,
+   "phase": 261.9,
+   "illum": 0.57,
+   "minutes": 80,
+   "ut_mid": "1880-01-04T15:33Z",
+   "fit": 0.37,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-10",
+   "date_julian": "1879-11-28",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 227.7,
+   "alt": 4.01,
+   "sun_alt": 4.0,
+   "phase": 320.2,
+   "illum": 0.12,
+   "minutes": 80,
+   "ut_mid": "1879-12-10T15:19Z",
+   "fit": 0.38,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-11",
+   "date_julian": "1879-11-29",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 227.6,
+   "alt": 3.99,
+   "sun_alt": 4.0,
+   "phase": 334.2,
+   "illum": 0.05,
+   "minutes": 80,
+   "ut_mid": "1879-12-11T15:19Z",
+   "fit": 0.39,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-12",
+   "date_julian": "1879-11-30",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 227.4,
+   "alt": 3.98,
+   "sun_alt": 4.0,
+   "phase": 348.4,
+   "illum": 0.01,
+   "minutes": 80,
+   "ut_mid": "1879-12-12T15:19Z",
+   "fit": 0.39,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-31",
+   "date_julian": "1879-12-19",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:14",
+   "az": 227.6,
+   "alt": 3.9,
+   "sun_alt": 3.9,
+   "phase": 213.6,
+   "illum": 0.92,
+   "minutes": 80,
+   "ut_mid": "1879-12-31T15:29Z",
+   "fit": 0.39,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-01",
+   "date_julian": "1879-12-20",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:14",
+   "az": 227.5,
+   "alt": 4.02,
+   "sun_alt": 4.0,
+   "phase": 225.3,
+   "illum": 0.85,
+   "minutes": 80,
+   "ut_mid": "1880-01-01T15:29Z",
+   "fit": 0.39,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-02",
+   "date_julian": "1879-12-21",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:14",
+   "az": 227.5,
+   "alt": 4.14,
+   "sun_alt": 4.1,
+   "phase": 237.2,
+   "illum": 0.77,
+   "minutes": 78,
+   "ut_mid": "1880-01-02T15:29Z",
+   "fit": 0.39,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-13",
+   "date_julian": "1879-12-01",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 227.3,
+   "alt": 3.98,
+   "sun_alt": 4.0,
+   "phase": 2.5,
+   "illum": 0.0,
+   "minutes": 80,
+   "ut_mid": "1879-12-13T15:19Z",
+   "fit": 0.4,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-29",
+   "date_julian": "1879-12-17",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:12",
+   "az": 227.3,
+   "alt": 3.91,
+   "sun_alt": 3.9,
+   "phase": 190.8,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1879-12-29T15:27Z",
+   "fit": 0.4,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-30",
+   "date_julian": "1879-12-18",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:12",
+   "az": 227.2,
+   "alt": 4.02,
+   "sun_alt": 4.0,
+   "phase": 202.1,
+   "illum": 0.96,
+   "minutes": 80,
+   "ut_mid": "1879-12-30T15:27Z",
+   "fit": 0.4,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-14",
+   "date_julian": "1879-12-02",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 227.2,
+   "alt": 3.98,
+   "sun_alt": 4.0,
+   "phase": 16.5,
+   "illum": 0.02,
+   "minutes": 80,
+   "ut_mid": "1879-12-14T15:19Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-15",
+   "date_julian": "1879-12-03",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 227.1,
+   "alt": 4.0,
+   "sun_alt": 4.0,
+   "phase": 30.1,
+   "illum": 0.07,
+   "minutes": 80,
+   "ut_mid": "1879-12-15T15:19Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-16",
+   "date_julian": "1879-12-04",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 226.9,
+   "alt": 4.01,
+   "sun_alt": 4.0,
+   "phase": 43.3,
+   "illum": 0.14,
+   "minutes": 80,
+   "ut_mid": "1879-12-16T15:19Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-17",
+   "date_julian": "1879-12-05",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 226.8,
+   "alt": 4.04,
+   "sun_alt": 4.0,
+   "phase": 56.1,
+   "illum": 0.22,
+   "minutes": 80,
+   "ut_mid": "1879-12-17T15:19Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-18",
+   "date_julian": "1879-12-06",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:04",
+   "az": 226.7,
+   "alt": 4.07,
+   "sun_alt": 4.1,
+   "phase": 68.5,
+   "illum": 0.32,
+   "minutes": 80,
+   "ut_mid": "1879-12-18T15:19Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-19",
+   "date_julian": "1879-12-07",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:06",
+   "az": 226.6,
+   "alt": 4.1,
+   "sun_alt": 4.1,
+   "phase": 80.4,
+   "illum": 0.42,
+   "minutes": 82,
+   "ut_mid": "1879-12-19T15:19Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-22",
+   "date_julian": "1879-12-10",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:06",
+   "az": 226.7,
+   "alt": 4.03,
+   "sun_alt": 4.0,
+   "phase": 114.3,
+   "illum": 0.71,
+   "minutes": 80,
+   "ut_mid": "1879-12-22T15:21Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-25",
+   "date_julian": "1879-12-13",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:08",
+   "az": 226.8,
+   "alt": 4.01,
+   "sun_alt": 4.0,
+   "phase": 146.8,
+   "illum": 0.92,
+   "minutes": 80,
+   "ut_mid": "1879-12-25T15:23Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-26",
+   "date_julian": "1879-12-14",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:08",
+   "az": 226.7,
+   "alt": 4.09,
+   "sun_alt": 4.1,
+   "phase": 157.7,
+   "illum": 0.96,
+   "minutes": 80,
+   "ut_mid": "1879-12-26T15:23Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-27",
+   "date_julian": "1879-12-15",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:32",
+   "lmt_end": "16:10",
+   "az": 227.0,
+   "alt": 3.95,
+   "sun_alt": 3.9,
+   "phase": 168.6,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1879-12-27T15:25Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-28",
+   "date_julian": "1879-12-16",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:32",
+   "lmt_end": "16:10",
+   "az": 227.0,
+   "alt": 4.04,
+   "sun_alt": 4.0,
+   "phase": 179.6,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1879-12-28T15:25Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-20",
+   "date_julian": "1879-12-08",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:06",
+   "az": 226.5,
+   "alt": 4.15,
+   "sun_alt": 4.1,
+   "phase": 91.9,
+   "illum": 0.52,
+   "minutes": 82,
+   "ut_mid": "1879-12-20T15:19Z",
+   "fit": 0.42,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-21",
+   "date_julian": "1879-12-09",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:06",
+   "az": 226.8,
+   "alt": 3.97,
+   "sun_alt": 4.0,
+   "phase": 103.2,
+   "illum": 0.61,
+   "minutes": 80,
+   "ut_mid": "1879-12-21T15:21Z",
+   "fit": 0.42,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-23",
+   "date_julian": "1879-12-11",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:06",
+   "az": 226.6,
+   "alt": 4.09,
+   "sun_alt": 4.1,
+   "phase": 125.2,
+   "illum": 0.79,
+   "minutes": 80,
+   "ut_mid": "1879-12-23T15:21Z",
+   "fit": 0.42,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-12-24",
+   "date_julian": "1879-12-12",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:08",
+   "az": 226.5,
+   "alt": 4.16,
+   "sun_alt": 4.2,
+   "phase": 136.0,
+   "illum": 0.86,
+   "minutes": 82,
+   "ut_mid": "1879-12-24T15:21Z",
+   "fit": 0.42,
+   "clues_for": [
+    "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze…",
+    "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 52,
+  "expected_by_chance": 45.33,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.14,
+ "confidence": "undatable"
+}

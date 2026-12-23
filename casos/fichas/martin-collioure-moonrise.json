@@ -1,0 +1,123 @@
+{
+ "id": "martin-collioure-moonrise",
+ "wikidata": null,
+ "title": "The Tower of Collioure at Moonrise (La Tour de Collioure, lever de lune)",
+ "artist": "Henri Martin",
+ "year_text": "1923–1924",
+ "museum": null,
+ "page_url": null,
+ "image": {
+  "local": "datos/img/r/wa0002_14606.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A pale full Moon comes up over the sea while the last sunlight still warms the church tower of Collioure. It stands exactly above the tip of the cape that closes the bay, which gives its direction. Henri Martin had just bought a house there. Five evenings of the summers and autumns of 1923 and 1924 fit.",
+ "sky": {
+  "body": "moon",
+  "light": "sunset",
+  "why_phase": "Pale whitish round full (or nearly full) Moon rising in a luminous blue late-afternoon sky directly above the tip of the southern Mediterranean headland, while warm low sunlight from behind/right (west-southwest) illuminates the church bell tower and white lateen sails.",
+  "phase": "full"
+ },
+ "source_batch": "R05-paris-sur",
+ "site": {
+  "place": "Plage Boramar (stony beach just southwest of Église Notre-Dame-des-Anges), Collioure, Pyrénées-Orientales, France",
+  "observer": {
+   "lat": 42.527,
+   "lon": 3.0857,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Martin stands directly on the pebble beach of Plage Boramar with Catalan fishing boats pulled ashore, looking east-northeast past the south wall and cylindrical 30 m bell tower of Église Notre-Dame-des-Anges (left) across the mouth of Collioure bay toward the distant southern coastal headland (Cap Gros / Cap Béar) on the right.",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-des-Anges_de_Collioure",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 189,
+   "y": 68
+  },
+  "horizon_y": 119,
+  "azimuth": 105.0,
+  "azimuth_err": 6.0,
+  "how": "From anywhere along Plage Boramar (42.5263–42.5273°N, 3.0848–3.0858°E), the seaward tip of the southern coastal cape (Cap Gros at 101°–105° and Cap Béar at 104.6°–106.2°) lies at ~104°–106°. The painted Moon center (x=189) sits directly vertically above that exact headland tip at the sea horizon (x=188), pinning its azimuth tightly to ~105° ± 6° regardless of any slight artistic compression between the foreground church tower and the distant cape.",
+  "altitude": 8.0,
+  "altitude_err": 3.0,
+  "landmarks": [
+   {
+    "name": "Église Notre-Dame-des-Anges bell tower apex",
+    "x": 98,
+    "y": 7,
+    "height": 30,
+    "lat": 42.52739,
+    "lon": 3.08658,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-des-Anges_de_Collioure"
+   },
+   {
+    "name": "Cap Béar / Cap Gros seaward headland tip at sea horizon",
+    "x": 188,
+    "lat": 42.5157,
+    "lon": 3.1401,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-des-Anges_de_Collioure"
+   }
+  ]
+ },
+ "window": {
+  "start": "1923-01-01",
+  "end": "1924-12-31",
+  "why": "Sotheby's auction catalog (9 February 2011, 97 x 86 cm, 'La Tour de Collioure, lever de lune') dates the painting to 1923–1924, immediately after Henri Martin bought his house in Collioure in 1923 and began spending summers and autumns there.",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-des-Anges_de_Collioure",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison).",
+   "source": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-des-Anges_de_Collioure",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "after": "1923-01-01",
+    "before": "1924-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Warm golden western sunlight hits the bell tower and Catalan lateen sails while the foreground beach lies in long evening shadow, indicating late afternoon just before sunset.",
+   "source": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-des-Anges_de_Collioure",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The 1923–1924 date comes from Sotheby's auction cataloging rather than an inscription on the canvas.",
+  "Slight horizontal compression between the nearby church tower and the distant cape suggests minor compositional liberties, though the Moon's vertical alignment directly over the cape tip mitigates azimuth error.",
+  "The 256x256 WikiArt image is slightly compressed vertically from the 97x86 cm portrait canvas."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame-des-Anges_de_Collioure",
+   "what_it_supports": "Coordinates (42°31′38.6″N 3°05′11.7″E), architecture, and location of Notre-Dame-des-Anges church on Collioure bay"
+  }
+ ],
+ "artist_dates": "1860-1943",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

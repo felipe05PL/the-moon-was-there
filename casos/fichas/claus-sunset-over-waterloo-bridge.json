@@ -1,0 +1,138 @@
+{
+ "id": "claus-sunset-over-waterloo-bridge",
+ "wikidata": "Q131932198",
+ "title": "Sunset over Waterloo Bridge",
+ "artist": "Emile Claus",
+ "year_text": "1916 (Wikidata Q131932198 links related 1918 variant)",
+ "museum": "Private collection",
+ "page_url": "https://www.wikidata.org/wiki/Q131932198",
+ "image": {
+  "local": "datos/img/r/wa0003_5341.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Private collection, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Emile Claus spent the First World War in London and painted the Thames again and again from a fourth-floor studio on the Embankment. Here the Sun hangs over the old Waterloo Bridge. The bare trees and the height of the Sun leave February and early March, or the first days of November, in three possible years.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Crisp, bright pale-yellow circular Sun disc surrounded by a fiery orange-gold glow high over the arches of Old Waterloo Bridge, with a vivid golden reflection shining through the first river arch; unmistakably the late-afternoon winter Sun in London haze. In the 256x256 WikiArt image the Sun disc is slightly wider than tall (~24x20 px), indicating horizontal stretching of a vertical portrait canvas."
+ },
+ "source_batch": "R01-monet-londres",
+ "site": {
+  "place": "Mowbray House, 4th-floor tower studio (corner of Norfolk Street and Victoria Embankment, beside Temple Station), London",
+  "observer": {
+   "lat": 51.5111,
+   "lon": -0.1139,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "During his WWI exile in London, Emile Claus rented a 4th-floor tower studio in Mowbray House on Norfolk Street and Victoria Embankment (demolished in the 1970s), overlooking Temple Station (visible in lower right corner), the Embankment trees, and Old Waterloo Bridge; he described this exact view in The Studio (May 1917), 'The Thames from my Tower Windows'.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q131932198",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 118,
+   "y": 79
+  },
+  "horizon_y": 159,
+  "azimuth": 237.0,
+  "azimuth_err": 5.0,
+  "how": "From Mowbray House (51.5111, -0.1139), Old Waterloo Bridge's 9 arches (36.6 m spans, 6.1 m piers; northernmost arch spanning Victoria Embankment) place Pier 1 (Embankment river wall, x=170) at ~243.8 deg, Pier 2 (x=103) at ~234.9 deg, and Pier 3 (x=36) at ~227.2 deg (~7.5-8.8 px/deg). Interpolating the Sun disc center at x=118 (15 px right of Pier 2) gives 236.9 deg; +/-5 deg error accounts for approximate Mowbray House window position and interpolated old-bridge pier coordinates.",
+  "altitude": 12.5,
+  "altitude_err": 3.5,
+  "landmarks": [
+   {
+    "name": "Old Waterloo Bridge, Pier 1 (at Victoria Embankment river wall)",
+    "x": 170,
+    "y": 166,
+    "height": 15,
+    "lat": 51.5101,
+    "lon": -0.1171,
+    "source": "https://en.wikipedia.org/wiki/Waterloo_Bridge"
+   },
+   {
+    "name": "Old Waterloo Bridge, Pier 2 (first river pier south of Embankment)",
+    "x": 103,
+    "y": 166,
+    "height": 15,
+    "lat": 51.5097,
+    "lon": -0.117,
+    "source": "https://en.wikipedia.org/wiki/Waterloo_Bridge"
+   },
+   {
+    "name": "Old Waterloo Bridge, Pier 3 (second river pier south of Embankment)",
+    "x": 36,
+    "y": 166,
+    "height": 15,
+    "lat": 51.5093,
+    "lon": -0.117,
+    "source": "https://en.wikipedia.org/wiki/Waterloo_Bridge"
+   }
+  ]
+ },
+ "window": {
+  "start": "1916-01-01",
+  "end": "1918-11-30",
+  "why": "Claus took his 4th-floor Mowbray House studio by 1916, exhibited his Thames series 'Réverbérations sur la Tamise' at the Goupil Gallery in May-June 1917, and remained in London until returning to Belgium in late 1918. WikiArt dates this canvas 1916, whereas Wikidata Q131932198 links a related 1918 version ('Londen 18'); keeping 1916-1918 covers both.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q131932198",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees lining Victoria Embankment in the lower foreground are completely leafless (bare winter branches), pointing to late autumn or winter (November-March).",
+   "source": "https://www.wikidata.org/wiki/Q131932198",
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Claus's Mowbray House Thames series was published in The Studio (May 1917) and exhibited at the Goupil Gallery, London (May-June 1917); if this canvas is indeed the 1916 work, it was painted in 1916 (before May 1917).",
+   "source": "https://www.wikidata.org/wiki/Q131932198",
+   "supports": {
+    "after": "1916-01-01",
+    "before": "1918-11-30"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Private collection work with unrecorded exact dimensions; WikiArt dates it 1916 while Wikidata Q131932198 is titled 'Sunset over the Thames, Waterloo Bridge' (1918, 92x72 cm).",
+  "WikiArt 256x256 image is distorted from a vertical portrait format, adding altitude uncertainty (+/-3.5 deg).",
+  "Mowbray House (demolished 1970s) and Old Waterloo Bridge (demolished 1930s) no longer exist; pier positions were interpolated from historical dimensions."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q131932198",
+   "what_it_supports": "Wikidata record for Emile Claus's Waterloo Bridge sunset"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Waterloo_Bridge",
+   "what_it_supports": "Old Waterloo Bridge 9-arch geometry (36.6 m spans), location, and demolition"
+  }
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

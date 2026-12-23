@@ -1,0 +1,154 @@
+{
+ "id": "guerard-bushfire-mount-elephant",
+ "title": "Bush fire between Mount Elephant and Timboon",
+ "artist": "Eugene von Guerard",
+ "artist_dates": "1811-1901",
+ "year_text": "1859",
+ "museum": "Art Gallery of Ballarat",
+ "wikidata": "Q74832709",
+ "page_url": "https://www.wikidata.org/wiki/Q74832709",
+ "image": {
+  "local": "datos/img/casos/guerard-bushfire-mount-elephant.jpg",
+  "commons_file": "Eugene von Guerard - Bush fire between Mount Elephant and Timboon, 1857.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eugene_von_Guerard_-_Bush_fire_between_Mount_Elephant_and_Timboon,_1857.jpg",
+  "licence": "Public domain",
+  "credit": "Eugene von Guerard, Art Gallery of Ballarat (via Wikimedia Commons)"
+ },
+ "category": "impossible",
+ "summary": "Von Guérard noted this grass fire in his sketchbook on 15 March 1857 and painted it two years later. That week the Moon was past full, 93 percent lit falling to 62, and in the evening it was still below the horizon or low in the east. The picture shows it full, to the north, in an evening sky.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "whole disc",
+  "why_phase": "Plain round disc high in a still blue-green sky, upper centre.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Rise near Camperdown (crater lakes / Basin Banks area), looking roughly north to Mount Elephant",
+  "country": "Australia",
+  "observer": {
+   "lat": -38.235,
+   "lon": 143.12,
+   "eye_m": 30
+  },
+  "certainty": "weak",
+  "how_identified": "Title places the fire between Mount Elephant and Timboon; sketchbook leaves of 14-17 March 1857 are from Basin Banks and Timboon/Camperdown. The exact rise is not identified (assumption).",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/2023id_/https://archival.sl.nsw.gov.au/Details/archive/110332621",
+    "what_it_supports": "Contents list of sketchbook XXVI: places and dates (archived catalogue page)",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   785
+  ],
+  "target": {
+   "x": 548,
+   "y": 193
+  },
+  "horizon_y": 460,
+  "horizon_how": "Far edge of the flat plain",
+  "landmarks": [
+   {
+    "name": "Mount Elephant (identified from the title and profile, assumption)",
+    "x": 1080,
+    "y": 448,
+    "lat": -37.961,
+    "lon": 143.198,
+    "height": 380,
+    "source": "https://en.wikipedia.org/wiki/Mount_Elephant",
+    "assumption": true
+   }
+  ],
+  "azimuth": 346,
+  "azimuth_err": 20,
+  "altitude": 14,
+  "altitude_err": 6,
+  "how": "Bearing observer to Mount Elephant is about 12 degrees (simple geometry from assumed observer). The Moon is 532 px left of the hill; with an assumed horizontal field of 45-90 degrees that is 19-43 degrees. Altitude from pixel height over the horizon with the same field.",
+  "assumption": true
+ },
+ "window": {
+  "start": "1857-03-15",
+  "end": "1857-03-15",
+  "why": "Sketchbook: leaf 10, headed 15 March 57, notes a grass fire ('Grasfeier') of/from Mr Ware's station; the bush-fire watercolour entry at leaf 18 carries 17 March and 15 March 57. If the engine rejects the day, the wider stay with leaves from this district is 13-17 March 1857.",
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/2023id_/https://archival.sl.nsw.gov.au/Details/archive/110332621",
+    "what_it_supports": "ff. 5-18: dates 13-17 March 1857, grass fire note, bush-fire watercolour",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Sketchbook XXVI f. 10, 15 March 57: 'Grasfeier von Mr Wares Station' (grass fire).",
+   "independent": true,
+   "source": "https://web.archive.org/web/2023id_/https://archival.sl.nsw.gov.au/Details/archive/110332621",
+   "supports": {
+    "after": "1857-03-15",
+    "before": "1857-03-15"
+   }
+  },
+  {
+   "text": "f. 18: watercolour of bush fire on the horizon over a dark plain; entry carries 17 March 57 and 15 March 57.",
+   "independent": false,
+   "source": "https://web.archive.org/web/2023id_/https://archival.sl.nsw.gov.au/Details/archive/110332621"
+  },
+  {
+   "text": "A later account says he witnessed the large bushfire of March 1857 and painted it in 1859 for John Lang Currie.",
+   "independent": false,
+   "source": "https://www.artistsfootsteps.com/html/vonGuerard_LarraHomestead.htm"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1859",
+  "source": "https://www.pubhist.com/w3481"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Painted two years later, from dated sketches.",
+ "assumptions": [
+  "The sketchbook grass fire is the fire in the oil",
+  "The small hill at right is Mount Elephant",
+  "Observer near Camperdown"
+ ],
+ "weak_points": [
+  "The direction of view rests on identifying the hill as Mount Elephant, as the title says.",
+  "We could not see the sketches themselves."
+ ],
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/2023id_/https://archival.sl.nsw.gov.au/Details/archive/110332621",
+   "what_it_supports": "Sketchbook XXVI contents",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.sl.nsw.gov.au/node/161416",
+   "what_it_supports": "Sketchbook record, call number DGB 16/vol. 5",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mount_Elephant",
+   "what_it_supports": "Coordinates and height of Mount Elephant",
+   "seen": "snippet"
+  }
+ ],
+ "headline": "The fire was real, the Moon was not",
+ "why_undatable": "The sketchbook dates the fire to 15 March 1857. That evening the Moon had not risen, and it was no longer full.",
+ "real_sky": {
+  "ut": "1857-03-15T12:27Z",
+  "lat": -38.2,
+  "lon": 143.1,
+  "az": 75,
+  "alt": 14,
+  "fov": 75,
+  "caption": "The real sky on 15 March 1857 at ten in the evening, looking east: a waning Moon.",
+  "ground": "land"
+ }
+}

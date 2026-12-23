@@ -1,0 +1,132 @@
+{
+ "id": "drachmann-skagen-1907",
+ "title": "Skagen Beach with a Figure in Moonlight",
+ "artist": "Holger Drachmann",
+ "artist_dates": "1846–1908",
+ "year_text": "10 January 1907",
+ "museum": "Private collection (sold 2005)",
+ "wikidata": "Q117599700",
+ "page_url": "https://www.wikidata.org/wiki/Q117599700",
+ "image": {
+  "local": "datos/img/casos/drachmann-grande.jpg",
+  "commons_file": "Holger Drachmann - Strandparti fra Skagen Strand med figur i måneskin - 1907.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Holger_Drachmann_-_Strandparti_fra_Skagen_Strand_med_figur_i_måneskin_-_1907.png",
+  "licence": "Public domain (artist died 1908)",
+  "credit": "Bruun Rasmussen auction photo, via Wikimedia Commons"
+ },
+ "category": "confirmed",
+ "inscribed_date": "1907-01-10",
+ "inscribed_date_alternative": "1907-01-18",
+ "summary": "The auction house and Commons read the date as 18 January. Up close it is a 10: a crack in the paint runs through the 0 and makes it look like an 8. The Moon agrees. Drachmann painted a thin crescent lit on the left, which is a Moon before sunrise. On 10 January that Moon stood over Skagen at dawn. On the 18th it was lit on the right, in the evening.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waning",
+  "light": "dusk_or_night",
+  "lit_side": "lower left",
+  "why_phase": "Thin crescent, lit on the left and lower left: the Moon of the last days before new Moon, seen before sunrise.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "beach near Skagen lighthouse",
+  "country": "Denmark",
+  "observer": {
+   "lat": 57.73,
+   "lon": 10.62,
+   "eye_m": 3,
+   "assumption": true
+  },
+  "certainty": "weak",
+  "how_identified": "Inscription says Skagen; a tall lit lighthouse resembles the Grey Lighthouse (Grå Fyr). The viewpoint was not worked out.",
+  "sources": [
+   {
+    "url": "https://bruun-rasmussen.dk/m/lots/1185BE719F1C",
+    "what_it_supports": "title, inscription, size",
+    "seen": "page"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Gr%C3%A5+Fyr,+Skagen",
+    "what_it_supports": "lighthouse position 57.7355 N 10.6304 E",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   710,
+   500
+  ],
+  "target": {
+   "x": 488,
+   "y": 51
+  },
+  "horizon_y": 333,
+  "horizon_how": "sea horizon",
+  "bright_limb_deg_below_left": 29,
+  "landmarks": [
+   {
+    "name": "lighthouse, taken to be Grå Fyr",
+    "x": 166,
+    "y": 273,
+    "lat": 57.7355,
+    "lon": 10.6304,
+    "assumption": true,
+    "source": "https://nominatim.openstreetmap.org/search?q=Gr%C3%A5+Fyr,+Skagen"
+   }
+  ],
+  "how": "Only one landmark, so no direction is given. Pixels refer to the 710x500 auction photo."
+ },
+ "window": {
+  "start": "1907-01-01",
+  "end": "1907-01-31",
+  "why": "Inscription reads January 1907.",
+  "sources": []
+ },
+ "clues": [
+  {
+   "text": "Signed and dated by the artist: \"Holger Drachmann 10 Januar Skagen 1907\". Read on a photograph 1,737 pixels wide.",
+   "independent": true,
+   "source": "https://commons.wikimedia.org/wiki/File:Holger_Drachmann_-_Strandparti_fra_Skagen_Strand_med_figur_i_måneskin_-_1907.png"
+  }
+ ],
+ "painted_from_nature": "unknown",
+ "why_nature": "Small oil on a cigar-box lid; the date suggests a quick record, not proof.",
+ "assumptions": [
+  "The lighthouse is Skagen's Grey Lighthouse"
+ ],
+ "weak_points": [
+  "We looked at the date again only because the Moon did not agree with the 18th, so this is not a blind test.",
+  "The direction does not fit. If the lighthouse is the Grey Lighthouse, this view looks north-east, and the real Moon was in the south-south-east. He may have moved it.",
+  "He may have written the day he painted it, not the day he saw it.",
+  "The date is painted in thin strokes over damaged paint."
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Holger_Drachmann_-_Strandparti_fra_Skagen_Strand_med_figur_i_måneskin_-_1907.png",
+   "what_it_supports": "image, licence, title and inscription as catalogued",
+   "seen": "page"
+  },
+  {
+   "url": "https://bruun-rasmussen.dk/m/lots/1185BE719F1C",
+   "what_it_supports": "auction 2005: reads '18. Januar, Skagen 1907'",
+   "seen": "page"
+  },
+  {
+   "url": "https://img.bruun-rasmussen.dk/g/BRFull/Vejle/103/103-007893_750x500.jpg",
+   "what_it_supports": "photo used for reading and measuring",
+   "seen": "data"
+  }
+ ],
+ "already_dated": null,
+ "date": "1907-01-10",
+ "headline": "10 January 1907, not the 18th",
+ "real_sky": {
+  "ut": "1907-01-10T06:30Z",
+  "lat": 57.728,
+  "lon": 10.6,
+  "az": 150,
+  "alt": 13,
+  "fov": 62,
+  "ground": "water",
+  "caption": "The real sky over Skagen on the morning of 10 January 1907, looking south-south-east."
+ }
+}

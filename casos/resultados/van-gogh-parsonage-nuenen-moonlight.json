@@ -1,0 +1,113 @@
+{
+ "id": "van-gogh-parsonage-nuenen-moonlight",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 51.47634,
+  "lon": 5.5516,
+  "start": "1885-10-01",
+  "end": "1885-11-23",
+  "body": "moon",
+  "az": 300,
+  "az_tol": 15,
+  "alt": [
+   1.7999999999999998,
+   13.8
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 3,
+ "n_after_clues": 3,
+ "lunations": [
+  [
+   "1885-11-21",
+   "1885-11-22",
+   "1885-11-23"
+  ]
+ ],
+ "runs": [
+  [
+   "1885-11-21",
+   "1885-11-23",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1885-11-23",
+   "date_julian": "1885-11-11",
+   "lmt_start": "07:02",
+   "lmt_mid": "07:18",
+   "lmt_end": "07:32",
+   "az": 288.2,
+   "alt": 7.0,
+   "sun_alt": -2.0,
+   "phase": 192.0,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1885-11-23T06:55Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Trees are bare",
+    "Van Gogh left Nuenen on 24 November 1885"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1885-11-22",
+   "date_julian": "1885-11-10",
+   "lmt_start": "06:10",
+   "lmt_mid": "06:28",
+   "lmt_end": "06:46",
+   "az": 288.4,
+   "alt": 4.22,
+   "sun_alt": -8.9,
+   "phase": 178.0,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1885-11-22T06:05Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Trees are bare",
+    "Van Gogh left Nuenen on 24 November 1885"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1885-11-21",
+   "date_julian": "1885-11-09",
+   "lmt_start": "05:26",
+   "lmt_mid": "05:30",
+   "lmt_end": "05:32",
+   "az": 285.9,
+   "alt": 2.24,
+   "sun_alt": -17.4,
+   "phase": 164.3,
+   "illum": 0.98,
+   "minutes": 8,
+   "ut_mid": "1885-11-21T05:07Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Trees are bare",
+    "Van Gogh left Nuenen on 24 November 1885",
+    "About 20 November he wrote that the cold had stopped outdoor work. That speaks against painting outside after that day, not against seeing the Moon"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 52,
+  "expected_by_chance": 14.31,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.15,
+ "confidence": "probable"
+}

@@ -1,0 +1,86 @@
+{
+ "id": "kroyer-summer-evening-skagen-1899",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 57.718,
+  "lon": 10.595,
+  "start": "1899-06-01",
+  "end": "1899-08-31",
+  "body": "moon",
+  "az": 195,
+  "az_tol": 15,
+  "alt": [
+   0,
+   12
+  ],
+  "phase": 90,
+  "phase_tol": 22,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 2,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [
+  {
+   "date": "1899-08-15",
+   "date_julian": "1899-08-03",
+   "lmt_start": "19:42",
+   "lmt_mid": "20:24",
+   "lmt_end": "21:04",
+   "az": 201.0,
+   "alt": 5.77,
+   "sun_alt": -4.7,
+   "phase": 106.4,
+   "illum": 0.64,
+   "minutes": 84,
+   "ut_mid": "1899-08-15T19:41Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Letter of 22 June 1899: lovely recent evenings with the Moon mirrored in a still sea; wind began the previous day",
+    "Letter of 14 July 1899: exceptional summer, children bathing after sunset",
+    "Signed 'Skagen 1899'; sent to Copenhagen at end of October 1899"
+   ],
+   "clues_against": [
+    "Oil study of the same scene with the Moon is signed 'Skagen Juli-99' (the Moon may have been observed for it)"
+   ]
+  },
+  {
+   "date": "1899-08-14",
+   "date_julian": "1899-08-02",
+   "lmt_start": "19:46",
+   "lmt_mid": "19:56",
+   "lmt_end": "20:06",
+   "az": 207.5,
+   "alt": 5.92,
+   "sun_alt": -1.3,
+   "phase": 93.7,
+   "illum": 0.53,
+   "minutes": 22,
+   "ut_mid": "1899-08-14T19:13Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Letter of 22 June 1899: lovely recent evenings with the Moon mirrored in a still sea; wind began the previous day",
+    "Letter of 14 July 1899: exceptional summer, children bathing after sunset",
+    "Signed 'Skagen 1899'; sent to Copenhagen at end of October 1899"
+   ],
+   "clues_against": [
+    "Oil study of the same scene with the Moon is signed 'Skagen Juli-99' (the Moon may have been observed for it)"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 11,
+  "expected_by_chance": 4.67,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.25,
+ "confidence": "no_match"
+}

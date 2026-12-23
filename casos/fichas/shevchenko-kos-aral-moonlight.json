@@ -1,0 +1,153 @@
+{
+ "artist": "Taras Shevchenko",
+ "artist_dates": "1814-1861",
+ "already_dated": null,
+ "id": "shevchenko-kos-aral-moonlight",
+ "title": "Moonlit night at Kos-Aral",
+ "year_text": "1848-1849",
+ "museum": "Taras Shevchenko National Museum, Kyiv",
+ "inventory": "g-792",
+ "page_url": "https://t-shevchenko.name/en/Painting/1848-49/MoonlitNightAtKos-Aral.html",
+ "image": {
+  "local": "datos/img/casos/shevchenko-kos-aral-moonlight.jpg",
+  "commons_file": "1848_09_26_-_-30_-_Moonlit_night_on_Kosaral_-_Shevchenko_-.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:1848_09_26_-_-30_-_Moonlit_night_on_Kosaral_-_Shevchenko_-.jpg",
+  "licence": "Public domain (artist died 1861)",
+  "credit": "Taras Shevchenko, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A round, low Moon over open water, with moored schooners and reeds, seen from the Kos-Aral shore where the Aral Sea survey expedition wintered. The artist's stay and the ice limit the season, but the direction of the view is not known.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "whole disc",
+  "why_phase": "Painted as a complete circle, warm orange, low over the water with a reflection; disc about 61 px of 1280 (much enlarged)."
+ },
+ "site": {
+  "place": "Kos-Aral, mouth of the Syr Darya",
+  "country": "Kazakhstan",
+  "observer": {
+   "lat": 46.0236,
+   "lon": 61.0042,
+   "eye_m": 3
+  },
+  "certainty": "probable",
+  "how_identified": "Catalogue places it at Kos-Aral (a pencil note 'Kos-Aral' was once on the mount). Coordinates are those of the former island, not of the exact spot.",
+  "sources": [
+   {
+    "url": "http://litopys.org.ua/shevchenko/shev8033.htm",
+    "what_it_supports": "Academic catalogue vol. 8 no. 33: Kos-Aral, 6 Oct 1848 - 6 May 1849 (Julian), pencil note",
+    "seen": "page"
+   },
+   {
+    "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D0%B0%D1%80%D0%B0%D0%BB_(%D0%BE%D1%81%D1%82%D1%80%D1%96%D0%B2)",
+    "what_it_supports": "Island coordinates 46.02361 N 61.00417 E; fort on the spit",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   665
+  ],
+  "target": {
+   "x": 687,
+   "y": 380
+  },
+  "horizon_y": 460,
+  "horizon_how": "Far shoreline across the water.",
+  "altitude": 3.3,
+  "altitude_err": 3,
+  "how": "No azimuth: viewpoint bearing and distant hills not identified. Altitude from (460-380) px assuming a 50 deg horizontal field (assumption)."
+ },
+ "window": {
+  "start": "1848-10-08",
+  "end": "1849-05-18",
+  "why": "Schooner moored at Kos-Aral 26 Sep 1848 (catalogue says 6 Oct) to 6 May 1849, Julian. Sources use the Julian calendar; all dates here are Gregorian (Julian + 12 days).",
+  "sources": [
+   {
+    "url": "http://litopys.org.ua/shevchenko/shev8033.htm",
+    "what_it_supports": "Catalogue date range",
+    "seen": "page"
+   },
+   {
+    "url": "http://litopys.org.ua/shevchenko/litzhur11.htm",
+    "what_it_supports": "Schooner moored at the Kos-Aral bay 26 Sep 1848; wintered until 6 May 1849; artist at Raim from end January to April",
+    "seen": "page"
+   }
+  ]
+ },
+ "extra_windows": [
+  {
+   "start": "1849-10-04",
+   "end": "1849-10-17",
+   "why": "Outside the catalogue range: both schooners back at the wintering place 22 Sep 1849 Julian, artist left for Raim at the end of September. Run as an alternative.",
+   "assumption": true,
+   "source": "http://litopys.org.ua/shevchenko/litzhur11.htm"
+  }
+ ],
+ "clues": [
+  {
+   "text": "Open water and standing reeds, no ice. A source says ice lasted November to April 1848/49 and bays froze before 20 October (Julian).",
+   "independent": true,
+   "supports": {
+    "months": [
+     10,
+     11,
+     4,
+     5
+    ]
+   },
+   "source": "https://www.vokrugsveta.ru/vs/article/1858/"
+  },
+  {
+   "text": "Artist was at Raim, not Kos-Aral, from the end of January to April 1849 (Julian).",
+   "independent": true,
+   "supports": {
+    "months": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     4,
+     5
+    ]
+   },
+   "source": "http://litopys.org.ua/shevchenko/litzhur11.htm"
+  }
+ ],
+ "painted_from_nature": "unknown",
+ "why_nature": "No statement found. Night colour was probably finished by day or from memory (assumption).",
+ "assumptions": [
+  "The Moon is full or nearly so.",
+  "Altitude assumes a 50 deg field of view.",
+  "The dated scene falls within the catalogue's stay."
+ ],
+ "weak_points": [
+  "No direction of view, so rising and setting full moons and several months all fit.",
+  "The catalogue date is only the length of the stay.",
+  "Summer 1849 calls at Kos-Aral (late June, Julian) and late September 1849 fall outside the catalogue range.",
+  "Disc size and height may be artistic.",
+  "The schooners have not been matched to a documented mooring."
+ ],
+ "sources": [
+  {
+   "url": "https://t-shevchenko.name/en/Painting/1848-49/MoonlitNightAtKos-Aral.html",
+   "what_it_supports": "Catalogue text, size, inventory",
+   "seen": "page"
+  },
+  {
+   "url": "http://litopys.org.ua/shevchenko/litzhur11.htm",
+   "what_it_supports": "Dated chronicle of the expedition after Butakov's log",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.vokrugsveta.ru/vs/article/1858/",
+   "what_it_supports": "Ice season 1848/49",
+   "seen": "page"
+  }
+ ]
+}

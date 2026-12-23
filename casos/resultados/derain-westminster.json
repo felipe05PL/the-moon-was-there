@@ -1,0 +1,4556 @@
+{
+ "id": "derain-westminster",
+ "computed_at": "2026-12-23T18:45",
+ "constraint": {
+  "lat": 51.4985,
+  "lon": -0.1194,
+  "start": "1906-03-01",
+  "end": "1907-02-28",
+  "body": "sun",
+  "az": 278.5,
+  "az_tol": 34.57224320173626,
+  "alt": [
+   12.527369131940885,
+   29.672630868059116
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 278.5,
+  "alt": 21.1,
+  "az_err": 2.4,
+  "alt_err": 1.2,
+  "fit_rms_deg": 2.4,
+  "scale_px_per_deg": 27.86,
+  "field_of_view_deg": 43.7,
+  "residuals_deg": [
+   2.4,
+   -2.4
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 214,
+ "n_after_clues": 54,
+ "lunations": [
+  [
+   "1906-03-08",
+   "1906-03-09",
+   "1906-03-10",
+   "1906-03-11",
+   "1906-03-12",
+   "1906-03-13",
+   "1906-03-14",
+   "1906-03-15",
+   "1906-03-16",
+   "1906-03-17",
+   "1906-03-18",
+   "1906-03-19",
+   "1906-03-20",
+   "1906-03-21",
+   "1906-03-22",
+   "1906-03-23",
+   "1906-03-24",
+   "1906-03-25",
+   "1906-03-26",
+   "1906-03-27",
+   "1906-03-28",
+   "1906-03-29",
+   "1906-03-30",
+   "1906-03-31",
+   "1906-04-01",
+   "1906-04-02",
+   "1906-04-03",
+   "1906-04-04",
+   "1906-04-05",
+   "1906-04-06",
+   "1906-04-07",
+   "1906-04-08",
+   "1906-04-09",
+   "1906-04-10",
+   "1906-04-11",
+   "1906-04-12",
+   "1906-04-13",
+   "1906-04-14",
+   "1906-04-15",
+   "1906-04-16",
+   "1906-04-17",
+   "1906-04-18",
+   "1906-04-19",
+   "1906-04-20",
+   "1906-04-21",
+   "1906-04-22",
+   "1906-04-23",
+   "1906-04-24",
+   "1906-04-25",
+   "1906-04-26",
+   "1906-04-27",
+   "1906-04-28",
+   "1906-04-29",
+   "1906-04-30"
+  ]
+ ],
+ "runs": [
+  [
+   "1906-03-08",
+   "1906-04-30",
+   54
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1906-04-30",
+   "date_julian": "1906-04-17",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:50",
+   "az": 267.4,
+   "alt": 20.94,
+   "sun_alt": 20.9,
+   "phase": 77.4,
+   "illum": 0.39,
+   "minutes": 112,
+   "ut_mid": "1906-04-30T16:56Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-29",
+   "date_julian": "1906-04-16",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:48",
+   "az": 266.8,
+   "alt": 21.03,
+   "sun_alt": 21.0,
+   "phase": 66.1,
+   "illum": 0.3,
+   "minutes": 112,
+   "ut_mid": "1906-04-29T16:54Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-28",
+   "date_julian": "1906-04-15",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:46",
+   "az": 266.1,
+   "alt": 21.12,
+   "sun_alt": 21.1,
+   "phase": 54.9,
+   "illum": 0.21,
+   "minutes": 110,
+   "ut_mid": "1906-04-28T16:52Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-27",
+   "date_julian": "1906-04-14",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:46",
+   "az": 265.9,
+   "alt": 20.9,
+   "sun_alt": 20.9,
+   "phase": 44.0,
+   "illum": 0.14,
+   "minutes": 112,
+   "ut_mid": "1906-04-27T16:52Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-26",
+   "date_julian": "1906-04-13",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:44",
+   "az": 265.2,
+   "alt": 20.99,
+   "sun_alt": 21.0,
+   "phase": 33.1,
+   "illum": 0.08,
+   "minutes": 112,
+   "ut_mid": "1906-04-26T16:50Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-25",
+   "date_julian": "1906-04-12",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:42",
+   "az": 264.5,
+   "alt": 21.08,
+   "sun_alt": 21.1,
+   "phase": 22.2,
+   "illum": 0.04,
+   "minutes": 112,
+   "ut_mid": "1906-04-25T16:48Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-24",
+   "date_julian": "1906-04-11",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:46",
+   "lmt_end": "17:40",
+   "az": 263.9,
+   "alt": 21.16,
+   "sun_alt": 21.2,
+   "phase": 11.2,
+   "illum": 0.01,
+   "minutes": 112,
+   "ut_mid": "1906-04-24T16:46Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-23",
+   "date_julian": "1906-04-10",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:46",
+   "lmt_end": "17:40",
+   "az": 263.6,
+   "alt": 20.93,
+   "sun_alt": 20.9,
+   "phase": 0.3,
+   "illum": 0.0,
+   "minutes": 112,
+   "ut_mid": "1906-04-23T16:46Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-22",
+   "date_julian": "1906-04-09",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:44",
+   "lmt_end": "17:38",
+   "az": 262.9,
+   "alt": 21.01,
+   "sun_alt": 21.0,
+   "phase": 349.3,
+   "illum": 0.01,
+   "minutes": 112,
+   "ut_mid": "1906-04-22T16:44Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-21",
+   "date_julian": "1906-04-08",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:42",
+   "lmt_end": "17:36",
+   "az": 262.3,
+   "alt": 21.09,
+   "sun_alt": 21.1,
+   "phase": 338.2,
+   "illum": 0.04,
+   "minutes": 112,
+   "ut_mid": "1906-04-21T16:42Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-20",
+   "date_julian": "1906-04-07",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:40",
+   "lmt_end": "17:34",
+   "az": 261.6,
+   "alt": 21.16,
+   "sun_alt": 21.2,
+   "phase": 327.0,
+   "illum": 0.08,
+   "minutes": 112,
+   "ut_mid": "1906-04-20T16:40Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-19",
+   "date_julian": "1906-04-06",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:38",
+   "lmt_end": "17:34",
+   "az": 260.9,
+   "alt": 21.24,
+   "sun_alt": 21.2,
+   "phase": 315.6,
+   "illum": 0.14,
+   "minutes": 114,
+   "ut_mid": "1906-04-19T16:38Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-18",
+   "date_julian": "1906-04-05",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:36",
+   "lmt_end": "17:32",
+   "az": 260.2,
+   "alt": 21.3,
+   "sun_alt": 21.3,
+   "phase": 304.1,
+   "illum": 0.22,
+   "minutes": 114,
+   "ut_mid": "1906-04-18T16:36Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-17",
+   "date_julian": "1906-04-04",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:36",
+   "lmt_end": "17:30",
+   "az": 259.9,
+   "alt": 21.07,
+   "sun_alt": 21.1,
+   "phase": 292.3,
+   "illum": 0.31,
+   "minutes": 112,
+   "ut_mid": "1906-04-17T16:36Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-16",
+   "date_julian": "1906-04-03",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:28",
+   "az": 259.2,
+   "alt": 21.13,
+   "sun_alt": 21.1,
+   "phase": 280.3,
+   "illum": 0.41,
+   "minutes": 112,
+   "ut_mid": "1906-04-16T16:34Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-15",
+   "date_julian": "1906-04-02",
+   "lmt_start": "15:36",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:28",
+   "az": 258.5,
+   "alt": 21.19,
+   "sun_alt": 21.2,
+   "phase": 267.9,
+   "illum": 0.52,
+   "minutes": 114,
+   "ut_mid": "1906-04-15T16:32Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-14",
+   "date_julian": "1906-04-01",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:26",
+   "az": 257.8,
+   "alt": 21.25,
+   "sun_alt": 21.3,
+   "phase": 255.1,
+   "illum": 0.63,
+   "minutes": 114,
+   "ut_mid": "1906-04-14T16:30Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-13",
+   "date_julian": "1906-03-31",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:24",
+   "az": 257.1,
+   "alt": 21.31,
+   "sun_alt": 21.3,
+   "phase": 241.9,
+   "illum": 0.74,
+   "minutes": 114,
+   "ut_mid": "1906-04-13T16:28Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-12",
+   "date_julian": "1906-03-30",
+   "lmt_start": "15:30",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:22",
+   "az": 256.4,
+   "alt": 21.36,
+   "sun_alt": 21.4,
+   "phase": 228.3,
+   "illum": 0.83,
+   "minutes": 114,
+   "ut_mid": "1906-04-12T16:26Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-11",
+   "date_julian": "1906-03-29",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:22",
+   "az": 256.5,
+   "alt": 20.81,
+   "sun_alt": 20.8,
+   "phase": 214.4,
+   "illum": 0.91,
+   "minutes": 112,
+   "ut_mid": "1906-04-11T16:28Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-10",
+   "date_julian": "1906-03-28",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:20",
+   "az": 256.2,
+   "alt": 20.56,
+   "sun_alt": 20.6,
+   "phase": 200.2,
+   "illum": 0.97,
+   "minutes": 108,
+   "ut_mid": "1906-04-10T16:28Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-09",
+   "date_julian": "1906-03-27",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:18",
+   "az": 255.5,
+   "alt": 20.61,
+   "sun_alt": 20.6,
+   "phase": 186.0,
+   "illum": 1.0,
+   "minutes": 106,
+   "ut_mid": "1906-04-09T16:26Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-08",
+   "date_julian": "1906-03-26",
+   "lmt_start": "15:36",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:16",
+   "az": 255.2,
+   "alt": 20.36,
+   "sun_alt": 20.4,
+   "phase": 172.0,
+   "illum": 1.0,
+   "minutes": 102,
+   "ut_mid": "1906-04-08T16:26Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-07",
+   "date_julian": "1906-03-25",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:14",
+   "az": 254.9,
+   "alt": 20.1,
+   "sun_alt": 20.1,
+   "phase": 158.2,
+   "illum": 0.96,
+   "minutes": 98,
+   "ut_mid": "1906-04-07T16:26Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-06",
+   "date_julian": "1906-03-24",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:14",
+   "az": 254.6,
+   "alt": 19.85,
+   "sun_alt": 19.8,
+   "phase": 144.8,
+   "illum": 0.91,
+   "minutes": 98,
+   "ut_mid": "1906-04-06T16:26Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-05",
+   "date_julian": "1906-03-23",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:12",
+   "az": 254.3,
+   "alt": 19.59,
+   "sun_alt": 19.6,
+   "phase": 131.9,
+   "illum": 0.83,
+   "minutes": 94,
+   "ut_mid": "1906-04-05T16:26Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-04",
+   "date_julian": "1906-03-22",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:10",
+   "az": 254.0,
+   "alt": 19.33,
+   "sun_alt": 19.3,
+   "phase": 119.5,
+   "illum": 0.75,
+   "minutes": 90,
+   "ut_mid": "1906-04-04T16:26Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-03",
+   "date_julian": "1906-03-21",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:08",
+   "az": 253.7,
+   "alt": 19.07,
+   "sun_alt": 19.1,
+   "phase": 107.5,
+   "illum": 0.65,
+   "minutes": 88,
+   "ut_mid": "1906-04-03T16:26Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-02",
+   "date_julian": "1906-03-20",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:06",
+   "az": 253.4,
+   "alt": 18.81,
+   "sun_alt": 18.8,
+   "phase": 95.9,
+   "illum": 0.55,
+   "minutes": 84,
+   "ut_mid": "1906-04-02T16:26Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-01",
+   "date_julian": "1906-03-19",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:04",
+   "az": 253.0,
+   "alt": 18.54,
+   "sun_alt": 18.5,
+   "phase": 84.6,
+   "illum": 0.45,
+   "minutes": 80,
+   "ut_mid": "1906-04-01T16:26Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-31",
+   "date_julian": "1906-03-18",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:04",
+   "az": 252.7,
+   "alt": 18.28,
+   "sun_alt": 18.3,
+   "phase": 73.5,
+   "illum": 0.36,
+   "minutes": 80,
+   "ut_mid": "1906-03-31T16:26Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-30",
+   "date_julian": "1906-03-17",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:02",
+   "az": 252.4,
+   "alt": 18.01,
+   "sun_alt": 18.0,
+   "phase": 62.5,
+   "illum": 0.27,
+   "minutes": 76,
+   "ut_mid": "1906-03-30T16:26Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-29",
+   "date_julian": "1906-03-16",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:00",
+   "az": 252.1,
+   "alt": 17.75,
+   "sun_alt": 17.7,
+   "phase": 51.7,
+   "illum": 0.19,
+   "minutes": 72,
+   "ut_mid": "1906-03-29T16:26Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-28",
+   "date_julian": "1906-03-15",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:58",
+   "az": 251.4,
+   "alt": 17.77,
+   "sun_alt": 17.8,
+   "phase": 40.8,
+   "illum": 0.12,
+   "minutes": 70,
+   "ut_mid": "1906-03-28T16:24Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-27",
+   "date_julian": "1906-03-14",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:56",
+   "az": 251.1,
+   "alt": 17.5,
+   "sun_alt": 17.5,
+   "phase": 29.9,
+   "illum": 0.07,
+   "minutes": 66,
+   "ut_mid": "1906-03-27T16:24Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-26",
+   "date_julian": "1906-03-13",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:54",
+   "az": 250.8,
+   "alt": 17.23,
+   "sun_alt": 17.2,
+   "phase": 18.9,
+   "illum": 0.03,
+   "minutes": 62,
+   "ut_mid": "1906-03-26T16:24Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-25",
+   "date_julian": "1906-03-12",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:52",
+   "az": 250.5,
+   "alt": 16.96,
+   "sun_alt": 17.0,
+   "phase": 7.7,
+   "illum": 0.0,
+   "minutes": 60,
+   "ut_mid": "1906-03-25T16:24Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-24",
+   "date_julian": "1906-03-11",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:52",
+   "az": 250.2,
+   "alt": 16.68,
+   "sun_alt": 16.7,
+   "phase": 356.5,
+   "illum": 0.0,
+   "minutes": 58,
+   "ut_mid": "1906-03-24T16:24Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-23",
+   "date_julian": "1906-03-10",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:50",
+   "az": 249.9,
+   "alt": 16.41,
+   "sun_alt": 16.4,
+   "phase": 345.1,
+   "illum": 0.02,
+   "minutes": 54,
+   "ut_mid": "1906-03-23T16:24Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-21",
+   "date_julian": "1906-03-08",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:46",
+   "az": 249.3,
+   "alt": 15.86,
+   "sun_alt": 15.9,
+   "phase": 321.7,
+   "illum": 0.11,
+   "minutes": 48,
+   "ut_mid": "1906-03-21T16:24Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-22",
+   "date_julian": "1906-03-09",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:48",
+   "az": 249.6,
+   "alt": 16.13,
+   "sun_alt": 16.1,
+   "phase": 333.5,
+   "illum": 0.05,
+   "minutes": 52,
+   "ut_mid": "1906-03-22T16:24Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-19",
+   "date_julian": "1906-03-06",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:42",
+   "az": 248.2,
+   "alt": 15.59,
+   "sun_alt": 15.6,
+   "phase": 297.6,
+   "illum": 0.27,
+   "minutes": 42,
+   "ut_mid": "1906-03-19T16:22Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-20",
+   "date_julian": "1906-03-07",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:44",
+   "az": 249.0,
+   "alt": 15.58,
+   "sun_alt": 15.6,
+   "phase": 309.8,
+   "illum": 0.18,
+   "minutes": 44,
+   "ut_mid": "1906-03-20T16:24Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-17",
+   "date_julian": "1906-03-04",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:38",
+   "az": 247.6,
+   "alt": 15.03,
+   "sun_alt": 15.0,
+   "phase": 272.4,
+   "illum": 0.48,
+   "minutes": 34,
+   "ut_mid": "1906-03-17T16:22Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-18",
+   "date_julian": "1906-03-05",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:40",
+   "az": 247.9,
+   "alt": 15.31,
+   "sun_alt": 15.3,
+   "phase": 285.1,
+   "illum": 0.37,
+   "minutes": 38,
+   "ut_mid": "1906-03-18T16:22Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-16",
+   "date_julian": "1906-03-03",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:36",
+   "az": 247.3,
+   "alt": 14.75,
+   "sun_alt": 14.8,
+   "phase": 259.3,
+   "illum": 0.59,
+   "minutes": 30,
+   "ut_mid": "1906-03-16T16:22Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-15",
+   "date_julian": "1906-03-02",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:34",
+   "az": 247.0,
+   "alt": 14.47,
+   "sun_alt": 14.5,
+   "phase": 246.0,
+   "illum": 0.7,
+   "minutes": 28,
+   "ut_mid": "1906-03-15T16:22Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-14",
+   "date_julian": "1906-03-01",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:32",
+   "az": 246.8,
+   "alt": 14.19,
+   "sun_alt": 14.2,
+   "phase": 232.5,
+   "illum": 0.8,
+   "minutes": 24,
+   "ut_mid": "1906-03-14T16:22Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-13",
+   "date_julian": "1906-02-28",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:30",
+   "az": 246.5,
+   "alt": 13.91,
+   "sun_alt": 13.9,
+   "phase": 218.8,
+   "illum": 0.89,
+   "minutes": 20,
+   "ut_mid": "1906-03-13T16:22Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-12",
+   "date_julian": "1906-02-27",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:28",
+   "az": 245.8,
+   "alt": 13.91,
+   "sun_alt": 13.9,
+   "phase": 205.0,
+   "illum": 0.95,
+   "minutes": 18,
+   "ut_mid": "1906-03-12T16:20Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-11",
+   "date_julian": "1906-02-26",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:26",
+   "az": 245.5,
+   "alt": 13.62,
+   "sun_alt": 13.6,
+   "phase": 191.3,
+   "illum": 0.99,
+   "minutes": 14,
+   "ut_mid": "1906-03-11T16:20Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-10",
+   "date_julian": "1906-02-25",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:24",
+   "az": 245.2,
+   "alt": 13.34,
+   "sun_alt": 13.3,
+   "phase": 177.8,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1906-03-10T16:20Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-09",
+   "date_julian": "1906-02-24",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:22",
+   "az": 244.9,
+   "alt": 13.06,
+   "sun_alt": 13.1,
+   "phase": 164.6,
+   "illum": 0.98,
+   "minutes": 8,
+   "ut_mid": "1906-03-09T16:20Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-08",
+   "date_julian": "1906-02-23",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:20",
+   "az": 244.6,
+   "alt": 12.77,
+   "sun_alt": 12.8,
+   "phase": 151.8,
+   "illum": 0.94,
+   "minutes": 4,
+   "ut_mid": "1906-03-08T16:20Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…",
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-28",
+   "date_julian": "1906-05-15",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:24",
+   "az": 278.7,
+   "alt": 20.75,
+   "sun_alt": 20.7,
+   "phase": 59.9,
+   "illum": 0.25,
+   "minutes": 112,
+   "ut_mid": "1906-05-28T17:30Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-29",
+   "date_julian": "1906-05-16",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:24",
+   "az": 278.8,
+   "alt": 20.88,
+   "sun_alt": 20.9,
+   "phase": 71.5,
+   "illum": 0.34,
+   "minutes": 112,
+   "ut_mid": "1906-05-29T17:30Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-30",
+   "date_julian": "1906-05-17",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:32",
+   "lmt_end": "18:26",
+   "az": 279.3,
+   "alt": 20.71,
+   "sun_alt": 20.7,
+   "phase": 83.5,
+   "illum": 0.44,
+   "minutes": 112,
+   "ut_mid": "1906-05-30T17:32Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-31",
+   "date_julian": "1906-05-18",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:32",
+   "lmt_end": "18:26",
+   "az": 279.3,
+   "alt": 20.85,
+   "sun_alt": 20.8,
+   "phase": 95.8,
+   "illum": 0.55,
+   "minutes": 112,
+   "ut_mid": "1906-05-31T17:32Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-13",
+   "date_julian": "1906-06-30",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:34",
+   "az": 279.4,
+   "alt": 20.89,
+   "sun_alt": 20.9,
+   "phase": 273.5,
+   "illum": 0.47,
+   "minutes": 112,
+   "ut_mid": "1906-07-13T17:40Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-14",
+   "date_julian": "1906-07-01",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:34",
+   "az": 279.2,
+   "alt": 20.8,
+   "sun_alt": 20.8,
+   "phase": 284.5,
+   "illum": 0.37,
+   "minutes": 112,
+   "ut_mid": "1906-07-14T17:40Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-15",
+   "date_julian": "1906-07-02",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:34",
+   "az": 279.1,
+   "alt": 20.7,
+   "sun_alt": 20.7,
+   "phase": 295.5,
+   "illum": 0.28,
+   "minutes": 112,
+   "ut_mid": "1906-07-15T17:40Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-16",
+   "date_julian": "1906-07-03",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:32",
+   "az": 278.6,
+   "alt": 20.91,
+   "sun_alt": 20.9,
+   "phase": 306.4,
+   "illum": 0.2,
+   "minutes": 112,
+   "ut_mid": "1906-07-16T17:38Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-17",
+   "date_julian": "1906-07-04",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:32",
+   "az": 278.5,
+   "alt": 20.8,
+   "sun_alt": 20.8,
+   "phase": 317.3,
+   "illum": 0.13,
+   "minutes": 112,
+   "ut_mid": "1906-07-17T17:38Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-25",
+   "date_julian": "1906-05-12",
+   "lmt_start": "16:30",
+   "lmt_mid": "17:26",
+   "lmt_end": "18:20",
+   "az": 277.6,
+   "alt": 20.92,
+   "sun_alt": 20.9,
+   "phase": 26.2,
+   "illum": 0.05,
+   "minutes": 112,
+   "ut_mid": "1906-05-25T17:26Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-26",
+   "date_julian": "1906-05-13",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:28",
+   "lmt_end": "18:22",
+   "az": 278.1,
+   "alt": 20.76,
+   "sun_alt": 20.8,
+   "phase": 37.3,
+   "illum": 0.1,
+   "minutes": 112,
+   "ut_mid": "1906-05-26T17:28Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-27",
+   "date_julian": "1906-05-14",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:28",
+   "lmt_end": "18:22",
+   "az": 278.2,
+   "alt": 20.91,
+   "sun_alt": 20.9,
+   "phase": 48.5,
+   "illum": 0.17,
+   "minutes": 112,
+   "ut_mid": "1906-05-27T17:28Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-01",
+   "date_julian": "1906-05-19",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:32",
+   "lmt_end": "18:28",
+   "az": 279.4,
+   "alt": 20.97,
+   "sun_alt": 21.0,
+   "phase": 108.5,
+   "illum": 0.66,
+   "minutes": 114,
+   "ut_mid": "1906-06-01T17:32Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-12",
+   "date_julian": "1906-06-29",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:36",
+   "az": 279.5,
+   "alt": 20.97,
+   "sun_alt": 21.0,
+   "phase": 262.2,
+   "illum": 0.57,
+   "minutes": 114,
+   "ut_mid": "1906-07-12T17:40Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-18",
+   "date_julian": "1906-07-05",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:32",
+   "az": 278.3,
+   "alt": 20.68,
+   "sun_alt": 20.7,
+   "phase": 328.3,
+   "illum": 0.07,
+   "minutes": 112,
+   "ut_mid": "1906-07-18T17:38Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-02",
+   "date_julian": "1906-05-20",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:28",
+   "az": 279.8,
+   "alt": 20.79,
+   "sun_alt": 20.8,
+   "phase": 121.7,
+   "illum": 0.76,
+   "minutes": 112,
+   "ut_mid": "1906-06-02T17:34Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-03",
+   "date_julian": "1906-05-21",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:30",
+   "az": 279.9,
+   "alt": 20.91,
+   "sun_alt": 20.9,
+   "phase": 135.3,
+   "illum": 0.86,
+   "minutes": 114,
+   "ut_mid": "1906-06-03T17:34Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-04",
+   "date_julian": "1906-05-22",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:30",
+   "az": 280.3,
+   "alt": 20.72,
+   "sun_alt": 20.7,
+   "phase": 149.3,
+   "illum": 0.93,
+   "minutes": 112,
+   "ut_mid": "1906-06-04T17:36Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-10",
+   "date_julian": "1906-06-27",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:36",
+   "az": 280.1,
+   "alt": 20.82,
+   "sun_alt": 20.8,
+   "phase": 238.9,
+   "illum": 0.76,
+   "minutes": 112,
+   "ut_mid": "1906-07-10T17:42Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-11",
+   "date_julian": "1906-06-28",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:36",
+   "az": 280.0,
+   "alt": 20.75,
+   "sun_alt": 20.7,
+   "phase": 250.7,
+   "illum": 0.66,
+   "minutes": 112,
+   "ut_mid": "1906-07-11T17:42Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-19",
+   "date_julian": "1906-07-06",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:30",
+   "az": 277.8,
+   "alt": 20.87,
+   "sun_alt": 20.9,
+   "phase": 339.5,
+   "illum": 0.03,
+   "minutes": 112,
+   "ut_mid": "1906-07-19T17:36Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-20",
+   "date_julian": "1906-07-07",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:30",
+   "az": 277.7,
+   "alt": 20.75,
+   "sun_alt": 20.7,
+   "phase": 350.7,
+   "illum": 0.01,
+   "minutes": 112,
+   "ut_mid": "1906-07-20T17:36Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-23",
+   "date_julian": "1906-05-10",
+   "lmt_start": "16:28",
+   "lmt_mid": "17:24",
+   "lmt_end": "18:18",
+   "az": 277.0,
+   "alt": 20.92,
+   "sun_alt": 20.9,
+   "phase": 4.3,
+   "illum": 0.0,
+   "minutes": 112,
+   "ut_mid": "1906-05-23T17:24Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-24",
+   "date_julian": "1906-05-11",
+   "lmt_start": "16:30",
+   "lmt_mid": "17:26",
+   "lmt_end": "18:20",
+   "az": 277.5,
+   "alt": 20.77,
+   "sun_alt": 20.8,
+   "phase": 15.2,
+   "illum": 0.02,
+   "minutes": 112,
+   "ut_mid": "1906-05-24T17:26Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-05",
+   "date_julian": "1906-05-23",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:30",
+   "az": 280.4,
+   "alt": 20.83,
+   "sun_alt": 20.8,
+   "phase": 163.6,
+   "illum": 0.98,
+   "minutes": 112,
+   "ut_mid": "1906-06-05T17:36Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-07",
+   "date_julian": "1906-06-24",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:38",
+   "az": 280.4,
+   "alt": 21.0,
+   "sun_alt": 21.0,
+   "phase": 201.0,
+   "illum": 0.97,
+   "minutes": 114,
+   "ut_mid": "1906-07-07T17:42Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-08",
+   "date_julian": "1906-06-25",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:38",
+   "az": 280.3,
+   "alt": 20.95,
+   "sun_alt": 20.9,
+   "phase": 214.1,
+   "illum": 0.91,
+   "minutes": 114,
+   "ut_mid": "1906-07-08T17:42Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-09",
+   "date_julian": "1906-06-26",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:36",
+   "az": 280.2,
+   "alt": 20.89,
+   "sun_alt": 20.9,
+   "phase": 226.7,
+   "illum": 0.84,
+   "minutes": 112,
+   "ut_mid": "1906-07-09T17:42Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-21",
+   "date_julian": "1906-07-08",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:28",
+   "az": 277.1,
+   "alt": 20.92,
+   "sun_alt": 20.9,
+   "phase": 2.2,
+   "illum": 0.0,
+   "minutes": 112,
+   "ut_mid": "1906-07-21T17:34Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-22",
+   "date_julian": "1906-07-09",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:28",
+   "az": 277.0,
+   "alt": 20.78,
+   "sun_alt": 20.8,
+   "phase": 13.9,
+   "illum": 0.01,
+   "minutes": 112,
+   "ut_mid": "1906-07-22T17:34Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-22",
+   "date_julian": "1906-05-09",
+   "lmt_start": "16:28",
+   "lmt_mid": "17:24",
+   "lmt_end": "18:18",
+   "az": 276.9,
+   "alt": 20.76,
+   "sun_alt": 20.8,
+   "phase": 353.4,
+   "illum": 0.0,
+   "minutes": 112,
+   "ut_mid": "1906-05-22T17:24Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-06",
+   "date_julian": "1906-05-24",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:32",
+   "az": 280.4,
+   "alt": 20.94,
+   "sun_alt": 20.9,
+   "phase": 177.9,
+   "illum": 1.0,
+   "minutes": 114,
+   "ut_mid": "1906-06-06T17:36Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-07",
+   "date_julian": "1906-05-25",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:32",
+   "az": 280.8,
+   "alt": 20.74,
+   "sun_alt": 20.7,
+   "phase": 192.1,
+   "illum": 0.99,
+   "minutes": 112,
+   "ut_mid": "1906-06-07T17:38Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-08",
+   "date_julian": "1906-05-26",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:32",
+   "az": 280.9,
+   "alt": 20.84,
+   "sun_alt": 20.8,
+   "phase": 206.0,
+   "illum": 0.95,
+   "minutes": 112,
+   "ut_mid": "1906-06-08T17:38Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-09",
+   "date_julian": "1906-05-27",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:34",
+   "az": 280.9,
+   "alt": 20.94,
+   "sun_alt": 20.9,
+   "phase": 219.5,
+   "illum": 0.89,
+   "minutes": 114,
+   "ut_mid": "1906-06-09T17:38Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-04",
+   "date_julian": "1906-06-21",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:38",
+   "az": 281.1,
+   "alt": 20.83,
+   "sun_alt": 20.8,
+   "phase": 159.9,
+   "illum": 0.97,
+   "minutes": 112,
+   "ut_mid": "1906-07-04T17:44Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-05",
+   "date_julian": "1906-06-22",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:38",
+   "az": 281.0,
+   "alt": 20.79,
+   "sun_alt": 20.8,
+   "phase": 173.8,
+   "illum": 1.0,
+   "minutes": 112,
+   "ut_mid": "1906-07-05T17:44Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-06",
+   "date_julian": "1906-06-23",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:38",
+   "az": 280.9,
+   "alt": 20.75,
+   "sun_alt": 20.7,
+   "phase": 187.6,
+   "illum": 1.0,
+   "minutes": 112,
+   "ut_mid": "1906-07-06T17:44Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-23",
+   "date_julian": "1906-07-10",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:32",
+   "lmt_end": "18:26",
+   "az": 276.5,
+   "alt": 20.95,
+   "sun_alt": 21.0,
+   "phase": 25.8,
+   "illum": 0.05,
+   "minutes": 112,
+   "ut_mid": "1906-07-23T17:32Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-20",
+   "date_julian": "1906-05-07",
+   "lmt_start": "16:26",
+   "lmt_mid": "17:22",
+   "lmt_end": "18:16",
+   "az": 276.3,
+   "alt": 20.74,
+   "sun_alt": 20.7,
+   "phase": 331.5,
+   "illum": 0.06,
+   "minutes": 112,
+   "ut_mid": "1906-05-20T17:22Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-21",
+   "date_julian": "1906-05-08",
+   "lmt_start": "16:26",
+   "lmt_mid": "17:22",
+   "lmt_end": "18:16",
+   "az": 276.4,
+   "alt": 20.91,
+   "sun_alt": 20.9,
+   "phase": 342.5,
+   "illum": 0.02,
+   "minutes": 112,
+   "ut_mid": "1906-05-21T17:22Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-10",
+   "date_julian": "1906-05-28",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:34",
+   "az": 280.9,
+   "alt": 21.03,
+   "sun_alt": 21.0,
+   "phase": 232.6,
+   "illum": 0.8,
+   "minutes": 114,
+   "ut_mid": "1906-06-10T17:38Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-11",
+   "date_julian": "1906-05-29",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:34",
+   "az": 281.3,
+   "alt": 20.81,
+   "sun_alt": 20.8,
+   "phase": 245.2,
+   "illum": 0.71,
+   "minutes": 112,
+   "ut_mid": "1906-06-11T17:40Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-12",
+   "date_julian": "1906-05-30",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:36",
+   "az": 281.3,
+   "alt": 20.89,
+   "sun_alt": 20.9,
+   "phase": 257.3,
+   "illum": 0.61,
+   "minutes": 114,
+   "ut_mid": "1906-06-12T17:40Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-13",
+   "date_julian": "1906-05-31",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:36",
+   "az": 281.3,
+   "alt": 20.97,
+   "sun_alt": 21.0,
+   "phase": 269.1,
+   "illum": 0.51,
+   "minutes": 114,
+   "ut_mid": "1906-06-13T17:40Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-14",
+   "date_julian": "1906-06-01",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:36",
+   "az": 281.7,
+   "alt": 20.74,
+   "sun_alt": 20.7,
+   "phase": 280.5,
+   "illum": 0.41,
+   "minutes": 112,
+   "ut_mid": "1906-06-14T17:42Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-30",
+   "date_julian": "1906-06-17",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.4,
+   "alt": 20.93,
+   "sun_alt": 20.9,
+   "phase": 104.9,
+   "illum": 0.63,
+   "minutes": 114,
+   "ut_mid": "1906-06-30T17:44Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-01",
+   "date_julian": "1906-06-18",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.3,
+   "alt": 20.91,
+   "sun_alt": 20.9,
+   "phase": 118.3,
+   "illum": 0.74,
+   "minutes": 114,
+   "ut_mid": "1906-07-01T17:44Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-02",
+   "date_julian": "1906-06-19",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.3,
+   "alt": 20.89,
+   "sun_alt": 20.9,
+   "phase": 132.0,
+   "illum": 0.83,
+   "minutes": 114,
+   "ut_mid": "1906-07-02T17:44Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-03",
+   "date_julian": "1906-06-20",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.2,
+   "alt": 20.86,
+   "sun_alt": 20.9,
+   "phase": 145.9,
+   "illum": 0.91,
+   "minutes": 114,
+   "ut_mid": "1906-07-03T17:44Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-24",
+   "date_julian": "1906-07-11",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:32",
+   "lmt_end": "18:26",
+   "az": 276.3,
+   "alt": 20.8,
+   "sun_alt": 20.8,
+   "phase": 37.9,
+   "illum": 0.11,
+   "minutes": 112,
+   "ut_mid": "1906-07-24T17:32Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-19",
+   "date_julian": "1906-05-06",
+   "lmt_start": "16:24",
+   "lmt_mid": "17:20",
+   "lmt_end": "18:14",
+   "az": 275.7,
+   "alt": 20.88,
+   "sun_alt": 20.9,
+   "phase": 320.5,
+   "illum": 0.11,
+   "minutes": 112,
+   "ut_mid": "1906-05-19T17:20Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-15",
+   "date_julian": "1906-06-02",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:36",
+   "az": 281.7,
+   "alt": 20.81,
+   "sun_alt": 20.8,
+   "phase": 291.7,
+   "illum": 0.31,
+   "minutes": 112,
+   "ut_mid": "1906-06-15T17:42Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-16",
+   "date_julian": "1906-06-03",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:38",
+   "az": 281.7,
+   "alt": 20.87,
+   "sun_alt": 20.9,
+   "phase": 302.8,
+   "illum": 0.23,
+   "minutes": 114,
+   "ut_mid": "1906-06-16T17:42Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-17",
+   "date_julian": "1906-06-04",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:38",
+   "az": 281.7,
+   "alt": 20.93,
+   "sun_alt": 20.9,
+   "phase": 313.7,
+   "illum": 0.15,
+   "minutes": 114,
+   "ut_mid": "1906-06-17T17:42Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-18",
+   "date_julian": "1906-06-05",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:38",
+   "az": 281.7,
+   "alt": 20.99,
+   "sun_alt": 21.0,
+   "phase": 324.6,
+   "illum": 0.09,
+   "minutes": 114,
+   "ut_mid": "1906-06-18T17:42Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-19",
+   "date_julian": "1906-06-06",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:38",
+   "az": 281.6,
+   "alt": 21.04,
+   "sun_alt": 21.0,
+   "phase": 335.5,
+   "illum": 0.04,
+   "minutes": 114,
+   "ut_mid": "1906-06-19T17:42Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-20",
+   "date_julian": "1906-06-07",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:38",
+   "az": 282.0,
+   "alt": 20.78,
+   "sun_alt": 20.8,
+   "phase": 346.5,
+   "illum": 0.01,
+   "minutes": 112,
+   "ut_mid": "1906-06-20T17:44Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-21",
+   "date_julian": "1906-06-08",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:38",
+   "az": 281.9,
+   "alt": 20.81,
+   "sun_alt": 20.8,
+   "phase": 357.5,
+   "illum": 0.0,
+   "minutes": 112,
+   "ut_mid": "1906-06-21T17:44Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-24",
+   "date_julian": "1906-06-11",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.8,
+   "alt": 20.9,
+   "sun_alt": 20.9,
+   "phase": 31.3,
+   "illum": 0.07,
+   "minutes": 114,
+   "ut_mid": "1906-06-24T17:44Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-25",
+   "date_julian": "1906-06-12",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.7,
+   "alt": 20.92,
+   "sun_alt": 20.9,
+   "phase": 42.9,
+   "illum": 0.13,
+   "minutes": 114,
+   "ut_mid": "1906-06-25T17:44Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-26",
+   "date_julian": "1906-06-13",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.7,
+   "alt": 20.93,
+   "sun_alt": 20.9,
+   "phase": 54.7,
+   "illum": 0.21,
+   "minutes": 114,
+   "ut_mid": "1906-06-26T17:44Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-27",
+   "date_julian": "1906-06-14",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.6,
+   "alt": 20.94,
+   "sun_alt": 20.9,
+   "phase": 66.8,
+   "illum": 0.3,
+   "minutes": 114,
+   "ut_mid": "1906-06-27T17:44Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-28",
+   "date_julian": "1906-06-15",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.6,
+   "alt": 20.94,
+   "sun_alt": 20.9,
+   "phase": 79.1,
+   "illum": 0.41,
+   "minutes": 114,
+   "ut_mid": "1906-06-28T17:44Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-29",
+   "date_julian": "1906-06-16",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.5,
+   "alt": 20.93,
+   "sun_alt": 20.9,
+   "phase": 91.8,
+   "illum": 0.52,
+   "minutes": 114,
+   "ut_mid": "1906-06-29T17:44Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-25",
+   "date_julian": "1906-07-12",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:24",
+   "az": 275.8,
+   "alt": 20.96,
+   "sun_alt": 21.0,
+   "phase": 50.2,
+   "illum": 0.18,
+   "minutes": 112,
+   "ut_mid": "1906-07-25T17:30Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-26",
+   "date_julian": "1906-07-13",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:24",
+   "az": 275.6,
+   "alt": 20.8,
+   "sun_alt": 20.8,
+   "phase": 62.8,
+   "illum": 0.27,
+   "minutes": 112,
+   "ut_mid": "1906-07-26T17:30Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-18",
+   "date_julian": "1906-05-05",
+   "lmt_start": "16:24",
+   "lmt_mid": "17:18",
+   "lmt_end": "18:12",
+   "az": 275.2,
+   "alt": 21.02,
+   "sun_alt": 21.0,
+   "phase": 309.4,
+   "illum": 0.18,
+   "minutes": 110,
+   "ut_mid": "1906-05-18T17:18Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-22",
+   "date_julian": "1906-06-09",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.9,
+   "alt": 20.85,
+   "sun_alt": 20.8,
+   "phase": 8.7,
+   "illum": 0.01,
+   "minutes": 114,
+   "ut_mid": "1906-06-22T17:44Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-06-23",
+   "date_julian": "1906-06-10",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:40",
+   "az": 281.9,
+   "alt": 20.88,
+   "sun_alt": 20.9,
+   "phase": 19.9,
+   "illum": 0.03,
+   "minutes": 114,
+   "ut_mid": "1906-06-23T17:44Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-16",
+   "date_julian": "1906-05-03",
+   "lmt_start": "16:20",
+   "lmt_mid": "17:16",
+   "lmt_end": "18:10",
+   "az": 274.5,
+   "alt": 20.98,
+   "sun_alt": 21.0,
+   "phase": 286.8,
+   "illum": 0.36,
+   "minutes": 112,
+   "ut_mid": "1906-05-16T17:16Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-17",
+   "date_julian": "1906-05-04",
+   "lmt_start": "16:22",
+   "lmt_mid": "17:18",
+   "lmt_end": "18:12",
+   "az": 275.1,
+   "alt": 20.85,
+   "sun_alt": 20.8,
+   "phase": 298.2,
+   "illum": 0.26,
+   "minutes": 112,
+   "ut_mid": "1906-05-17T17:18Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-27",
+   "date_julian": "1906-07-14",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:28",
+   "lmt_end": "18:22",
+   "az": 275.1,
+   "alt": 20.94,
+   "sun_alt": 20.9,
+   "phase": 75.6,
+   "illum": 0.38,
+   "minutes": 112,
+   "ut_mid": "1906-07-27T17:28Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-28",
+   "date_julian": "1906-07-15",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:26",
+   "lmt_end": "18:20",
+   "az": 274.6,
+   "alt": 21.08,
+   "sun_alt": 21.1,
+   "phase": 88.6,
+   "illum": 0.49,
+   "minutes": 110,
+   "ut_mid": "1906-07-28T17:26Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-29",
+   "date_julian": "1906-07-16",
+   "lmt_start": "16:30",
+   "lmt_mid": "17:26",
+   "lmt_end": "18:20",
+   "az": 274.4,
+   "alt": 20.9,
+   "sun_alt": 20.9,
+   "phase": 101.9,
+   "illum": 0.6,
+   "minutes": 112,
+   "ut_mid": "1906-07-29T17:26Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-14",
+   "date_julian": "1906-05-01",
+   "lmt_start": "16:18",
+   "lmt_mid": "17:14",
+   "lmt_end": "18:08",
+   "az": 273.8,
+   "alt": 20.93,
+   "sun_alt": 20.9,
+   "phase": 263.0,
+   "illum": 0.56,
+   "minutes": 112,
+   "ut_mid": "1906-05-14T17:14Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-15",
+   "date_julian": "1906-05-02",
+   "lmt_start": "16:20",
+   "lmt_mid": "17:16",
+   "lmt_end": "18:10",
+   "az": 274.4,
+   "alt": 20.8,
+   "sun_alt": 20.8,
+   "phase": 275.1,
+   "illum": 0.46,
+   "minutes": 112,
+   "ut_mid": "1906-05-15T17:16Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-30",
+   "date_julian": "1906-07-17",
+   "lmt_start": "16:30",
+   "lmt_mid": "17:24",
+   "lmt_end": "18:18",
+   "az": 273.9,
+   "alt": 21.03,
+   "sun_alt": 21.0,
+   "phase": 115.3,
+   "illum": 0.71,
+   "minutes": 110,
+   "ut_mid": "1906-07-30T17:24Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-13",
+   "date_julian": "1906-04-30",
+   "lmt_start": "16:18",
+   "lmt_mid": "17:12",
+   "lmt_end": "18:06",
+   "az": 273.2,
+   "alt": 21.06,
+   "sun_alt": 21.1,
+   "phase": 250.5,
+   "illum": 0.67,
+   "minutes": 110,
+   "ut_mid": "1906-05-13T17:12Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-07-31",
+   "date_julian": "1906-07-18",
+   "lmt_start": "16:28",
+   "lmt_mid": "17:24",
+   "lmt_end": "18:18",
+   "az": 273.7,
+   "alt": 20.84,
+   "sun_alt": 20.8,
+   "phase": 128.8,
+   "illum": 0.81,
+   "minutes": 112,
+   "ut_mid": "1906-07-31T17:24Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-12",
+   "date_julian": "1906-04-29",
+   "lmt_start": "16:16",
+   "lmt_mid": "17:12",
+   "lmt_end": "18:06",
+   "az": 273.1,
+   "alt": 20.87,
+   "sun_alt": 20.9,
+   "phase": 237.6,
+   "illum": 0.77,
+   "minutes": 112,
+   "ut_mid": "1906-05-12T17:12Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-01",
+   "date_julian": "1906-07-19",
+   "lmt_start": "16:26",
+   "lmt_mid": "17:22",
+   "lmt_end": "18:16",
+   "az": 273.2,
+   "alt": 20.95,
+   "sun_alt": 21.0,
+   "phase": 142.3,
+   "illum": 0.9,
+   "minutes": 112,
+   "ut_mid": "1906-08-01T17:22Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-11",
+   "date_julian": "1906-04-28",
+   "lmt_start": "16:14",
+   "lmt_mid": "17:10",
+   "lmt_end": "18:04",
+   "az": 272.5,
+   "alt": 20.99,
+   "sun_alt": 21.0,
+   "phase": 224.2,
+   "illum": 0.86,
+   "minutes": 112,
+   "ut_mid": "1906-05-11T17:10Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-02",
+   "date_julian": "1906-07-20",
+   "lmt_start": "16:26",
+   "lmt_mid": "17:20",
+   "lmt_end": "18:14",
+   "az": 272.6,
+   "alt": 21.06,
+   "sun_alt": 21.1,
+   "phase": 155.8,
+   "illum": 0.96,
+   "minutes": 110,
+   "ut_mid": "1906-08-02T17:20Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-03",
+   "date_julian": "1906-07-21",
+   "lmt_start": "16:24",
+   "lmt_mid": "17:20",
+   "lmt_end": "18:14",
+   "az": 272.4,
+   "alt": 20.86,
+   "sun_alt": 20.9,
+   "phase": 169.2,
+   "illum": 0.99,
+   "minutes": 112,
+   "ut_mid": "1906-08-03T17:20Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-10",
+   "date_julian": "1906-04-27",
+   "lmt_start": "16:14",
+   "lmt_mid": "17:08",
+   "lmt_end": "18:02",
+   "az": 271.9,
+   "alt": 21.11,
+   "sun_alt": 21.1,
+   "phase": 210.3,
+   "illum": 0.93,
+   "minutes": 110,
+   "ut_mid": "1906-05-10T17:08Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-09",
+   "date_julian": "1906-04-26",
+   "lmt_start": "16:12",
+   "lmt_mid": "17:08",
+   "lmt_end": "18:02",
+   "az": 271.7,
+   "alt": 20.92,
+   "sun_alt": 20.9,
+   "phase": 196.1,
+   "illum": 0.98,
+   "minutes": 112,
+   "ut_mid": "1906-05-09T17:08Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-04",
+   "date_julian": "1906-07-22",
+   "lmt_start": "16:22",
+   "lmt_mid": "17:18",
+   "lmt_end": "18:12",
+   "az": 271.9,
+   "alt": 20.96,
+   "sun_alt": 21.0,
+   "phase": 182.3,
+   "illum": 1.0,
+   "minutes": 112,
+   "ut_mid": "1906-08-04T17:18Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-05",
+   "date_julian": "1906-07-23",
+   "lmt_start": "16:22",
+   "lmt_mid": "17:16",
+   "lmt_end": "18:10",
+   "az": 271.3,
+   "alt": 21.06,
+   "sun_alt": 21.1,
+   "phase": 195.2,
+   "illum": 0.98,
+   "minutes": 110,
+   "ut_mid": "1906-08-05T17:16Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-08",
+   "date_julian": "1906-04-25",
+   "lmt_start": "16:12",
+   "lmt_mid": "17:06",
+   "lmt_end": "18:00",
+   "az": 271.1,
+   "alt": 21.03,
+   "sun_alt": 21.0,
+   "phase": 181.8,
+   "illum": 1.0,
+   "minutes": 110,
+   "ut_mid": "1906-05-08T17:06Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-07",
+   "date_julian": "1906-04-24",
+   "lmt_start": "16:10",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:58",
+   "az": 270.5,
+   "alt": 21.14,
+   "sun_alt": 21.1,
+   "phase": 167.4,
+   "illum": 0.99,
+   "minutes": 110,
+   "ut_mid": "1906-05-07T17:04Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-06",
+   "date_julian": "1906-07-24",
+   "lmt_start": "16:20",
+   "lmt_mid": "17:14",
+   "lmt_end": "18:08",
+   "az": 270.8,
+   "alt": 21.15,
+   "sun_alt": 21.1,
+   "phase": 207.7,
+   "illum": 0.94,
+   "minutes": 110,
+   "ut_mid": "1906-08-06T17:14Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-07",
+   "date_julian": "1906-07-25",
+   "lmt_start": "16:18",
+   "lmt_mid": "17:14",
+   "lmt_end": "18:08",
+   "az": 270.6,
+   "alt": 20.92,
+   "sun_alt": 20.9,
+   "phase": 219.9,
+   "illum": 0.88,
+   "minutes": 112,
+   "ut_mid": "1906-08-07T17:14Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-06",
+   "date_julian": "1906-04-23",
+   "lmt_start": "16:08",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:58",
+   "az": 270.3,
+   "alt": 20.94,
+   "sun_alt": 20.9,
+   "phase": 153.3,
+   "illum": 0.95,
+   "minutes": 112,
+   "ut_mid": "1906-05-06T17:04Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-08",
+   "date_julian": "1906-07-26",
+   "lmt_start": "16:16",
+   "lmt_mid": "17:12",
+   "lmt_end": "18:06",
+   "az": 270.0,
+   "alt": 21.0,
+   "sun_alt": 21.0,
+   "phase": 231.7,
+   "illum": 0.81,
+   "minutes": 112,
+   "ut_mid": "1906-08-08T17:12Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-05",
+   "date_julian": "1906-04-22",
+   "lmt_start": "16:08",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:56",
+   "az": 269.7,
+   "alt": 21.05,
+   "sun_alt": 21.1,
+   "phase": 139.4,
+   "illum": 0.88,
+   "minutes": 110,
+   "ut_mid": "1906-05-05T17:02Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-09",
+   "date_julian": "1906-07-27",
+   "lmt_start": "16:16",
+   "lmt_mid": "17:10",
+   "lmt_end": "18:04",
+   "az": 269.5,
+   "alt": 21.07,
+   "sun_alt": 21.1,
+   "phase": 243.2,
+   "illum": 0.73,
+   "minutes": 110,
+   "ut_mid": "1906-08-09T17:10Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-04",
+   "date_julian": "1906-04-21",
+   "lmt_start": "16:06",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:54",
+   "az": 269.1,
+   "alt": 21.16,
+   "sun_alt": 21.2,
+   "phase": 126.1,
+   "illum": 0.79,
+   "minutes": 110,
+   "ut_mid": "1906-05-04T17:00Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-10",
+   "date_julian": "1906-07-28",
+   "lmt_start": "16:14",
+   "lmt_mid": "17:08",
+   "lmt_end": "18:02",
+   "az": 268.9,
+   "alt": 21.14,
+   "sun_alt": 21.1,
+   "phase": 254.5,
+   "illum": 0.63,
+   "minutes": 110,
+   "ut_mid": "1906-08-10T17:08Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-03",
+   "date_julian": "1906-04-20",
+   "lmt_start": "16:04",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:54",
+   "az": 268.9,
+   "alt": 20.95,
+   "sun_alt": 21.0,
+   "phase": 113.3,
+   "illum": 0.7,
+   "minutes": 112,
+   "ut_mid": "1906-05-03T17:00Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-02",
+   "date_julian": "1906-04-19",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:52",
+   "az": 268.3,
+   "alt": 21.05,
+   "sun_alt": 21.1,
+   "phase": 100.9,
+   "illum": 0.59,
+   "minutes": 112,
+   "ut_mid": "1906-05-02T16:58Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-11",
+   "date_julian": "1906-07-29",
+   "lmt_start": "16:12",
+   "lmt_mid": "17:08",
+   "lmt_end": "18:02",
+   "az": 268.7,
+   "alt": 20.9,
+   "sun_alt": 20.9,
+   "phase": 265.6,
+   "illum": 0.54,
+   "minutes": 112,
+   "ut_mid": "1906-08-11T17:08Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-12",
+   "date_julian": "1906-07-30",
+   "lmt_start": "16:10",
+   "lmt_mid": "17:06",
+   "lmt_end": "18:00",
+   "az": 268.2,
+   "alt": 20.96,
+   "sun_alt": 21.0,
+   "phase": 276.5,
+   "illum": 0.44,
+   "minutes": 112,
+   "ut_mid": "1906-08-12T17:06Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-05-01",
+   "date_julian": "1906-04-18",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:50",
+   "az": 267.6,
+   "alt": 21.15,
+   "sun_alt": 21.2,
+   "phase": 88.9,
+   "illum": 0.49,
+   "minutes": 110,
+   "ut_mid": "1906-05-01T16:56Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-13",
+   "date_julian": "1906-07-31",
+   "lmt_start": "16:08",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:58",
+   "az": 267.6,
+   "alt": 21.01,
+   "sun_alt": 21.0,
+   "phase": 287.4,
+   "illum": 0.35,
+   "minutes": 112,
+   "ut_mid": "1906-08-13T17:04Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-14",
+   "date_julian": "1906-08-01",
+   "lmt_start": "16:06",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:56",
+   "az": 267.0,
+   "alt": 21.06,
+   "sun_alt": 21.1,
+   "phase": 298.4,
+   "illum": 0.26,
+   "minutes": 112,
+   "ut_mid": "1906-08-14T17:02Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-15",
+   "date_julian": "1906-08-02",
+   "lmt_start": "16:06",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:54",
+   "az": 266.5,
+   "alt": 21.11,
+   "sun_alt": 21.1,
+   "phase": 309.4,
+   "illum": 0.18,
+   "minutes": 110,
+   "ut_mid": "1906-08-15T17:00Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-16",
+   "date_julian": "1906-08-03",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:52",
+   "az": 265.9,
+   "alt": 21.15,
+   "sun_alt": 21.2,
+   "phase": 320.6,
+   "illum": 0.11,
+   "minutes": 110,
+   "ut_mid": "1906-08-16T16:58Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-17",
+   "date_julian": "1906-08-04",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:50",
+   "az": 265.3,
+   "alt": 21.19,
+   "sun_alt": 21.2,
+   "phase": 332.0,
+   "illum": 0.06,
+   "minutes": 110,
+   "ut_mid": "1906-08-17T16:56Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-18",
+   "date_julian": "1906-08-05",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:50",
+   "az": 265.1,
+   "alt": 20.91,
+   "sun_alt": 20.9,
+   "phase": 343.7,
+   "illum": 0.02,
+   "minutes": 112,
+   "ut_mid": "1906-08-18T16:56Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-19",
+   "date_julian": "1906-08-06",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:48",
+   "az": 264.5,
+   "alt": 20.94,
+   "sun_alt": 20.9,
+   "phase": 355.7,
+   "illum": 0.0,
+   "minutes": 112,
+   "ut_mid": "1906-08-19T16:54Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-20",
+   "date_julian": "1906-08-07",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:46",
+   "az": 264.0,
+   "alt": 20.96,
+   "sun_alt": 21.0,
+   "phase": 7.9,
+   "illum": 0.0,
+   "minutes": 112,
+   "ut_mid": "1906-08-20T16:52Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-21",
+   "date_julian": "1906-08-08",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:44",
+   "az": 263.4,
+   "alt": 20.98,
+   "sun_alt": 21.0,
+   "phase": 20.4,
+   "illum": 0.03,
+   "minutes": 112,
+   "ut_mid": "1906-08-21T16:50Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-22",
+   "date_julian": "1906-08-09",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:42",
+   "az": 262.8,
+   "alt": 20.99,
+   "sun_alt": 21.0,
+   "phase": 33.1,
+   "illum": 0.08,
+   "minutes": 112,
+   "ut_mid": "1906-08-22T16:48Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-23",
+   "date_julian": "1906-08-10",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:46",
+   "lmt_end": "17:40",
+   "az": 262.2,
+   "alt": 21.0,
+   "sun_alt": 21.0,
+   "phase": 46.1,
+   "illum": 0.15,
+   "minutes": 112,
+   "ut_mid": "1906-08-23T16:46Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-24",
+   "date_julian": "1906-08-11",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:44",
+   "lmt_end": "17:38",
+   "az": 261.6,
+   "alt": 21.0,
+   "sun_alt": 21.0,
+   "phase": 59.2,
+   "illum": 0.24,
+   "minutes": 112,
+   "ut_mid": "1906-08-24T16:44Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-25",
+   "date_julian": "1906-08-12",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:42",
+   "lmt_end": "17:36",
+   "az": 261.1,
+   "alt": 21.0,
+   "sun_alt": 21.0,
+   "phase": 72.3,
+   "illum": 0.35,
+   "minutes": 112,
+   "ut_mid": "1906-08-25T16:42Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-26",
+   "date_julian": "1906-08-13",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:40",
+   "lmt_end": "17:34",
+   "az": 260.5,
+   "alt": 21.0,
+   "sun_alt": 21.0,
+   "phase": 85.6,
+   "illum": 0.46,
+   "minutes": 112,
+   "ut_mid": "1906-08-26T16:40Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-27",
+   "date_julian": "1906-08-14",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:36",
+   "lmt_end": "17:32",
+   "az": 259.5,
+   "alt": 21.3,
+   "sun_alt": 21.3,
+   "phase": 98.8,
+   "illum": 0.58,
+   "minutes": 114,
+   "ut_mid": "1906-08-27T16:36Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-28",
+   "date_julian": "1906-08-15",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:30",
+   "az": 258.9,
+   "alt": 21.29,
+   "sun_alt": 21.3,
+   "phase": 112.0,
+   "illum": 0.69,
+   "minutes": 114,
+   "ut_mid": "1906-08-28T16:34Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-29",
+   "date_julian": "1906-08-16",
+   "lmt_start": "15:36",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:28",
+   "az": 258.3,
+   "alt": 21.27,
+   "sun_alt": 21.3,
+   "phase": 125.1,
+   "illum": 0.79,
+   "minutes": 114,
+   "ut_mid": "1906-08-29T16:32Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-30",
+   "date_julian": "1906-08-17",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:26",
+   "az": 257.7,
+   "alt": 21.25,
+   "sun_alt": 21.2,
+   "phase": 138.2,
+   "illum": 0.87,
+   "minutes": 114,
+   "ut_mid": "1906-08-30T16:30Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-08-31",
+   "date_julian": "1906-08-18",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:24",
+   "az": 257.1,
+   "alt": 21.22,
+   "sun_alt": 21.2,
+   "phase": 151.1,
+   "illum": 0.94,
+   "minutes": 114,
+   "ut_mid": "1906-08-31T16:28Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-01",
+   "date_julian": "1906-08-19",
+   "lmt_start": "15:30",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:22",
+   "az": 256.5,
+   "alt": 21.2,
+   "sun_alt": 21.2,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 114,
+   "ut_mid": "1906-09-01T16:26Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-02",
+   "date_julian": "1906-08-20",
+   "lmt_start": "15:30",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:20",
+   "az": 256.4,
+   "alt": 20.86,
+   "sun_alt": 20.9,
+   "phase": 176.3,
+   "illum": 1.0,
+   "minutes": 112,
+   "ut_mid": "1906-09-02T16:26Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-03",
+   "date_julian": "1906-08-21",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:18",
+   "az": 256.2,
+   "alt": 20.53,
+   "sun_alt": 20.5,
+   "phase": 188.6,
+   "illum": 0.99,
+   "minutes": 108,
+   "ut_mid": "1906-09-03T16:26Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-04",
+   "date_julian": "1906-08-22",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:24",
+   "lmt_end": "17:14",
+   "az": 255.6,
+   "alt": 20.49,
+   "sun_alt": 20.5,
+   "phase": 200.6,
+   "illum": 0.97,
+   "minutes": 104,
+   "ut_mid": "1906-09-04T16:24Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-05",
+   "date_julian": "1906-08-23",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:22",
+   "lmt_end": "17:12",
+   "az": 255.0,
+   "alt": 20.45,
+   "sun_alt": 20.4,
+   "phase": 212.3,
+   "illum": 0.92,
+   "minutes": 102,
+   "ut_mid": "1906-09-05T16:22Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-06",
+   "date_julian": "1906-08-24",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:22",
+   "lmt_end": "17:10",
+   "az": 254.8,
+   "alt": 20.1,
+   "sun_alt": 20.1,
+   "phase": 223.8,
+   "illum": 0.86,
+   "minutes": 98,
+   "ut_mid": "1906-09-06T16:22Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-07",
+   "date_julian": "1906-08-25",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:22",
+   "lmt_end": "17:08",
+   "az": 254.7,
+   "alt": 19.76,
+   "sun_alt": 19.8,
+   "phase": 235.0,
+   "illum": 0.79,
+   "minutes": 96,
+   "ut_mid": "1906-09-07T16:22Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-08",
+   "date_julian": "1906-08-26",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:20",
+   "lmt_end": "17:06",
+   "az": 254.1,
+   "alt": 19.71,
+   "sun_alt": 19.7,
+   "phase": 246.1,
+   "illum": 0.7,
+   "minutes": 94,
+   "ut_mid": "1906-09-08T16:20Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-09",
+   "date_julian": "1906-08-27",
+   "lmt_start": "15:36",
+   "lmt_mid": "16:20",
+   "lmt_end": "17:04",
+   "az": 253.9,
+   "alt": 19.36,
+   "sun_alt": 19.4,
+   "phase": 257.0,
+   "illum": 0.61,
+   "minutes": 90,
+   "ut_mid": "1906-09-09T16:20Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-10",
+   "date_julian": "1906-08-28",
+   "lmt_start": "15:36",
+   "lmt_mid": "16:20",
+   "lmt_end": "17:02",
+   "az": 253.7,
+   "alt": 19.0,
+   "sun_alt": 19.0,
+   "phase": 267.9,
+   "illum": 0.52,
+   "minutes": 88,
+   "ut_mid": "1906-09-10T16:20Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-11",
+   "date_julian": "1906-08-29",
+   "lmt_start": "15:36",
+   "lmt_mid": "16:18",
+   "lmt_end": "17:00",
+   "az": 253.1,
+   "alt": 18.95,
+   "sun_alt": 18.9,
+   "phase": 278.8,
+   "illum": 0.42,
+   "minutes": 86,
+   "ut_mid": "1906-09-11T16:18Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-12",
+   "date_julian": "1906-08-30",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:58",
+   "az": 253.0,
+   "alt": 18.59,
+   "sun_alt": 18.6,
+   "phase": 289.9,
+   "illum": 0.33,
+   "minutes": 82,
+   "ut_mid": "1906-09-12T16:18Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-13",
+   "date_julian": "1906-08-31",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:54",
+   "az": 252.4,
+   "alt": 18.53,
+   "sun_alt": 18.5,
+   "phase": 301.1,
+   "illum": 0.24,
+   "minutes": 78,
+   "ut_mid": "1906-09-13T16:16Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-14",
+   "date_julian": "1906-09-01",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:52",
+   "az": 252.2,
+   "alt": 18.17,
+   "sun_alt": 18.2,
+   "phase": 312.6,
+   "illum": 0.16,
+   "minutes": 76,
+   "ut_mid": "1906-09-14T16:16Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-15",
+   "date_julian": "1906-09-02",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:50",
+   "az": 252.1,
+   "alt": 17.81,
+   "sun_alt": 17.8,
+   "phase": 324.4,
+   "illum": 0.09,
+   "minutes": 72,
+   "ut_mid": "1906-09-15T16:16Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-16",
+   "date_julian": "1906-09-03",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:48",
+   "az": 251.5,
+   "alt": 17.74,
+   "sun_alt": 17.7,
+   "phase": 336.5,
+   "illum": 0.04,
+   "minutes": 70,
+   "ut_mid": "1906-09-16T16:14Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-17",
+   "date_julian": "1906-09-04",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:46",
+   "az": 251.3,
+   "alt": 17.38,
+   "sun_alt": 17.4,
+   "phase": 349.1,
+   "illum": 0.01,
+   "minutes": 68,
+   "ut_mid": "1906-09-17T16:14Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-18",
+   "date_julian": "1906-09-05",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:44",
+   "az": 251.1,
+   "alt": 17.02,
+   "sun_alt": 17.0,
+   "phase": 2.0,
+   "illum": 0.0,
+   "minutes": 64,
+   "ut_mid": "1906-09-18T16:14Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-19",
+   "date_julian": "1906-09-06",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:40",
+   "az": 250.6,
+   "alt": 16.95,
+   "sun_alt": 16.9,
+   "phase": 15.2,
+   "illum": 0.02,
+   "minutes": 60,
+   "ut_mid": "1906-09-19T16:12Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-20",
+   "date_julian": "1906-09-07",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:38",
+   "az": 250.4,
+   "alt": 16.58,
+   "sun_alt": 16.6,
+   "phase": 28.6,
+   "illum": 0.06,
+   "minutes": 56,
+   "ut_mid": "1906-09-20T16:12Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-21",
+   "date_julian": "1906-09-08",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:36",
+   "az": 249.8,
+   "alt": 16.51,
+   "sun_alt": 16.5,
+   "phase": 42.1,
+   "illum": 0.13,
+   "minutes": 54,
+   "ut_mid": "1906-09-21T16:10Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-22",
+   "date_julian": "1906-09-09",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:34",
+   "az": 249.6,
+   "alt": 16.14,
+   "sun_alt": 16.1,
+   "phase": 55.6,
+   "illum": 0.22,
+   "minutes": 52,
+   "ut_mid": "1906-09-22T16:10Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-23",
+   "date_julian": "1906-09-10",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:32",
+   "az": 249.5,
+   "alt": 15.78,
+   "sun_alt": 15.8,
+   "phase": 69.0,
+   "illum": 0.32,
+   "minutes": 48,
+   "ut_mid": "1906-09-23T16:10Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-24",
+   "date_julian": "1906-09-11",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:28",
+   "az": 248.9,
+   "alt": 15.7,
+   "sun_alt": 15.7,
+   "phase": 82.3,
+   "illum": 0.43,
+   "minutes": 44,
+   "ut_mid": "1906-09-24T16:08Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-25",
+   "date_julian": "1906-09-12",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:26",
+   "az": 248.3,
+   "alt": 15.62,
+   "sun_alt": 15.6,
+   "phase": 95.4,
+   "illum": 0.55,
+   "minutes": 42,
+   "ut_mid": "1906-09-25T16:06Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-26",
+   "date_julian": "1906-09-13",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:24",
+   "az": 248.2,
+   "alt": 15.26,
+   "sun_alt": 15.3,
+   "phase": 108.3,
+   "illum": 0.66,
+   "minutes": 38,
+   "ut_mid": "1906-09-26T16:06Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-27",
+   "date_julian": "1906-09-14",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:22",
+   "az": 248.0,
+   "alt": 14.89,
+   "sun_alt": 14.9,
+   "phase": 121.0,
+   "illum": 0.76,
+   "minutes": 36,
+   "ut_mid": "1906-09-27T16:06Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-28",
+   "date_julian": "1906-09-15",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:18",
+   "az": 247.4,
+   "alt": 14.81,
+   "sun_alt": 14.8,
+   "phase": 133.5,
+   "illum": 0.84,
+   "minutes": 32,
+   "ut_mid": "1906-09-28T16:04Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-29",
+   "date_julian": "1906-09-16",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:16",
+   "az": 247.2,
+   "alt": 14.45,
+   "sun_alt": 14.4,
+   "phase": 145.8,
+   "illum": 0.91,
+   "minutes": 28,
+   "ut_mid": "1906-09-29T16:04Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-09-30",
+   "date_julian": "1906-09-17",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:14",
+   "az": 246.7,
+   "alt": 14.37,
+   "sun_alt": 14.4,
+   "phase": 157.9,
+   "illum": 0.96,
+   "minutes": 26,
+   "ut_mid": "1906-09-30T16:02Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-10-01",
+   "date_julian": "1906-09-18",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:12",
+   "az": 246.5,
+   "alt": 14.01,
+   "sun_alt": 14.0,
+   "phase": 169.8,
+   "illum": 0.99,
+   "minutes": 24,
+   "ut_mid": "1906-10-01T16:02Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-10-02",
+   "date_julian": "1906-09-19",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:08",
+   "az": 245.9,
+   "alt": 13.93,
+   "sun_alt": 13.9,
+   "phase": 181.6,
+   "illum": 1.0,
+   "minutes": 18,
+   "ut_mid": "1906-10-02T16:00Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-10-03",
+   "date_julian": "1906-09-20",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:06",
+   "az": 245.8,
+   "alt": 13.56,
+   "sun_alt": 13.6,
+   "phase": 193.1,
+   "illum": 0.99,
+   "minutes": 16,
+   "ut_mid": "1906-10-03T16:00Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-10-04",
+   "date_julian": "1906-09-21",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:04",
+   "az": 245.6,
+   "alt": 13.2,
+   "sun_alt": 13.2,
+   "phase": 204.4,
+   "illum": 0.96,
+   "minutes": 12,
+   "ut_mid": "1906-10-04T16:00Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-10-05",
+   "date_julian": "1906-09-22",
+   "lmt_start": "15:54",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:02",
+   "az": 245.0,
+   "alt": 13.13,
+   "sun_alt": 13.1,
+   "phase": 215.6,
+   "illum": 0.91,
+   "minutes": 10,
+   "ut_mid": "1906-10-05T15:58Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-10-06",
+   "date_julian": "1906-09-23",
+   "lmt_start": "15:54",
+   "lmt_mid": "15:56",
+   "lmt_end": "15:58",
+   "az": 244.4,
+   "alt": 13.05,
+   "sun_alt": 13.0,
+   "phase": 226.6,
+   "illum": 0.84,
+   "minutes": 6,
+   "ut_mid": "1906-10-06T15:56Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  },
+  {
+   "date": "1906-10-07",
+   "date_julian": "1906-09-24",
+   "lmt_start": "15:56",
+   "lmt_mid": "15:56",
+   "lmt_end": "15:56",
+   "az": 244.3,
+   "alt": 12.69,
+   "sun_alt": 12.7,
+   "phase": 237.5,
+   "illum": 0.77,
+   "minutes": 2,
+   "ut_mid": "1906-10-07T15:56Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de…"
+   ],
+   "clues_against": [
+    "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold…"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 366,
+  "expected_by_chance": 211.2,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "undatable"
+}

@@ -1,0 +1,413 @@
+{
+ "id": "baade-dresden-moonlight-1837",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 51.0571,
+  "lon": 13.7384,
+  "start": "1836-01-01",
+  "end": "1837-12-31",
+  "body": "moon",
+  "az": 166.4,
+  "az_tol": 6.095900261651268,
+  "alt": [
+   19.184524052577352,
+   25.01547594742265
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 166.4,
+  "alt": 22.1,
+  "az_err": 4.6,
+  "alt_err": 0.9,
+  "fit_rms_deg": 1.72,
+  "scale_px_per_deg": 21.52,
+  "field_of_view_deg": 54.9,
+  "residuals_deg": [
+   -0.08,
+   -1.76,
+   0.01,
+   2.95
+  ],
+  "n_landmarks": 4
+ },
+ "n_sky_only": 13,
+ "n_after_clues": 13,
+ "lunations": [
+  [
+   "1836-04-04"
+  ],
+  [
+   "1836-04-30",
+   "1836-05-01"
+  ],
+  [
+   "1836-05-28"
+  ],
+  [
+   "1836-07-30"
+  ],
+  [
+   "1836-08-25",
+   "1836-08-26"
+  ],
+  [
+   "1836-09-22"
+  ],
+  [
+   "1837-04-20",
+   "1837-04-22"
+  ],
+  [
+   "1837-05-18"
+  ],
+  [
+   "1837-08-17"
+  ],
+  [
+   "1837-09-12"
+  ]
+ ],
+ "runs": [
+  [
+   "1836-04-04",
+   "1836-04-04",
+   1
+  ],
+  [
+   "1836-04-30",
+   "1836-05-01",
+   2
+  ],
+  [
+   "1836-05-28",
+   "1836-05-28",
+   1
+  ],
+  [
+   "1836-07-30",
+   "1836-07-30",
+   1
+  ],
+  [
+   "1836-08-25",
+   "1836-08-26",
+   2
+  ],
+  [
+   "1836-09-22",
+   "1836-09-22",
+   1
+  ],
+  [
+   "1837-04-20",
+   "1837-04-22",
+   2
+  ],
+  [
+   "1837-05-18",
+   "1837-05-18",
+   1
+  ],
+  [
+   "1837-08-17",
+   "1837-08-17",
+   1
+  ],
+  [
+   "1837-09-12",
+   "1837-09-12",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1837-05-18",
+   "date_julian": "1837-05-06",
+   "lmt_start": "21:24",
+   "lmt_mid": "21:48",
+   "lmt_end": "22:12",
+   "az": 166.3,
+   "alt": 21.93,
+   "sun_alt": -13.4,
+   "phase": 161.4,
+   "illum": 0.97,
+   "minutes": 50,
+   "ut_mid": "1837-05-18T20:53Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-05-28",
+   "date_julian": "1836-05-16",
+   "lmt_start": "20:58",
+   "lmt_mid": "21:22",
+   "lmt_end": "21:46",
+   "az": 166.4,
+   "alt": 22.32,
+   "sun_alt": -9.2,
+   "phase": 154.6,
+   "illum": 0.95,
+   "minutes": 50,
+   "ut_mid": "1836-05-28T20:27Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-09-22",
+   "date_julian": "1836-09-10",
+   "lmt_start": "21:04",
+   "lmt_mid": "21:26",
+   "lmt_end": "21:48",
+   "az": 166.8,
+   "alt": 21.9,
+   "sun_alt": -29.8,
+   "phase": 152.2,
+   "illum": 0.94,
+   "minutes": 46,
+   "ut_mid": "1836-09-22T20:31Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-04-04",
+   "date_julian": "1836-03-23",
+   "lmt_start": "00:34",
+   "lmt_mid": "00:58",
+   "lmt_end": "01:22",
+   "az": 166.4,
+   "alt": 22.4,
+   "sun_alt": -31.7,
+   "phase": 207.7,
+   "illum": 0.94,
+   "minutes": 50,
+   "ut_mid": "1836-04-04T00:03Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-07-30",
+   "date_julian": "1836-07-18",
+   "lmt_start": "00:34",
+   "lmt_mid": "00:58",
+   "lmt_end": "01:20",
+   "az": 166.6,
+   "alt": 21.54,
+   "sun_alt": -18.9,
+   "phase": 204.4,
+   "illum": 0.96,
+   "minutes": 48,
+   "ut_mid": "1836-07-30T00:03Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-08-17",
+   "date_julian": "1837-08-05",
+   "lmt_start": "23:36",
+   "lmt_mid": "00:00",
+   "lmt_end": "00:22",
+   "az": 166.8,
+   "alt": 23.54,
+   "sun_alt": -24.9,
+   "phase": 190.4,
+   "illum": 0.99,
+   "minutes": 48,
+   "ut_mid": "1837-08-16T23:05Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-09-12",
+   "date_julian": "1837-08-31",
+   "lmt_start": "21:22",
+   "lmt_mid": "21:44",
+   "lmt_end": "22:04",
+   "az": 167.6,
+   "alt": 20.24,
+   "sun_alt": -27.7,
+   "phase": 156.1,
+   "illum": 0.96,
+   "minutes": 44,
+   "ut_mid": "1837-09-12T20:49Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-08-26",
+   "date_julian": "1836-08-14",
+   "lmt_start": "23:14",
+   "lmt_mid": "23:32",
+   "lmt_end": "23:48",
+   "az": 165.0,
+   "alt": 24.4,
+   "sun_alt": -28.0,
+   "phase": 185.0,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1836-08-26T22:37Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-04-22",
+   "date_julian": "1837-04-10",
+   "lmt_start": "23:50",
+   "lmt_mid": "00:06",
+   "lmt_end": "00:22",
+   "az": 168.6,
+   "alt": 19.7,
+   "sun_alt": -26.4,
+   "phase": 193.8,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1837-04-21T23:11Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-05-01",
+   "date_julian": "1836-04-19",
+   "lmt_start": "23:34",
+   "lmt_mid": "23:48",
+   "lmt_end": "00:02",
+   "az": 169.0,
+   "alt": 19.6,
+   "sun_alt": -23.1,
+   "phase": 188.6,
+   "illum": 0.99,
+   "minutes": 30,
+   "ut_mid": "1836-05-01T22:53Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1837-04-20",
+   "date_julian": "1837-04-08",
+   "lmt_start": "22:50",
+   "lmt_mid": "22:58",
+   "lmt_end": "23:06",
+   "az": 162.7,
+   "alt": 24.7,
+   "sun_alt": -25.4,
+   "phase": 180.7,
+   "illum": 1.0,
+   "minutes": 18,
+   "ut_mid": "1837-04-20T22:03Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-04-30",
+   "date_julian": "1836-04-18",
+   "lmt_start": "22:24",
+   "lmt_mid": "22:30",
+   "lmt_end": "22:36",
+   "az": 162.1,
+   "alt": 24.73,
+   "sun_alt": -20.8,
+   "phase": 174.1,
+   "illum": 1.0,
+   "minutes": 14,
+   "ut_mid": "1836-04-30T21:35Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1836-08-25",
+   "date_julian": "1836-08-13",
+   "lmt_start": "22:54",
+   "lmt_mid": "23:00",
+   "lmt_end": "23:04",
+   "az": 171.2,
+   "alt": 19.37,
+   "sun_alt": -26.5,
+   "phase": 171.2,
+   "illum": 0.99,
+   "minutes": 12,
+   "ut_mid": "1836-08-25T22:05Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+    "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+    "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 89,
+  "expected_by_chance": 14.94,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 2.0,
+ "confidence": "shortlist"
+}

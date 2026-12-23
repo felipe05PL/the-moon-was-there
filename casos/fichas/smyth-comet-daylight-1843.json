@@ -1,0 +1,85 @@
+{
+ "id": "smyth-comet-daylight-1843",
+ "title": "Daylight View over Table Bay Showing the Great Comet of 1843",
+ "artist": "Charles Piazzi Smyth",
+ "artist_dates": "1819-1900",
+ "year_text": "1843",
+ "museum": "National Maritime Museum, Greenwich",
+ "inventory": "BHC4147",
+ "wikidata": "Q24025050",
+ "page_url": "https://www.rmg.co.uk/collections/objects/rmgc-object-15560",
+ "image": {
+  "local": "datos/img/casos/smyth-comet-daylight-1843.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Smyth_Daylight_View_over_Table_Bay_Showing_the_Great_Comet_of_1843.jpg",
+  "licence": "Public domain",
+  "credit": "National Maritime Museum, Greenwich"
+ },
+ "category": "event",
+ "conf_fixed": "reported",
+ "date": "1843-02-28",
+ "headline": "28 February 1843, about 1 pm",
+ "summary": "A comet beside the midday Sun. On 28 February 1843 it was bright enough to be seen in full daylight, off the Cape and in other parts of the world. All day long it turned around the Sun as the sky turned. We computed that dance from its orbit. In the picture the comet stands up and to the right of the Sun, as it did a little after 1 pm that day. The landscape is another matter: from here Table Mountain lies to the south, while the Sun was in the north-west.",
+ "diagram": {
+  "file": "casos/diagramas/smyth-comet-daylight-1843.svg",
+  "caption": "The comet around the Sun on 28 February 1843, seen from Table Bay, hour by hour in local mean time. Computed from the orbit published by NASA's Jet Propulsion Laboratory. The dashed line is the direction measured in the painting."
+ },
+ "sky": {
+  "body": "comet",
+  "phase": null,
+  "light": "day"
+ },
+ "site": {
+  "place": "Table Bay, Cape Town",
+  "country": "South Africa",
+  "observer": {
+   "lat": -33.8,
+   "lon": 18.46,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "Table Mountain, with its flat top and Lion's Head to the right, seen across the water. A few kilometres either way do not change the comet.",
+  "sources": [
+   {
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-15560",
+    "what_it_supports": "Eyewitness account by Smyth; Table Bay with Table Mountain on the left; he recorded the comet from the Cape between 3 and 6 March",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The comet was seen at noonday off the Cape of Good Hope, in Italy and in the United States on 28 February 1843.",
+   "independent": true,
+   "source": "https://www.nature.com/articles/021618a0.pdf"
+  },
+  {
+   "text": "The museum describes the picture as an eyewitness account by Smyth, then an assistant at the Royal Observatory at the Cape.",
+   "independent": true,
+   "source": "https://www.rmg.co.uk/collections/objects/rmgc-object-15560"
+  }
+ ],
+ "already_dated": {
+  "by": "Reports of 1843",
+  "result": "The daylight appearance on 28 February is well recorded. We add the hour, from the angle between comet and Sun."
+ },
+ "weak_points": [
+  "On 1 March the comet passed the same angle at about the same hour, but more than twice as far from the Sun.",
+  "The Sun and its distance from the comet are not to scale, so only the angle can be tested.",
+  "The view joins a southern landscape to a northern sky, so Smyth composed it. The museum says he recorded the comet from 3 to 6 March: he may have drawn the daylight scene from what others told him."
+ ],
+ "sources": [
+  {
+   "url": "https://ssd.jpl.nasa.gov/horizons/",
+   "what_it_supports": "Orbit and hourly positions of comet C/1843 D1",
+   "seen": "data"
+  },
+  {
+   "url": "https://www.nature.com/articles/021618a0.pdf",
+   "what_it_supports": "Comet observed at noonday on 28 February 1843",
+   "seen": "snippet"
+  }
+ ],
+ "notes_log": [
+  "2026-12-23: painted angle 50 deg anticlockwise from right (tail 56). Real 28 Feb: 12:14 LMT 29 deg, 13:14 LMT 55 deg, 14:14 LMT 72 deg; separation 2.5 deg."
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "kroyer-moonlit-skagen-1899",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 57.718,
+  "lon": 10.595,
+  "start": "1899-06-01",
+  "end": "1899-06-30",
+  "body": "moon",
+  "az": 180,
+  "az_tol": 35,
+  "alt": [
+   3,
+   15
+  ],
+  "phase": 117.66370835462712,
+  "phase_tol": 7.786834284548306,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 1,
+ "n_after_clues": 1,
+ "lunations": [
+  [
+   "1899-06-18"
+  ]
+ ],
+ "runs": [
+  [
+   "1899-06-18",
+   "1899-06-18",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1899-06-18",
+   "date_julian": "1899-06-06",
+   "lmt_start": "21:06",
+   "lmt_mid": "21:36",
+   "lmt_end": "22:04",
+   "az": 208.5,
+   "alt": 13.24,
+   "sun_alt": -2.8,
+   "phase": 118.6,
+   "illum": 0.74,
+   "minutes": 60,
+   "ut_mid": "1899-06-18T20:53Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Signed SK Juni 99 at lower right",
+    "On 22 June 1899 Krøyer wrote of recent lovely evenings with the Moon mirrored in a still sea"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 1,
+  "expected_by_chance": 1.0,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.08,
+ "confidence": "shortlist"
+}

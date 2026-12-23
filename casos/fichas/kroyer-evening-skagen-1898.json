@@ -1,0 +1,110 @@
+{
+ "id": "kroyer-evening-skagen-1898",
+ "title": "Evening at Skagen Beach. Moonlight",
+ "artist": "P.S. Krøyer",
+ "artist_dates": "1851–1909",
+ "year_text": "signed S.K. 98",
+ "museum": "Private collection (sold 2005)",
+ "wikidata": "Q115041907",
+ "page_url": "https://www.wikidata.org/wiki/Q115041907",
+ "image": {
+  "local": "datos/img/casos/kroyer-evening-skagen-1898.jpg",
+  "commons_file": "Peder Severin Krøyer - Aftenstemning på Skagen Strand. Månelys - 1898.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Peder_Severin_Krøyer_-_Aftenstemning_på_Skagen_Strand._Månelys_-_1898.png",
+  "licence": "Public domain (artist died 1909)",
+  "credit": "Bruun Rasmussen auction photo, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Krøyer wrote only the year, 1898. The painted Moon is 72 percent lit, measured on the canvas, and hangs low over the sea. From May to September three evenings match: 28 July, 26 August and 24 September.",
+ "sky": {
+  "body": "moon",
+  "phase": "gibbous_waxing",
+  "light": "dusk",
+  "lit_side": "right",
+  "why_phase": "Right edge is round and lit, left edge is a nearly straight terminator: about 70% lit (measured by eye on the image). Evening title implies waxing; waxing is partly an inference.",
+  "other_bodies": [],
+  "lit_measured": {
+   "value": 0.72,
+   "err": 0.06,
+   "how": "lit width divided by the diameter of the circle fitted to the round edge"
+  }
+ },
+ "site": {
+  "place": "Sønderstrand (south beach), Skagen",
+  "country": "Denmark",
+  "observer": {
+   "lat": 57.718,
+   "lon": 10.595,
+   "eye_m": 1.7,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "Title names Skagen beach. Open sea ahead and shore running up to the right fit the south beach looking south. Exact spot assumed.",
+  "sources": [
+   {
+    "url": "https://bruun-rasmussen.dk/m/lots/45E54A0CB36C",
+    "what_it_supports": "title, signature S.K. 98, size",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   2093,
+   1587
+  ],
+  "target": {
+   "x": 1269,
+   "y": 352
+  },
+  "horizon_y": 703,
+  "horizon_how": "sea horizon, clearly visible",
+  "azimuth": 160,
+  "azimuth_err": 35,
+  "altitude": 8,
+  "altitude_err": 3,
+  "assumption": true,
+  "how": "No landmarks. Focal length assumed 1500+-400 px at 1280 px width; shoreline taken as running about 215 degrees; Moon offset from the waterline vanishing point gives the direction."
+ },
+ "window": {
+  "start": "1898-05-01",
+  "end": "1898-09-30",
+  "why": "Signed 98; summer light and Krøyer's summer season at Skagen (assumption).",
+  "assumption": true,
+  "sources": [
+   "https://bruun-rasmussen.dk/m/lots/45E54A0CB36C"
+  ]
+ },
+ "clues": [],
+ "painted_from_nature": "unknown",
+ "why_nature": "Small quick-looking study; no document found.",
+ "assumptions": [
+  "Waxing evening Moon",
+  "Observer on Sønderstrand",
+  "Shore direction about 215 degrees",
+  "Focal length 1500+-400 px",
+  "Painted May to September"
+ ],
+ "weak_points": [
+  "We found no letter that says which evenings he painted on the beach in 1898.",
+  "The direction of the view is only roughly known.",
+  "The summer season is an assumption. The canvas gives only the year."
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Peder_Severin_Krøyer_-_Aftenstemning_på_Skagen_Strand._Månelys_-_1898.png",
+   "what_it_supports": "image, licence, title and inscription as catalogued",
+   "seen": "page"
+  },
+  {
+   "url": "https://bruun-rasmussen.dk/m/lots/45E54A0CB36C",
+   "what_it_supports": "auction record 2005: title, signature, size",
+   "seen": "page"
+  }
+ ],
+ "already_dated": null,
+ "margin_changes": [
+  "23 Dec 2026, after a first computation: the share of the Moon that is lit was measured on the pixels (circle fitted to the bright limb) and replaced the wide default margin for a gibbous Moon."
+ ],
+ "headline": "Late July, late August or 24 September 1898"
+}

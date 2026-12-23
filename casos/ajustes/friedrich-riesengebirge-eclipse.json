@@ -1,0 +1,302 @@
+{
+ "id": "friedrich-riesengebirge-eclipse",
+ "title": "New Moon or Solar Eclipse above the Riesengebirge Mountains",
+ "artist": "Caspar David Friedrich",
+ "artist_dates": "1774-1840",
+ "year_text": "dated 1810 or 1828/1835 by the museum",
+ "museum": "National Gallery of Art, Washington",
+ "inventory": "2007.111.10",
+ "wikidata": "Q18602437",
+ "page_url": "https://www.nga.gov/artworks/139124",
+ "image": {
+  "local": "datos/img/casos/friedrich-riesengebirge-eclipse.jpg",
+  "page": "https://www.nga.gov/artworks/139124",
+  "licence": "CC0",
+  "credit": "National Gallery of Art, Washington, Wolfgang Ratjen Collection"
+ },
+ "category": "published",
+ "summary": "A dark disc with a thin bright rim hangs over the Riesengebirge. It was long called a young Moon. In 2024 the art historian Roberta J. M. Olson identified it as the annular solar eclipse of 7 September 1820. Before we knew that, the place of the bright rim had pointed us to the eclipse of 1816. But the dark disc looks slightly smaller than the bright one, as in 1820. In 1816 it was larger.",
+ "sky": {
+  "body": "sun",
+  "phase": "crescent_waning",
+  "light": "day",
+  "lit_side": "lower right",
+  "why_phase": "Unresolved: young Moon or partly eclipsed Sun. 'sun/crescent' here records the eclipse hypothesis only; phase name is not meaningful for an eclipse. Sky is pale, the land is fully lit and no sunset colour is strong.",
+  "other_bodies": []
+ },
+ "disc_measurement": {
+  "basis": "full-resolution IIIF crop, 5155x3708 px",
+  "centre_fullres": [
+   2412,
+   190
+  ],
+  "centre_local": [
+   599,
+   47
+  ],
+  "radius_fullres": 101,
+  "diameter_fraction_of_picture_width": 0.039,
+  "rim_thickest_direction_deg": -42,
+  "direction_convention": "from the disc centre, 0 = right, positive = up",
+  "strong_arc_tips_deg": [
+   237,
+   82
+  ],
+  "strong_arc_extent_deg": 205,
+  "arc_midpoint_deg": -20,
+  "measurement_error_deg": 15,
+  "max_width_over_diameter": 0.1,
+  "max_width_range": [
+   0.085,
+   0.11
+  ],
+  "inner_edge": "A thin dark line bounds the inner side of the bright band. It reads as part of a second, slightly smaller and offset circle, but circle fits to it are too loose to give a reliable radius ratio.",
+  "outer_edge": "Thin grey-brown line, doubled near the upper right.",
+  "rest_of_disc": "A much fainter pale wash continues round the remaining side, so the whole disc looks ringed. Inside is the same blue-grey as the sky.",
+  "marks": "A dark speck at the centre (compass point or paper fleck, cannot tell) and a tiny short curved stroke lower left inside the disc. No other construction lines visible at this resolution."
+ },
+ "site": {
+  "place": "Dresden, where he lived (the ridge itself is not identified)",
+  "country": "Poland / Czech Republic",
+  "certainty": "weak",
+  "how_identified": "Museum title only. No source opened names the ridge, the side (Silesian or Bohemian) or the sketch used. The summit at left carries two small knobs (rocks or building). Not matched against terrain.",
+  "sources": [
+   {
+    "url": "https://www.nga.gov/artworks/139124",
+    "what_it_supports": "title",
+    "seen": "snippet"
+   },
+   {
+    "url": "https://cdfriedrich.de/chronik/das-riesengebirge/",
+    "what_it_supports": "Friedrich walked the range once, July 1810",
+    "seen": "page"
+   }
+  ],
+  "observer": {
+   "lat": 51.05,
+   "lon": 13.74,
+   "assumption": true
+  }
+ },
+ "view": {
+  "size": [
+   1280,
+   921
+  ],
+  "target": {
+   "x": 599,
+   "y": 47
+  },
+  "horizon_y": 565,
+  "horizon_how": "assumption: just above the far edge of the flat field",
+  "azimuth": null,
+  "altitude": 21,
+  "altitude_err": 8,
+  "how": "assumption: altitude from disc height above eye level with a guessed horizontal field of 40-60 degrees; studio composition, so unreliable. Direction unknown: seen from Silesia the range lies broadly south, from Bohemia broadly north; neither side is established.",
+  "landmarks": []
+ },
+ "window": {
+  "start": "1810-07-01",
+  "end": "1840-05-07",
+  "why": "assumption: the mountains derive from the July 1810 walk; end is Friedrich's death. The sky need not have been seen at the mountains.",
+  "sources": [
+   {
+    "url": "https://cdfriedrich.de/chronik/das-riesengebirge/",
+    "what_it_supports": "July 1810, only visit",
+    "seen": "page"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Caspar_David_Friedrich",
+    "what_it_supports": "died 7 May 1840",
+    "seen": "page"
+   }
+  ],
+  "basis": null
+ },
+ "clues": [
+  {
+   "text": "Trees are in full leaf, no snow on the mountains. Argues against a November scene as observed, but the landscape is probably composed from summer studies, so it says nothing firm about the sky.",
+   "independent": false,
+   "source": "https://www.nga.gov/artworks/139124"
+  },
+  {
+   "text": "Weimar, 19 Nov 1816: Goethe records the eclipse could not be observed at all because of cloud. Not Dresden.",
+   "independent": false,
+   "source": "http://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Tageb%C3%BCcher/1816/November"
+  },
+  {
+   "text": "Germany, 19 Nov 1816: clouds largely hid the eclipse except in Pomerania (single secondary statement).",
+   "independent": false,
+   "source": "https://en.wikipedia.org/wiki/Solar_eclipse_of_November_19,_1816"
+  },
+  {
+   "text": "7 Sept 1820: Weimar overcast; at Jena the cloud thinned and beginning and middle were observed. Nothing found for Dresden or Silesia.",
+   "independent": false,
+   "source": "http://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Autobiographisches/Tag-+und+Jahreshefte/1820"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1810 or 1828/1835",
+  "source": "https://www.nga.gov/artworks/139124"
+ },
+ "already_dated": {
+  "by": "Roberta J. M. Olson, 'Eclipsed?', in Lange & McLeish (eds.), Eclipse and Revelation, Oxford 2024, pp. 186-187",
+  "result": "Annular solar eclipse of 7 September 1820.",
+  "source": "https://academic.oup.com/book/56090/chapter-abstract/442711849",
+  "seen": "snippet"
+ },
+ "scholarship": {
+  "eclipse_reading": "Met text (seen only as search snippet): long taken for a new moon, recently recognised as an annular solar eclipse. NGA now titles it 'New Moon or Solar Eclipse'; the Commons file name keeps the older 'New Moon' title.",
+  "first_to_say_eclipse": "Not established. The earliest found is Olson 2024.",
+  "nga_bibliography_not_read": [
+   "Boersch-Supan/Jaehnig 1973 no. 491",
+   "Sumowski 1970",
+   "Grummt 2011 vol. 2 pp. 604-605 no. 626",
+   "Robison, NGA Bulletin 42 (2010) p. 11",
+   "Ratjen catalogue 2010 pp. 158-161 no. 53, entry by Hinrich Sieveking (not Robison)",
+   "Hokanson & Seidenstein, The Soul of Nature, 2025, no. 64",
+   "Olson 2024 pp. 186-187"
+  ],
+  "searched": "English and German web searches (title, Ratjen, Robison, Sonnenfinsternis 1816/1820, Olson, Met 2025, Grummt, Dresden/Hamburg/Berlin shows); NGA open-data bibliography; Berlin 2024 wall texts (no eclipse hit); cdfriedrich.de; Saechsische Biografie; Wikipedia de/en. NGA page refused (403), Met page rate-limited (429), Google Books unavailable; none bypassed. No Dresden/Hamburg catalogue text read."
+ },
+ "whereabouts": [
+  {
+   "date": "1810-07",
+   "text": "Walking tour with G. F. Kersting from Dresden through the Zittau and Iser mountains to the Schneekoppe. Dated drawings of 11, 12 and 17 July; Kersting's drawing of him dated 18 July (snippets). Hamburg gives 8-17 July for the tour.",
+   "source": "https://online-sammlung.hamburger-kunsthalle.de/de/objekt/41100",
+   "seen": "snippet"
+  },
+  {
+   "date": "later",
+   "text": "Walked the Riesengebirge only once.",
+   "source": "https://cdfriedrich.de/chronik/das-riesengebirge/"
+  },
+  {
+   "date": "1816-11-19",
+   "text": "assumption: in Dresden (applied for Saxon citizenship June 1816, academy member 4 Dec 1816). No document for the day.",
+   "source": "https://de.wikipedia.org/wiki/Caspar_David_Friedrich",
+   "assumption": true
+  },
+  {
+   "date": "1820-09-07",
+   "text": "assumption: in Dresden (living there; documented visitors April and December 1820). No document for the day.",
+   "source": "https://saebi.isgv.de/files/saebi/pdf/pdf2026/1522_Caspar_David_Friedrich_(1774-1840).pdf",
+   "assumption": true
+  },
+  {
+   "date": "1833-07-17",
+   "text": "assumption: in Dresden. Nothing found for the day.",
+   "source": "https://de.wikipedia.org/wiki/Caspar_David_Friedrich",
+   "assumption": true
+  },
+  {
+   "date": "1836-05-15",
+   "text": "assumption: in Dresden, after the June 1835 stroke and about six weeks' cure at Teplitz. Nothing found for the day. (Saechsische Biografie gives the stroke as 1836, against other sources.)",
+   "source": "https://de.wikipedia.org/wiki/Caspar_David_Friedrich",
+   "assumption": true
+  }
+ ],
+ "painted_from_nature": "no",
+ "why_nature": "Pen and watercolour over graphite, finished studio sheet; landscape presumably reworked from 1810 studies (assumption).",
+ "assumptions": [
+  "Disc could represent the Sun; not decided.",
+  "Window starts with the 1810 walk.",
+  "Friedrich was in Dresden on the eclipse days."
+ ],
+ "weak_points": [
+  "The size of the two discs is a rough reading: the inner edge of the rim is too loose to measure well.",
+  "We have not read Olson's argument directly, only its result and page numbers.",
+  "Seen from Dresden in 1820 the thin rim passes over the top of the Sun. Friedrich drew it at the lower right. The picture would match if he saw the Sun upside down, projected through a small hole or in a telescope. That is our guess.",
+  "No weather report was found for Dresden or Silesia on that day. Weimar was overcast.",
+  "The museum still gives the date as 1810 or 1828/1835."
+ ],
+ "sources": [
+  {
+   "url": "https://www.nga.gov/artworks/139124",
+   "what_it_supports": "title, date, medium",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/objects_text_entries.csv",
+   "what_it_supports": "bibliography and exhibitions for object 139124",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich,_New_Moon_above_the_Riesengebirge_Mountains,_1810_or_1828-1835,_NGA_139124.jpg",
+   "what_it_supports": "CC0, older title, inventory",
+   "seen": "page"
+  },
+  {
+   "url": "https://api.nga.gov/iiif/b933cdd9-3d1e-44c4-8341-e5f7b2c9bc26/info.json",
+   "what_it_supports": "image used for disc measurement",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/888180",
+   "what_it_supports": "eclipse wording, ca. 1828",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://academic.oup.com/book/56090/chapter-abstract/442711849",
+   "what_it_supports": "Olson chapter exists, Friedrich among keywords",
+   "seen": "page"
+  },
+  {
+   "url": "https://gcadvocate.com/2025/06/17/mist-mountains-ruins-and-dolmen-in-caspar-david-friedrichs-landscapes/",
+   "what_it_supports": "repeats eclipse reading and 1820",
+   "seen": "page"
+  },
+  {
+   "url": "https://cdfriedrich.de/chronik/das-riesengebirge/",
+   "what_it_supports": "1810 walk, single visit",
+   "seen": "page"
+  },
+  {
+   "url": "https://online-sammlung.hamburger-kunsthalle.de/de/objekt/41100",
+   "what_it_supports": "tour dates",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://www.grisebach.com/fileadmin/downloads/PDFs/S2024/Grisebach_358_105_KERSTING_EN.pdf",
+   "what_it_supports": "itinerary July 1810",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://saebi.isgv.de/files/saebi/pdf/pdf2026/1522_Caspar_David_Friedrich_(1774-1840).pdf",
+   "what_it_supports": "biography 1816-1836",
+   "seen": "page"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Caspar_David_Friedrich",
+   "what_it_supports": "stroke, Teplitz, academy",
+   "seen": "page"
+  },
+  {
+   "url": "http://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Tageb%C3%BCcher/1816/November",
+   "what_it_supports": "Weimar cloudy 1816",
+   "seen": "page"
+  },
+  {
+   "url": "http://www.zeno.org/Literatur/M/Goethe,+Johann+Wolfgang/Autobiographisches/Tag-+und+Jahreshefte/1820",
+   "what_it_supports": "Weimar/Jena 1820",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Solar_eclipse_of_November_19,_1816",
+   "what_it_supports": "cloud over Germany 1816",
+   "seen": "page"
+  }
+ ],
+ "headline": "7 September 1820",
+ "conf_fixed": "reported",
+ "date": "1820-09-07",
+ "our_check": {
+  "dark_to_bright_disc_ratio_measured": 0.927,
+  "eclipse_1820_09_07_dresden": 0.933,
+  "eclipse_1816_11_19_dresden": 1.02
+ },
+ "diagram": {
+  "file": "casos/diagramas/friedrich-eclipse.svg",
+  "caption": "The painted disc beside both eclipses at their height, computed for Dresden. In 1820 the Moon looked smaller than the Sun, as Friedrich drew it. Further west there was a full ring of light; from Dresden it was not quite closed. In 1816 it was larger than the Sun. The bright rim is widest at the top in 1820, not at the lower right."
+ }
+}

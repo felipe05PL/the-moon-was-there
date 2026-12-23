@@ -1,0 +1,155 @@
+{
+ "id": "la-cour-moonrise-planet-1885",
+ "title": "Coastal View with a Rising Moon",
+ "artist": "Janus la Cour",
+ "artist_dates": "1837-1909",
+ "year_text": "31 August 188? (catalogued as 1885)",
+ "museum": "Private collection (Bruun Rasmussen sale, 24 February 2020)",
+ "wikidata": "Q114207839",
+ "page_url": "https://bruun-rasmussen.dk/m/lots/606434F7947F",
+ "image": {
+  "local": "datos/img/casos/la-cour-moonrise-planet-1885.jpg",
+  "commons_file": "Janus la Cour Måneopgang over en kyst, 1880s.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Janus_la_Cour_Måneopgang_over_en_kyst,_1880s.png",
+  "licence": "Public domain",
+  "credit": "Bruun Rasmussen Auctioneers, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The painter wrote \"31 August\" and a year that cannot be read, and he set a bright planet straight above the rising full Moon. We tried every year from 1870 to 1908. No bright planet stood there on that day in any of them.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk",
+  "lit_side": "whole disc",
+  "why_phase": "Round disc just risen above a cloud bank, with its reflection on the water.",
+  "other_bodies": [
+   {
+    "body": "unidentified bright planet",
+    "x": 945.5,
+    "y": 145,
+    "diameter_px": 10,
+    "offset_from_moon_px": {
+     "right": 23,
+     "up": 525
+    },
+    "separation_px": 526,
+    "separation_in_painted_moon_diameters": 9.5,
+    "angle_above_horizontal_deg": 88,
+    "angle_err_deg": 8,
+    "separation_deg_estimate": [
+     9,
+     16
+    ],
+    "separation_how": "Assumes 33-58 px per degree, a field of view of 33-58 degrees.",
+    "assumption": true
+   }
+  ]
+ },
+ "site": {
+  "place": "Coast of Aarhus Bay, near Langballe south of Aarhus",
+  "country": "Denmark",
+  "observer": {
+   "lat": 56.07,
+   "lon": 10.27,
+   "eye_m": 8
+  },
+  "certainty": "weak",
+  "how_identified": "The picture names no place. La Cour lived at Langballe from 1884 and painted the shores there, so an east-facing shore nearby is assumed.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://da.wikipedia.org/wiki/Janus_la_Cour",
+    "what_it_supports": "Lived at Langballe south of Aarhus from 1884; painted on the beach there",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1920,
+   1166
+  ],
+  "target": {
+   "x": 922,
+   "y": 670
+  },
+  "horizon_y": 782,
+  "horizon_how": "Sea horizon.",
+  "moon_diameter_px": 55,
+  "azimuth": 100,
+  "azimuth_err": 50,
+  "altitude": 2.5,
+  "altitude_err": 1.5,
+  "how": "No landmark. A moonrise over the sea from the east coast of Jutland; range covers north-east to south-south-east. Altitude assumes 33-58 px per degree."
+ },
+ "window": {
+  "start": "1880-01-01",
+  "end": "1889-12-31",
+  "why": "The auction house reads the date as 31 August 188?, with the last digit unclear.",
+  "sources": [
+   {
+    "url": "https://bruun-rasmussen.dk/m/lots/606434F7947F",
+    "what_it_supports": "Signed and dated J. l. C. 31. aug. 188?",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dated by the painter 31 August: the sky seen should be at or near the end of August.",
+   "independent": true,
+   "supports": {
+    "months": [
+     8,
+     9
+    ]
+   },
+   "source": "https://bruun-rasmussen.dk/m/lots/606434F7947F"
+  },
+  {
+   "text": "Catalogued as 1885 on Wikidata/Commons; the auction house does not confirm the last digit.",
+   "independent": true,
+   "strength": "weak",
+   "supports": {
+    "after": "1885-01-01",
+    "before": "1885-12-31"
+   },
+   "source": "https://www.wikidata.org/wiki/Q114207839"
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "A small oil with a painted day, typical of a study, but no document says so.",
+ "pair": {
+  "sep": [
+   5,
+   18
+  ],
+  "angle": 88,
+  "angle_err": 8,
+  "how": "Line from the centre of the Moon to the bright dot, measured before any date was computed."
+ },
+ "assumptions": [
+  "East-facing shore near Langballe",
+  "The dot is a planet",
+  "The signed day is the day of the sky or close to it"
+ ],
+ "weak_points": [
+  "The signed day may be when the canvas was finished",
+  "The year digit is unreadable",
+  "The place is assumed"
+ ],
+ "sources": [
+  {
+   "url": "https://bruun-rasmussen.dk/m/lots/606434F7947F",
+   "what_it_supports": "Title, size and signed date",
+   "seen": "page"
+  },
+  {
+   "url": "https://da.wikipedia.org/wiki/Janus_la_Cour",
+   "what_it_supports": "Residence from 1884",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "The painter wrote \"31 August\" and a year that cannot be read, and he set a bright planet straight above the rising full Moon. We tried every year from 1870 to 1908. No bright planet stood there on that day in any of them."
+}

@@ -1,0 +1,173 @@
+{
+ "id": "kroyer-summer-evening-skagen-1899",
+ "title": "Summer Evening at Skagen Beach. The Artist and his Wife",
+ "artist": "P.S. Krøyer",
+ "artist_dates": "1851–1909",
+ "year_text": "1899",
+ "museum": "The Hirschsprung Collection, Copenhagen",
+ "inventory": "234",
+ "wikidata": "Q18386245",
+ "page_url": "https://www.wikidata.org/wiki/Q18386245",
+ "image": {
+  "local": "datos/img/casos/kroyer-summer-evening-skagen-1899.jpg",
+  "commons_file": "Krøyer, P.S - Sommeraften ved Skagens strand.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Kr%C3%B8yer,_P.S_-_Sommeraften_ved_Skagens_strand.tif",
+  "licence": "Public domain (artist died 1909)",
+  "credit": "The Hirschsprung Collection, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Painter Krøyer and his wife Marie walk with their dog on the beach at Skagen at dusk, a half Moon shining on the sea. A moonlit study signed July 1899 and his letters that summer narrow the time; the direction of view comes from the shape of the coast and is only approximate.",
+ "sky": {
+  "body": "moon",
+  "phase": "half_waxing",
+  "light": "dusk",
+  "lit_side": "right",
+  "why_phase": "Terminator is nearly straight, tilted top-to-right; lit width about half the diameter; right side lit. Evening scene, so waxing. July study shows a similar tilted half disc.",
+  "moon_diameter_px": 42,
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Sønderstrand (south beach), Skagen",
+  "country": "Denmark",
+  "observer": {
+   "lat": 57.718,
+   "lon": 10.595,
+   "eye_m": 1.7,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "A preparatory pastel is titled as the couple walking on Skagen's Sønderstrand. With the sea on the left and land ahead receding, the walker on that east coast looks south-west. The exact spot on the beach is assumed.",
+  "sources": [
+   {
+    "url": "http://extranet.uv.khs.dk/materiale/Dansk%20Opgave%201/www/opg4-hirschsprung/arbejder/234/skitser.html",
+    "what_it_supports": "July 1899 oil study with Moon (signed Skagen Juli-99); pastel titled Sonderstrand",
+    "seen": "page"
+   },
+   {
+    "url": "https://overpass-api.de/api/interpreter",
+    "what_it_supports": "OSM coastline used for bearings (modern shore)",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   913
+  ],
+  "target": {
+   "x": 287,
+   "y": 45
+  },
+  "horizon_y": 163,
+  "horizon_how": "sea horizon, clearly visible",
+  "azimuth": 195,
+  "azimuth_err": 15,
+  "altitude": 6,
+  "altitude_err": 4,
+  "assumption": true,
+  "how": "No point landmarks. Leftmost visible far land (x about 860) matched to OSM coast bearing about 217 deg (+-6). Focal length assumed 1600+-350 px (field of view about 44 deg). Camera axis = 217 - atan(220/1600) = 209; Moon = 209 - atan(353/1600) = 197. Altitude from large picture atan(118/1600)=4.2 deg; the July study gives about 7.5 deg; midpoint with wide error. Walking direction = viewing direction, about 210 deg (south-south-west)."
+ },
+ "window": {
+  "start": "1899-06-01",
+  "end": "1899-08-31",
+  "why": "Idea voiced in 1895 but, per the museum, the picture was only begun in summer 1899; study signed July 1899; large canvas worked through the summer and sent to Copenhagen at end of October.",
+  "sources": [
+   "https://web.archive.org/web/20151121025755/http://www.hirschsprung.dk/Image.aspx?id=12&col=7",
+   "http://extranet.uv.khs.dk/materiale/Dansk%20Opgave%201/www/opg4-hirschsprung/arbejder/234/skitser.html"
+  ]
+ },
+ "clues": [
+  {
+   "text": "Oil study of the same scene with the Moon is signed 'Skagen Juli-99' (the Moon may have been observed for it)",
+   "independent": true,
+   "supports": {
+    "months": [
+     7
+    ]
+   },
+   "source": "http://extranet.uv.khs.dk/materiale/Dansk%20Opgave%201/www/opg4-hirschsprung/arbejder/234/skitser.html"
+  },
+  {
+   "text": "Letter of 22 June 1899: lovely recent evenings with the Moon mirrored in a still sea; wind began the previous day",
+   "independent": true,
+   "supports": {
+    "months": [
+     6,
+     7,
+     8
+    ]
+   },
+   "source": "http://extranet.uv.khs.dk/materiale/Dansk%20Opgave%201/www/opg4-hirschsprung/arbejder/234/breve.html"
+  },
+  {
+   "text": "Letter of 14 July 1899: exceptional summer, children bathing after sunset",
+   "independent": true,
+   "supports": {
+    "months": [
+     6,
+     7,
+     8
+    ]
+   },
+   "source": "http://extranet.uv.khs.dk/materiale/Dansk%20Opgave%201/www/opg4-hirschsprung/arbejder/234/breve.html"
+  },
+  {
+   "text": "Signed 'Skagen 1899'; sent to Copenhagen at end of October 1899",
+   "independent": true,
+   "supports": {
+    "before": "1899-10-31"
+   },
+   "source": "https://web.archive.org/web/20151121025755/http://www.hirschsprung.dk/Image.aspx?id=12&col=7"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "sent off end of October 1899; exhibited at Charlottenborg spring 1900",
+  "source": "https://web.archive.org/web/20151121025755/http://www.hirschsprung.dk/Image.aspx?id=12&col=7"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Museum texts say it rests on earlier photographs and sketches, then worked over the summer; the figures are posed composite, Moon enlarged.",
+ "assumptions": [
+  "Observer position on Sønderstrand",
+  "Field of view about 44 deg",
+  "Coast of 1899 close enough to the modern coastline away from the harbour",
+  "The Moon of the large canvas is the one seen for the July 1899 study"
+ ],
+ "weak_points": [
+  "Azimuth rests on one faint distant coast and an assumed lens",
+  "Moon is drawn about three times too large; height and position may be composed",
+  "The study is narrower-mooned and smeared; phase could be anywhere from fat crescent to just past half",
+  "June 1899 moonlit evenings are also possible sources",
+  "The signature date of the study gives the month it was signed, not necessarily the night observed",
+  "If the compass direction is off by a little more than we allowed, 17 July 1899 would also fit"
+ ],
+ "sources": [
+  {
+   "url": "https://web.archive.org/web/20151121025755/http://www.hirschsprung.dk/Image.aspx?id=12&col=7",
+   "what_it_supports": "1895 letter: idea only; large picture taken up summer 1899, sent off end of October",
+   "seen": "page"
+  },
+  {
+   "url": "http://extranet.uv.khs.dk/materiale/Dansk%20Opgave%201/www/opg4-hirschsprung/arbejder/234/skitser.html",
+   "what_it_supports": "July 1899 oil study with Moon (signed Skagen Juli-99); pastel titled Sonderstrand",
+   "seen": "page"
+  },
+  {
+   "url": "http://extranet.uv.khs.dk/materiale/Dansk%20Opgave%201/www/opg4-hirschsprung/arbejder/234/breve.html",
+   "what_it_supports": "letters to Hirschsprung, 22 June and 14 July 1899",
+   "seen": "page"
+  },
+  {
+   "url": "https://hirschsprung.dk/en/collection/art/p-s-kroyer",
+   "what_it_supports": "couple on the Skagen beaches at dusk, Moon reflected",
+   "seen": "page"
+  },
+  {
+   "url": "https://overpass-api.de/api/interpreter",
+   "what_it_supports": "OSM coastline used for bearings (modern shore)",
+   "seen": "data"
+  }
+ ],
+ "why_undatable": "Two good clues disagree. The half Moon of 15 August 1899 stood exactly where it is painted, but the oil study of the same scene is signed July, and the July half Moon stood 20 degrees or more further west."
+}

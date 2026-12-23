@@ -1,0 +1,82 @@
+{
+ "id": "manet-boulogne-moonlight",
+ "published_id": "manet-port-of-boulogne-moonlight",
+ "wikidata": "Q2974978",
+ "artist": "Édouard Manet",
+ "title": "Moonlight over the Port of Boulogne",
+ "artist_dates": "1832-1883",
+ "year_text": "1868 or 1869",
+ "museum": "Musée d'Orsay, Paris",
+ "date": "1868-08-03",
+ "headline": "Night of 3–4 August 1868",
+ "summary": "Women wait for the fishing boats under a full Moon that Manet saw from his hotel window. Donald Olson dated it to the night of 3 August 1868, around midnight. Our program puts a full Moon almost due south at that hour, 23° above the harbour.",
+ "sky": {
+  "body": "moon",
+  "light": "night"
+ },
+ "site": {
+  "place": "Hôtel Folkestone, Boulogne-sur-Mer",
+  "observer": {
+   "lat": 50.7264,
+   "lon": 1.5977
+  },
+  "certainty": "probable",
+  "how_identified": "Manet stayed at the Hôtel Folkestone, facing the harbour.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1868-08-03T23:53Z",
+  "lat": 50.7264,
+  "lon": 1.5977,
+  "ground": "land",
+  "fov": 60,
+  "caption": "The Moon over Boulogne at midnight between 3 and 4 August 1868.",
+  "az": 172.8,
+  "alt": 23.3
+ },
+ "clues": [
+  {
+   "text": "Moon 100% lit, azimuth 173°, 23° high at midnight."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "The Musée d'Orsay dates the canvas 1869.",
+  "Our position for the hotel is approximate."
+ ],
+ "already_dated": {
+  "by": "Donald W. Olson and colleagues, Texas State University; Further Adventures of the Celestial Sleuth",
+  "result": "3–4 August 1868, about midnight"
+ },
+ "image": {
+  "local": "datos/img/1280/78/Q2974978.jpg",
+  "commons_file": "Ed. Manet. Clair de lune sur le port de Boulogne.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ed._Manet._Clair_de_lune_sur_le_port_de_Boulogne.jpg",
+  "licence": "Public domain",
+  "credit": "Musée d'Orsay, Paris, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Port_of_Boulogne_by_Moonlight",
+   "what_it_supports": "date, hotel, museum date",
+   "seen": "opened"
+  },
+  {
+   "url": "https://content.e-bookshelf.de/media/reading/L-17794600-d67d2cdb93.pdf",
+   "what_it_supports": "book mention",
+   "seen": "opened"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_2",
+   "what_it_supports": "chapter",
+   "seen": "opened"
+  }
+ ],
+ "frame": {
+  "x": 0.133,
+  "y": 0.083,
+  "hy": 0.7
+ }
+}

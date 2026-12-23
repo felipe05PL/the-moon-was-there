@@ -1,0 +1,126 @@
+{
+ "id": "van-gogh-cypresses-crescent",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 43.783,
+  "lon": 4.834,
+  "start": "1889-06-05",
+  "end": "1889-07-01",
+  "body": "moon",
+  "az": 125,
+  "az_tol": 35,
+  "alt": [
+   0,
+   80
+  ],
+  "phase": 42,
+  "phase_tol": 34,
+  "sun_alt": [
+   0,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 4,
+ "n_after_clues": 1,
+ "lunations": [
+  [
+   "1889-06-05"
+  ]
+ ],
+ "runs": [
+  [
+   "1889-06-05",
+   "1889-06-05",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1889-06-05",
+   "date_julian": "1889-05-24",
+   "lmt_start": "12:22",
+   "lmt_mid": "14:02",
+   "lmt_end": "15:40",
+   "az": 108.9,
+   "alt": 38.83,
+   "sun_alt": 56.9,
+   "phase": 75.2,
+   "illum": 0.37,
+   "minutes": 200,
+   "ut_mid": "1889-06-05T13:42Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Letter of 25 June 1889 already describes and sketches the canvas with its crescent Moon"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-07-01",
+   "date_julian": "1889-06-19",
+   "lmt_start": "09:54",
+   "lmt_mid": "11:56",
+   "lmt_end": "13:56",
+   "az": 114.8,
+   "alt": 49.08,
+   "sun_alt": 69.3,
+   "phase": 34.1,
+   "illum": 0.09,
+   "minutes": 244,
+   "ut_mid": "1889-07-01T11:36Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Letter of 25 June 1889 already describes and sketches the canvas with its crescent Moon"
+   ]
+  },
+  {
+   "date": "1889-06-30",
+   "date_julian": "1889-06-18",
+   "lmt_start": "09:18",
+   "lmt_mid": "11:16",
+   "lmt_end": "13:12",
+   "az": 114.5,
+   "alt": 52.01,
+   "sun_alt": 67.2,
+   "phase": 22.8,
+   "illum": 0.04,
+   "minutes": 236,
+   "ut_mid": "1889-06-30T10:56Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Letter of 25 June 1889 already describes and sketches the canvas with its crescent Moon"
+   ]
+  },
+  {
+   "date": "1889-06-29",
+   "date_julian": "1889-06-17",
+   "lmt_start": "08:34",
+   "lmt_mid": "10:30",
+   "lmt_end": "12:24",
+   "az": 113.9,
+   "alt": 53.35,
+   "sun_alt": 61.9,
+   "phase": 11.5,
+   "illum": 0.01,
+   "minutes": 232,
+   "ut_mid": "1889-06-29T10:10Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Letter of 25 June 1889 already describes and sketches the canvas with its crescent Moon"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 6,
+  "expected_by_chance": 3.9,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.07,
+ "confidence": "shortlist"
+}

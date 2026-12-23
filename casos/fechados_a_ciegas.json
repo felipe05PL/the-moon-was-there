@@ -1,0 +1,271 @@
+{
+ "frozen_at": "2026-12-23 12:09, before any Moon was computed for these works",
+ "rules": {
+  "moonlight": "Moon above the horizon for at least one hour with the Sun below -6 deg, and at least 35% lit",
+  "round": "at least 75% lit and up in the dark",
+  "gibbous": "between 60% and 97% lit, lit side as drawn",
+  "half": "between 30% and 70% lit"
+ },
+ "hours": "from 16:00 to 07:00 the next morning, local mean time, unless the artist wrote the hour; the night before the date also counts for hours after midnight",
+ "works": [
+  [
+   "church-niagara-lunar-rainbow-1856",
+   "moonlight",
+   null,
+   null,
+   "Moonlight on the falls; the Moon itself is not drawn"
+  ],
+  [
+   "church-twilight-jamaica-1865",
+   "gibbous",
+   "right",
+   [
+    16,
+    21
+   ],
+   "Small gibbous Moon, dark edge at lower left, at sunset"
+  ],
+  [
+   "church-moonlight-el-yemen-1868",
+   "half",
+   "waxing",
+   null,
+   "The artist wrote \"First quarter\""
+  ],
+  [
+   "church-constantinople-moonlight-1868",
+   "round",
+   null,
+   null,
+   "A round Moon over the city"
+  ],
+  [
+   "church-constantinople-galata-1868",
+   "moonlight",
+   null,
+   null,
+   "Moonlight on the sea, looking south"
+  ],
+  [
+   "church-watzmann-moonlight-1868",
+   "moonlight",
+   null,
+   null,
+   "The glow of a veiled Moon over the Watzmann"
+  ],
+  [
+   "church-aletsch-moonlight-1868",
+   "moonlight",
+   null,
+   null,
+   "A glacier lit by the Moon"
+  ],
+  [
+   "church-moon-rhone-belalp-1868",
+   "round",
+   null,
+   null,
+   "A round Moon, low over the Alps"
+  ],
+  [
+   "church-moon-clouds-terni-1868",
+   "round",
+   null,
+   null,
+   "A round yellow Moon among clouds"
+  ],
+  [
+   "church-moon-over-clouds-hudson-1870",
+   "gibbous",
+   "right",
+   null,
+   "A disc with a dark sliver on its left edge"
+  ],
+  [
+   "dahl-sea-moonlight-1822-08-04",
+   "moonlight",
+   null,
+   null,
+   "A veiled Moon over water"
+  ],
+  [
+   "dahl-cloud-moon-1822-10-30",
+   "round",
+   null,
+   null,
+   "A small round Moon among thin clouds"
+  ],
+  [
+   "dahl-cloud-landscape-moonlight-1822-11-27",
+   "moonlight",
+   null,
+   null,
+   "The Moon breaking through clouds"
+  ],
+  [
+   "dahl-landscape-moonlight-1824-04-13",
+   "moonlight",
+   null,
+   null,
+   "The Moon behind a low cloud"
+  ],
+  [
+   "dahl-river-moonlight-1824-10-08",
+   "moonlight",
+   null,
+   [
+    16,
+    24
+   ],
+   "\"Evening\": Moon and its reflection in a river"
+  ],
+  [
+   "dahl-elbe-moonlight-1826-01-06",
+   "moonlight",
+   null,
+   null,
+   "Moonlight on the Elbe"
+  ],
+  [
+   "dahl-boats-moonlight-1843-12-08",
+   "round",
+   null,
+   null,
+   "A round disc low over water"
+  ],
+  [
+   "dahl-water-moon-1846-01-24",
+   "round",
+   null,
+   null,
+   "A round disc under cloud bands"
+  ],
+  [
+   "dahl-dresden-moonlight-1849-07-24",
+   "round",
+   null,
+   null,
+   "A faint round Moon beside the towers of Dresden"
+  ],
+  [
+   "dahl-clouds-moonlight-1849-10-05",
+   "moonlight",
+   null,
+   null,
+   "Clouds lit by the Moon"
+  ],
+  [
+   "lear-ibreem-quarter-moon-1867-02-10",
+   "half",
+   null,
+   [
+    21,
+    23
+   ],
+   "\"By a quarter moon\", 10 pm"
+  ],
+  [
+   "deforest-luxor-full-moon-1876-02-09",
+   "round",
+   null,
+   null,
+   "\"Full Moon\" in the title"
+  ]
+ ],
+ "works_2": [
+  [
+   "church-sunset-hudson-crescent-1866-07-19",
+   "crescent",
+   "right",
+   [
+    16,
+    24
+   ],
+   "A small crescent in a sunset sky"
+  ],
+  [
+   "church-sunset-olana-crescent-1870-07-01",
+   "crescent",
+   "right",
+   [
+    16,
+    24
+   ],
+   "A thin crescent among sunset clouds"
+  ],
+  [
+   "church-baalbek-columns-moonlight-1868-05-06",
+   "moonlight",
+   null,
+   null,
+   "The artist wrote \"Moonlight\""
+  ],
+  [
+   "church-jerusalem-moonlight-1868-03-31",
+   "moonlight",
+   null,
+   null,
+   "The artist wrote \"Jerusalem, Moonlight\""
+  ],
+  [
+   "lear-karnak-930-1867-01-22",
+   "round",
+   null,
+   [
+    21.2,
+    21.8
+   ],
+   "A round Moon and its reflection, marked 9.30 pm"
+  ],
+  [
+   "harriot-moon-telescope-1609-07-26",
+   "crescent",
+   null,
+   [
+    19,
+    23
+   ],
+   "The curved edge of the lit part, seen through a telescope at 9 pm"
+  ],
+  [
+   "dahl-elbe-moonlight-1833-10-05",
+   "round",
+   null,
+   null,
+   "A round Moon low over the Elbe"
+  ]
+ ],
+ "frozen_at_2": "2026-12-23 16:08, before computing, except dahl-elbe-moonlight-1833-10-05, whose Moon had already been computed that morning",
+ "dropped_2": {
+  "church-baalbek-bacchus-moonlight-1868-05-06 and church-baalbek-moon-silvery-1868-05-06": "same night as the columns, counted once",
+  "church-approaching-mt-hor-moon-1868-02-23": "written note, no Moon drawn, hour unknown",
+  "church-catskills-verso-moon-1866-07-09, church-constantinople-verso-moon-1868-06-02": "the side with the Moon has no date",
+  "lear-karnak-1000-1867-01-22": "same night as 9.30 pm, no Moon drawn",
+  "dahl-larvik-moonlight-1840-12-25": "Christmas dedication, not a night seen",
+  "dahl-bruhl-terrace-moonlight-1825-01-06": "already computed as clue for another case; picture not seen"
+ },
+ "works_3": [
+  [
+   "drachmann-skagen-1907",
+   "crescent",
+   "left",
+   null,
+   "A crescent lit on its lower left"
+  ],
+  [
+   "stokes-anniversary-lodge-1894",
+   "round",
+   null,
+   null,
+   "A small round disc with a red halo"
+  ],
+  [
+   "kroyer-midsummer-eve-1885",
+   "round",
+   null,
+   null,
+   "A round yellow disc in a blue sky; the house is in warm low light"
+  ]
+ ],
+ "frozen_at_3": "2026-12-23 17:02 local, before any calculation. Drachmann: while noting it I already suspected from memory that new Moon was about 14 January 1907, so that label is not fully blind."
+}

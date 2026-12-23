@@ -1,0 +1,92 @@
+{
+ "id": "poole-donati-1858",
+ "title": "Donati's Comet",
+ "artist": "James Poole",
+ "artist_dates": "1803-1886",
+ "year_text": "1858",
+ "museum": "Sheffield Museums",
+ "inventory": "K1908.66",
+ "wikidata": "Q63102546",
+ "page_url": "https://artuk.org/discover/artworks/donatis-comet-71501",
+ "image": {
+  "local": "datos/img/casos/poole-donati-1858.jpg",
+  "commons_file": "Donati's Comet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Donati%27s_Comet.jpg",
+  "licence": "Public domain",
+  "credit": "Sheffield Museums, via Wikimedia Commons"
+ },
+ "category": "event",
+ "conf_fixed": "probable",
+ "date": "1858-10-04",
+ "headline": "4 October 1858",
+ "summary": "The museum dates this picture only to 1858. But Poole painted the stars too: all seven of the Plough, and bright Arcturus beside the comet's head. Those eight stars turn the canvas into a map of the sky. On that map the comet moves almost four degrees a night, and it reaches the painted place on the evening of 4 October.",
+ "diagram": {
+  "file": "casos/diagramas/poole-donati-1858.svg",
+  "caption": "Rings: what Poole painted. White dots: the real stars. Gold dots: the comet each evening, drawn for 6.30 pm, from the orbit published by NASA's Jet Propulsion Laboratory. Cor Caroli was not used to line up the map, and it still falls on a painted star."
+ },
+ "sky": {
+  "body": "comet",
+  "phase": "-",
+  "light": "night",
+  "other_bodies": [
+   "the Plough",
+   "Arcturus",
+   "Cor Caroli"
+  ]
+ },
+ "site": {
+  "place": "Not identified; computed for Sheffield, where the picture is kept",
+  "certainty": "weak",
+  "how_identified": "The lake and hills are not named in any source we opened. The place hardly matters here: the comet's position among the stars is the same from all of Britain.",
+  "observer": {
+   "lat": 53.38,
+   "lon": -1.47,
+   "assumption": true
+  }
+ },
+ "clues": [
+  {
+   "text": "The evening of 4 October puts the comet 1.9 degrees from the painted head; 3 October misses by 3.6 degrees and 5 October by 4.8. The painted stars themselves are off by 1.6 degrees on average.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Arcturus is painted 5 to 11 degrees above the shore, depending on where the shore line is taken. On 4 October it stood that high between about 8 and 8.30 pm.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The comet's tail starts almost upright and bends to the right, as it did in the first days of October.",
+   "source": "Our computation"
+  }
+ ],
+ "already_dated": [],
+ "weak_points": [
+  "The stars do not agree on the hour. The tilt of the Plough asks for about 9.30 pm, when Arcturus had already set. So we give the evening and no time.",
+  "The date leans on Arcturus: without that star the fit falls apart. One star of the same area, Alphecca, is missing from the picture.",
+  "If every painted star is off by its usual error, the date still falls between the evening of 3 October and that of 5 October in 95 percent of simulated cases.",
+  "We measured a small photograph, 800 pixels wide.",
+  "Wikimedia Commons gives 1 October 1858 without a source. We have not seen the 1998 book on comets in British art by Roberta Olson and Jay Pasachoff, which may discuss the picture.",
+  "Poole may have painted it days later, from a sketch. The date is the date of the sky.",
+  "We found no museum text that names the place. An auction report, seen only as a search summary, speaks of Little London Dam in Sheffield. The place hardly changes the date."
+ ],
+ "sources": [
+  {
+   "url": "https://artuk.org/discover/artworks/donatis-comet-71501",
+   "what_it_supports": "artist, 1858, Sheffield Museums, size, accession number",
+   "seen": "page"
+  },
+  {
+   "url": "https://ssd.jpl.nasa.gov/horizons/",
+   "what_it_supports": "positions of comet C/1858 L1",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Donati%27s_Comet.jpg",
+   "what_it_supports": "image, public domain",
+   "seen": "page"
+  }
+ ],
+ "notes_log": [
+  "2026-12-23: motor/poole.py; stars located by local maxima on the 800 px Commons original."
+ ],
+ "clues_title": "How well it fits"
+}

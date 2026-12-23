@@ -1,0 +1,103 @@
+{
+ "id": "hunt-scapegoat",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 31.12,
+  "lon": 35.4,
+  "start": "1854-11-16",
+  "end": "1854-12-05",
+  "body": "moon",
+  "az": 70,
+  "az_tol": 35,
+  "alt": [
+   3,
+   15
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -4,
+   4
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 3,
+ "n_after_clues": 3,
+ "lunations": [
+  [
+   "1854-12-02",
+   "1854-12-03",
+   "1854-12-04"
+  ]
+ ],
+ "runs": [
+  [
+   "1854-12-02",
+   "1854-12-04",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1854-12-03",
+   "date_julian": "1854-11-21",
+   "lmt_start": "16:34",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:16",
+   "az": 71.0,
+   "alt": 8.36,
+   "sun_alt": 0.0,
+   "phase": 169.1,
+   "illum": 0.99,
+   "minutes": 44,
+   "ut_mid": "1854-12-03T14:34Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1854-12-02",
+   "date_julian": "1854-11-20",
+   "lmt_start": "16:34",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:50",
+   "az": 78.7,
+   "alt": 13.02,
+   "sun_alt": 2.4,
+   "phase": 157.4,
+   "illum": 0.96,
+   "minutes": 18,
+   "ut_mid": "1854-12-02T14:20Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1854-12-04",
+   "date_julian": "1854-11-22",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:16",
+   "az": 64.5,
+   "alt": 4.03,
+   "sun_alt": -3.4,
+   "phase": 180.6,
+   "illum": 1.0,
+   "minutes": 8,
+   "ut_mid": "1854-12-04T14:52Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 3,
+  "expected_by_chance": 1.82,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.05,
+ "confidence": "shortlist"
+}

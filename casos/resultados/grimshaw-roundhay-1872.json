@@ -1,0 +1,39 @@
+{
+ "id": "grimshaw-roundhay-1872",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 53.84123,
+  "lon": -1.49248,
+  "start": "1871-10-01",
+  "end": "1872-04-19",
+  "body": "moon",
+  "az": 177,
+  "az_tol": 12,
+  "alt": [
+   5,
+   17
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 32,
+  "expected_by_chance": 9.02,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.55,
+ "confidence": "no_match"
+}

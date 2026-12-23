@@ -1,0 +1,211 @@
+{
+ "id": "sargent-luxembourg-1879",
+ "title": "Luxembourg Gardens at Twilight",
+ "artist": "John Singer Sargent",
+ "artist_dates": "1856-1925",
+ "year_text": "1879",
+ "museum": "Minneapolis Institute of Art. A second version, In the Luxembourg Gardens, is in the Philadelphia Museum of Art",
+ "inventory": "16.20 (Philadelphia: John G. Johnson Collection, cat. 1080)",
+ "wikidata": "Q20890701",
+ "page_url": "https://collections.artsmia.org/art/77",
+ "image": {
+  "local": "datos/img/casos/sargent-luxembourg-1879.jpg",
+  "commons_file": "John Singer Sargent - Luxembourg Gardens at Twilight - 16.20 - Minneapolis Institute of Arts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Luxembourg_Gardens_at_Twilight_-_16.20_-_Minneapolis_Institute_of_Arts.jpg",
+  "licence": "Public domain",
+  "credit": "Minneapolis Institute of Art, via Wikimedia Commons"
+ },
+ "other_version": {
+  "wikidata": "Q20810035",
+  "local": "datos/img/casos/sargent-luxembourg-1879-pma.jpg",
+  "commons_file": "John Singer Sargent, American (active London, Florence, and Paris) - In the Luxembourg Gardens - Google Art Project.jpg",
+  "size": [
+   1920,
+   1343
+  ],
+  "moon_pixel": [
+   1318,
+   198
+  ],
+  "measurement": "Same spot, no dome: azimuth about 104 (100-108), altitude about 6 (5-9). Weaker fit (David column, terrace ends, one statue)."
+ },
+ "category": "site",
+ "summary": "The dome of the Panthéon and the statue on its column fix where the Moon stood: east-south-east, about eight degrees up. In 1879 a full Moon passed there at dusk on 2 and 3 August, from 30 August to 1 September and on 28 and 29 September. The best match is 31 August, almost to the degree. But Sargent spent about six weeks of that summer in Savoy, so 28 September, after his return and before he left for Madrid, may be the likelier evening.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk",
+  "lit_side": "none visible (full disc)",
+  "why_phase": "Round disc, low in a grey-blue twilight sky, reflected in the basin; lamps lit.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Jardin du Luxembourg, north-west of the Grand Bassin, looking to the eastern terrace",
+  "country": "France",
+  "observer": {
+   "lat": 48.847296,
+   "lon": 2.336518,
+   "eye_m": 46.2
+  },
+  "certainty": "probable",
+  "how_identified": "Panthéon dome, David column and the gap in the eastern terrace balustrade, matched to OpenStreetMap geometry; observer position solved by fitting these and the basin edge (eye height assumed). Position good to a few tens of metres.",
+  "sources": [
+   {
+    "url": "https://collections.artsmia.org/art/77",
+    "what_it_supports": "Museum record: the Minneapolis version, 1879, Luxembourg Gardens",
+    "seen": "api (search.artsmia.org/id/77)"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/4294027",
+    "what_it_supports": "Grand Bassin outline",
+    "seen": "api"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/194193442",
+    "what_it_supports": "Eastern terrace wall",
+    "seen": "api"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/3099206295",
+    "what_it_supports": "David statue position",
+    "seen": "api"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/16407465",
+    "what_it_supports": "Panthéon",
+    "seen": "api"
+   },
+   {
+    "url": "https://data.geopf.fr/altimetrie/1.0/calcul/alti/rest/elevation.json?lon=2.337204&lat=48.846913&resource=ign_rge_alti_wld&zonly=true",
+    "what_it_supports": "Ground altitudes (IGN)",
+    "seen": "api"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1920,
+   1527
+  ],
+  "target": {
+   "x": 1475,
+   "y": 246
+  },
+  "horizon_y": 615,
+  "horizon_how": "solved from the true heights of the Panthéon and terrace; matches the heads of standing figures",
+  "landmarks": [
+   {
+    "name": "Panthéon lantern (top)",
+    "x": 1121,
+    "y": 291,
+    "lat": 48.84621,
+    "lon": 2.34605,
+    "height": 141.5,
+    "source": "https://fr.wikipedia.org/wiki/Panth%C3%A9on_(Paris) (83 m dome) + IGN ground 58.4 m; https://www.openstreetmap.org/way/16407465"
+   },
+   {
+    "name": "David statue on its column",
+    "x": 1702,
+    "lat": 48.846901,
+    "lon": 2.337968,
+    "source": "https://www.openstreetmap.org/node/3099206295"
+   },
+   {
+    "name": "North end of the central gap in the eastern terrace",
+    "x": 1432,
+    "y": 563,
+    "lat": 48.846932,
+    "lon": 2.338369,
+    "height": 48.4,
+    "source": "https://www.openstreetmap.org/way/194193442 ; rail height is an estimate (ground 47.4 m + 1 m)"
+   }
+  ]
+ },
+ "window": {
+  "start": "1879-01-01",
+  "end": "1879-10-13",
+  "why": "Both versions are tied to 1879 (the Philadelphia one is signed and dated Paris 1879). Sargent was in Madrid from 14 October 1879. No exhibition date for either picture was found.",
+  "sources": [
+   {
+    "url": "https://www.si.edu/object/luxembourg-gardens-painting:siris_ari_210510",
+    "what_it_supports": "Signature 'Paris / 1879' on the Philadelphia version",
+    "seen": "snippet"
+   },
+   {
+    "url": "https://www.burlington.org.uk/free-download/generic/article-34784-6.pdf",
+    "what_it_supports": "Sargent in Madrid from 14 October to 22 November 1879, coming from Paris",
+    "seen": "snippet"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture, assumption).",
+   "independent": true,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "the painting itself",
+   "assumption": true
+  },
+  {
+   "text": "Sargent went to Ronjoux in Savoy in August 1879 and stayed about six weeks. The exact days of travel are not given. This speaks against 30 August to 1 September.",
+   "independent": true,
+   "source": "https://collections.lacma.org/object/28864"
+  },
+  {
+   "text": "From Ronjoux he is said to have joined his family at Aix-les-Bains. By 14 October he was in Madrid.",
+   "independent": true,
+   "source": "https://jssgallery.org/Thumbnails/Sargent_Paintings1879.htm"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1879",
+  "source": "signature/museum date; first exhibition not found"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Accurate topography, but two studio-size versions of one scene; on-the-spot work is not documented.",
+ "assumptions": [
+  "Terrace rail at 48.4 m above sea",
+  "Panthéon lantern top at 83 m above its ground",
+  "The Moon sits where Sargent saw it relative to the buildings"
+ ],
+ "weak_points": [
+  "The night that fits best falls when he was probably in Savoy. We could not find the day he came back to Paris.",
+  "The Moon may have been placed for composition; the two versions put it about 4 degrees apart in azimuth and 2 in altitude",
+  "Observer position is solved from the picture, not documented",
+  "Window relies on the year on the canvas; a memory of an earlier evening cannot be excluded"
+ ],
+ "sources": [
+  {
+   "url": "https://collections.artsmia.org/art/77",
+   "what_it_supports": "Two versions; Sargent could not recall the order",
+   "seen": "api"
+  },
+  {
+   "url": "https://jssgallery.org/Paintings/In_the_Luxembourg_Gardens.htm",
+   "what_it_supports": "Philadelphia version, 1879",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.burlington.org.uk/free-download/generic/article-34784-6.pdf",
+   "what_it_supports": "Sargent in Madrid from 14 October to 22 November 1879, coming from Paris",
+   "seen": "snippet"
+  }
+ ],
+ "headline": "Late summer 1879: seven nights",
+ "conf_cap": "shortlist",
+ "notes_log": [
+  "23 Dec 2026: confidence lowered by hand from probable to shortlist because the best night conflicts with the documented stay in Savoy"
+ ],
+ "margin_changes": [
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ]
+}

@@ -1,0 +1,997 @@
+{
+ "id": "rousseau-ile-saint-louis-1888",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 48.86,
+  "lon": 2.3328,
+  "start": "1886-01-01",
+  "end": "1890-12-31",
+  "body": "moon",
+  "az": 111.2,
+  "az_tol": 9.17877987534291,
+  "alt": [
+   3.6346902436211193,
+   9.365309756378881
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 111.2,
+  "alt": 6.5,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.09,
+  "scale_px_per_deg": 35.24,
+  "field_of_view_deg": 34.2,
+  "residuals_deg": [
+   -0.09,
+   -0.02,
+   0.05,
+   -0.03,
+   -0.07,
+   0.17
+  ],
+  "n_landmarks": 6
+ },
+ "n_sky_only": 41,
+ "n_after_clues": 33,
+ "lunations": [
+  [
+   "1886-05-17"
+  ],
+  [
+   "1886-07-17"
+  ],
+  [
+   "1886-08-14",
+   "1886-08-15",
+   "1886-08-16"
+  ],
+  [
+   "1886-09-11",
+   "1886-09-12",
+   "1886-09-13"
+  ],
+  [
+   "1886-10-10",
+   "1886-10-11"
+  ],
+  [
+   "1887-05-07"
+  ],
+  [
+   "1887-08-04",
+   "1887-08-05"
+  ],
+  [
+   "1887-09-01",
+   "1887-09-02",
+   "1887-09-03"
+  ],
+  [
+   "1887-09-29",
+   "1887-09-30",
+   "1887-10-01"
+  ],
+  [
+   "1888-08-21",
+   "1888-08-22"
+  ],
+  [
+   "1888-09-18",
+   "1888-09-19"
+  ],
+  [
+   "1888-10-17"
+  ],
+  [
+   "1889-08-11"
+  ],
+  [
+   "1889-09-08",
+   "1889-09-09"
+  ],
+  [
+   "1889-10-07"
+  ],
+  [
+   "1890-05-04"
+  ],
+  [
+   "1890-08-29",
+   "1890-08-30"
+  ],
+  [
+   "1890-09-26",
+   "1890-09-27"
+  ]
+ ],
+ "runs": [
+  [
+   "1886-05-17",
+   "1886-05-17",
+   1
+  ],
+  [
+   "1886-07-17",
+   "1886-07-17",
+   1
+  ],
+  [
+   "1886-08-14",
+   "1886-08-16",
+   3
+  ],
+  [
+   "1886-09-11",
+   "1886-09-13",
+   3
+  ],
+  [
+   "1886-10-10",
+   "1886-10-11",
+   2
+  ],
+  [
+   "1887-05-07",
+   "1887-05-07",
+   1
+  ],
+  [
+   "1887-08-04",
+   "1887-08-05",
+   2
+  ],
+  [
+   "1887-09-01",
+   "1887-09-03",
+   3
+  ],
+  [
+   "1887-09-29",
+   "1887-10-01",
+   3
+  ],
+  [
+   "1888-08-21",
+   "1888-08-22",
+   2
+  ],
+  [
+   "1888-09-18",
+   "1888-09-19",
+   2
+  ],
+  [
+   "1888-10-17",
+   "1888-10-17",
+   1
+  ],
+  [
+   "1889-08-11",
+   "1889-08-11",
+   1
+  ],
+  [
+   "1889-09-08",
+   "1889-09-09",
+   2
+  ],
+  [
+   "1889-10-07",
+   "1889-10-07",
+   1
+  ],
+  [
+   "1890-05-04",
+   "1890-05-04",
+   1
+  ],
+  [
+   "1890-08-29",
+   "1890-08-30",
+   2
+  ],
+  [
+   "1890-09-26",
+   "1890-09-27",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1887-09-02",
+   "date_julian": "1887-08-21",
+   "lmt_start": "19:24",
+   "lmt_mid": "19:40",
+   "lmt_end": "19:56",
+   "az": 111.2,
+   "alt": 6.12,
+   "sun_alt": -9.4,
+   "phase": 183.8,
+   "illum": 1.0,
+   "minutes": 34,
+   "ut_mid": "1887-09-02T19:30Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1886-09-12",
+   "date_julian": "1886-08-31",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:08",
+   "az": 110.0,
+   "alt": 6.61,
+   "sun_alt": -5.2,
+   "phase": 172.7,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1886-09-12T18:40Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-09-09",
+   "date_julian": "1889-08-28",
+   "lmt_start": "19:22",
+   "lmt_mid": "19:30",
+   "lmt_end": "19:38",
+   "az": 109.5,
+   "alt": 4.93,
+   "sun_alt": -10.5,
+   "phase": 183.0,
+   "illum": 1.0,
+   "minutes": 18,
+   "ut_mid": "1889-09-09T19:20Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-09-27",
+   "date_julian": "1890-09-15",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:56",
+   "az": 109.5,
+   "alt": 6.44,
+   "sun_alt": -8.5,
+   "phase": 169.3,
+   "illum": 0.99,
+   "minutes": 38,
+   "ut_mid": "1890-09-27T18:28Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1888-09-19",
+   "date_julian": "1888-09-07",
+   "lmt_start": "18:40",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:14",
+   "az": 109.1,
+   "alt": 6.41,
+   "sun_alt": -9.1,
+   "phase": 174.9,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1888-09-19T18:48Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1886-08-15",
+   "date_julian": "1886-08-03",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:38",
+   "az": 113.7,
+   "alt": 6.49,
+   "sun_alt": -9.5,
+   "phase": 191.6,
+   "illum": 0.99,
+   "minutes": 38,
+   "ut_mid": "1886-08-15T20:10Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1887-09-29",
+   "date_julian": "1887-09-17",
+   "lmt_start": "17:44",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:06",
+   "az": 115.4,
+   "alt": 7.75,
+   "sun_alt": -2.2,
+   "phase": 153.6,
+   "illum": 0.95,
+   "minutes": 24,
+   "ut_mid": "1887-09-29T17:46Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1887-09-30",
+   "date_julian": "1887-09-18",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:28",
+   "az": 107.5,
+   "alt": 6.43,
+   "sun_alt": -4.9,
+   "phase": 164.7,
+   "illum": 0.98,
+   "minutes": 38,
+   "ut_mid": "1887-09-30T18:00Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-10-07",
+   "date_julian": "1889-09-25",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:22",
+   "az": 106.8,
+   "alt": 6.65,
+   "sun_alt": -6.8,
+   "phase": 163.7,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1889-10-07T17:56Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1888-09-18",
+   "date_julian": "1888-09-06",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:36",
+   "lmt_end": "18:54",
+   "az": 116.4,
+   "alt": 6.55,
+   "sun_alt": -5.2,
+   "phase": 162.9,
+   "illum": 0.98,
+   "minutes": 40,
+   "ut_mid": "1888-09-18T18:26Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1886-09-11",
+   "date_julian": "1886-08-30",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:34",
+   "lmt_end": "18:44",
+   "az": 117.4,
+   "alt": 7.91,
+   "sun_alt": -2.2,
+   "phase": 161.7,
+   "illum": 0.97,
+   "minutes": 24,
+   "ut_mid": "1886-09-11T18:24Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1886-10-10",
+   "date_julian": "1886-09-28",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:28",
+   "lmt_end": "17:36",
+   "az": 108.1,
+   "alt": 8.09,
+   "sun_alt": -1.4,
+   "phase": 153.2,
+   "illum": 0.95,
+   "minutes": 18,
+   "ut_mid": "1886-10-10T17:18Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1887-09-01",
+   "date_julian": "1887-08-20",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:14",
+   "lmt_end": "19:30",
+   "az": 117.0,
+   "alt": 5.96,
+   "sun_alt": -5.1,
+   "phase": 172.5,
+   "illum": 1.0,
+   "minutes": 34,
+   "ut_mid": "1887-09-01T19:04Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1886-08-16",
+   "date_julian": "1886-08-04",
+   "lmt_start": "20:26",
+   "lmt_mid": "20:32",
+   "lmt_end": "20:36",
+   "az": 105.6,
+   "alt": 4.58,
+   "sun_alt": -11.4,
+   "phase": 202.6,
+   "illum": 0.96,
+   "minutes": 12,
+   "ut_mid": "1886-08-16T20:22Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1888-10-17",
+   "date_julian": "1888-10-05",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:28",
+   "lmt_end": "17:44",
+   "az": 105.1,
+   "alt": 6.9,
+   "sun_alt": -3.8,
+   "phase": 155.7,
+   "illum": 0.96,
+   "minutes": 34,
+   "ut_mid": "1888-10-17T17:18Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1886-09-13",
+   "date_julian": "1886-09-01",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:30",
+   "az": 104.9,
+   "alt": 7.23,
+   "sun_alt": -10.0,
+   "phase": 183.8,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1886-09-13T19:08Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-05-04",
+   "date_julian": "1890-04-22",
+   "lmt_start": "19:26",
+   "lmt_mid": "19:40",
+   "lmt_end": "19:52",
+   "az": 117.7,
+   "alt": 5.7,
+   "sun_alt": -3.2,
+   "phase": 179.1,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1890-05-04T19:30Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1886-08-14",
+   "date_julian": "1886-08-02",
+   "lmt_start": "19:34",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:00",
+   "az": 117.9,
+   "alt": 5.73,
+   "sun_alt": -4.8,
+   "phase": 180.6,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1886-08-14T19:38Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-09-26",
+   "date_julian": "1890-09-14",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:22",
+   "az": 118.0,
+   "alt": 5.5,
+   "sun_alt": -3.5,
+   "phase": 155.1,
+   "illum": 0.95,
+   "minutes": 26,
+   "ut_mid": "1890-09-26T18:00Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1887-05-07",
+   "date_julian": "1887-04-25",
+   "lmt_start": "19:46",
+   "lmt_mid": "19:58",
+   "lmt_end": "20:10",
+   "az": 117.9,
+   "alt": 5.4,
+   "sun_alt": -5.1,
+   "phase": 183.3,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1887-05-07T19:48Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1888-08-22",
+   "date_julian": "1888-08-10",
+   "lmt_start": "20:14",
+   "lmt_mid": "20:18",
+   "lmt_end": "20:20",
+   "az": 110.9,
+   "alt": 4.35,
+   "sun_alt": -11.6,
+   "phase": 194.0,
+   "illum": 0.99,
+   "minutes": 8,
+   "ut_mid": "1888-08-22T20:08Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-09-08",
+   "date_julian": "1889-08-27",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:18",
+   "az": 118.1,
+   "alt": 5.24,
+   "sun_alt": -6.7,
+   "phase": 169.6,
+   "illum": 0.99,
+   "minutes": 22,
+   "ut_mid": "1889-09-08T18:58Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-08-30",
+   "date_julian": "1890-08-18",
+   "lmt_start": "19:58",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:02",
+   "az": 111.3,
+   "alt": 4.11,
+   "sun_alt": -11.5,
+   "phase": 189.0,
+   "illum": 0.99,
+   "minutes": 6,
+   "ut_mid": "1890-08-30T19:50Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1887-08-05",
+   "date_julian": "1887-07-24",
+   "lmt_start": "20:56",
+   "lmt_mid": "20:58",
+   "lmt_end": "21:00",
+   "az": 112.5,
+   "alt": 4.09,
+   "sun_alt": -11.6,
+   "phase": 202.8,
+   "illum": 0.96,
+   "minutes": 6,
+   "ut_mid": "1887-08-05T20:48Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1888-08-21",
+   "date_julian": "1888-08-09",
+   "lmt_start": "19:48",
+   "lmt_mid": "19:58",
+   "lmt_end": "20:06",
+   "az": 118.7,
+   "alt": 5.19,
+   "sun_alt": -8.4,
+   "phase": 181.8,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1888-08-21T19:48Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1887-08-04",
+   "date_julian": "1887-07-23",
+   "lmt_start": "20:28",
+   "lmt_mid": "20:36",
+   "lmt_end": "20:42",
+   "az": 119.0,
+   "alt": 4.87,
+   "sun_alt": -8.7,
+   "phase": 191.4,
+   "illum": 0.99,
+   "minutes": 16,
+   "ut_mid": "1887-08-04T20:26Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1887-10-01",
+   "date_julian": "1887-09-19",
+   "lmt_start": "18:38",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:50",
+   "az": 103.3,
+   "alt": 8.29,
+   "sun_alt": -10.8,
+   "phase": 175.8,
+   "illum": 1.0,
+   "minutes": 14,
+   "ut_mid": "1887-10-01T18:34Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1886-07-17",
+   "date_julian": "1886-07-05",
+   "lmt_start": "21:02",
+   "lmt_mid": "21:08",
+   "lmt_end": "21:12",
+   "az": 119.5,
+   "alt": 4.67,
+   "sun_alt": -9.0,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 12,
+   "ut_mid": "1886-07-17T20:58Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1887-09-03",
+   "date_julian": "1887-08-22",
+   "lmt_start": "19:48",
+   "lmt_mid": "19:52",
+   "lmt_end": "19:54",
+   "az": 102.9,
+   "alt": 4.43,
+   "sun_alt": -11.6,
+   "phase": 194.9,
+   "illum": 0.98,
+   "minutes": 8,
+   "ut_mid": "1887-09-03T19:42Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1886-10-11",
+   "date_julian": "1886-09-29",
+   "lmt_start": "17:54",
+   "lmt_mid": "17:56",
+   "lmt_end": "17:58",
+   "az": 102.7,
+   "alt": 8.79,
+   "sun_alt": -6.3,
+   "phase": 164.4,
+   "illum": 0.98,
+   "minutes": 6,
+   "ut_mid": "1886-10-11T17:46Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1886-05-17",
+   "date_julian": "1886-05-05",
+   "lmt_start": "19:36",
+   "lmt_mid": "19:38",
+   "lmt_end": "19:38",
+   "az": 120.1,
+   "alt": 5.65,
+   "sun_alt": -0.3,
+   "phase": 176.7,
+   "illum": 1.0,
+   "minutes": 4,
+   "ut_mid": "1886-05-17T19:28Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-08-29",
+   "date_julian": "1890-08-17",
+   "lmt_start": "19:32",
+   "lmt_mid": "19:34",
+   "lmt_end": "19:34",
+   "az": 120.3,
+   "alt": 3.95,
+   "sun_alt": -7.3,
+   "phase": 174.6,
+   "illum": 1.0,
+   "minutes": 4,
+   "ut_mid": "1890-08-29T19:24Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-08-11",
+   "date_julian": "1889-07-30",
+   "lmt_start": "20:30",
+   "lmt_mid": "20:30",
+   "lmt_end": "20:30",
+   "az": 120.0,
+   "alt": 3.67,
+   "sun_alt": -9.8,
+   "phase": 188.9,
+   "illum": 0.99,
+   "minutes": 2,
+   "ut_mid": "1889-08-11T20:20Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1886-04-18",
+   "date_julian": "1886-04-06",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:40",
+   "lmt_end": "19:58",
+   "az": 111.9,
+   "alt": 6.57,
+   "sun_alt": -6.9,
+   "phase": 182.5,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1886-04-18T19:30Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ]
+  },
+  {
+   "date": "1887-04-08",
+   "date_julian": "1887-03-27",
+   "lmt_start": "19:36",
+   "lmt_mid": "19:46",
+   "lmt_end": "19:56",
+   "az": 106.7,
+   "alt": 5.24,
+   "sun_alt": -10.4,
+   "phase": 188.2,
+   "illum": 0.99,
+   "minutes": 22,
+   "ut_mid": "1887-04-08T19:36Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ]
+  },
+  {
+   "date": "1889-04-15",
+   "date_julian": "1889-04-03",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:26",
+   "az": 106.4,
+   "alt": 6.87,
+   "sun_alt": -3.0,
+   "phase": 178.1,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1889-04-15T19:00Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ]
+  },
+  {
+   "date": "1888-04-26",
+   "date_julian": "1888-04-14",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:16",
+   "lmt_end": "20:30",
+   "az": 116.7,
+   "alt": 6.01,
+   "sun_alt": -9.9,
+   "phase": 188.2,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1888-04-26T20:06Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ]
+  },
+  {
+   "date": "1890-04-05",
+   "date_julian": "1890-03-24",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:34",
+   "lmt_end": "19:50",
+   "az": 105.1,
+   "alt": 6.83,
+   "sun_alt": -9.3,
+   "phase": 185.1,
+   "illum": 1.0,
+   "minutes": 34,
+   "ut_mid": "1890-04-05T19:24Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ]
+  },
+  {
+   "date": "1888-04-25",
+   "date_julian": "1888-04-13",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:14",
+   "az": 111.7,
+   "alt": 8.77,
+   "sun_alt": -0.6,
+   "phase": 173.2,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1888-04-25T19:00Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ]
+  },
+  {
+   "date": "1889-04-16",
+   "date_julian": "1889-04-04",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:12",
+   "lmt_end": "20:12",
+   "az": 111.6,
+   "alt": 3.97,
+   "sun_alt": -12.0,
+   "phase": 192.4,
+   "illum": 0.99,
+   "minutes": 4,
+   "ut_mid": "1889-04-16T20:02Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ]
+  },
+  {
+   "date": "1887-04-07",
+   "date_julian": "1887-03-26",
+   "lmt_start": "18:44",
+   "lmt_mid": "18:48",
+   "lmt_end": "18:50",
+   "az": 103.0,
+   "alt": 8.77,
+   "sun_alt": -1.6,
+   "phase": 173.5,
+   "illum": 1.0,
+   "minutes": 8,
+   "ut_mid": "1887-04-07T18:38Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in full leaf (reading of the picture, assumption)."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 206,
+  "expected_by_chance": 33.95,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 5.0,
+ "confidence": "undatable"
+}

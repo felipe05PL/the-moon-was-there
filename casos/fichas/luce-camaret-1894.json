@@ -1,0 +1,188 @@
+{
+ "id": "luce-camaret-1894",
+ "title": "Camaret, Moonlight and Fishing Boats",
+ "artist": "Maximilien Luce",
+ "artist_dates": "1858-1941",
+ "year_text": "1894",
+ "museum": "Saint Louis Art Museum",
+ "inventory": "29:1998",
+ "wikidata": "Q78642237",
+ "page_url": "https://www.slam.org/collection/objects/29637/",
+ "image": {
+  "local": "datos/img/casos/luce-camaret-1894.jpg",
+  "commons_file": "Maximilien Luce - Camaret, Moonlight and Fishing Boats - 29-1998 - Saint Louis Art Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maximilien_Luce_-_Camaret,_Moonlight_and_Fishing_Boats_-_29-1998_-_Saint_Louis_Art_Museum.jpg",
+  "licence": "public domain (artist died 1941)",
+  "credit": "Saint Louis Art Museum, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Fishing boats sleep in Camaret harbour, Brittany, under a lopsided Moon beside the Vauban tower. The tower gives a rough direction. Thirty-five nights fit that direction and the shape of the Moon, more than a random direction would give. Luce spent part of the summer of 1894 in prison in Paris, which leaves 18. He was in Brittany in the summer of 1893, so 5 August and 1 September of that year are good candidates, though other nights fit too.",
+ "sky": {
+  "body": "moon",
+  "phase": "half_waning",
+  "phase_alternatives": [
+   "crescent_waning"
+  ],
+  "light": "night",
+  "lit_side": "lower left",
+  "why_phase": "Measured lit width is about 0.35-0.55 of the diameter, with a slightly concave terminator. Lit side faces lower left. Waning is inferred: the view faces east-north-east, so this is a rising Moon.",
+  "assumption": true,
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Camaret-sur-Mer harbour, from the town quays",
+  "country": "France",
+  "observer": {
+   "lat": 48.2785,
+   "lon": -4.5965,
+   "eye_m": 10
+  },
+  "certainty": "probable",
+  "assumption": true,
+  "how_identified": "Tower silhouette at the end of the spit (the Sillon) is the Tour Vauban; the standing point on the quays is assumed.",
+  "sources": [
+   {
+    "url": "https://eclecticlight.co/2023/02/04/a-weekend-with-maximilien-luces-muscular-paintings-1/",
+    "what_it_supports": "Identifies the tower as the Tour Vauban",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/53971170",
+    "what_it_supports": "Tour Vauban 48.28004,-4.59168",
+    "seen": "API"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/53971130",
+    "what_it_supports": "Rocamadour chapel 48.28057,-4.59292",
+    "seen": "API"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1009
+  ],
+  "target": {
+   "x": 470,
+   "y": 192
+  },
+  "horizon_y": 390,
+  "horizon_how": "Estimated from the water and the far shore; hills hide the true horizon.",
+  "landmarks": [
+   {
+    "name": "Tour Vauban",
+    "x": 295,
+    "y": 357,
+    "lat": 48.28004,
+    "lon": -4.59168,
+    "source": "https://www.openstreetmap.org/way/53971170"
+   }
+  ],
+  "azimuth": 70,
+  "azimuth_err": 20,
+  "altitude": 9,
+  "altitude_err": 4,
+  "assumption": true,
+  "how": "Tower bearing from the assumed quay point is about 64 deg (40-85 across the quays). Moon is about 8 deg to its right for an assumed horizontal field of 55 deg."
+ },
+ "window": {
+  "start": "1893-06-11",
+  "end": "1894-10-31",
+  "why": "He was in Brittany in summer 1893 (at Eragny on 10 June 1893); the picture is dated 1894 and was shown in Paris that year. No exact stay dates found.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Maximilien_Luce",
+    "what_it_supports": "Brittany in summer 1893; Pissarro letter of 10 June 1893; arrest 1894",
+    "seen": "page"
+   },
+   {
+    "url": "https://phillipscollection.org/blog/2014-11-24-serenity-now-top-5-quiet-moments-neo-impressionism-and-dream-realities",
+    "what_it_supports": "Exhibited in Paris in 1894",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Brittany stay documented for summer 1893.",
+   "independent": true,
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Maximilien_Luce"
+  },
+  {
+   "text": "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then.",
+   "independent": true,
+   "source": "https://fr.wikipedia.org/wiki/Maximilien_Luce",
+   "supports": {
+    "not_between": [
+     "1894-07-06",
+     "1894-08-17"
+    ]
+   }
+  },
+  {
+   "text": "The boats float, so the water is fairly high; no tide times were checked.",
+   "independent": true,
+   "assumption": true,
+   "source": "observation of the image"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1894",
+  "source": "https://phillipscollection.org/blog/2014-11-24-serenity-now-top-5-quiet-moments-neo-impressionism-and-dream-realities"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "No sketch or letter found. Rows of boats are strongly patterned and the Moon is drawn far larger than life.",
+ "assumptions": [
+  "Standing point, field of view, horizon",
+  "Waning (from the easterly view)",
+  "Summer 1893 rather than autumn 1894"
+ ],
+ "weak_points": [
+  "Only one landmark",
+  "Rocamadour chapel should appear left of the tower from the town and is not clearly visible: the tower identification or the layout may be adjusted",
+  "Moon shape may be a decorative choice; a mirrored or invented Moon cannot be excluded",
+  "The painting is dated 1894 and may be a studio synthesis"
+ ],
+ "sources": [
+  {
+   "url": "https://eclecticlight.co/2023/02/04/a-weekend-with-maximilien-luces-muscular-paintings-1/",
+   "what_it_supports": "Tower identification",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Maximilien_Luce",
+   "what_it_supports": "Biography",
+   "seen": "page"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Maximilien_Luce",
+   "what_it_supports": "Arrest dates, 1893 Toulinguet canvas",
+   "seen": "page"
+  },
+  {
+   "url": "https://phillipscollection.org/blog/2014-11-24-serenity-now-top-5-quiet-moments-neo-impressionism-and-dream-realities",
+   "what_it_supports": "Size, 1894 exhibition",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.slam.org/collection/objects/29637/",
+   "what_it_supports": "Museum record (not read)",
+   "seen": "snippet"
+  }
+ ],
+ "headline": "Summer 1893 or 1894",
+ "margin_changes": [
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ]
+}

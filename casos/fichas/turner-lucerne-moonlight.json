@@ -1,0 +1,192 @@
+{
+ "id": "turner-lucerne-moonlight",
+ "title": "Lucerne by Moonlight: Sample Study",
+ "artist": "Joseph Mallord William Turner",
+ "artist_dates": "1775-1851",
+ "year_text": "c.1842-3 (Tate); c.1841-2 proposed by David Hill",
+ "museum": "Tate, London",
+ "inventory": "D36182 (Turner Bequest CCCLXIV 324)",
+ "page_url": "https://www.tate.org.uk/art/artworks/turner-lucerne-by-moonlight-sample-study-d36182",
+ "image": {
+  "local": "datos/img/casos/turner-lucerne-moonlight.jpg",
+  "page": "https://www.tate.org.uk/art/artworks/turner-lucerne-by-moonlight-sample-study-d36182",
+  "licence": "Artwork public domain; Tate's photograph has its own terms (not checked, possibly non-commercial). Do not publish without checking.",
+  "credit": "J.M.W. Turner; photo Tate"
+ },
+ "category": "site",
+ "summary": "A pale Moon hangs over Lucerne's covered bridge and its reflection lies on the water. Turner stayed in Lucerne in four summers from 1841 to 1844. The town is loosely rearranged and probably painted from memory, so a date can only be suggestive.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "phase_alternatives": [
+   "gibbous_waxing",
+   "gibbous_waning"
+  ],
+  "light": "dusk_or_night",
+  "lit_side": "whole disc (faint, soft-edged)",
+  "why_phase": "A round pale disc with a reflection below; too soft to separate full from gibbous.",
+  "other_bodies": []
+ },
+ "related_finished_watercolour": {
+  "title": "Lucerne by Moonlight",
+  "museum": "British Museum",
+  "inventory": "1958-7-12-44",
+  "date": "c.1843 (from Ruskin); possibly 1844",
+  "size": "290 x 476 mm",
+  "note": "The Moon itself is not distinct (Hill: obscured by haze). Different viewpoint and bridge arrangement, so it adds no constraint.",
+  "source": "https://sublimesites.co/2014/02/18/turner-and-switzerland-lucerne-by-moonlight-2/"
+ },
+ "site": {
+  "place": "Lucerne, the Reuss and Chapel Bridge, towards the Hofkirche",
+  "country": "Switzerland",
+  "observer": {
+   "lat": 47.051,
+   "lon": 8.305,
+   "eye_m": 440
+  },
+  "certainty": "weak",
+  "how_identified": "Chapel Bridge, a water tower and twin spires (Hofkirche). Observer put near the Jesuit church quay (assumption). Hill doubts how faithful the study is. The Swan hotel, his lodging, does not give this composition.",
+  "sources": [
+   {
+    "url": "https://sublimesites.co/2014/02/18/turner-and-switzerland-lucerne-by-moonlight-2/",
+    "what_it_supports": "Topography synthetic; study possibly 1841-2 and from memory; Swan Hotel; size 235 x 325 mm",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-lucerne-moonrise-over-the-kapellbrucke-r1131792",
+    "what_it_supports": "BM watercolour 1843; bridge tower sits on opposite ends in study and finished work",
+    "seen": "page"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jesuit_Church,_Lucerne",
+    "what_it_supports": "Jesuit church 47.051 N 8.305 E",
+    "seen": "page"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "Hofkirche 47.0556 N 8.3141 E",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   947
+  ],
+  "target": {
+   "x": 546,
+   "y": 296
+  },
+  "horizon_y": 533,
+  "horizon_how": "A little above the far bridge, for a viewpoint on a quay (assumption).",
+  "azimuth": 65,
+  "azimuth_err": 30,
+  "altitude": 13,
+  "altitude_err": 7,
+  "how": "Moon stands almost above the twin spires (x about 554 px); Hofkirche bears about 54 deg from the assumed quay and the Rigi about 87 deg. Altitude from an assumed field of 50-70 deg.",
+  "assumption": true
+ },
+ "window": {
+  "start": "1841-08-01",
+  "end": "1842-09-30",
+  "why": "Both dates proposed for the study (1841-2 or the 1842-3 set) imply observation in the 1841 or 1842 summer stay. Exact arrival and departure days not found.",
+  "alternative_windows": [
+   {
+    "start": "1843-06-01",
+    "end": "1843-09-30",
+    "why": "1843 summer visit; only if the study is later than thought"
+   },
+   {
+    "start": "1844-08-01",
+    "end": "1844-10-07",
+    "why": "1844 late-summer visit; he was at Portsmouth on 8 October. Only for the finished watercolour if dated 1844"
+   }
+  ],
+  "stays": {
+   "1841": "August-September, stays at Lucerne",
+   "1842": "August-September, Switzerland",
+   "1843": "summer, Switzerland",
+   "1844": "late summer, Switzerland"
+  },
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/chronology-r1109229",
+    "what_it_supports": "Dates of 1827 and 1841-44 journeys",
+    "seen": "page"
+   },
+   {
+    "url": "https://sublimesites.co/2014/02/18/turner-and-switzerland-lucerne-by-moonlight-2/",
+    "what_it_supports": "Topography synthetic; study possibly 1841-2 and from memory; Swan Hotel; size 235 x 325 mm",
+    "seen": "page"
+   },
+   {
+    "url": "https://apollo-magazine.com/in-his-element-j-m-w-turner-in-lucerne/",
+    "what_it_supports": "Visits every year 1841-1844 (from turner-blue-rigi file)",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Turner's Lucerne visits were in summer and early autumn",
+   "independent": true,
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "source": "https://www.tate.org.uk/art/research-publications/jmw-turner/chronology-r1109229"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "sample study c.1841-3; finished watercolour c.1843",
+  "source": "https://sublimesites.co/2014/02/18/turner-and-switzerland-lucerne-by-moonlight-2/"
+ },
+ "already_dated": {
+  "by": "David Hill (illustration only, not a dating)",
+  "result": "Notes a 60% Moon in the ENE about 23:00 GMT on 3 September 1844 as an example of what Turner could have seen",
+  "source": "https://sublimesites.co/2014/02/18/turner-and-switzerland-lucerne-by-moonlight-2/"
+ },
+ "painted_from_nature": "no",
+ "why_nature": "Hill judges the study very likely done from memory, mainly for effect.",
+ "assumptions": [
+  "Viewpoint on the left bank near the Jesuit church",
+  "Twin spires are the Hofkirche",
+  "Field of view 50-70 deg",
+  "The Moon records a real night"
+ ],
+ "weak_points": [
+  "Composite or mirrored topography; bearing could be badly wrong",
+  "Phase unclear",
+  "Study may be pure invention of effect",
+  "A full or gibbous Moon recurs every month, so several nights will fit",
+  "Ruskin's and Warrell's accounts read only through Hill"
+ ],
+ "sources": [
+  {
+   "url": "https://www.tate.org.uk/art/artworks/turner-lucerne-by-moonlight-sample-study-d36182",
+   "what_it_supports": "Sample study D36182, Tate date c.1842-3; image",
+   "seen": "page"
+  },
+  {
+   "url": "https://sublimesites.co/2014/02/18/turner-and-switzerland-lucerne-by-moonlight-2/",
+   "what_it_supports": "Topography synthetic; study possibly 1841-2 and from memory; Swan Hotel; size 235 x 325 mm",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-lucerne-moonrise-over-the-kapellbrucke-r1131792",
+   "what_it_supports": "BM watercolour 1843; bridge tower sits on opposite ends in study and finished work",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/chronology-r1109229",
+   "what_it_supports": "Dates of 1827 and 1841-44 journeys",
+   "seen": "page"
+  }
+ ]
+}

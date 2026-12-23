@@ -1,0 +1,61 @@
+[
+ {
+  "id": "turner-fighting-temeraire",
+  "title": "The Fighting Temeraire",
+  "artist": "J.M.W. Turner",
+  "date": "1838-09-06",
+  "place": "Thames, Sheerness to Rotherhithe",
+  "page": "cases/turner-fighting-temeraire.html",
+  "kind": "event",
+  "claim": "The ship was towed on 5 and 6 September 1838",
+  "claim_source": "https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/the-fighting-temeraire",
+  "note": null,
+  "painted_text": "Thin young crescent near a setting Sun",
+  "painted_phase": 45,
+  "real_phase": 211.6,
+  "real_text": "waning gibbous, 93% lit; up from 04:10 to 19:50, at most 32° high",
+  "verdict": "contradicts",
+  "failed": [
+   "phase",
+   "lit_side"
+  ],
+  "checks": {
+   "phase": false,
+   "lit_side": false,
+   "above_horizon": true
+  },
+  "chance_of_passing": 0.22,
+  "matching_window": [
+   "04:10",
+   "19:50"
+  ]
+ },
+ {
+  "id": "kirchner-winter-moonlit-night",
+  "title": "Winter Landscape in Moonlight",
+  "artist": "Ernst Ludwig Kirchner",
+  "date": "1919-01-20",
+  "place": "Frauenkirch, Davos",
+  "page": "cases/kirchner-winter-moonlit-night.html",
+  "kind": "letter",
+  "claim": "\"This morning before sunrise\", letter of 20 January 1919",
+  "claim_source": "https://www.staatsgalerie.de/de/sammlung-digital/wintermondnacht",
+  "note": "Direction, hour and lit side agree. Kirchner calls the Moon sickle-shaped, but 84% of it was lit.",
+  "painted_text": "Yellow rim lit on the left, above the Altein ridge",
+  "painted_phase": null,
+  "real_phase": 226.4,
+  "real_text": "waning gibbous, 84% lit; up from 04:00 to 07:00, at most 42° high",
+  "verdict": "agrees",
+  "failed": [],
+  "checks": {
+   "lit_side": true,
+   "above_horizon": true,
+   "direction": true
+  },
+  "chance_of_passing": 0.22,
+  "matching_window": [
+   "05:40",
+   "07:50"
+  ]
+ }
+]

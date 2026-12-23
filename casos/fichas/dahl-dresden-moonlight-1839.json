@@ -1,0 +1,223 @@
+{
+ "id": "dahl-dresden-moonlight-1839",
+ "title": "View of Dresden by Moonlight (Blick auf Dresden bei Vollmondschein)",
+ "artist": "Johan Christian Dahl",
+ "artist_dates": "1788-1857",
+ "year_text": "1839",
+ "museum": "Galerie Neue Meister (Albertinum), Staatliche Kunstsammlungen Dresden",
+ "inventory": "Gal.-Nr. 2206 D",
+ "wikidata": "Q18686613",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg",
+ "image": {
+  "local": "datos/img/casos/dahl-dresden-moonlight-1839.jpg",
+  "commons_file": "Johan Christian Dahl - View of Dresden by Moonlight - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Johan Christian Dahl, Galerie Neue Meister, Dresden (Google Art Project)"
+ },
+ "category": "site",
+ "summary": "A full Moon breaks through the clouds over Dresden, seen from the meadow on the north bank of the Elbe beside the old Augustus Bridge. Four church and castle towers are drawn so accurately that Dahl's position and the Moon's direction can be measured to about one degree. A small version of 1838 shows the Moon in the same place, so the night he remembered, if it was a real one, came before that picture.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "lit_side": "whole disc, crossed by a thin bar of cloud",
+  "why_phase": "The disc is round and bright on every side, about 19 pixels wide; the German title says full moonlight.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Neustadt bank of the Elbe, just downstream of the Augustus Bridge, Dresden",
+  "country": "Germany",
+  "observer": {
+   "lat": 51.0569,
+   "lon": 13.73795,
+   "eye_m": 110
+  },
+  "certainty": "sure",
+  "how_identified": "Resection from the painted positions and heights of four towers that can be identified without doubt. The solution falls on the north bank about 200 m west of the northern end of the Augustus Bridge, which is where the bridge, the sloping meadow and the river in the picture require it to be. The Dresden city archive describes the view in a reproduction of a Dahl moonlight painting as taken from the Königsufer, the same bank.",
+  "sources": [
+   {
+    "url": "https://archiv.dresden.de/detail.aspx?ID=361116",
+    "what_it_supports": "Dahl's 'Blick auf Dresden bei Vollmondschein' described as seen from the Königsufer, with Frauenkirche, Augustus Bridge, Hofkirche and Hausmannsturm (record of a printed reproduction; which version is not stated)",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/192544387",
+    "what_it_supports": "Position of the Augustus Bridge; today's bridge is assumed to stand on the line of the old one",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   759
+  ],
+  "target": {
+   "x": 833.5,
+   "y": 294
+  },
+  "horizon_y": 475,
+  "horizon_how": "The heights of the four towers give 463, with a spread of about 8 pixels. The far waterline suggests 480 to 495. 475 is a compromise; moving it from 463 to 495 changes the altitude by only about 1 degree.",
+  "landmarks": [
+   {
+    "name": "Frauenkirche, top of the lantern",
+    "x": 591,
+    "y": 312,
+    "lat": 51.051955,
+    "lon": 13.741586,
+    "height": 203,
+    "source": "https://www.openstreetmap.org/way/23040896 (91.4 m high; ground 112 m assumed)"
+   },
+   {
+    "name": "Kreuzkirche, tower",
+    "x": 944.5,
+    "y": 368,
+    "lat": 51.048748,
+    "lon": 13.738883,
+    "height": 207,
+    "source": "https://www.openstreetmap.org/node/248966496 (position); height about 94 m is an assumption"
+   },
+   {
+    "name": "Hofkirche (Catholic cathedral), tower",
+    "x": 1038.5,
+    "y": 217,
+    "lat": 51.053661,
+    "lon": 13.737874,
+    "height": 195,
+    "source": "https://www.openstreetmap.org/way/219674329 (position), way/14879154 (83.3 m high; ground 112 m assumed)"
+   },
+   {
+    "name": "Hausmannsturm, tower of the Residence castle",
+    "x": 1192,
+    "y": 197,
+    "lat": 51.053021,
+    "lon": 13.737043,
+    "height": 212,
+    "source": "https://www.openstreetmap.org/way/23057821 (100.3 m high; ground 112 m assumed)"
+   }
+  ],
+  "how": "Pinhole view through the four towers: Moon at azimuth 169.7, altitude 9.9; the towers fit to 0.14 degrees rms. Shifting the pixels, heights and eye level at random moves the result by about 1 degree in each."
+ },
+ "window": {
+  "start": "1837-01-01",
+  "end": "1839-12-31",
+  "why": "The canvas is dated 1839 and the earliest known version of this composition is dated 1838. The start is an assumption that leaves a year before the first version; Dahl lived in Dresden, so an earlier night cannot be ruled out.",
+  "assumption": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/View_of_Dresden_by_Moonlight",
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01243b"
+  ]
+ },
+ "clues": [
+  {
+   "text": "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+   "independent": true,
+   "supports": {
+    "before": "1838-12-31"
+   },
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01243b"
+  },
+  {
+   "text": "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+   "independent": true,
+   "supports": {
+    "before": "1838-08-31"
+   },
+   "strength": "weak",
+   "assumption": true,
+   "source": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_NG.M.01243b_-_National_Museum_of_Art,_Architecture_and_Design.jpg"
+  },
+  {
+   "text": "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year.",
+   "independent": true,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "strength": "weak",
+   "assumption": true,
+   "source": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1839",
+  "source": "https://en.wikipedia.org/wiki/View_of_Dresden_by_Moonlight"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "A 78 x 130 cm canvas repeating a small picture of 1838 is studio work. The towers are accurate enough to need a careful drawing made on the spot, but no source seen says whether the Moon was drawn there too.",
+ "versions": [
+  {
+   "what": "Dresden in the Moonlight, 1823, private collection; a more distant view",
+   "url": "https://en.wikipedia.org/wiki/View_of_Dresden_by_Moonlight"
+  },
+  {
+   "what": "Dresden by Moonlight, 1827, KODE Bergen, BB.M.00393",
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Dresden_by_Moonlight_-_KODE_Art_Museums_and_Composer_Homes_-_BB.M.00393.jpg"
+  },
+  {
+   "what": "View of Dresden by Moonlight, 1838, Nasjonalmuseet Oslo, NG.M.01243b, 18.5 x 34.5 cm; same viewpoint. Measured from the same spot, the Moon is at azimuth 170.5 (error 3), altitude 7 to 11",
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01243b"
+  },
+  {
+   "what": "Dresden by Moonlight, 1841, Landesmuseum Hannover, PNM 556",
+   "url": "https://commons.wikimedia.org/wiki/File:Dahl_Dresden_02.jpg"
+  },
+  {
+   "what": "Dresden by Moonlight, 1843, KODE Bergen, RMS.M.00090; a different, more distant view with the Moon much higher",
+   "url": "https://commons.wikimedia.org/wiki/File:%27Dresden_in_Moonlight%27_by_Johan_Christian_Dahl,_Bergen_Kunstmuseum.JPG"
+  },
+  {
+   "what": "Dresden by Moonlight, 1845, Nasjonalmuseet Oslo, NG.M.01550; nearly the same composition as the 1843 picture",
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Dresden_by_Moonlight_-_Google_Art_Project.jpg"
+  }
+ ],
+ "assumptions": [
+  "The painter's eye was at about 110 m above sea level and the ground at the towers at about 112 m.",
+  "The rebuilt Frauenkirche, Hausmannsturm and Kreuzkirche tower stand where the old ones did and are about as high.",
+  "The window begins in 1837."
+ ],
+ "weak_points": [
+  "Dahl painted Dresden by moonlight many times; the Moon may have been placed over the gap between the towers for effect.",
+  "No letter, diary or museum text about the making of this picture was found. The search was cut short, and M. L. Bang's 1987 catalogue raisonné was not consulted.",
+  "The date clues rest on the smaller 1838 version, and the month on our own reading of its inscription.",
+  "The Moon is painted about twice its true size, as is usual."
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/View_of_Dresden_by_Moonlight",
+   "what_it_supports": "Date, size, museum, acquisition in 1937, 1823 version",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01243b",
+   "what_it_supports": "1838 version: date, size, inventory number, bought in 1922",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_NG.M.01243b_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+   "what_it_supports": "Image of the 1838 version with its inscription",
+   "seen": "image"
+  },
+  {
+   "url": "https://archiv.dresden.de/detail.aspx?ID=361116",
+   "what_it_supports": "View taken from the Königsufer",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg",
+   "what_it_supports": "Image and licence",
+   "seen": "page"
+  }
+ ],
+ "headline": "A summer night of 1837 or 1838",
+ "margin_changes": [
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ]
+}

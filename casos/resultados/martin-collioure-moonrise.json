@@ -1,0 +1,297 @@
+{
+ "id": "martin-collioure-moonrise",
+ "computed_at": "2026-12-23T18:45",
+ "constraint": {
+  "lat": 42.527,
+  "lon": 3.0857,
+  "start": "1923-01-01",
+  "end": "1924-12-31",
+  "body": "moon",
+  "az": 105.2,
+  "az_tol": 4.099999999999995,
+  "alt": [
+   1.0753733605590945,
+   42.9246266394409
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -4,
+   4
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 105.2,
+  "alt": 22.0,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.93,
+  "scale_px_per_deg": 1.87,
+  "field_of_view_deg": 100.1,
+  "residuals_deg": [
+   0.93,
+   -0.93
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 11,
+ "n_after_clues": 5,
+ "lunations": [
+  [
+   "1923-08-25",
+   "1923-08-26"
+  ],
+  [
+   "1923-09-23"
+  ],
+  [
+   "1924-09-12"
+  ],
+  [
+   "1924-10-10"
+  ]
+ ],
+ "runs": [
+  [
+   "1923-08-25",
+   "1923-08-26",
+   2
+  ],
+  [
+   "1923-09-23",
+   "1923-09-23",
+   1
+  ],
+  [
+   "1924-09-12",
+   "1924-09-12",
+   1
+  ],
+  [
+   "1924-10-10",
+   "1924-10-10",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1924-10-10",
+   "date_julian": "1924-09-27",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:44",
+   "az": 105.6,
+   "alt": 7.45,
+   "sun_alt": 0.2,
+   "phase": 154.5,
+   "illum": 0.95,
+   "minutes": 44,
+   "ut_mid": "1924-10-10T17:11Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1923-09-23",
+   "date_julian": "1923-09-10",
+   "lmt_start": "17:38",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:18",
+   "az": 104.7,
+   "alt": 5.79,
+   "sun_alt": -0.3,
+   "phase": 165.2,
+   "illum": 0.98,
+   "minutes": 42,
+   "ut_mid": "1923-09-23T17:45Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-09-12",
+   "date_julian": "1924-08-30",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:36",
+   "az": 104.9,
+   "alt": 3.0,
+   "sun_alt": -2.1,
+   "phase": 173.4,
+   "illum": 1.0,
+   "minutes": 22,
+   "ut_mid": "1924-09-12T18:13Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1923-08-26",
+   "date_julian": "1923-08-13",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:06",
+   "az": 104.1,
+   "alt": 1.77,
+   "sun_alt": -3.0,
+   "phase": 184.1,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1923-08-26T18:49Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1923-08-25",
+   "date_julian": "1923-08-12",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:30",
+   "az": 108.8,
+   "alt": 1.71,
+   "sun_alt": 2.9,
+   "phase": 172.0,
+   "illum": 1.0,
+   "minutes": 8,
+   "ut_mid": "1923-08-25T18:15Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1923-03-30",
+   "date_julian": "1923-03-17",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:42",
+   "az": 105.2,
+   "alt": 23.32,
+   "sun_alt": -0.2,
+   "phase": 154.8,
+   "illum": 0.95,
+   "minutes": 44,
+   "ut_mid": "1923-03-30T18:09Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison)."
+   ]
+  },
+  {
+   "date": "1924-04-18",
+   "date_julian": "1924-04-05",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:58",
+   "az": 105.9,
+   "alt": 11.05,
+   "sun_alt": 0.5,
+   "phase": 168.6,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1924-04-18T18:27Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison)."
+   ]
+  },
+  {
+   "date": "1923-03-31",
+   "date_julian": "1923-03-18",
+   "lmt_start": "18:36",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:44",
+   "az": 102.1,
+   "alt": 13.56,
+   "sun_alt": -3.2,
+   "phase": 168.9,
+   "illum": 0.99,
+   "minutes": 10,
+   "ut_mid": "1923-03-31T18:27Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison)."
+   ]
+  },
+  {
+   "date": "1924-04-17",
+   "date_julian": "1924-04-04",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:24",
+   "az": 108.6,
+   "alt": 20.47,
+   "sun_alt": 3.3,
+   "phase": 154.8,
+   "illum": 0.95,
+   "minutes": 8,
+   "ut_mid": "1924-04-17T18:09Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison)."
+   ]
+  },
+  {
+   "date": "1923-04-30",
+   "date_julian": "1923-04-17",
+   "lmt_start": "18:44",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:04",
+   "az": 107.5,
+   "alt": 2.64,
+   "sun_alt": 0.3,
+   "phase": 178.3,
+   "illum": 1.0,
+   "minutes": 22,
+   "ut_mid": "1923-04-30T18:41Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison)."
+   ]
+  },
+  {
+   "date": "1924-04-19",
+   "date_julian": "1924-04-06",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:06",
+   "az": 103.7,
+   "alt": 2.25,
+   "sun_alt": -3.0,
+   "phase": 182.7,
+   "illum": 1.0,
+   "minutes": 12,
+   "ut_mid": "1924-04-19T18:49Z",
+   "fit": 0.91,
+   "clues_for": [],
+   "clues_against": [
+    "Henri Martin acquired his house in Collioure in 1923 and stayed there regularly during summer and early autumn (l'arrière-saison)."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 102,
+  "expected_by_chance": 11.1,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 2.0,
+ "confidence": "shortlist"
+}

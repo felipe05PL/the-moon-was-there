@@ -1,0 +1,147 @@
+{
+ "id": "grimshaw-whitby-scotch-head",
+ "title": "Whitby from Scotch Head, Moonlight on the Esk",
+ "artist": "John Atkinson Grimshaw",
+ "artist_dates": "1836-1893",
+ "year_text": "1879",
+ "museum": "Private collection (sold at Sotheby's)",
+ "page_url": "https://www.sothebys.com/en/auctions/ecatalogue/2012/british-irish-art/lot.3.html",
+ "image": {
+  "local": "datos/img/casos/grimshaw-whitby-scotch-head.jpg",
+  "page": "https://www.sothebys.com/en/auctions/ecatalogue/2012/british-irish-art/lot.3.html",
+  "licence": "Public domain painting (artist died 1893); faithful reproduction from the auction catalogue",
+  "credit": "Sotheby's catalogue image"
+ },
+ "category": "site",
+ "summary": "A nearly full Moon hangs in broken cloud above Whitby's East Cliff, seen across the harbour from Scotch Head, with the abbey ruins and St Mary's church on the skyline. The viewpoint is named and the skyline agrees with the map, so the direction of the Moon can be estimated, but only loosely. Thirty-seven nights in three years fit, about as many as luck would give.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "lit_side": "whole disc (slightly oval, ragged right edge)",
+  "why_phase": "The disc is 50 x 53 px with no clear terminator; a gibbous Moon a few days from full cannot be excluded.",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Scotch Head, Whitby harbour",
+  "country": "England",
+  "observer": {
+   "lat": 54.49011,
+   "lon": -0.61356,
+   "eye_m": 6
+  },
+  "certainty": "sure",
+  "how_identified": "Named in the title; the abbey-left, church-tower-right skyline matches map bearings from that point. The exact spot on the quay and the eye height are assumed.",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2012/british-irish-art/lot.3.html",
+    "what_it_supports": "title, 1879 signature, support and size",
+    "seen": "page"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "coordinates of Scotch Head",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   2880,
+   1903
+  ],
+  "target": {
+   "x": 1460,
+   "y": 278
+  },
+  "horizon_y": 1150,
+  "horizon_how": "assumption: between the far waterline (about y 1240, corrected for an eye a few metres up) and the values implied by assumed tower heights (1080-1230); uncertainty about 80 px",
+  "how": "Map bearings from Scotch Head are about 115 deg (abbey east end) and 121 deg (church tower), giving about 67 px per degree; this puts the Moon roughly ESE-SE (about 131 deg) and about 13 deg up. These are rough cross-checks, not measurements of the sky. Two close landmarks give a weak scale.",
+  "landmarks_crosscheck": [
+   {
+    "name": "Whitby Abbey, east end pinnacles",
+    "x": 350,
+    "y": 523,
+    "lat": 54.48833,
+    "lon": -0.60685,
+    "height": 75,
+    "source": "https://overpass-api.de/api/interpreter (abbey church outline; height is an assumption)",
+    "assumption": true
+   },
+   {
+    "name": "St Mary's church, west tower (identification of the square tower)",
+    "x": 782,
+    "y": 511,
+    "lat": 54.48894,
+    "lon": -0.61017,
+    "height": 55,
+    "source": "https://overpass-api.de/api/interpreter (church outline; height is an assumption)",
+    "assumption": true
+   }
+  ],
+  "azimuth": 131,
+  "azimuth_err": 10,
+  "altitude": 13,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1877-01-01",
+  "end": "1879-12-31",
+  "why": "assumption: dated 1879; the view may rest on sketches or photographs from the preceding two years. No documented Whitby stay was found.",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2012/british-irish-art/lot.3.html",
+    "what_it_supports": "signed and dated 1879",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The harbour is full of water with boats afloat, so the tide looks high or fairly high (usable only if the scene is taken literally).",
+   "independent": true,
+   "source": "image"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1879",
+  "source": "https://www.sothebys.com/en/auctions/ecatalogue/2012/british-irish-art/lot.3.html"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "No letter or diary found; a moonlit nocturne of this finish was probably made in the studio.",
+ "assumptions": [
+  "Observer exact position on Scotch Head and eye height",
+  "Square tower is St Mary's west tower",
+  "Landmark heights",
+  "Window start"
+ ],
+ "weak_points": [
+  "The square tower could be part of the abbey or Grimshaw's invention; the church is drawn small for its distance",
+  "Only two close landmarks, about 6 degrees apart, so the field of view is poorly constrained",
+  "The Moon's place may be compositional (it sits over the water glitter)",
+  "Grimshaw repeated Whitby moonlights and may not record a particular night"
+ ],
+ "sources": [
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2012/british-irish-art/lot.3.html",
+   "what_it_supports": "identity, date, size, provenance",
+   "seen": "page"
+  },
+  {
+   "url": "https://eclecticlight.co/2019/11/21/a-song-at-twilight-paintings-of-john-atkinson-grimshaw-1/",
+   "what_it_supports": "1879 version, location not known",
+   "seen": "page"
+  },
+  {
+   "url": "https://overpass-api.de/api/interpreter",
+   "what_it_supports": "church, abbey and pier outlines",
+   "seen": "page"
+  }
+ ],
+ "headline": "One of 14 nights, 1877 to 1879",
+ "margin_changes": [
+  "23 Dec 2026: margins widened after the first computation, because the two landmarks are weak. This can only add nights."
+ ],
+ "why_undatable": "The place is known, but the direction to the Moon is loose. Thirty-seven nights in three years fit, about as many as luck would give."
+}

@@ -1,0 +1,39 @@
+{
+ "id": "kirchner-winter-moonlit-night",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 46.7622,
+  "lon": 9.786,
+  "start": "1918-10-01",
+  "end": "1919-01-20",
+  "body": "moon",
+  "az": 235,
+  "az_tol": 25,
+  "alt": [
+   6,
+   18
+  ],
+  "phase": 318,
+  "phase_tol": 34,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 11,
+  "expected_by_chance": 5.97,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.3,
+ "confidence": "no_match"
+}

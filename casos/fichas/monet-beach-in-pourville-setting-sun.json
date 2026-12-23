@@ -1,0 +1,180 @@
+{
+ "id": "monet-beach-in-pourville-setting-sun",
+ "wikidata": "Q105099568",
+ "title": "The Beach at Pourville, Setting Sun (La plage à Pourville, soleil couchant)",
+ "artist": "Claude Monet",
+ "year_text": "1882",
+ "museum": "Musée Marmottan Monet",
+ "page_url": "https://www.marmottan.fr/notice/5008/",
+ "image": {
+  "local": "datos/img/1280/68/Q105099568.jpg",
+  "commons_file": "La plage à Pourville, soleil couchant.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:La_plage_à_Pourville,_soleil_couchant.jpg",
+  "licence": "Public domain",
+  "credit": "Musée Marmottan Monet, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "The same beach as in Sunset at Pourville, with the Sun still high and blurred over the sea. It stands further north than in the other two sunsets, so the day was further from the equinox: April, just before Monet left, or the second half of August.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Broad, diffuse, swirling golden-white solar glare near the upper-right margin of the canvas—no crisp solar disc—casting a wide golden sheen across the water below; clearly the Sun still well above the horizon in late afternoon."
+ },
+ "source_batch": "R02-monet-costa",
+ "site": {
+  "place": "Shingle beach at Pourville-sur-Mer (Hautot-sur-Mer), Seine-Maritime, France",
+  "observer": {
+   "lat": 49.916,
+   "lon": 1.028,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Musée Marmottan Monet catalogue (Inv. 5008, 'La plage à Pourville, soleil couchant', W777) and the matching western cliff silhouette of Varengeville and Pointe d'Ailly place Monet on the shingle beach of Pourville looking west-northwest.",
+  "sources": [
+   {
+    "url": "https://www.marmottan.fr/notice/5008/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1021
+  ],
+  "target": {
+   "x": 857.2,
+   "y": 54.3
+  },
+  "horizon_y": 396.0,
+  "azimuth": 285.0,
+  "azimuth_err": 9.0,
+  "how": "From Pourville beach (49.916, 1.028), Pointe d'Ailly tip (49.920, 0.954) bears 274.8 deg (x=148). The center of the broad swirling solar glare (x=221) lies 73 px right (north) of the cape tip in this 330x263 image (~0.13-0.17 deg/px), placing the Sun near ~285 deg true with ±9 deg uncertainty due to the diffuse glare and FOV.",
+  "altitude": 13.0,
+  "altitude_err": 4.5,
+  "landmarks": [
+   {
+    "name": "Pointe d'Ailly / Cap d'Ailly seaward headland tip",
+    "x": 574.1,
+    "y": 396.0,
+    "height": 30,
+    "lat": 49.92,
+    "lon": 0.954,
+    "source": "https://fr.wikipedia.org/wiki/Pointe_d%27Ailly"
+   },
+   {
+    "name": "Varengeville-sur-Mer / Petit Ailly cliff headland drop",
+    "x": 438.3,
+    "y": 314.5,
+    "height": 60,
+    "lat": 49.9179,
+    "lon": 0.9864,
+    "source": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer"
+   },
+   {
+    "name": "Gorge des Moutiers / east Varengeville cliff notch",
+    "x": 193.9,
+    "y": 256.2,
+    "height": 70,
+    "lat": 49.9158,
+    "lon": 1.0078,
+    "source": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer"
+   }
+  ]
+ },
+ "window": {
+  "start": "1882-02-15",
+  "end": "1882-10-10",
+  "why": "Musée Marmottan Monet Inv. 5008 (Wildenstein W777, 60x73 cm, 1882; Michel Monet bequest 1966). Monet stayed at Pourville 15 February to mid-April 1882 and mid-June to early October 1882 (absent late April to early June).",
+  "sources": [
+   {
+    "url": "https://www.marmottan.fr/notice/5008/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q105099568",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Catalogued as Musée Marmottan Monet Inv. 5008 ('La plage à Pourville, soleil couchant', Wildenstein W777, 60x73 cm, 1882, Michel Monet bequest 1966).",
+   "source": "https://www.marmottan.fr/notice/5008/",
+   "supports": {
+    "after": "1882-02-15",
+    "before": "1882-10-15"
+   },
+   "independent": true
+  },
+  {
+   "text": "Monet's documented 1882 Pourville campaigns ran 15 February to mid-April and mid-June to early October 1882; the Sun's position well north of Pointe d'Ailly at ~13 deg elevation qualitatively favors the summer campaign over late winter, though without sharp precision.",
+   "source": "https://en.wikipedia.org/wiki/Hautot-sur-Mer",
+   "supports": {
+    "months": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "after": "1882-02-15",
+    "before": "1882-10-15"
+   },
+   "independent": true
+  },
+  {
+   "text": "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October.",
+   "independent": true,
+   "supports": {
+    "months": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "not_between": [
+     "1882-04-21",
+     "1882-06-09"
+    ]
+   },
+   "source": "https://www.christies.com.cn/lot/lot-5584708"
+  }
+ ],
+ "weak_points": [
+  "No crisp solar disc—the Sun is painted as a broad diffuse swirl touching the upper margin of the canvas.",
+  "High late-afternoon altitude (~13 ± 4.5 deg) and wide azimuth error (±9 deg) match many consecutive weeks across Monet's summer 1882 Pourville stay.",
+  "Exact observer position along Pourville beach is uncertain within several hundred meters."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.marmottan.fr/notice/5008/",
+   "what_it_supports": "Musée Marmottan Monet record (Inv. 5008, La plage à Pourville, soleil couchant, 1882, 60x73 cm)"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q105099568",
+   "what_it_supports": "Wikidata record for Beach in Pourville, setting sun."
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pointe_d%27Ailly",
+   "what_it_supports": "Coordinates and cliff height (~30 m) of Pointe d'Ailly"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer",
+   "what_it_supports": "Varengeville coastal cliff geography west of Pourville"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hautot-sur-Mer",
+   "what_it_supports": "Pourville-sur-Mer location and Monet's 1882 Pourville stays"
+  }
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

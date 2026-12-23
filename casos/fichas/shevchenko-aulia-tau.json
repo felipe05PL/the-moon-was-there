@@ -1,0 +1,123 @@
+{
+ "artist": "Taras Shevchenko",
+ "artist_dates": "1814-1861",
+ "already_dated": null,
+ "id": "shevchenko-aulia-tau",
+ "title": "Aulia-Tau (Holy Mountain)",
+ "year_text": "1851",
+ "museum": "Original lost; known from a 1914 autotype",
+ "page_url": "https://t-shevchenko.name/en/Painting/ExpeditionToKara-Tau1851/AulyaTau.html",
+ "image": {
+  "local": "datos/img/casos/shevchenko-aulia-tau.jpg",
+  "page": "https://t-shevchenko.name/en/Painting/ExpeditionToKara-Tau1851/AulyaTau.html",
+  "licence": "Public domain (artist died 1861); 1914 reproduction",
+  "credit": "Russkii bibliofil, 1914, no. 1; via t-shevchenko.name"
+ },
+ "category": "site",
+ "summary": "A full Moon rises or sets beside a dark mountain above the tents of a survey party in the Mangyshlak Karatau in 1851. The painting is lost and the exact spot and direction are unknown, so only a short list of nights is possible.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "whole disc",
+  "why_phase": "Complete bright circle crossed by a thin cloud; disc about 49 px of 800 (enlarged)."
+ },
+ "site": {
+  "place": "Karatau mountains, Mangyshlak (probably Apazyr valley)",
+  "country": "Kazakhstan",
+  "observer": {
+   "lat": 44.22,
+   "lon": 51.79,
+   "eye_m": 200
+  },
+  "certainty": "weak",
+  "how_identified": "Catalogue title and inscription; editors only say the mountain setting implies a date no earlier than arrival at Apazyr. Coordinates are a generic Karatau point (assumption); Aulie-Tau was not located.",
+  "sources": [
+   {
+    "url": "https://wildticketasia.com/419-karatau-mountains-mangyshlak-kazakhstan.html",
+    "what_it_supports": "Coordinates of three points of the Mangyshlak Karatau",
+    "seen": "page"
+   },
+   {
+    "url": "https://silkadv.com/en/content/karatauskaya-ekspediciya-ai-antipova",
+    "what_it_supports": "Expedition route: Apazyr from 1 June 1851 (Julian), return 7 September",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.t-shevchenko.name/uk/Painting/ExpeditionToKara-Tau1851/AulyaTau.html",
+    "what_it_supports": "Inscription 'Aulya-Tau (holy mountain) drawn from nature'; not earlier than Apazyr",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   428
+  ],
+  "target": {
+   "x": 436,
+   "y": 251
+  },
+  "horizon_y": 345,
+  "horizon_how": "Far edge of the pale sheet (water or mist) below the hills (assumption).",
+  "altitude": 6.3,
+  "altitude_err": 4,
+  "how": "No azimuth. Altitude assumes a 50 deg horizontal field (assumption)."
+ },
+ "window": {
+  "start": "1851-06-12",
+  "end": "1851-09-19",
+  "why": "Arrival at Apazyr 31 May / 1 June to return to the fort 7 September 1851 (Julian). Sources use the Julian calendar; all dates here are Gregorian (Julian + 12 days).",
+  "sources": [
+   {
+    "url": "http://litopys.org.ua/shevchenko/litzhur12.htm",
+    "what_it_supports": "Chronicle: 31 May arrival, 1-22 June at Apazyr",
+    "seen": "page"
+   },
+   {
+    "url": "https://silkadv.com/en/content/karatauskaya-ekspediciya-ai-antipova",
+    "what_it_supports": "Return on 7 September",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a preference only.",
+   "independent": true,
+   "assumption": true,
+   "supports": {
+    "months": [
+     6,
+     7
+    ]
+   },
+   "source": "http://litopys.org.ua/shevchenko/litzhur12.htm"
+  }
+ ],
+ "painted_from_nature": "partly",
+ "why_nature": "Inscription says drawn from nature; night watercolour may have been finished later (assumption).",
+ "assumptions": [
+  "Full Moon.",
+  "Observer position is a generic Karatau point.",
+  "Altitude from an assumed field of view."
+ ],
+ "weak_points": [
+  "Original lost: colours and detail come from a 1914 print.",
+  "Spot and direction unknown.",
+  "June assignment rests on secondary chronology, not on an inscription."
+ ],
+ "sources": [
+  {
+   "url": "https://t-shevchenko.name/en/Painting/ExpeditionToKara-Tau1851/AulyaTau.html",
+   "what_it_supports": "Catalogue: 1.VI-VIII 1851, lost original, inscription",
+   "seen": "page"
+  },
+  {
+   "url": "http://litopys.org.ua/shevchenko/litzhur12.htm",
+   "what_it_supports": "Zhur chronicle of 1851",
+   "seen": "page"
+  }
+ ]
+}

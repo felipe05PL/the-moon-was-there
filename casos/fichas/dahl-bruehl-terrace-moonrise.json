@@ -1,0 +1,138 @@
+{
+ "id": "dahl-bruehl-terrace-moonrise",
+ "title": "View from the Brühlsche Terrasse in Dresden at Moonrise",
+ "artist": "Johan Christian Dahl",
+ "artist_dates": "1788-1857",
+ "year_text": "1825",
+ "museum": "Nasjonalmuseet, Oslo",
+ "inventory": "NG.M.00774",
+ "wikidata": "Q55424008",
+ "page_url": "https://nasjonalmuseet.no/en/collection/object/NG.M.00774",
+ "image": {
+  "local": "datos/img/casos/dahl-bruehl-commons.jpg",
+  "commons_file": "Johan Christian Dahl - View from the Brühlsche Terrasse in Dresden at Moonrise - NG.M.00774 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_from_the_Br%C3%BChlsche_Terrasse_in_Dresden_at_Moonrise_-_NG.M.00774_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "licence": "Public domain",
+  "credit": "Nasjonalmuseet, Oslo, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Two people on Dresden's Brühl Terrace watch the Moon coming up over the hills beyond the Elbe. The picture is inscribed January 1825, without a readable day. That month the full Moon rose in this direction, in the evening, on the 4th, the 5th and the 6th. Dahl dated another study of the same terrace 6 January 1825, but the glow over the hills looks more like dusk, which speaks for the 4th or the 5th.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "no terminator visible; round upper limb, lower part hidden by the hill",
+  "why_phase": "Assumption: a round disc rising in a still-light grey sky suggests near full. Half hidden, so a gibbous Moon cannot be excluded.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Brühlsche Terrasse, Dresden",
+  "country": "Germany",
+  "observer": {
+   "lat": 51.0533,
+   "lon": 13.7423,
+   "eye_m": 119
+  },
+  "certainty": "probable",
+  "how_identified": "Museum title; railing, terrace and river Elbe. Exact spot along the terrace is assumed. Eye height is in metres above sea level and estimated.",
+  "sources": [
+   {
+    "url": "https://nasjonalmuseet.no/en/collection/object/NG.M.00774",
+    "what_it_supports": "title, 1825, 21 x 20 cm",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "terrace and Elbe geometry (Overpass query)",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   1214
+  ],
+  "target": {
+   "x": 604,
+   "y": 645
+  },
+  "horizon_y": 730,
+  "horizon_how": "Estimated just above the far end of the water, seen from a terrace about 10 m above the river (assumption).",
+  "azimuth": 75,
+  "azimuth_err": 20,
+  "altitude": 3.5,
+  "altitude_err": 2.0,
+  "how": "Looking upstream from the terrace with the Elbe on the left and the right-bank quay on the right: the upstream reach bears about 60-85 deg in OpenStreetMap. No identifiable landmark. Altitude assumes a horizontal field of about 50 deg (assumption)."
+ },
+ "window": {
+  "start": "1825-01-01",
+  "end": "1825-01-31",
+  "why": "Painted inscription reads 'D. Jan. 1825' (month only, no legible day).",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q55424008",
+    "what_it_supports": "inscription 'D. Jan. 1825'",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Inscribed 'D. Jan. 1825' lower right",
+   "independent": true,
+   "supports": {
+    "months": [
+     1
+    ],
+    "after": "1825-01-01",
+    "before": "1825-01-31"
+   },
+   "source": "https://www.wikidata.org/wiki/Q55424008"
+  },
+  {
+   "text": "Another study of the Moon from the same terrace is inscribed 6 January 1825 (Bang 467; this picture is Bang 468). It is a hint, not a date for this one.",
+   "independent": false,
+   "source": "https://www.christies.com.cn/lot/lot-6541848"
+  },
+  {
+   "text": "River open, boats moored with bare masts",
+   "independent": false,
+   "source": "the image"
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Small oil on paper, a study-like format; the Moon is greatly enlarged.",
+ "assumptions": [
+  "Inscription date is the date of the view",
+  "Observer on the eastern half of the terrace",
+  "Phase near full",
+  "Azimuth and altitude from composition"
+ ],
+ "weak_points": [
+  "The direction is only approximate and hardly narrows the date: a random one would leave about as many nights.",
+  "No landmark fixes the direction; the hills may be freely drawn.",
+  "The inscription may record when it was painted, from memory.",
+  "The inscription is faint in the photograph; a day could be legible on the original."
+ ],
+ "sources": [
+  {
+   "url": "https://nasjonalmuseet.no/en/collection/object/NG.M.00774",
+   "what_it_supports": "museum record (no inscription text given)",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q55424008",
+   "what_it_supports": "inscription, Bang number 468",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q56692735",
+   "what_it_supports": "sibling study, Bang 467, 6 Jan 1825",
+   "seen": "page"
+  }
+ ],
+ "headline": "4, 5 or 6 January 1825",
+ "conf_cap": "shortlist"
+}

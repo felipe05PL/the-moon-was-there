@@ -1,0 +1,666 @@
+{
+ "id": "mondrian-winterswijk-1899",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 51.975,
+  "lon": 6.7208,
+  "start": "1898-06-01",
+  "end": "1899-09-30",
+  "body": "moon",
+  "az": 210,
+  "az_tol": 50,
+  "alt": [
+   6,
+   18
+  ],
+  "phase": 42,
+  "phase_tol": 34,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 29,
+ "n_after_clues": 8,
+ "lunations": [
+  [
+   "1898-07-23",
+   "1898-07-24"
+  ],
+  [
+   "1898-08-22"
+  ],
+  [
+   "1899-07-12",
+   "1899-07-13"
+  ],
+  [
+   "1899-08-10",
+   "1899-08-11",
+   "1899-08-12"
+  ]
+ ],
+ "runs": [
+  [
+   "1898-07-23",
+   "1898-07-24",
+   2
+  ],
+  [
+   "1898-08-22",
+   "1898-08-22",
+   1
+  ],
+  [
+   "1899-07-12",
+   "1899-07-13",
+   2
+  ],
+  [
+   "1899-08-10",
+   "1899-08-12",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1899-08-12",
+   "date_julian": "1899-07-31",
+   "lmt_start": "19:30",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:06",
+   "az": 230.1,
+   "alt": 8.18,
+   "sun_alt": -2.6,
+   "phase": 70.0,
+   "illum": 0.33,
+   "minutes": 38,
+   "ut_mid": "1899-08-12T19:21Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1898-07-24",
+   "date_julian": "1898-07-12",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:24",
+   "lmt_end": "20:46",
+   "az": 241.4,
+   "alt": 9.07,
+   "sun_alt": -2.9,
+   "phase": 68.5,
+   "illum": 0.32,
+   "minutes": 46,
+   "ut_mid": "1898-07-24T19:57Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1899-08-11",
+   "date_julian": "1899-07-30",
+   "lmt_start": "19:32",
+   "lmt_mid": "19:40",
+   "lmt_end": "19:48",
+   "az": 239.9,
+   "alt": 7.24,
+   "sun_alt": -1.3,
+   "phase": 58.5,
+   "illum": 0.24,
+   "minutes": 18,
+   "ut_mid": "1899-08-11T19:13Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1898-08-22",
+   "date_julian": "1898-08-10",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:24",
+   "az": 228.4,
+   "alt": 7.1,
+   "sun_alt": -1.2,
+   "phase": 63.6,
+   "illum": 0.28,
+   "minutes": 18,
+   "ut_mid": "1898-08-22T18:49Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1899-07-13",
+   "date_julian": "1899-07-01",
+   "lmt_start": "20:14",
+   "lmt_mid": "20:42",
+   "lmt_end": "21:10",
+   "az": 249.6,
+   "alt": 10.21,
+   "sun_alt": -3.3,
+   "phase": 65.5,
+   "illum": 0.29,
+   "minutes": 58,
+   "ut_mid": "1899-07-13T20:15Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1898-07-23",
+   "date_julian": "1898-07-11",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:18",
+   "lmt_end": "20:32",
+   "az": 252.2,
+   "alt": 8.27,
+   "sun_alt": -2.0,
+   "phase": 56.5,
+   "illum": 0.22,
+   "minutes": 32,
+   "ut_mid": "1898-07-23T19:51Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1899-07-12",
+   "date_julian": "1899-06-30",
+   "lmt_start": "20:16",
+   "lmt_mid": "20:28",
+   "lmt_end": "20:38",
+   "az": 257.9,
+   "alt": 10.29,
+   "sun_alt": -1.6,
+   "phase": 54.4,
+   "illum": 0.21,
+   "minutes": 24,
+   "ut_mid": "1899-07-12T20:01Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1899-08-10",
+   "date_julian": "1899-07-29",
+   "lmt_start": "19:34",
+   "lmt_mid": "19:34",
+   "lmt_end": "19:34",
+   "az": 249.9,
+   "alt": 6.05,
+   "sun_alt": -0.2,
+   "phase": 47.2,
+   "illum": 0.16,
+   "minutes": 2,
+   "ut_mid": "1899-08-10T19:07Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1898-12-15",
+   "date_julian": "1898-12-03",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:16",
+   "az": 214.7,
+   "alt": 10.59,
+   "sun_alt": -5.7,
+   "phase": 30.6,
+   "illum": 0.07,
+   "minutes": 90,
+   "ut_mid": "1898-12-15T16:05Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1898-11-17",
+   "date_julian": "1898-11-05",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:28",
+   "az": 201.1,
+   "alt": 12.58,
+   "sun_alt": -6.0,
+   "phase": 49.9,
+   "illum": 0.18,
+   "minutes": 84,
+   "ut_mid": "1898-11-17T16:21Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1899-09-11",
+   "date_julian": "1899-08-30",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:02",
+   "az": 207.3,
+   "alt": 10.09,
+   "sun_alt": -3.1,
+   "phase": 75.8,
+   "illum": 0.38,
+   "minutes": 40,
+   "ut_mid": "1899-09-11T18:17Z",
+   "fit": 0.13,
+   "clues_for": [
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)"
+   ]
+  },
+  {
+   "date": "1898-10-20",
+   "date_julian": "1898-10-08",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:12",
+   "az": 195.7,
+   "alt": 11.84,
+   "sun_alt": -6.0,
+   "phase": 68.1,
+   "illum": 0.31,
+   "minutes": 80,
+   "ut_mid": "1898-10-20T17:07Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1899-01-13",
+   "date_julian": "1899-01-01",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:40",
+   "az": 228.4,
+   "alt": 12.67,
+   "sun_alt": -5.9,
+   "phase": 24.6,
+   "illum": 0.05,
+   "minutes": 88,
+   "ut_mid": "1899-01-13T16:31Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1898-09-21",
+   "date_julian": "1898-09-09",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:58",
+   "az": 206.5,
+   "alt": 8.17,
+   "sun_alt": -4.7,
+   "phase": 72.3,
+   "illum": 0.35,
+   "minutes": 60,
+   "ut_mid": "1898-09-21T18:03Z",
+   "fit": 0.34,
+   "clues_for": [
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)"
+   ]
+  },
+  {
+   "date": "1898-10-19",
+   "date_julian": "1898-10-07",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:52",
+   "az": 206.4,
+   "alt": 8.15,
+   "sun_alt": -4.2,
+   "phase": 54.8,
+   "illum": 0.21,
+   "minutes": 58,
+   "ut_mid": "1898-10-19T16:57Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1898-11-16",
+   "date_julian": "1898-11-04",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:30",
+   "lmt_end": "16:52",
+   "az": 209.9,
+   "alt": 7.71,
+   "sun_alt": -3.2,
+   "phase": 36.2,
+   "illum": 0.1,
+   "minutes": 48,
+   "ut_mid": "1898-11-16T16:03Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1899-09-10",
+   "date_julian": "1899-08-29",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:00",
+   "az": 219.3,
+   "alt": 7.58,
+   "sun_alt": -2.8,
+   "phase": 63.8,
+   "illum": 0.28,
+   "minutes": 36,
+   "ut_mid": "1899-09-10T18:17Z",
+   "fit": 0.46,
+   "clues_for": [
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)"
+   ]
+  },
+  {
+   "date": "1899-02-11",
+   "date_julian": "1899-01-30",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:18",
+   "az": 248.9,
+   "alt": 11.12,
+   "sun_alt": -5.4,
+   "phase": 18.5,
+   "illum": 0.03,
+   "minutes": 74,
+   "ut_mid": "1899-02-11T17:15Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1898-12-16",
+   "date_julian": "1898-12-04",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:16",
+   "az": 210.6,
+   "alt": 16.97,
+   "sun_alt": -10.1,
+   "phase": 44.7,
+   "illum": 0.14,
+   "minutes": 28,
+   "ut_mid": "1898-12-16T16:37Z",
+   "fit": 0.68,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1898-09-20",
+   "date_julian": "1898-09-08",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:20",
+   "az": 215.7,
+   "alt": 6.72,
+   "sun_alt": -1.5,
+   "phase": 59.2,
+   "illum": 0.24,
+   "minutes": 20,
+   "ut_mid": "1898-09-20T17:45Z",
+   "fit": 0.74,
+   "clues_for": [
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)"
+   ]
+  },
+  {
+   "date": "1898-06-25",
+   "date_julian": "1898-06-13",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:26",
+   "lmt_end": "22:02",
+   "az": 252.6,
+   "alt": 12.79,
+   "sun_alt": -6.6,
+   "phase": 74.1,
+   "illum": 0.36,
+   "minutes": 74,
+   "ut_mid": "1898-06-25T20:59Z",
+   "fit": 0.75,
+   "clues_for": [
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)"
+   ]
+  },
+  {
+   "date": "1898-11-18",
+   "date_julian": "1898-11-06",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:28",
+   "az": 194.9,
+   "alt": 17.57,
+   "sun_alt": -10.2,
+   "phase": 63.6,
+   "illum": 0.28,
+   "minutes": 26,
+   "ut_mid": "1898-11-18T16:49Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1899-01-12",
+   "date_julian": "1898-12-31",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:18",
+   "az": 229.0,
+   "alt": 6.33,
+   "sun_alt": -0.5,
+   "phase": 10.1,
+   "illum": 0.01,
+   "minutes": 8,
+   "ut_mid": "1899-01-12T15:49Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1899-09-09",
+   "date_julian": "1899-08-28",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:32",
+   "lmt_end": "18:34",
+   "az": 228.6,
+   "alt": 6.31,
+   "sun_alt": -0.6,
+   "phase": 52.0,
+   "illum": 0.19,
+   "minutes": 8,
+   "ut_mid": "1899-09-09T18:05Z",
+   "fit": 0.87,
+   "clues_for": [
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)"
+   ]
+  },
+  {
+   "date": "1899-02-12",
+   "date_julian": "1899-01-31",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:26",
+   "az": 250.8,
+   "alt": 17.53,
+   "sun_alt": -11.6,
+   "phase": 32.6,
+   "illum": 0.08,
+   "minutes": 6,
+   "ut_mid": "1899-02-12T17:57Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1899-06-14",
+   "date_julian": "1899-06-02",
+   "lmt_start": "21:16",
+   "lmt_mid": "21:34",
+   "lmt_end": "21:50",
+   "az": 256.7,
+   "alt": 15.07,
+   "sun_alt": -7.6,
+   "phase": 73.0,
+   "illum": 0.35,
+   "minutes": 36,
+   "ut_mid": "1899-06-14T21:07Z",
+   "fit": 0.88,
+   "clues_for": [
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)"
+   ]
+  },
+  {
+   "date": "1898-06-24",
+   "date_julian": "1898-06-12",
+   "lmt_start": "20:40",
+   "lmt_mid": "20:52",
+   "lmt_end": "21:02",
+   "az": 257.7,
+   "alt": 15.96,
+   "sun_alt": -3.3,
+   "phase": 62.3,
+   "illum": 0.27,
+   "minutes": 24,
+   "ut_mid": "1898-06-24T20:25Z",
+   "fit": 0.91,
+   "clues_for": [
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)"
+   ]
+  },
+  {
+   "date": "1898-10-18",
+   "date_julian": "1898-10-06",
+   "lmt_start": "16:58",
+   "lmt_mid": "16:58",
+   "lmt_end": "16:58",
+   "az": 214.0,
+   "alt": 6.15,
+   "sun_alt": -0.0,
+   "phase": 41.3,
+   "illum": 0.12,
+   "minutes": 2,
+   "ut_mid": "1898-10-18T16:31Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  },
+  {
+   "date": "1898-12-14",
+   "date_julian": "1898-12-02",
+   "lmt_start": "15:48",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:48",
+   "az": 217.1,
+   "alt": 6.04,
+   "sun_alt": -0.2,
+   "phase": 16.2,
+   "illum": 0.02,
+   "minutes": 2,
+   "ut_mid": "1898-12-14T15:21Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Stacked sheaves and trees in full leaf suggest rye harvest time (assumption)",
+    "In these years Mondrian spent summers at his parents' home in Winterswijk; in summer 1898 he wrote from there"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 50,
+  "expected_by_chance": 25.41,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.33,
+ "confidence": "undatable"
+}

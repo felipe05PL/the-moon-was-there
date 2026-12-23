@@ -1,0 +1,122 @@
+{
+ "artist": "Taras Shevchenko",
+ "artist_dates": "1814-1861",
+ "already_dated": null,
+ "id": "shevchenko-dolnapa",
+ "title": "Turkmen cemetery in the Dolnapa valley",
+ "year_text": "August 1851",
+ "museum": "Original lost; known from a 1914 autotype",
+ "page_url": "https://t-shevchenko.name/en/Painting/ExpeditionToKara-Tau1851/TurkmenCemeteryInDolnapaValley.html",
+ "image": {
+  "local": "datos/img/casos/shevchenko-dolnapa.jpg",
+  "page": "https://t-shevchenko.name/en/Painting/ExpeditionToKara-Tau1851/TurkmenCemeteryInDolnapaValley.html",
+  "licence": "Public domain (artist died 1861); 1914 reproduction",
+  "credit": "Russkii bibliofil, 1914, no. 1; via t-shevchenko.name"
+ },
+ "category": "site",
+ "summary": "A full Moon among clouds lights the tombs of a cemetery in a valley on the Mangyshlak peninsula, visited by the expedition in the summer of 1851. The short stay narrows it well, although the direction of the view is unknown.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "whole disc",
+  "why_phase": "Complete bright circle; disc about 48 px of 800 (enlarged)."
+ },
+ "site": {
+  "place": "Dolnapa (Dollapa) spring and valley, north-west slope of Karatau",
+  "country": "Kazakhstan",
+  "observer": {
+   "lat": 44.37,
+   "lon": 51.4267,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Catalogue: Dolnapa, today Dollapa, on the north-western slope of Karatau. Coordinates are those of the Doly Apa necropolis; matching the two names is our assumption.",
+  "sources": [
+   {
+    "url": "https://t-shevchenko.name/en/Painting/ExpeditionToKara-Tau1851/TurkmenCemeteryInDolnapaValley.html",
+    "what_it_supports": "Place, date VIII 1851, inscription",
+    "seen": "page"
+   },
+   {
+    "url": "https://wildticketasia.com/1285-doly-apa-necropolis.html",
+    "what_it_supports": "Doly Apa coordinates 44 22 12 N 51 25 36 E",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   428
+  ],
+  "target": {
+   "x": 390,
+   "y": 178
+  },
+  "horizon_y": 355,
+  "horizon_how": "Level of the plain at the foot of the mountains (assumption).",
+  "altitude": 12,
+  "altitude_err": 6,
+  "how": "No azimuth. Altitude assumes a 50 deg horizontal field (assumption)."
+ },
+ "window": {
+  "start": "1851-08-06",
+  "end": "1851-09-12",
+  "why": "Catalogue gives August 1851; chronicles put the Dolnapa halt at the end of July or in early August (Julian). Window runs 25 July - 31 August Julian. Sources use the Julian calendar; all dates here are Gregorian (Julian + 12 days).",
+  "sources": [
+   {
+    "url": "https://t-shevchenko.name/en/Painting/ExpeditionToKara-Tau1851/TurkmenCemeteryInDolnapaValley.html",
+    "what_it_supports": "August 1851",
+    "seen": "page"
+   },
+   {
+    "url": "http://litopys.org.ua/shevchenko/litzhur12.htm",
+    "what_it_supports": "First half of August",
+    "seen": "page"
+   },
+   {
+    "url": "https://uk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B0%D1%82%D0%B0%D1%83%D1%81%D1%8C%D0%BA%D0%B0_%D0%B5%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D1%96%D1%8F",
+    "what_it_supports": "End of July or start of August",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Chronicle places the watercolour in the first half of August Julian (13-27 August Gregorian).",
+   "independent": true,
+   "assumption": true,
+   "supports": {
+    "months": [
+     8
+    ]
+   },
+   "source": "http://litopys.org.ua/shevchenko/litzhur12.htm"
+  }
+ ],
+ "painted_from_nature": "partly",
+ "why_nature": "Inscription says drawn from nature; Moon and night tone may have been added later (assumption).",
+ "assumptions": [
+  "Full Moon.",
+  "Dolnapa equals Doly Apa.",
+  "Altitude from an assumed field of view."
+ ],
+ "weak_points": [
+  "Original lost.",
+  "Halt dates are reconstructed by editors, not from a diary.",
+  "A romantic moon may have been added to a daytime sketch."
+ ],
+ "sources": [
+  {
+   "url": "https://t-shevchenko.name/en/Painting/ExpeditionToKara-Tau1851/TurkmenCemeteryInDolnapaValley.html",
+   "what_it_supports": "Catalogue entry",
+   "seen": "page"
+  },
+  {
+   "url": "http://litopys.org.ua/shevchenko/litzhur12.htm",
+   "what_it_supports": "Chronicle of 1851",
+   "seen": "page"
+  }
+ ]
+}

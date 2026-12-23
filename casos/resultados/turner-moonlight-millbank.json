@@ -1,0 +1,84 @@
+{
+ "id": "turner-moonlight-millbank",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 51.4901,
+  "lon": -0.1272,
+  "start": "1794-05-01",
+  "end": "1797-04-15",
+  "body": "moon",
+  "az": 85,
+  "az_tol": 40,
+  "alt": [
+   0.5,
+   9.5
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   0
+  ],
+  "hours": null
+ },
+ "measurement": null,
+ "n_sky_only": 2,
+ "n_after_clues": 2,
+ "lunations": [
+  [
+   "1794-12-05"
+  ],
+  [
+   "1796-08-19"
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1796-08-19",
+   "lmt_start": "20:29",
+   "lmt_mid": "20:29",
+   "lmt_end": "20:29",
+   "az": 114,
+   "alt": 3.2,
+   "phase": 194,
+   "illum": 0.9851478631379982,
+   "ut_mid": "1796-08-19T20:29:30.528000",
+   "fit": 0.38,
+   "planet": "Jupiter",
+   "separation": 4.6,
+   "angle": 71,
+   "magnitude": -2.9,
+   "clues_for": [
+    "The trees on the left bank are painted as full, dense crowns, so in leaf: roughly late April to early November. Weak, because they are dark silhouettes and…",
+    "Jupiter, magnitude -2.9, 4.6 degrees away at an angle of 71 degrees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1794-12-05",
+   "lmt_start": "15:59",
+   "lmt_mid": "15:59",
+   "lmt_end": "15:59",
+   "az": 72,
+   "alt": 3.6,
+   "phase": 164,
+   "illum": 0.9806308479691594,
+   "ut_mid": "1794-12-05T15:59:30.528000",
+   "fit": 0.44,
+   "planet": "Saturn",
+   "separation": 4.6,
+   "angle": 72,
+   "magnitude": -0.4,
+   "clues_for": [
+    "Saturn, magnitude -0.4, 4.6 degrees away at an angle of 72 degrees"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "expected_by_chance": 0.71,
+  "basis": "a random angle for the pair"
+ },
+ "years_searched": 2.96,
+ "confidence": "shortlist"
+}

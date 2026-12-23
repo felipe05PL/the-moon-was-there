@@ -1,0 +1,145 @@
+{
+ "id": "ge-lerici-moonlight",
+ "title": "View from San Terenzo of Lerici by Night",
+ "artist": "Nikolai Ge",
+ "artist_dates": "1831-1894",
+ "year_text": "1860s",
+ "page_url": "https://www.wikiart.org/en/nikolai-ge/the-view-from-santo-terenzo-at-lerici-by-night-1862",
+ "image": {
+  "local": "datos/img/casos/ge-lerici-moonlight.jpg",
+  "page": "https://valentina-site.ru/russkie-hudojzniki/hudozhnik-nikolai-ge/italjanskie-peizazhi",
+  "licence": "Public domain (painting; 2D reproduction)",
+  "credit": "Nikolai Ge; reproduction via valentina-site.ru / WikiArt"
+ },
+ "category": "site",
+ "summary": "A full Moon hangs over Lerici castle and lays a path of light across the bay, seen from the beach at San Terenzo. The direction can be measured well, but Ge spent several summers there, so many full Moons may match.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "full disc",
+  "why_phase": "Painted as a complete round disc with a strong glitter path.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Beach at San Terenzo, facing Lerici castle, Gulf of La Spezia",
+  "country": "Italy",
+  "observer": {
+   "lat": 44.0825,
+   "lon": 9.899,
+   "eye_m": 3
+  },
+  "certainty": "probable",
+  "how_identified": "Title gives San Terenzo looking to Lerici; castle silhouette on the headland fits. Exact point on the shore is an assumption.",
+  "sources": [
+   {
+    "url": "https://www.wikiart.org/en/nikolai-ge/the-view-from-santo-terenzo-at-lerici-by-night-1862",
+    "what_it_supports": "Title: view from Santo Terenzo at Lerici by night",
+    "seen": "page"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Castello+di+Lerici",
+    "what_it_supports": "Castle and Maralunga coordinates",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1720,
+   1120
+  ],
+  "target": {
+   "x": 862,
+   "y": 176
+  },
+  "horizon_y": 628,
+  "horizon_how": "Sea horizon at the right of the picture",
+  "landmarks": [
+   {
+    "name": "Lerici castle",
+    "x": 877,
+    "lat": 44.07285,
+    "lon": 9.90721,
+    "source": "OpenStreetMap Nominatim"
+   },
+   {
+    "name": "Maralunga headland tip (assumption: silhouette end)",
+    "x": 1430,
+    "lat": 44.06846,
+    "lon": 9.90625,
+    "source": "OpenStreetMap Nominatim"
+   }
+  ],
+  "how": "Two landmarks give azimuth about 148 deg, altitude about 9 deg, field 34 deg. Moving the observer along the shore gives azimuth 139-156, altitude 6-13."
+ },
+ "window": {
+  "start": "1862-05-01",
+  "end": "1868-09-10",
+  "why": "Summers at San Terenzo documented 1863, 1865, 1867, 1868 (left for Florence early September); 1862 kept because WikiArt dates the picture so. Ge's dates may be Julian in Russian sources; year/month level only.",
+  "sources": [
+   {
+    "url": "https://www.tretyakovgallerymagazine.com/articles/3-2011-32/nikolai-ge-chronicle-artist-life-and-work",
+    "what_it_supports": "San Terenzo summers 1863, 1865, 1867, 1868; Livorno summer 1862",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Documented stays at San Terenzo are summers (1863, 1865, 1867, 1868).",
+   "independent": true,
+   "strength": "weak",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "https://www.tretyakovgallerymagazine.com/articles/3-2011-32/nikolai-ge-chronicle-artist-life-and-work"
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "Correct topography, but a night scene may have been painted from memory or a sketch.",
+ "assumptions": [
+  "Observer on San Terenzo beach",
+  "Second landmark is Maralunga tip",
+  "Moon position is faithful, not placed for composition"
+ ],
+ "weak_points": [
+  "Moon placed exactly above the castle may be composition",
+  "Observer position changes azimuth by about 17 deg",
+  "Year 1862 conflicts with the chronology (first San Terenzo summer 1863)",
+  "Holding museum and inventory not found",
+  "Long window: many full Moons"
+ ],
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/nikolai-ge/the-view-from-santo-terenzo-at-lerici-by-night-1862",
+   "what_it_supports": "Title, year 1862, oil on canvas, public domain",
+   "seen": "page"
+  },
+  {
+   "url": "https://valentina-site.ru/russkie-hudojzniki/hudozhnik-nikolai-ge/italjanskie-peizazhi",
+   "what_it_supports": "Larger reproduction",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.tretyakovgallerymagazine.com/articles/3-2011-32/nikolai-ge-chronicle-artist-life-and-work",
+   "what_it_supports": "Ge's stays",
+   "seen": "page"
+  },
+  {
+   "url": "https://my.tretyakov.ru/app/masterpiece/10978",
+   "what_it_supports": "Russian colony at San Terenzo summer 1867; related bay studies dated 1867",
+   "seen": "page"
+  }
+ ],
+ "margin_changes": [
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ]
+}

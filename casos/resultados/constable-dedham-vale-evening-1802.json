@@ -1,0 +1,205 @@
+{
+ "id": "constable-dedham-vale-evening-1802",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 51.968,
+  "lon": 1.01,
+  "start": "1802-05-30",
+  "end": "1802-07-31",
+  "body": "moon",
+  "az": 245,
+  "az_tol": 35,
+  "alt": [
+   16,
+   30
+  ],
+  "phase": 42,
+  "phase_tol": 34,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 8,
+ "n_after_clues": 4,
+ "lunations": [
+  [
+   "1802-07-03",
+   "1802-07-04",
+   "1802-07-05",
+   "1802-07-06"
+  ]
+ ],
+ "runs": [
+  [
+   "1802-07-03",
+   "1802-07-06",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1802-07-06",
+   "date_julian": "1802-06-24",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:00",
+   "az": 241.2,
+   "alt": 18.84,
+   "sun_alt": -2.4,
+   "phase": 75.0,
+   "illum": 0.37,
+   "minutes": 42,
+   "ut_mid": "1802-07-06T20:35Z",
+   "fit": 0.23,
+   "clues_for": [
+    "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1802-07-05",
+   "date_julian": "1802-06-23",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:37",
+   "lmt_end": "20:54",
+   "az": 252.5,
+   "alt": 18.4,
+   "sun_alt": -2.1,
+   "phase": 64.1,
+   "illum": 0.28,
+   "minutes": 36,
+   "ut_mid": "1802-07-05T20:33Z",
+   "fit": 0.28,
+   "clues_for": [
+    "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1802-07-04",
+   "date_julian": "1802-06-22",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:32",
+   "lmt_end": "20:43",
+   "az": 262.8,
+   "alt": 17.85,
+   "sun_alt": -1.4,
+   "phase": 53.2,
+   "illum": 0.2,
+   "minutes": 26,
+   "ut_mid": "1802-07-04T20:27Z",
+   "fit": 0.48,
+   "clues_for": [
+    "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1802-07-03",
+   "date_julian": "1802-06-21",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:24",
+   "lmt_end": "20:28",
+   "az": 272.6,
+   "alt": 16.87,
+   "sun_alt": -0.4,
+   "phase": 42.3,
+   "illum": 0.13,
+   "minutes": 10,
+   "ut_mid": "1802-07-03T20:19Z",
+   "fit": 0.79,
+   "clues_for": [
+    "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1802-06-06",
+   "date_julian": "1802-05-25",
+   "lmt_start": "20:52",
+   "lmt_mid": "21:38",
+   "lmt_end": "22:22",
+   "az": 261.8,
+   "alt": 23.12,
+   "sun_alt": -8.7,
+   "phase": 72.2,
+   "illum": 0.35,
+   "minutes": 92,
+   "ut_mid": "1802-06-06T21:33Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+   ]
+  },
+  {
+   "date": "1802-06-05",
+   "date_julian": "1802-05-24",
+   "lmt_start": "20:36",
+   "lmt_mid": "21:22",
+   "lmt_end": "22:06",
+   "az": 270.3,
+   "alt": 22.83,
+   "sun_alt": -7.5,
+   "phase": 61.2,
+   "illum": 0.26,
+   "minutes": 92,
+   "ut_mid": "1802-06-05T21:17Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+   ]
+  },
+  {
+   "date": "1802-06-04",
+   "date_julian": "1802-05-23",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:42",
+   "lmt_end": "21:12",
+   "az": 274.4,
+   "alt": 25.13,
+   "sun_alt": -3.6,
+   "phase": 50.0,
+   "illum": 0.18,
+   "minutes": 64,
+   "ut_mid": "1802-06-04T20:37Z",
+   "fit": 0.74,
+   "clues_for": [],
+   "clues_against": [
+    "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+   ]
+  },
+  {
+   "date": "1802-06-03",
+   "date_julian": "1802-05-22",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:10",
+   "az": 279.8,
+   "alt": 24.95,
+   "sun_alt": -0.1,
+   "phase": 38.6,
+   "illum": 0.11,
+   "minutes": 2,
+   "ut_mid": "1802-06-03T20:05Z",
+   "fit": 1.0,
+   "clues_for": [],
+   "clues_against": [
+    "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 9,
+  "expected_by_chance": 5.67,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.17,
+ "confidence": "shortlist"
+}

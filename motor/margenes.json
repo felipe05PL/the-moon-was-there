@@ -1,0 +1,88 @@
+{
+  "fixed_on": "2026-12-23T09:41+01:00",
+  "note": "Fixed before any date was computed for the new cases. Any later change must be logged in the case file under margin_changes.",
+  "azimuth_deg": {
+    "sure": 4,
+    "probable": 8,
+    "weak": 20,
+    "comment": "Half-width around the measured azimuth. The measured error is used instead when it is larger. sure = viewpoint and landmarks identified; probable = viewpoint known to a street or stretch of shore; weak = only a general direction."
+  },
+  "altitude_deg": {
+    "measured": 2.5,
+    "estimated": 6,
+    "comment": "measured = angular scale fixed by landmarks; estimated = judged from the composition."
+  },
+  "phase_deg": {
+    "full": [
+      180,
+      28
+    ],
+    "gibbous_waxing": [
+      135,
+      35
+    ],
+    "gibbous_waning": [
+      225,
+      35
+    ],
+    "half_waxing": [
+      90,
+      22
+    ],
+    "half_waning": [
+      270,
+      22
+    ],
+    "crescent_waxing": [
+      42,
+      34
+    ],
+    "crescent_waning": [
+      318,
+      34
+    ],
+    "comment": "Centre and half-width in degrees of elongation. 12.2 degrees = one day. A disc painted as full is accepted from about 94% lit."
+  },
+  "sun_altitude_deg": {
+    "day": [
+      0,
+      90
+    ],
+    "sunset": [
+      -4,
+      4
+    ],
+    "dusk": [
+      -12,
+      0
+    ],
+    "dusk_or_night": [
+      -90,
+      0
+    ],
+    "night": [
+      -90,
+      -6
+    ],
+    "dark_night": [
+      -90,
+      -12
+    ]
+  },
+  "approximate": {
+    "fixed_on": "2026-12-23T18:30+01:00",
+    "comment": "New level, fixed before computing any case of the rescue batch. It never replaces a stricter level.",
+    "sun": "Sun cases with a direction error of 10 degrees or less: the fitting days form at most two runs per year, each of 45 days or less, over at most three candidate years.",
+    "moon": "Moon cases with 21 to 60 fitting nights in at most three candidate years, all inside at most four calendar months, with a direction error of 20 degrees or less.",
+    "shown_as": "runs of days, never a single day"
+  },
+  "spot": {
+    "fixed_on": "2026-12-23T18:45+01:00",
+    "metres": {
+      "sure": 40,
+      "probable": 80,
+      "weak": 200
+    },
+    "comment": "Added after a blind test failed: for Monet's Houses of Parliament (W1607) our window was 23 Feb to 15 Mar and the published date is 13 Feb 1900, because we had put the painter 60 m from the true spot, 500 m from the towers. The spot is moved by this distance in eight directions and the change in direction and height is added to the margins. It only ever makes margins wider."
+  }
+}

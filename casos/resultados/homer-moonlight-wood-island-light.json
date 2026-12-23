@@ -1,0 +1,326 @@
+{
+ "id": "homer-moonlight-wood-island-light",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 43.52755,
+  "lon": -70.3203,
+  "start": "1894-06-01",
+  "end": "1894-09-30",
+  "body": "moon",
+  "az": 162,
+  "az_tol": 7,
+  "alt": [
+   7.5,
+   19.5
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": [
+   20,
+   1.5
+  ],
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 13,
+ "n_after_clues": 13,
+ "lunations": [
+  [
+   "1894-06-15",
+   "1894-06-16",
+   "1894-06-17",
+   "1894-06-18",
+   "1894-06-20",
+   "1894-06-21"
+  ],
+  [
+   "1894-07-14",
+   "1894-07-15",
+   "1894-07-16",
+   "1894-07-17"
+  ],
+  [
+   "1894-08-12",
+   "1894-08-13",
+   "1894-08-14"
+  ]
+ ],
+ "runs": [
+  [
+   "1894-06-15",
+   "1894-06-21",
+   6
+  ],
+  [
+   "1894-07-14",
+   "1894-07-17",
+   4
+  ],
+  [
+   "1894-08-12",
+   "1894-08-14",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1894-07-15",
+   "date_julian": "1894-07-03",
+   "lmt_start": "20:48",
+   "lmt_mid": "21:20",
+   "lmt_end": "21:52",
+   "az": 161.8,
+   "alt": 14.94,
+   "sun_alt": -14.2,
+   "phase": 160.0,
+   "illum": 0.97,
+   "minutes": 66,
+   "ut_mid": "1894-07-16T02:01Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-06-17",
+   "date_julian": "1894-06-05",
+   "lmt_start": "22:02",
+   "lmt_mid": "22:34",
+   "lmt_end": "23:04",
+   "az": 162.1,
+   "alt": 15.2,
+   "sun_alt": -19.6,
+   "phase": 178.2,
+   "illum": 1.0,
+   "minutes": 64,
+   "ut_mid": "1894-06-18T03:15Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-06-18",
+   "date_julian": "1894-06-06",
+   "lmt_start": "22:54",
+   "lmt_mid": "23:26",
+   "lmt_end": "23:56",
+   "az": 162.1,
+   "alt": 15.22,
+   "sun_alt": -22.1,
+   "phase": 189.6,
+   "illum": 0.99,
+   "minutes": 64,
+   "ut_mid": "1894-06-19T04:07Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-07-14",
+   "date_julian": "1894-07-02",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:00",
+   "az": 164.2,
+   "alt": 15.91,
+   "sun_alt": -9.0,
+   "phase": 148.7,
+   "illum": 0.93,
+   "minutes": 42,
+   "ut_mid": "1894-07-15T01:21Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-08-12",
+   "date_julian": "1894-07-31",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:40",
+   "az": 164.5,
+   "alt": 16.03,
+   "sun_alt": -11.8,
+   "phase": 141.6,
+   "illum": 0.89,
+   "minutes": 42,
+   "ut_mid": "1894-08-13T01:01Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-07-16",
+   "date_julian": "1894-07-04",
+   "lmt_start": "21:42",
+   "lmt_mid": "22:14",
+   "lmt_end": "22:44",
+   "az": 162.1,
+   "alt": 16.08,
+   "sun_alt": -19.8,
+   "phase": 171.3,
+   "illum": 0.99,
+   "minutes": 64,
+   "ut_mid": "1894-07-17T02:55Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-06-16",
+   "date_julian": "1894-06-04",
+   "lmt_start": "21:12",
+   "lmt_mid": "21:44",
+   "lmt_end": "22:14",
+   "az": 162.1,
+   "alt": 16.66,
+   "sun_alt": -15.6,
+   "phase": 166.7,
+   "illum": 0.99,
+   "minutes": 64,
+   "ut_mid": "1894-06-17T02:25Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-06-20",
+   "date_julian": "1894-06-08",
+   "lmt_start": "23:46",
+   "lmt_mid": "00:18",
+   "lmt_end": "00:48",
+   "az": 162.0,
+   "alt": 16.67,
+   "sun_alt": -22.4,
+   "phase": 201.0,
+   "illum": 0.97,
+   "minutes": 64,
+   "ut_mid": "1894-06-20T04:59Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-08-13",
+   "date_julian": "1894-08-01",
+   "lmt_start": "20:30",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:32",
+   "az": 162.2,
+   "alt": 17.53,
+   "sun_alt": -18.1,
+   "phase": 152.8,
+   "illum": 0.94,
+   "minutes": 64,
+   "ut_mid": "1894-08-14T01:43Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-07-17",
+   "date_julian": "1894-07-05",
+   "lmt_start": "22:36",
+   "lmt_mid": "23:02",
+   "lmt_end": "23:26",
+   "az": 161.1,
+   "alt": 18.27,
+   "sun_alt": -23.3,
+   "phase": 182.6,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1894-07-18T03:43Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-06-21",
+   "date_julian": "1894-06-09",
+   "lmt_start": "00:40",
+   "lmt_mid": "00:56",
+   "lmt_end": "01:10",
+   "az": 158.8,
+   "alt": 18.61,
+   "sun_alt": -21.4,
+   "phase": 212.2,
+   "illum": 0.92,
+   "minutes": 32,
+   "ut_mid": "1894-06-21T05:37Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-06-15",
+   "date_julian": "1894-06-03",
+   "lmt_start": "20:26",
+   "lmt_mid": "20:42",
+   "lmt_end": "20:56",
+   "az": 158.7,
+   "alt": 18.66,
+   "sun_alt": -8.5,
+   "phase": 155.1,
+   "illum": 0.95,
+   "minutes": 32,
+   "ut_mid": "1894-06-16T01:23Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-08-14",
+   "date_julian": "1894-08-02",
+   "lmt_start": "21:24",
+   "lmt_mid": "21:28",
+   "lmt_end": "21:32",
+   "az": 156.3,
+   "alt": 19.18,
+   "sun_alt": -21.7,
+   "phase": 163.9,
+   "illum": 0.98,
+   "minutes": 10,
+   "ut_mid": "1894-08-15T02:09Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Downes: one night in the summer of 1894."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 88,
+  "expected_by_chance": 11.84,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.33,
+ "confidence": "shortlist"
+}

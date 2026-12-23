@@ -1,0 +1,151 @@
+{
+ "id": "marquet-the-louvre-embankment",
+ "wikidata": "Q27967935",
+ "title": "The Louvre Embankment (Quai du Louvre)",
+ "artist": "Albert Marquet",
+ "year_text": "1905",
+ "museum": null,
+ "page_url": null,
+ "image": {
+  "local": "datos/img/r/wa0003_3453.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "From his seventh-floor window on the Quai du Louvre, Albert Marquet painted the low winter Sun sinking right beside the dome of the Institut de France, with the Invalides and Eiffel Tower strung along the horizon. Because the Sun repeats the same low southwestern position every winter and the canvas carries no day-date, the geometry narrows the scene to winter afternoons in 1905–1906 rather than a single day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Low glowing pale-yellow Sun disc outlined in orange with a broad yellow aura, sitting immediately above the left shoulder of the Institut de France dome in a warm sunset sky. The 256x256 WikiArt image is horizontally compressed from a ~65x80 cm landscape canvas (the solar disc measures ~15 px wide by ~19 px tall)."
+ },
+ "source_batch": "R05-paris-sur",
+ "site": {
+  "place": "Seventh-floor window on Quai du Louvre near Place de l'École, Paris, France",
+  "observer": {
+   "lat": 48.85905,
+   "lon": 2.34065,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Biographies document Marquet renting a 7th-floor room/former photographer's studio on Quai du Louvre in 1905–1906. Looking WSW along the quay toward the Louvre corner (far right), the horizontal pixel ratio (Invalides-Institut)/(Eiffel-Invalides) = (132-26)/(176-132) = 2.41 matches the true bearing ratio (257.7°-232.1°)/(268.5°-257.7°) = 2.38 from mid-Quai du Louvre near Place de l'École (~nos. 20–24 Quai du Louvre).",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Quai_du_Louvre",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 19,
+   "y": 46
+  },
+  "horizon_y": 64,
+  "azimuth": 230.4,
+  "azimuth_err": 6.0,
+  "how": "From mid-Quai du Louvre (48.85905, 2.34065), Institut de France lies at 232.1° and the Eiffel Tower at 268.5° (36.4° over 150 px = 0.242°/px in the compressed 256 px image). The Sun center (x=19) sits 7 px (~1.7°) left of the Institut dome apex (x=26), giving ~230.4°. The ±6° margin covers ~±40 m uncertainty in Marquet's exact building along Quai du Louvre plus Fauvist brushwork.",
+  "altitude": 4.0,
+  "altitude_err": 1.5,
+  "landmarks": [
+   {
+    "name": "Institut de France dome apex",
+    "x": 26,
+    "y": 48,
+    "height": 79,
+    "lat": 48.85722,
+    "lon": 2.33708,
+    "source": "https://en.wikipedia.org/wiki/Institut_de_France"
+   },
+   {
+    "name": "Dôme des Invalides apex",
+    "x": 132,
+    "y": 53,
+    "height": 142,
+    "lat": 48.855,
+    "lon": 2.3125,
+    "source": "https://en.wikipedia.org/wiki/Les_Invalides"
+   },
+   {
+    "name": "Eiffel Tower tip",
+    "x": 176,
+    "y": 33,
+    "height": 347,
+    "lat": 48.85822,
+    "lon": 2.2945,
+    "source": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   }
+  ]
+ },
+ "window": {
+  "start": "1905-01-01",
+  "end": "1906-12-31",
+  "why": "Cataloged as 1905; Marquet occupied his elevated 7th-floor Quai du Louvre room in 1905–1906 before moving to 19 Quai Saint-Michel in January 1908.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Albert_Marquet",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+   "source": "https://en.wikipedia.org/wiki/Albert_Marquet",
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "The Eiffel Tower (completed 1889) is clearly visible on the right skyline.",
+   "source": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "supports": {
+    "after": "1889-03-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Solar geometry repeats annually on symmetric dates around the solstice, so the Sun alone cannot isolate a single year or day.",
+  "Exact building number on Quai du Louvre is unrecorded in standard biographies, creating ~±4° bearing uncertainty to the nearby Institut de France.",
+  "The 256x256 WikiArt image is horizontally compressed and of low resolution, and the current collection/museum of this specific canvas is unverified."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Albert_Marquet",
+   "what_it_supports": "Marquet's biography and 1905–1906 Quai du Louvre painting campaign"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Quai_du_Louvre",
+   "what_it_supports": "Location and span of Quai du Louvre in Paris"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Institut_de_France",
+   "what_it_supports": "Coordinates (48°51′26″N 2°20′13″E) of the Institut de France"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Les_Invalides",
+   "what_it_supports": "Coordinates (48°51′18″N 2°18′45″E) and dome height (107 m) of Dôme des Invalides"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "what_it_supports": "Coordinates (48°51′29.6″N 2°17′40.2″E) and 1905 height (~312 m) of the Eiffel Tower"
+  }
+ ],
+ "why_undatable": "The Sun next to the dome of the Institut stands there from November to late February. That is a season, not a date.",
+ "artist_dates": "1875-1947",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

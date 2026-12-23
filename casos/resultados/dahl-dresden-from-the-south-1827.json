@@ -1,0 +1,54 @@
+{
+ "id": "dahl-dresden-from-the-south-1827",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 51.032,
+  "lon": 13.739,
+  "start": "1827-01-01",
+  "end": "1827-12-31",
+  "body": "moon",
+  "az": 1.4,
+  "az_tol": 8.296987405076628,
+  "alt": [
+   5.382064337597166,
+   10.417935662402835
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 1.4,
+  "alt": 7.9,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.46,
+  "scale_px_per_deg": 56.27,
+  "field_of_view_deg": 22.5,
+  "residuals_deg": [
+   0.55,
+   -0.66,
+   -0.19,
+   0.26
+  ],
+  "n_landmarks": 4
+ },
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 58,
+  "expected_by_chance": 8.62,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "no_match"
+}

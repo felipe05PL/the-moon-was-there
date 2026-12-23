@@ -1,0 +1,77 @@
+{
+ "id": "monet-london-w1565",
+ "published_id": "monet-waterloo-w1565",
+ "wikidata": "Q28777026",
+ "artist": "Claude Monet",
+ "title": "Waterloo Bridge, Sunlight Effect (W1565)",
+ "artist_dates": "1840-1926",
+ "year_text": "begun 1901, finished later",
+ "museum": "Denver Art Museum",
+ "date": "1901-02-03",
+ "headline": "3 February 1901, 8.15 am",
+ "summary": "Monet watched the Sun over the Thames from his hotel window. A doctoral thesis measured the Sun against the bridge and the far bank and read the canvas like a clock. We fed the same two angles to our own program. It gives 29 January – 5 February 1901 and the same clock time to the minute.",
+ "sky": {
+  "body": "sun",
+  "light": "sunrise"
+ },
+ "site": {
+  "place": "Fifth floor of the Savoy Hotel, London",
+  "observer": {
+   "lat": 51.5101,
+   "lon": -0.1203
+  },
+  "certainty": "sure",
+  "how_identified": "Monet's letters name the hotel, and Khan's thesis works out the rooms.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1901-02-03T08:15Z",
+  "lat": 51.5101,
+  "lon": -0.1203,
+  "ground": "water",
+  "caption": "The Sun over London on 3 February 1901 at 8.15 am, the moment published for this canvas. Monet painted no disc here, only its light.",
+  "az": 123.8,
+  "alt": 6,
+  "fov": 60
+ },
+ "clues": [
+  {
+   "text": "Published measurement: the Sun stood at 124.0° azimuth and 4.1° above the horizon."
+  },
+  {
+   "text": "Monet's letters to Alice Monet describe the weather and what he worked on, day by day."
+  }
+ ],
+ "clues_title": "What the date rests on",
+ "weak_points": [
+  "Monet reworked the London canvases in his studio for years, so the Sun may not be where he first put it.",
+  "The Sun moves little from one day to the next: the angles give about a week, and the exact day leans on the letters.",
+  "The thesis leaves the year open, 1900 or 1901, for several of these canvases."
+ ],
+ "already_dated": {
+  "by": "S. F. Khan, PhD thesis, University of Birmingham (2011)",
+  "result": "3 February 1901, 08:15"
+ },
+ "image": {
+  "local": "datos/img/1280/26/Q28777026.jpg",
+  "commons_file": "Claude Monet - Waterloo Bridge - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Waterloo_Bridge_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Denver Art Museum, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+   "what_it_supports": "per-canvas solar az/alt and date",
+   "seen": "opened"
+  }
+ ],
+ "view": {
+  "azimuth": 124.0,
+  "azimuth_err": 1,
+  "altitude": 4.14,
+  "how": "As published"
+ }
+}

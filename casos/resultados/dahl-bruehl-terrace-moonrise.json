@@ -1,0 +1,109 @@
+{
+ "id": "dahl-bruehl-terrace-moonrise",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 51.0533,
+  "lon": 13.7423,
+  "start": "1825-01-01",
+  "end": "1825-01-31",
+  "body": "moon",
+  "az": 75,
+  "az_tol": 20,
+  "alt": [
+   -0.5,
+   9.5
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 3,
+ "n_after_clues": 3,
+ "lunations": [
+  [
+   "1825-01-04",
+   "1825-01-05",
+   "1825-01-06"
+  ]
+ ],
+ "runs": [
+  [
+   "1825-01-04",
+   "1825-01-06",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1825-01-06",
+   "date_julian": "1824-12-25",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:38",
+   "az": 73.1,
+   "alt": 4.21,
+   "sun_alt": -25.5,
+   "phase": 203.9,
+   "illum": 0.96,
+   "minutes": 74,
+   "ut_mid": "1825-01-06T18:07Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Inscribed 'D. Jan. 1825' lower right"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-01-05",
+   "date_julian": "1824-12-24",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:18",
+   "az": 65.7,
+   "alt": 4.26,
+   "sun_alt": -13.0,
+   "phase": 189.5,
+   "illum": 0.99,
+   "minutes": 78,
+   "ut_mid": "1825-01-05T16:45Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Inscribed 'D. Jan. 1825' lower right"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-01-04",
+   "date_julian": "1824-12-23",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:00",
+   "az": 62.4,
+   "alt": 5.8,
+   "sun_alt": -3.7,
+   "phase": 175.5,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1825-01-04T15:39Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Inscribed 'D. Jan. 1825' lower right"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 5,
+  "expected_by_chance": 2.82,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.08,
+ "confidence": "probable"
+}

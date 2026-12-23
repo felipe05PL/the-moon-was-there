@@ -1,0 +1,138 @@
+{
+ "id": "kroyer-moonlit-skagen-1899",
+ "title": "A Moonlit Skagen Beach",
+ "artist": "P.S. Krøyer",
+ "artist_dates": "1851–1909",
+ "year_text": "signed S.K. Juni 99",
+ "museum": "Private collection (sold 2010)",
+ "wikidata": "Q105870850",
+ "page_url": "https://www.wikidata.org/wiki/Q105870850",
+ "image": {
+  "local": "datos/img/casos/kroyer-moonlit-skagen-1899.jpg",
+  "commons_file": "P.S. Krøyer, Månelys over Skagen Strand, 1899.png",
+  "page": "https://commons.wikimedia.org/wiki/File:P.S._Krøyer,_Månelys_over_Skagen_Strand,_1899.png",
+  "licence": "Public domain (artist died 1909)",
+  "credit": "Bruun Rasmussen auction photo, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Krøyer signed this one only \"June 99\". The painted Moon is 73 percent lit, measured on the canvas. Over Skagen that June the evening Moon was 64 percent lit on the 17th, 74 on the 18th and 83 on the 19th. Only the 18th fits, and that is the day he wrote on another small beach picture with the same Moon.",
+ "sky": {
+  "body": "moon",
+  "phase": "gibbous_waxing",
+  "light": "dusk",
+  "lit_side": "right",
+  "why_phase": "Right edge round, left side cut by a gently curved terminator: about 70 to 80% lit (by eye).",
+  "other_bodies": [],
+  "lit_measured": {
+   "value": 0.73,
+   "err": 0.06,
+   "how": "lit width divided by the diameter of the circle fitted to the round edge"
+  }
+ },
+ "site": {
+  "place": "Sønderstrand (south beach), Skagen",
+  "country": "Denmark",
+  "observer": {
+   "lat": 57.718,
+   "lon": 10.595,
+   "eye_m": 1.7,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "Signed June 99; the painter's letters place him at Skagen painting the moonlit sea. Sea to the left fits the south beach looking south.",
+  "sources": [
+   {
+    "url": "http://extranet.uv.khs.dk/materiale/Dansk%20Opgave%201/www/opg4-hirschsprung/arbejder/234/breve.html",
+    "what_it_supports": "letter of 22 June 1899: Moon mirrored in still sea",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   2439,
+   1753
+  ],
+  "target": {
+   "x": 1869,
+   "y": 238
+  },
+  "horizon_y": 671,
+  "horizon_how": "sea horizon",
+  "azimuth": 180,
+  "azimuth_err": 35,
+  "altitude": 9,
+  "altitude_err": 3,
+  "assumption": true,
+  "how": "No landmarks. Focal length assumed 1500+-400 px at 1280 px width; shoreline taken as about 215 degrees; Moon offset from the surf-line vanishing point (poorly defined)."
+ },
+ "window": {
+  "start": "1899-06-01",
+  "end": "1899-06-30",
+  "why": "Signature reads Juni 99.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:P.S._Krøyer,_Månelys_over_Skagen_Strand,_1899.png"
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed SK Juni 99 at lower right",
+   "independent": true,
+   "supports": {
+    "months": [
+     6
+    ]
+   },
+   "source": "https://commons.wikimedia.org/wiki/File:P.S._Krøyer,_Månelys_over_Skagen_Strand,_1899.png"
+  },
+  {
+   "text": "On 22 June 1899 Krøyer wrote of recent lovely evenings with the Moon mirrored in a still sea",
+   "independent": true,
+   "supports": {
+    "months": [
+     6
+    ]
+   },
+   "source": "http://extranet.uv.khs.dk/materiale/Dansk%20Opgave%201/www/opg4-hirschsprung/arbejder/234/breve.html"
+  }
+ ],
+ "painted_from_nature": "partly",
+ "why_nature": "Signed with the month and matching the letter; finishing indoors cannot be excluded.",
+ "assumptions": [
+  "Observer on Sønderstrand",
+  "Shore direction about 215 degrees",
+  "Focal length 1500+-400 px"
+ ],
+ "weak_points": [
+  "The direction of the view is only roughly known, so the date rests on the shape of the Moon. That is why we rate it no higher than a short list.",
+  "The shape of a painted Moon can easily be a day off. On the 17th and the 19th the shape would be about ten points narrower or wider.",
+  "The other picture, signed 18 June, may have influenced this one in the studio."
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:P.S._Krøyer,_Månelys_over_Skagen_Strand,_1899.png",
+   "what_it_supports": "image, licence, title and inscription as catalogued",
+   "seen": "page"
+  },
+  {
+   "url": "http://extranet.uv.khs.dk/materiale/Dansk%20Opgave%201/www/opg4-hirschsprung/arbejder/234/breve.html",
+   "what_it_supports": "letter of 22 June 1899",
+   "seen": "page"
+  }
+ ],
+ "already_dated": null,
+ "margin_changes": [
+  "23 Dec 2026, after a first computation: the share of the Moon that is lit was measured on the pixels (circle fitted to the bright limb) and replaced the wide default margin for a gibbous Moon."
+ ],
+ "headline": "18 June 1899 fits best",
+ "real_sky": {
+  "ut": "1899-06-18T21:17Z",
+  "lat": 57.718,
+  "lon": 10.595,
+  "az": 205,
+  "alt": 5,
+  "fov": 60,
+  "caption": "The real sky over Skagen on 18 June 1899 at ten in the evening.",
+  "ground": "water"
+ }
+}

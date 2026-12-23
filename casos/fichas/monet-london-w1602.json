@@ -1,0 +1,86 @@
+{
+ "id": "monet-london-w1602",
+ "published_id": "monet-houses-of-parliament-w1602",
+ "wikidata": "Q91357761",
+ "artist": "Claude Monet",
+ "title": "Houses of Parliament, Sunset (W1602)",
+ "artist_dates": "1840-1926",
+ "year_text": "begun 1900, finished later",
+ "museum": "Kaiser Wilhelm Museum",
+ "date": "1900-02-18",
+ "headline": "18 February 1900, 4.28 pm",
+ "summary": "Monet watched the Sun over the Thames from a hospital terrace. Two researchers measured the Sun against the towers of Parliament and read the canvas like a clock. We fed the same two angles to our own program. It gives 15–20 February 1900 and the same clock time to the minute.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset"
+ },
+ "site": {
+  "place": "Terrace of St Thomas' Hospital, London",
+  "observer": {
+   "lat": 51.5006,
+   "lon": -0.1195
+  },
+  "certainty": "sure",
+  "how_identified": "Baker and Thornes placed Monet on the hospital terrace, opposite Parliament, from old plans and the angles between the towers.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1900-02-18T16:28Z",
+  "lat": 51.5006,
+  "lon": -0.1195,
+  "ground": "water",
+  "caption": "The Sun over London on 18 February 1900 at 4.28 pm, the moment published for this canvas.",
+  "az": 241.8,
+  "alt": 6.8,
+  "fov": 60
+ },
+ "clues": [
+  {
+   "text": "Published measurement: the Sun stood at 241.7° azimuth and 6.8° above the horizon."
+  },
+  {
+   "text": "Monet's letters to Alice Monet describe the weather and what he worked on, day by day."
+  }
+ ],
+ "clues_title": "What the date rests on",
+ "weak_points": [
+  "Monet reworked the London canvases in his studio for years, so the Sun may not be where he first put it.",
+  "The Sun moves little from one day to the next: the angles give about a week, and the exact day leans on the letters."
+ ],
+ "already_dated": {
+  "by": "J. Baker and J. E. Thornes, Proceedings of the Royal Society A 462 (2006)",
+  "result": "18 February 1900, 16:28"
+ },
+ "image": {
+  "local": "datos/img/1280/61/Q91357761.jpg",
+  "commons_file": "Monet - Das Parlamentsgebäude in London, 1904.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monet_-_Das_Parlamentsgebäude_in_London,_1904.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Kaiser Wilhelm Museum. Photo: Maltaper, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://www.astrovox.gr/applications/core/interface/file/attachment.php?id=21344",
+   "what_it_supports": "azimuth, altitude, date, time, site",
+   "seen": "opened"
+  },
+  {
+   "url": "https://content.e-bookshelf.de/media/reading/L-10750953-2e407abebd.pdf",
+   "what_it_supports": "Olson's date for W1602",
+   "seen": "opened"
+  }
+ ],
+ "frame": {
+  "x": 0.641,
+  "y": 0.3,
+  "hy": 0.67
+ },
+ "view": {
+  "azimuth": 241.73,
+  "azimuth_err": 1,
+  "altitude": 6.75,
+  "how": "As published"
+ }
+}

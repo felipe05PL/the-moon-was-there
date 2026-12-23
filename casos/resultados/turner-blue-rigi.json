@@ -1,0 +1,481 @@
+{
+ "id": "turner-blue-rigi",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 47.0537,
+  "lon": 8.3093,
+  "start": "1841-08-01",
+  "end": "1841-10-15",
+  "body": "venus",
+  "az": 89.5,
+  "az_tol": 10.005901453700707,
+  "alt": [
+   7.0,
+   21.0
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "spot_shift_deg": [
+   0.3,
+   0.0
+  ]
+ },
+ "n_sky_only": 20,
+ "n_after_clues": 20,
+ "lunations": [
+  [
+   "1841-08-01",
+   "1841-08-02",
+   "1841-08-03",
+   "1841-08-04",
+   "1841-08-05",
+   "1841-08-06",
+   "1841-08-07",
+   "1841-08-08",
+   "1841-08-09",
+   "1841-08-10",
+   "1841-08-11",
+   "1841-08-12"
+  ],
+  [
+   "1841-10-03",
+   "1841-10-04",
+   "1841-10-05",
+   "1841-10-06",
+   "1841-10-07",
+   "1841-10-08",
+   "1841-10-09",
+   "1841-10-10"
+  ]
+ ],
+ "runs": [
+  [
+   "1841-08-01",
+   "1841-08-12",
+   12
+  ],
+  [
+   "1841-10-03",
+   "1841-10-10",
+   8
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1841-08-01",
+   "date_julian": "1841-07-20",
+   "lmt_start": "03:14",
+   "lmt_mid": "03:22",
+   "lmt_end": "03:30",
+   "az": 81.0,
+   "alt": 19.54,
+   "sun_alt": -10.8,
+   "phase": 165.9,
+   "illum": 0.98,
+   "minutes": 18,
+   "ut_mid": "1841-08-01T02:48Z",
+   "fit": 0.84,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-08-02",
+   "date_julian": "1841-07-21",
+   "lmt_start": "03:16",
+   "lmt_mid": "03:24",
+   "lmt_end": "03:30",
+   "az": 81.2,
+   "alt": 19.89,
+   "sun_alt": -10.8,
+   "phase": 176.7,
+   "illum": 1.0,
+   "minutes": 16,
+   "ut_mid": "1841-08-02T02:50Z",
+   "fit": 0.84,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-08-03",
+   "date_julian": "1841-07-22",
+   "lmt_start": "03:16",
+   "lmt_mid": "03:24",
+   "lmt_end": "03:30",
+   "az": 81.1,
+   "alt": 19.9,
+   "sun_alt": -11.0,
+   "phase": 187.6,
+   "illum": 1.0,
+   "minutes": 16,
+   "ut_mid": "1841-08-03T02:50Z",
+   "fit": 0.84,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-08-04",
+   "date_julian": "1841-07-23",
+   "lmt_start": "03:18",
+   "lmt_mid": "03:24",
+   "lmt_end": "03:30",
+   "az": 81.0,
+   "alt": 19.89,
+   "sun_alt": -11.2,
+   "phase": 198.6,
+   "illum": 0.97,
+   "minutes": 14,
+   "ut_mid": "1841-08-04T02:50Z",
+   "fit": 0.85,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-08-05",
+   "date_julian": "1841-07-24",
+   "lmt_start": "03:20",
+   "lmt_mid": "03:26",
+   "lmt_end": "03:30",
+   "az": 81.2,
+   "alt": 20.22,
+   "sun_alt": -11.1,
+   "phase": 209.7,
+   "illum": 0.93,
+   "minutes": 12,
+   "ut_mid": "1841-08-05T02:52Z",
+   "fit": 0.87,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-08-08",
+   "date_julian": "1841-07-27",
+   "lmt_start": "03:26",
+   "lmt_mid": "03:28",
+   "lmt_end": "03:30",
+   "az": 81.1,
+   "alt": 20.46,
+   "sun_alt": -11.5,
+   "phase": 244.0,
+   "illum": 0.72,
+   "minutes": 6,
+   "ut_mid": "1841-08-08T02:54Z",
+   "fit": 0.87,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-08-06",
+   "date_julian": "1841-07-25",
+   "lmt_start": "03:22",
+   "lmt_mid": "03:26",
+   "lmt_end": "03:30",
+   "az": 81.0,
+   "alt": 20.19,
+   "sun_alt": -11.4,
+   "phase": 220.9,
+   "illum": 0.88,
+   "minutes": 10,
+   "ut_mid": "1841-08-06T02:52Z",
+   "fit": 0.88,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-08-07",
+   "date_julian": "1841-07-26",
+   "lmt_start": "03:24",
+   "lmt_mid": "03:28",
+   "lmt_end": "03:30",
+   "az": 81.3,
+   "alt": 20.5,
+   "sun_alt": -11.3,
+   "phase": 232.3,
+   "illum": 0.81,
+   "minutes": 8,
+   "ut_mid": "1841-08-07T02:54Z",
+   "fit": 0.88,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-10-07",
+   "date_julian": "1841-09-25",
+   "lmt_start": "04:58",
+   "lmt_mid": "05:00",
+   "lmt_end": "05:02",
+   "az": 98.5,
+   "alt": 20.47,
+   "sun_alt": -11.6,
+   "phase": 260.9,
+   "illum": 0.58,
+   "minutes": 6,
+   "ut_mid": "1841-10-07T04:26Z",
+   "fit": 0.88,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-08-10",
+   "date_julian": "1841-07-29",
+   "lmt_start": "03:28",
+   "lmt_mid": "03:30",
+   "lmt_end": "03:30",
+   "az": 81.2,
+   "alt": 20.69,
+   "sun_alt": -11.7,
+   "phase": 268.2,
+   "illum": 0.52,
+   "minutes": 4,
+   "ut_mid": "1841-08-10T02:56Z",
+   "fit": 0.91,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-08-09",
+   "date_julian": "1841-07-28",
+   "lmt_start": "03:28",
+   "lmt_mid": "03:30",
+   "lmt_end": "03:30",
+   "az": 81.3,
+   "alt": 20.74,
+   "sun_alt": -11.5,
+   "phase": 256.0,
+   "illum": 0.62,
+   "minutes": 4,
+   "ut_mid": "1841-08-09T02:56Z",
+   "fit": 0.92,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-10-08",
+   "date_julian": "1841-09-26",
+   "lmt_start": "05:00",
+   "lmt_mid": "05:02",
+   "lmt_end": "05:04",
+   "az": 99.1,
+   "alt": 20.4,
+   "sun_alt": -11.4,
+   "phase": 274.0,
+   "illum": 0.47,
+   "minutes": 6,
+   "ut_mid": "1841-10-08T04:28Z",
+   "fit": 0.92,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-10-06",
+   "date_julian": "1841-09-24",
+   "lmt_start": "04:58",
+   "lmt_mid": "05:00",
+   "lmt_end": "05:00",
+   "az": 98.3,
+   "alt": 20.87,
+   "sun_alt": -11.3,
+   "phase": 248.0,
+   "illum": 0.69,
+   "minutes": 4,
+   "ut_mid": "1841-10-06T04:26Z",
+   "fit": 0.93,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-10-05",
+   "date_julian": "1841-09-23",
+   "lmt_start": "04:56",
+   "lmt_mid": "04:58",
+   "lmt_end": "04:58",
+   "az": 97.8,
+   "alt": 20.94,
+   "sun_alt": -11.4,
+   "phase": 235.2,
+   "illum": 0.79,
+   "minutes": 4,
+   "ut_mid": "1841-10-05T04:24Z",
+   "fit": 0.94,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-08-11",
+   "date_julian": "1841-07-30",
+   "lmt_start": "03:30",
+   "lmt_mid": "03:32",
+   "lmt_end": "03:32",
+   "az": 81.4,
+   "alt": 20.95,
+   "sun_alt": -11.7,
+   "phase": 280.9,
+   "illum": 0.41,
+   "minutes": 4,
+   "ut_mid": "1841-08-11T02:58Z",
+   "fit": 0.95,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-10-04",
+   "date_julian": "1841-09-22",
+   "lmt_start": "04:54",
+   "lmt_mid": "04:54",
+   "lmt_end": "04:54",
+   "az": 96.8,
+   "alt": 20.67,
+   "sun_alt": -11.9,
+   "phase": 222.6,
+   "illum": 0.87,
+   "minutes": 2,
+   "ut_mid": "1841-10-04T04:20Z",
+   "fit": 0.95,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-10-03",
+   "date_julian": "1841-09-21",
+   "lmt_start": "04:52",
+   "lmt_mid": "04:52",
+   "lmt_end": "04:52",
+   "az": 96.3,
+   "alt": 20.73,
+   "sun_alt": -12.0,
+   "phase": 210.2,
+   "illum": 0.93,
+   "minutes": 2,
+   "ut_mid": "1841-10-03T04:18Z",
+   "fit": 0.96,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-10-09",
+   "date_julian": "1841-09-27",
+   "lmt_start": "05:02",
+   "lmt_mid": "05:02",
+   "lmt_end": "05:02",
+   "az": 99.2,
+   "alt": 19.98,
+   "sun_alt": -11.7,
+   "phase": 287.1,
+   "illum": 0.35,
+   "minutes": 2,
+   "ut_mid": "1841-10-09T04:28Z",
+   "fit": 0.97,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-08-12",
+   "date_julian": "1841-07-31",
+   "lmt_start": "03:32",
+   "lmt_mid": "03:32",
+   "lmt_end": "03:32",
+   "az": 81.3,
+   "alt": 20.88,
+   "sun_alt": -11.9,
+   "phase": 293.9,
+   "illum": 0.3,
+   "minutes": 2,
+   "ut_mid": "1841-08-12T02:58Z",
+   "fit": 0.98,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1841-10-10",
+   "date_julian": "1841-09-28",
+   "lmt_start": "05:02",
+   "lmt_mid": "05:02",
+   "lmt_end": "05:02",
+   "az": 99.4,
+   "alt": 19.57,
+   "sun_alt": -11.9,
+   "phase": 300.4,
+   "illum": 0.25,
+   "minutes": 2,
+   "ut_mid": "1841-10-10T04:28Z",
+   "fit": 0.99,
+   "clues_for": [
+    "The visit is in late summer: Turner's Lucerne stay of 1841 was August-September",
+    "Finished for sale in 1842 from the Turner Bequest sample study D36188 (TB CCCLXIV 330), dated c.1841-2 by Tate"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 25,
+  "expected_by_chance": 12.29,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.21,
+ "confidence": "shortlist"
+}

@@ -1,0 +1,5348 @@
+{
+ "id": "marquet-the-louvre-embankment",
+ "computed_at": "2026-12-23T18:45",
+ "constraint": {
+  "lat": 48.85905,
+  "lon": 2.34065,
+  "start": "1905-01-01",
+  "end": "1906-12-31",
+  "body": "sun",
+  "az": 230.7,
+  "az_tol": 15.34959282847596,
+  "alt": [
+   1.9504902432036078,
+   7.049509756796392
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 230.7,
+  "alt": 4.5,
+  "az_err": 1.7,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.12,
+  "scale_px_per_deg": 3.94,
+  "field_of_view_deg": 59.1,
+  "residuals_deg": [
+   0.12,
+   -0.16,
+   0.04
+  ],
+  "n_landmarks": 3
+ },
+ "n_sky_only": 251,
+ "n_after_clues": 228,
+ "lunations": [
+  [
+   "1905-01-01",
+   "1905-01-02",
+   "1905-01-03",
+   "1905-01-04",
+   "1905-01-05",
+   "1905-01-06",
+   "1905-01-07",
+   "1905-01-08",
+   "1905-01-09",
+   "1905-01-10",
+   "1905-01-11",
+   "1905-01-12",
+   "1905-01-13",
+   "1905-01-14",
+   "1905-01-15",
+   "1905-01-16",
+   "1905-01-17",
+   "1905-01-18",
+   "1905-01-19",
+   "1905-01-20",
+   "1905-01-21",
+   "1905-01-22",
+   "1905-01-23",
+   "1905-01-24",
+   "1905-01-25",
+   "1905-01-26",
+   "1905-01-27",
+   "1905-01-28",
+   "1905-01-29",
+   "1905-01-30",
+   "1905-01-31",
+   "1905-02-01",
+   "1905-02-02",
+   "1905-02-03",
+   "1905-02-04",
+   "1905-02-05",
+   "1905-02-06",
+   "1905-02-07",
+   "1905-02-08",
+   "1905-02-09",
+   "1905-02-10",
+   "1905-02-11",
+   "1905-02-12",
+   "1905-02-13",
+   "1905-02-14",
+   "1905-02-15",
+   "1905-02-16",
+   "1905-02-17",
+   "1905-02-18",
+   "1905-02-19",
+   "1905-02-20",
+   "1905-02-21",
+   "1905-02-22"
+  ],
+  [
+   "1905-11-01",
+   "1905-11-02",
+   "1905-11-03",
+   "1905-11-04",
+   "1905-11-05",
+   "1905-11-06",
+   "1905-11-07",
+   "1905-11-08",
+   "1905-11-09",
+   "1905-11-10",
+   "1905-11-11",
+   "1905-11-12",
+   "1905-11-13",
+   "1905-11-14",
+   "1905-11-15",
+   "1905-11-16",
+   "1905-11-17",
+   "1905-11-18",
+   "1905-11-19",
+   "1905-11-20",
+   "1905-11-21",
+   "1905-11-22",
+   "1905-11-23",
+   "1905-11-24",
+   "1905-11-25",
+   "1905-11-26",
+   "1905-11-27",
+   "1905-11-28",
+   "1905-11-29",
+   "1905-11-30",
+   "1905-12-01",
+   "1905-12-02",
+   "1905-12-03",
+   "1905-12-04",
+   "1905-12-05",
+   "1905-12-06",
+   "1905-12-07",
+   "1905-12-08",
+   "1905-12-09",
+   "1905-12-10",
+   "1905-12-11",
+   "1905-12-12",
+   "1905-12-13",
+   "1905-12-14",
+   "1905-12-15",
+   "1905-12-16",
+   "1905-12-17",
+   "1905-12-18",
+   "1905-12-19",
+   "1905-12-20",
+   "1905-12-21",
+   "1905-12-22",
+   "1905-12-23",
+   "1905-12-24",
+   "1905-12-25",
+   "1905-12-26",
+   "1905-12-27",
+   "1905-12-28",
+   "1905-12-29",
+   "1905-12-30",
+   "1905-12-31",
+   "1906-01-01",
+   "1906-01-02",
+   "1906-01-03",
+   "1906-01-04",
+   "1906-01-05",
+   "1906-01-06",
+   "1906-01-07",
+   "1906-01-08",
+   "1906-01-09",
+   "1906-01-10",
+   "1906-01-11",
+   "1906-01-12",
+   "1906-01-13",
+   "1906-01-14",
+   "1906-01-15",
+   "1906-01-16",
+   "1906-01-17",
+   "1906-01-18",
+   "1906-01-19",
+   "1906-01-20",
+   "1906-01-21",
+   "1906-01-22",
+   "1906-01-23",
+   "1906-01-24",
+   "1906-01-25",
+   "1906-01-26",
+   "1906-01-27",
+   "1906-01-28",
+   "1906-01-29",
+   "1906-01-30",
+   "1906-01-31",
+   "1906-02-01",
+   "1906-02-02",
+   "1906-02-03",
+   "1906-02-04",
+   "1906-02-05",
+   "1906-02-06",
+   "1906-02-07",
+   "1906-02-08",
+   "1906-02-09",
+   "1906-02-10",
+   "1906-02-11",
+   "1906-02-12",
+   "1906-02-13",
+   "1906-02-14",
+   "1906-02-15",
+   "1906-02-16",
+   "1906-02-17",
+   "1906-02-18",
+   "1906-02-19",
+   "1906-02-20",
+   "1906-02-21",
+   "1906-02-22"
+  ],
+  [
+   "1906-11-01",
+   "1906-11-02",
+   "1906-11-03",
+   "1906-11-04",
+   "1906-11-05",
+   "1906-11-06",
+   "1906-11-07",
+   "1906-11-08",
+   "1906-11-09",
+   "1906-11-10",
+   "1906-11-11",
+   "1906-11-12",
+   "1906-11-13",
+   "1906-11-14",
+   "1906-11-15",
+   "1906-11-16",
+   "1906-11-17",
+   "1906-11-18",
+   "1906-11-19",
+   "1906-11-20",
+   "1906-11-21",
+   "1906-11-22",
+   "1906-11-23",
+   "1906-11-24",
+   "1906-11-25",
+   "1906-11-26",
+   "1906-11-27",
+   "1906-11-28",
+   "1906-11-29",
+   "1906-11-30",
+   "1906-12-01",
+   "1906-12-02",
+   "1906-12-03",
+   "1906-12-04",
+   "1906-12-05",
+   "1906-12-06",
+   "1906-12-07",
+   "1906-12-08",
+   "1906-12-09",
+   "1906-12-10",
+   "1906-12-11",
+   "1906-12-12",
+   "1906-12-13",
+   "1906-12-14",
+   "1906-12-15",
+   "1906-12-16",
+   "1906-12-17",
+   "1906-12-18",
+   "1906-12-19",
+   "1906-12-20",
+   "1906-12-21",
+   "1906-12-22",
+   "1906-12-23",
+   "1906-12-24",
+   "1906-12-25",
+   "1906-12-26",
+   "1906-12-27",
+   "1906-12-28",
+   "1906-12-29",
+   "1906-12-30",
+   "1906-12-31"
+  ]
+ ],
+ "runs": [
+  [
+   "1905-01-01",
+   "1905-02-22",
+   53
+  ],
+  [
+   "1905-11-01",
+   "1906-02-22",
+   114
+  ],
+  [
+   "1906-11-01",
+   "1906-12-31",
+   61
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1905-11-27",
+   "date_julian": "1905-11-14",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:50",
+   "az": 230.5,
+   "alt": 4.53,
+   "sun_alt": 4.5,
+   "phase": 13.2,
+   "illum": 0.01,
+   "minutes": 42,
+   "ut_mid": "1905-11-27T15:20Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-15",
+   "date_julian": "1905-01-02",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:12",
+   "az": 230.5,
+   "alt": 4.45,
+   "sun_alt": 4.5,
+   "phase": 110.1,
+   "illum": 0.67,
+   "minutes": 42,
+   "ut_mid": "1905-01-15T15:42Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-17",
+   "date_julian": "1906-01-04",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:14",
+   "az": 231.0,
+   "alt": 4.55,
+   "sun_alt": 4.5,
+   "phase": 267.2,
+   "illum": 0.52,
+   "minutes": 42,
+   "ut_mid": "1906-01-17T15:44Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-27",
+   "date_julian": "1906-11-14",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:50",
+   "az": 230.6,
+   "alt": 4.55,
+   "sun_alt": 4.6,
+   "phase": 143.5,
+   "illum": 0.9,
+   "minutes": 42,
+   "ut_mid": "1906-11-27T15:20Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-28",
+   "date_julian": "1906-11-15",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:50",
+   "az": 230.4,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 154.6,
+   "illum": 0.95,
+   "minutes": 42,
+   "ut_mid": "1906-11-28T15:20Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-28",
+   "date_julian": "1905-11-15",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:48",
+   "az": 230.4,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 26.9,
+   "illum": 0.05,
+   "minutes": 40,
+   "ut_mid": "1905-11-28T15:20Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-26",
+   "date_julian": "1906-11-13",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:50",
+   "az": 231.1,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 132.3,
+   "illum": 0.84,
+   "minutes": 40,
+   "ut_mid": "1906-11-26T15:22Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-14",
+   "date_julian": "1905-01-01",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:10",
+   "az": 230.1,
+   "alt": 4.51,
+   "sun_alt": 4.5,
+   "phase": 98.9,
+   "illum": 0.58,
+   "minutes": 42,
+   "ut_mid": "1905-01-14T15:40Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-16",
+   "date_julian": "1905-01-03",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:12",
+   "az": 230.9,
+   "alt": 4.4,
+   "sun_alt": 4.4,
+   "phase": 121.6,
+   "illum": 0.76,
+   "minutes": 40,
+   "ut_mid": "1905-01-16T15:44Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-17",
+   "date_julian": "1905-01-04",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:14",
+   "az": 231.0,
+   "alt": 4.6,
+   "sun_alt": 4.6,
+   "phase": 133.5,
+   "illum": 0.84,
+   "minutes": 42,
+   "ut_mid": "1905-01-17T15:44Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-25",
+   "date_julian": "1905-11-12",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:52",
+   "az": 231.3,
+   "alt": 4.51,
+   "sun_alt": 4.5,
+   "phase": 345.0,
+   "illum": 0.02,
+   "minutes": 42,
+   "ut_mid": "1905-11-25T15:22Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-26",
+   "date_julian": "1905-11-13",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:50",
+   "az": 231.1,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 359.2,
+   "illum": 0.0,
+   "minutes": 40,
+   "ut_mid": "1905-11-26T15:22Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-14",
+   "date_julian": "1906-01-01",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:10",
+   "az": 230.1,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 228.6,
+   "illum": 0.83,
+   "minutes": 42,
+   "ut_mid": "1906-01-14T15:40Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-15",
+   "date_julian": "1906-01-02",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:10",
+   "az": 230.1,
+   "alt": 4.65,
+   "sun_alt": 4.7,
+   "phase": 241.3,
+   "illum": 0.74,
+   "minutes": 42,
+   "ut_mid": "1906-01-15T15:40Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-16",
+   "date_julian": "1906-01-03",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:12",
+   "az": 230.5,
+   "alt": 4.6,
+   "sun_alt": 4.6,
+   "phase": 254.2,
+   "illum": 0.64,
+   "minutes": 42,
+   "ut_mid": "1906-01-16T15:42Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-25",
+   "date_julian": "1906-11-12",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:52",
+   "az": 231.3,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 120.9,
+   "illum": 0.76,
+   "minutes": 42,
+   "ut_mid": "1906-11-25T15:22Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-18",
+   "date_julian": "1905-01-05",
+   "lmt_start": "15:36",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:16",
+   "az": 231.4,
+   "alt": 4.55,
+   "sun_alt": 4.6,
+   "phase": 145.8,
+   "illum": 0.91,
+   "minutes": 42,
+   "ut_mid": "1905-01-18T15:46Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-24",
+   "date_julian": "1905-11-11",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:52",
+   "az": 231.8,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 330.9,
+   "illum": 0.06,
+   "minutes": 40,
+   "ut_mid": "1905-11-24T15:24Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-18",
+   "date_julian": "1906-01-05",
+   "lmt_start": "15:36",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:16",
+   "az": 231.4,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 280.4,
+   "illum": 0.41,
+   "minutes": 42,
+   "ut_mid": "1906-01-18T15:46Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-29",
+   "date_julian": "1905-11-16",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:48",
+   "az": 229.8,
+   "alt": 4.57,
+   "sun_alt": 4.6,
+   "phase": 40.1,
+   "illum": 0.12,
+   "minutes": 42,
+   "ut_mid": "1905-11-29T15:18Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-29",
+   "date_julian": "1906-11-16",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:48",
+   "az": 229.9,
+   "alt": 4.59,
+   "sun_alt": 4.6,
+   "phase": 165.6,
+   "illum": 0.98,
+   "minutes": 42,
+   "ut_mid": "1906-11-29T15:18Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-12",
+   "date_julian": "1904-12-30",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:06",
+   "az": 229.3,
+   "alt": 4.63,
+   "sun_alt": 4.6,
+   "phase": 77.1,
+   "illum": 0.39,
+   "minutes": 42,
+   "ut_mid": "1905-01-12T15:36Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-13",
+   "date_julian": "1904-12-31",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:08",
+   "az": 229.7,
+   "alt": 4.57,
+   "sun_alt": 4.6,
+   "phase": 87.9,
+   "illum": 0.48,
+   "minutes": 42,
+   "ut_mid": "1905-01-13T15:38Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-30",
+   "date_julian": "1905-11-17",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:48",
+   "az": 229.7,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 52.9,
+   "illum": 0.2,
+   "minutes": 42,
+   "ut_mid": "1905-11-30T15:18Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-12",
+   "date_julian": "1905-12-30",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:06",
+   "az": 229.3,
+   "alt": 4.58,
+   "sun_alt": 4.6,
+   "phase": 203.6,
+   "illum": 0.96,
+   "minutes": 42,
+   "ut_mid": "1906-01-12T15:36Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-13",
+   "date_julian": "1905-12-31",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:08",
+   "az": 229.7,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 216.0,
+   "illum": 0.9,
+   "minutes": 42,
+   "ut_mid": "1906-01-13T15:38Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-19",
+   "date_julian": "1906-01-06",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:16",
+   "az": 231.9,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 293.7,
+   "illum": 0.3,
+   "minutes": 40,
+   "ut_mid": "1906-01-19T15:48Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-24",
+   "date_julian": "1906-11-11",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:52",
+   "az": 231.9,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 109.3,
+   "illum": 0.67,
+   "minutes": 40,
+   "ut_mid": "1906-11-24T15:24Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-30",
+   "date_julian": "1906-11-17",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:48",
+   "az": 229.7,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 176.5,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1906-11-30T15:18Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-19",
+   "date_julian": "1905-01-06",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:18",
+   "az": 231.9,
+   "alt": 4.51,
+   "sun_alt": 4.5,
+   "phase": 158.5,
+   "illum": 0.97,
+   "minutes": 42,
+   "ut_mid": "1905-01-19T15:48Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-23",
+   "date_julian": "1905-11-10",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:54",
+   "az": 232.0,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 316.9,
+   "illum": 0.13,
+   "minutes": 42,
+   "ut_mid": "1905-11-23T15:24Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-01",
+   "date_julian": "1905-11-18",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 229.1,
+   "alt": 4.63,
+   "sun_alt": 4.6,
+   "phase": 65.1,
+   "illum": 0.29,
+   "minutes": 42,
+   "ut_mid": "1905-12-01T15:16Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-20",
+   "date_julian": "1906-01-07",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:18",
+   "az": 232.3,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 307.0,
+   "illum": 0.2,
+   "minutes": 40,
+   "ut_mid": "1906-01-20T15:50Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-01",
+   "date_julian": "1906-11-18",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:48",
+   "az": 229.5,
+   "alt": 4.4,
+   "sun_alt": 4.4,
+   "phase": 187.3,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1906-12-01T15:18Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-10",
+   "date_julian": "1904-12-28",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:04",
+   "az": 228.9,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 55.5,
+   "illum": 0.22,
+   "minutes": 42,
+   "ut_mid": "1905-01-10T15:34Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-11",
+   "date_julian": "1904-12-29",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:06",
+   "az": 229.3,
+   "alt": 4.45,
+   "sun_alt": 4.4,
+   "phase": 66.3,
+   "illum": 0.3,
+   "minutes": 44,
+   "ut_mid": "1905-01-11T15:36Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-20",
+   "date_julian": "1905-01-07",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:18",
+   "az": 232.3,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 171.5,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1905-01-20T15:50Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-22",
+   "date_julian": "1905-11-09",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:54",
+   "az": 232.5,
+   "alt": 4.4,
+   "sun_alt": 4.4,
+   "phase": 303.3,
+   "illum": 0.23,
+   "minutes": 40,
+   "ut_mid": "1905-11-22T15:26Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-02",
+   "date_julian": "1905-11-19",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 228.9,
+   "alt": 4.55,
+   "sun_alt": 4.5,
+   "phase": 77.0,
+   "illum": 0.39,
+   "minutes": 42,
+   "ut_mid": "1905-12-02T15:16Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-11",
+   "date_julian": "1905-12-29",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:06",
+   "az": 229.3,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 191.5,
+   "illum": 0.99,
+   "minutes": 44,
+   "ut_mid": "1906-01-11T15:36Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-23",
+   "date_julian": "1906-11-10",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:54",
+   "az": 232.0,
+   "alt": 4.55,
+   "sun_alt": 4.6,
+   "phase": 97.5,
+   "illum": 0.56,
+   "minutes": 42,
+   "ut_mid": "1906-11-23T15:24Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-02",
+   "date_julian": "1906-11-19",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 229.0,
+   "alt": 4.56,
+   "sun_alt": 4.6,
+   "phase": 198.1,
+   "illum": 0.98,
+   "minutes": 42,
+   "ut_mid": "1906-12-02T15:16Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-03",
+   "date_julian": "1905-11-20",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 228.8,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 88.4,
+   "illum": 0.49,
+   "minutes": 44,
+   "ut_mid": "1905-12-03T15:16Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-10",
+   "date_julian": "1905-12-28",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:04",
+   "az": 228.9,
+   "alt": 4.48,
+   "sun_alt": 4.5,
+   "phase": 179.5,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1906-01-10T15:34Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-22",
+   "date_julian": "1906-11-09",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:54",
+   "az": 232.6,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 85.3,
+   "illum": 0.46,
+   "minutes": 40,
+   "ut_mid": "1906-11-22T15:26Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-03",
+   "date_julian": "1906-11-20",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 228.8,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 208.9,
+   "illum": 0.94,
+   "minutes": 42,
+   "ut_mid": "1906-12-03T15:16Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-21",
+   "date_julian": "1905-01-08",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:20",
+   "az": 232.8,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1905-01-21T15:52Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-21",
+   "date_julian": "1906-01-08",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:20",
+   "az": 232.8,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 320.3,
+   "illum": 0.12,
+   "minutes": 40,
+   "ut_mid": "1906-01-21T15:52Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-08",
+   "date_julian": "1904-12-26",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:02",
+   "az": 228.5,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 33.5,
+   "illum": 0.08,
+   "minutes": 44,
+   "ut_mid": "1905-01-08T15:32Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-09",
+   "date_julian": "1904-12-27",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:02",
+   "az": 228.5,
+   "alt": 4.59,
+   "sun_alt": 4.6,
+   "phase": 44.6,
+   "illum": 0.14,
+   "minutes": 42,
+   "ut_mid": "1905-01-09T15:32Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-21",
+   "date_julian": "1905-11-08",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:56",
+   "az": 232.7,
+   "alt": 4.55,
+   "sun_alt": 4.5,
+   "phase": 290.1,
+   "illum": 0.33,
+   "minutes": 42,
+   "ut_mid": "1905-11-21T15:26Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-09",
+   "date_julian": "1905-12-27",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:02",
+   "az": 228.5,
+   "alt": 4.55,
+   "sun_alt": 4.5,
+   "phase": 167.7,
+   "illum": 0.99,
+   "minutes": 42,
+   "ut_mid": "1906-01-09T15:32Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-04",
+   "date_julian": "1905-11-21",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 228.6,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 99.6,
+   "illum": 0.58,
+   "minutes": 44,
+   "ut_mid": "1905-12-04T15:16Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-22",
+   "date_julian": "1906-01-09",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:22",
+   "az": 233.2,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 333.5,
+   "illum": 0.05,
+   "minutes": 40,
+   "ut_mid": "1906-01-22T15:54Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-21",
+   "date_julian": "1906-11-08",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:56",
+   "az": 233.2,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 72.7,
+   "illum": 0.35,
+   "minutes": 40,
+   "ut_mid": "1906-11-21T15:28Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-04",
+   "date_julian": "1906-11-21",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 228.7,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 219.8,
+   "illum": 0.88,
+   "minutes": 44,
+   "ut_mid": "1906-12-04T15:16Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-07",
+   "date_julian": "1904-12-25",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:00",
+   "az": 228.1,
+   "alt": 4.51,
+   "sun_alt": 4.5,
+   "phase": 22.1,
+   "illum": 0.04,
+   "minutes": 44,
+   "ut_mid": "1905-01-07T15:30Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-22",
+   "date_julian": "1905-01-09",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:22",
+   "az": 233.2,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 198.4,
+   "illum": 0.97,
+   "minutes": 40,
+   "ut_mid": "1905-01-22T15:54Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-23",
+   "date_julian": "1905-01-10",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:24",
+   "az": 233.7,
+   "alt": 4.35,
+   "sun_alt": 4.3,
+   "phase": 212.0,
+   "illum": 0.92,
+   "minutes": 40,
+   "ut_mid": "1905-01-23T15:56Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-20",
+   "date_julian": "1905-11-07",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:56",
+   "az": 233.3,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 277.3,
+   "illum": 0.44,
+   "minutes": 40,
+   "ut_mid": "1905-11-20T15:28Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-05",
+   "date_julian": "1905-11-22",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 228.1,
+   "alt": 4.59,
+   "sun_alt": 4.6,
+   "phase": 110.6,
+   "illum": 0.68,
+   "minutes": 42,
+   "ut_mid": "1905-12-05T15:14Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-07",
+   "date_julian": "1905-12-25",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:00",
+   "az": 228.1,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 144.9,
+   "illum": 0.91,
+   "minutes": 44,
+   "ut_mid": "1906-01-07T15:30Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-08",
+   "date_julian": "1905-12-26",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:02",
+   "az": 228.5,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 156.2,
+   "illum": 0.96,
+   "minutes": 44,
+   "ut_mid": "1906-01-08T15:32Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-23",
+   "date_julian": "1906-01-10",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:24",
+   "az": 233.7,
+   "alt": 4.3,
+   "sun_alt": 4.3,
+   "phase": 346.6,
+   "illum": 0.01,
+   "minutes": 40,
+   "ut_mid": "1906-01-23T15:56Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-05",
+   "date_julian": "1906-11-22",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 228.1,
+   "alt": 4.6,
+   "sun_alt": 4.6,
+   "phase": 230.7,
+   "illum": 0.82,
+   "minutes": 42,
+   "ut_mid": "1906-12-05T15:14Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-06",
+   "date_julian": "1904-12-24",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:00",
+   "az": 228.1,
+   "alt": 4.35,
+   "sun_alt": 4.4,
+   "phase": 10.5,
+   "illum": 0.01,
+   "minutes": 44,
+   "ut_mid": "1905-01-06T15:30Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-19",
+   "date_julian": "1905-11-06",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:40",
+   "lmt_end": "15:58",
+   "az": 233.9,
+   "alt": 4.34,
+   "sun_alt": 4.3,
+   "phase": 264.8,
+   "illum": 0.54,
+   "minutes": 40,
+   "ut_mid": "1905-11-19T15:30Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-06",
+   "date_julian": "1905-11-23",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.9,
+   "alt": 4.53,
+   "sun_alt": 4.5,
+   "phase": 121.4,
+   "illum": 0.76,
+   "minutes": 42,
+   "ut_mid": "1905-12-06T15:14Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-20",
+   "date_julian": "1906-11-07",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:56",
+   "az": 233.3,
+   "alt": 4.48,
+   "sun_alt": 4.5,
+   "phase": 59.7,
+   "illum": 0.25,
+   "minutes": 40,
+   "ut_mid": "1906-11-20T15:28Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-06",
+   "date_julian": "1906-11-23",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 228.0,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 241.8,
+   "illum": 0.74,
+   "minutes": 42,
+   "ut_mid": "1906-12-06T15:14Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-07",
+   "date_julian": "1905-11-24",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.8,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 132.2,
+   "illum": 0.84,
+   "minutes": 44,
+   "ut_mid": "1905-12-07T15:14Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-06",
+   "date_julian": "1905-12-24",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:58",
+   "az": 227.7,
+   "alt": 4.56,
+   "sun_alt": 4.6,
+   "phase": 133.8,
+   "illum": 0.85,
+   "minutes": 42,
+   "ut_mid": "1906-01-06T15:28Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-19",
+   "date_julian": "1906-11-06",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:40",
+   "lmt_end": "15:58",
+   "az": 233.9,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 46.3,
+   "illum": 0.15,
+   "minutes": 40,
+   "ut_mid": "1906-11-19T15:30Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-07",
+   "date_julian": "1906-11-24",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.8,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 253.2,
+   "illum": 0.64,
+   "minutes": 44,
+   "ut_mid": "1906-12-07T15:14Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-04",
+   "date_julian": "1904-12-22",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:56",
+   "az": 227.4,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 346.4,
+   "illum": 0.01,
+   "minutes": 44,
+   "ut_mid": "1905-01-04T15:26Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-05",
+   "date_julian": "1904-12-23",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:58",
+   "az": 227.8,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 358.6,
+   "illum": 0.0,
+   "minutes": 44,
+   "ut_mid": "1905-01-05T15:28Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-08",
+   "date_julian": "1905-11-25",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.7,
+   "alt": 4.45,
+   "sun_alt": 4.4,
+   "phase": 143.1,
+   "illum": 0.9,
+   "minutes": 44,
+   "ut_mid": "1905-12-08T15:14Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-05",
+   "date_julian": "1905-12-23",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:58",
+   "az": 227.8,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 122.9,
+   "illum": 0.77,
+   "minutes": 44,
+   "ut_mid": "1906-01-05T15:28Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-24",
+   "date_julian": "1906-01-11",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:24",
+   "az": 233.8,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 359.4,
+   "illum": 0.0,
+   "minutes": 40,
+   "ut_mid": "1906-01-24T15:56Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-08",
+   "date_julian": "1906-11-25",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.7,
+   "alt": 4.45,
+   "sun_alt": 4.5,
+   "phase": 264.8,
+   "illum": 0.55,
+   "minutes": 44,
+   "ut_mid": "1906-12-08T15:14Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-02",
+   "date_julian": "1904-12-20",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:54",
+   "az": 227.1,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 321.4,
+   "illum": 0.11,
+   "minutes": 44,
+   "ut_mid": "1905-01-02T15:24Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-24",
+   "date_julian": "1905-01-11",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:26",
+   "az": 234.2,
+   "alt": 4.31,
+   "sun_alt": 4.3,
+   "phase": 225.6,
+   "illum": 0.85,
+   "minutes": 40,
+   "ut_mid": "1905-01-24T15:58Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-09",
+   "date_julian": "1905-11-26",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.5,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 154.0,
+   "illum": 0.95,
+   "minutes": 44,
+   "ut_mid": "1905-12-09T15:14Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-04",
+   "date_julian": "1905-12-22",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:56",
+   "az": 227.4,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 112.0,
+   "illum": 0.69,
+   "minutes": 44,
+   "ut_mid": "1906-01-04T15:26Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-09",
+   "date_julian": "1906-11-26",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.5,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 276.8,
+   "illum": 0.44,
+   "minutes": 44,
+   "ut_mid": "1906-12-09T15:14Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-03",
+   "date_julian": "1904-12-21",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:56",
+   "az": 227.4,
+   "alt": 4.4,
+   "sun_alt": 4.4,
+   "phase": 334.0,
+   "illum": 0.05,
+   "minutes": 44,
+   "ut_mid": "1905-01-03T15:26Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-18",
+   "date_julian": "1905-11-05",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:40",
+   "lmt_end": "15:58",
+   "az": 234.0,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 252.8,
+   "illum": 0.65,
+   "minutes": 40,
+   "ut_mid": "1905-11-18T15:30Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-10",
+   "date_julian": "1905-11-27",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.4,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 165.0,
+   "illum": 0.98,
+   "minutes": 44,
+   "ut_mid": "1905-12-10T15:14Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-02",
+   "date_julian": "1905-12-20",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:54",
+   "az": 227.1,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 90.2,
+   "illum": 0.5,
+   "minutes": 44,
+   "ut_mid": "1906-01-02T15:24Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-03",
+   "date_julian": "1905-12-21",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:56",
+   "az": 227.5,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 101.1,
+   "illum": 0.6,
+   "minutes": 44,
+   "ut_mid": "1906-01-03T15:26Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-18",
+   "date_julian": "1906-11-05",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:40",
+   "lmt_end": "15:58",
+   "az": 234.1,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 32.4,
+   "illum": 0.08,
+   "minutes": 38,
+   "ut_mid": "1906-11-18T15:30Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-10",
+   "date_julian": "1906-11-27",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.4,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 289.3,
+   "illum": 0.34,
+   "minutes": 44,
+   "ut_mid": "1906-12-10T15:14Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-17",
+   "date_julian": "1905-11-04",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:00",
+   "az": 234.6,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 241.0,
+   "illum": 0.74,
+   "minutes": 40,
+   "ut_mid": "1905-11-17T15:32Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-11",
+   "date_julian": "1905-11-28",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.2,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 176.2,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1905-12-11T15:14Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-31",
+   "date_julian": "1905-12-18",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:52",
+   "az": 226.8,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 68.0,
+   "illum": 0.31,
+   "minutes": 44,
+   "ut_mid": "1905-12-31T15:22Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-25",
+   "date_julian": "1906-01-12",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:26",
+   "az": 234.2,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 11.9,
+   "illum": 0.01,
+   "minutes": 40,
+   "ut_mid": "1906-01-25T15:58Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-11",
+   "date_julian": "1906-11-28",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.3,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 302.2,
+   "illum": 0.23,
+   "minutes": 44,
+   "ut_mid": "1906-12-11T15:14Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-01",
+   "date_julian": "1904-12-19",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:54",
+   "az": 227.1,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 308.7,
+   "illum": 0.19,
+   "minutes": 44,
+   "ut_mid": "1905-01-01T15:24Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-25",
+   "date_julian": "1905-01-12",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:26",
+   "az": 234.3,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 239.1,
+   "illum": 0.76,
+   "minutes": 38,
+   "ut_mid": "1905-01-25T15:58Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-26",
+   "date_julian": "1905-01-13",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:28",
+   "az": 234.8,
+   "alt": 4.51,
+   "sun_alt": 4.5,
+   "phase": 252.4,
+   "illum": 0.65,
+   "minutes": 38,
+   "ut_mid": "1905-01-26T16:00Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-12",
+   "date_julian": "1905-11-29",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.1,
+   "alt": 4.35,
+   "sun_alt": 4.4,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1905-12-12T15:14Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-01",
+   "date_julian": "1905-12-19",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:54",
+   "az": 227.2,
+   "alt": 4.35,
+   "sun_alt": 4.4,
+   "phase": 79.2,
+   "illum": 0.41,
+   "minutes": 44,
+   "ut_mid": "1906-01-01T15:24Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-26",
+   "date_julian": "1906-01-13",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:28",
+   "az": 234.7,
+   "alt": 4.45,
+   "sun_alt": 4.5,
+   "phase": 24.1,
+   "illum": 0.04,
+   "minutes": 40,
+   "ut_mid": "1906-01-26T16:00Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-17",
+   "date_julian": "1906-11-04",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:00",
+   "az": 234.6,
+   "alt": 4.45,
+   "sun_alt": 4.5,
+   "phase": 18.4,
+   "illum": 0.03,
+   "minutes": 40,
+   "ut_mid": "1906-11-17T15:32Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-12",
+   "date_julian": "1906-11-29",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.1,
+   "alt": 4.35,
+   "sun_alt": 4.4,
+   "phase": 315.6,
+   "illum": 0.14,
+   "minutes": 44,
+   "ut_mid": "1906-12-12T15:14Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-31",
+   "date_julian": "1906-12-18",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:52",
+   "az": 226.8,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 189.4,
+   "illum": 0.99,
+   "minutes": 44,
+   "ut_mid": "1906-12-31T15:22Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-13",
+   "date_julian": "1905-11-30",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.0,
+   "alt": 4.35,
+   "sun_alt": 4.3,
+   "phase": 198.9,
+   "illum": 0.97,
+   "minutes": 44,
+   "ut_mid": "1905-12-13T15:14Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-17",
+   "date_julian": "1905-12-04",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.5,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 246.5,
+   "illum": 0.7,
+   "minutes": 44,
+   "ut_mid": "1905-12-17T15:14Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-29",
+   "date_julian": "1905-12-16",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:50",
+   "az": 226.5,
+   "alt": 4.48,
+   "sun_alt": 4.5,
+   "phase": 44.5,
+   "illum": 0.14,
+   "minutes": 44,
+   "ut_mid": "1905-12-29T15:20Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-30",
+   "date_julian": "1905-12-17",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:52",
+   "az": 226.9,
+   "alt": 4.35,
+   "sun_alt": 4.4,
+   "phase": 56.4,
+   "illum": 0.22,
+   "minutes": 44,
+   "ut_mid": "1905-12-30T15:22Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-13",
+   "date_julian": "1906-11-30",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 227.0,
+   "alt": 4.35,
+   "sun_alt": 4.3,
+   "phase": 329.4,
+   "illum": 0.07,
+   "minutes": 44,
+   "ut_mid": "1906-12-13T15:14Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-14",
+   "date_julian": "1906-12-01",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.9,
+   "alt": 4.35,
+   "sun_alt": 4.3,
+   "phase": 343.5,
+   "illum": 0.02,
+   "minutes": 44,
+   "ut_mid": "1906-12-14T15:14Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-29",
+   "date_julian": "1906-12-16",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:50",
+   "az": 226.6,
+   "alt": 4.45,
+   "sun_alt": 4.5,
+   "phase": 167.6,
+   "illum": 0.99,
+   "minutes": 44,
+   "ut_mid": "1906-12-29T15:20Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-30",
+   "date_julian": "1906-12-17",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:52",
+   "az": 226.5,
+   "alt": 4.56,
+   "sun_alt": 4.6,
+   "phase": 178.5,
+   "illum": 1.0,
+   "minutes": 46,
+   "ut_mid": "1906-12-30T15:20Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-14",
+   "date_julian": "1905-12-01",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.8,
+   "alt": 4.35,
+   "sun_alt": 4.4,
+   "phase": 210.5,
+   "illum": 0.93,
+   "minutes": 44,
+   "ut_mid": "1905-12-14T15:14Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-15",
+   "date_julian": "1905-12-02",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.7,
+   "alt": 4.36,
+   "sun_alt": 4.4,
+   "phase": 222.3,
+   "illum": 0.87,
+   "minutes": 44,
+   "ut_mid": "1905-12-15T15:14Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-16",
+   "date_julian": "1905-12-03",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.6,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 234.3,
+   "illum": 0.79,
+   "minutes": 44,
+   "ut_mid": "1905-12-16T15:14Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-18",
+   "date_julian": "1905-12-05",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.4,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 258.9,
+   "illum": 0.6,
+   "minutes": 44,
+   "ut_mid": "1905-12-18T15:14Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-22",
+   "date_julian": "1905-12-09",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 226.3,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 311.6,
+   "illum": 0.17,
+   "minutes": 44,
+   "ut_mid": "1905-12-22T15:16Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-26",
+   "date_julian": "1905-12-13",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:48",
+   "az": 226.4,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 6.3,
+   "illum": 0.0,
+   "minutes": 44,
+   "ut_mid": "1905-12-26T15:18Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-28",
+   "date_julian": "1905-12-15",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:50",
+   "az": 226.6,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 32.2,
+   "illum": 0.08,
+   "minutes": 44,
+   "ut_mid": "1905-12-28T15:20Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-15",
+   "date_julian": "1906-12-02",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.8,
+   "alt": 4.35,
+   "sun_alt": 4.4,
+   "phase": 357.8,
+   "illum": 0.0,
+   "minutes": 44,
+   "ut_mid": "1906-12-15T15:14Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-16",
+   "date_julian": "1906-12-03",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.6,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 12.1,
+   "illum": 0.01,
+   "minutes": 44,
+   "ut_mid": "1906-12-16T15:14Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-17",
+   "date_julian": "1906-12-04",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.5,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 26.1,
+   "illum": 0.05,
+   "minutes": 44,
+   "ut_mid": "1906-12-17T15:14Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-18",
+   "date_julian": "1906-12-05",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.4,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 39.8,
+   "illum": 0.12,
+   "minutes": 44,
+   "ut_mid": "1906-12-18T15:14Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-26",
+   "date_julian": "1906-12-13",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:48",
+   "az": 226.4,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 135.1,
+   "illum": 0.85,
+   "minutes": 44,
+   "ut_mid": "1906-12-26T15:18Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-27",
+   "date_julian": "1906-12-14",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:48",
+   "az": 226.3,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 146.0,
+   "illum": 0.91,
+   "minutes": 44,
+   "ut_mid": "1906-12-27T15:18Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-16",
+   "date_julian": "1905-11-03",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:02",
+   "az": 235.2,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 229.4,
+   "illum": 0.83,
+   "minutes": 40,
+   "ut_mid": "1905-11-16T15:34Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-19",
+   "date_julian": "1905-12-06",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.3,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 271.7,
+   "illum": 0.49,
+   "minutes": 44,
+   "ut_mid": "1905-12-19T15:14Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-23",
+   "date_julian": "1905-12-10",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 226.2,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 325.3,
+   "illum": 0.09,
+   "minutes": 44,
+   "ut_mid": "1905-12-23T15:16Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-25",
+   "date_julian": "1905-12-12",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:48",
+   "az": 226.1,
+   "alt": 4.58,
+   "sun_alt": 4.6,
+   "phase": 352.8,
+   "illum": 0.0,
+   "minutes": 46,
+   "ut_mid": "1905-12-25T15:16Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-27",
+   "date_julian": "1905-12-14",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:48",
+   "az": 226.3,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 19.4,
+   "illum": 0.03,
+   "minutes": 44,
+   "ut_mid": "1905-12-27T15:18Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-27",
+   "date_julian": "1906-01-14",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:30",
+   "az": 235.2,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 35.9,
+   "illum": 0.1,
+   "minutes": 40,
+   "ut_mid": "1906-01-27T16:02Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-16",
+   "date_julian": "1906-11-03",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:02",
+   "az": 235.2,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 4.1,
+   "illum": 0.0,
+   "minutes": 40,
+   "ut_mid": "1906-11-16T15:34Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-19",
+   "date_julian": "1906-12-06",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.3,
+   "alt": 4.45,
+   "sun_alt": 4.4,
+   "phase": 53.0,
+   "illum": 0.2,
+   "minutes": 44,
+   "ut_mid": "1906-12-19T15:14Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-20",
+   "date_julian": "1906-12-07",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.2,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 65.8,
+   "illum": 0.3,
+   "minutes": 44,
+   "ut_mid": "1906-12-20T15:14Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-22",
+   "date_julian": "1906-12-09",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:46",
+   "az": 226.0,
+   "alt": 4.59,
+   "sun_alt": 4.6,
+   "phase": 90.1,
+   "illum": 0.5,
+   "minutes": 46,
+   "ut_mid": "1906-12-22T15:14Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-23",
+   "date_julian": "1906-12-10",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 226.3,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 101.7,
+   "illum": 0.6,
+   "minutes": 44,
+   "ut_mid": "1906-12-23T15:16Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-24",
+   "date_julian": "1906-12-11",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 226.2,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 113.0,
+   "illum": 0.7,
+   "minutes": 44,
+   "ut_mid": "1906-12-24T15:16Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-28",
+   "date_julian": "1906-12-15",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:50",
+   "az": 226.2,
+   "alt": 4.59,
+   "sun_alt": 4.6,
+   "phase": 156.8,
+   "illum": 0.96,
+   "minutes": 46,
+   "ut_mid": "1906-12-28T15:18Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-27",
+   "date_julian": "1905-01-14",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:30",
+   "az": 235.3,
+   "alt": 4.48,
+   "sun_alt": 4.5,
+   "phase": 265.5,
+   "illum": 0.54,
+   "minutes": 38,
+   "ut_mid": "1905-01-27T16:02Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-15",
+   "date_julian": "1905-11-02",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:02",
+   "az": 235.3,
+   "alt": 4.51,
+   "sun_alt": 4.5,
+   "phase": 218.1,
+   "illum": 0.89,
+   "minutes": 38,
+   "ut_mid": "1905-11-15T15:34Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-20",
+   "date_julian": "1905-12-07",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:44",
+   "az": 226.2,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 284.7,
+   "illum": 0.37,
+   "minutes": 44,
+   "ut_mid": "1905-12-20T15:14Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-21",
+   "date_julian": "1905-12-08",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:46",
+   "az": 226.0,
+   "alt": 4.55,
+   "sun_alt": 4.5,
+   "phase": 298.0,
+   "illum": 0.27,
+   "minutes": 46,
+   "ut_mid": "1905-12-21T15:14Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-12-24",
+   "date_julian": "1905-12-11",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 226.2,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 339.1,
+   "illum": 0.03,
+   "minutes": 44,
+   "ut_mid": "1905-12-24T15:16Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-15",
+   "date_julian": "1906-11-02",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:02",
+   "az": 235.4,
+   "alt": 4.55,
+   "sun_alt": 4.5,
+   "phase": 349.9,
+   "illum": 0.01,
+   "minutes": 38,
+   "ut_mid": "1906-11-15T15:34Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-21",
+   "date_julian": "1906-12-08",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:24",
+   "lmt_end": "15:46",
+   "az": 226.1,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 78.2,
+   "illum": 0.4,
+   "minutes": 46,
+   "ut_mid": "1906-12-21T15:14Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-25",
+   "date_julian": "1906-12-12",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:48",
+   "az": 226.1,
+   "alt": 4.56,
+   "sun_alt": 4.6,
+   "phase": 124.1,
+   "illum": 0.78,
+   "minutes": 46,
+   "ut_mid": "1906-12-25T15:16Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-28",
+   "date_julian": "1906-01-15",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:32",
+   "az": 235.7,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 47.5,
+   "illum": 0.16,
+   "minutes": 40,
+   "ut_mid": "1906-01-28T16:04Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-28",
+   "date_julian": "1905-01-15",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:32",
+   "az": 235.8,
+   "alt": 4.45,
+   "sun_alt": 4.4,
+   "phase": 278.4,
+   "illum": 0.43,
+   "minutes": 40,
+   "ut_mid": "1905-01-28T16:04Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-14",
+   "date_julian": "1905-11-01",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:04",
+   "az": 235.9,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 206.9,
+   "illum": 0.95,
+   "minutes": 40,
+   "ut_mid": "1905-11-14T15:36Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-29",
+   "date_julian": "1906-01-16",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:34",
+   "az": 236.2,
+   "alt": 4.36,
+   "sun_alt": 4.4,
+   "phase": 58.8,
+   "illum": 0.24,
+   "minutes": 40,
+   "ut_mid": "1906-01-29T16:06Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-29",
+   "date_julian": "1905-01-16",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:34",
+   "az": 236.3,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 291.1,
+   "illum": 0.32,
+   "minutes": 40,
+   "ut_mid": "1905-01-29T16:06Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-14",
+   "date_julian": "1906-11-01",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:04",
+   "az": 236.0,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 336.0,
+   "illum": 0.04,
+   "minutes": 38,
+   "ut_mid": "1906-11-14T15:36Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-13",
+   "date_julian": "1905-10-31",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:06",
+   "az": 236.5,
+   "alt": 4.35,
+   "sun_alt": 4.4,
+   "phase": 195.8,
+   "illum": 0.98,
+   "minutes": 40,
+   "ut_mid": "1905-11-13T15:38Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-13",
+   "date_julian": "1906-10-31",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:06",
+   "az": 236.5,
+   "alt": 4.4,
+   "sun_alt": 4.4,
+   "phase": 322.4,
+   "illum": 0.1,
+   "minutes": 40,
+   "ut_mid": "1906-11-13T15:38Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-30",
+   "date_julian": "1905-01-17",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:36",
+   "az": 236.8,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 303.5,
+   "illum": 0.22,
+   "minutes": 40,
+   "ut_mid": "1905-01-30T16:08Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-30",
+   "date_julian": "1906-01-17",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:34",
+   "az": 236.4,
+   "alt": 4.6,
+   "sun_alt": 4.6,
+   "phase": 69.8,
+   "illum": 0.33,
+   "minutes": 38,
+   "ut_mid": "1906-01-30T16:06Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-12",
+   "date_julian": "1905-10-30",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:06",
+   "az": 236.7,
+   "alt": 4.55,
+   "sun_alt": 4.5,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1905-11-12T15:38Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-31",
+   "date_julian": "1906-01-18",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:36",
+   "az": 236.9,
+   "alt": 4.57,
+   "sun_alt": 4.6,
+   "phase": 80.8,
+   "illum": 0.42,
+   "minutes": 38,
+   "ut_mid": "1906-01-31T16:08Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-12",
+   "date_julian": "1906-10-30",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:06",
+   "az": 236.7,
+   "alt": 4.6,
+   "sun_alt": 4.6,
+   "phase": 309.3,
+   "illum": 0.18,
+   "minutes": 38,
+   "ut_mid": "1906-11-12T15:38Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-01-31",
+   "date_julian": "1905-01-18",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:36",
+   "az": 236.9,
+   "alt": 4.63,
+   "sun_alt": 4.6,
+   "phase": 315.7,
+   "illum": 0.14,
+   "minutes": 38,
+   "ut_mid": "1905-01-31T16:08Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-11",
+   "date_julian": "1905-10-29",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:08",
+   "az": 237.2,
+   "alt": 4.48,
+   "sun_alt": 4.5,
+   "phase": 173.9,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1905-11-11T15:40Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-11",
+   "date_julian": "1906-10-29",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:08",
+   "az": 237.3,
+   "alt": 4.53,
+   "sun_alt": 4.5,
+   "phase": 296.7,
+   "illum": 0.28,
+   "minutes": 38,
+   "ut_mid": "1906-11-11T15:40Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-01",
+   "date_julian": "1905-01-19",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:38",
+   "az": 237.4,
+   "alt": 4.6,
+   "sun_alt": 4.6,
+   "phase": 327.7,
+   "illum": 0.08,
+   "minutes": 38,
+   "ut_mid": "1905-02-01T16:10Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-01",
+   "date_julian": "1906-01-19",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:38",
+   "az": 237.4,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 91.7,
+   "illum": 0.51,
+   "minutes": 38,
+   "ut_mid": "1906-02-01T16:10Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-10",
+   "date_julian": "1905-10-28",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:10",
+   "az": 237.8,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 163.0,
+   "illum": 0.98,
+   "minutes": 38,
+   "ut_mid": "1905-11-10T15:42Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-02",
+   "date_julian": "1906-01-20",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:40",
+   "az": 237.9,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 102.6,
+   "illum": 0.61,
+   "minutes": 38,
+   "ut_mid": "1906-02-02T16:12Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-10",
+   "date_julian": "1906-10-28",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:10",
+   "az": 237.9,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 284.6,
+   "illum": 0.37,
+   "minutes": 38,
+   "ut_mid": "1906-11-10T15:42Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-02",
+   "date_julian": "1905-01-20",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:40",
+   "az": 238.0,
+   "alt": 4.58,
+   "sun_alt": 4.6,
+   "phase": 339.5,
+   "illum": 0.03,
+   "minutes": 38,
+   "ut_mid": "1905-02-02T16:12Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-09",
+   "date_julian": "1905-10-27",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:10",
+   "az": 238.0,
+   "alt": 4.63,
+   "sun_alt": 4.6,
+   "phase": 152.2,
+   "illum": 0.94,
+   "minutes": 38,
+   "ut_mid": "1905-11-09T15:42Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-09",
+   "date_julian": "1906-10-27",
+   "lmt_start": "15:36",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:12",
+   "az": 238.4,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 272.9,
+   "illum": 0.47,
+   "minutes": 38,
+   "ut_mid": "1906-11-09T15:44Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-03",
+   "date_julian": "1906-01-21",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:42",
+   "az": 238.5,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 113.5,
+   "illum": 0.7,
+   "minutes": 38,
+   "ut_mid": "1906-02-03T16:14Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-03",
+   "date_julian": "1905-01-21",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:42",
+   "az": 238.5,
+   "alt": 4.55,
+   "sun_alt": 4.5,
+   "phase": 351.1,
+   "illum": 0.01,
+   "minutes": 38,
+   "ut_mid": "1905-02-03T16:14Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-04",
+   "date_julian": "1905-01-22",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:26",
+   "lmt_end": "16:44",
+   "az": 239.0,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 2.4,
+   "illum": 0.0,
+   "minutes": 38,
+   "ut_mid": "1905-02-04T16:16Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-08",
+   "date_julian": "1905-10-26",
+   "lmt_start": "15:36",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:12",
+   "az": 238.6,
+   "alt": 4.58,
+   "sun_alt": 4.6,
+   "phase": 141.3,
+   "illum": 0.89,
+   "minutes": 38,
+   "ut_mid": "1905-11-08T15:44Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-04",
+   "date_julian": "1906-01-22",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:26",
+   "lmt_end": "16:44",
+   "az": 239.0,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 124.7,
+   "illum": 0.78,
+   "minutes": 38,
+   "ut_mid": "1906-02-04T16:16Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-08",
+   "date_julian": "1906-10-26",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:12",
+   "az": 239.0,
+   "alt": 4.36,
+   "sun_alt": 4.4,
+   "phase": 261.5,
+   "illum": 0.57,
+   "minutes": 36,
+   "ut_mid": "1906-11-08T15:46Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-07",
+   "date_julian": "1905-10-25",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:14",
+   "az": 239.1,
+   "alt": 4.53,
+   "sun_alt": 4.5,
+   "phase": 130.4,
+   "illum": 0.82,
+   "minutes": 38,
+   "ut_mid": "1905-11-07T15:46Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-07",
+   "date_julian": "1906-10-25",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:14",
+   "az": 239.2,
+   "alt": 4.58,
+   "sun_alt": 4.6,
+   "phase": 250.4,
+   "illum": 0.67,
+   "minutes": 38,
+   "ut_mid": "1906-11-07T15:46Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-05",
+   "date_julian": "1906-01-23",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:28",
+   "lmt_end": "16:46",
+   "az": 239.6,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 136.1,
+   "illum": 0.86,
+   "minutes": 38,
+   "ut_mid": "1906-02-05T16:18Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-05",
+   "date_julian": "1905-01-23",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:28",
+   "lmt_end": "16:46",
+   "az": 239.6,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 13.6,
+   "illum": 0.01,
+   "minutes": 38,
+   "ut_mid": "1905-02-05T16:18Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-06",
+   "date_julian": "1905-10-24",
+   "lmt_start": "15:40",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:16",
+   "az": 239.7,
+   "alt": 4.48,
+   "sun_alt": 4.5,
+   "phase": 119.5,
+   "illum": 0.75,
+   "minutes": 38,
+   "ut_mid": "1905-11-06T15:48Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-06",
+   "date_julian": "1906-10-24",
+   "lmt_start": "15:40",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:16",
+   "az": 239.8,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 239.5,
+   "illum": 0.75,
+   "minutes": 38,
+   "ut_mid": "1906-11-06T15:48Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-06",
+   "date_julian": "1906-01-24",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:30",
+   "lmt_end": "16:46",
+   "az": 240.1,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 147.7,
+   "illum": 0.92,
+   "minutes": 36,
+   "ut_mid": "1906-02-06T16:20Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-06",
+   "date_julian": "1905-01-24",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:30",
+   "lmt_end": "16:48",
+   "az": 240.2,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 24.6,
+   "illum": 0.05,
+   "minutes": 38,
+   "ut_mid": "1905-02-06T16:20Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-07",
+   "date_julian": "1905-01-25",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:32",
+   "lmt_end": "16:48",
+   "az": 240.7,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 35.5,
+   "illum": 0.09,
+   "minutes": 36,
+   "ut_mid": "1905-02-07T16:22Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-05",
+   "date_julian": "1905-10-23",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:16",
+   "az": 240.3,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 108.3,
+   "illum": 0.66,
+   "minutes": 36,
+   "ut_mid": "1905-11-05T15:50Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-07",
+   "date_julian": "1906-01-25",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:32",
+   "lmt_end": "16:48",
+   "az": 240.7,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 159.7,
+   "illum": 0.97,
+   "minutes": 36,
+   "ut_mid": "1906-02-07T16:22Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-05",
+   "date_julian": "1906-10-23",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:18",
+   "az": 240.3,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 228.7,
+   "illum": 0.83,
+   "minutes": 38,
+   "ut_mid": "1906-11-05T15:50Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-04",
+   "date_julian": "1905-10-22",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:18",
+   "az": 240.9,
+   "alt": 4.4,
+   "sun_alt": 4.4,
+   "phase": 96.9,
+   "illum": 0.56,
+   "minutes": 36,
+   "ut_mid": "1905-11-04T15:52Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-04",
+   "date_julian": "1906-10-22",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:18",
+   "az": 240.9,
+   "alt": 4.45,
+   "sun_alt": 4.5,
+   "phase": 217.9,
+   "illum": 0.89,
+   "minutes": 36,
+   "ut_mid": "1906-11-04T15:52Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-08",
+   "date_julian": "1905-01-26",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:34",
+   "lmt_end": "16:50",
+   "az": 241.3,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 46.3,
+   "illum": 0.15,
+   "minutes": 36,
+   "ut_mid": "1905-02-08T16:24Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-08",
+   "date_julian": "1906-01-26",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:34",
+   "lmt_end": "16:50",
+   "az": 241.2,
+   "alt": 4.35,
+   "sun_alt": 4.4,
+   "phase": 172.0,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1906-02-08T16:24Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-03",
+   "date_julian": "1905-10-21",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:20",
+   "az": 241.4,
+   "alt": 4.36,
+   "sun_alt": 4.4,
+   "phase": 85.2,
+   "illum": 0.46,
+   "minutes": 36,
+   "ut_mid": "1905-11-03T15:54Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-03",
+   "date_julian": "1906-10-21",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:20",
+   "az": 241.5,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 207.1,
+   "illum": 0.95,
+   "minutes": 36,
+   "ut_mid": "1906-11-03T15:54Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-02",
+   "date_julian": "1905-10-20",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:22",
+   "az": 242.0,
+   "alt": 4.32,
+   "sun_alt": 4.3,
+   "phase": 73.0,
+   "illum": 0.35,
+   "minutes": 36,
+   "ut_mid": "1905-11-02T15:56Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-09",
+   "date_julian": "1906-01-27",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:36",
+   "lmt_end": "16:52",
+   "az": 241.8,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 184.6,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1906-02-09T16:26Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-09",
+   "date_julian": "1905-01-27",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:36",
+   "lmt_end": "16:52",
+   "az": 241.9,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 57.1,
+   "illum": 0.23,
+   "minutes": 36,
+   "ut_mid": "1905-02-09T16:26Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-10",
+   "date_julian": "1905-01-28",
+   "lmt_start": "16:20",
+   "lmt_mid": "16:38",
+   "lmt_end": "16:54",
+   "az": 242.4,
+   "alt": 4.36,
+   "sun_alt": 4.4,
+   "phase": 67.9,
+   "illum": 0.31,
+   "minutes": 36,
+   "ut_mid": "1905-02-10T16:28Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-10",
+   "date_julian": "1906-01-28",
+   "lmt_start": "16:20",
+   "lmt_mid": "16:38",
+   "lmt_end": "16:54",
+   "az": 242.4,
+   "alt": 4.3,
+   "sun_alt": 4.3,
+   "phase": 197.4,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1906-02-10T16:28Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-02",
+   "date_julian": "1906-10-20",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:22",
+   "az": 242.1,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 196.2,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1906-11-02T15:56Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-11-01",
+   "date_julian": "1905-10-19",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:24",
+   "az": 242.6,
+   "alt": 4.29,
+   "sun_alt": 4.3,
+   "phase": 60.4,
+   "illum": 0.25,
+   "minutes": 36,
+   "ut_mid": "1905-11-01T15:58Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-01",
+   "date_julian": "1906-10-19",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:24",
+   "az": 242.6,
+   "alt": 4.35,
+   "sun_alt": 4.3,
+   "phase": 185.2,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1906-11-01T15:58Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-11",
+   "date_julian": "1905-01-29",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:38",
+   "lmt_end": "16:54",
+   "az": 242.6,
+   "alt": 4.61,
+   "sun_alt": 4.6,
+   "phase": 78.9,
+   "illum": 0.4,
+   "minutes": 34,
+   "ut_mid": "1905-02-11T16:28Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-11",
+   "date_julian": "1906-01-29",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:56",
+   "az": 243.0,
+   "alt": 4.27,
+   "sun_alt": 4.3,
+   "phase": 210.5,
+   "illum": 0.93,
+   "minutes": 36,
+   "ut_mid": "1906-02-11T16:30Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-12",
+   "date_julian": "1906-01-30",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:54",
+   "az": 243.2,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 223.7,
+   "illum": 0.86,
+   "minutes": 32,
+   "ut_mid": "1906-02-12T16:30Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-12",
+   "date_julian": "1905-01-30",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:54",
+   "az": 243.2,
+   "alt": 4.58,
+   "sun_alt": 4.6,
+   "phase": 90.1,
+   "illum": 0.5,
+   "minutes": 32,
+   "ut_mid": "1905-02-12T16:30Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-13",
+   "date_julian": "1905-01-31",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:52",
+   "az": 243.4,
+   "alt": 4.84,
+   "sun_alt": 4.8,
+   "phase": 101.5,
+   "illum": 0.6,
+   "minutes": 28,
+   "ut_mid": "1905-02-13T16:30Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-13",
+   "date_julian": "1906-01-31",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:38",
+   "lmt_end": "16:52",
+   "az": 243.0,
+   "alt": 5.06,
+   "sun_alt": 5.1,
+   "phase": 236.9,
+   "illum": 0.77,
+   "minutes": 30,
+   "ut_mid": "1906-02-13T16:28Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-14",
+   "date_julian": "1905-02-01",
+   "lmt_start": "16:28",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:52",
+   "az": 243.6,
+   "alt": 5.1,
+   "sun_alt": 5.1,
+   "phase": 113.3,
+   "illum": 0.7,
+   "minutes": 26,
+   "ut_mid": "1905-02-14T16:30Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-14",
+   "date_julian": "1906-02-01",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:52",
+   "az": 243.6,
+   "alt": 5.03,
+   "sun_alt": 5.0,
+   "phase": 250.2,
+   "illum": 0.67,
+   "minutes": 28,
+   "ut_mid": "1906-02-14T16:30Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-15",
+   "date_julian": "1906-02-02",
+   "lmt_start": "16:28",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:50",
+   "az": 243.8,
+   "alt": 5.29,
+   "sun_alt": 5.3,
+   "phase": 263.5,
+   "illum": 0.56,
+   "minutes": 24,
+   "ut_mid": "1906-02-15T16:30Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-15",
+   "date_julian": "1905-02-02",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:50",
+   "az": 243.8,
+   "alt": 5.36,
+   "sun_alt": 5.4,
+   "phase": 125.6,
+   "illum": 0.79,
+   "minutes": 22,
+   "ut_mid": "1905-02-15T16:30Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-16",
+   "date_julian": "1905-02-03",
+   "lmt_start": "16:32",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:50",
+   "az": 244.5,
+   "alt": 5.33,
+   "sun_alt": 5.3,
+   "phase": 138.2,
+   "illum": 0.87,
+   "minutes": 20,
+   "ut_mid": "1905-02-16T16:32Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-16",
+   "date_julian": "1906-02-03",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:50",
+   "az": 244.0,
+   "alt": 5.55,
+   "sun_alt": 5.6,
+   "phase": 276.6,
+   "illum": 0.44,
+   "minutes": 22,
+   "ut_mid": "1906-02-16T16:30Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-17",
+   "date_julian": "1905-02-04",
+   "lmt_start": "16:32",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:48",
+   "az": 244.3,
+   "alt": 5.88,
+   "sun_alt": 5.9,
+   "phase": 151.3,
+   "illum": 0.94,
+   "minutes": 18,
+   "ut_mid": "1905-02-17T16:30Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-17",
+   "date_julian": "1906-02-04",
+   "lmt_start": "16:32",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:48",
+   "az": 244.2,
+   "alt": 5.81,
+   "sun_alt": 5.8,
+   "phase": 289.7,
+   "illum": 0.33,
+   "minutes": 18,
+   "ut_mid": "1906-02-17T16:30Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-18",
+   "date_julian": "1906-02-05",
+   "lmt_start": "16:34",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:48",
+   "az": 244.9,
+   "alt": 5.78,
+   "sun_alt": 5.8,
+   "phase": 302.6,
+   "illum": 0.23,
+   "minutes": 16,
+   "ut_mid": "1906-02-18T16:32Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-18",
+   "date_julian": "1905-02-05",
+   "lmt_start": "16:34",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:46",
+   "az": 244.5,
+   "alt": 6.14,
+   "sun_alt": 6.1,
+   "phase": 164.8,
+   "illum": 0.98,
+   "minutes": 14,
+   "ut_mid": "1905-02-18T16:30Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-19",
+   "date_julian": "1905-02-06",
+   "lmt_start": "16:36",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:46",
+   "az": 245.1,
+   "alt": 6.11,
+   "sun_alt": 6.1,
+   "phase": 178.7,
+   "illum": 1.0,
+   "minutes": 12,
+   "ut_mid": "1905-02-19T16:32Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-19",
+   "date_julian": "1906-02-06",
+   "lmt_start": "16:36",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:46",
+   "az": 245.1,
+   "alt": 6.05,
+   "sun_alt": 6.0,
+   "phase": 315.3,
+   "illum": 0.14,
+   "minutes": 12,
+   "ut_mid": "1906-02-19T16:32Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-20",
+   "date_julian": "1905-02-07",
+   "lmt_start": "16:38",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:44",
+   "az": 245.4,
+   "alt": 6.37,
+   "sun_alt": 6.4,
+   "phase": 192.6,
+   "illum": 0.99,
+   "minutes": 8,
+   "ut_mid": "1905-02-20T16:32Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-20",
+   "date_julian": "1906-02-07",
+   "lmt_start": "16:38",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:44",
+   "az": 245.3,
+   "alt": 6.31,
+   "sun_alt": 6.3,
+   "phase": 327.9,
+   "illum": 0.08,
+   "minutes": 8,
+   "ut_mid": "1906-02-20T16:32Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-21",
+   "date_julian": "1906-02-08",
+   "lmt_start": "16:40",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:44",
+   "az": 245.6,
+   "alt": 6.57,
+   "sun_alt": 6.6,
+   "phase": 340.2,
+   "illum": 0.03,
+   "minutes": 6,
+   "ut_mid": "1906-02-21T16:32Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-21",
+   "date_julian": "1905-02-08",
+   "lmt_start": "16:40",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:44",
+   "az": 245.6,
+   "alt": 6.64,
+   "sun_alt": 6.6,
+   "phase": 206.7,
+   "illum": 0.95,
+   "minutes": 6,
+   "ut_mid": "1905-02-21T16:32Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-22",
+   "date_julian": "1906-02-09",
+   "lmt_start": "16:42",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:42",
+   "az": 245.8,
+   "alt": 6.84,
+   "sun_alt": 6.8,
+   "phase": 352.3,
+   "illum": 0.0,
+   "minutes": 2,
+   "ut_mid": "1906-02-22T16:32Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-02-22",
+   "date_julian": "1905-02-09",
+   "lmt_start": "16:42",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:42",
+   "az": 245.9,
+   "alt": 6.9,
+   "sun_alt": 6.9,
+   "phase": 220.6,
+   "illum": 0.88,
+   "minutes": 2,
+   "ut_mid": "1905-02-22T16:32Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter.",
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-10-31",
+   "date_julian": "1905-10-18",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:24",
+   "az": 242.8,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 47.3,
+   "illum": 0.16,
+   "minutes": 34,
+   "ut_mid": "1905-10-31T15:58Z",
+   "fit": 0.66,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1906-10-31",
+   "date_julian": "1906-10-18",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:24",
+   "az": 242.8,
+   "alt": 4.61,
+   "sun_alt": 4.6,
+   "phase": 174.0,
+   "illum": 1.0,
+   "minutes": 34,
+   "ut_mid": "1906-10-31T15:58Z",
+   "fit": 0.66,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1905-10-30",
+   "date_julian": "1905-10-17",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:22",
+   "az": 243.0,
+   "alt": 4.8,
+   "sun_alt": 4.8,
+   "phase": 33.7,
+   "illum": 0.08,
+   "minutes": 30,
+   "ut_mid": "1905-10-30T15:58Z",
+   "fit": 0.68,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1906-10-30",
+   "date_julian": "1906-10-17",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:22",
+   "az": 243.0,
+   "alt": 4.87,
+   "sun_alt": 4.9,
+   "phase": 162.8,
+   "illum": 0.98,
+   "minutes": 30,
+   "ut_mid": "1906-10-30T15:58Z",
+   "fit": 0.7,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1905-10-29",
+   "date_julian": "1905-10-16",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:22",
+   "az": 243.6,
+   "alt": 4.78,
+   "sun_alt": 4.8,
+   "phase": 19.7,
+   "illum": 0.03,
+   "minutes": 28,
+   "ut_mid": "1905-10-29T16:00Z",
+   "fit": 0.71,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1906-10-29",
+   "date_julian": "1906-10-16",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:22",
+   "az": 243.6,
+   "alt": 4.85,
+   "sun_alt": 4.8,
+   "phase": 151.3,
+   "illum": 0.94,
+   "minutes": 28,
+   "ut_mid": "1906-10-29T16:00Z",
+   "fit": 0.71,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1905-10-28",
+   "date_julian": "1905-10-15",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:20",
+   "az": 243.7,
+   "alt": 5.05,
+   "sun_alt": 5.1,
+   "phase": 5.4,
+   "illum": 0.0,
+   "minutes": 24,
+   "ut_mid": "1905-10-28T16:00Z",
+   "fit": 0.75,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1906-10-28",
+   "date_julian": "1906-10-15",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:20",
+   "az": 243.8,
+   "alt": 5.12,
+   "sun_alt": 5.1,
+   "phase": 139.7,
+   "illum": 0.88,
+   "minutes": 24,
+   "ut_mid": "1906-10-28T16:00Z",
+   "fit": 0.75,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1905-10-27",
+   "date_julian": "1905-10-14",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:20",
+   "az": 243.9,
+   "alt": 5.33,
+   "sun_alt": 5.3,
+   "phase": 351.1,
+   "illum": 0.01,
+   "minutes": 22,
+   "ut_mid": "1905-10-27T16:00Z",
+   "fit": 0.78,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1906-10-27",
+   "date_julian": "1906-10-14",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:20",
+   "az": 244.0,
+   "alt": 5.39,
+   "sun_alt": 5.4,
+   "phase": 127.9,
+   "illum": 0.81,
+   "minutes": 22,
+   "ut_mid": "1906-10-27T16:00Z",
+   "fit": 0.79,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1905-10-26",
+   "date_julian": "1905-10-13",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:18",
+   "az": 244.1,
+   "alt": 5.61,
+   "sun_alt": 5.6,
+   "phase": 336.9,
+   "illum": 0.04,
+   "minutes": 20,
+   "ut_mid": "1905-10-26T16:00Z",
+   "fit": 0.8,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1906-10-26",
+   "date_julian": "1906-10-13",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:18",
+   "az": 244.2,
+   "alt": 5.68,
+   "sun_alt": 5.7,
+   "phase": 115.9,
+   "illum": 0.72,
+   "minutes": 18,
+   "ut_mid": "1906-10-26T16:00Z",
+   "fit": 0.8,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1905-10-25",
+   "date_julian": "1905-10-12",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:18",
+   "az": 244.3,
+   "alt": 5.89,
+   "sun_alt": 5.9,
+   "phase": 322.9,
+   "illum": 0.1,
+   "minutes": 18,
+   "ut_mid": "1905-10-25T16:00Z",
+   "fit": 0.84,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1906-10-25",
+   "date_julian": "1906-10-12",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:18",
+   "az": 244.7,
+   "alt": 5.67,
+   "sun_alt": 5.7,
+   "phase": 103.7,
+   "illum": 0.62,
+   "minutes": 16,
+   "ut_mid": "1906-10-25T16:02Z",
+   "fit": 0.84,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1905-10-24",
+   "date_julian": "1905-10-11",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:16",
+   "az": 244.9,
+   "alt": 5.89,
+   "sun_alt": 5.9,
+   "phase": 309.4,
+   "illum": 0.18,
+   "minutes": 12,
+   "ut_mid": "1905-10-24T16:02Z",
+   "fit": 0.87,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1906-10-24",
+   "date_julian": "1906-10-11",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:16",
+   "az": 244.9,
+   "alt": 5.96,
+   "sun_alt": 6.0,
+   "phase": 91.2,
+   "illum": 0.51,
+   "minutes": 12,
+   "ut_mid": "1906-10-24T16:02Z",
+   "fit": 0.88,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1905-10-23",
+   "date_julian": "1905-10-10",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:16",
+   "az": 245.1,
+   "alt": 6.18,
+   "sun_alt": 6.2,
+   "phase": 296.4,
+   "illum": 0.28,
+   "minutes": 10,
+   "ut_mid": "1905-10-23T16:02Z",
+   "fit": 0.89,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1906-10-23",
+   "date_julian": "1906-10-10",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:16",
+   "az": 245.1,
+   "alt": 6.25,
+   "sun_alt": 6.3,
+   "phase": 78.3,
+   "illum": 0.4,
+   "minutes": 10,
+   "ut_mid": "1906-10-23T16:02Z",
+   "fit": 0.91,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1905-10-22",
+   "date_julian": "1905-10-09",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:16",
+   "az": 245.7,
+   "alt": 6.18,
+   "sun_alt": 6.2,
+   "phase": 283.8,
+   "illum": 0.38,
+   "minutes": 8,
+   "ut_mid": "1905-10-22T16:04Z",
+   "fit": 0.92,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1906-10-22",
+   "date_julian": "1906-10-09",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:14",
+   "az": 245.3,
+   "alt": 6.55,
+   "sun_alt": 6.5,
+   "phase": 65.1,
+   "illum": 0.29,
+   "minutes": 6,
+   "ut_mid": "1906-10-22T16:02Z",
+   "fit": 0.93,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1905-10-21",
+   "date_julian": "1905-10-08",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:14",
+   "az": 245.8,
+   "alt": 6.48,
+   "sun_alt": 6.5,
+   "phase": 271.6,
+   "illum": 0.49,
+   "minutes": 4,
+   "ut_mid": "1905-10-21T16:04Z",
+   "fit": 0.96,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1906-10-21",
+   "date_julian": "1906-10-08",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:14",
+   "az": 245.9,
+   "alt": 6.55,
+   "sun_alt": 6.6,
+   "phase": 51.7,
+   "illum": 0.19,
+   "minutes": 4,
+   "ut_mid": "1906-10-21T16:04Z",
+   "fit": 0.96,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  },
+  {
+   "date": "1905-10-20",
+   "date_julian": "1905-10-07",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:14",
+   "az": 246.0,
+   "alt": 6.78,
+   "sun_alt": 6.8,
+   "phase": 259.8,
+   "illum": 0.59,
+   "minutes": 2,
+   "ut_mid": "1905-10-20T16:04Z",
+   "fit": 1.0,
+   "clues_for": [
+    "The Eiffel Tower (completed 1889) is clearly visible on the right skyline."
+   ],
+   "clues_against": [
+    "Trees lining the Quai du Louvre parapet are largely leafless dark silhouettes, indicating late autumn or winter."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 731,
+  "expected_by_chance": 240.07,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 2.0,
+ "confidence": "undatable"
+}

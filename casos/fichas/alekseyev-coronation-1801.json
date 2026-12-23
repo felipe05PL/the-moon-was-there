@@ -1,0 +1,140 @@
+{
+ "id": "alekseyev-coronation-1801",
+ "title": "Illumination on Cathedral Square on the occasion of the coronation of Alexander I",
+ "artist": "Fyodor Alekseyev",
+ "artist_dates": "1753/54-1824",
+ "year_text": "1802 (one source says 1801)",
+ "museum": "State Hermitage Museum, St Petersburg",
+ "page_url": "https://endlesspaintings.blogspot.com/2014/11/illumination-in-sobornaya-square-in-honour-of-emperor-alexanders-coronations-fyodor-alekseyev.html",
+ "image": {
+  "local": "datos/img/casos/alekseyev-coronation-1801.jpg",
+  "commons_file": "Alekseev Illuminciy na Sobornoy pl v chest koronacii Alexandra I.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alekseev_Illuminciy_na_Sobornoy_pl_v_chest_koronacii_Alexandra_I.jpg",
+  "licence": "Public domain (Commons file page)",
+  "credit": "Fyodor Alekseyev, State Hermitage Museum; via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "why_undatable": "The full Moon hangs in the north, where it never stands from Moscow at that height. It was added.",
+ "summary": "The Kremlin is lit up for the coronation of Alexander I in September 1801. We look north across Cathedral Square, and a full Moon hangs above the roofs. From Moscow the Moon never stands in the north at that height. It was added for effect.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "lit_side": "whole disc",
+  "why_phase": "Round disc with grey mottling in the centre, among thin clouds; no terminator.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "South side of Cathedral Square, Moscow Kremlin",
+  "country": "Russia",
+  "observer": {
+   "lat": 55.7501,
+   "lon": 37.6172,
+   "eye_m": 10,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "Faceted Palace and the south front of the Dormition Cathedral on the left, Ivan the Great bell tower and belfry on the right, Archangel Cathedral at the right edge (buildings identified by us). Standpoint and height assumed.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Alekseev_Illuminciy_na_Sobornoy_pl_v_chest_koronacii_Alexandra_I.jpg",
+    "what_it_supports": "image and title",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/relation/7679578",
+    "what_it_supports": "Faceted Palace position",
+    "seen": "data"
+   },
+   {
+    "url": "https://www.openstreetmap.org/relation/1359281",
+    "what_it_supports": "Ivan the Great position",
+    "seen": "data"
+   },
+   {
+    "url": "https://www.openstreetmap.org/relation/1359243",
+    "what_it_supports": "Archangel Cathedral position",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   946
+  ],
+  "target": {
+   "x": 609,
+   "y": 250
+  },
+  "horizon_y": 610,
+  "horizon_how": "Rough estimate from the raised viewpoint.",
+  "azimuth": 12,
+  "azimuth_err": 15,
+  "altitude": 28,
+  "altitude_err": 8,
+  "how": "Heading about 15 deg from the relative positions of the cathedral and bell tower; Moon near the picture centre.",
+  "assumption": true
+ },
+ "window": {
+  "start": "1801-09-20",
+  "end": "1801-10-07",
+  "assumption": true,
+  "why": "Around the coronation of 15 September 1801 Julian (27 September Gregorian; Julian + 12 days in 1801). No source opened gives the exact illumination evenings.",
+  "sources": [
+   {
+    "url": "https://rusmuseumvrm.ru/data/collections/painting/17_19/verne_e._zh._o._koronaciya_aleksandra_i_15_sentyabrya_1801_goda._posle_1826_1836._zh-5973/index.php",
+    "what_it_supports": "coronation on 15 September 1801",
+    "seen": "snippet"
+   },
+   {
+    "url": "https://vimpel-v.com/history_rossia/3298-koronovanie-aleksandra-i.html",
+    "what_it_supports": "Kremlin and Moscow illuminated; popular feast three days after the coronation",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Coronation 15 September 1801 (Julian) = 27 September 1801 (Gregorian). Illumination evenings after it are likely but not documented here.",
+   "independent": true,
+   "source": "https://rusmuseumvrm.ru/data/collections/painting/17_19/verne_e._zh._o._koronaciya_aleksandra_i_15_sentyabrya_1801_goda._posle_1826_1836._zh-5973/index.php"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1802",
+  "source": "https://endlesspaintings.blogspot.com/2014/11/illumination-in-sobornaya-square-in-honour-of-emperor-alexanders-coronations-fyodor-alekseyev.html"
+ },
+ "already_dated": null,
+ "painted_from_nature": "no",
+ "why_nature": "Watercolour with ink, dated after the event, with an astronomically misplaced Moon.",
+ "calendar_note": "Russian sources use the Julian calendar; stored dates are Gregorian.",
+ "assumptions": [
+  "Standpoint and eye level",
+  "Window limits",
+  "The geometric statement about the northern sky is reasoning from Moscow's latitude (55.75 N), not an ephemeris run"
+ ],
+ "weak_points": [
+  "Exact illumination evenings not found",
+  "Hermitage inventory number not found",
+  "Image dimensions and date come from a secondary page, not the Hermitage catalogue"
+ ],
+ "sources": [
+  {
+   "url": "https://endlesspaintings.blogspot.com/2014/11/illumination-in-sobornaya-square-in-honour-of-emperor-alexanders-coronations-fyodor-alekseyev.html",
+   "what_it_supports": "Hermitage, watercolour 36.5 x 50.6 cm, dated 1801, widow's gift 1825",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.gallerix.ru/s/1579989855/N/1584587836/",
+   "what_it_supports": "dated 1802",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Alekseev_Illuminciy_na_Sobornoy_pl_v_chest_koronacii_Alexandra_I.jpg",
+   "what_it_supports": "licence",
+   "seen": "page"
+  }
+ ],
+ "headline": "A full Moon in the north"
+}

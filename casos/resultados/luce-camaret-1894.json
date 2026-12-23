@@ -1,0 +1,824 @@
+{
+ "id": "luce-camaret-1894",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 48.2785,
+  "lon": -4.5965,
+  "start": "1893-06-11",
+  "end": "1894-10-31",
+  "body": "moon",
+  "az": 70,
+  "az_tol": 23.09823772597319,
+  "alt": [
+   3.0,
+   15.0
+  ],
+  "phase": 270,
+  "phase_tol": 22,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "spot_shift_deg": [
+   11.6,
+   0.0
+  ]
+ },
+ "n_sky_only": 35,
+ "n_after_clues": 18,
+ "lunations": [
+  [
+   "1893-07-07",
+   "1893-07-08"
+  ],
+  [
+   "1893-08-03",
+   "1893-08-04",
+   "1893-08-05"
+  ],
+  [
+   "1893-09-01",
+   "1893-09-02",
+   "1893-09-03",
+   "1893-09-05"
+  ],
+  [
+   "1894-06-27",
+   "1894-06-28"
+  ],
+  [
+   "1894-08-22",
+   "1894-08-23",
+   "1894-08-24"
+  ],
+  [
+   "1894-09-20",
+   "1894-09-21",
+   "1894-09-22",
+   "1894-09-24"
+  ]
+ ],
+ "runs": [
+  [
+   "1893-07-07",
+   "1893-07-08",
+   2
+  ],
+  [
+   "1893-08-03",
+   "1893-08-05",
+   3
+  ],
+  [
+   "1893-09-01",
+   "1893-09-05",
+   4
+  ],
+  [
+   "1894-06-27",
+   "1894-06-28",
+   2
+  ],
+  [
+   "1894-08-22",
+   "1894-08-24",
+   3
+  ],
+  [
+   "1894-09-20",
+   "1894-09-24",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1893-09-01",
+   "date_julian": "1893-08-20",
+   "lmt_start": "21:10",
+   "lmt_mid": "21:50",
+   "lmt_end": "22:28",
+   "az": 70.4,
+   "alt": 8.91,
+   "sun_alt": -26.5,
+   "phase": 250.5,
+   "illum": 0.67,
+   "minutes": 80,
+   "ut_mid": "1893-09-01T22:08Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-08-05",
+   "date_julian": "1893-07-24",
+   "lmt_start": "23:08",
+   "lmt_mid": "23:48",
+   "lmt_end": "00:26",
+   "az": 68.5,
+   "alt": 8.92,
+   "sun_alt": -24.4,
+   "phase": 280.8,
+   "illum": 0.41,
+   "minutes": 80,
+   "ut_mid": "1893-08-06T00:06Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-08-22",
+   "date_julian": "1894-08-10",
+   "lmt_start": "21:28",
+   "lmt_mid": "22:06",
+   "lmt_end": "22:44",
+   "az": 71.9,
+   "alt": 8.78,
+   "sun_alt": -24.3,
+   "phase": 253.7,
+   "illum": 0.64,
+   "minutes": 78,
+   "ut_mid": "1894-08-22T22:24Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-08-23",
+   "date_julian": "1894-08-11",
+   "lmt_start": "21:56",
+   "lmt_mid": "22:36",
+   "lmt_end": "23:16",
+   "az": 65.0,
+   "alt": 8.8,
+   "sun_alt": -27.1,
+   "phase": 266.4,
+   "illum": 0.53,
+   "minutes": 82,
+   "ut_mid": "1894-08-23T22:54Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-08-04",
+   "date_julian": "1893-07-23",
+   "lmt_start": "22:42",
+   "lmt_mid": "23:20",
+   "lmt_end": "23:56",
+   "az": 76.4,
+   "alt": 9.0,
+   "sun_alt": -23.4,
+   "phase": 267.4,
+   "illum": 0.52,
+   "minutes": 76,
+   "ut_mid": "1893-08-04T23:38Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-09-02",
+   "date_julian": "1893-08-21",
+   "lmt_start": "21:42",
+   "lmt_mid": "22:24",
+   "lmt_end": "23:04",
+   "az": 63.7,
+   "alt": 8.85,
+   "sun_alt": -29.9,
+   "phase": 264.0,
+   "illum": 0.55,
+   "minutes": 84,
+   "ut_mid": "1893-09-02T22:42Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-09-20",
+   "date_julian": "1894-09-08",
+   "lmt_start": "20:32",
+   "lmt_mid": "21:14",
+   "lmt_end": "21:56",
+   "az": 61.0,
+   "alt": 8.71,
+   "sun_alt": -29.6,
+   "phase": 249.0,
+   "illum": 0.68,
+   "minutes": 86,
+   "ut_mid": "1894-09-20T21:32Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-09-24",
+   "date_julian": "1894-09-12",
+   "lmt_start": "23:32",
+   "lmt_mid": "00:16",
+   "lmt_end": "01:00",
+   "az": 60.2,
+   "alt": 8.73,
+   "sun_alt": -41.5,
+   "phase": 289.9,
+   "illum": 0.33,
+   "minutes": 90,
+   "ut_mid": "1894-09-24T00:34Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-08-24",
+   "date_julian": "1894-08-12",
+   "lmt_start": "22:34",
+   "lmt_mid": "23:16",
+   "lmt_end": "23:58",
+   "az": 59.9,
+   "alt": 8.77,
+   "sun_alt": -29.5,
+   "phase": 279.6,
+   "illum": 0.42,
+   "minutes": 86,
+   "ut_mid": "1894-08-24T23:34Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-09-03",
+   "date_julian": "1893-08-22",
+   "lmt_start": "22:26",
+   "lmt_mid": "23:10",
+   "lmt_end": "23:52",
+   "az": 59.4,
+   "alt": 8.95,
+   "sun_alt": -33.1,
+   "phase": 277.6,
+   "illum": 0.43,
+   "minutes": 88,
+   "ut_mid": "1893-09-03T23:28Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-09-05",
+   "date_julian": "1893-08-24",
+   "lmt_start": "23:22",
+   "lmt_mid": "00:06",
+   "lmt_end": "00:50",
+   "az": 57.7,
+   "alt": 8.73,
+   "sun_alt": -34.5,
+   "phase": 291.4,
+   "illum": 0.32,
+   "minutes": 90,
+   "ut_mid": "1893-09-05T00:24Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-09-21",
+   "date_julian": "1894-09-09",
+   "lmt_start": "21:18",
+   "lmt_mid": "22:02",
+   "lmt_end": "22:46",
+   "az": 57.7,
+   "alt": 8.71,
+   "sun_alt": -35.3,
+   "phase": 262.3,
+   "illum": 0.57,
+   "minutes": 90,
+   "ut_mid": "1894-09-21T22:20Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-09-22",
+   "date_julian": "1894-09-10",
+   "lmt_start": "22:18",
+   "lmt_mid": "23:04",
+   "lmt_end": "23:48",
+   "az": 57.5,
+   "alt": 8.83,
+   "sun_alt": -40.2,
+   "phase": 275.9,
+   "illum": 0.45,
+   "minutes": 92,
+   "ut_mid": "1894-09-22T23:22Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-07-08",
+   "date_julian": "1893-06-26",
+   "lmt_start": "00:16",
+   "lmt_mid": "00:54",
+   "lmt_end": "01:30",
+   "az": 82.9,
+   "alt": 9.1,
+   "sun_alt": -17.9,
+   "phase": 284.5,
+   "illum": 0.37,
+   "minutes": 76,
+   "ut_mid": "1893-07-08T01:12Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-06-28",
+   "date_julian": "1894-06-16",
+   "lmt_start": "00:40",
+   "lmt_mid": "01:16",
+   "lmt_end": "01:52",
+   "az": 83.3,
+   "alt": 8.91,
+   "sun_alt": -16.0,
+   "phase": 289.8,
+   "illum": 0.33,
+   "minutes": 74,
+   "ut_mid": "1894-06-28T01:34Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-08-03",
+   "date_julian": "1893-07-22",
+   "lmt_start": "22:22",
+   "lmt_mid": "22:58",
+   "lmt_end": "23:34",
+   "az": 85.3,
+   "alt": 8.98,
+   "sun_alt": -22.2,
+   "phase": 254.4,
+   "illum": 0.63,
+   "minutes": 74,
+   "ut_mid": "1893-08-03T23:16Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-07-07",
+   "date_julian": "1893-06-25",
+   "lmt_start": "23:58",
+   "lmt_mid": "00:18",
+   "lmt_end": "00:38",
+   "az": 89.4,
+   "alt": 6.32,
+   "sun_alt": -18.5,
+   "phase": 271.3,
+   "illum": 0.49,
+   "minutes": 42,
+   "ut_mid": "1893-07-07T00:36Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-06-27",
+   "date_julian": "1894-06-15",
+   "lmt_start": "00:24",
+   "lmt_mid": "00:44",
+   "lmt_end": "01:02",
+   "az": 89.7,
+   "alt": 6.47,
+   "sun_alt": -17.3,
+   "phase": 277.4,
+   "illum": 0.44,
+   "minutes": 40,
+   "ut_mid": "1894-06-27T01:02Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Brittany stay documented for summer 1893.",
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-07-27",
+   "date_julian": "1894-07-15",
+   "lmt_start": "23:26",
+   "lmt_mid": "00:06",
+   "lmt_end": "00:44",
+   "az": 70.0,
+   "alt": 9.09,
+   "sun_alt": -21.9,
+   "phase": 284.2,
+   "illum": 0.38,
+   "minutes": 80,
+   "ut_mid": "1894-07-27T00:24Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Brittany stay documented for summer 1893."
+   ],
+   "clues_against": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ]
+  },
+  {
+   "date": "1893-11-28",
+   "date_julian": "1893-11-16",
+   "lmt_start": "21:50",
+   "lmt_mid": "22:30",
+   "lmt_end": "23:10",
+   "az": 71.7,
+   "alt": 8.85,
+   "sun_alt": -58.7,
+   "phase": 251.9,
+   "illum": 0.66,
+   "minutes": 82,
+   "ut_mid": "1893-11-28T22:48Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1894-10-23",
+   "date_julian": "1894-10-11",
+   "lmt_start": "00:04",
+   "lmt_mid": "00:44",
+   "lmt_end": "01:24",
+   "az": 71.5,
+   "alt": 8.86,
+   "sun_alt": -50.7,
+   "phase": 286.5,
+   "illum": 0.36,
+   "minutes": 82,
+   "ut_mid": "1894-10-23T01:02Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1893-10-31",
+   "date_julian": "1893-10-19",
+   "lmt_start": "22:44",
+   "lmt_mid": "23:26",
+   "lmt_end": "00:06",
+   "az": 66.6,
+   "alt": 8.84,
+   "sun_alt": -55.7,
+   "phase": 270.6,
+   "illum": 0.5,
+   "minutes": 84,
+   "ut_mid": "1893-10-31T23:44Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1893-11-02",
+   "date_julian": "1893-10-21",
+   "lmt_start": "00:04",
+   "lmt_mid": "00:44",
+   "lmt_end": "01:22",
+   "az": 74.4,
+   "alt": 8.99,
+   "sun_alt": -54.0,
+   "phase": 283.9,
+   "illum": 0.38,
+   "minutes": 80,
+   "ut_mid": "1893-11-02T01:02Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1894-10-21",
+   "date_julian": "1894-10-09",
+   "lmt_start": "22:42",
+   "lmt_mid": "23:24",
+   "lmt_end": "00:04",
+   "az": 64.2,
+   "alt": 8.89,
+   "sun_alt": -52.2,
+   "phase": 272.6,
+   "illum": 0.48,
+   "minutes": 84,
+   "ut_mid": "1894-10-21T23:42Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1893-10-04",
+   "date_julian": "1893-09-22",
+   "lmt_start": "23:36",
+   "lmt_mid": "00:20",
+   "lmt_end": "01:02",
+   "az": 62.5,
+   "alt": 8.9,
+   "sun_alt": -45.3,
+   "phase": 288.1,
+   "illum": 0.34,
+   "minutes": 88,
+   "ut_mid": "1893-10-04T00:38Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1894-07-25",
+   "date_julian": "1894-07-13",
+   "lmt_start": "23:02",
+   "lmt_mid": "23:40",
+   "lmt_end": "00:16",
+   "az": 77.7,
+   "alt": 9.0,
+   "sun_alt": -21.5,
+   "phase": 271.5,
+   "illum": 0.49,
+   "minutes": 76,
+   "ut_mid": "1894-07-25T23:58Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Brittany stay documented for summer 1893."
+   ],
+   "clues_against": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ]
+  },
+  {
+   "date": "1893-10-30",
+   "date_julian": "1893-10-18",
+   "lmt_start": "21:24",
+   "lmt_mid": "22:08",
+   "lmt_end": "22:52",
+   "az": 60.8,
+   "alt": 8.71,
+   "sun_alt": -50.2,
+   "phase": 256.8,
+   "illum": 0.61,
+   "minutes": 90,
+   "ut_mid": "1893-10-30T22:26Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1893-11-29",
+   "date_julian": "1893-11-17",
+   "lmt_start": "23:10",
+   "lmt_mid": "23:48",
+   "lmt_end": "00:26",
+   "az": 80.4,
+   "alt": 8.93,
+   "sun_alt": -63.2,
+   "phase": 265.3,
+   "illum": 0.54,
+   "minutes": 78,
+   "ut_mid": "1893-11-30T00:06Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1894-10-20",
+   "date_julian": "1894-10-08",
+   "lmt_start": "21:22",
+   "lmt_mid": "22:06",
+   "lmt_end": "22:50",
+   "az": 59.1,
+   "alt": 8.75,
+   "sun_alt": -46.7,
+   "phase": 258.7,
+   "illum": 0.6,
+   "minutes": 90,
+   "ut_mid": "1894-10-20T22:24Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1893-10-02",
+   "date_julian": "1893-09-20",
+   "lmt_start": "22:20",
+   "lmt_mid": "23:06",
+   "lmt_end": "23:50",
+   "az": 58.6,
+   "alt": 8.84,
+   "sun_alt": -44.4,
+   "phase": 274.4,
+   "illum": 0.46,
+   "minutes": 92,
+   "ut_mid": "1893-10-02T23:24Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1893-10-01",
+   "date_julian": "1893-09-19",
+   "lmt_start": "21:16",
+   "lmt_mid": "22:00",
+   "lmt_end": "22:44",
+   "az": 57.7,
+   "alt": 8.79,
+   "sun_alt": -39.1,
+   "phase": 260.6,
+   "illum": 0.58,
+   "minutes": 90,
+   "ut_mid": "1893-10-01T22:18Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1894-07-24",
+   "date_julian": "1894-07-12",
+   "lmt_start": "22:44",
+   "lmt_mid": "23:20",
+   "lmt_end": "23:56",
+   "az": 86.2,
+   "alt": 8.89,
+   "sun_alt": -20.7,
+   "phase": 259.2,
+   "illum": 0.59,
+   "minutes": 74,
+   "ut_mid": "1894-07-24T23:38Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Brittany stay documented for summer 1893."
+   ],
+   "clues_against": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ]
+  },
+  {
+   "date": "1893-12-01",
+   "date_julian": "1893-11-19",
+   "lmt_start": "00:26",
+   "lmt_mid": "00:54",
+   "lmt_end": "01:20",
+   "az": 88.2,
+   "alt": 7.58,
+   "sun_alt": -60.3,
+   "phase": 278.2,
+   "illum": 0.43,
+   "minutes": 56,
+   "ut_mid": "1893-12-01T01:12Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1893-12-28",
+   "date_julian": "1893-12-16",
+   "lmt_start": "23:26",
+   "lmt_mid": "23:36",
+   "lmt_end": "23:44",
+   "az": 91.4,
+   "alt": 4.79,
+   "sun_alt": -64.2,
+   "phase": 258.3,
+   "illum": 0.6,
+   "minutes": 20,
+   "ut_mid": "1893-12-28T23:54Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  },
+  {
+   "date": "1893-12-02",
+   "date_julian": "1893-11-20",
+   "lmt_start": "01:38",
+   "lmt_mid": "01:40",
+   "lmt_end": "01:40",
+   "az": 92.9,
+   "alt": 3.46,
+   "sun_alt": -55.5,
+   "phase": 290.5,
+   "illum": 0.33,
+   "minutes": 4,
+   "ut_mid": "1893-12-02T01:58Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Luce was held in Mazas prison, Paris, from early July to 17 August 1894, so he was not at Camaret then."
+   ],
+   "clues_against": [
+    "Brittany stay documented for summer 1893."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 60,
+  "expected_by_chance": 21.56,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.39,
+ "confidence": "shortlist"
+}

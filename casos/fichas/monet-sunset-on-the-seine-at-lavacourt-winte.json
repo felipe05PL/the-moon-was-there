@@ -1,0 +1,123 @@
+{
+ "id": "monet-sunset-on-the-seine-at-lavacourt-winte",
+ "wikidata": "Q50818703",
+ "title": "Sunset on the Seine at Lavacourt, Winter Effect",
+ "artist": "Claude Monet",
+ "year_text": "1880",
+ "museum": "Petit Palais, Musée des Beaux-Arts de la Ville de Paris",
+ "page_url": "https://fr.wikipedia.org/wiki/Soleil_couchant_sur_la_Seine,_effet_d%27hiver",
+ "image": {
+  "local": "datos/img/1280/03/Q50818703.jpg",
+  "commons_file": "Claude Monet - Soleil couchant sur la Seine à Lavacourt, effet d'hiver - PPP439 - Musée des Beaux-Arts de la ville de Paris.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Soleil_couchant_sur_la_Seine_à_Lavacourt,_effet_d'hiver_-_PPP439_-_Musée_des_Beaux-Arts_de_la_ville_de_Paris.jpg",
+  "licence": "Public domain",
+  "credit": "Petit Palais, Musée des Beaux-Arts de la Ville de Paris, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Monet painted this large winter sunset over Lavacourt (W576, Petit Palais) during the 1879–1880 winter at Vétheuil, preparing it in his studio from smaller outdoor studies for the 1880 Paris Salon. Because the canvas was worked up in the studio and Monet's exact spot along the Vétheuil bank across the narrow Seine is uncertain by several hundred meters, the Sun's direction cannot narrow down a single date.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small distinct orange-red circular solar disc low above the hazy blue-grey village rooftops of Lavacourt, casting a vertical broken orange reflection down the open water of the Seine. WikiArt 256x256 image is horizontally squashed from the 100x150 cm (100x152 cm) canvas."
+ },
+ "source_batch": "R02-monet-costa",
+ "site": {
+  "place": "Right bank of the Seine at Vétheuil (or studio boat / nearby Île Saint-Martin), looking across to Lavacourt, France",
+  "observer": {
+   "lat": 49.065,
+   "lon": 1.702,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Monet lived at 16 Avenue Claude Monet in Vétheuil (49.0663, 1.6988) from 1878 to 1881 and painted across the Seine southwest/west-southwest toward the hamlet of Lavacourt from the Vétheuil bank, nearby islets, or his studio boat.",
+  "sources": [
+   {
+    "url": "https://www.muma-lehavre.fr/fr/collections/oeuvres-commentees/impressionnisme/monet-soleil-dhiver-lavacourt",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   856
+  ],
+  "target": {
+   "x": 600.0,
+   "y": 351.1
+  },
+  "horizon_y": 428.0,
+  "azimuth": 240.0,
+  "azimuth_err": 22.0,
+  "how": "Great-circle bearing across the Seine from Vétheuil right bank (49.065, 1.702) toward Lavacourt (49.0629, 1.6948) is ~246 deg, but shifting Monet's spot ~300-400 m along the Vétheuil shoreline or Monet's house (49.0663, 1.6988 -> 218 deg) shifts the bearing by >20 deg.",
+  "altitude": 3.0,
+  "altitude_err": 2.0
+ },
+ "window": {
+  "start": "1879-12-01",
+  "end": "1880-03-20",
+  "why": "Part of Monet's winter 1879-1880 Vétheuil/Lavacourt campaign (Wildenstein W576, Inv. PPP439), with bare winter trees and large 100x150 cm Salon-scale canvas prepared ahead of the Paris Salon of 1880 submission deadline in March 1880.",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Soleil_couchant_sur_la_Seine,_effet_d%27hiver",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q50818703",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Bare winter deciduous trees and bushes on the foreground riverbanks/islets indicate winter (December to March).",
+   "source": "https://fr.wikipedia.org/wiki/Soleil_couchant_sur_la_Seine,_effet_d%27hiver",
+   "supports": {
+    "months": [
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Large 100x150 cm (100x152 cm) exhibition canvas (W576, PPP439) prepared in Monet's Vétheuil studio from smaller plein-air winter studies in connection with his 1880 Paris Salon submission.",
+   "source": "https://fr.wikipedia.org/wiki/Soleil_couchant_sur_la_Seine,_effet_d%27hiver",
+   "supports": {
+    "after": "1879-12-01",
+    "before": "1880-03-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Open water with two small boats and no solid ice pack suggests either pre-freeze or post-débâcle (after 5 January 1880) conditions, or studio synthesis.",
+   "source": "https://www.muma-lehavre.fr/fr/collections/oeuvres-commentees/impressionnisme/monet-soleil-dhiver-lavacourt",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Large 100x150 cm exhibition canvas worked up in the Vétheuil studio from plein-air studies (W574/W575), so the Sun's exact placement may be compositional.",
+  "Across a ~500-600 m river channel, a 300-400 m uncertainty in Monet's exact riverbank/boat viewpoint shifts the azimuth to Lavacourt by more than 20 degrees.",
+  "No individual Lavacourt buildings can be mapped with pinpoint coordinates in the misty horizon.",
+  "WikiArt image (256x256) is horizontally squashed from 100x150 cm."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://fr.wikipedia.org/wiki/Soleil_couchant_sur_la_Seine,_effet_d%27hiver",
+   "what_it_supports": "Petit Palais catalogue details (PPP439, W576, 100x152 cm), 1880 Salon studio preparation context"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q50818703",
+   "what_it_supports": "Wikidata record for Sunset on the Seine at Lavacourt, Winter Effect (W576)"
+  },
+  {
+   "url": "https://www.muma-lehavre.fr/fr/collections/oeuvres-commentees/impressionnisme/monet-soleil-dhiver-lavacourt",
+   "what_it_supports": "Context on Monet's 1879-1880 winter views looking southwest from Vétheuil across the Seine toward Lavacourt"
+  }
+ ],
+ "why_undatable": "Monet enlarged this scene in the studio from smaller studies of the winter of 1880, and his spot on the bank is known only to a few hundred metres.",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

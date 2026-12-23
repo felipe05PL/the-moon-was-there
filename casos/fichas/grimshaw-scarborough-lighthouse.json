@@ -1,0 +1,154 @@
+{
+ "id": "grimshaw-scarborough-lighthouse",
+ "title": "The Lighthouse at Scarborough",
+ "artist": "John Atkinson Grimshaw",
+ "artist_dates": "1836-1893",
+ "year_text": "1877",
+ "museum": "Private collection",
+ "page_url": "https://www.artchive.com/artwork/the-lighthouse-at-scarborough-john-atkinson-grimshaw/",
+ "image": {
+  "local": "datos/img/casos/grimshaw-scarborough-lighthouse.jpg",
+  "page": "https://www.artchive.com/artwork/the-lighthouse-at-scarborough-john-atkinson-grimshaw/",
+  "licence": "Public domain painting (artist died 1893); reproduction from Artchive, no licence statement checked",
+  "credit": "Reproduction via Artchive"
+ },
+ "category": "site",
+ "summary": "Boats lie on the wet sand at low tide beside Scarborough's harbour lighthouse, under a small round Moon. The lighthouse and pier are real and still mapped, so the viewer was looking roughly east, towards a Moon over the sea.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "lit_side": "whole disc (very small, 30 px)",
+  "why_phase": "Small pale round disc with no terminator visible; a gibbous Moon cannot be excluded.",
+  "light": "dusk_or_night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Sands west of Scarborough harbour, looking east to Vincent Pier",
+  "country": "England",
+  "observer": {
+   "lat": 54.28176,
+   "lon": -0.3913,
+   "eye_m": 4
+  },
+  "certainty": "probable",
+  "how_identified": "The tall harbour lighthouse with the keeper's accommodation block beside it (built 1843, raised 1850) and a stone pier end to its right. Open sea on the right puts the viewer west of the harbour. Distance on the sand is assumed.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Scarborough_Pier_Lighthouse",
+    "what_it_supports": "lighthouse on Vincent Pier, 16 m tall from 1843, adjoining accommodation",
+    "seen": "page"
+   },
+   {
+    "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.3960,54.2790,-0.3850,54.2845",
+    "what_it_supports": "lighthouse and pier coordinates",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.artchive.com/artwork/the-lighthouse-at-scarborough-john-atkinson-grimshaw/",
+    "what_it_supports": "title and image",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1069,
+   682
+  ],
+  "target": {
+   "x": 743,
+   "y": 137
+  },
+  "horizon_y": 465,
+  "horizon_how": "assumption: eye level of the figures on the sand and the distant waterline, about 10 px uncertainty",
+  "azimuth": 96,
+  "azimuth_err": 10,
+  "altitude": 15,
+  "altitude_err": 6,
+  "how": "Lighthouse (x 495) and the pier end (x 750, taken as the south-east corner of Vincent Pier), with the 16 m tower for scale: the Moon stands almost above the pier end, azimuth 95-97 deg for viewpoints that fit. Altitude runs from 7 to 27 deg with the unknown distance; 12-17 deg for a normal 40-57 deg field of view.",
+  "landmarks_crosscheck": [
+   {
+    "name": "Scarborough lighthouse",
+    "x": 495,
+    "lat": 54.28188,
+    "lon": -0.38993,
+    "source": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.3960,54.2790,-0.3850,54.2845"
+   },
+   {
+    "name": "Vincent Pier, south-east corner (identification of the pier end)",
+    "x": 750,
+    "lat": 54.28164,
+    "lon": -0.38946,
+    "source": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.3960,54.2790,-0.3850,54.2845",
+    "assumption": true
+   }
+  ]
+ },
+ "window": {
+  "start": "1876-01-01",
+  "end": "1877-12-31",
+  "why": "Signed and dated 1877; the year before is allowed.",
+  "sources": [
+   {
+    "url": "https://bridgemanimages.com/it/grimshaw/the-lighthouse-at-scarborough-1877-oil-on-card/oil-on-card/asset/398999",
+    "what_it_supports": "title with date 1877, oil on card, private collection",
+    "seen": "snippet"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Low tide: a boat sits aground and people stand on wet sand (if taken literally).",
+   "independent": true,
+   "source": "image"
+  },
+  {
+   "text": "No foliage and no clock face, so no season or hour from the picture.",
+   "independent": true,
+   "source": "image"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1877",
+  "source": "https://bridgemanimages.com/it/grimshaw/the-lighthouse-at-scarborough-1877-oil-on-card/oil-on-card/asset/398999"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "No letter or diary found.",
+ "assumptions": [
+  "Pier end is Vincent Pier's corner",
+  "Pier outline in 1877 matches today's",
+  "Observer distance about 110 m",
+  "Phase full",
+  "Moon placed faithfully"
+ ],
+ "weak_points": [
+  "The pier end could be another pier, which would change the direction",
+  "Altitude depends on an assumed distance",
+  "The tower was damaged and rebuilt after 1914; proportions rest on the 1843 height",
+  "Grimshaw often placed Moons for effect"
+ ],
+ "sources": [
+  {
+   "url": "https://www.artchive.com/artwork/the-lighthouse-at-scarborough-john-atkinson-grimshaw/",
+   "what_it_supports": "image",
+   "seen": "page"
+  },
+  {
+   "url": "https://bridgemanimages.com/it/grimshaw/the-lighthouse-at-scarborough-1877-oil-on-card/oil-on-card/asset/398999",
+   "what_it_supports": "date and medium",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Scarborough_Pier_Lighthouse",
+   "what_it_supports": "lighthouse history",
+   "seen": "page"
+  },
+  {
+   "url": "https://api.openstreetmap.org/api/0.6/map.json?bbox=-0.3960,54.2790,-0.3850,54.2845",
+   "what_it_supports": "coordinates",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "The lighthouse gives a rough direction, but nothing gives the season: 25 nights in two years fit."
+}

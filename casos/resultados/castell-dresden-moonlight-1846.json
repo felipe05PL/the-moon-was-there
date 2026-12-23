@@ -1,0 +1,328 @@
+{
+ "id": "castell-dresden-moonlight-1846",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 51.0645,
+  "lon": 13.7245,
+  "start": "1845-01-01",
+  "end": "1846-12-31",
+  "body": "moon",
+  "az": 136.6,
+  "az_tol": 4.272001872658765,
+  "alt": [
+   4.89201275920311,
+   9.90798724079689
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 136.6,
+  "alt": 7.4,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.19,
+  "scale_px_per_deg": 31.85,
+  "field_of_view_deg": 38.6,
+  "residuals_deg": [
+   0.07,
+   -0.14,
+   -0.11,
+   -0.16,
+   0.35
+  ],
+  "n_landmarks": 5
+ },
+ "n_sky_only": 11,
+ "n_after_clues": 8,
+ "lunations": [
+  [
+   "1845-05-21",
+   "1845-05-22"
+  ],
+  [
+   "1845-06-20",
+   "1845-06-21"
+  ],
+  [
+   "1846-05-11",
+   "1846-05-12"
+  ],
+  [
+   "1846-06-09",
+   "1846-06-10"
+  ]
+ ],
+ "runs": [
+  [
+   "1845-05-21",
+   "1845-05-22",
+   2
+  ],
+  [
+   "1845-06-20",
+   "1845-06-21",
+   2
+  ],
+  [
+   "1846-05-11",
+   "1846-05-12",
+   2
+  ],
+  [
+   "1846-06-09",
+   "1846-06-10",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1845-05-21",
+   "date_julian": "1845-05-09",
+   "lmt_start": "20:40",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:22",
+   "az": 136.8,
+   "alt": 7.21,
+   "sun_alt": -8.5,
+   "phase": 182.4,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1845-05-21T20:07Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Signed with ligature monogram and dated 1846 lower right.",
+    "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does…",
+    "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1846-06-09",
+   "date_julian": "1846-05-28",
+   "lmt_start": "21:06",
+   "lmt_mid": "21:16",
+   "lmt_end": "21:26",
+   "az": 138.5,
+   "alt": 8.71,
+   "sun_alt": -7.2,
+   "phase": 182.7,
+   "illum": 1.0,
+   "minutes": 22,
+   "ut_mid": "1846-06-09T20:21Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Signed with ligature monogram and dated 1846 lower right.",
+    "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does…",
+    "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1846-05-12",
+   "date_julian": "1846-04-30",
+   "lmt_start": "22:02",
+   "lmt_mid": "22:22",
+   "lmt_end": "22:40",
+   "az": 136.5,
+   "alt": 8.0,
+   "sun_alt": -17.2,
+   "phase": 201.2,
+   "illum": 0.97,
+   "minutes": 40,
+   "ut_mid": "1846-05-12T21:27Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Signed with ligature monogram and dated 1846 lower right.",
+    "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does…",
+    "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-06-20",
+   "date_julian": "1845-06-08",
+   "lmt_start": "21:32",
+   "lmt_mid": "21:50",
+   "lmt_end": "22:08",
+   "az": 136.1,
+   "alt": 7.98,
+   "sun_alt": -9.5,
+   "phase": 192.9,
+   "illum": 0.99,
+   "minutes": 38,
+   "ut_mid": "1845-06-20T20:55Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Signed with ligature monogram and dated 1846 lower right.",
+    "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does…",
+    "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-05-22",
+   "date_julian": "1845-05-10",
+   "lmt_start": "21:50",
+   "lmt_mid": "22:06",
+   "lmt_end": "22:22",
+   "az": 137.3,
+   "alt": 6.6,
+   "sun_alt": -13.9,
+   "phase": 197.1,
+   "illum": 0.98,
+   "minutes": 34,
+   "ut_mid": "1845-05-22T21:11Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Signed with ligature monogram and dated 1846 lower right.",
+    "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does…",
+    "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1846-06-10",
+   "date_julian": "1846-05-29",
+   "lmt_start": "21:48",
+   "lmt_mid": "22:06",
+   "lmt_end": "22:22",
+   "az": 136.1,
+   "alt": 8.28,
+   "sun_alt": -11.3,
+   "phase": 196.8,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1846-06-10T21:11Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Signed with ligature monogram and dated 1846 lower right.",
+    "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does…",
+    "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1846-05-11",
+   "date_julian": "1846-04-29",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:20",
+   "lmt_end": "21:30",
+   "az": 134.9,
+   "alt": 8.69,
+   "sun_alt": -12.4,
+   "phase": 187.6,
+   "illum": 1.0,
+   "minutes": 24,
+   "ut_mid": "1846-05-11T20:25Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Signed with ligature monogram and dated 1846 lower right.",
+    "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does…",
+    "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-06-21",
+   "date_julian": "1845-06-09",
+   "lmt_start": "22:40",
+   "lmt_mid": "22:42",
+   "lmt_end": "22:42",
+   "az": 132.9,
+   "alt": 9.71,
+   "sun_alt": -12.9,
+   "phase": 207.6,
+   "illum": 0.94,
+   "minutes": 4,
+   "ut_mid": "1845-06-21T21:47Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Signed with ligature monogram and dated 1846 lower right.",
+    "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does…",
+    "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-04-23",
+   "date_julian": "1845-04-11",
+   "lmt_start": "22:00",
+   "lmt_mid": "22:18",
+   "lmt_end": "22:36",
+   "az": 136.1,
+   "alt": 8.0,
+   "sun_alt": -22.1,
+   "phase": 201.6,
+   "illum": 0.97,
+   "minutes": 38,
+   "ut_mid": "1845-04-23T21:23Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Signed with ligature monogram and dated 1846 lower right.",
+    "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does…"
+   ],
+   "clues_against": [
+    "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year."
+   ]
+  },
+  {
+   "date": "1846-04-13",
+   "date_julian": "1846-04-01",
+   "lmt_start": "22:26",
+   "lmt_mid": "22:30",
+   "lmt_end": "22:34",
+   "az": 133.2,
+   "alt": 9.36,
+   "sun_alt": -26.2,
+   "phase": 206.2,
+   "illum": 0.95,
+   "minutes": 10,
+   "ut_mid": "1846-04-13T21:35Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Signed with ligature monogram and dated 1846 lower right.",
+    "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does…"
+   ],
+   "clues_against": [
+    "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year."
+   ]
+  },
+  {
+   "date": "1845-04-22",
+   "date_julian": "1845-04-10",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:12",
+   "az": 132.8,
+   "alt": 9.6,
+   "sun_alt": -16.3,
+   "phase": 187.3,
+   "illum": 1.0,
+   "minutes": 6,
+   "ut_mid": "1845-04-22T20:15Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Signed with ligature monogram and dated 1846 lower right.",
+    "The First Semperoper (Royal Court Theatre, opened April 1841) is visible just right of the Hausmannsturm, while the Marienbrücke (begun 1846, opened 1852) does…"
+   ],
+   "clues_against": [
+    "Dense leafy trees on the right shore, grassy riverbank, and boatmen/fishermen active on the water at night suggest the warmer months of the year."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 115,
+  "expected_by_chance": 11.56,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 2.0,
+ "confidence": "shortlist"
+}

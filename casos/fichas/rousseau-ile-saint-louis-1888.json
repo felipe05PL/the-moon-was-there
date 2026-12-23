@@ -1,0 +1,183 @@
+{
+ "id": "rousseau-ile-saint-louis-1888",
+ "title": "View of the Île Saint-Louis Seen from the Port Saint-Nicolas (Evening) (Japanese title: ... the Île de la Cité)",
+ "artist": "Henri Rousseau",
+ "artist_dates": "1844-1910",
+ "year_text": "c. 1888 (c. 1887-88)",
+ "museum": "Setagaya Art Museum, Tokyo",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_View_of_Ile_Saint-Louis,_Near_Port_Saint-Nicolas,_Evening.jpg",
+ "image": {
+  "local": "datos/img/casos/rousseau-ile-saint-louis-1888.jpg",
+  "commons_file": "Henri Rousseau - View of Ile Saint-Louis, Near Port Saint-Nicolas, Evening.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_View_of_Ile_Saint-Louis,_Near_Port_Saint-Nicolas,_Evening.jpg",
+  "licence": "Public domain",
+  "credit": "Henri Rousseau, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A full Moon shines at dusk over the Seine by the Louvre quay, with the Pont des Arts and, behind it, the Sainte-Chapelle spire and the towers of Notre-Dame. These landmarks give the direction of the Moon, but Rousseau painted freely and the exact evening is only loosely limited.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk",
+  "lit_side": "none visible (full disc)",
+  "why_phase": "Round disc in a pale evening sky; street lamps lit and reflected in the river.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Paris, Port Saint-Nicolas (today Port du Louvre), downstream end, looking upstream past the Pont des Arts",
+  "country": "France",
+  "observer": {
+   "lat": 48.86,
+   "lon": 2.3328,
+   "eye_m": 32
+  },
+  "certainty": "probable",
+  "how_identified": "The title names the quay. The iron footbridge is the Pont des Arts; behind it are the Sainte-Chapelle spire, the two Notre-Dame towers and its flèche, so the island seen is the Île de la Cité. Position along the quay solved from these and both bridge ends (eye height assumed).",
+  "sources": [
+   {
+    "url": "https://toyokeizai.net/articles/-/20248?display=b",
+    "what_it_supports": "Japanese caption: Cité seen from Port Saint-Nicolas, c.1887-88, Setagaya Art Museum",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/54201553",
+    "what_it_supports": "Port du Louvre quay",
+    "seen": "api"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/19727160",
+    "what_it_supports": "Pont des Arts",
+    "seen": "api"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1243,
+   1024
+  ],
+  "target": {
+   "x": 517,
+   "y": 369
+  },
+  "horizon_y": 620,
+  "horizon_how": "assumption: the level implied by the true heights of the spires and towers, about the bridge deck (foreground figures would put it higher, near y 530)",
+  "landmarks": [
+   {
+    "name": "Sainte-Chapelle spire",
+    "x": 819,
+    "y": 430,
+    "lat": 48.855352,
+    "lon": 2.345105,
+    "height": 108,
+    "source": "https://www.openstreetmap.org/way/248296312"
+   },
+   {
+    "name": "Notre-Dame north tower",
+    "x": 882,
+    "y": 506,
+    "lat": 48.853337,
+    "lon": 2.349287,
+    "height": 104,
+    "source": "https://www.openstreetmap.org/way/201754180"
+   },
+   {
+    "name": "Notre-Dame south tower",
+    "x": 924,
+    "y": 504,
+    "lat": 48.853115,
+    "lon": 2.349125,
+    "height": 104,
+    "source": "https://www.openstreetmap.org/way/201611269"
+   },
+   {
+    "name": "Notre-Dame flèche",
+    "x": 892,
+    "y": 453,
+    "lat": 48.852989,
+    "lon": 2.349953,
+    "height": 131,
+    "source": "https://www.openstreetmap.org/way/1299835416"
+   },
+   {
+    "name": "Pont des Arts, south end",
+    "x": 1101,
+    "lat": 48.85776,
+    "lon": 2.33722,
+    "source": "https://www.openstreetmap.org/way/111797021"
+   },
+   {
+    "name": "Pont des Arts, north end",
+    "x": 325,
+    "lat": 48.85905,
+    "lon": 2.33795,
+    "source": "https://www.openstreetmap.org/way/454298362"
+   }
+  ]
+ },
+ "window": {
+  "start": "1886-01-01",
+  "end": "1890-12-31",
+  "why": "Dated only 'c. 1888' / 'c. 1887-88'; showing at the 1888 Salon des Indépendants could not be confirmed, so it is not used. Wide window around the approximate date (assumption).",
+  "sources": [
+   {
+    "url": "https://toyokeizai.net/articles/-/20248?display=b",
+    "what_it_supports": "c. 1887-88",
+    "seen": "page"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_View_of_Ile_Saint-Louis,_Near_Port_Saint-Nicolas,_Evening.jpg",
+    "what_it_supports": "circa 1888",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf (reading of the picture, assumption).",
+   "independent": true,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "source": "the painting itself",
+   "assumption": true
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Real buildings in the right order, but naive drawing, flattened blocks and a studio finish.",
+ "assumptions": [
+  "Heights above sea: ground about 33-35 m (IGN) plus OSM building heights",
+  "Pixel positions of the bridge ends",
+  "Window 1886-1890"
+ ],
+ "weak_points": [
+  "Rousseau may have added the Moon wherever it balanced the picture",
+  "Vertical scale is unreliable (perspective is naive), so altitude is weaker than azimuth",
+  "The window is wide and undocumented, so many full Moons may fit",
+  "Image on Commons is a book scan and lists a private collection, unlike the Japanese caption"
+ ],
+ "sources": [
+  {
+   "url": "https://toyokeizai.net/articles/-/20248?display=b",
+   "what_it_supports": "Title, date, owner",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_View_of_Ile_Saint-Louis,_Near_Port_Saint-Nicolas,_Evening.jpg",
+   "what_it_supports": "Image, size 46 x 55.2 cm",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "Six landmarks give the Moon's direction well, but nobody knows the year. Between 1886 and 1890, 33 evenings fit.",
+ "margin_changes": [
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ]
+}

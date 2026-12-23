@@ -1,0 +1,149 @@
+{
+ "id": "ge-lerici-moonlight",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 44.0825,
+  "lon": 9.899,
+  "start": "1862-05-01",
+  "end": "1868-09-10",
+  "body": "moon",
+  "az": 148.3,
+  "az_tol": 8.814193099768131,
+  "alt": [
+   6.442933948882715,
+   11.757066051117285
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 148.3,
+  "alt": 9.1,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.0,
+  "scale_px_per_deg": 49.23,
+  "field_of_view_deg": 33.9,
+  "residuals_deg": [
+   0.0,
+   0.0
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 4,
+ "n_after_clues": 4,
+ "lunations": [
+  [
+   "1862-05-14",
+   "1862-05-15"
+  ],
+  [
+   "1862-06-11",
+   "1862-06-12"
+  ]
+ ],
+ "runs": [
+  [
+   "1862-05-14",
+   "1862-05-15",
+   2
+  ],
+  [
+   "1862-06-11",
+   "1862-06-12",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1862-06-11",
+   "date_julian": "1862-05-30",
+   "lmt_start": "20:38",
+   "lmt_mid": "20:44",
+   "lmt_end": "20:48",
+   "az": 141.0,
+   "alt": 11.22,
+   "sun_alt": -8.7,
+   "phase": 174.0,
+   "illum": 1.0,
+   "minutes": 12,
+   "ut_mid": "1862-06-11T20:04Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Documented stays at San Terenzo are summers (1863, 1865, 1867, 1868)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-05-14",
+   "date_julian": "1862-05-02",
+   "lmt_start": "21:56",
+   "lmt_mid": "22:00",
+   "lmt_end": "22:02",
+   "az": 140.5,
+   "alt": 11.4,
+   "sun_alt": -21.3,
+   "phase": 193.3,
+   "illum": 0.99,
+   "minutes": 8,
+   "ut_mid": "1862-05-14T21:20Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Documented stays at San Terenzo are summers (1863, 1865, 1867, 1868)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-06-12",
+   "date_julian": "1862-05-31",
+   "lmt_start": "21:44",
+   "lmt_mid": "21:46",
+   "lmt_end": "21:48",
+   "az": 140.1,
+   "alt": 11.37,
+   "sun_alt": -15.6,
+   "phase": 188.7,
+   "illum": 0.99,
+   "minutes": 6,
+   "ut_mid": "1862-06-12T21:06Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Documented stays at San Terenzo are summers (1863, 1865, 1867, 1868)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-05-15",
+   "date_julian": "1862-05-03",
+   "lmt_start": "23:00",
+   "lmt_mid": "23:00",
+   "lmt_end": "23:00",
+   "az": 139.7,
+   "alt": 10.55,
+   "sun_alt": -25.2,
+   "phase": 208.0,
+   "illum": 0.94,
+   "minutes": 2,
+   "ut_mid": "1862-05-15T22:20Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Documented stays at San Terenzo are summers (1863, 1865, 1867, 1868)."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 384,
+  "expected_by_chance": 68.62,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 6.36,
+ "confidence": "shortlist"
+}

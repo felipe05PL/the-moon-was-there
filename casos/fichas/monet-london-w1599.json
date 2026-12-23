@@ -1,0 +1,76 @@
+{
+ "id": "monet-london-w1599",
+ "published_id": "monet-houses-of-parliament-w1599",
+ "wikidata": "Q79790735",
+ "artist": "Claude Monet",
+ "title": "Houses of Parliament, Symphony in Rose (W1599)",
+ "artist_dates": "1840-1926",
+ "year_text": "begun 1900, finished later",
+ "museum": "Pola Museum of Art",
+ "date": "1900-02-17",
+ "headline": "17 February 1900, 5.09 pm",
+ "summary": "Monet watched the Sun over the Thames from a hospital terrace. Two researchers measured the Sun against the towers of Parliament and read the canvas like a clock. We fed the same two angles to our own program. It gives 15–20 February 1900 and the same clock time to the minute.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset"
+ },
+ "site": {
+  "place": "Terrace of St Thomas' Hospital, London",
+  "observer": {
+   "lat": 51.5006,
+   "lon": -0.1195
+  },
+  "certainty": "sure",
+  "how_identified": "Baker and Thornes placed Monet on the hospital terrace, opposite Parliament, from old plans and the angles between the towers.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1900-02-17T17:09Z",
+  "lat": 51.5006,
+  "lon": -0.1195,
+  "ground": "water",
+  "caption": "The Sun over London on 17 February 1900 at 5.09 pm, the moment published for this canvas. Monet painted no disc here, only its light.",
+  "az": 239.2,
+  "alt": 6.3,
+  "fov": 35.7
+ },
+ "clues": [
+  {
+   "text": "Published measurement: the Sun stood at 249.8° azimuth and 1.2° above the horizon."
+  },
+  {
+   "text": "Monet's letters to Alice Monet describe the weather and what he worked on, day by day."
+  }
+ ],
+ "clues_title": "What the date rests on",
+ "weak_points": [
+  "Monet reworked the London canvases in his studio for years, so the Sun may not be where he first put it.",
+  "The Sun moves little from one day to the next: the angles give about a week, and the exact day leans on the letters."
+ ],
+ "already_dated": {
+  "by": "J. Baker and J. E. Thornes, Proceedings of the Royal Society A 462 (2006)",
+  "result": "17 February 1900, 17:09"
+ },
+ "image": {
+  "local": "datos/img/1280/35/Q79790735.jpg",
+  "commons_file": "ClaudeMonet-1900-Houses of Parliament, Symphony in Rose.png",
+  "page": "https://commons.wikimedia.org/wiki/File:ClaudeMonet-1900-Houses_of_Parliament,_Symphony_in_Rose.png",
+  "licence": "Public domain",
+  "credit": "Pola Museum of Art, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://www.astrovox.gr/applications/core/interface/file/attachment.php?id=21344",
+   "what_it_supports": "azimuth, altitude, date, time, site",
+   "seen": "opened"
+  }
+ ],
+ "view": {
+  "azimuth": 249.84,
+  "azimuth_err": 1,
+  "altitude": 1.19,
+  "how": "As published"
+ }
+}

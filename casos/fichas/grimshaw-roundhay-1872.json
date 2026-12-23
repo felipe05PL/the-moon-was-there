@@ -1,0 +1,191 @@
+{
+ "id": "grimshaw-roundhay-1872",
+ "title": "Full Moon behind Cirrus Cloud from the Roundhay Park Castle Battlements",
+ "artist": "John Atkinson Grimshaw",
+ "artist_dates": "1836-1893",
+ "year_text": "1872",
+ "page_url": "https://www.wikiart.org/en/john-atkinson-grimshaw/full-moon-behind-cirrus-cloud-from-the-roundhay-park-castle-battlements-1872",
+ "image": {
+  "local": "datos/img/casos/grimshaw-roundhay-1872.jpg",
+  "page": "https://www.wikiart.org/en/john-atkinson-grimshaw/full-moon-behind-cirrus-cloud-from-the-roundhay-park-castle-battlements-1872",
+  "licence": "Public domain painting (artist died 1893); reproduction taken from WikiArt",
+  "credit": "WikiArt"
+ },
+ "category": "impossible",
+ "summary": "The trees are bare, so this is winter. The full Moon hangs low in the south, about 11 degrees up. In Leeds a full Moon crosses the south that low only from late May to July; in the leafless months it stands 30 to 60 degrees high. Grimshaw joined a summer Moon to a winter park.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "lit_side": "whole disc (blurred by cloud)",
+  "why_phase": "Full Moon is stated in the title; the glare hides the outline, so the picture alone cannot confirm it.",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Roundhay Castle (sham ruin), Roundhay Park, Leeds",
+  "country": "England",
+  "observer": {
+   "lat": 53.84123,
+   "lon": -1.49248,
+   "eye_m": 121
+  },
+  "certainty": "sure",
+  "how_identified": "Named in the title; the sham castle's listing says it overlooks Waterloo Lake. Eye height is assumed: ground about 112 m (EUDEM) plus about 9 m to the roof.",
+  "sources": [
+   {
+    "url": "https://britishlistedbuildings.co.uk/101256171-the-castle-roundhay-ward",
+    "what_it_supports": "battlemented sham castle overlooking Waterloo Lake",
+    "seen": "page"
+   },
+   {
+    "url": "https://overpass-api.de/api/interpreter",
+    "what_it_supports": "OSM coordinates of castle and lake outline",
+    "seen": "page"
+   },
+   {
+    "url": "https://api.opentopodata.org/v1/eudem25m",
+    "what_it_supports": "ground about 112 m at castle, 85 m at lake",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   607
+  ],
+  "target": {
+   "x": 370,
+   "y": 110
+  },
+  "horizon_y": 258,
+  "horizon_how": "assumption: about 27 px above the distant water (dam about 1.1 km away, 36 m below the eye, so about 2 degrees down) at an assumed 760 px focal length",
+  "azimuth": 177,
+  "azimuth_err": 12,
+  "altitude": 11,
+  "altitude_err": 4,
+  "assumption": true,
+  "how": "From the castle the dam end of Waterloo Lake bears about 175-183 degrees (OSM); it appears at x about 385, almost under the Moon. Nearer water bears 140-170 degrees and appears lower left, consistent with a southward view. Altitude assumes a horizontal field of 50-65 degrees."
+ },
+ "window": {
+  "start": "1871-10-01",
+  "end": "1872-04-19",
+  "why": "assumption for start: the park went on sale in 1871 and the trees are bare; end: the Leeds Mercury of 19 April 1872 is reported to describe the three pictures made for the parliamentary committee. The exact day of that article comes from a search summary only.",
+  "sources": [
+   {
+    "url": "https://www.christies.com.cn/lot/lot-1042825",
+    "what_it_supports": "commission for the parliamentary committee; Leeds Mercury description",
+    "seen": "page"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Roundhay_Park",
+    "what_it_supports": "park put up for sale 1871; commission",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.christies.com.cn/lot/lot-1042825",
+    "what_it_supports": "19 April 1872 as date of the Leeds Mercury article (from a search summary; not seen on the page text)",
+    "seen": "snippet"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Near trees are leafless (the Leeds Mercury noted their winter nakedness), so the season shown is late autumn to early spring.",
+   "independent": true,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "source": "https://www.christies.com.cn/lot/lot-1042825"
+  },
+  {
+   "text": "Commissioned to illustrate the park for the committee considering the Leeds bill, so likely made shortly before April 1872.",
+   "independent": true,
+   "supports": {
+    "before": "1872-04-19"
+   },
+   "source": "https://www.christies.com.cn/lot/lot-1042825"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "by April 1872 (shown to the parliamentary committee, as reported)",
+  "source": "https://www.christies.com.cn/lot/lot-1042825"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "No sketch, letter or diary found; a commissioned moonlight of this finish was probably painted in the studio.",
+ "assumptions": [
+  "Eye height",
+  "Field of view and hence altitude",
+  "Horizon line",
+  "Window start",
+  "Leeds Mercury date of 19 April 1872 (seen only in a search summary)"
+ ],
+ "weak_points": [
+  "The height of the Moon rests on an assumed width of view. It would have to be nearly three times larger to change the answer.",
+  "The date before April 1872 comes from a search summary of a sale catalogue."
+ ],
+ "sources": [
+  {
+   "url": "https://www.christies.com.cn/lot/lot-1042825",
+   "what_it_supports": "commission, Leeds Mercury quotation",
+   "seen": "page"
+  },
+  {
+   "url": "https://britishlistedbuildings.co.uk/101256171-the-castle-roundhay-ward",
+   "what_it_supports": "castle description",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Roundhay_Park",
+   "what_it_supports": "park sale 1871, commission",
+   "seen": "page"
+  },
+  {
+   "url": "https://overpass-api.de/api/interpreter",
+   "what_it_supports": "geometry",
+   "seen": "page"
+  },
+  {
+   "url": "https://api.opentopodata.org/v1/eudem25m",
+   "what_it_supports": "elevations",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.wikiart.org/en/john-atkinson-grimshaw/full-moon-behind-cirrus-cloud-from-the-roundhay-park-castle-battlements-1872",
+   "what_it_supports": "image and 1872 date",
+   "seen": "page"
+  }
+ ],
+ "headline": "An impossible Moon",
+ "why_undatable": "The trees are bare but the full Moon hangs low in the south, where it only stands in early summer. The two were never seen together.",
+ "monthly_check": {
+  "moon_height_at_azimuth_165_189": {
+   "1871-10-28": "37-48",
+   "1871-11-27": "50-58",
+   "1871-12-26": "59-60",
+   "1872-01-25": "54-60",
+   "1872-02-24": "47-56",
+   "1872-03-25": "32-44",
+   "1872-05-22": "11-20",
+   "1871-07-02": "10-13"
+  }
+ },
+ "real_sky": {
+  "ut": "1872-01-26T00:05Z",
+  "lat": 53.841,
+  "lon": -1.492,
+  "az": 177,
+  "alt": 32,
+  "fov": 85,
+  "caption": "A real midwinter full Moon over the same lake, on 25 January 1872: more than half way up the sky.",
+  "ground": "land"
+ }
+}

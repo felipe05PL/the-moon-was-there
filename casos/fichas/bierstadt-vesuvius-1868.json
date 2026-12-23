@@ -1,0 +1,162 @@
+{
+ "id": "bierstadt-vesuvius-1868",
+ "title": "Mount Vesuvius at Midnight",
+ "artist": "Albert Bierstadt",
+ "artist_dates": "1830-1902",
+ "year_text": "1868",
+ "museum": "The Cleveland Museum of Art",
+ "inventory": "1949.541",
+ "page_url": "https://www.clevelandart.org/art/1949.541",
+ "image": {
+  "local": "datos/img/casos/bierstadt-vesuvius-1868.jpg",
+  "page": "https://www.clevelandart.org/art/1949.541",
+  "licence": "CC0",
+  "credit": "Cleveland Museum of Art, 1949.541"
+ },
+ "category": "event",
+ "summary": "A night eruption with snow on the ground and a Moon half covered by cloud. The eruption began in November 1867, but no letter or newspaper found says which night, if any, Bierstadt saw it; the museum itself is not certain he did.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Disc partly hidden by cloud; it looks round but the phase cannot be measured, so none is given.",
+  "other_bodies": [],
+  "hours": [
+   23.5,
+   0.5
+  ],
+  "hours_why": "Only the title says midnight."
+ },
+ "site": {
+  "place": "Western slope of Vesuvius, towards the Observatory side",
+  "country": "Italy",
+  "observer": {
+   "lat": 40.828,
+   "lon": 14.397,
+   "eye_m": 600
+  },
+  "certainty": "weak",
+  "assumption": true,
+  "how_identified": "A jagged ridge to the left of the cone matches Monte Somma seen from the west (Phillips: Somma on the left). The coordinates are the Observatory, taken as a stand-in. The ruin is unidentified.",
+  "sources": [
+   {
+    "url": "https://darwin-online.org.uk/converted/pdf/1869_Phillips_Vesuvius_DlibD_A5514.pdf",
+    "what_it_supports": "Appearance from the west; lava on the western side",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/734210221",
+    "what_it_supports": "Observatory coordinates",
+    "seen": "API"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   901
+  ],
+  "target": {
+   "x": 1080,
+   "y": 118
+  },
+  "horizon_y": 450,
+  "horizon_how": "Guess; no true horizon visible.",
+  "azimuth": 130,
+  "azimuth_err": 45,
+  "altitude": 18,
+  "altitude_err": 10,
+  "how": "Assumed view roughly eastward; the Moon is far to the right of the cone, so towards south-east. Field of view unknown.",
+  "assumption": true
+ },
+ "window": {
+  "start": "1867-11-13",
+  "end": "1868-06-30",
+  "why": "Cone active from 12-13 November 1867 (Phillips); the large original was exhibited in London by June 1868 (Birmingham Museum of Art).",
+  "sources": [
+   {
+    "url": "https://darwin-online.org.uk/converted/pdf/1869_Phillips_Vesuvius_DlibD_A5514.pdf",
+    "what_it_supports": "Eruption chronology",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.artsbma.org/collection/mount-vesuvius-at-midnight/",
+    "what_it_supports": "January 1868 sighting and June exhibition",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+   "independent": false,
+   "supports": {
+    "months": [
+     1
+    ]
+   },
+   "source": "https://www.artsbma.org/collection/mount-vesuvius-at-midnight/"
+  },
+  {
+   "text": "He painted a large canvas in his Rome studio that season.",
+   "independent": true,
+   "source": "https://americanart.si.edu/artwork/among-sierra-nevada-california-2059"
+  },
+  {
+   "text": "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867.",
+   "independent": true,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "source": "https://darwin-online.org.uk/converted/pdf/1869_Phillips_Vesuvius_DlibD_A5514.pdf"
+  },
+  {
+   "text": "Phillips: lava covered the western side from 26 January 1868; in March the main activity moved away from that side.",
+   "independent": true,
+   "source": "https://darwin-online.org.uk/converted/pdf/1869_Phillips_Vesuvius_DlibD_A5514.pdf"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "by 1868-06",
+  "source": "https://www.artsbma.org/collection/mount-vesuvius-at-midnight/"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "Cleveland: not certain that he saw an eruption; this is a small version of a lost larger canvas.",
+ "assumptions": [
+  "Viewpoint, direction, altitude and horizon"
+ ],
+ "weak_points": [
+  "No dated document of Bierstadt in Naples found",
+  "Possibly a studio invention, including the Moon",
+  "We could not search two large newspaper archives (Library of Congress and the California Digital Newspaper Collection)"
+ ],
+ "sources": [
+  {
+   "url": "https://www.clevelandart.org/art/1949.541",
+   "what_it_supports": "Museum text, signature date 68",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.artsbma.org/collection/mount-vesuvius-at-midnight/",
+   "what_it_supports": "January 1868 claim, June exhibition, New York Herald review quote",
+   "seen": "page"
+  },
+  {
+   "url": "https://darwin-online.org.uk/converted/pdf/1869_Phillips_Vesuvius_DlibD_A5514.pdf",
+   "what_it_supports": "Eruption chronology 1867-68",
+   "seen": "page"
+  },
+  {
+   "url": "https://americanart.si.edu/artwork/among-sierra-nevada-california-2059",
+   "what_it_supports": "Rome studio",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "No letter or newspaper says which night he saw the eruption, if he did, and the Moon is half behind cloud."
+}

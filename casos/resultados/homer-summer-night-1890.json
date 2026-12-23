@@ -1,0 +1,812 @@
+{
+ "id": "homer-summer-night-1890",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 43.52755,
+  "lon": -70.3203,
+  "start": "1890-06-01",
+  "end": "1890-10-31",
+  "body": "moon",
+  "az": 164,
+  "az_tol": 9,
+  "alt": [
+   11,
+   37
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 35,
+ "n_after_clues": 31,
+ "lunations": [
+  [
+   "1890-06-01",
+   "1890-06-02",
+   "1890-06-03",
+   "1890-06-05",
+   "1890-06-06",
+   "1890-06-07",
+   "1890-06-08"
+  ],
+  [
+   "1890-06-29",
+   "1890-06-30",
+   "1890-07-01",
+   "1890-07-02",
+   "1890-07-04",
+   "1890-07-05",
+   "1890-07-06",
+   "1890-07-07"
+  ],
+  [
+   "1890-07-28",
+   "1890-07-29",
+   "1890-07-30",
+   "1890-07-31",
+   "1890-08-02",
+   "1890-08-03"
+  ],
+  [
+   "1890-08-25",
+   "1890-08-26",
+   "1890-08-27",
+   "1890-08-28",
+   "1890-08-29",
+   "1890-08-31"
+  ],
+  [
+   "1890-09-23",
+   "1890-09-24",
+   "1890-09-25",
+   "1890-09-26"
+  ]
+ ],
+ "runs": [
+  [
+   "1890-06-01",
+   "1890-06-08",
+   7
+  ],
+  [
+   "1890-06-29",
+   "1890-07-07",
+   8
+  ],
+  [
+   "1890-07-28",
+   "1890-08-03",
+   6
+  ],
+  [
+   "1890-08-25",
+   "1890-08-31",
+   6
+  ],
+  [
+   "1890-09-23",
+   "1890-09-26",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1890-07-31",
+   "date_julian": "1890-07-19",
+   "lmt_start": "22:48",
+   "lmt_mid": "23:24",
+   "lmt_end": "00:00",
+   "az": 163.9,
+   "alt": 23.23,
+   "sun_alt": -27.2,
+   "phase": 184.0,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1890-08-01T04:05Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-06-02",
+   "date_julian": "1890-05-21",
+   "lmt_start": "22:12",
+   "lmt_mid": "22:48",
+   "lmt_end": "23:24",
+   "az": 163.9,
+   "alt": 23.11,
+   "sun_alt": -21.8,
+   "phase": 178.3,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1890-06-03T03:29Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-09-24",
+   "date_julian": "1890-09-12",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:26",
+   "az": 164.2,
+   "alt": 23.18,
+   "sun_alt": -21.0,
+   "phase": 131.1,
+   "illum": 0.83,
+   "minutes": 76,
+   "ut_mid": "1890-09-25T00:31Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-06-07",
+   "date_julian": "1890-05-26",
+   "lmt_start": "02:20",
+   "lmt_mid": "02:58",
+   "lmt_end": "03:34",
+   "az": 164.2,
+   "alt": 23.06,
+   "sun_alt": -11.4,
+   "phase": 235.5,
+   "illum": 0.78,
+   "minutes": 76,
+   "ut_mid": "1890-06-07T07:39Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-06-29",
+   "date_julian": "1890-06-17",
+   "lmt_start": "20:26",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:08",
+   "az": 167.7,
+   "alt": 25.69,
+   "sun_alt": -9.1,
+   "phase": 145.2,
+   "illum": 0.91,
+   "minutes": 44,
+   "ut_mid": "1890-06-30T01:29Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-07-05",
+   "date_julian": "1890-06-23",
+   "lmt_start": "01:08",
+   "lmt_mid": "01:44",
+   "lmt_end": "02:20",
+   "az": 163.7,
+   "alt": 25.25,
+   "sun_alt": -19.3,
+   "phase": 217.7,
+   "illum": 0.9,
+   "minutes": 74,
+   "ut_mid": "1890-07-05T06:25Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-08-28",
+   "date_julian": "1890-08-16",
+   "lmt_start": "21:30",
+   "lmt_mid": "22:06",
+   "lmt_end": "22:42",
+   "az": 163.7,
+   "alt": 25.18,
+   "sun_alt": -30.5,
+   "phase": 164.7,
+   "illum": 0.98,
+   "minutes": 74,
+   "ut_mid": "1890-08-29T02:47Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-06-30",
+   "date_julian": "1890-06-18",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:28",
+   "lmt_end": "22:06",
+   "az": 163.9,
+   "alt": 21.53,
+   "sun_alt": -13.8,
+   "phase": 159.0,
+   "illum": 0.97,
+   "minutes": 78,
+   "ut_mid": "1890-07-01T02:09Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-07-04",
+   "date_julian": "1890-06-22",
+   "lmt_start": "00:02",
+   "lmt_mid": "00:40",
+   "lmt_end": "01:18",
+   "az": 163.8,
+   "alt": 21.54,
+   "sun_alt": -22.6,
+   "phase": 203.0,
+   "illum": 0.96,
+   "minutes": 78,
+   "ut_mid": "1890-07-04T05:21Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-08-27",
+   "date_julian": "1890-08-15",
+   "lmt_start": "20:24",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:40",
+   "az": 164.0,
+   "alt": 21.44,
+   "sun_alt": -22.5,
+   "phase": 149.9,
+   "illum": 0.93,
+   "minutes": 78,
+   "ut_mid": "1890-08-28T01:43Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-06-01",
+   "date_julian": "1890-05-20",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:56",
+   "lmt_end": "22:30",
+   "az": 164.0,
+   "alt": 27.32,
+   "sun_alt": -18.1,
+   "phase": 164.4,
+   "illum": 0.98,
+   "minutes": 72,
+   "ut_mid": "1890-06-02T02:37Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-06-03",
+   "date_julian": "1890-05-22",
+   "lmt_start": "23:08",
+   "lmt_mid": "23:46",
+   "lmt_end": "00:24",
+   "az": 163.8,
+   "alt": 20.32,
+   "sun_alt": -23.5,
+   "phase": 192.4,
+   "illum": 0.99,
+   "minutes": 78,
+   "ut_mid": "1890-06-04T04:27Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-07-28",
+   "date_julian": "1890-07-16",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:26",
+   "lmt_end": "20:48",
+   "az": 167.8,
+   "alt": 21.0,
+   "sun_alt": -9.3,
+   "phase": 140.0,
+   "illum": 0.88,
+   "minutes": 46,
+   "ut_mid": "1890-07-29T01:07Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-09-25",
+   "date_julian": "1890-09-13",
+   "lmt_start": "20:16",
+   "lmt_mid": "20:52",
+   "lmt_end": "21:26",
+   "az": 164.1,
+   "alt": 27.7,
+   "sun_alt": -31.4,
+   "phase": 145.6,
+   "illum": 0.91,
+   "minutes": 72,
+   "ut_mid": "1890-09-26T01:33Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-06-06",
+   "date_julian": "1890-05-25",
+   "lmt_start": "01:14",
+   "lmt_mid": "01:52",
+   "lmt_end": "02:30",
+   "az": 163.7,
+   "alt": 20.21,
+   "sun_alt": -18.3,
+   "phase": 221.2,
+   "illum": 0.88,
+   "minutes": 78,
+   "ut_mid": "1890-06-06T06:33Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-07-30",
+   "date_julian": "1890-07-18",
+   "lmt_start": "21:38",
+   "lmt_mid": "22:18",
+   "lmt_end": "22:56",
+   "az": 164.0,
+   "alt": 20.3,
+   "sun_alt": -22.9,
+   "phase": 169.0,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1890-07-31T02:59Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-08-02",
+   "date_julian": "1890-07-21",
+   "lmt_start": "23:54",
+   "lmt_mid": "00:28",
+   "lmt_end": "01:02",
+   "az": 163.7,
+   "alt": 27.78,
+   "sun_alt": -28.0,
+   "phase": 198.9,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1890-08-02T05:09Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-09-23",
+   "date_julian": "1890-09-11",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:24",
+   "az": 166.3,
+   "alt": 20.62,
+   "sun_alt": -11.2,
+   "phase": 117.0,
+   "illum": 0.73,
+   "minutes": 58,
+   "ut_mid": "1890-09-23T23:37Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-07-01",
+   "date_julian": "1890-06-19",
+   "lmt_start": "21:50",
+   "lmt_mid": "22:30",
+   "lmt_end": "23:08",
+   "az": 164.1,
+   "alt": 19.63,
+   "sun_alt": -19.5,
+   "phase": 173.5,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1890-07-02T03:11Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-07-02",
+   "date_julian": "1890-06-20",
+   "lmt_start": "22:54",
+   "lmt_mid": "23:34",
+   "lmt_end": "00:12",
+   "az": 163.9,
+   "alt": 19.56,
+   "sun_alt": -22.6,
+   "phase": 188.2,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1890-07-03T04:15Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-08-26",
+   "date_julian": "1890-08-14",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:58",
+   "lmt_end": "20:34",
+   "az": 164.3,
+   "alt": 19.51,
+   "sun_alt": -12.5,
+   "phase": 135.3,
+   "illum": 0.86,
+   "minutes": 76,
+   "ut_mid": "1890-08-27T00:39Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-06-05",
+   "date_julian": "1890-05-24",
+   "lmt_start": "00:10",
+   "lmt_mid": "00:50",
+   "lmt_end": "01:28",
+   "az": 164.2,
+   "alt": 19.39,
+   "sun_alt": -22.4,
+   "phase": 206.8,
+   "illum": 0.95,
+   "minutes": 80,
+   "ut_mid": "1890-06-05T05:31Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-07-29",
+   "date_julian": "1890-07-17",
+   "lmt_start": "20:32",
+   "lmt_mid": "21:12",
+   "lmt_end": "21:50",
+   "az": 164.0,
+   "alt": 19.32,
+   "sun_alt": -15.6,
+   "phase": 154.3,
+   "illum": 0.95,
+   "minutes": 80,
+   "ut_mid": "1890-07-30T01:53Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-07-06",
+   "date_julian": "1890-06-24",
+   "lmt_start": "02:12",
+   "lmt_mid": "02:46",
+   "lmt_end": "03:18",
+   "az": 163.9,
+   "alt": 30.31,
+   "sun_alt": -13.5,
+   "phase": 232.1,
+   "illum": 0.81,
+   "minutes": 68,
+   "ut_mid": "1890-07-06T07:27Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-08-29",
+   "date_julian": "1890-08-17",
+   "lmt_start": "22:36",
+   "lmt_mid": "23:10",
+   "lmt_end": "23:42",
+   "az": 163.9,
+   "alt": 30.46,
+   "sun_alt": -35.8,
+   "phase": 179.6,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1890-08-30T03:51Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-06-08",
+   "date_julian": "1890-05-27",
+   "lmt_start": "03:22",
+   "lmt_mid": "03:30",
+   "lmt_end": "03:38",
+   "az": 157.0,
+   "alt": 25.47,
+   "sun_alt": -7.2,
+   "phase": 249.3,
+   "illum": 0.68,
+   "minutes": 18,
+   "ut_mid": "1890-06-08T08:11Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-09-26",
+   "date_julian": "1890-09-14",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:52",
+   "lmt_end": "22:22",
+   "az": 164.0,
+   "alt": 33.39,
+   "sun_alt": -40.0,
+   "phase": 160.1,
+   "illum": 0.97,
+   "minutes": 64,
+   "ut_mid": "1890-09-27T02:33Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-08-03",
+   "date_julian": "1890-07-22",
+   "lmt_start": "00:58",
+   "lmt_mid": "01:30",
+   "lmt_end": "02:00",
+   "az": 164.0,
+   "alt": 33.5,
+   "sun_alt": -25.5,
+   "phase": 213.6,
+   "illum": 0.92,
+   "minutes": 64,
+   "ut_mid": "1890-08-03T06:11Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-08-25",
+   "date_julian": "1890-08-13",
+   "lmt_start": "19:22",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:32",
+   "az": 171.8,
+   "alt": 20.62,
+   "sun_alt": -7.2,
+   "phase": 121.5,
+   "illum": 0.76,
+   "minutes": 12,
+   "ut_mid": "1890-08-26T00:09Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-07-07",
+   "date_julian": "1890-06-25",
+   "lmt_start": "03:12",
+   "lmt_mid": "03:30",
+   "lmt_end": "03:46",
+   "az": 160.1,
+   "alt": 35.31,
+   "sun_alt": -8.2,
+   "phase": 246.0,
+   "illum": 0.7,
+   "minutes": 36,
+   "ut_mid": "1890-07-07T08:11Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-08-31",
+   "date_julian": "1890-08-19",
+   "lmt_start": "23:40",
+   "lmt_mid": "00:00",
+   "lmt_end": "00:18",
+   "az": 161.0,
+   "alt": 36.03,
+   "sun_alt": -37.4,
+   "phase": 194.2,
+   "illum": 0.98,
+   "minutes": 40,
+   "ut_mid": "1890-08-31T04:41Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season.",
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-10-22",
+   "date_julian": "1890-10-10",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:14",
+   "az": 163.9,
+   "alt": 25.59,
+   "sun_alt": -17.3,
+   "phase": 113.0,
+   "illum": 0.7,
+   "minutes": 72,
+   "ut_mid": "1890-10-22T23:21Z",
+   "fit": 0.11,
+   "clues_for": [
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season."
+   ]
+  },
+  {
+   "date": "1890-10-21",
+   "date_julian": "1890-10-09",
+   "lmt_start": "17:40",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:16",
+   "az": 168.4,
+   "alt": 22.51,
+   "sun_alt": -9.3,
+   "phase": 99.3,
+   "illum": 0.58,
+   "minutes": 38,
+   "ut_mid": "1890-10-21T22:39Z",
+   "fit": 0.16,
+   "clues_for": [
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season."
+   ]
+  },
+  {
+   "date": "1890-10-23",
+   "date_julian": "1890-10-11",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 164.2,
+   "alt": 30.8,
+   "sun_alt": -28.4,
+   "phase": 127.0,
+   "illum": 0.8,
+   "minutes": 68,
+   "ut_mid": "1890-10-24T00:21Z",
+   "fit": 0.45,
+   "clues_for": [
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season."
+   ]
+  },
+  {
+   "date": "1890-10-24",
+   "date_julian": "1890-10-12",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:24",
+   "lmt_end": "20:40",
+   "az": 160.4,
+   "alt": 36.07,
+   "sun_alt": -36.4,
+   "phase": 140.9,
+   "illum": 0.89,
+   "minutes": 36,
+   "ut_mid": "1890-10-25T01:05Z",
+   "fit": 0.85,
+   "clues_for": [
+    "The finished painting was on show by January 1891."
+   ],
+   "clues_against": [
+    "Dancers in light dresses and young people of the summer colony sitting out on the rocks: the summer season."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 127,
+  "expected_by_chance": 30.98,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.42,
+ "confidence": "approximate"
+}

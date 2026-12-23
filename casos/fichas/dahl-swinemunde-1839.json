@@ -1,0 +1,107 @@
+{
+ "id": "dahl-swinemunde-1839",
+ "wikidata": "Q57897424",
+ "title": "The Oder near Swinemünde in Moonlight",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1839",
+ "museum": "KODE Art museums and composer homes",
+ "page_url": "https://digitaltmuseum.no/021047904269/havn-i-maneskinn-maleri",
+ "image": {
+  "local": "datos/img/1280/24/Q57897424.jpg",
+  "commons_file": "Johan Christian Dahl - The Oder near Swinemünde in Moonlight - Havn i måneskinn - KODE Art Museums and Composer Homes - BB.M.01005.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_The_Oder_near_Swinemünde_in_Moonlight_-_Havn_i_måneskinn_-_KODE_Art_Museums_and_Composer_Homes_-_BB.M.01005.jpg",
+  "licence": "Public domain",
+  "credit": "KODE Art museums and composer homes, via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "Dahl sailed into Swinemünde on 8 October 1839 and drew the town from the deck. Back in Dresden he turned the drawings into moonlit harbours like this one, with a great Moon on the water. The real Moon was one day old, two per cent lit, and went down with the Sun. There was no moonlight at all that night.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Large golden-white circular disc half-risen or half-set directly on the flat harbor horizon, surrounded by a warm rosy-orange horizon glow reflected in the water; titled moonlight, though the warm glow resembles twilight/dusk.",
+  "phase": "full"
+ },
+ "source_batch": "R11-dahl-dresde",
+ "site": {
+  "place": "Swine (Świna) river mouth near Swinemünde (Świnoujście), Poland",
+  "observer": {
+   "lat": 53.917,
+   "lon": 14.25,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Returning from Norway, Dahl sailed from Ystad into the Swine channel at Swinemünde on 8 October 1839 and sketched the port from deck; however, this oil study (Bang 898, KODE BB.M.01005) was painted later in his Dresden studio (like companion study Bang 900, inscribed Dresden 24 Dec. 1839) and includes invented architecture.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/%C5%9Awinouj%C5%9Bcie",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   892
+  ],
+  "target": {
+   "x": 532.5,
+   "y": 541.8
+  },
+  "horizon_y": 552.1,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Cannot be reliably measured: museum scholarship on Dahl's Swinemünde series notes that the prominent Gothic church spire on the left is a free artistic invention (Swinemünde had no such spire in 1839), and the ship's exact position and sightline relative to the 1839 harbour windmill on the right are unknown.",
+  "altitude": 0.5,
+  "altitude_err": 0.5
+ },
+ "window": {
+  "start": "1839-10-08",
+  "end": "1839-10-09",
+  "why": "On 8 October 1839, returning from his third journey to Norway via Ystad, Dahl sailed into the Swine past Swinemünde and made two coloured pencil sketches from the ship's deck; this oil painting (signed 'Dahl 1839', Bang 898) was executed in his Dresden studio later that autumn/winter (companion Bang 900 is inscribed Dresden 24 Dec. 1839).",
+  "sources": [
+   {
+    "url": "https://digitaltmuseum.no/021047904269/havn-i-maneskinn-maleri",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q57897424",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The two drawings made from the deck are dated 8 October 1839; the paintings were made afterwards in Dresden.",
+   "source": "https://daxermarschall.com/wp-content/uploads/2015/02/Dahl_D.pdf",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Dahl may have seen the harbour by moonlight on another journey, or never meant to show that evening.",
+  "The church tower on the left was invented as well, so the picture is a composition."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://daxermarschall.com/wp-content/uploads/2015/02/Dahl_D.pdf",
+   "what_it_supports": "8 October 1839, the two deck drawings and the group of moonlit studies"
+  },
+  {
+   "url": "https://digitaltmuseum.no/021047904269/havn-i-maneskinn-maleri",
+   "what_it_supports": "Museum record of this painting"
+  }
+ ],
+ "headline": "New Moon on 8 October 1839",
+ "date": "1839-10-08",
+ "real_sky": {
+  "ut": "1839-10-08T17:00Z",
+  "lat": 53.917,
+  "lon": 14.25,
+  "az": 256,
+  "alt": 6,
+  "fov": 60,
+  "ground": "water",
+  "caption": "The real western sky over Swinemünde at dusk on 8 October 1839. The new Moon has already set with the Sun."
+ },
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

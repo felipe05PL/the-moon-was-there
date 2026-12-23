@@ -1,0 +1,174 @@
+{
+ "id": "grimshaw-london-bridge-half-tide",
+ "title": "London Bridge, Half Tide",
+ "artist": "John Atkinson Grimshaw",
+ "artist_dates": "1836-1893",
+ "year_text": "1884",
+ "museum": "Private collection (not confirmed)",
+ "page_url": "https://www.artchive.com/artwork/london-bridge-half-tide-john-atkinson-grimshaw/",
+ "image": {
+  "local": "datos/img/casos/grimshaw-london-bridge-half-tide.jpg",
+  "page": "https://www.artchive.com/artwork/london-bridge-half-tide-john-atkinson-grimshaw/",
+  "licence": "Public domain painting (artist died 1893); faithful reproduction taken from Artchive",
+  "credit": "Reproduction via Artchive"
+ },
+ "category": "site",
+ "summary": "A bright round Moon hangs over the Pool of London, with John Rennie's old London Bridge ahead and ships and barges on the river. The viewer looks upstream, roughly west-north-west, so this Moon is in the part of the sky where it sets, which makes it a testable claim.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "lit_side": "whole disc",
+  "why_phase": "Round bright disc with no visible terminator at 55 px; a gibbous Moon near full cannot be excluded.",
+  "light": "dusk_or_night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "The Thames in the Pool of London, downstream of London Bridge",
+  "country": "England",
+  "observer": {
+   "lat": 51.5071,
+   "lon": -0.0818,
+   "eye_m": 8
+  },
+  "certainty": "probable",
+  "how_identified": "Rennie's five-arch London Bridge is seen from downstream. The distance (about 420 m) follows from the arch spacing and field of view; the spot across the river and eye height are assumed.",
+  "sources": [
+   {
+    "url": "https://www.artchive.com/artwork/london-bridge-half-tide-john-atkinson-grimshaw/",
+    "what_it_supports": "title and image",
+    "seen": "page"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/London_Bridge",
+    "what_it_supports": "Rennie bridge built 1825-31, later replaced in the same location",
+    "seen": "page"
+   },
+   {
+    "url": "https://overpass-api.de/api/interpreter",
+    "what_it_supports": "line of the present London Bridge",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   2000,
+   1223
+  ],
+  "target": {
+   "x": 1442,
+   "y": 355
+  },
+  "horizon_y": 730,
+  "horizon_how": "assumption: just below the bridge parapet, about 8 m above the water from a deck; uncertainty about 30 px",
+  "azimuth": 289,
+  "azimuth_err": 8,
+  "altitude": 10.5,
+  "altitude_err": 3,
+  "how": "Three bridge piers (positions computed from the OSM bridge line and Rennie's 152 and 140 ft arches) solved with motor/medir.py give a field of view of about 54 deg and azimuth 283-295 deg for observers 51.5067-51.5075, altitude 9-11 deg.",
+  "landmarks_crosscheck": [
+   {
+    "name": "London Bridge, pier south of the south side arch",
+    "x": 850,
+    "lat": 51.50722,
+    "lon": -0.08793,
+    "source": "https://www.chestofbooks.com/reference/Encyclopedia-Britannica-2/History-Of-Bridge-Building-Part-2.html",
+    "assumption": true
+   },
+   {
+    "name": "London Bridge, south pier of the central arch",
+    "x": 1085,
+    "lat": 51.50766,
+    "lon": -0.08777,
+    "source": "https://www.chestofbooks.com/reference/Encyclopedia-Britannica-2/History-Of-Bridge-Building-Part-2.html",
+    "assumption": true
+   },
+   {
+    "name": "London Bridge, north pier of the central arch",
+    "x": 1340,
+    "lat": 51.50814,
+    "lon": -0.08761,
+    "source": "https://www.chestofbooks.com/reference/Encyclopedia-Britannica-2/History-Of-Bridge-Building-Part-2.html",
+    "assumption": true
+   }
+  ]
+ },
+ "window": {
+  "start": "1883-01-01",
+  "end": "1884-12-31",
+  "why": "Dated 1884 by the reproduction catalogues; the year before is allowed. No diary or letter narrows it.",
+  "sources": [
+   {
+    "url": "https://www.topofart.com/artists/Grimshaw/",
+    "what_it_supports": "title with date 1884",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The title says Half Tide; if Grimshaw meant it literally, the water stood between high and low.",
+   "independent": true,
+   "source": "https://www.artchive.com/artwork/london-bridge-half-tide-john-atkinson-grimshaw/"
+  },
+  {
+   "text": "No foliage and no legible clock face, so the picture shows neither season nor hour.",
+   "independent": true,
+   "source": "image"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1884",
+  "source": "https://www.topofart.com/artists/Grimshaw/"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "He repeated this composition in several versions, which suggests studio work.",
+ "assumptions": [
+  "Visible arches are the three middle arches of Rennie's bridge",
+  "Observer midstream, eye 8 m",
+  "Moon placed faithfully",
+  "Phase full"
+ ],
+ "weak_points": [
+  "Near-identical London Bridge versions exist, so the Moon may be a studio device",
+  "Canvas size of this version not found, so the 2000x1223 proportions are unchecked",
+  "The 1884 date comes from reproduction dealers, not from a museum or a readable signature",
+  "All landmarks are piers of one bridge; observer spot across the river moves the azimuth by several degrees",
+  "Arch identification rests on the spacing ratio",
+  "The year 1884 comes from a picture shop, not from a museum."
+ ],
+ "sources": [
+  {
+   "url": "https://www.artchive.com/artwork/london-bridge-half-tide-john-atkinson-grimshaw/",
+   "what_it_supports": "image and title",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.topofart.com/artists/Grimshaw/",
+   "what_it_supports": "date 1884",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/London_Bridge",
+   "what_it_supports": "bridge history",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.chestofbooks.com/reference/Encyclopedia-Britannica-2/History-Of-Bridge-Building-Part-2.html",
+   "what_it_supports": "arch spans 152, 140 and 130 ft",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://overpass-api.de/api/interpreter",
+   "what_it_supports": "bridge coordinates",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2018/impressionist-modern-art-day-sale-n09931/lot.415.html",
+   "what_it_supports": "a related 1884 version, The Pool and London Bridge at Night",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "The bridge gives a good direction, west-north-west, but nothing gives the season: 26 nights in two years fit."
+}

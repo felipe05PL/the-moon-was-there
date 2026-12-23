@@ -1,0 +1,139 @@
+{
+ "id": "querena-venice-gardens-1854",
+ "title": "Night view of Venice from the Gardens",
+ "artist": "Luigi Querena",
+ "artist_dates": "1824-1887",
+ "year_text": "1854",
+ "museum": "Museo civico Luigi Bailo, Treviso",
+ "wikidata": "Q134863197",
+ "image": {
+  "local": "datos/img/casos/querena-venice-gardens-1854.jpg",
+  "commons_file": "(Treviso) Night view of Venice from the gardens by Luigi Querena.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:(Treviso)_Night_view_of_Venice_from_the_gardens_by_Luigi_Querena.jpg",
+  "licence": "Public domain",
+  "credit": "Luigi Querena, Museo Bailo Treviso; photo via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Three towers fix the view to a short stretch of shore by the Giardini, so we know where the thin Moon stood: just north of west, 16 degrees up. Thirteen evenings in 1853 and 1854 put it there, four in spring and nine in summer. The sky alone cannot choose between them.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waxing",
+  "light": "dusk",
+  "lit_side": "lower right",
+  "why_phase": "Thin crescent high in the western sky above an orange afterglow.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Waterfront at the Giardini, Castello, looking west across St Mark's Basin",
+  "country": "Italy",
+  "observer": {
+   "lat": 45.43,
+   "lon": 12.358,
+   "eye_m": 8
+  },
+  "certainty": "probable",
+  "how_identified": "San Giorgio, the Salute and St Mark's bell tower stand in the picture at the spacing seen from one short stretch of the Giardini shore. That gives the spot to about 200 metres.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Luigi_Querena",
+    "what_it_supports": "Title, 1854, Museo Bailo",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/2189681860",
+    "what_it_supports": "Position of the Giardini area",
+    "seen": "api"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   769
+  ],
+  "target": {
+   "x": 327,
+   "y": 132
+  },
+  "horizon_y": 548,
+  "horizon_how": "Far waterline at about y=565; eye level taken a little above it. Error about 15 px.",
+  "landmarks": [
+   {
+    "name": "San Giorgio Maggiore bell tower",
+    "x": 140,
+    "y": 457,
+    "lat": 45.42948,
+    "lon": 12.34381,
+    "source": "https://www.openstreetmap.org/node/7599930588"
+   },
+   {
+    "name": "Santa Maria della Salute, main dome",
+    "x": 270,
+    "y": 512,
+    "lat": 45.43057,
+    "lon": 12.33473,
+    "source": "https://www.openstreetmap.org/way/138801509"
+   },
+   {
+    "name": "St Mark's bell tower (top)",
+    "x": 629,
+    "y": 443,
+    "lat": 45.43404,
+    "lon": 12.33904,
+    "height": 100,
+    "source": "https://www.openstreetmap.org/way/252637693 ; height about 98.6 m plus ground, from memory",
+    "assumption": true
+   }
+  ]
+ },
+ "window": {
+  "start": "1853-01-01",
+  "end": "1854-12-31",
+  "why": "The picture is dated 1854; a sketch from the year before cannot be excluded.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Luigi_Querena",
+    "what_it_supports": "Dated 1854",
+    "seen": "snippet"
+   }
+  ]
+ },
+ "clues": [],
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Accurate skyline, but a finished studio-scale view.",
+ "assumptions": [
+  "Viewpoint on the Giardini shore",
+  "Eye about 8 m above the water",
+  "St Mark's tower looked then much as after its 1912 rebuilding"
+ ],
+ "weak_points": [
+  "The picture is dated 1854. We also searched 1853, in case he worked from an earlier sketch.",
+  "The painted crescent stands more upright than the real one on any of these evenings. Querena may have added it in the studio.",
+  "The brightest part of the glow lies further left than the summer Sun would put it."
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Luigi_Querena",
+   "what_it_supports": "Painting and museum",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/252637693",
+   "what_it_supports": "St Mark's tower position",
+   "seen": "api"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/7599930588",
+   "what_it_supports": "San Giorgio tower position",
+   "seen": "api"
+  }
+ ],
+ "margin_changes": [
+  "23 Dec 2026, after a first computation: the assumed viewpoint was replaced by the one that fits the three towers best (error 1 pixel). It moved the Moon's direction from 279 to about 274 degrees.",
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ],
+ "headline": "Thirteen evenings in 1853 and 1854"
+}

@@ -1,0 +1,77 @@
+{
+ "id": "monet-london-w1567",
+ "published_id": "monet-waterloo-w1567",
+ "wikidata": "Q73825182",
+ "artist": "Claude Monet",
+ "title": "Waterloo Bridge, Sunlight Effect (W1567)",
+ "artist_dates": "1840-1926",
+ "year_text": "begun 1901, finished later",
+ "museum": "Milwaukee Art Museum",
+ "date": "1901-01-27",
+ "headline": "27 January 1901, 8.39 am",
+ "summary": "Monet watched the Sun over the Thames from his hotel window. A doctoral thesis measured the Sun against the bridge and the far bank and read the canvas like a clock. We fed the same two angles to our own program. It gives 24–30 January 1901 and the same clock time to the minute.",
+ "sky": {
+  "body": "sun",
+  "light": "sunrise"
+ },
+ "site": {
+  "place": "Fifth floor of the Savoy Hotel, London",
+  "observer": {
+   "lat": 51.5101,
+   "lon": -0.1203
+  },
+  "certainty": "sure",
+  "how_identified": "Monet's letters name the hotel, and Khan's thesis works out the rooms.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1901-01-27T08:39Z",
+  "lat": 51.5101,
+  "lon": -0.1203,
+  "ground": "water",
+  "caption": "The Sun over London on 27 January 1901 at 8.39 am, the moment published for this canvas. Monet painted no disc here, only its light.",
+  "az": 129.9,
+  "alt": 6,
+  "fov": 60
+ },
+ "clues": [
+  {
+   "text": "Published measurement: the Sun stood at 130.0° azimuth and 5.7° above the horizon."
+  },
+  {
+   "text": "Monet's letters to Alice Monet describe the weather and what he worked on, day by day."
+  }
+ ],
+ "clues_title": "What the date rests on",
+ "weak_points": [
+  "Monet reworked the London canvases in his studio for years, so the Sun may not be where he first put it.",
+  "The Sun moves little from one day to the next: the angles give about a week, and the exact day leans on the letters.",
+  "The thesis leaves the year open, 1900 or 1901, for several of these canvases."
+ ],
+ "already_dated": {
+  "by": "S. F. Khan, PhD thesis, University of Birmingham (2011)",
+  "result": "27 January 1901, 08:39"
+ },
+ "image": {
+  "local": "datos/img/casos/crop-Q73825182.jpg",
+  "commons_file": "Claude monet, waterloo bridge, effetto di luce solare, 1900 ca. (datato 1903) 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Claude_monet,_waterloo_bridge,_effetto_di_luce_solare,_1900_ca._(datato_1903)_01.jpg",
+  "licence": "CC BY 3.0",
+  "credit": "Milwaukee Art Museum. Photo: Sailko, cropped here, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+   "what_it_supports": "per-canvas solar az/alt and date",
+   "seen": "opened"
+  }
+ ],
+ "view": {
+  "azimuth": 130.0,
+  "azimuth_err": 1,
+  "altitude": 5.74,
+  "how": "As published"
+ }
+}

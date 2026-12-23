@@ -1,0 +1,193 @@
+{
+ "id": "monet-sunset-at-pourville",
+ "wikidata": "Q68041438",
+ "title": "Sunset at Pourville",
+ "artist": "Claude Monet",
+ "year_text": "1882",
+ "museum": "Kreeger Museum",
+ "page_url": "https://www.kreegermuseum.org/about-us/collection/painting/Claude-Monet_Sunset-at-Pourville",
+ "image": {
+  "local": "datos/img/1280/38/Q68041438.jpg",
+  "commons_file": "Monet w781.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monet_w781.jpg",
+  "licence": "Public domain",
+  "credit": "Kreeger Museum, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Two women walk along the shingle at Pourville while the Sun goes down beside the last headland, the Pointe d'Ailly. The chalk cliffs fix the direction, and the Sun sets there twice a year. Monet was in Pourville both times: in spring alone, in late summer with Alice Hoschedé and the children. The women suggest late summer, but do not prove it.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Distinct glowing orange-yellow impasto solar disc hovering just above the sea horizon to the right (north) of the farthest visible cliff headland, casting a narrow shimmering orange reflection path toward two strolling women on the beach; clearly the setting Sun."
+ },
+ "source_batch": "R02-monet-costa",
+ "site": {
+  "place": "Shingle beach at Pourville-sur-Mer (Hautot-sur-Mer), Seine-Maritime, France",
+  "observer": {
+   "lat": 49.916,
+   "lon": 1.028,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Monet painted this view (Wildenstein W781, Kreeger Museum) directly from the shingle beach of Pourville looking west-northwest along the exact chalk cliff sequence toward Varengeville and Pointe d'Ailly.",
+  "sources": [
+   {
+    "url": "https://www.kreegermuseum.org/about-us/collection/painting/Claude-Monet_Sunset-at-Pourville",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   940
+  ],
+  "target": {
+   "x": 773.1,
+   "y": 453.4
+  },
+  "horizon_y": 512.3,
+  "azimuth": 279.0,
+  "azimuth_err": 6.0,
+  "how": "From Pourville beach (49.916, 1.028), the seaward tip of Pointe d'Ailly (49.920, 0.954) bears 274.8 deg (272.8 deg from east beach 49.9175, 1.033). In this un-squashed 500x367 image (60x81 cm canvas), the solar disc (x=302) stands 46 px right (north) of the cape tip (x=256), adding ~4.5-5 deg at typical ~45-55 deg horizontal FOV -> ~279 deg true.",
+  "altitude": 2.3,
+  "altitude_err": 1.5,
+  "landmarks": [
+   {
+    "name": "Pointe d'Ailly / Cap d'Ailly seaward headland tip",
+    "x": 655.4,
+    "y": 512.3,
+    "height": 30,
+    "lat": 49.92,
+    "lon": 0.954,
+    "source": "https://fr.wikipedia.org/wiki/Pointe_d%27Ailly"
+   },
+   {
+    "name": "Varengeville-sur-Mer / Petit Ailly cliff headland drop",
+    "x": 514.6,
+    "y": 422.6,
+    "height": 60,
+    "lat": 49.9179,
+    "lon": 0.9864,
+    "source": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer"
+   },
+   {
+    "name": "Gorge des Moutiers / east Varengeville cliff notch",
+    "x": 256.0,
+    "y": 363.7,
+    "height": 70,
+    "lat": 49.9158,
+    "lon": 1.0078,
+    "source": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer"
+   }
+  ]
+ },
+ "window": {
+  "start": "1882-02-15",
+  "end": "1882-10-10",
+  "why": "Signed 'Claude Monet 82' lower right (Wildenstein W781, 60x81 cm). Monet spent two documented 1882 campaigns at Pourville: 15 February to mid-April 1882 and mid-June to early October 1882 (absent late April to early June).",
+  "sources": [
+   {
+    "url": "https://www.kreegermuseum.org/about-us/collection/painting/Claude-Monet_Sunset-at-Pourville",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q68041438",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Claude_Monet",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 'Claude Monet 82' at lower right (Wildenstein W781, 60x81 cm, Kreeger Museum).",
+   "source": "https://www.kreegermuseum.org/about-us/collection/painting/Claude-Monet_Sunset-at-Pourville",
+   "supports": {
+    "after": "1882-02-15",
+    "before": "1882-10-15"
+   },
+   "independent": true
+  },
+  {
+   "text": "Monet stayed in Pourville 15 February to mid-April 1882 (alone) and mid-June to early October 1882 (joined by Alice Hoschedé and her children, including two elder daughters who appear in several Pourville paintings).",
+   "source": "https://en.wikipedia.org/wiki/Hautot-sur-Mer",
+   "supports": {
+    "months": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "after": "1882-02-15",
+    "before": "1882-10-15"
+   },
+   "independent": true
+  },
+  {
+   "text": "Two women in hats and long dresses walk along the evening shingle beach—consistent with leisure visitors or Alice Hoschedé's daughters during the warmer season, though local figures in spring are not excluded.",
+   "source": "https://www.kreegermuseum.org/about-us/collection/painting/Claude-Monet_Sunset-at-Pourville",
+   "independent": true
+  },
+  {
+   "text": "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October.",
+   "independent": true,
+   "supports": {
+    "months": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "not_between": [
+     "1882-04-21",
+     "1882-06-09"
+    ]
+   },
+   "source": "https://www.christies.com.cn/lot/lot-5584708"
+  }
+ ],
+ "weak_points": [
+  "Sunset azimuth changes by only ~0.4 deg/day, so ±6 deg spans roughly two to three weeks in each matching seasonal window (spring and late summer/early autumn).",
+  "Exact observer position along Pourville's beach is uncertain by a few hundred meters, introducing ~2-3 deg of headland bearing uncertainty.",
+  "No tide level, Moon, or dated letter specifically ties W781 to an individual evening."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.kreegermuseum.org/about-us/collection/painting/Claude-Monet_Sunset-at-Pourville",
+   "what_it_supports": "Kreeger Museum collection entry (W781, 1882, dimensions, two strolling women, atmospheric description)"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q68041438",
+   "what_it_supports": "Wikidata record for Sunset at Pourville (W781)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Claude_Monet",
+   "what_it_supports": "Wildenstein W781 catalogue number and 60x81 cm dimensions"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pointe_d%27Ailly",
+   "what_it_supports": "Coordinates and cliff height (~30 m) of Pointe d'Ailly"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer",
+   "what_it_supports": "Varengeville coastal cliff geography west of Pourville"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hautot-sur-Mer",
+   "what_it_supports": "Pourville-sur-Mer (Hautot-sur-Mer) location and Monet's 1882 Pourville stays"
+  }
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude"
+}

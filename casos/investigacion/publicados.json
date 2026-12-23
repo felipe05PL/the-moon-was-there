@@ -1,0 +1,3822 @@
+[
+ {
+  "id": "van-gogh-moonrise-1889",
+  "title": "Moonrise (Landscape with wheat stacks and rising moon)",
+  "artist": "Vincent van Gogh",
+  "year": 1889,
+  "museum": "Kröller-Müller Museum",
+  "wikidata": "Q11815448",
+  "kind": "dating",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Olson, Doescher, M. Olson",
+  "publication": {
+   "author": "D. W. Olson, R. L. Doescher, M. S. Olson",
+   "venue": "Sky & Telescope 106(1), 54-58",
+   "year": 2003
+  },
+  "result": {
+   "date": "1889-07-13",
+   "time": "21:08",
+   "time_scale": "local mean time (arXiv 2411.16320 puts it 19 min ahead of UT)",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Saint-Rémy-de-Provence, seen from the asylum",
+   "lat": 43.783,
+   "lon": 4.834,
+   "assumption": true,
+   "assumption_note": "Coordinates taken from the project brief, not from a publication opened"
+  },
+  "view_azimuth_deg": 126,
+  "altitude_deg": 4.5,
+  "constraints_used": [
+   "rising full-ish Moon partly behind cliff",
+   "wheat harvest state",
+   "site survey in 2002"
+  ],
+  "independent_clues": [
+   "Letter 789 (14/15 July 1889) mentions the subject"
+  ],
+  "status": "disputed",
+  "status_detail": "Corbelli (2024 arXiv preprint) links the reddish disc to the partial lunar eclipse of 12 July 1889; keeps painting work from the 13th.",
+  "rival_dates": [
+   {
+    "date": "1889-05-16",
+    "by": "considered and rejected by Olson (wheat not ripe)"
+   },
+   {
+    "date": "1889-07-12",
+    "by": "Corbelli: eclipse maximum ~21:12, alt ~12 deg, az 140 (umbra start ~20:05, alt 3.3, az 127)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://arxiv.org/pdf/2411.16320",
+    "what_it_supports": "date, time, az 126, alt 4.5, eclipse hypothesis",
+    "seen": "opened"
+   },
+   {
+    "url": "https://www.cnn.com/2003/TECH/space/07/11/vangogh.moonrise/",
+    "what_it_supports": "Olson team result and method",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Project brief also quotes an altitude range 4.0-5.25 deg. The preprint has a typo ('July 12th 1898')."
+ },
+ {
+  "id": "van-gogh-white-house-at-night-1890",
+  "title": "White House at Night",
+  "artist": "Vincent van Gogh",
+  "year": 1890,
+  "museum": "State Hermitage Museum",
+  "wikidata": "Q1171740",
+  "kind": "dating",
+  "body": [
+   "venus"
+  ],
+  "proposed_by": "Olson and Doescher",
+  "publication": {
+   "author": "D. W. Olson, R. L. Doescher",
+   "venue": "Sky & Telescope 101(4), 34-39",
+   "year": 2001
+  },
+  "result": {
+   "date": "1890-06-16",
+   "time": "about 20:00",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Auvers-sur-Oise",
+   "lat": null,
+   "lon": null,
+   "view": "west"
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "Venus as bright evening 'star'",
+   "weather records",
+   "house located on site"
+  ],
+  "independent_clues": [
+   "letter of 17 June 1890"
+  ],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/White_House_at_Night",
+    "what_it_supports": "date, hour, Venus",
+    "seen": "opened"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/arts-culture/forensic-astronomer-solves-fine-arts-puzzles-116770403/",
+    "what_it_supports": "Olson's method",
+    "seen": "opened"
+   },
+   {
+    "url": "https://www.toledoblade.com/Print-Furniture/2001/04/23/Wishing-on-Van-Gogh-s-star.print",
+    "what_it_supports": "contemporary press account",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "van-gogh-road-with-cypress-and-star-1890",
+  "title": "Road with Cypress and Star",
+  "artist": "Vincent van Gogh",
+  "year": 1890,
+  "museum": "Kröller-Müller Museum",
+  "wikidata": "Q5930190",
+  "kind": "dating",
+  "body": [
+   "moon",
+   "venus",
+   "planets"
+  ],
+  "proposed_by": "Olson and Doescher",
+  "publication": {
+   "author": "D. W. Olson, R. L. Doescher",
+   "venue": "'Van Gogh, two planets and the Moon', Sky & Telescope 76(4), 406-408",
+   "year": 1988
+  },
+  "result": {
+   "date": "1890-04-19",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Day seen only in a search snippet attributing it to Olson; original article not opened"
+  },
+  "site": {
+   "place": "Saint-Rémy (observation); painting dated May 1890",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "thin crescent",
+   "close Mercury-Venus conjunction"
+  ],
+  "independent_clues": [
+   "Unsent letter RM23 to Gauguin describes a slender crescent and bright star"
+  ],
+  "status": "disputed",
+  "status_detail": "Days differ slightly between authors; depiction appears mirrored relative to the sky.",
+  "rival_dates": [
+   {
+    "date": "1890-04-20",
+    "time": "about 20:00 CET (19:19 local)",
+    "by": "Corbelli 2024 (and Wikipedia)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star",
+    "what_it_supports": "20 April conjunction, painted May",
+    "seen": "opened"
+   },
+   {
+    "url": "https://arxiv.org/pdf/2411.16320",
+    "what_it_supports": "Corbelli's 20 April reconstruction, RM23 quote",
+    "seen": "opened"
+   },
+   {
+    "url": "https://www.toledoblade.com/Print-Furniture/2001/04/23/Wishing-on-Van-Gogh-s-star.print",
+    "what_it_supports": "mentions April 1890; names Mars with Venus, apparently an error",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "van-gogh-starry-night-over-the-rhone-1888",
+  "title": "Starry Night Over the Rhône",
+  "artist": "Vincent van Gogh",
+  "year": 1888,
+  "museum": "Musée d'Orsay",
+  "wikidata": "Q1464531",
+  "kind": "dating",
+  "body": [
+   "stars"
+  ],
+  "proposed_by": "Several: Shurman 1981; Olson (book); Luminet 2020; Kim et al. 2026",
+  "publication": {
+   "author": "S. Kim et al.",
+   "venue": "Scientific Reports 16:31109",
+   "year": 2026
+  },
+  "result": {
+   "date": "1888-09-26/28",
+   "time": null,
+   "time_scale": "Kim: sky after 22:16 local mean time",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Quai on the Rhône, Arles",
+   "lat": 43.682367,
+   "lon": 4.630287,
+   "coords_source": "Wikipedia"
+  },
+  "view_azimuth_deg": 346.8,
+  "altitude_deg": null,
+  "constraints_used": [
+   "Big Dipper drawn in NNW although landscape view is SW (composite)",
+   "letter of 29 September"
+  ],
+  "independent_clues": [
+   "gas lights",
+   "letters"
+  ],
+  "status": "disputed",
+  "status_detail": "Date within late September differs; sky and landscape directions do not match.",
+  "rival_dates": [
+   {
+    "date": "1888-09-20",
+    "time": "22:45",
+    "by": "Luminet reconstruction"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.1038/s41598-026-73025-5",
+    "what_it_supports": "sky az ~346.8, landscape az ~222.7, diagonal 75.37 deg",
+    "seen": "opened"
+   },
+   {
+    "url": "https://blogs.futura-sciences.com/e-luminet/2020/05/02/the-starry-nights-of-vincent-van-gogh-2-starry-night-over-the-rhone/",
+    "what_it_supports": "20 Sep 22:45 NNW",
+    "seen": "opened"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+    "what_it_supports": "location, letter",
+    "seen": "opened"
+   },
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_2",
+    "what_it_supports": "Olson chapter treats it",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Azimuth given is the sky field, not the landscape (222.7)."
+ },
+ {
+  "id": "van-gogh-lane-of-poplars-at-sunset-1884",
+  "title": "Lane of Poplars at Sunset (F123)",
+  "artist": "Vincent van Gogh",
+  "year": 1884,
+  "museum": "Kröller-Müller Museum",
+  "wikidata": "Q4828221",
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Olson with L. Verbraak and F. Zijp",
+  "publication": {
+   "author": "D. W. Olson, L. Verbraak, F. Zijp",
+   "venue": "Sky & Telescope, November; also Celestial Sleuthing ch. 1",
+   "year": 2024
+  },
+  "result": {
+   "date": "1884-11-13 or 1884-11-14",
+   "time": "shortly before sunset",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Weverstraat, Nuenen",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": 240,
+  "altitude_deg": null,
+  "constraints_used": [
+   "setting sun aligned with road azimuth 240-244",
+   "5-14 November window from letters"
+  ],
+  "independent_clues": [
+   "letters",
+   "leaf state",
+   "historic maps"
+  ],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://news.txst.edu/research-and-innovation/2024/celestial-sleuth-pinpoints-van-goghs-iconic-treehenge-lane.html",
+    "what_it_supports": "dates, site, azimuth",
+    "seen": "opened"
+   },
+   {
+    "url": "https://www.universetoday.com/articles/astronomer-calculates-when-van-gogh-painted-this",
+    "what_it_supports": "summary",
+    "seen": "opened"
+   },
+   {
+    "url": "https://link.springer.com/book/10.1007/978-3-032-09989-1",
+    "what_it_supports": "book chapter",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Altitude at az 240 on 9 November was too high (about 1.7 deg), excluding earlier days."
+ },
+ {
+  "id": "van-gogh-cafe-terrace-1888",
+  "title": "Café Terrace at Night",
+  "artist": "Vincent van Gogh",
+  "year": 1888,
+  "museum": "Kröller-Müller Museum",
+  "wikidata": "Q1025704",
+  "kind": "dating",
+  "body": [
+   "stars"
+  ],
+  "proposed_by": "Boime 1984; Luminet 2019; Kim et al. 2026",
+  "publication": {
+   "author": "A. Boime",
+   "venue": "Arts Magazine 59(4), 86-103",
+   "year": 1984
+  },
+  "result": {
+   "date": "early September 1888",
+   "time": "about 23:00",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Place du Forum, Arles",
+   "lat": 43.6777,
+   "lon": 4.6271,
+   "coords_note": "Converted from 43°40'39.7\"N 4°37'37.6\"E given by Luminet",
+   "view": "south"
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "constellation in the sky gap"
+  ],
+  "independent_clues": [],
+  "status": "disputed",
+  "status_detail": "Whitney: no astronomical basis (as reported by Kim). Kim rejects Aquarius (too high to fit) and proposes Summer Triangle.",
+  "rival_dates": [
+   {
+    "date": "1888-09-09/14",
+    "time": "about 22:00",
+    "by": "Luminet"
+   },
+   {
+    "date": "1888-09-14/15",
+    "by": "Kim et al.: Summer Triangle, frame max altitude ~28 deg"
+   },
+   {
+    "date": "1888-09-16/17",
+    "by": "museum dating, search snippet only"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+    "what_it_supports": "Boime date and Aquarius",
+    "seen": "opened"
+   },
+   {
+    "url": "https://blogs.futura-sciences.com/e-luminet/2019/09/23/the-starry-nights-of-vincent-van-gogh-1-cafe-terrace-at-night-in-arles/",
+    "what_it_supports": "Luminet dates and coordinates",
+    "seen": "opened"
+   },
+   {
+    "url": "https://doi.org/10.1038/s41598-026-73025-5",
+    "what_it_supports": "Kim result, Whitney position",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "van-gogh-starry-night-1889",
+  "title": "The Starry Night",
+  "artist": "Vincent van Gogh",
+  "year": 1889,
+  "museum": "Museum of Modern Art",
+  "wikidata": "Q45585",
+  "kind": "dating",
+  "body": [
+   "moon",
+   "venus",
+   "stars"
+  ],
+  "proposed_by": "Boime 1984; Whitney 1986; Kim et al. 2026",
+  "publication": {
+   "author": "S. Kim, Kang, Song, Jin",
+   "venue": "Scientific Reports 16:31109",
+   "year": 2026
+  },
+  "result": {
+   "date": "1889-07-22",
+   "time": "03:00",
+   "time_scale": "local mean time, Saint-Rémy",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Saint-Rémy asylum, view east",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "narrow field of view 18.4±0.9 deg diagonal from drawing F1541v",
+   "crescent phase",
+   "Moon-Venus separation 18.6 deg",
+   "Hyades shape fit",
+   "Avignon, Nîmes, Aix weather"
+  ],
+  "independent_clues": [
+   "letter 782 (18 June 1889) mentions a starry-sky study",
+   "re-dating of July breakdown"
+  ],
+  "status": "disputed",
+  "status_detail": "Olson: letter of 18 June, Venus position and wider field argue against. B. Schaefer: Hyades and Venus do not match. S. Hoffmann: field of view uncertain. Y. Huang urged caution. Kim answers that the June letter only records the start.",
+  "rival_dates": [
+   {
+    "date": "1889-06-19 (dawn)",
+    "by": "Boime: Venus and Aries"
+   },
+   {
+    "date": "1889-06-17/18",
+    "by": "Whitney: composite view"
+   },
+   {
+    "date": "not dateable / composite",
+    "by": "Olson and others"
+   },
+   {
+    "date": "1889-06-23 or 1889-07-23",
+    "by": "Kim: also meet the frame condition"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://doi.org/10.1038/s41598-026-73025-5",
+    "what_it_supports": "July result and history of earlier proposals",
+    "seen": "opened"
+   },
+   {
+    "url": "https://skyandtelescope.org/astronomy-news/did-venus-and-the-hyades-star-cluster-inspire-van-goghs-the-starry-night/",
+    "what_it_supports": "criticisms by Olson, Schaefer, Hoffmann",
+    "seen": "opened"
+   },
+   {
+    "url": "https://www.cnn.com/2026/10/24/science/van-goghs-starry-night-astronomy-intl-scli",
+    "what_it_supports": "news and cautions",
+    "seen": "opened"
+   },
+   {
+    "url": "https://www.lindahall.org/about/news/scientist-of-the-day/vincent-van-gogh/",
+    "what_it_supports": "background",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Boime and Whitney originals not opened."
+ },
+ {
+  "id": "monet-impression-sunrise-1872",
+  "title": "Impression, Sunrise",
+  "artist": "Claude Monet",
+  "year": 1872,
+  "museum": "Musée Marmottan Monet",
+  "wikidata": "Q328523",
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Exhibition catalogue (Musée Marmottan) 2014; Further Adventures ch. 4",
+   "year": 2014
+  },
+  "result": {
+   "date": "1872-11-13",
+   "time": "07:35",
+   "time_scale": "local mean time",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Hôtel de l'Amirauté, Le Havre",
+   "lat": null,
+   "lon": null,
+   "view": "southeast"
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "20-30 min after sunrise",
+   "high tide for ships",
+   "weather and east wind",
+   "19 candidate dates reduced to 2"
+  ],
+  "independent_clues": [
+   "hotel window identified from photographs"
+  ],
+  "status": "disputed",
+  "status_detail": "The '72' beside the signature supports 1872; some scholars have argued for 1873 and for sunset. Olson keeps 25 January 1873 as alternative.",
+  "rival_dates": [
+   {
+    "date": "1873-01-25",
+    "by": "Olson second candidate"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/2015id_/http://www.txstate.edu/news/news_releases/news_archive/2014/September-2014/olson090214.html",
+    "what_it_supports": "date, time, method",
+    "seen": "opened"
+   },
+   {
+    "url": "https://www.space.com/27007-astronomy-sleuths-monet-painting.html",
+    "what_it_supports": "summary",
+    "seen": "opened"
+   },
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-17794600-d67d2cdb93.pdf",
+    "what_it_supports": "book sample",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-port-of-le-havre-night-effect",
+  "title": "The Port of Le Havre, Night Effect",
+  "artist": "Claude Monet",
+  "year": 1872,
+  "museum": "Hasso Plattner Collection, Museum Barberini",
+  "wikidata": "Q108479163",
+  "kind": "dating",
+  "body": [
+   "moon",
+   "tide"
+  ],
+  "proposed_by": "Olson and Piner",
+  "publication": {
+   "author": "Olson and Piner",
+   "venue": "Monet au Havre (Hachette); Investigating Art ch. 4",
+   "year": 2016
+  },
+  "result": {
+   "date": "1872-11-14",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Hôtel de l'Amirauté, Le Havre",
+   "lat": null,
+   "lon": null,
+   "view": "southeast"
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "same window, tide"
+  ],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-17794600-d67d2cdb93.pdf",
+    "what_it_supports": "14 November 1872",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Exact author list and astronomical body not verified beyond the book sample."
+ },
+ {
+  "id": "monet-cliff-etretat-sunset-1883",
+  "title": "The Cliff, Étretat, Sunset",
+  "artist": "Claude Monet",
+  "year": 1883,
+  "museum": "North Carolina Museum of Art",
+  "wikidata": "Q22205300",
+  "kind": "dating",
+  "body": [
+   "sun",
+   "tide"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University) and students",
+  "publication": {
+   "author": "D. W. Olson et al.",
+   "venue": "Sky & Telescope, February; Celestial Sleuth ch. 1",
+   "year": 2014
+  },
+  "result": {
+   "date": "1883-02-05",
+   "time": "16:53",
+   "time_scale": "local mean time",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Étretat beach, about 425 yards from the Porte d'Amont",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "sun position relative to arch",
+   "tide",
+   "weather"
+  ],
+  "independent_clues": [
+   "Monet letters"
+  ],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://www.foxnews.com/science/team-of-scientists-date-monet-masterpiece-down-to-the-minute",
+    "what_it_supports": "date, time, method",
+    "seen": "opened"
+   },
+   {
+    "url": "https://link.springer.com/book/10.1007/978-1-4614-8403-5",
+    "what_it_supports": "book",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-manneporte-tide-1885",
+  "title": "Monet at the Manneporte, Étretat (near-drowning; related paintings)",
+  "artist": "Claude Monet",
+  "year": 1885,
+  "museum": null,
+  "wikidata": null,
+  "kind": "related episode",
+  "body": [
+   "tide",
+   "moon"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Further Adventures ch. 2",
+   "year": 2018
+  },
+  "result": {
+   "date": "1885-11-27",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Date of the accident episode as studied; it is not clear a specific canvas is dated"
+  },
+  "site": {
+   "place": "Manneporte, Étretat",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "tide reconstruction"
+  ],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_2",
+    "what_it_supports": "chapter abstract",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Marginal: biographical tide reconstruction."
+ },
+ {
+  "id": "monet-houses-of-parliament-w1607",
+  "title": "Houses of Parliament (W1607)",
+  "artist": "Claude Monet",
+  "year": 1900,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Baker and Thornes",
+  "publication": {
+   "author": "J. Baker, J. E. Thornes",
+   "venue": "Proc. R. Soc. A 462, 3775-3788",
+   "year": 2006
+  },
+  "result": {
+   "date": "1900-02-13",
+   "time": "15:44",
+   "time_scale": "clock time as printed in Table 2; GMT assumed",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Time scale assumed; stated tolerances of a few days and minutes"
+  },
+  "site": {
+   "place": "St Thomas' Hospital terrace, London",
+   "lat": 51.5,
+   "lon": -0.1167,
+   "coords_note": "51°30'N 0°07'W as printed"
+  },
+  "view_azimuth_deg": 231.47,
+  "altitude_deg": 10.9,
+  "constraints_used": [
+   "sun position in canvas coordinates"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet"
+  ],
+  "status": "accepted",
+  "status_detail": "No canvas-specific challenge found.",
+  "rival_dates": [
+   {
+    "date": "1900-02-14",
+    "by": "Baker & Thornes, letter-consistent dates (their Table 3)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.astrovox.gr/applications/core/interface/file/attachment.php?id=21344",
+    "what_it_supports": "azimuth, altitude, date, time, site",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Year on canvas differs from year painted. Museum not verified."
+ },
+ {
+  "id": "monet-houses-of-parliament-w1605",
+  "title": "Houses of Parliament (W1605)",
+  "artist": "Claude Monet",
+  "year": 1900,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Baker and Thornes",
+  "publication": {
+   "author": "J. Baker, J. E. Thornes",
+   "venue": "Proc. R. Soc. A 462, 3775-3788",
+   "year": 2006
+  },
+  "result": {
+   "date": "1900-02-15",
+   "time": "15:30",
+   "time_scale": "clock time as printed in Table 2; GMT assumed",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Time scale assumed; stated tolerances of a few days and minutes"
+  },
+  "site": {
+   "place": "St Thomas' Hospital terrace, London",
+   "lat": 51.5,
+   "lon": -0.1167,
+   "coords_note": "51°30'N 0°07'W as printed"
+  },
+  "view_azimuth_deg": 228.88,
+  "altitude_deg": 13.36,
+  "constraints_used": [
+   "sun position in canvas coordinates"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet"
+  ],
+  "status": "accepted",
+  "status_detail": "No canvas-specific challenge found.",
+  "rival_dates": [
+   {
+    "date": "1900-02-14/19",
+    "by": "Baker & Thornes, letter-consistent dates (their Table 3)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.astrovox.gr/applications/core/interface/file/attachment.php?id=21344",
+    "what_it_supports": "azimuth, altitude, date, time, site",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Year on canvas differs from year painted. Museum not verified."
+ },
+ {
+  "id": "monet-houses-of-parliament-w1610",
+  "title": "Houses of Parliament (W1610)",
+  "artist": "Claude Monet",
+  "year": 1900,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Baker and Thornes",
+  "publication": {
+   "author": "J. Baker, J. E. Thornes",
+   "venue": "Proc. R. Soc. A 462, 3775-3788",
+   "year": 2006
+  },
+  "result": {
+   "date": "1900-02-15",
+   "time": "15:42",
+   "time_scale": "clock time as printed in Table 2; GMT assumed",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Time scale assumed; stated tolerances of a few days and minutes"
+  },
+  "site": {
+   "place": "St Thomas' Hospital terrace, London",
+   "lat": 51.5,
+   "lon": -0.1167,
+   "coords_note": "51°30'N 0°07'W as printed"
+  },
+  "view_azimuth_deg": 231.45,
+  "altitude_deg": 11.9,
+  "constraints_used": [
+   "sun position in canvas coordinates"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet"
+  ],
+  "status": "accepted",
+  "status_detail": "No canvas-specific challenge found.",
+  "rival_dates": [
+   {
+    "date": "1900-02-14/16",
+    "by": "Baker & Thornes, letter-consistent dates (their Table 3)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.astrovox.gr/applications/core/interface/file/attachment.php?id=21344",
+    "what_it_supports": "azimuth, altitude, date, time, site",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Year on canvas differs from year painted. Museum not verified."
+ },
+ {
+  "id": "monet-houses-of-parliament-w1599",
+  "title": "Houses of Parliament (W1599)",
+  "artist": "Claude Monet",
+  "year": 1900,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Baker and Thornes",
+  "publication": {
+   "author": "J. Baker, J. E. Thornes",
+   "venue": "Proc. R. Soc. A 462, 3775-3788",
+   "year": 2006
+  },
+  "result": {
+   "date": "1900-02-17",
+   "time": "17:09",
+   "time_scale": "clock time as printed in Table 2; GMT assumed",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Time scale assumed; stated tolerances of a few days and minutes"
+  },
+  "site": {
+   "place": "St Thomas' Hospital terrace, London",
+   "lat": 51.5,
+   "lon": -0.1167,
+   "coords_note": "51°30'N 0°07'W as printed"
+  },
+  "view_azimuth_deg": 249.84,
+  "altitude_deg": 1.19,
+  "constraints_used": [
+   "sun position in canvas coordinates"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet"
+  ],
+  "status": "accepted",
+  "status_detail": "No canvas-specific challenge found.",
+  "rival_dates": [
+   {
+    "date": "1900-02-14/21",
+    "by": "Baker & Thornes, letter-consistent dates (their Table 3)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.astrovox.gr/applications/core/interface/file/attachment.php?id=21344",
+    "what_it_supports": "azimuth, altitude, date, time, site",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Year on canvas differs from year painted. Museum not verified."
+ },
+ {
+  "id": "monet-houses-of-parliament-w1602",
+  "title": "Houses of Parliament (W1602)",
+  "artist": "Claude Monet",
+  "year": 1900,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Baker and Thornes",
+  "publication": {
+   "author": "J. Baker, J. E. Thornes",
+   "venue": "Proc. R. Soc. A 462, 3775-3788",
+   "year": 2006
+  },
+  "result": {
+   "date": "1900-02-18",
+   "time": "16:28",
+   "time_scale": "clock time as printed in Table 2; GMT assumed",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Time scale assumed; stated tolerances of a few days and minutes"
+  },
+  "site": {
+   "place": "St Thomas' Hospital terrace, London",
+   "lat": 51.5,
+   "lon": -0.1167,
+   "coords_note": "51°30'N 0°07'W as printed"
+  },
+  "view_azimuth_deg": 241.73,
+  "altitude_deg": 6.75,
+  "constraints_used": [
+   "sun position in canvas coordinates"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet"
+  ],
+  "status": "disputed",
+  "status_detail": "Olson's independent day differs by a few days.",
+  "rival_dates": [
+   {
+    "date": "1900-02-16/19",
+    "by": "Baker & Thornes, letter-consistent dates (their Table 3)"
+   },
+   {
+    "date": "1900-02-16",
+    "time": "16:28",
+    "by": "Olson, Further Adventures ch. 1"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.astrovox.gr/applications/core/interface/file/attachment.php?id=21344",
+    "what_it_supports": "azimuth, altitude, date, time, site",
+    "seen": "opened"
+   },
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-10750953-2e407abebd.pdf",
+    "what_it_supports": "Olson's date for W1602",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Year on canvas differs from year painted. Museum not verified."
+ },
+ {
+  "id": "monet-houses-of-parliament-w1606",
+  "title": "Houses of Parliament (W1606)",
+  "artist": "Claude Monet",
+  "year": 1900,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Baker and Thornes",
+  "publication": {
+   "author": "J. Baker, J. E. Thornes",
+   "venue": "Proc. R. Soc. A 462, 3775-3788",
+   "year": 2006
+  },
+  "result": {
+   "date": "1900-02-23",
+   "time": "15:48",
+   "time_scale": "clock time as printed in Table 2; GMT assumed",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Time scale assumed; stated tolerances of a few days and minutes"
+  },
+  "site": {
+   "place": "St Thomas' Hospital terrace, London",
+   "lat": 51.5,
+   "lon": -0.1167,
+   "coords_note": "51°30'N 0°07'W as printed"
+  },
+  "view_azimuth_deg": 234.4,
+  "altitude_deg": 13.46,
+  "constraints_used": [
+   "sun position in canvas coordinates"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet"
+  ],
+  "status": "accepted",
+  "status_detail": "No canvas-specific challenge found.",
+  "rival_dates": [
+   {
+    "date": "1900-02-19/26",
+    "by": "Baker & Thornes, letter-consistent dates (their Table 3)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.astrovox.gr/applications/core/interface/file/attachment.php?id=21344",
+    "what_it_supports": "azimuth, altitude, date, time, site",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Year on canvas differs from year painted. Museum not verified."
+ },
+ {
+  "id": "monet-houses-of-parliament-w1604",
+  "title": "Houses of Parliament (W1604)",
+  "artist": "Claude Monet",
+  "year": 1900,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Baker and Thornes",
+  "publication": {
+   "author": "J. Baker, J. E. Thornes",
+   "venue": "Proc. R. Soc. A 462, 3775-3788",
+   "year": 2006
+  },
+  "result": {
+   "date": "1900-02-24",
+   "time": "16:41",
+   "time_scale": "clock time as printed in Table 2; GMT assumed",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Time scale assumed; stated tolerances of a few days and minutes"
+  },
+  "site": {
+   "place": "St Thomas' Hospital terrace, London",
+   "lat": 51.5,
+   "lon": -0.1167,
+   "coords_note": "51°30'N 0°07'W as printed"
+  },
+  "view_azimuth_deg": 245.67,
+  "altitude_deg": 6.66,
+  "constraints_used": [
+   "sun position in canvas coordinates"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet"
+  ],
+  "status": "disputed",
+  "status_detail": "Olson's independent day differs by a few days.",
+  "rival_dates": [
+   {
+    "date": "1900-02-22/24",
+    "by": "Baker & Thornes, letter-consistent dates (their Table 3)"
+   },
+   {
+    "date": "1900-02-20",
+    "time": "16:35",
+    "by": "Olson, Further Adventures ch. 1"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.astrovox.gr/applications/core/interface/file/attachment.php?id=21344",
+    "what_it_supports": "azimuth, altitude, date, time, site",
+    "seen": "opened"
+   },
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-10750953-2e407abebd.pdf",
+    "what_it_supports": "Olson's date for W1604",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Year on canvas differs from year painted. Museum not verified."
+ },
+ {
+  "id": "monet-houses-of-parliament-w1596",
+  "title": "Houses of Parliament (W1596)",
+  "artist": "Claude Monet",
+  "year": 1900,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Baker and Thornes",
+  "publication": {
+   "author": "J. Baker, J. E. Thornes",
+   "venue": "Proc. R. Soc. A 462, 3775-3788",
+   "year": 2006
+  },
+  "result": {
+   "date": "1900-03-07",
+   "time": "16:17",
+   "time_scale": "clock time as printed in Table 2; GMT assumed",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Time scale assumed; stated tolerances of a few days and minutes"
+  },
+  "site": {
+   "place": "St Thomas' Hospital terrace, London",
+   "lat": 51.5,
+   "lon": -0.1167,
+   "coords_note": "51°30'N 0°07'W as printed"
+  },
+  "view_azimuth_deg": 243.67,
+  "altitude_deg": 13.18,
+  "constraints_used": [
+   "sun position in canvas coordinates"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet"
+  ],
+  "status": "accepted",
+  "status_detail": "No canvas-specific challenge found.",
+  "rival_dates": [
+   {
+    "date": "1900-03-09",
+    "by": "Baker & Thornes, letter-consistent dates (their Table 3)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.astrovox.gr/applications/core/interface/file/attachment.php?id=21344",
+    "what_it_supports": "azimuth, altitude, date, time, site",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Year on canvas differs from year painted. Museum not verified."
+ },
+ {
+  "id": "monet-houses-of-parliament-w1597",
+  "title": "Houses of Parliament (W1597)",
+  "artist": "Claude Monet",
+  "year": 1900,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Baker and Thornes",
+  "publication": {
+   "author": "J. Baker, J. E. Thornes",
+   "venue": "Proc. R. Soc. A 462, 3775-3788",
+   "year": 2006
+  },
+  "result": {
+   "date": "1900-03-23",
+   "time": "16:46",
+   "time_scale": "clock time as printed in Table 2; GMT assumed",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Time scale assumed; stated tolerances of a few days and minutes"
+  },
+  "site": {
+   "place": "St Thomas' Hospital terrace, London",
+   "lat": 51.5,
+   "lon": -0.1167,
+   "coords_note": "51°30'N 0°07'W as printed"
+  },
+  "view_azimuth_deg": 254.51,
+  "altitude_deg": 13.2,
+  "constraints_used": [
+   "sun position in canvas coordinates"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet"
+  ],
+  "status": "accepted",
+  "status_detail": "No canvas-specific challenge found.",
+  "rival_dates": [
+   {
+    "date": "1900-03-20/24",
+    "by": "Baker & Thornes, letter-consistent dates (their Table 3)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.astrovox.gr/applications/core/interface/file/attachment.php?id=21344",
+    "what_it_supports": "azimuth, altitude, date, time, site",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Year on canvas differs from year painted. Museum not verified."
+ },
+ {
+  "id": "monet-waterloo-w1572",
+  "title": "Waterloo Bridge (W1572)",
+  "artist": "Claude Monet",
+  "year": "1900-1901",
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "S. F. Khan (with Thornes, Baker, Olson, Doescher)",
+  "publication": {
+   "author": "S. F. Khan",
+   "venue": "PhD thesis, University of Birmingham; article 'Monet at the Savoy', Area 42, 208-216 (2010)",
+   "year": 2011
+  },
+  "result": {
+   "date": "1901-02-17",
+   "time": "08:16",
+   "time_scale": "GMT assumed (USNO computation for London)",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Year and time scale assumed; also 1900"
+  },
+  "site": {
+   "place": "Savoy Hotel, fifth floor, London",
+   "lat": 51.5,
+   "lon": null
+  },
+  "view_azimuth_deg": 121.7,
+  "altitude_deg": 8.0,
+  "constraints_used": [
+   "sun elevation and azimuth scaled from landmarks"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet",
+   "fog and weather records"
+  ],
+  "status": "accepted",
+  "status_detail": "No challenge found.",
+  "rival_dates": [
+   {
+    "note": "Year 1900 or 1901 remains open in several cases (thesis text)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+    "what_it_supports": "per-canvas solar az/alt and date",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-waterloo-w1573",
+  "title": "Waterloo Bridge (W1573)",
+  "artist": "Claude Monet",
+  "year": "1900-1901",
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "S. F. Khan (with Thornes, Baker, Olson, Doescher)",
+  "publication": {
+   "author": "S. F. Khan",
+   "venue": "PhD thesis, University of Birmingham; article 'Monet at the Savoy', Area 42, 208-216 (2010)",
+   "year": 2011
+  },
+  "result": {
+   "date": "1901-02-16",
+   "time": "08:19",
+   "time_scale": "GMT assumed (USNO computation for London)",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Year and time scale assumed; thesis also weighs 1900"
+  },
+  "site": {
+   "place": "Savoy Hotel, fifth floor, London",
+   "lat": 51.5,
+   "lon": null
+  },
+  "view_azimuth_deg": 122.5,
+  "altitude_deg": 8.32,
+  "constraints_used": [
+   "sun elevation and azimuth scaled from landmarks"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet",
+   "fog and weather records"
+  ],
+  "status": "accepted",
+  "status_detail": "No challenge found.",
+  "rival_dates": [
+   {
+    "note": "Year 1900 or 1901 remains open in several cases (thesis text)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+    "what_it_supports": "per-canvas solar az/alt and date",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-waterloo-w1574",
+  "title": "Waterloo Bridge (W1574)",
+  "artist": "Claude Monet",
+  "year": "1900-1901",
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "S. F. Khan (with Thornes, Baker, Olson, Doescher)",
+  "publication": {
+   "author": "S. F. Khan",
+   "venue": "PhD thesis, University of Birmingham; article 'Monet at the Savoy', Area 42, 208-216 (2010)",
+   "year": 2011
+  },
+  "result": {
+   "date": "1901-02-22",
+   "time": "08:04",
+   "time_scale": "GMT assumed (USNO computation for London)",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Year and time scale assumed; range 20-23 Feb"
+  },
+  "site": {
+   "place": "Savoy Hotel, fifth floor, London",
+   "lat": 51.5,
+   "lon": null
+  },
+  "view_azimuth_deg": 118.5,
+  "altitude_deg": 7.91,
+  "constraints_used": [
+   "sun elevation and azimuth scaled from landmarks"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet",
+   "fog and weather records"
+  ],
+  "status": "accepted",
+  "status_detail": "No challenge found.",
+  "rival_dates": [
+   {
+    "note": "Year 1900 or 1901 remains open in several cases (thesis text)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+    "what_it_supports": "per-canvas solar az/alt and date",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-waterloo-w1575",
+  "title": "Waterloo Bridge (W1575)",
+  "artist": "Claude Monet",
+  "year": "1900-1901",
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "S. F. Khan (with Thornes, Baker, Olson, Doescher)",
+  "publication": {
+   "author": "S. F. Khan",
+   "venue": "PhD thesis, University of Birmingham; article 'Monet at the Savoy', Area 42, 208-216 (2010)",
+   "year": 2011
+  },
+  "result": {
+   "date": "1901-02-28",
+   "time": "08:43",
+   "time_scale": "GMT assumed (USNO computation for London)",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Year and time scale assumed; range 27 Feb-1 Mar"
+  },
+  "site": {
+   "place": "Savoy Hotel, fifth floor, London",
+   "lat": 51.5,
+   "lon": null
+  },
+  "view_azimuth_deg": 113.0,
+  "altitude_deg": 7.0,
+  "constraints_used": [
+   "sun elevation and azimuth scaled from landmarks"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet",
+   "fog and weather records"
+  ],
+  "status": "accepted",
+  "status_detail": "No challenge found.",
+  "rival_dates": [
+   {
+    "note": "Year 1900 or 1901 remains open in several cases (thesis text)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+    "what_it_supports": "per-canvas solar az/alt and date",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-waterloo-w1555",
+  "title": "Waterloo Bridge (W1555)",
+  "artist": "Claude Monet",
+  "year": "1900-1901",
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "S. F. Khan (with Thornes, Baker, Olson, Doescher)",
+  "publication": {
+   "author": "S. F. Khan",
+   "venue": "PhD thesis, University of Birmingham; article 'Monet at the Savoy', Area 42, 208-216 (2010)",
+   "year": 2011
+  },
+  "result": {
+   "date": "1901-02-01",
+   "time": "08:06",
+   "time_scale": "GMT assumed (USNO computation for London)",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Year and time scale assumed; range 1-2 Feb"
+  },
+  "site": {
+   "place": "Savoy Hotel, fifth floor, London",
+   "lat": 51.5,
+   "lon": null
+  },
+  "view_azimuth_deg": 122.5,
+  "altitude_deg": 2.64,
+  "constraints_used": [
+   "sun elevation and azimuth scaled from landmarks"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet",
+   "fog and weather records"
+  ],
+  "status": "accepted",
+  "status_detail": "No challenge found.",
+  "rival_dates": [
+   {
+    "note": "Year 1900 or 1901 remains open in several cases (thesis text)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+    "what_it_supports": "per-canvas solar az/alt and date",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-waterloo-w1563",
+  "title": "Waterloo Bridge (W1563)",
+  "artist": "Claude Monet",
+  "year": "1900-1901",
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "S. F. Khan (with Thornes, Baker, Olson, Doescher)",
+  "publication": {
+   "author": "S. F. Khan",
+   "venue": "PhD thesis, University of Birmingham; article 'Monet at the Savoy', Area 42, 208-216 (2010)",
+   "year": 2011
+  },
+  "result": {
+   "date": "1901-03-06",
+   "time": "07:06",
+   "time_scale": "GMT assumed (USNO computation for London)",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Year and time scale assumed; thesis also weighs 1900"
+  },
+  "site": {
+   "place": "Savoy Hotel, fifth floor, London",
+   "lat": 51.5,
+   "lon": null
+  },
+  "view_azimuth_deg": 104.5,
+  "altitude_deg": 3.56,
+  "constraints_used": [
+   "sun elevation and azimuth scaled from landmarks"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet",
+   "fog and weather records"
+  ],
+  "status": "accepted",
+  "status_detail": "No challenge found.",
+  "rival_dates": [
+   {
+    "note": "Year 1900 or 1901 remains open in several cases (thesis text)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+    "what_it_supports": "per-canvas solar az/alt and date",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-waterloo-w1565",
+  "title": "Waterloo Bridge (W1565)",
+  "artist": "Claude Monet",
+  "year": "1900-1901",
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "S. F. Khan (with Thornes, Baker, Olson, Doescher)",
+  "publication": {
+   "author": "S. F. Khan",
+   "venue": "PhD thesis, University of Birmingham; article 'Monet at the Savoy', Area 42, 208-216 (2010)",
+   "year": 2011
+  },
+  "result": {
+   "date": "1901-02-03",
+   "time": "08:15",
+   "time_scale": "GMT assumed (USNO computation for London)",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Year and time scale assumed; range 2-3 Feb"
+  },
+  "site": {
+   "place": "Savoy Hotel, fifth floor, London",
+   "lat": 51.5,
+   "lon": null
+  },
+  "view_azimuth_deg": 124.0,
+  "altitude_deg": 4.14,
+  "constraints_used": [
+   "sun elevation and azimuth scaled from landmarks"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet",
+   "fog and weather records"
+  ],
+  "status": "disputed",
+  "status_detail": "Olson's sample text gives about 08:40 for this canvas.",
+  "rival_dates": [
+   {
+    "note": "Year 1900 or 1901 remains open in several cases (thesis text)"
+   },
+   {
+    "time": "about 08:40",
+    "by": "Olson, Further Adventures ch. 1"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+    "what_it_supports": "per-canvas solar az/alt and date",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-waterloo-w1567",
+  "title": "Waterloo Bridge (W1567)",
+  "artist": "Claude Monet",
+  "year": "1900-1901",
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "S. F. Khan (with Thornes, Baker, Olson, Doescher)",
+  "publication": {
+   "author": "S. F. Khan",
+   "venue": "PhD thesis, University of Birmingham; article 'Monet at the Savoy', Area 42, 208-216 (2010)",
+   "year": 2011
+  },
+  "result": {
+   "date": "1901-01-27",
+   "time": "08:39",
+   "time_scale": "GMT assumed (USNO computation for London)",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Year and time scale assumed; range 27-28 Jan"
+  },
+  "site": {
+   "place": "Savoy Hotel, fifth floor, London",
+   "lat": 51.5,
+   "lon": null
+  },
+  "view_azimuth_deg": 130.0,
+  "altitude_deg": 5.74,
+  "constraints_used": [
+   "sun elevation and azimuth scaled from landmarks"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet",
+   "fog and weather records"
+  ],
+  "status": "accepted",
+  "status_detail": "No challenge found.",
+  "rival_dates": [
+   {
+    "note": "Year 1900 or 1901 remains open in several cases (thesis text)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+    "what_it_supports": "per-canvas solar az/alt and date",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-charing-cross-w1554",
+  "title": "Charing Cross Bridge (W1554)",
+  "artist": "Claude Monet",
+  "year": "1900-1901",
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "S. F. Khan (with Thornes, Baker, Olson, Doescher)",
+  "publication": {
+   "author": "S. F. Khan",
+   "venue": "PhD thesis, University of Birmingham; article 'Monet at the Savoy', Area 42, 208-216 (2010)",
+   "year": 2011
+  },
+  "result": {
+   "date": "1901-02-03",
+   "time": "10:22",
+   "time_scale": "GMT assumed (USNO computation for London)",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Year and time scale assumed; range 1-6 Feb"
+  },
+  "site": {
+   "place": "Savoy Hotel, fifth floor, London",
+   "lat": 51.5,
+   "lon": null
+  },
+  "view_azimuth_deg": 151.67,
+  "altitude_deg": 17.58,
+  "constraints_used": [
+   "sun elevation and azimuth scaled from landmarks"
+  ],
+  "independent_clues": [
+   "letters to Alice Monet",
+   "fog and weather records"
+  ],
+  "status": "accepted",
+  "status_detail": "No challenge found.",
+  "rival_dates": [
+   {
+    "note": "Year 1900 or 1901 remains open in several cases (thesis text)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+    "what_it_supports": "per-canvas solar az/alt and date",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-charing-cross-w1536",
+  "title": "Charing Cross Bridge (W1536)",
+  "artist": "Claude Monet",
+  "year": "1900-1901",
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Further Adventures ch. 1",
+   "year": 2018
+  },
+  "result": {
+   "date": null,
+   "time": "12:40",
+   "time_scale": "local",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Only the hour was seen in the sample"
+  },
+  "site": {
+   "place": "Savoy Hotel, London",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "sun position"
+  ],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-10750953-2e407abebd.pdf",
+    "what_it_supports": "12:40 p.m.",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "monet-belle-ile-port-domois-1886",
+  "title": "Belle-Île, Port-Domois (two paintings)",
+  "artist": "Claude Monet",
+  "year": 1886,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun",
+   "tide",
+   "moon"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Investigating Art ch. 4",
+   "year": 2022
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "Day and time determined by author; not visible in any source opened"
+  },
+  "site": {
+   "place": "Port-Domois, Belle-Île",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "extreme high tide",
+   "late-afternoon shadows"
+  ],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-95554-0_4",
+    "what_it_supports": "abstract",
+    "seen": "opened"
+   },
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-17794600-d67d2cdb93.pdf",
+    "what_it_supports": "foreword",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Monet's stay 12 Sep-25 Nov 1886 (snippet)."
+ },
+ {
+  "id": "monet-church-at-varengeville-1882",
+  "title": "The Church at Varengeville (three works)",
+  "artist": "Claude Monet",
+  "year": 1882,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Celestial Sleuthing ch. 1",
+   "year": 2026
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "not visible in any source opened"
+  },
+  "site": {
+   "place": "Varengeville, Normandy",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-032-09989-1_1",
+    "what_it_supports": "abstract",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "vermeer-view-of-delft",
+  "title": "View of Delft",
+  "artist": "Johannes Vermeer",
+  "year": 1661,
+  "museum": "Mauritshuis",
+  "wikidata": "Q523974",
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Olson and students",
+  "publication": {
+   "author": "D. W. Olson et al.",
+   "venue": "Sky & Telescope, September; Investigating Art ch. 4",
+   "year": 2020
+  },
+  "result": {
+   "date": "1659-09-03 or 04 (or same date in an earlier year)",
+   "time": "about 08:00",
+   "time_scale": "local mean time",
+   "calendar": "Gregorian",
+   "note": "Gregorian dates (assumption: Holland province used it)"
+  },
+  "site": {
+   "place": "South bank of the Kolk harbour, Delft",
+   "lat": null,
+   "lon": null,
+   "view": "north; sun in southeast"
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "light on the Nieuwe Kerk tower",
+   "foliage excludes April dates",
+   "empty belfry: carillon installed 1660"
+  ],
+  "independent_clues": [],
+  "status": "disputed",
+  "status_detail": "Traditional art history places it in late spring or early summer around 1660.",
+  "rival_dates": [
+   {
+    "date": "late spring / early summer 1660",
+    "by": "earlier art-historical view"
+   },
+   {
+    "date": "April 6-8",
+    "by": "geometric match rejected by Olson for lack of leaves"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://phys.org/news/2020-07-celestial-sleuth-vermeer-masterpiece-view.pdf",
+    "what_it_supports": "date, time, method",
+    "seen": "opened"
+   },
+   {
+    "url": "https://www.universetoday.com/147037/astronomers-do-the-math-to-figure-out-exactly-when-johannes-vermeer-painted-this-more-than-350-years-ago/",
+    "what_it_supports": "summary",
+    "seen": "opened"
+   },
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-95554-0_4",
+    "what_it_supports": "book chapter",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "church-meteor-of-1860",
+  "title": "The Meteor of 1860",
+  "artist": "Frederic Edwin Church",
+  "year": 1860,
+  "museum": null,
+  "wikidata": "Q11777683",
+  "kind": "dating",
+  "body": [
+   "meteor"
+  ],
+  "proposed_by": "Olson, Doescher, M. Olson, Pope",
+  "publication": {
+   "author": "D. W. Olson et al.",
+   "venue": "Sky & Telescope, July",
+   "year": 2010
+  },
+  "result": {
+   "date": "1860-07-20",
+   "time": "21:49",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Catskill, New York",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "Earth-grazing fireball procession"
+  ],
+  "independent_clues": [
+   "newspapers",
+   "Theodore Cole diaries",
+   "Whitman poem"
+  ],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/2011id_/http://www.txstate.edu/news/news_releases/news_archive/2010/06/YearOfMeteors060110.html",
+    "what_it_supports": "identification",
+    "seen": "opened"
+   },
+   {
+    "url": "https://www.space.com/8530-walt-whitman-meteor-mystery-solved-astronomer-sleuths.html",
+    "what_it_supports": "date, time",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "munch-girls-on-the-pier",
+  "title": "Girls on the Pier / Girls on the Bridge (Oslo version)",
+  "artist": "Edvard Munch",
+  "year": 1901,
+  "museum": "Nasjonalmuseet, Oslo",
+  "wikidata": "Q18891072",
+  "kind": "dating",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Olson, Robertson, Doescher",
+  "publication": {
+   "author": "D. W. Olson, B. Robertson, R. L. Doescher",
+   "venue": "Sky & Telescope, May",
+   "year": 2006
+  },
+  "result": {
+   "date": "summer 1901",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "Disc is the setting Moon; the release text seen dates this version 1899 or 1901",
+   "assumption": true
+  },
+  "site": {
+   "place": "Åsgårdstrand pier, Norway",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "disc altitude and azimuth against houses",
+   "missing reflection explained by perspective"
+  ],
+  "independent_clues": [],
+  "status": "disputed",
+  "status_detail": "Others read the disc as the Sun or midnight sun.",
+  "rival_dates": [
+   {
+    "note": "Sun / midnight sun reading"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://web.archive.org/web/2008id_/http://www.txstate.edu/news/news_releases/news_archive/2006/03/MunchsMissingMoon032006.html",
+    "what_it_supports": "identification of Moon",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "munch-starry-night-1893",
+  "title": "Starry Night",
+  "artist": "Edvard Munch",
+  "year": 1893,
+  "museum": "J. Paul Getty Museum",
+  "wikidata": "Q18209775",
+  "kind": "dating",
+  "body": [
+   "planets",
+   "stars"
+  ],
+  "proposed_by": "Olson and team",
+  "publication": {
+   "author": "D. W. Olson et al.",
+   "venue": "Griffith Observer 73(8)",
+   "year": 2009
+  },
+  "result": {
+   "date": "1893-08-16 or 1893-08-23",
+   "time": "evening twilight",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Grand Hotel upper floor, Åsgårdstrand",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "Jupiter and Pleiades"
+  ],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/science-nature/forensic-astronomer-tackles-three-more-munch-paintings-14643438/",
+    "what_it_supports": "dates, objects, viewpoint",
+    "seen": "snippet"
+   },
+   {
+    "url": "https://www.smithsonianmag.com/arts-culture/how-astronomers-art-historians-working-together-identify-inspiration-behind-famous-works-art-180989649/",
+    "what_it_supports": "9 Jul-24 Sep 1893 window",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Figures not confirmed by a full-text fetch; marked as snippet."
+ },
+ {
+  "id": "munch-the-storm-1893",
+  "title": "The Storm",
+  "artist": "Edvard Munch",
+  "year": 1893,
+  "museum": "Museum of Modern Art",
+  "wikidata": "Q18752525",
+  "kind": "dating",
+  "body": [
+   "stars"
+  ],
+  "proposed_by": "Olson and team",
+  "publication": {
+   "author": "D. W. Olson et al.",
+   "venue": "Griffith Observer 73(8)",
+   "year": 2009
+  },
+  "result": {
+   "date": "1893-08-19",
+   "time": "about 21:15",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Åsgårdstrand",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "star identified as Arcturus"
+  ],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/science-nature/forensic-astronomer-tackles-three-more-munch-paintings-14643438/",
+    "what_it_supports": "date, time, Arcturus",
+    "seen": "snippet"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "munch-sunrise-in-asgardstrand-1893",
+  "title": "Sunrise in Åsgårdstrand",
+  "artist": "Edvard Munch",
+  "year": 1893,
+  "museum": null,
+  "wikidata": "Q18891007",
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Olson and team",
+  "publication": {
+   "author": "D. W. Olson et al.",
+   "venue": "Griffith Observer 73(8)",
+   "year": 2009
+  },
+  "result": {
+   "date": "1893-09-03",
+   "time": "05:30",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Soelberggården upper floor, Åsgårdstrand",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "sunrise azimuth"
+  ],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/science-nature/forensic-astronomer-tackles-three-more-munch-paintings-14643438/",
+    "what_it_supports": "date, time",
+    "seen": "snippet"
+   }
+  ],
+  "notes": "Described as privately owned."
+ },
+ {
+  "id": "munch-the-scream-1893",
+  "title": "The Scream",
+  "artist": "Edvard Munch",
+  "year": 1893,
+  "museum": "Nasjonalmuseet, Oslo",
+  "wikidata": "Q18891156",
+  "kind": "dating",
+  "body": [
+   "twilight",
+   "sun"
+  ],
+  "proposed_by": "Olson, Doescher, M. Olson",
+  "publication": {
+   "author": "D. W. Olson, R. L. Doescher, M. S. Olson",
+   "venue": "Sky & Telescope, February (summary in APS News, May)",
+   "year": 2004
+  },
+  "result": {
+   "date": "late November 1883 to mid-February 1884",
+   "time": "sunset",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Ljabrochausséen road, west slope of Ekeberg, Oslo",
+   "lat": null,
+   "lon": null,
+   "view": "southwest"
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "viewpoint from first sketch",
+   "Krakatoa twilights in Norway"
+  ],
+  "independent_clues": [
+   "Munch diary text",
+   "old photographs and maps"
+  ],
+  "status": "disputed",
+  "status_detail": "Prata, Robock and Hamblyn (2018) and Fikke et al. argue for nacreous clouds; others deny any literal sky.",
+  "rival_dates": [
+   {
+    "note": "nacreous clouds, winter 1892"
+   },
+   {
+    "note": "autumn 1891 experience (art historians)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.aps.org/apsnews/2004/05/the-back-page",
+    "what_it_supports": "Olson's own account",
+    "seen": "opened"
+   },
+   {
+    "url": "https://climate.envsci.rutgers.edu/pdf/PrataScream.pdf",
+    "what_it_supports": "nacreous-cloud counter-argument",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "manet-port-of-boulogne-moonlight",
+  "title": "The Port of Boulogne by Moonlight",
+  "artist": "Édouard Manet",
+  "year": 1869,
+  "museum": "Musée d'Orsay",
+  "wikidata": "Q2974978",
+  "kind": "dating",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "L'Astronomie 98, 40-45; Further Adventures ch. 2",
+   "year": 2016
+  },
+  "result": {
+   "date": "1868-08-03/04",
+   "time": "about midnight",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Window of the Hôtel Folkestone, Boulogne-sur-Mer",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "full Moon position",
+   "tide/harbour"
+  ],
+  "independent_clues": [],
+  "status": "disputed",
+  "status_detail": "Museum dates the canvas 1869.",
+  "rival_dates": [
+   {
+    "date": "1869",
+    "by": "museum date of execution"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Port_of_Boulogne_by_Moonlight",
+    "what_it_supports": "date, hotel, museum date",
+    "seen": "opened"
+   },
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-17794600-d67d2cdb93.pdf",
+    "what_it_supports": "book mention",
+    "seen": "opened"
+   },
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_2",
+    "what_it_supports": "chapter",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "turner-moonlight-millbank-1797",
+  "title": "Moonlight, a Study at Millbank",
+  "artist": "J. M. W. Turner",
+  "year": 1797,
+  "museum": "Tate (N00459)",
+  "wikidata": "Q28540927",
+  "kind": "dating",
+  "body": [
+   "moon",
+   "planets"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Further Adventures ch. 1",
+   "year": 2018
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "not visible in any source opened"
+  },
+  "site": {
+   "place": "Millbank, London",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_1",
+    "what_it_supports": "abstract",
+    "seen": "opened"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Moonlight,_a_Study_at_Millbank",
+    "what_it_supports": "painting; moonrise with evening star reading",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "turner-fishermen-at-sea-1796",
+  "title": "Fishermen at Sea",
+  "artist": "J. M. W. Turner",
+  "year": 1796,
+  "museum": "Tate (T01585)",
+  "wikidata": "Q3412132",
+  "kind": "dating",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Investigating Art ch. 4",
+   "year": 2022
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "not visible in any source opened"
+  },
+  "site": {
+   "place": "Off the Needles, Isle of Wight",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "full Moon"
+  ],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-95554-0_4",
+    "what_it_supports": "abstract",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "turner-mont-cenis-snowstorm",
+  "title": "Snowstorm, Mont Cenis (stagecoach at night)",
+  "artist": "J. M. W. Turner",
+  "year": 1820,
+  "museum": "Birmingham Museums Trust",
+  "wikidata": "Q98152444",
+  "kind": "dating",
+  "body": [
+   "moon",
+   "planets",
+   "stars"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Celestial Sleuth, pp. 25-33",
+   "year": 2014
+  },
+  "result": {
+   "date": "1820-01",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Canvas identification and date inferred from Turner's known crossing; Olson's result not seen"
+  },
+  "site": {
+   "place": "Mont Cenis pass",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "Moon, Saturn and Gemini identified"
+  ],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-10750953-2e407abebd.pdf",
+    "what_it_supports": "mention of earlier study",
+    "seen": "opened"
+   },
+   {
+    "url": "https://link.springer.com/book/10.1007/978-1-4614-8403-5",
+    "what_it_supports": "book",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "turner-eclipse-sketchbook-1804",
+  "title": "Eclipse sketchbook (sketches of a solar eclipse)",
+  "artist": "J. M. W. Turner",
+  "year": 1804,
+  "museum": "Tate",
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "eclipse",
+   "sun"
+  ],
+  "proposed_by": "Finberg; D. B. Brown (Tate)",
+  "publication": {
+   "author": "D. B. Brown",
+   "venue": "Tate Research Publication",
+   "year": 2004
+  },
+  "result": {
+   "date": "1804-02-11",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "In or near London",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "Royal Observatory record of partial eclipse"
+  ],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [
+   {
+    "date": "August 1802",
+    "by": "1996 exhibition date range, rejected by Brown"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/eclipse-sketchbook-r1201959",
+    "what_it_supports": "date and reasoning",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "brown-walton-on-the-naze",
+  "title": "Walton-on-the-Naze",
+  "artist": "Ford Madox Brown",
+  "year": 1860,
+  "museum": "Birmingham Museums Trust",
+  "wikidata": "Q98150339",
+  "kind": "dating",
+  "body": [
+   "moon",
+   "sun"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Further Adventures ch. 1",
+   "year": 2018
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "not visible in any source opened"
+  },
+  "site": {
+   "place": "Walton-on-the-Naze, Essex",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "Moon seen within rainbow"
+  ],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_1",
+    "what_it_supports": "abstract",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "brown-carrying-corn-and-hayfield",
+  "title": "Carrying Corn / The Hayfield",
+  "artist": "Ford Madox Brown",
+  "year": 1855,
+  "museum": "Tate",
+  "wikidata": "Q28538198",
+  "kind": "dating",
+  "body": [
+   "moon",
+   "sun"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Further Adventures ch. 1",
+   "year": 2018
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "not visible in any source opened"
+  },
+  "site": {
+   "place": "England",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_1",
+    "what_it_supports": "abstract",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Hayfield is Q28555465."
+ },
+ {
+  "id": "constable-salisbury-rainbow",
+  "title": "Salisbury Cathedral from the Meadows",
+  "artist": "John Constable",
+  "year": 1831,
+  "museum": "Tate (T13896)",
+  "wikidata": "Q398126",
+  "kind": "dating",
+  "body": [
+   "sun",
+   "rainbow"
+  ],
+  "proposed_by": "John E. Thornes",
+  "publication": {
+   "author": "J. E. Thornes",
+   "venue": "Tate In Focus, 'A Reassessment of the Solar Geometry of Constable's Salisbury Rainbow'",
+   "year": 2017
+  },
+  "result": {
+   "date": "08-25 (rainbow alludes to 1832-08-25)",
+   "time": "about 19:00",
+   "time_scale": "GMT as printed",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Near the Long Bridge, Salisbury",
+   "lat": null,
+   "lon": null,
+   "view": "rainbow opposite sun at az about 287"
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "rainbow geometry",
+   "shadow of post"
+  ],
+  "independent_clues": [
+   "death of John Fisher 25 Aug 1832"
+  ],
+  "status": "disputed",
+  "status_detail": "Interpretive: the scene's lighting implies early August about 17:00 GMT and a much lower bow (about 22 deg); rainbow was probably added later.",
+  "rival_dates": [
+   {
+    "date": "early August",
+    "time": "about 17:00 GMT",
+    "by": "same essay, from the lighting"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/research/in-focus/salisbury-cathedral-constable/reassessing-the-rainbow",
+    "what_it_supports": "both solar geometries",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "john-moore-lindisfarne-moonlight-1877",
+  "title": "Lindisfarne Castle and Abbey, Holy Island, by Moonlight",
+  "artist": "John Moore",
+  "year": 1877,
+  "museum": "National Trust",
+  "wikidata": "Q52229749",
+  "kind": "dating",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "authors not verified",
+  "publication": {
+   "author": null,
+   "venue": "'Using the moon to date a beautiful artwork' (ResearchGate)",
+   "year": 2025
+  },
+  "result": {
+   "date": "1877-02-28",
+   "time": "about 06:30",
+   "time_scale": "local",
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Snippet only"
+  },
+  "site": {
+   "place": "Holy Island, Northumberland",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://www.researchgate.net/publication/389561959_Using_the_moon_to_date_a_beautiful_artwork",
+    "what_it_supports": "date and time",
+    "seen": "snippet"
+   }
+  ],
+  "notes": "Painting/QID match inferred from title and year."
+ },
+ {
+  "id": "friedrich-two-men-contemplating-the-moon",
+  "title": "Two Men Contemplating the Moon",
+  "artist": "Caspar David Friedrich",
+  "year": 1820,
+  "museum": "Dresden; other versions Met and Berlin",
+  "wikidata": "Q17281208",
+  "kind": "dating",
+  "body": [
+   "moon",
+   "venus"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Further Adventures ch. 3",
+   "year": 2018
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "not visible in any source opened; Olson addresses date, the 'star' and place"
+  },
+  "site": {
+   "place": null,
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "crescent with earthshine",
+   "bright star"
+  ],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [
+   {
+    "note": "Rewald identified the star as Venus (snippet)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_3",
+    "what_it_supports": "abstract",
+    "seen": "opened"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Two_Men_Contemplating_the_Moon",
+    "what_it_supports": "versions",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "friedrich-evening-star",
+  "title": "The Evening Star",
+  "artist": "Caspar David Friedrich",
+  "year": 1830,
+  "museum": null,
+  "wikidata": "Q18603187",
+  "kind": "dating",
+  "body": [
+   "venus"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Celestial Sleuthing ch. 2",
+   "year": 2026
+  },
+  "result": {
+   "date": "1833-03",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Dresden outskirts",
+   "lat": null,
+   "lon": null,
+   "view": "southwest"
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "Venus at greatest elongation",
+   "son's age rules out 1825"
+  ],
+  "independent_clues": [],
+  "status": "disputed",
+  "status_detail": "Smithsonian piece reports art-historical caveats (J. Koerner).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://www.smithsonianmag.com/arts-culture/how-astronomers-art-historians-working-together-identify-inspiration-behind-famous-works-art-180989649/",
+    "what_it_supports": "March 1833, Venus",
+    "seen": "opened"
+   },
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-032-09989-1_2",
+    "what_it_supports": "abstract",
+    "seen": "opened"
+   }
+  ],
+  "notes": "QID seen only in a search result title."
+ },
+ {
+  "id": "friedrich-abbey-in-the-oak-wood",
+  "title": "The Abbey in the Oakwood",
+  "artist": "Caspar David Friedrich",
+  "year": null,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Celestial Sleuthing ch. 2",
+   "year": 2026
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "not visible in any source opened"
+  },
+  "site": {
+   "place": null,
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-032-09989-1_2",
+    "what_it_supports": "abstract poses the questions",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "friedrich-greifswald-in-moonlight",
+  "title": "Greifswald in Moonlight",
+  "artist": "Caspar David Friedrich",
+  "year": null,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Celestial Sleuthing ch. 2",
+   "year": 2026
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "not visible in any source opened"
+  },
+  "site": {
+   "place": null,
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-032-09989-1_2",
+    "what_it_supports": "abstract poses the questions",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "kandinsky-binz-on-rugen-twilight",
+  "title": "Binz on Rügen, Twilight",
+  "artist": "Wassily Kandinsky",
+  "year": 1901,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Celestial Sleuthing ch. 3",
+   "year": 2026
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "not visible in any source opened"
+  },
+  "site": {
+   "place": "Binz, Rügen",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "crescent Moon and a red object"
+  ],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-032-09989-1_3",
+    "what_it_supports": "abstract",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Catalogue lists two candidate records (Q137597590, Q18705401)."
+ },
+ {
+  "id": "el-greco-agony-in-the-garden",
+  "title": "The Agony in the Garden",
+  "artist": "El Greco",
+  "year": 1590,
+  "museum": "National Gallery, London (version assumed)",
+  "wikidata": "Q2680589",
+  "kind": "astronomical check",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Celestial Sleuthing ch. 1",
+   "year": 2026
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "not visible in any source opened"
+  },
+  "site": {
+   "place": null,
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "full Moon against Passover narrative"
+  ],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-032-09989-1_1",
+    "what_it_supports": "abstract",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "canaletto-santa-marta-night-festival",
+  "title": "Night Festival at Santa Marta (La Vigilia di Santa Marta)",
+  "artist": "Canaletto",
+  "year": null,
+  "museum": "Gemäldegalerie, Berlin",
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Further Adventures ch. 3",
+   "year": 2018
+  },
+  "result": {
+   "date": "1757-07-29",
+   "time": "early hours",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Santa Marta, Venice",
+   "lat": null,
+   "lon": null,
+   "view": "southwest (Moon below 15 deg)"
+  },
+  "view_azimuth_deg": 244,
+  "altitude_deg": 7,
+  "constraints_used": [
+   "full Moon position"
+  ],
+  "independent_clues": [],
+  "status": "disputed",
+  "status_detail": "S. Trainor (The Photographer's Ephemeris) finds the 1757 Moon inconsistent: about 13 deg farther south at 2 a.m. and 94% waxing.",
+  "rival_dates": [
+   {
+    "date": "between 1758 and 1763 (range discussed)",
+    "by": "Trainor"
+   },
+   {
+    "note": "composition follows a Diziani prototype"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://medium.com/the-photographers-ephemeris/canaletto-and-the-moon-part-3-la-vigilia-di-santa-marta-f830006be36",
+    "what_it_supports": "measured az ~244, alt ~+7; critique",
+    "seen": "opened"
+   },
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_3",
+    "what_it_supports": "Olson's proposal",
+    "seen": "opened"
+   }
+  ],
+  "notes": "az/alt are Trainor's measurements of the painted Moon."
+ },
+ {
+  "id": "canaletto-san-pietro-di-castello-night",
+  "title": "Night Festival at San Pietro di Castello",
+  "artist": "Canaletto",
+  "year": null,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Further Adventures ch. 3",
+   "year": 2018
+  },
+  "result": {
+   "date": "1757-06",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Month from research notes; day not seen"
+  },
+  "site": {
+   "place": "San Pietro di Castello, Venice",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "disputed",
+  "status_detail": "TPE part 1 is skeptical (not opened; snippet).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_3",
+    "what_it_supports": "Olson chapter",
+    "seen": "opened"
+   },
+   {
+    "url": "https://medium.com/the-photographers-ephemeris",
+    "what_it_supports": "Trainor's skepticism",
+    "seen": "snippet"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "canaletto-festa-del-redentore-night",
+  "title": "Night scene of the Festa del Redentore",
+  "artist": "Canaletto",
+  "year": null,
+  "museum": null,
+  "wikidata": null,
+  "kind": "astronomical check",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Stephen Trainor (TPE)",
+  "publication": {
+   "author": "S. Trainor",
+   "venue": "The Photographer's Ephemeris, 'Canaletto and the Moon' part 2",
+   "year": null
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "No date: painted Moon judged impossible"
+  },
+  "site": {
+   "place": "Redentore, Venice",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "rejected",
+  "status_detail": "Trainor treats the Moon as an artistic capriccio (snippet only; article blocked).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://medium.com/the-photographers-ephemeris",
+    "what_it_supports": "conclusion",
+    "seen": "snippet"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "okeeffe-new-york-street-with-moon-1925",
+  "title": "New York Street with Moon",
+  "artist": "Georgia O'Keeffe",
+  "year": 1925,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "moon"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Sky & Telescope, January",
+   "year": 2023
+  },
+  "result": {
+   "date": "1925-01-09",
+   "time": "night",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "48th Street and Vanderbilt Avenue, New York",
+   "lat": null,
+   "lon": null,
+   "view": "west"
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "Moon phase and position between buildings"
+  ],
+  "independent_clues": [
+   "weather",
+   "almanac"
+  ],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://news.txst.edu/research-and-innovation/2022/celestial-sleuth-inspiration-for-georgia-okeeffe-first-cityscape.html",
+    "what_it_supports": "date, corner",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Work may still be under copyright."
+ },
+ {
+  "id": "hasui-kyoto-temple-planets",
+  "title": "Woodblock print: planets above a Kyoto temple balcony",
+  "artist": "Kawase Hasui",
+  "year": null,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "planets"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Investigating Art ch. 5",
+   "year": 2022
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "not visible in any source opened"
+  },
+  "site": {
+   "place": "Kyoto temple",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-17794600-d67d2cdb93.pdf",
+    "what_it_supports": "sample mentions the grouping",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "churchill-marrakech-1943",
+  "title": "Marrakech view painted for Roosevelt",
+  "artist": "Winston Churchill",
+  "year": 1943,
+  "museum": null,
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "sun"
+  ],
+  "proposed_by": "Donald W. Olson (Texas State University)",
+  "publication": {
+   "author": "D. W. Olson",
+   "venue": "Investigating Art ch. 8",
+   "year": 2022
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "Author states a true date was found; not visible in any source opened"
+  },
+  "site": {
+   "place": "Marrakech",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "shadows / sun"
+  ],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-17794600-d67d2cdb93.pdf",
+    "what_it_supports": "foreword and contents",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Under copyright."
+ },
+ {
+  "id": "elsheimer-flight-into-egypt-1609",
+  "title": "The Flight into Egypt",
+  "artist": "Adam Elsheimer",
+  "year": 1609,
+  "museum": "Alte Pinakothek, Munich",
+  "wikidata": "Q2381716",
+  "kind": "dating",
+  "body": [
+   "moon",
+   "stars"
+  ],
+  "proposed_by": "Hartl and Sicka (2005); others",
+  "publication": {
+   "author": "G. Hartl, C. Sicka",
+   "venue": "Exhibition study (as quoted in NYRB)",
+   "year": 2005
+  },
+  "result": {
+   "date": "1609-06-16",
+   "time": "about 21:45",
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Snippet only"
+  },
+  "site": {
+   "place": "Rome",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "Moon, Milky Way, constellations"
+  ],
+  "independent_clues": [],
+  "status": "disputed",
+  "status_detail": "Howard and Longair argue only for near the June solstice; Kim et al. 2026 find no real sky.",
+  "rival_dates": [
+   {
+    "date": "around June solstice 1609",
+    "by": "Howard & Longair 2011"
+   },
+   {
+    "note": "not a real sky (Kim 2026)"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Flight_into_Egypt_(Elsheimer)",
+    "what_it_supports": "astronomy debate",
+    "seen": "opened"
+   },
+   {
+    "url": "https://articles.adsabs.harvard.edu/pdf/2016ASPC..501...21M",
+    "what_it_supports": "Mendillo review",
+    "seen": "opened"
+   },
+   {
+    "url": "https://doi.org/10.1038/s41598-026-73025-5",
+    "what_it_supports": "rejection",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "rubens-landscape-by-moonlight",
+  "title": "Landscape by Moonlight",
+  "artist": "Peter Paul Rubens",
+  "year": 1637,
+  "museum": "Courtauld Gallery",
+  "wikidata": "Q111285524",
+  "kind": "astronomical check",
+  "body": [
+   "moon",
+   "stars"
+  ],
+  "proposed_by": "M. Mendillo",
+  "publication": {
+   "author": "M. Mendillo",
+   "venue": "ASP Conference Series 501, 21",
+   "year": 2016
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "Possible constellations only; no date"
+  },
+  "site": {
+   "place": null,
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "disputed",
+  "status_detail": "Courtauld is sceptical that the stars are identifiable.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://articles.adsabs.harvard.edu/pdf/2016ASPC..501...21M",
+    "what_it_supports": "constellation suggestion",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "millet-starry-night",
+  "title": "Starry Night",
+  "artist": "Jean-François Millet",
+  "year": 1857,
+  "museum": "Yale University Art Gallery",
+  "wikidata": "Q47430923",
+  "kind": "astronomical check",
+  "body": [
+   "stars"
+  ],
+  "proposed_by": "Kim et al.",
+  "publication": {
+   "author": "S. Kim et al.",
+   "venue": "Scientific Reports 16:31109",
+   "year": 2026
+  },
+  "result": {
+   "date": null,
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "note": "Orion and Canis Major fit (3.85%); no date"
+  },
+  "site": {
+   "place": null,
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "unverified",
+  "status_detail": "Published study exists but its result was not seen, or it gives no date.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://doi.org/10.1038/s41598-026-73025-5",
+    "what_it_supports": "shape fit",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "dyce-pegwell-bay-1858",
+  "title": "Pegwell Bay, Kent – a Recollection of October 5th 1858",
+  "artist": "William Dyce",
+  "year": 1858,
+  "museum": "Tate (N01407)",
+  "wikidata": "Q7160828",
+  "kind": "astronomical check",
+  "body": [
+   "comet"
+  ],
+  "proposed_by": "M. Pointon 1978; R. Olson and J. Pasachoff",
+  "publication": {
+   "author": "M. Pointon",
+   "venue": "Art-historical article; Tate In Focus",
+   "year": 1978
+  },
+  "result": {
+   "date": "1858-10-05",
+   "time": "evening (comet visible from about 17:30)",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Pegwell Bay, Kent",
+   "lat": null,
+   "lon": null,
+   "view": "western sky for comet"
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "artist's title",
+   "Donati's comet"
+  ],
+  "independent_clues": [
+   "1857 study"
+  ],
+  "status": "accepted",
+  "status_detail": "Date comes from the title; comet drawn smaller than observed.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/research/in-focus/pegwell-bay-kent-william-dyce/art-science-religion",
+    "what_it_supports": "comet and date",
+    "seen": "opened"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Pegwell_Bay,_Kent_%E2%80%93_a_Recollection_of_5_October_1858",
+    "what_it_supports": "painting history",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "turner-of-oxford-donati-comet-1858",
+  "title": "Donati's Comet, Oxford, 7:30 p.m., 5 Oct. 1858",
+  "artist": "William Turner of Oxford",
+  "year": 1858,
+  "museum": "Yale Center for British Art",
+  "wikidata": null,
+  "kind": "artist-dated check",
+  "body": [
+   "comet"
+  ],
+  "proposed_by": "Title of the work; Tate In Focus",
+  "publication": {
+   "author": null,
+   "venue": "Tate In Focus (Pegwell Bay)",
+   "year": null
+  },
+  "result": {
+   "date": "1858-10-05",
+   "time": "19:30",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Oxford",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "Date is the artist's own.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/research/in-focus/pegwell-bay-kent-william-dyce/art-science-religion",
+    "what_it_supports": "title, collection",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "verschuier-great-comet-1680",
+  "title": "The Great Comet of 1680 over Rotterdam",
+  "artist": "Lieve Verschuier",
+  "year": 1680,
+  "museum": "Museum Rotterdam (11028-A-B)",
+  "wikidata": null,
+  "kind": "astronomical check",
+  "body": [
+   "comet"
+  ],
+  "proposed_by": "APOD editors",
+  "publication": {
+   "author": "R. Nemiroff, J. Bonnell",
+   "venue": "NASA APOD",
+   "year": 2013
+  },
+  "result": {
+   "date": "1680-12 (assumed)",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian",
+   "assumption": true,
+   "assumption_note": "Kirch's comet was bright in late December 1680"
+  },
+  "site": {
+   "place": "Rotterdam",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "comet identification"
+  ],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "No published challenge found (absence of search result, not endorsement).",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://apod.nasa.gov/rjn/apod/ap131028.html",
+    "what_it_supports": "comet Kirch identification",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "asam-vision-of-st-benedict",
+  "title": "Vision of St Benedict",
+  "artist": "Cosmas Damian Asam",
+  "year": 1735,
+  "museum": "Weltenburg and other versions",
+  "wikidata": null,
+  "kind": "dating",
+  "body": [
+   "eclipse"
+  ],
+  "proposed_by": "R. J. M. Olson and J. M. Pasachoff",
+  "publication": {
+   "author": "J. M. Pasachoff, R. J. M. Olson",
+   "venue": "Cited by NASA APOD",
+   "year": 2008
+  },
+  "result": {
+   "date": "1724-05-22 (candidate)",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": null,
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "corona and diamond ring depiction"
+  ],
+  "independent_clues": [],
+  "status": "disputed",
+  "status_detail": "Hypothesis; candidate eclipses 1706, 1724 and 1733.",
+  "rival_dates": [
+   {
+    "date": "1706"
+   },
+   {
+    "date": "1733"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://apod.nasa.gov/apod/ap080128.html",
+    "what_it_supports": "eclipse candidates",
+    "seen": "opened"
+   },
+   {
+    "url": "https://www.space.com/37639-solar-eclipses-in-fine-art-images.html",
+    "what_it_supports": "22 May 1724",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "caffi-eclipse-venice-1842",
+  "title": "Eclipse of the Sun in Venice, 8 July 1842",
+  "artist": "Ippolito Caffi",
+  "year": 1842,
+  "museum": null,
+  "wikidata": "Q105834565",
+  "kind": "astronomical check",
+  "body": [
+   "eclipse"
+  ],
+  "proposed_by": "The Photographer's Ephemeris; Pasachoff and Olson",
+  "publication": {
+   "author": "The Photographer's Ephemeris",
+   "venue": "'Bel raggio lusinghier: the 1842 solar eclipse in Venice'",
+   "year": null
+  },
+  "result": {
+   "date": "1842-07-08",
+   "time": "08:00 (artist inscription)",
+   "time_scale": "local",
+   "calendar": "Gregorian"
+  },
+  "site": {
+   "place": "Fondamente Nuove near Ponte Panada, Venice",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [
+   "third contact depicted"
+  ],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "Date is the artist's; sun painted higher and about 8x too large.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://photoephemeris.com/en/articles/bel-raggio-lusinghier-the-1842-solar-eclipse-in-venice/",
+    "what_it_supports": "viewpoint and accuracy",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ },
+ {
+  "id": "raphael-isaac-and-rebecca-eclipse",
+  "title": "Isaac and Rebecca spied upon by Abimelech (fresco)",
+  "artist": "Raphael and workshop",
+  "year": 1519,
+  "museum": "Vatican Loggia",
+  "wikidata": null,
+  "kind": "inspiration hypothesis",
+  "body": [
+   "eclipse"
+  ],
+  "proposed_by": "Pasachoff and Olson (as reported)",
+  "publication": {
+   "author": "J. Pasachoff, R. Olson",
+   "venue": "Phil. Trans. R. Soc. A",
+   "year": 2016
+  },
+  "result": {
+   "date": "1518-06-08",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Julian"
+  },
+  "site": {
+   "place": "Rome",
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "Inspiration hypothesis: annular eclipse painted as total.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://www.space.com/37639-solar-eclipses-in-fine-art-images.html",
+    "what_it_supports": "eclipse date; title of fresco is an assumption",
+    "seen": "opened"
+   }
+  ],
+  "notes": "Title inferred (assumption); the article says the eclipse stands for the lovers' deception."
+ },
+ {
+  "id": "caron-dionysius-eclipse",
+  "title": "Dionysius the Areopagite Converting the Pagan Philosophers",
+  "artist": "Antoine Caron",
+  "year": 1571,
+  "museum": "J. Paul Getty Museum",
+  "wikidata": null,
+  "kind": "inspiration hypothesis",
+  "body": [
+   "eclipse"
+  ],
+  "proposed_by": "reported by Space.com",
+  "publication": {
+   "author": null,
+   "venue": "Space.com gallery",
+   "year": 2017
+  },
+  "result": {
+   "date": "1571 (article's claim)",
+   "time": null,
+   "time_scale": null,
+   "calendar": "Julian",
+   "assumption": true,
+   "assumption_note": "Article says 'likely inspired'; not checked against eclipse canon"
+  },
+  "site": {
+   "place": null,
+   "lat": null,
+   "lon": null
+  },
+  "view_azimuth_deg": null,
+  "altitude_deg": null,
+  "constraints_used": [],
+  "independent_clues": [],
+  "status": "accepted",
+  "status_detail": "Weak: popular-press claim only.",
+  "rival_dates": [],
+  "sources": [
+   {
+    "url": "https://www.space.com/37639-solar-eclipses-in-fine-art-images.html",
+    "what_it_supports": "1571 eclipse link",
+    "seen": "opened"
+   }
+  ],
+  "notes": ""
+ }
+]

@@ -1,0 +1,80 @@
+{
+ "id": "vermeer-view-of-delft",
+ "published_id": "vermeer-view-of-delft",
+ "wikidata": "Q523974",
+ "artist": "Johannes Vermeer",
+ "title": "View of Delft",
+ "artist_dates": "1632-1675",
+ "year_text": "about 1660",
+ "museum": "Mauritshuis, The Hague",
+ "date": "1659-09-03",
+ "headline": "3 or 4 September 1659, about 8 am",
+ "summary": "No Sun is visible, but its light is. A thin strip of sunlight on the tower of the Nieuwe Kerk works like a sundial. Donald Olson's group used it, the leaves on the trees and the empty belfry to reach early September 1659, or the same days a year or so earlier.",
+ "sky": {
+  "body": "sun",
+  "light": "day"
+ },
+ "site": {
+  "place": "South bank of the Kolk harbour, Delft",
+  "observer": {
+   "lat": 52.0067,
+   "lon": 4.3555
+  },
+  "certainty": "sure",
+  "how_identified": "The view and the town gates are well documented.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1659-09-03T07:42Z",
+  "lat": 52.0067,
+  "lon": 4.3555,
+  "ground": "water",
+  "fov": 60,
+  "caption": "The Sun over Delft on 3 September 1659 at 8 am. Vermeer looked north, with the Sun behind his right shoulder.",
+  "az": 109.9,
+  "alt": 24.2
+ },
+ "clues": [
+  {
+   "text": "The Sun was 24° up at azimuth 110°, east-south-east. That lights the right-hand side of the towers, as painted."
+  },
+  {
+   "text": "Around 9 April the Sun follows the same path. Olson rules April out because the trees are in full leaf."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "Many art historians see late spring or early summer.",
+  "The year is less certain than the day: Olson allows earlier ones."
+ ],
+ "already_dated": {
+  "by": "Donald W. Olson and colleagues, Texas State University, Sky & Telescope, September 2020",
+  "result": "3 or 4 September 1659 (or an earlier year), about 8 am"
+ },
+ "image": {
+  "local": "datos/img/1280/74/Q523974.jpg",
+  "commons_file": "Johannes Vermeer - View of Delft - 92 - Mauritshuis.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_View_of_Delft_-_92_-_Mauritshuis.jpg",
+  "licence": "Public domain",
+  "credit": "Mauritshuis, The Hague, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://phys.org/news/2020-07-celestial-sleuth-vermeer-masterpiece-view.pdf",
+   "what_it_supports": "date, time, method",
+   "seen": "opened"
+  },
+  {
+   "url": "https://www.universetoday.com/147037/astronomers-do-the-math-to-figure-out-exactly-when-johannes-vermeer-painted-this-more-than-350-years-ago/",
+   "what_it_supports": "summary",
+   "seen": "opened"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-95554-0_4",
+   "what_it_supports": "book chapter",
+   "seen": "opened"
+  }
+ ]
+}

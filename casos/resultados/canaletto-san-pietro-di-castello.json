@@ -1,0 +1,2932 @@
+{
+ "id": "canaletto-san-pietro-di-castello",
+ "computed_at": "2026-12-23T18:41",
+ "constraint": {
+  "lat": 45.43478,
+  "lon": 12.35809,
+  "start": "1755-06-28",
+  "end": "1763-06-28",
+  "body": "moon",
+  "az": 150,
+  "az_tol": 10,
+  "alt": [
+   17,
+   29
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 148,
+ "n_after_clues": 22,
+ "lunations": [
+  [
+   "1756-06-10",
+   "1756-06-11",
+   "1756-06-12",
+   "1756-06-13"
+  ],
+  [
+   "1757-06-01",
+   "1757-06-02",
+   "1757-06-03"
+  ],
+  [
+   "1757-06-29",
+   "1757-06-30"
+  ],
+  [
+   "1758-06-19",
+   "1758-06-20",
+   "1758-06-21",
+   "1758-06-22"
+  ],
+  [
+   "1759-06-08",
+   "1759-06-09",
+   "1759-06-10",
+   "1759-06-11",
+   "1759-06-13"
+  ],
+  [
+   "1760-06-26"
+  ],
+  [
+   "1761-06-15"
+  ],
+  [
+   "1762-06-04",
+   "1762-06-05"
+  ]
+ ],
+ "runs": [
+  [
+   "1756-06-10",
+   "1756-06-13",
+   4
+  ],
+  [
+   "1757-06-01",
+   "1757-06-03",
+   3
+  ],
+  [
+   "1757-06-29",
+   "1757-06-30",
+   2
+  ],
+  [
+   "1758-06-19",
+   "1758-06-22",
+   4
+  ],
+  [
+   "1759-06-08",
+   "1759-06-13",
+   5
+  ],
+  [
+   "1760-06-26",
+   "1760-06-26",
+   1
+  ],
+  [
+   "1761-06-15",
+   "1761-06-15",
+   1
+  ],
+  [
+   "1762-06-04",
+   "1762-06-05",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1759-06-08",
+   "date_julian": "1759-05-28",
+   "lmt_start": "20:28",
+   "lmt_mid": "20:52",
+   "lmt_end": "21:14",
+   "az": 154.4,
+   "alt": 24.27,
+   "sun_alt": -9.0,
+   "phase": 157.8,
+   "illum": 0.96,
+   "minutes": 48,
+   "ut_mid": "1759-06-08T20:02Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1757-06-01",
+   "date_julian": "1757-05-21",
+   "lmt_start": "20:52",
+   "lmt_mid": "21:34",
+   "lmt_end": "22:16",
+   "az": 149.6,
+   "alt": 22.02,
+   "sun_alt": -14.4,
+   "phase": 172.7,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1757-06-01T20:44Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1756-06-11",
+   "date_julian": "1756-05-31",
+   "lmt_start": "20:32",
+   "lmt_mid": "21:14",
+   "lmt_end": "21:56",
+   "az": 149.7,
+   "alt": 21.38,
+   "sun_alt": -11.2,
+   "phase": 168.0,
+   "illum": 0.99,
+   "minutes": 86,
+   "ut_mid": "1756-06-11T20:24Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1758-06-19",
+   "date_julian": "1758-06-08",
+   "lmt_start": "20:34",
+   "lmt_mid": "20:58",
+   "lmt_end": "21:22",
+   "az": 154.0,
+   "alt": 21.67,
+   "sun_alt": -9.0,
+   "phase": 160.5,
+   "illum": 0.97,
+   "minutes": 50,
+   "ut_mid": "1758-06-19T20:08Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1756-06-12",
+   "date_julian": "1756-06-01",
+   "lmt_start": "21:48",
+   "lmt_mid": "22:22",
+   "lmt_end": "22:56",
+   "az": 151.7,
+   "alt": 20.18,
+   "sun_alt": -17.3,
+   "phase": 183.0,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1756-06-12T21:32Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1757-06-02",
+   "date_julian": "1757-05-22",
+   "lmt_start": "22:06",
+   "lmt_mid": "22:39",
+   "lmt_end": "23:11",
+   "az": 152.1,
+   "alt": 20.09,
+   "sun_alt": -19.5,
+   "phase": 187.2,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1757-06-02T21:50Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1756-06-13",
+   "date_julian": "1756-06-02",
+   "lmt_start": "22:54",
+   "lmt_mid": "23:26",
+   "lmt_end": "23:58",
+   "az": 152.1,
+   "alt": 19.99,
+   "sun_alt": -20.3,
+   "phase": 197.9,
+   "illum": 0.98,
+   "minutes": 66,
+   "ut_mid": "1756-06-13T22:36Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1756-06-10",
+   "date_julian": "1756-05-30",
+   "lmt_start": "20:30",
+   "lmt_mid": "20:43",
+   "lmt_end": "20:58",
+   "az": 155.9,
+   "alt": 26.55,
+   "sun_alt": -7.8,
+   "phase": 153.4,
+   "illum": 0.95,
+   "minutes": 30,
+   "ut_mid": "1756-06-10T19:54Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1759-06-09",
+   "date_julian": "1759-05-29",
+   "lmt_start": "20:52",
+   "lmt_mid": "21:26",
+   "lmt_end": "21:58",
+   "az": 152.4,
+   "alt": 19.97,
+   "sun_alt": -12.7,
+   "phase": 169.5,
+   "illum": 0.99,
+   "minutes": 68,
+   "ut_mid": "1759-06-09T20:36Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1762-06-04",
+   "date_julian": "1762-05-24",
+   "lmt_start": "20:26",
+   "lmt_mid": "20:46",
+   "lmt_end": "21:06",
+   "az": 154.8,
+   "alt": 20.62,
+   "sun_alt": -8.7,
+   "phase": 158.2,
+   "illum": 0.96,
+   "minutes": 42,
+   "ut_mid": "1762-06-04T19:56Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1757-06-30",
+   "date_julian": "1757-06-19",
+   "lmt_start": "20:56",
+   "lmt_mid": "21:26",
+   "lmt_end": "21:54",
+   "az": 153.3,
+   "alt": 19.67,
+   "sun_alt": -12.1,
+   "phase": 168.2,
+   "illum": 0.99,
+   "minutes": 60,
+   "ut_mid": "1757-06-30T20:36Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1757-06-29",
+   "date_julian": "1757-06-18",
+   "lmt_start": "20:36",
+   "lmt_mid": "20:46",
+   "lmt_end": "20:56",
+   "az": 157.6,
+   "alt": 23.04,
+   "sun_alt": -7.5,
+   "phase": 153.8,
+   "illum": 0.95,
+   "minutes": 22,
+   "ut_mid": "1757-06-29T19:56Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1757-06-03",
+   "date_julian": "1757-05-23",
+   "lmt_start": "23:20",
+   "lmt_mid": "23:48",
+   "lmt_end": "00:14",
+   "az": 153.9,
+   "alt": 19.41,
+   "sun_alt": -21.6,
+   "phase": 201.9,
+   "illum": 0.96,
+   "minutes": 56,
+   "ut_mid": "1757-06-03T22:58Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1758-06-20",
+   "date_julian": "1758-06-09",
+   "lmt_start": "21:26",
+   "lmt_mid": "21:52",
+   "lmt_end": "22:16",
+   "az": 154.4,
+   "alt": 19.17,
+   "sun_alt": -14.6,
+   "phase": 173.8,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1758-06-20T21:02Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1758-06-22",
+   "date_julian": "1758-06-11",
+   "lmt_start": "23:34",
+   "lmt_mid": "23:54",
+   "lmt_end": "00:14",
+   "az": 155.2,
+   "alt": 18.56,
+   "sun_alt": -20.6,
+   "phase": 201.6,
+   "illum": 0.96,
+   "minutes": 42,
+   "ut_mid": "1758-06-22T23:04Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1758-06-21",
+   "date_julian": "1758-06-10",
+   "lmt_start": "22:38",
+   "lmt_mid": "22:56",
+   "lmt_end": "23:14",
+   "az": 155.9,
+   "alt": 18.4,
+   "sun_alt": -19.0,
+   "phase": 187.6,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1758-06-21T22:06Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1759-06-10",
+   "date_julian": "1759-05-30",
+   "lmt_start": "22:10",
+   "lmt_mid": "22:28",
+   "lmt_end": "22:46",
+   "az": 155.9,
+   "alt": 18.34,
+   "sun_alt": -17.9,
+   "phase": 181.6,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1759-06-10T21:38Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1761-06-15",
+   "date_julian": "1761-06-04",
+   "lmt_start": "20:43",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:18",
+   "az": 156.2,
+   "alt": 18.36,
+   "sun_alt": -9.6,
+   "phase": 161.3,
+   "illum": 0.97,
+   "minutes": 36,
+   "ut_mid": "1761-06-15T20:12Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1760-06-26",
+   "date_julian": "1760-06-15",
+   "lmt_start": "20:58",
+   "lmt_mid": "21:09",
+   "lmt_end": "21:20",
+   "az": 157.6,
+   "alt": 17.89,
+   "sun_alt": -10.3,
+   "phase": 161.5,
+   "illum": 0.97,
+   "minutes": 24,
+   "ut_mid": "1760-06-26T20:20Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1759-06-11",
+   "date_julian": "1759-05-31",
+   "lmt_start": "23:22",
+   "lmt_mid": "23:30",
+   "lmt_end": "23:36",
+   "az": 158.2,
+   "alt": 17.53,
+   "sun_alt": -20.6,
+   "phase": 194.0,
+   "illum": 0.99,
+   "minutes": 16,
+   "ut_mid": "1759-06-11T22:40Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1759-06-13",
+   "date_julian": "1759-06-02",
+   "lmt_start": "00:20",
+   "lmt_mid": "00:26",
+   "lmt_end": "00:32",
+   "az": 158.4,
+   "alt": 17.49,
+   "sun_alt": -20.6,
+   "phase": 206.6,
+   "illum": 0.95,
+   "minutes": 14,
+   "ut_mid": "1759-06-12T23:36Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1762-06-05",
+   "date_julian": "1762-05-25",
+   "lmt_start": "21:41",
+   "lmt_mid": "21:48",
+   "lmt_end": "21:52",
+   "az": 158.7,
+   "alt": 17.46,
+   "sun_alt": -15.3,
+   "phase": 170.6,
+   "illum": 0.99,
+   "minutes": 12,
+   "ut_mid": "1762-06-05T20:58Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1756-08-09",
+   "date_julian": "1756-07-29",
+   "lmt_start": "21:02",
+   "lmt_mid": "21:44",
+   "lmt_end": "22:26",
+   "az": 149.5,
+   "alt": 22.76,
+   "sun_alt": -20.6,
+   "phase": 174.1,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1756-08-09T20:54Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-09-12",
+   "date_julian": "1761-09-01",
+   "lmt_start": "20:20",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:41",
+   "az": 149.8,
+   "alt": 23.14,
+   "sun_alt": -26.9,
+   "phase": 162.0,
+   "illum": 0.98,
+   "minutes": 84,
+   "ut_mid": "1761-09-12T20:12Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-05-14",
+   "date_julian": "1756-05-03",
+   "lmt_start": "21:54",
+   "lmt_mid": "22:36",
+   "lmt_end": "23:16",
+   "az": 149.9,
+   "alt": 22.81,
+   "sun_alt": -22.7,
+   "phase": 187.2,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1756-05-14T21:46Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1755-08-19",
+   "date_julian": "1755-08-08",
+   "lmt_start": "19:42",
+   "lmt_mid": "20:24",
+   "lmt_end": "21:06",
+   "az": 149.5,
+   "alt": 22.33,
+   "sun_alt": -13.2,
+   "phase": 155.1,
+   "illum": 0.95,
+   "minutes": 86,
+   "ut_mid": "1755-08-19T19:34Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-08-18",
+   "date_julian": "1758-08-07",
+   "lmt_start": "21:22",
+   "lmt_mid": "22:04",
+   "lmt_end": "22:46",
+   "az": 149.5,
+   "alt": 22.34,
+   "sun_alt": -25.2,
+   "phase": 178.2,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1758-08-18T21:14Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-05-17",
+   "date_julian": "1761-05-06",
+   "lmt_start": "20:34",
+   "lmt_mid": "21:16",
+   "lmt_end": "21:56",
+   "az": 149.9,
+   "alt": 23.54,
+   "sun_alt": -15.0,
+   "phase": 168.0,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1761-05-17T20:26Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1755-07-23",
+   "date_julian": "1755-07-12",
+   "lmt_start": "21:54",
+   "lmt_mid": "22:36",
+   "lmt_end": "23:16",
+   "az": 149.8,
+   "alt": 23.45,
+   "sun_alt": -20.9,
+   "phase": 186.6,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1755-07-23T21:46Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-07-31",
+   "date_julian": "1757-07-20",
+   "lmt_start": "22:26",
+   "lmt_mid": "23:08",
+   "lmt_end": "23:48",
+   "az": 150.0,
+   "alt": 23.62,
+   "sun_alt": -24.6,
+   "phase": 193.4,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1757-07-31T22:18Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-05-07",
+   "date_julian": "1762-04-26",
+   "lmt_start": "21:04",
+   "lmt_mid": "21:46",
+   "lmt_end": "22:28",
+   "az": 149.6,
+   "alt": 22.25,
+   "sun_alt": -20.5,
+   "phase": 176.4,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1762-05-07T20:56Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-05-22",
+   "date_julian": "1758-05-11",
+   "lmt_start": "21:20",
+   "lmt_mid": "22:02",
+   "lmt_end": "22:42",
+   "az": 149.9,
+   "alt": 22.19,
+   "sun_alt": -18.6,
+   "phase": 179.3,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1758-05-22T21:12Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-07-29",
+   "date_julian": "1760-07-18",
+   "lmt_start": "23:04",
+   "lmt_mid": "23:46",
+   "lmt_end": "00:28",
+   "az": 149.4,
+   "alt": 22.17,
+   "sun_alt": -25.4,
+   "phase": 202.7,
+   "illum": 0.96,
+   "minutes": 86,
+   "ut_mid": "1760-07-29T22:56Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-04-30",
+   "date_julian": "1760-04-19",
+   "lmt_start": "21:56",
+   "lmt_mid": "22:36",
+   "lmt_end": "23:16",
+   "az": 149.7,
+   "alt": 23.73,
+   "sun_alt": -26.3,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1760-04-30T21:46Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-09-05",
+   "date_julian": "1759-08-25",
+   "lmt_start": "20:24",
+   "lmt_mid": "21:06",
+   "lmt_end": "21:48",
+   "az": 149.5,
+   "alt": 21.86,
+   "sun_alt": -24.7,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 86,
+   "ut_mid": "1759-09-05T20:16Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1763-04-27",
+   "date_julian": "1763-04-16",
+   "lmt_start": "21:28",
+   "lmt_mid": "22:10",
+   "lmt_end": "22:52",
+   "az": 149.6,
+   "alt": 22.01,
+   "sun_alt": -25.4,
+   "phase": 182.7,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1763-04-27T21:20Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-05-04",
+   "date_julian": "1757-04-23",
+   "lmt_start": "22:13",
+   "lmt_mid": "22:56",
+   "lmt_end": "23:36",
+   "az": 149.7,
+   "alt": 23.97,
+   "sun_alt": -26.4,
+   "phase": 191.8,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1757-05-04T22:06Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-04-14",
+   "date_julian": "1759-04-03",
+   "lmt_start": "23:16",
+   "lmt_mid": "23:56",
+   "lmt_end": "00:35",
+   "az": 149.8,
+   "alt": 24.07,
+   "sun_alt": -34.6,
+   "phase": 206.7,
+   "illum": 0.95,
+   "minutes": 82,
+   "ut_mid": "1759-04-14T23:06Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-08-27",
+   "date_julian": "1757-08-16",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:43",
+   "lmt_end": "21:26",
+   "az": 149.6,
+   "alt": 21.54,
+   "sun_alt": -18.7,
+   "phase": 159.3,
+   "illum": 0.97,
+   "minutes": 86,
+   "ut_mid": "1757-08-27T19:54Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-04-20",
+   "date_julian": "1761-04-09",
+   "lmt_start": "22:34",
+   "lmt_mid": "23:16",
+   "lmt_end": "23:58",
+   "az": 149.6,
+   "alt": 21.63,
+   "sun_alt": -31.5,
+   "phase": 198.6,
+   "illum": 0.97,
+   "minutes": 86,
+   "ut_mid": "1761-04-20T22:26Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-09-02",
+   "date_julian": "1762-08-22",
+   "lmt_start": "21:06",
+   "lmt_mid": "21:48",
+   "lmt_end": "22:28",
+   "az": 149.8,
+   "alt": 24.24,
+   "sun_alt": -28.8,
+   "phase": 173.2,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1762-09-02T20:58Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-07-12",
+   "date_julian": "1756-07-01",
+   "lmt_start": "22:18",
+   "lmt_mid": "23:02",
+   "lmt_end": "23:43",
+   "az": 149.8,
+   "alt": 21.45,
+   "sun_alt": -20.7,
+   "phase": 193.2,
+   "illum": 0.99,
+   "minutes": 88,
+   "ut_mid": "1756-07-12T22:12Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-07-14",
+   "date_julian": "1756-07-03",
+   "lmt_start": "23:22",
+   "lmt_mid": "00:04",
+   "lmt_end": "00:44",
+   "az": 149.7,
+   "alt": 24.56,
+   "sun_alt": -22.4,
+   "phase": 207.4,
+   "illum": 0.94,
+   "minutes": 84,
+   "ut_mid": "1756-07-13T23:14Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-08-09",
+   "date_julian": "1759-07-29",
+   "lmt_start": "22:44",
+   "lmt_mid": "23:26",
+   "lmt_end": "00:06",
+   "az": 149.7,
+   "alt": 24.44,
+   "sun_alt": -27.7,
+   "phase": 197.2,
+   "illum": 0.98,
+   "minutes": 84,
+   "ut_mid": "1759-08-09T22:36Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-04-24",
+   "date_julian": "1758-04-13",
+   "lmt_start": "22:42",
+   "lmt_mid": "23:22",
+   "lmt_end": "00:02",
+   "az": 149.7,
+   "alt": 24.57,
+   "sun_alt": -30.5,
+   "phase": 198.0,
+   "illum": 0.98,
+   "minutes": 82,
+   "ut_mid": "1758-04-24T22:32Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-09-15",
+   "date_julian": "1758-09-04",
+   "lmt_start": "20:05",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:28",
+   "az": 149.8,
+   "alt": 24.64,
+   "sun_alt": -26.0,
+   "phase": 158.5,
+   "illum": 0.97,
+   "minutes": 84,
+   "ut_mid": "1758-09-15T19:58Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-04-16",
+   "date_julian": "1756-04-05",
+   "lmt_start": "23:16",
+   "lmt_mid": "23:56",
+   "lmt_end": "00:35",
+   "az": 149.5,
+   "alt": 24.48,
+   "sun_alt": -33.6,
+   "phase": 206.5,
+   "illum": 0.95,
+   "minutes": 82,
+   "ut_mid": "1756-04-16T23:06Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-05-12",
+   "date_julian": "1759-05-01",
+   "lmt_start": "21:52",
+   "lmt_mid": "22:34",
+   "lmt_end": "23:16",
+   "az": 149.5,
+   "alt": 21.21,
+   "sun_alt": -23.2,
+   "phase": 188.0,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1759-05-12T21:44Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1755-07-22",
+   "date_julian": "1755-07-11",
+   "lmt_start": "20:58",
+   "lmt_mid": "21:40",
+   "lmt_end": "22:20",
+   "az": 150.3,
+   "alt": 21.28,
+   "sun_alt": -15.9,
+   "phase": 173.4,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1755-07-22T20:50Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-09-06",
+   "date_julian": "1756-08-26",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:32",
+   "lmt_end": "21:12",
+   "az": 149.9,
+   "alt": 24.81,
+   "sun_alt": -20.5,
+   "phase": 155.4,
+   "illum": 0.95,
+   "minutes": 84,
+   "ut_mid": "1756-09-06T19:42Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-05-28",
+   "date_julian": "1760-05-17",
+   "lmt_start": "20:34",
+   "lmt_mid": "21:16",
+   "lmt_end": "21:56",
+   "az": 150.2,
+   "alt": 21.03,
+   "sun_alt": -13.1,
+   "phase": 168.7,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1760-05-28T20:26Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-08-05",
+   "date_julian": "1762-07-25",
+   "lmt_start": "22:24",
+   "lmt_mid": "23:04",
+   "lmt_end": "23:42",
+   "az": 150.5,
+   "alt": 21.0,
+   "sun_alt": -25.7,
+   "phase": 191.8,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1762-08-05T22:14Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-08-16",
+   "date_julian": "1761-08-05",
+   "lmt_start": "22:28",
+   "lmt_mid": "23:08",
+   "lmt_end": "23:48",
+   "az": 149.6,
+   "alt": 25.03,
+   "sun_alt": -29.3,
+   "phase": 192.7,
+   "illum": 0.99,
+   "minutes": 82,
+   "ut_mid": "1761-08-16T22:18Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1755-08-20",
+   "date_julian": "1755-08-09",
+   "lmt_start": "20:40",
+   "lmt_mid": "21:22",
+   "lmt_end": "22:02",
+   "az": 149.9,
+   "alt": 25.31,
+   "sun_alt": -21.2,
+   "phase": 167.9,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1755-08-20T20:32Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-05-05",
+   "date_julian": "1757-04-24",
+   "lmt_start": "23:10",
+   "lmt_mid": "23:50",
+   "lmt_end": "00:30",
+   "az": 150.2,
+   "alt": 20.81,
+   "sun_alt": -27.6,
+   "phase": 205.8,
+   "illum": 0.95,
+   "minutes": 82,
+   "ut_mid": "1757-05-05T23:00Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-05-27",
+   "date_julian": "1760-05-16",
+   "lmt_start": "20:18",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:16",
+   "az": 152.4,
+   "alt": 26.17,
+   "sun_alt": -10.0,
+   "phase": 157.7,
+   "illum": 0.96,
+   "minutes": 60,
+   "ut_mid": "1760-05-27T19:58Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1763-03-30",
+   "date_julian": "1763-03-19",
+   "lmt_start": "22:58",
+   "lmt_mid": "23:37",
+   "lmt_end": "00:18",
+   "az": 149.7,
+   "alt": 25.24,
+   "sun_alt": -39.9,
+   "phase": 202.9,
+   "illum": 0.96,
+   "minutes": 82,
+   "ut_mid": "1763-03-30T22:48Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-07-21",
+   "date_julian": "1758-07-10",
+   "lmt_start": "22:46",
+   "lmt_mid": "23:26",
+   "lmt_end": "00:04",
+   "az": 151.0,
+   "alt": 20.87,
+   "sun_alt": -23.1,
+   "phase": 197.4,
+   "illum": 0.98,
+   "minutes": 80,
+   "ut_mid": "1758-07-21T22:36Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-05-11",
+   "date_julian": "1759-04-30",
+   "lmt_start": "21:16",
+   "lmt_mid": "21:56",
+   "lmt_end": "22:36",
+   "az": 149.8,
+   "alt": 25.46,
+   "sun_alt": -20.5,
+   "phase": 176.5,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1759-05-11T21:06Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-08-25",
+   "date_julian": "1760-08-14",
+   "lmt_start": "21:02",
+   "lmt_mid": "21:41",
+   "lmt_end": "22:20",
+   "az": 150.9,
+   "alt": 20.87,
+   "sun_alt": -25.5,
+   "phase": 171.5,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1760-08-25T20:52Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-04-09",
+   "date_julian": "1762-03-29",
+   "lmt_start": "22:32",
+   "lmt_mid": "23:11",
+   "lmt_end": "23:52",
+   "az": 149.6,
+   "alt": 25.56,
+   "sun_alt": -35.2,
+   "phase": 196.0,
+   "illum": 0.98,
+   "minutes": 82,
+   "ut_mid": "1762-04-09T22:22Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-05-15",
+   "date_julian": "1756-05-04",
+   "lmt_start": "23:00",
+   "lmt_mid": "23:37",
+   "lmt_end": "00:16",
+   "az": 150.9,
+   "alt": 20.66,
+   "sun_alt": -24.8,
+   "phase": 202.1,
+   "illum": 0.96,
+   "minutes": 78,
+   "ut_mid": "1756-05-15T22:48Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-08-08",
+   "date_julian": "1756-07-28",
+   "lmt_start": "20:08",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:26",
+   "az": 151.0,
+   "alt": 20.8,
+   "sun_alt": -13.6,
+   "phase": 160.0,
+   "illum": 0.97,
+   "minutes": 80,
+   "ut_mid": "1756-08-08T19:58Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-08-28",
+   "date_julian": "1757-08-17",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:50",
+   "lmt_end": "22:30",
+   "az": 149.8,
+   "alt": 25.62,
+   "sun_alt": -27.3,
+   "phase": 174.0,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1757-08-28T21:00Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-08-26",
+   "date_julian": "1760-08-15",
+   "lmt_start": "21:54",
+   "lmt_mid": "22:34",
+   "lmt_end": "23:14",
+   "az": 149.5,
+   "alt": 25.49,
+   "sun_alt": -30.7,
+   "phase": 184.4,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1760-08-26T21:44Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-07-30",
+   "date_julian": "1757-07-19",
+   "lmt_start": "21:30",
+   "lmt_mid": "22:07",
+   "lmt_end": "22:44",
+   "az": 151.4,
+   "alt": 20.71,
+   "sun_alt": -20.3,
+   "phase": 178.7,
+   "illum": 1.0,
+   "minutes": 76,
+   "ut_mid": "1757-07-30T21:18Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-08-15",
+   "date_julian": "1761-08-04",
+   "lmt_start": "21:46",
+   "lmt_mid": "22:22",
+   "lmt_end": "22:58",
+   "az": 151.2,
+   "alt": 20.59,
+   "sun_alt": -25.9,
+   "phase": 181.0,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1761-08-15T21:32Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1755-07-21",
+   "date_julian": "1755-07-10",
+   "lmt_start": "20:22",
+   "lmt_mid": "20:52",
+   "lmt_end": "21:22",
+   "az": 152.7,
+   "alt": 20.92,
+   "sun_alt": -10.2,
+   "phase": 159.9,
+   "illum": 0.97,
+   "minutes": 62,
+   "ut_mid": "1755-07-21T20:02Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-08-06",
+   "date_julian": "1762-07-26",
+   "lmt_start": "23:10",
+   "lmt_mid": "23:50",
+   "lmt_end": "00:30",
+   "az": 149.4,
+   "alt": 25.83,
+   "sun_alt": -27.5,
+   "phase": 203.1,
+   "illum": 0.96,
+   "minutes": 82,
+   "ut_mid": "1762-08-06T23:00Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-05-31",
+   "date_julian": "1757-05-20",
+   "lmt_start": "20:22",
+   "lmt_mid": "20:54",
+   "lmt_end": "21:24",
+   "az": 152.2,
+   "alt": 26.79,
+   "sun_alt": -10.2,
+   "phase": 158.7,
+   "illum": 0.97,
+   "minutes": 64,
+   "ut_mid": "1757-05-31T20:04Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-08-08",
+   "date_julian": "1759-07-28",
+   "lmt_start": "21:56",
+   "lmt_mid": "22:32",
+   "lmt_end": "23:05",
+   "az": 151.8,
+   "alt": 20.48,
+   "sun_alt": -24.5,
+   "phase": 183.3,
+   "illum": 1.0,
+   "minutes": 72,
+   "ut_mid": "1759-08-08T21:42Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-07-11",
+   "date_julian": "1756-06-30",
+   "lmt_start": "21:32",
+   "lmt_mid": "22:07",
+   "lmt_end": "22:42",
+   "az": 152.0,
+   "alt": 20.34,
+   "sun_alt": -17.0,
+   "phase": 178.8,
+   "illum": 1.0,
+   "minutes": 72,
+   "ut_mid": "1756-07-11T21:18Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-05-21",
+   "date_julian": "1758-05-10",
+   "lmt_start": "20:37",
+   "lmt_mid": "21:18",
+   "lmt_end": "21:56",
+   "az": 149.9,
+   "alt": 26.33,
+   "sun_alt": -14.5,
+   "phase": 166.6,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1758-05-21T20:28Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-05-01",
+   "date_julian": "1760-04-20",
+   "lmt_start": "22:48",
+   "lmt_mid": "23:22",
+   "lmt_end": "23:56",
+   "az": 151.6,
+   "alt": 20.21,
+   "sun_alt": -28.2,
+   "phase": 198.6,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1760-05-01T22:32Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-08-10",
+   "date_julian": "1756-07-30",
+   "lmt_start": "22:06",
+   "lmt_mid": "22:42",
+   "lmt_end": "23:18",
+   "az": 148.6,
+   "alt": 26.07,
+   "sun_alt": -26.0,
+   "phase": 188.0,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1756-08-10T21:52Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1755-07-24",
+   "date_julian": "1755-07-13",
+   "lmt_start": "22:52",
+   "lmt_mid": "23:26",
+   "lmt_end": "00:00",
+   "az": 148.2,
+   "alt": 26.11,
+   "sun_alt": -23.6,
+   "phase": 199.4,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1755-07-24T22:36Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-05-13",
+   "date_julian": "1756-05-02",
+   "lmt_start": "21:02",
+   "lmt_mid": "21:40",
+   "lmt_end": "22:16",
+   "az": 149.3,
+   "alt": 26.4,
+   "sun_alt": -18.4,
+   "phase": 172.4,
+   "illum": 1.0,
+   "minutes": 76,
+   "ut_mid": "1756-05-13T20:50Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-07-10",
+   "date_julian": "1756-06-29",
+   "lmt_start": "20:32",
+   "lmt_mid": "21:06",
+   "lmt_end": "21:38",
+   "az": 152.2,
+   "alt": 20.02,
+   "sun_alt": -10.6,
+   "phase": 164.1,
+   "illum": 0.98,
+   "minutes": 68,
+   "ut_mid": "1756-07-10T20:16Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-09-01",
+   "date_julian": "1762-08-21",
+   "lmt_start": "20:34",
+   "lmt_mid": "21:08",
+   "lmt_end": "21:40",
+   "az": 152.3,
+   "alt": 20.12,
+   "sun_alt": -23.6,
+   "phase": 162.0,
+   "illum": 0.98,
+   "minutes": 68,
+   "ut_mid": "1762-09-01T20:18Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-07-02",
+   "date_julian": "1757-06-21",
+   "lmt_start": "22:56",
+   "lmt_mid": "23:30",
+   "lmt_end": "00:02",
+   "az": 152.5,
+   "alt": 20.01,
+   "sun_alt": -20.6,
+   "phase": 197.9,
+   "illum": 0.98,
+   "minutes": 68,
+   "ut_mid": "1757-07-02T22:40Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-04-19",
+   "date_julian": "1761-04-08",
+   "lmt_start": "22:00",
+   "lmt_mid": "22:34",
+   "lmt_end": "23:08",
+   "az": 148.3,
+   "alt": 26.42,
+   "sun_alt": -29.5,
+   "phase": 186.8,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1761-04-19T21:44Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-05-23",
+   "date_julian": "1758-05-12",
+   "lmt_start": "22:30",
+   "lmt_mid": "23:02",
+   "lmt_end": "23:32",
+   "az": 152.5,
+   "alt": 19.87,
+   "sun_alt": -22.2,
+   "phase": 192.4,
+   "illum": 0.99,
+   "minutes": 64,
+   "ut_mid": "1758-05-23T22:12Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-04-02",
+   "date_julian": "1760-03-22",
+   "lmt_start": "23:22",
+   "lmt_mid": "23:56",
+   "lmt_end": "00:28",
+   "az": 148.6,
+   "alt": 26.56,
+   "sun_alt": -38.8,
+   "phase": 206.7,
+   "illum": 0.95,
+   "minutes": 68,
+   "ut_mid": "1760-04-02T23:06Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1763-05-25",
+   "date_julian": "1763-05-14",
+   "lmt_start": "20:26",
+   "lmt_mid": "20:58",
+   "lmt_end": "21:28",
+   "az": 152.5,
+   "alt": 19.78,
+   "sun_alt": -11.6,
+   "phase": 163.7,
+   "illum": 0.98,
+   "minutes": 64,
+   "ut_mid": "1763-05-25T20:08Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-08-17",
+   "date_julian": "1758-08-06",
+   "lmt_start": "20:40",
+   "lmt_mid": "21:12",
+   "lmt_end": "21:41",
+   "az": 152.8,
+   "alt": 19.82,
+   "sun_alt": -19.2,
+   "phase": 163.6,
+   "illum": 0.98,
+   "minutes": 64,
+   "ut_mid": "1758-08-17T20:22Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-05-18",
+   "date_julian": "1761-05-07",
+   "lmt_start": "21:34",
+   "lmt_mid": "22:06",
+   "lmt_end": "22:36",
+   "az": 152.6,
+   "alt": 19.79,
+   "sun_alt": -19.7,
+   "phase": 179.6,
+   "illum": 1.0,
+   "minutes": 64,
+   "ut_mid": "1761-05-18T21:16Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-08-19",
+   "date_julian": "1758-08-08",
+   "lmt_start": "22:32",
+   "lmt_mid": "23:00",
+   "lmt_end": "23:28",
+   "az": 147.0,
+   "alt": 26.43,
+   "sun_alt": -29.8,
+   "phase": 193.0,
+   "illum": 0.99,
+   "minutes": 58,
+   "ut_mid": "1758-08-19T22:10Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-09-06",
+   "date_julian": "1759-08-26",
+   "lmt_start": "21:30",
+   "lmt_mid": "22:00",
+   "lmt_end": "22:30",
+   "az": 147.1,
+   "alt": 26.38,
+   "sun_alt": -31.5,
+   "phase": 178.1,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1759-09-06T21:10Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-07-29",
+   "date_julian": "1757-07-18",
+   "lmt_start": "20:42",
+   "lmt_mid": "21:09",
+   "lmt_end": "21:38",
+   "az": 153.1,
+   "alt": 19.41,
+   "sun_alt": -14.0,
+   "phase": 163.9,
+   "illum": 0.98,
+   "minutes": 58,
+   "ut_mid": "1757-07-29T20:20Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-09-30",
+   "date_julian": "1762-09-19",
+   "lmt_start": "19:54",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:46",
+   "az": 146.5,
+   "alt": 26.62,
+   "sun_alt": -27.2,
+   "phase": 153.8,
+   "illum": 0.95,
+   "minutes": 54,
+   "ut_mid": "1762-09-30T19:30Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-09-25",
+   "date_julian": "1757-09-14",
+   "lmt_start": "19:54",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:43",
+   "az": 146.2,
+   "alt": 26.68,
+   "sun_alt": -25.5,
+   "phase": 154.6,
+   "illum": 0.95,
+   "minutes": 52,
+   "ut_mid": "1757-09-25T19:30Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-07-28",
+   "date_julian": "1760-07-17",
+   "lmt_start": "22:39",
+   "lmt_mid": "23:08",
+   "lmt_end": "23:34",
+   "az": 153.8,
+   "alt": 19.39,
+   "sun_alt": -24.0,
+   "phase": 190.2,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1760-07-28T22:18Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-08-01",
+   "date_julian": "1757-07-21",
+   "lmt_start": "23:32",
+   "lmt_mid": "23:50",
+   "lmt_end": "00:06",
+   "az": 144.5,
+   "alt": 26.04,
+   "sun_alt": -26.2,
+   "phase": 207.8,
+   "illum": 0.94,
+   "minutes": 36,
+   "ut_mid": "1757-08-01T23:00Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-05-13",
+   "date_julian": "1759-05-02",
+   "lmt_start": "23:08",
+   "lmt_mid": "23:36",
+   "lmt_end": "00:02",
+   "az": 153.8,
+   "alt": 19.35,
+   "sun_alt": -25.5,
+   "phase": 199.9,
+   "illum": 0.97,
+   "minutes": 56,
+   "ut_mid": "1759-05-13T22:46Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-07-01",
+   "date_julian": "1757-06-20",
+   "lmt_start": "22:04",
+   "lmt_mid": "22:30",
+   "lmt_end": "22:56",
+   "az": 153.7,
+   "alt": 19.24,
+   "sun_alt": -17.7,
+   "phase": 183.0,
+   "illum": 1.0,
+   "minutes": 54,
+   "ut_mid": "1757-07-01T21:40Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-05-03",
+   "date_julian": "1757-04-22",
+   "lmt_start": "21:30",
+   "lmt_mid": "21:54",
+   "lmt_end": "22:16",
+   "az": 146.2,
+   "alt": 27.0,
+   "sun_alt": -22.2,
+   "phase": 177.8,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1757-05-03T21:04Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-07-11",
+   "date_julian": "1759-06-30",
+   "lmt_start": "23:30",
+   "lmt_mid": "23:56",
+   "lmt_end": "00:20",
+   "az": 154.4,
+   "alt": 19.31,
+   "sun_alt": -22.0,
+   "phase": 201.7,
+   "illum": 0.96,
+   "minutes": 52,
+   "ut_mid": "1759-07-11T23:06Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-07-20",
+   "date_julian": "1758-07-09",
+   "lmt_start": "22:10",
+   "lmt_mid": "22:36",
+   "lmt_end": "23:00",
+   "az": 154.4,
+   "alt": 19.16,
+   "sun_alt": -20.4,
+   "phase": 183.0,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1758-07-20T21:46Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-09-13",
+   "date_julian": "1761-09-02",
+   "lmt_start": "21:16",
+   "lmt_mid": "21:35",
+   "lmt_end": "21:56",
+   "az": 145.0,
+   "alt": 26.94,
+   "sun_alt": -31.7,
+   "phase": 173.8,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1761-09-13T20:46Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-05-06",
+   "date_julian": "1762-04-25",
+   "lmt_start": "20:28",
+   "lmt_mid": "20:52",
+   "lmt_end": "21:14",
+   "az": 145.8,
+   "alt": 27.13,
+   "sun_alt": -14.6,
+   "phase": 163.4,
+   "illum": 0.98,
+   "minutes": 48,
+   "ut_mid": "1762-05-06T20:02Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-09-07",
+   "date_julian": "1756-08-27",
+   "lmt_start": "20:52",
+   "lmt_mid": "21:12",
+   "lmt_end": "21:32",
+   "az": 145.1,
+   "alt": 26.99,
+   "sun_alt": -26.5,
+   "phase": 168.8,
+   "illum": 0.99,
+   "minutes": 42,
+   "ut_mid": "1756-09-07T20:22Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-04-13",
+   "date_julian": "1759-04-02",
+   "lmt_start": "22:39",
+   "lmt_mid": "23:02",
+   "lmt_end": "23:24",
+   "az": 145.5,
+   "alt": 27.02,
+   "sun_alt": -33.4,
+   "phase": 195.2,
+   "illum": 0.98,
+   "minutes": 46,
+   "ut_mid": "1759-04-13T22:12Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-09-23",
+   "date_julian": "1760-09-12",
+   "lmt_start": "20:40",
+   "lmt_mid": "21:00",
+   "lmt_end": "21:20",
+   "az": 145.0,
+   "alt": 26.97,
+   "sun_alt": -30.9,
+   "phase": 164.8,
+   "illum": 0.98,
+   "minutes": 42,
+   "ut_mid": "1760-09-23T20:10Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-04-15",
+   "date_julian": "1756-04-04",
+   "lmt_start": "22:26",
+   "lmt_mid": "22:48",
+   "lmt_end": "23:08",
+   "az": 145.3,
+   "alt": 27.14,
+   "sun_alt": -31.7,
+   "phase": 191.8,
+   "illum": 0.99,
+   "minutes": 44,
+   "ut_mid": "1756-04-15T21:58Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-04-29",
+   "date_julian": "1760-04-18",
+   "lmt_start": "21:22",
+   "lmt_mid": "21:44",
+   "lmt_end": "22:06",
+   "az": 145.4,
+   "alt": 27.07,
+   "sun_alt": -22.2,
+   "phase": 176.2,
+   "illum": 1.0,
+   "minutes": 46,
+   "ut_mid": "1760-04-29T20:54Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-07-18",
+   "date_julian": "1761-07-07",
+   "lmt_start": "23:26",
+   "lmt_mid": "23:50",
+   "lmt_end": "00:12",
+   "az": 154.8,
+   "alt": 19.01,
+   "sun_alt": -23.1,
+   "phase": 199.5,
+   "illum": 0.97,
+   "minutes": 48,
+   "ut_mid": "1761-07-18T23:00Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1755-08-21",
+   "date_julian": "1755-08-10",
+   "lmt_start": "21:38",
+   "lmt_mid": "21:58",
+   "lmt_end": "22:18",
+   "az": 145.2,
+   "alt": 27.11,
+   "sun_alt": -25.5,
+   "phase": 180.3,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1755-08-21T21:08Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-05-29",
+   "date_julian": "1760-05-18",
+   "lmt_start": "21:52",
+   "lmt_mid": "22:16",
+   "lmt_end": "22:38",
+   "az": 154.8,
+   "alt": 18.9,
+   "sun_alt": -18.4,
+   "phase": 180.0,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1760-05-29T21:26Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-05-16",
+   "date_julian": "1761-05-05",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:22",
+   "lmt_end": "20:40",
+   "az": 145.3,
+   "alt": 27.36,
+   "sun_alt": -8.5,
+   "phase": 156.2,
+   "illum": 0.96,
+   "minutes": 38,
+   "ut_mid": "1761-05-16T19:32Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-05-08",
+   "date_julian": "1762-04-27",
+   "lmt_start": "22:28",
+   "lmt_mid": "22:50",
+   "lmt_end": "23:11",
+   "az": 154.6,
+   "alt": 18.74,
+   "sun_alt": -25.1,
+   "phase": 189.3,
+   "illum": 0.99,
+   "minutes": 46,
+   "ut_mid": "1762-05-08T22:00Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-04-23",
+   "date_julian": "1758-04-12",
+   "lmt_start": "22:02",
+   "lmt_mid": "22:22",
+   "lmt_end": "22:39",
+   "az": 145.0,
+   "alt": 27.31,
+   "sun_alt": -27.5,
+   "phase": 185.5,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1758-04-23T21:32Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1763-04-26",
+   "date_julian": "1763-04-15",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:08",
+   "lmt_end": "21:26",
+   "az": 144.6,
+   "alt": 27.3,
+   "sun_alt": -19.1,
+   "phase": 168.4,
+   "illum": 0.99,
+   "minutes": 38,
+   "ut_mid": "1763-04-26T20:18Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-05-25",
+   "date_julian": "1758-05-14",
+   "lmt_start": "23:46",
+   "lmt_mid": "00:08",
+   "lmt_end": "00:28",
+   "az": 155.3,
+   "alt": 18.79,
+   "sun_alt": -23.1,
+   "phase": 205.9,
+   "illum": 0.95,
+   "minutes": 44,
+   "ut_mid": "1758-05-24T23:18Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-07-18",
+   "date_julian": "1758-07-07",
+   "lmt_start": "20:24",
+   "lmt_mid": "20:40",
+   "lmt_end": "20:56",
+   "az": 156.0,
+   "alt": 18.88,
+   "sun_alt": -8.2,
+   "phase": 154.7,
+   "illum": 0.95,
+   "minutes": 34,
+   "ut_mid": "1758-07-18T19:50Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-08-24",
+   "date_julian": "1760-08-13",
+   "lmt_start": "20:46",
+   "lmt_mid": "21:06",
+   "lmt_end": "21:24",
+   "az": 155.7,
+   "alt": 18.58,
+   "sun_alt": -20.8,
+   "phase": 159.0,
+   "illum": 0.97,
+   "minutes": 40,
+   "ut_mid": "1760-08-24T20:16Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-09-22",
+   "date_julian": "1760-09-11",
+   "lmt_start": "20:50",
+   "lmt_mid": "20:56",
+   "lmt_end": "21:02",
+   "az": 158.4,
+   "alt": 25.79,
+   "sun_alt": -29.9,
+   "phase": 152.1,
+   "illum": 0.94,
+   "minutes": 14,
+   "ut_mid": "1760-09-22T20:06Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-08-07",
+   "date_julian": "1759-07-27",
+   "lmt_start": "21:28",
+   "lmt_mid": "21:48",
+   "lmt_end": "22:06",
+   "az": 155.8,
+   "alt": 18.55,
+   "sun_alt": -20.3,
+   "phase": 169.7,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1759-08-07T20:58Z",
+   "fit": 0.7,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-07-19",
+   "date_julian": "1758-07-08",
+   "lmt_start": "21:22",
+   "lmt_mid": "21:40",
+   "lmt_end": "21:56",
+   "az": 156.1,
+   "alt": 18.44,
+   "sun_alt": -15.4,
+   "phase": 168.7,
+   "illum": 0.99,
+   "minutes": 36,
+   "ut_mid": "1758-07-19T20:50Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-08-04",
+   "date_julian": "1762-07-24",
+   "lmt_start": "22:18",
+   "lmt_mid": "22:36",
+   "lmt_end": "22:54",
+   "az": 155.8,
+   "alt": 18.45,
+   "sun_alt": -23.7,
+   "phase": 180.7,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1762-08-04T21:46Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-09-03",
+   "date_julian": "1762-08-23",
+   "lmt_start": "22:00",
+   "lmt_mid": "22:13",
+   "lmt_end": "22:26",
+   "az": 143.9,
+   "alt": 27.61,
+   "sun_alt": -31.8,
+   "phase": 184.3,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1762-09-03T21:24Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-08-14",
+   "date_julian": "1761-08-03",
+   "lmt_start": "21:35",
+   "lmt_mid": "21:52",
+   "lmt_end": "22:07",
+   "az": 156.3,
+   "alt": 18.32,
+   "sun_alt": -22.9,
+   "phase": 169.6,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1761-08-14T21:02Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1763-04-28",
+   "date_julian": "1763-04-17",
+   "lmt_start": "23:08",
+   "lmt_mid": "23:26",
+   "lmt_end": "23:42",
+   "az": 156.3,
+   "alt": 18.34,
+   "sun_alt": -29.4,
+   "phase": 197.0,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1763-04-28T22:36Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-10-04",
+   "date_julian": "1759-09-23",
+   "lmt_start": "20:14",
+   "lmt_mid": "20:26",
+   "lmt_end": "20:37",
+   "az": 143.0,
+   "alt": 27.63,
+   "sun_alt": -29.5,
+   "phase": 157.9,
+   "illum": 0.96,
+   "minutes": 26,
+   "ut_mid": "1759-10-04T19:36Z",
+   "fit": 0.74,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-09-16",
+   "date_julian": "1758-09-05",
+   "lmt_start": "21:14",
+   "lmt_mid": "21:28",
+   "lmt_end": "21:40",
+   "az": 143.4,
+   "alt": 27.69,
+   "sun_alt": -31.7,
+   "phase": 173.2,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1758-09-16T20:38Z",
+   "fit": 0.75,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-05-10",
+   "date_julian": "1759-04-29",
+   "lmt_start": "20:42",
+   "lmt_mid": "20:54",
+   "lmt_end": "21:06",
+   "az": 143.2,
+   "alt": 27.8,
+   "sun_alt": -14.0,
+   "phase": 164.9,
+   "illum": 0.98,
+   "minutes": 26,
+   "ut_mid": "1759-05-10T20:04Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-08-29",
+   "date_julian": "1757-08-18",
+   "lmt_start": "22:16",
+   "lmt_mid": "22:26",
+   "lmt_end": "22:36",
+   "az": 142.8,
+   "alt": 27.87,
+   "sun_alt": -31.1,
+   "phase": 188.3,
+   "illum": 0.99,
+   "minutes": 22,
+   "ut_mid": "1757-08-29T21:36Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-03-22",
+   "date_julian": "1761-03-11",
+   "lmt_start": "23:30",
+   "lmt_mid": "23:40",
+   "lmt_end": "23:50",
+   "az": 142.9,
+   "alt": 27.88,
+   "sun_alt": -42.8,
+   "phase": 206.5,
+   "illum": 0.95,
+   "minutes": 22,
+   "ut_mid": "1761-03-22T22:50Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-08-17",
+   "date_julian": "1761-08-06",
+   "lmt_start": "23:24",
+   "lmt_mid": "23:32",
+   "lmt_end": "23:40",
+   "az": 142.4,
+   "alt": 27.96,
+   "sun_alt": -30.5,
+   "phase": 204.5,
+   "illum": 0.96,
+   "minutes": 18,
+   "ut_mid": "1761-08-17T22:42Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-08-11",
+   "date_julian": "1756-07-31",
+   "lmt_start": "23:08",
+   "lmt_mid": "23:18",
+   "lmt_end": "23:26",
+   "az": 142.7,
+   "alt": 28.11,
+   "sun_alt": -28.2,
+   "phase": 201.4,
+   "illum": 0.97,
+   "minutes": 20,
+   "ut_mid": "1756-08-11T22:28Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-07-10",
+   "date_julian": "1759-06-29",
+   "lmt_start": "22:58",
+   "lmt_mid": "23:10",
+   "lmt_end": "23:20",
+   "az": 157.5,
+   "alt": 17.91,
+   "sun_alt": -20.7,
+   "phase": 188.5,
+   "illum": 0.99,
+   "minutes": 24,
+   "ut_mid": "1759-07-10T22:20Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1757-04-05",
+   "date_julian": "1757-03-25",
+   "lmt_start": "22:54",
+   "lmt_mid": "23:02",
+   "lmt_end": "23:08",
+   "az": 142.3,
+   "alt": 28.23,
+   "sun_alt": -36.0,
+   "phase": 196.8,
+   "illum": 0.98,
+   "minutes": 16,
+   "ut_mid": "1757-04-05T22:12Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-07-08",
+   "date_julian": "1759-06-27",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:18",
+   "lmt_end": "21:28",
+   "az": 157.6,
+   "alt": 17.79,
+   "sun_alt": -11.7,
+   "phase": 162.9,
+   "illum": 0.98,
+   "minutes": 22,
+   "ut_mid": "1759-07-08T20:28Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-05-19",
+   "date_julian": "1761-05-08",
+   "lmt_start": "23:00",
+   "lmt_mid": "23:10",
+   "lmt_end": "23:20",
+   "az": 157.6,
+   "alt": 17.66,
+   "sun_alt": -23.3,
+   "phase": 191.2,
+   "illum": 0.99,
+   "minutes": 22,
+   "ut_mid": "1761-05-19T22:20Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1755-09-18",
+   "date_julian": "1755-09-07",
+   "lmt_start": "20:24",
+   "lmt_mid": "20:32",
+   "lmt_end": "20:37",
+   "az": 142.1,
+   "alt": 28.37,
+   "sun_alt": -24.6,
+   "phase": 161.4,
+   "illum": 0.97,
+   "minutes": 16,
+   "ut_mid": "1755-09-18T19:42Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1756-05-12",
+   "date_julian": "1756-05-01",
+   "lmt_start": "20:14",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:26",
+   "az": 141.6,
+   "alt": 28.21,
+   "sun_alt": -9.0,
+   "phase": 157.5,
+   "illum": 0.96,
+   "minutes": 14,
+   "ut_mid": "1756-05-12T19:30Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-07-27",
+   "date_julian": "1760-07-16",
+   "lmt_start": "22:22",
+   "lmt_mid": "22:30",
+   "lmt_end": "22:38",
+   "az": 157.8,
+   "alt": 17.58,
+   "sun_alt": -21.5,
+   "phase": 178.0,
+   "illum": 1.0,
+   "minutes": 18,
+   "ut_mid": "1760-07-27T21:40Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-08-27",
+   "date_julian": "1760-08-16",
+   "lmt_start": "22:56",
+   "lmt_mid": "23:02",
+   "lmt_end": "23:05",
+   "az": 141.9,
+   "alt": 28.51,
+   "sun_alt": -32.9,
+   "phase": 197.4,
+   "illum": 0.98,
+   "minutes": 12,
+   "ut_mid": "1760-08-27T22:12Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-08-06",
+   "date_julian": "1759-07-26",
+   "lmt_start": "20:52",
+   "lmt_mid": "21:00",
+   "lmt_end": "21:06",
+   "az": 158.5,
+   "alt": 17.6,
+   "sun_alt": -14.5,
+   "phase": 156.5,
+   "illum": 0.96,
+   "minutes": 16,
+   "ut_mid": "1759-08-06T20:10Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-05-20",
+   "date_julian": "1758-05-09",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:11",
+   "lmt_end": "20:14",
+   "az": 143.2,
+   "alt": 28.68,
+   "sun_alt": -6.5,
+   "phase": 154.0,
+   "illum": 0.95,
+   "minutes": 6,
+   "ut_mid": "1758-05-20T19:22Z",
+   "fit": 0.91,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1759-07-09",
+   "date_julian": "1759-06-28",
+   "lmt_start": "22:12",
+   "lmt_mid": "22:18",
+   "lmt_end": "22:22",
+   "az": 158.8,
+   "alt": 17.45,
+   "sun_alt": -17.5,
+   "phase": 175.6,
+   "illum": 1.0,
+   "minutes": 12,
+   "ut_mid": "1759-07-09T21:28Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-05-30",
+   "date_julian": "1760-05-19",
+   "lmt_start": "23:11",
+   "lmt_mid": "23:18",
+   "lmt_end": "23:22",
+   "az": 158.7,
+   "alt": 17.43,
+   "sun_alt": -21.5,
+   "phase": 191.4,
+   "illum": 0.99,
+   "minutes": 12,
+   "ut_mid": "1760-05-30T22:28Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-10-11",
+   "date_julian": "1761-09-30",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:02",
+   "lmt_end": "20:04",
+   "az": 140.6,
+   "alt": 28.61,
+   "sun_alt": -28.1,
+   "phase": 153.9,
+   "illum": 0.95,
+   "minutes": 6,
+   "ut_mid": "1761-10-11T19:12Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1758-03-26",
+   "date_julian": "1758-03-15",
+   "lmt_start": "23:26",
+   "lmt_mid": "23:28",
+   "lmt_end": "23:30",
+   "az": 140.6,
+   "alt": 28.78,
+   "sun_alt": -41.0,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 6,
+   "ut_mid": "1758-03-26T22:38Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1760-04-01",
+   "date_julian": "1760-03-21",
+   "lmt_start": "22:50",
+   "lmt_mid": "22:52",
+   "lmt_end": "22:52",
+   "az": 140.8,
+   "alt": 28.82,
+   "sun_alt": -36.7,
+   "phase": 195.2,
+   "illum": 0.98,
+   "minutes": 4,
+   "ut_mid": "1760-04-01T22:02Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1761-07-17",
+   "date_julian": "1761-07-06",
+   "lmt_start": "23:16",
+   "lmt_mid": "23:18",
+   "lmt_end": "23:20",
+   "az": 159.3,
+   "alt": 17.17,
+   "sun_alt": -22.1,
+   "phase": 188.2,
+   "illum": 0.99,
+   "minutes": 6,
+   "ut_mid": "1761-07-17T22:28Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-07-08",
+   "date_julian": "1762-06-27",
+   "lmt_start": "00:04",
+   "lmt_mid": "00:06",
+   "lmt_end": "00:06",
+   "az": 159.6,
+   "alt": 17.19,
+   "sun_alt": -21.5,
+   "phase": 199.3,
+   "illum": 0.97,
+   "minutes": 4,
+   "ut_mid": "1762-07-07T23:16Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1762-04-08",
+   "date_julian": "1762-03-28",
+   "lmt_start": "21:58",
+   "lmt_mid": "21:58",
+   "lmt_end": "21:58",
+   "az": 140.4,
+   "alt": 28.91,
+   "sun_alt": -29.9,
+   "phase": 182.4,
+   "illum": 1.0,
+   "minutes": 2,
+   "ut_mid": "1762-04-08T21:08Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  },
+  {
+   "date": "1763-05-26",
+   "date_julian": "1763-05-15",
+   "lmt_start": "22:20",
+   "lmt_mid": "22:20",
+   "lmt_end": "22:20",
+   "az": 159.8,
+   "alt": 17.0,
+   "sun_alt": -19.3,
+   "phase": 177.8,
+   "illum": 1.0,
+   "minutes": 2,
+   "ut_mid": "1763-05-26T21:30Z",
+   "fit": 1.0,
+   "clues_for": [],
+   "clues_against": [
+    "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 455,
+  "expected_by_chance": 127.39,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 8.0,
+ "confidence": "undatable"
+}

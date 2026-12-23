@@ -1,0 +1,161 @@
+{
+ "id": "sisley-andresy-crescent",
+ "title": "Paysage à Andrésy (Landscape at Andresy)",
+ "artist": "Alfred Sisley",
+ "artist_dates": "1839-1899",
+ "year_text": "1875",
+ "museum": "Private collection (Christie's New York sale, 2004, lot 23)",
+ "inventory": "Daulte 185",
+ "page_url": "https://www.christies.com.cn/lot/lot-4381229",
+ "image": {
+  "local": "datos/img/casos/sisley-andresy-crescent.jpg",
+  "page": "https://www.artchive.com/artwork/landscape-at-andresy-alfred-sisley-1875/",
+  "licence": "painting in the public domain; reproduction from artchive.com, check before publishing",
+  "credit": "via Artchive"
+ },
+ "category": "site",
+ "summary": "A sunny path, a fence and a few walkers at Andrésy, west of Paris, with a thin crescent Moon in the blue daytime sky. The village and the year are known, but the exact spot is not, and the direction of the view is disputed by the evidence.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waning",
+  "light": "day",
+  "lit_side": "left",
+  "why_phase": "Thin crescent, lit limb to the left in full daylight; shadows also put the Sun to the left. Waning (morning) is an inference that holds only if the view faces roughly south; if it were not, the phase could differ.",
+  "assumption": true,
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Andrésy (Seine below the Oise confluence)",
+  "country": "France",
+  "observer": {
+   "lat": 48.981,
+   "lon": 2.06,
+   "eye_m": 1.6,
+   "assumption": true
+  },
+  "certainty": "weak",
+  "how_identified": "Title and auction essay name Andrésy; the essay gives no exact spot. Coordinates are a village-centre riverside guess.",
+  "sources": [
+   {
+    "url": "https://www.christies.com.cn/lot/lot-4381229",
+    "what_it_supports": "painted at Andrésy in summer 1875; river in lower right; tannery chimney omitted",
+    "seen": "page"
+   },
+   {
+    "url": "https://overpass-api.de/api/interpreter",
+    "what_it_supports": "the Seine passes Andrésy flowing south-west, village on the north-west bank",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1117,
+   949
+  ],
+  "target": {
+   "x": 175,
+   "y": 105
+  },
+  "horizon_y": 650,
+  "horizon_how": "level of the distant flat ground at far right (rough)",
+  "azimuth": 180,
+  "azimuth_err": 90,
+  "altitude": 25,
+  "altitude_err": 8,
+  "assumption": true,
+  "how": "Altitude from pixel height with an assumed horizontal field of 50 deg. Azimuth is NOT measured from landmarks: it is the broad southern sky, the only one compatible with a Moon this high, left of centre, with the Sun further left (shadows fall to the right).",
+  "topographic_conflict": "On the Andrésy bank, slope on the left and river on the right would mean looking north-east (upstream), where this Moon could not be. Either the viewpoint is elsewhere, the reading of the water/slope is wrong, or the Moon was added from another direction."
+ },
+ "window": {
+  "start": "1875-06-01",
+  "end": "1875-09-30",
+  "why": "Dated 1875; Christie's says painted in summer with the Seine at its lowest. Sisley then lived at nearby Marly-le-Roi.",
+  "sources": [
+   "https://www.christies.com.cn/lot/lot-4381229"
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full dark-green leaf, dusty path, light summer clothing",
+   "independent": true,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "image"
+  },
+  {
+   "text": "Auction essay: painted during the summer, river at low water (specialist's reading)",
+   "independent": false,
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "https://www.christies.com.cn/lot/lot-4381229"
+  },
+  {
+   "text": "Cast shadows of walkers and horse fall to the right, slightly toward the viewer: Sun on the left, moderately high",
+   "independent": true,
+   "source": "image"
+  },
+  {
+   "text": "Sisley moved to Marly-le-Roi in 1875 and joined an auction in March 1875",
+   "independent": true,
+   "supports": {
+    "after": "1875-03-31"
+   },
+   "source": "https://www.christies.com.cn/lot/lot-4381229"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1875",
+  "source": "signed and dated 'Sisley 75'; https://www.christies.com.cn/lot/lot-4381229"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Impressionist open-air subject, but the auction essay notes a chimney deliberately omitted.",
+ "assumptions": [
+  "The Moon was observed in the same session as the shadows",
+  "View faces broadly south",
+  "Field of view 50 deg"
+ ],
+ "weak_points": [
+  "Viewpoint not found; topography and sky disagree on the direction",
+  "Crescent may be a free addition",
+  "Hour unknown; morning versus afternoon rests on the direction",
+  "Image is a third-party reproduction; fine Moon tilt is uncertain (bright limb points left, about +/-20 deg)"
+ ],
+ "sources": [
+  {
+   "url": "https://www.christies.com.cn/lot/lot-4381229",
+   "what_it_supports": "size 47.3 x 55.8 cm, Daulte 185, summer, Andrésy, omitted chimney",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.artchive.com/artwork/landscape-at-andresy-alfred-sisley-1875/",
+   "what_it_supports": "reproduction used; mentions the crescent",
+   "seen": "page"
+  },
+  {
+   "url": "https://overpass-api.de/api/interpreter",
+   "what_it_supports": "river geometry",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Alfred_Sisley",
+   "what_it_supports": "lists the title under 1875",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "We could not work out which way Sisley was looking, and the river bank he painted points away from any place the Moon could have been."
+}
