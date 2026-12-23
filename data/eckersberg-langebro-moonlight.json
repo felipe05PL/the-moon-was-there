@@ -1,0 +1,499 @@
+{
+ "id": "eckersberg-langebro-moonlight",
+ "title": "Langebro, Copenhagen, in the Moonlight with Running Figures (Langebro i måneskin med løbende figurer)",
+ "artist": "Christoffer Wilhelm Eckersberg",
+ "artist_dates": "1783-1853",
+ "year_text": "1836",
+ "museum": "Statens Museum for Kunst (SMK), Copenhagen",
+ "inventory": "KMS7284",
+ "wikidata": "Q20540246",
+ "page_url": "https://commons.wikimedia.org/wiki/File:CW_Eckersberg,_Langebro_i_m%C3%A5neskin_med_l%C3%B8bende_figurer,_1836,_KMS7284,_Statens_Museum_for_Kunst.jpg",
+ "image": {
+  "commons_file": "Eckersberg, CW - Langebro i måneskin med løbende figurer - 1836.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:CW_Eckersberg,_Langebro_i_m%C3%A5neskin_med_l%C3%B8bende_figurer,_1836,_KMS7284,_Statens_Museum_for_Kunst.jpg",
+  "licence": "CC0 (SMK) / public domain",
+  "credit": "C.W. Eckersberg, Statens Museum for Kunst"
+ },
+ "category": "site",
+ "summary": "People run across the old wooden Langebro in Copenhagen under a full Moon, towards something we cannot see. Eckersberg's diary says he went to the bridge on 21 October 1836 to look at the Moon, began to lay out the picture on the 24th and finished it on 10 November. On the 21st the Moon passed this direction before dark, close to the horizon. It stood near the painted place on the evenings of the 23rd, 24th and 25th.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "whole disc, no terminator",
+  "why_phase": "The Moon is painted as a complete round disc (57 x 55 pixels) and the painter's own diary calls the subject a moonlit evening with a full Moon.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Langebro (the old wooden bridge), Copenhagen, looking towards Christianshavn",
+  "country": "Denmark",
+  "observer": {
+   "lat": 55.67116,
+   "lon": 12.58012,
+   "eye_m": 4
+  },
+  "certainty": "sure",
+  "how_identified": "Title and diary name the bridge. At its Christianshavn end the picture shows the L-shaped magazine on Kalvebod Bastion (still standing), the small house beside the end of the bridge, a warehouse on Holms Plads and a smock mill on the rampart: all are on 19th-century plans in the same left-to-right order. The painter stood on the bridge deck; how far along it is uncertain. The coordinates are about 65 m from the Christianshavn end; anything from about 35 to 95 m fits. No drawbridge is seen ahead of him, which on the plan puts him less than about 98 m from that end.",
+  "sources": [
+   {
+    "url": "https://mapwarper.net/layers/2411",
+    "what_it_supports": "Rectified plan: line of Langebro (bearing 120.4 degrees), magazine, small house, warehouse, Breslaus Mølle",
+    "seen": "map tiles"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/40523326",
+    "what_it_supports": "Footprint of the surviving magazine; agrees with the old plan within 2 m at the corner",
+    "seen": "data"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Christianshavns_Vold",
+    "what_it_supports": "L-shaped two-storey magazine of 1800 and forge of 1757 survive on Kalvebod Bastion; Breslaus Mølle stood on Elephant Bastion 1670-1842",
+    "seen": "page"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Map_of_Copenhagen_1844.jpg",
+    "what_it_supports": "1844 plan with the bridge, the magazine and the small house at the bridge end",
+    "seen": "image"
+   },
+   {
+    "url": "https://da.wikipedia.org/wiki/Langebro",
+    "what_it_supports": "The wooden bridge ran from Vester Voldgade to Langebrogade, north of today's bridge",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1773
+  ],
+  "target": {
+   "x": 201,
+   "y": 342
+  },
+  "horizon_y": 1201,
+  "horizon_how": "Vanishing point of seven bridge lines (rails, kerbs, deck joint, shadow edge) at x 905, y 1201, good to about 5 pixels.",
+  "azimuth": 101.5,
+  "azimuth_err": 6,
+  "altitude": 22.5,
+  "altitude_err": 6.5,
+  "how": "Pinhole view fitted to the magazine, small house, warehouse, quay corner, bridge direction, the shrinking of the magazine's eaves and ridge, and the end of the deck. Two solutions remain. If the mill is trusted, the painter stood about 45 m from the end of the bridge and the Moon is at azimuth 97, altitude 28. If the mill is left out, he stood about 90 m away and the Moon is at azimuth 106, altitude 17. The values given cover both. The two errors go together: altitude is about 28 - 1.13 x (azimuth - 97). Margins were fixed before any date was computed.",
+  "shadow_check": "The Moon stands left of the bridge axis. The shadow of the left-hand rail, worked out from the painted Moon and the rail height, falls within about 3% of where Eckersberg painted it. The shadows therefore confirm the Moon's place relative to the bridge in the picture, but they do not fix the focal length.",
+  "landmarks_measured": [
+   {
+    "name": "Outer corner of the L-shaped magazine on Kalvebod Bastion (built about 1800, still standing)",
+    "x": 775,
+    "y": 1086,
+    "lat": 55.670677,
+    "lon": 12.581694,
+    "source": "OpenStreetMap way 40523326 and the rectified city map (Map Warper layer 2411)"
+   },
+   {
+    "name": "Far (east) end of the magazine wing along Langebrogade",
+    "x": 553,
+    "y": 1111,
+    "lat": 55.670607,
+    "lon": 12.582391,
+    "source": "OpenStreetMap way 40523326 and the rectified city map (Map Warper layer 2411)"
+   },
+   {
+    "name": "Breslaus Mølle, smock mill on Elephant Bastion (stood until 1842)",
+    "x": 314,
+    "lat": 55.669945,
+    "lon": 12.593113,
+    "source": "Rectified city map 'København inden for de gamle volde' (Map Warper layer 2411)"
+   },
+   {
+    "name": "Warehouse on Holms/Applebys Plads, corner of the long side and the gable",
+    "x": 98,
+    "lat": 55.671018,
+    "lon": 12.581728,
+    "source": "Rectified city map 'København inden for de gamle volde' (Map Warper layer 2411)"
+   },
+   {
+    "name": "Same warehouse, far edge of the gable",
+    "x": 179,
+    "lat": 55.670946,
+    "lon": 12.581876,
+    "source": "Rectified city map 'København inden for de gamle volde' (Map Warper layer 2411)"
+   },
+   {
+    "name": "Small house at the end of the bridge, far edge of the gable",
+    "x": 991,
+    "lat": 55.67077,
+    "lon": 12.581176,
+    "source": "Rectified city map 'København inden for de gamle volde' (Map Warper layer 2411)"
+   },
+   {
+    "name": "Small house at the end of the bridge, front corner",
+    "x": 1025,
+    "lat": 55.670779,
+    "lon": 12.58111,
+    "source": "Rectified city map 'København inden for de gamle volde' (Map Warper layer 2411)"
+   },
+   {
+    "name": "Small house at the end of the bridge, right-hand corner",
+    "x": 1192,
+    "lat": 55.670719,
+    "lon": 12.581076,
+    "source": "Rectified city map 'København inden for de gamle volde' (Map Warper layer 2411)"
+   }
+  ]
+ },
+ "window": {
+  "start": "1836-01-01",
+  "end": "1836-11-10",
+  "why": "The picture belongs to 1836 and the diary says it was finished on 10 November 1836. The start is deliberately wide: the first known diary entry on the subject is 21 October 1836, given as a clue below.",
+  "sources": [
+   "https://archive.org/details/malerencweckersb00hann",
+   "https://commons.wikimedia.org/wiki/File:CW_Eckersberg,_Langebro_i_m%C3%A5neskin_med_l%C3%B8bende_figurer,_1836,_KMS7284,_Statens_Museum_for_Kunst.jpg"
+  ]
+ },
+ "clues": [
+  {
+   "text": "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon.",
+   "independent": true,
+   "supports": {
+    "after": "1836-10-21"
+   },
+   "source": "https://commons.wikimedia.org/wiki/File:CW_Eckersberg,_Langebro_i_m%C3%A5neskin_med_l%C3%B8bende_figurer,_1836,_KMS7284,_Statens_Museum_for_Kunst.jpg"
+  },
+  {
+   "text": "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+   "independent": true,
+   "supports": {
+    "before": "1836-11-10"
+   },
+   "source": "https://archive.org/details/malerencweckersb00hann"
+  },
+  {
+   "text": "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then.",
+   "independent": true,
+   "supports": {
+    "before": "1836-10-24"
+   },
+   "strength": "weak",
+   "source": "https://archive.org/details/malerencweckersb00hann"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1836-11-10 finished; shown at Charlottenborg in 1837 as no. 2, 'Et Maaneskinsstykke'",
+  "source": "https://commons.wikimedia.org/wiki/File:CW_Eckersberg,_Langebro_i_m%C3%A5neskin_med_l%C3%B8bende_figurer,_1836,_KMS7284,_Statens_Museum_for_Kunst.jpg"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "The bridge was drawn on the spot and he went to look at the Moon there the same day, but the canvas was built up in the studio between 24 October and 10 November. The figures come from a separate study.",
+ "assumptions": [
+  "The painter's eye was about 1.6 m above the deck and the deck a little over 2 m above the water.",
+  "The edge of the deck by the group in the distance is the Christianshavn end of the bridge.",
+  "The drawbridge was in the same place in 1836 as on the later plan.",
+  "The plan is not dated on the tiles seen; it shows Breslaus Mølle, which was gone in 1842, so it describes the town at about the time of the picture."
+ ],
+ "weak_points": [
+  "The mill is painted about 1.7 to 2.6 times too large, so it may also have been moved; it is the only distant landmark and decides between the two solutions.",
+  "The distance along the bridge and the focal length trade off against each other, which leaves about 6 degrees in both azimuth and altitude.",
+  "The right-hand wall of the magazine is drawn almost parallel to the picture, flatter than the real right angle allows.",
+  "The Moon could have been placed for composition: the shadows were constructed from it, so their agreement does not prove it was seen there.",
+  "The diary was read through quotations in Hannover (1898) and the SMK notes, not in the full 2009 edition; weather remarks were not seen.",
+  "The Moon he went to see on 21 October was not in this place. Either he went back, or he moved it.",
+  "The direction is good to 6 degrees, and a random one would leave about as many nights."
+ ],
+ "related_works": [
+  {
+   "what": "Pen and pencil study for the running figures, 13.7 x 18.7 cm, sold at Bruun Rasmussen in 2007; same direction as the painting, no buildings or sky",
+   "url": "https://commons.wikimedia.org/wiki/File:Christoffer_Wilhelm_Eckersberg_-_Studie_til_%E2%80%9CLangebro_i_m%C3%A5neskin_med_l%C3%B8bende_figurer%E2%80%9D.png"
+  }
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:CW_Eckersberg,_Langebro_i_m%C3%A5neskin_med_l%C3%B8bende_figurer,_1836,_KMS7284,_Statens_Museum_for_Kunst.jpg",
+   "what_it_supports": "SMK notes: diary of 21 October (sketch in the morning, Moon later) and 10 November 1836, provenance, 1837 exhibition",
+   "seen": "page"
+  },
+  {
+   "url": "https://archive.org/details/malerencweckersb00hann",
+   "what_it_supports": "Hannover 1898, no. 514: diary entries of 21, 24, 27 October and 10 November 1836",
+   "seen": "full text"
+  },
+  {
+   "url": "https://mapwarper.net/layers/2411",
+   "what_it_supports": "Coordinates of bridge, buildings and mill",
+   "seen": "map tiles"
+  },
+  {
+   "url": "https://slaegtsbibliotek.dk/2024/946226.pdf",
+   "what_it_supports": "History of the rampart mills of Christianshavn",
+   "seen": "full text"
+  }
+ ],
+ "headline": "23 to 25 October 1836 fit",
+ "conf_cap": "shortlist",
+ "res": {
+  "id": "eckersberg-langebro-moonlight",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 55.67116,
+   "lon": 12.58012,
+   "start": "1836-01-01",
+   "end": "1836-11-10",
+   "body": "moon",
+   "az": 101.5,
+   "az_tol": 6,
+   "alt": [
+    16.0,
+    29.0
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 10,
+  "n_after_clues": 3,
+  "lunations": [
+   [
+    "1836-10-23",
+    "1836-10-24",
+    "1836-10-25"
+   ]
+  ],
+  "runs": [
+   [
+    "1836-10-23",
+    "1836-10-25",
+    3
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1836-10-24",
+    "date_julian": "1836-10-12",
+    "lmt_start": "18:56",
+    "lmt_mid": "19:24",
+    "lmt_end": "19:52",
+    "az": 101.4,
+    "alt": 21.72,
+    "sun_alt": -23.3,
+    "phase": 182.7,
+    "illum": 1.0,
+    "minutes": 58,
+    "ut_mid": "1836-10-24T18:33Z",
+    "fit": 0.08,
+    "clues_for": [
+     "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon.",
+     "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+     "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-10-25",
+    "date_julian": "1836-10-13",
+    "lmt_start": "19:58",
+    "lmt_mid": "20:14",
+    "lmt_end": "20:30",
+    "az": 99.0,
+    "alt": 26.59,
+    "sun_alt": -30.3,
+    "phase": 194.8,
+    "illum": 0.98,
+    "minutes": 34,
+    "ut_mid": "1836-10-25T19:23Z",
+    "fit": 0.56,
+    "clues_for": [
+     "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon.",
+     "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-10-23",
+    "date_julian": "1836-10-11",
+    "lmt_start": "18:34",
+    "lmt_mid": "18:42",
+    "lmt_end": "18:50",
+    "az": 105.5,
+    "alt": 17.19,
+    "sun_alt": -17.2,
+    "phase": 170.4,
+    "illum": 0.99,
+    "minutes": 18,
+    "ut_mid": "1836-10-23T17:51Z",
+    "fit": 0.78,
+    "clues_for": [
+     "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon.",
+     "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+     "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-02-04",
+    "date_julian": "1836-01-23",
+    "lmt_start": "20:58",
+    "lmt_mid": "21:26",
+    "lmt_end": "21:52",
+    "az": 101.6,
+    "alt": 21.96,
+    "sun_alt": -39.0,
+    "phase": 204.6,
+    "illum": 0.95,
+    "minutes": 56,
+    "ut_mid": "1836-02-04T20:35Z",
+    "fit": 0.08,
+    "clues_for": [
+     "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+     "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+    ],
+    "clues_against": [
+     "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+    ]
+   },
+   {
+    "date": "1836-03-02",
+    "date_julian": "1836-02-19",
+    "lmt_start": "18:58",
+    "lmt_mid": "19:26",
+    "lmt_end": "19:52",
+    "az": 101.7,
+    "alt": 24.49,
+    "sun_alt": -15.6,
+    "phase": 172.2,
+    "illum": 1.0,
+    "minutes": 56,
+    "ut_mid": "1836-03-02T18:35Z",
+    "fit": 0.18,
+    "clues_for": [
+     "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+     "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+    ],
+    "clues_against": [
+     "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+    ]
+   },
+   {
+    "date": "1836-09-26",
+    "date_julian": "1836-09-14",
+    "lmt_start": "20:26",
+    "lmt_mid": "20:46",
+    "lmt_end": "21:04",
+    "az": 103.4,
+    "alt": 18.93,
+    "sun_alt": -23.8,
+    "phase": 202.8,
+    "illum": 0.96,
+    "minutes": 40,
+    "ut_mid": "1836-09-26T19:55Z",
+    "fit": 0.47,
+    "clues_for": [
+     "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+     "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+    ],
+    "clues_against": [
+     "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+    ]
+   },
+   {
+    "date": "1836-03-03",
+    "date_julian": "1836-02-20",
+    "lmt_start": "19:44",
+    "lmt_mid": "20:04",
+    "lmt_end": "20:24",
+    "az": 103.2,
+    "alt": 18.62,
+    "sun_alt": -20.4,
+    "phase": 184.8,
+    "illum": 1.0,
+    "minutes": 42,
+    "ut_mid": "1836-03-03T19:13Z",
+    "fit": 0.49,
+    "clues_for": [
+     "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+     "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+    ],
+    "clues_against": [
+     "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+    ]
+   },
+   {
+    "date": "1836-02-03",
+    "date_julian": "1836-01-22",
+    "lmt_start": "20:26",
+    "lmt_mid": "20:44",
+    "lmt_end": "21:00",
+    "az": 99.5,
+    "alt": 26.8,
+    "sun_alt": -34.0,
+    "phase": 192.3,
+    "illum": 0.99,
+    "minutes": 36,
+    "ut_mid": "1836-02-03T19:53Z",
+    "fit": 0.54,
+    "clues_for": [
+     "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+     "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+    ],
+    "clues_against": [
+     "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+    ]
+   },
+   {
+    "date": "1836-03-01",
+    "date_julian": "1836-02-18",
+    "lmt_start": "18:24",
+    "lmt_mid": "18:32",
+    "lmt_end": "18:40",
+    "az": 97.4,
+    "alt": 27.69,
+    "sun_alt": -8.2,
+    "phase": 159.7,
+    "illum": 0.97,
+    "minutes": 18,
+    "ut_mid": "1836-03-01T17:41Z",
+    "fit": 0.76,
+    "clues_for": [
+     "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+     "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+    ],
+    "clues_against": [
+     "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+    ]
+   },
+   {
+    "date": "1836-03-31",
+    "date_julian": "1836-03-19",
+    "lmt_start": "18:44",
+    "lmt_mid": "18:48",
+    "lmt_end": "18:52",
+    "az": 106.5,
+    "alt": 16.64,
+    "sun_alt": -1.9,
+    "phase": 164.8,
+    "illum": 0.98,
+    "minutes": 10,
+    "ut_mid": "1836-03-31T17:57Z",
+    "fit": 0.9,
+    "clues_for": [
+     "Diary, 10 November 1836: he finished the small picture of a moonlit evening with a full Moon, the subject being Langebro with running figures.",
+     "Diary, 24 and 27 October 1836: he drew out and then laid in the small moonlight picture, so he had probably seen the Moon that prompted it before then."
+    ],
+    "clues_against": [
+     "Diary, 21 October 1836: in the morning he was on Langebro to draw a sketch of it, and later that day he went back to Langebro to see the Moon."
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 36,
+   "expected_by_chance": 10.33,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.86,
+  "confidence": "probable"
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "lepine-the-canal-saint-denis-by-moonlight",
+ "wikidata": "Q116143496",
+ "title": "The Canal Saint-Denis by Moonlight",
+ "artist": "Stanislas Lépine",
+ "year_text": "1877",
+ "museum": "Fondation Corboud|Wallraf–Richartz Museum",
+ "page_url": "https://www.wikidata.org/wiki/Q116143496",
+ "image": {
+  "commons_file": "The Canal Saint-Denis by Moonlight - Stanislas Lépine - Paris 1863 – 1874- Revolution in der Kunst-4607 (without frame).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Canal_Saint-Denis_by_Moonlight_-_Stanislas_Lépine_-_Paris_1863_–_1874-_Revolution_in_der_Kunst-4607_(without_frame).jpg",
+  "licence": "Public domain",
+  "credit": "Fondation Corboud|Wallraf–Richartz Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Moonlight breaks through clouds over barges and timber on the Canal Saint-Denis near Paris. The Moon itself is hidden and the exact spot is uncertain.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "No disc: a bright patch behind broken cloud with a glitter path below it; title says moonlight.",
+  "phase": null
+ },
+ "site": {
+  "place": "Canal Saint-Denis by the 'darse de Metz' (location of that basin not found)",
+  "observer": {
+   "lat": 48.905,
+   "lon": 2.375,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "French title; approximate point on the canal (assumption)",
+  "sources": [
+   {
+    "url": "https://www.akg-images.de/archive/Der-Kanal-von-Saint-Denis-beim-Hafen-von-Metz-im-Mondschein-2UMDHUS231V8.html",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1005
+  ],
+  "target": {
+   "x": 505.0,
+   "y": 320.0
+  },
+  "horizon_y": 640.0,
+  "azimuth": 180,
+  "azimuth_err": 60,
+  "how": "Assumes he looked down the canal toward Paris, where the distant dome and chimneys would be; not verified",
+  "altitude": 14,
+  "altitude_err": 10
+ },
+ "window": {
+  "start": "1873-01-01",
+  "end": "1879-12-31",
+  "why": "Dated about 1876/79 by the akg record; margin is an assumption",
+  "sources": [
+   {
+    "url": "https://www.akg-images.de/archive/Der-Kanal-von-Saint-Denis-beim-Hafen-von-Metz-im-Mondschein-2UMDHUS231V8.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No visible disc or phase",
+  "Viewing direction unverified",
+  "Smaller versions exist"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.akg-images.de/archive/Der-Kanal-von-Saint-Denis-beim-Hafen-von-Metz-im-Mondschein-2UMDHUS231V8.html",
+   "what_it_supports": "title, date range, collection (seen in search results)"
+  }
+ ],
+ "why_undatable": "The Moon is hidden and the stretch of the canal could not be identified.",
+ "artist_dates": "1835-1892",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

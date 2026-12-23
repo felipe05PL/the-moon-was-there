@@ -1,0 +1,134 @@
+{
+ "id": "munthe-evening-in-eggedal",
+ "wikidata": "Q140814517",
+ "title": "Evening in Eggedal",
+ "artist": "Gerhard Munthe",
+ "year_text": "1888",
+ "museum": "Lillehammer Art Museum",
+ "page_url": "https://www.wikidata.org/wiki/Q140814517",
+ "image": {
+  "commons_file": "Gerhard Munthe - Evening in Eggedal - LKM.000203 - Lillehammer Kunstmuseum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gerhard_Munthe_-_Evening_in_Eggedal_-_LKM.000203_-_Lillehammer_Kunstmuseum.jpg",
+  "licence": "Public domain",
+  "credit": "Lillehammer Art Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Gerhard Munthe's view down the Eggedal valley with a young-looking crescent over the hills, from his summer there in 1888. The evening sky can be tested for that one summer, with a fairly loose direction.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Orange-yellow crescent, lit on the right, low over the far ridges in a pale blue evening sky; size clearly enlarged.",
+  "phase": "crescent_waxing"
+ },
+ "site": {
+  "place": "Farm Asen (or the slopes around Asen/Jellum), Eggedal, looking down the valley",
+  "observer": {
+   "lat": 60.2568,
+   "lon": 9.35155,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "A museum-related web text seen only in a search summary says the motif is probably from the farm Asen; Backer, on the same trip, lodged at the neighbouring Jellum. Terrain skylines computed from Kartverket heights do not reproduce the big central dome convincingly, so the exact spot is not confirmed.",
+  "sources": [
+   {
+    "url": "https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/backerbrev.pdf",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1583
+  ],
+  "target": {
+   "x": 343.0,
+   "y": 250.0
+  },
+  "horizon_y": 345.0,
+  "azimuth": 160,
+  "azimuth_err": 25,
+  "how": "Andersnatten bears about 167 deg from Asen; the Moon is 124 px left of the peak, 3-7 deg for any plausible field of view. Peak identity and viewpoint are assumptions, hence the wide margin.",
+  "altitude": 3.5,
+  "altitude_err": 2.5
+ },
+ "window": {
+  "start": "1888-06-01",
+  "end": "1888-09-15",
+  "why": "Summer study trip to Eggedal in 1888 with Skredsvig and Backer; the painting is signed 'Eggedal 1888'; grain tall but still green.",
+  "sources": [
+   {
+    "url": "https://drammens.museum.no/eng/?p=1979",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/backerbrev.pdf",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00643",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Grain in the foreground field tall and still green, meadows green: high summer",
+   "source": null,
+   "supports": {
+    "months": [
+     7,
+     8
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Harriet Backer's study summer in Eggedal in 1888, when Munthe was also in the party",
+   "source": "https://drammens.museum.no/eng/?p=1979",
+   "supports": {
+    "after": "1888-01-01",
+    "before": "1888-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Backer lodged with Gro and Erik Jellum, next to the later Skredsvig property",
+   "source": "https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/backerbrev.pdf",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Peak identification not confirmed by terrain modelling; the dome may be enlarged or be another hill",
+  "Asen viewpoint comes from a search summary, not from an opened page",
+  "Moon drawn much too large; phase shape may be schematic",
+  "Two versions exist (Lillehammer and Nasjonalmuseet); which was painted first is not settled"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://drammens.museum.no/eng/?p=1979",
+   "what_it_supports": "1888 trip to Eggedal with Backer and Munthe"
+  },
+  {
+   "url": "https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/backerbrev.pdf",
+   "what_it_supports": "Backer spent summer 1888 in Eggedal, lodging with the Jellum family (note to her letters)"
+  },
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00643",
+   "what_it_supports": "Version NG.M.00643, dated 1888"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Andersnatten",
+   "what_it_supports": "Andersnatten position and height"
+  },
+  {
+   "url": "https://ws.geonorge.no/stedsnavn/v1/navn?sok=Andersnatten",
+   "what_it_supports": "Kartverket position of Andersnatten"
+  }
+ ],
+ "why_undatable": "Munthe spent the summer of 1888 in Eggedal. A crescent lit on the right belongs in the west after sunset, but the view seems to look south, down the valley. We could not confirm which hill is in the centre, so the direction may be wrong.",
+ "artist_dates": "1849-1929",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

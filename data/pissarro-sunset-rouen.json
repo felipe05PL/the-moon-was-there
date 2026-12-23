@@ -1,0 +1,101 @@
+{
+ "id": "pissarro-sunset-rouen",
+ "wikidata": null,
+ "title": "Sunset, Rouen",
+ "artist": "Camille Pissarro",
+ "year_text": "1898",
+ "museum": "Private Collection (related version NMW A 2492 at National Museum Cardiff)",
+ "page_url": "https://www.wikiart.org/en/camille-pissarro/sunset-rouen-1898",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Camille Pissarro painted this vivid sunset over the steam cranes of Quai de la Bourse and the Seine from his window at the Hôtel d'Angleterre in Rouen between 23 July and 17 October 1898. While the stay dates and hotel street are well documented, the historic buildings across the river were bombed in 1944 and the high sun repeats throughout late summer and early autumn, allowing only an approximate window.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Bright, sharp round yellow solar disc suspended in purple-and-gold clouds directly above a dark industrial waterfront building and smokestack across the Seine; steam cranes on the foreground quay cast long shadows straight toward the viewer, confirming a bright late-afternoon/setting Sun. Note: the WikiArt image (256x256) is squashed horizontally from the real 54 x 65 cm canvas."
+ },
+ "site": {
+  "place": "Hôtel d'Angleterre (7–8 Cours Boieldieu, now Quai de la Bourse), Rouen, France",
+  "observer": {
+   "lat": 49.4389,
+   "lon": 1.0894,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "During his fourth Rouen campaign (23 July – 17 October 1898), Pissarro stayed at the Hôtel d'Angleterre at 7–8 Cours Boieldieu (destroyed in 1944, modern Quai de la Bourse, ~49.4389, 1.0894), painting elevated views looking down onto the Quai de la Bourse steam cranes and across the Seine toward Saint-Sever (PD 1235 / PV 1053, 'Quai de la Bourse, Rouen, soleil couchant').",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Quai_de_la_Bourse",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 130,
+   "y": 69
+  },
+  "horizon_y": 158,
+  "azimuth": 240,
+  "azimuth_err": 20,
+  "how": "From Quai de la Bourse (49.4389, 1.0894), the quay wall runs roughly ESE–WNW (~290°) and recedes from bottom-left to middle-right in the canvas, placing the center of view obliquely across the Seine toward the southwest/west-southwest (~220°–260°, i.e., 240° ± 20°). No surviving geolocated left-bank landmark is securely matched in this compressed 256x256 thumbnail.",
+  "altitude": 14.0,
+  "altitude_err": 6.0
+ },
+ "window": {
+  "start": "1898-07-23",
+  "end": "1898-10-17",
+  "why": "Catalogue raisonné (PD 1235 / PV 1053) and Christie's / MuMa chronology document Pissarro's fourth Rouen campaign at the Hôtel d'Angleterre from 23 July to 17 October 1898 (letters from Hôtel d'Angleterre dated 19 Aug and 14 Sep 1898; Durand-Ruel acquired canvases on 21 Oct 1898).",
+  "sources": [
+   {
+    "url": "https://www.wikiart.org/en/camille-pissarro/sunset-rouen-1898",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Pissarro's fourth Rouen campaign at the Hôtel d'Angleterre (7–8 Cours Boieldieu) ran from 23 July to 17 October 1898.",
+   "source": "https://www.wikiart.org/en/camille-pissarro/sunset-rouen-1898",
+   "supports": {
+    "months": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "after": "1898-07-23",
+    "before": "1898-10-17"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No surviving geolocated landmark across the river is securely identified in the 256x256 WikiArt thumbnail, leaving azimuth uncertain to ±20°.",
+  "WikiArt image is squashed horizontally (256x256 vs real 54 x 65 cm canvas, PD 1235 / PV 1053).",
+  "The historic Hôtel d'Angleterre (7–8 Cours Boieldieu) was destroyed in 1944; exact window coordinates are approximate along Quai de la Bourse.",
+  "A high setting Sun cannot yield a unique day within a 3-month stay."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/camille-pissarro/sunset-rouen-1898",
+   "what_it_supports": "Title, 1898 date, image reference (corresponds to PD 1235 / PV 1053, Quai de la Bourse, Rouen, soleil couchant, 54 x 65 cm)."
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Quai_de_la_Bourse",
+   "what_it_supports": "Location and coordinates of Quai de la Bourse / former Cours Boieldieu in Rouen (49.4389, 1.0894)."
+  }
+ ],
+ "why_undatable": "Painted from the window of the Hôtel d'Angleterre between July and October 1898. The Sun leaves the seven weeks from the end of August, and we could not find a landmark to narrow it.",
+ "artist_dates": "1830-1903",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

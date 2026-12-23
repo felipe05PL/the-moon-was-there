@@ -1,0 +1,477 @@
+{
+ "id": "querena-venice-gardens-1854",
+ "title": "Night view of Venice from the Gardens",
+ "artist": "Luigi Querena",
+ "artist_dates": "1824-1887",
+ "year_text": "1854",
+ "museum": "Museo civico Luigi Bailo, Treviso",
+ "wikidata": "Q134863197",
+ "image": {
+  "commons_file": "(Treviso) Night view of Venice from the gardens by Luigi Querena.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:(Treviso)_Night_view_of_Venice_from_the_gardens_by_Luigi_Querena.jpg",
+  "licence": "Public domain",
+  "credit": "Luigi Querena, Museo Bailo Treviso; photo via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Three towers fix the view to a short stretch of shore by the Giardini, so we know where the thin Moon stood: just north of west, 16 degrees up. Thirteen evenings in 1853 and 1854 put it there, four in spring and nine in summer. The sky alone cannot choose between them.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waxing",
+  "light": "dusk",
+  "lit_side": "lower right",
+  "why_phase": "Thin crescent high in the western sky above an orange afterglow.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Waterfront at the Giardini, Castello, looking west across St Mark's Basin",
+  "country": "Italy",
+  "observer": {
+   "lat": 45.43,
+   "lon": 12.358,
+   "eye_m": 8
+  },
+  "certainty": "probable",
+  "how_identified": "San Giorgio, the Salute and St Mark's bell tower stand in the picture at the spacing seen from one short stretch of the Giardini shore. That gives the spot to about 200 metres.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Luigi_Querena",
+    "what_it_supports": "Title, 1854, Museo Bailo",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/2189681860",
+    "what_it_supports": "Position of the Giardini area",
+    "seen": "api"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   769
+  ],
+  "target": {
+   "x": 327,
+   "y": 132
+  },
+  "horizon_y": 548,
+  "horizon_how": "Far waterline at about y=565; eye level taken a little above it. Error about 15 px.",
+  "landmarks": [
+   {
+    "name": "San Giorgio Maggiore bell tower",
+    "x": 140,
+    "y": 457,
+    "lat": 45.42948,
+    "lon": 12.34381,
+    "source": "https://www.openstreetmap.org/node/7599930588"
+   },
+   {
+    "name": "Santa Maria della Salute, main dome",
+    "x": 270,
+    "y": 512,
+    "lat": 45.43057,
+    "lon": 12.33473,
+    "source": "https://www.openstreetmap.org/way/138801509"
+   },
+   {
+    "name": "St Mark's bell tower (top)",
+    "x": 629,
+    "y": 443,
+    "lat": 45.43404,
+    "lon": 12.33904,
+    "height": 100,
+    "source": "https://www.openstreetmap.org/way/252637693 ; height about 98.6 m plus ground, from memory",
+    "assumption": true
+   }
+  ]
+ },
+ "window": {
+  "start": "1853-01-01",
+  "end": "1854-12-31",
+  "why": "The picture is dated 1854; a sketch from the year before cannot be excluded.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Luigi_Querena",
+    "what_it_supports": "Dated 1854",
+    "seen": "snippet"
+   }
+  ]
+ },
+ "clues": [],
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Accurate skyline, but a finished studio-scale view.",
+ "assumptions": [
+  "Viewpoint on the Giardini shore",
+  "Eye about 8 m above the water",
+  "St Mark's tower looked then much as after its 1912 rebuilding"
+ ],
+ "weak_points": [
+  "The picture is dated 1854. We also searched 1853, in case he worked from an earlier sketch.",
+  "The painted crescent stands more upright than the real one on any of these evenings. Querena may have added it in the studio.",
+  "The brightest part of the glow lies further left than the summer Sun would put it."
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Luigi_Querena",
+   "what_it_supports": "Painting and museum",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/252637693",
+   "what_it_supports": "St Mark's tower position",
+   "seen": "api"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/7599930588",
+   "what_it_supports": "San Giorgio tower position",
+   "seen": "api"
+  }
+ ],
+ "margin_changes": [
+  "23 Dec 2026, after a first computation: the assumed viewpoint was replaced by the one that fits the three towers best (error 1 pixel). It moved the Moon's direction from 279 to about 274 degrees.",
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ],
+ "headline": "Thirteen evenings in 1853 and 1854",
+ "res": {
+  "id": "querena-venice-gardens-1854",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 45.43,
+   "lon": 12.358,
+   "start": "1853-01-01",
+   "end": "1854-12-31",
+   "body": "moon",
+   "az": 274.3,
+   "az_tol": 8.65390085452798,
+   "alt": [
+    13.407417596432749,
+    18.792582403567256
+   ],
+   "phase": 42,
+   "phase_tol": 34,
+   "sun_alt": [
+    -12,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 274.3,
+   "alt": 16.1,
+   "az_err": 1.0,
+   "alt_err": 0.5,
+   "fit_rms_deg": 0.08,
+   "scale_px_per_deg": 23.77,
+   "field_of_view_deg": 50.3,
+   "residuals_deg": [
+    0.07,
+    0.04,
+    -0.11
+   ],
+   "n_landmarks": 3
+  },
+  "n_sky_only": 13,
+  "n_after_clues": 13,
+  "lunations": [
+   [
+    "1853-04-10",
+    "1853-04-11"
+   ],
+   [
+    "1853-07-08",
+    "1853-07-09",
+    "1853-07-10"
+   ],
+   [
+    "1853-08-07"
+   ],
+   [
+    "1854-03-30"
+   ],
+   [
+    "1854-04-29"
+   ],
+   [
+    "1854-06-28",
+    "1854-06-29",
+    "1854-06-30"
+   ],
+   [
+    "1854-07-27",
+    "1854-07-28"
+   ]
+  ],
+  "runs": [
+   [
+    "1853-04-10",
+    "1853-04-11",
+    2
+   ],
+   [
+    "1853-07-08",
+    "1853-07-10",
+    3
+   ],
+   [
+    "1853-08-07",
+    "1853-08-07",
+    1
+   ],
+   [
+    "1854-03-30",
+    "1854-03-30",
+    1
+   ],
+   [
+    "1854-04-29",
+    "1854-04-29",
+    1
+   ],
+   [
+    "1854-06-28",
+    "1854-06-30",
+    3
+   ],
+   [
+    "1854-07-27",
+    "1854-07-28",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1854-07-27",
+    "date_julian": "1854-07-15",
+    "lmt_start": "19:34",
+    "lmt_mid": "19:42",
+    "lmt_end": "19:48",
+    "az": 275.8,
+    "alt": 14.47,
+    "sun_alt": -1.4,
+    "phase": 29.4,
+    "illum": 0.06,
+    "minutes": 16,
+    "ut_mid": "1854-07-27T18:52Z",
+    "fit": 0.09,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1853-04-10",
+    "date_julian": "1853-03-29",
+    "lmt_start": "18:44",
+    "lmt_mid": "19:00",
+    "lmt_end": "19:14",
+    "az": 272.6,
+    "alt": 16.0,
+    "sun_alt": -3.7,
+    "phase": 24.9,
+    "illum": 0.05,
+    "minutes": 32,
+    "ut_mid": "1853-04-10T18:10Z",
+    "fit": 0.16,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1853-07-10",
+    "date_julian": "1853-06-28",
+    "lmt_start": "20:38",
+    "lmt_mid": "20:54",
+    "lmt_end": "21:08",
+    "az": 271.4,
+    "alt": 15.84,
+    "sun_alt": -9.1,
+    "phase": 51.2,
+    "illum": 0.19,
+    "minutes": 32,
+    "ut_mid": "1853-07-10T20:04Z",
+    "fit": 0.3,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1853-07-09",
+    "date_julian": "1853-06-27",
+    "lmt_start": "20:08",
+    "lmt_mid": "20:24",
+    "lmt_end": "20:38",
+    "az": 277.8,
+    "alt": 15.92,
+    "sun_alt": -5.1,
+    "phase": 38.9,
+    "illum": 0.11,
+    "minutes": 32,
+    "ut_mid": "1853-07-09T19:34Z",
+    "fit": 0.31,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1854-06-30",
+    "date_julian": "1854-06-18",
+    "lmt_start": "21:14",
+    "lmt_mid": "21:20",
+    "lmt_end": "21:24",
+    "az": 270.8,
+    "alt": 17.54,
+    "sun_alt": -11.4,
+    "phase": 58.8,
+    "illum": 0.24,
+    "minutes": 12,
+    "ut_mid": "1854-06-30T20:30Z",
+    "fit": 0.32,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1854-06-29",
+    "date_julian": "1854-06-17",
+    "lmt_start": "20:48",
+    "lmt_mid": "21:04",
+    "lmt_end": "21:18",
+    "az": 279.0,
+    "alt": 15.81,
+    "sun_alt": -9.6,
+    "phase": 47.5,
+    "illum": 0.16,
+    "minutes": 32,
+    "ut_mid": "1854-06-29T20:14Z",
+    "fit": 0.4,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1854-03-30",
+    "date_julian": "1854-03-18",
+    "lmt_start": "18:34",
+    "lmt_mid": "18:48",
+    "lmt_end": "19:02",
+    "az": 268.3,
+    "alt": 15.96,
+    "sun_alt": -4.2,
+    "phase": 24.6,
+    "illum": 0.05,
+    "minutes": 30,
+    "ut_mid": "1854-03-30T17:58Z",
+    "fit": 0.55,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1853-04-11",
+    "date_julian": "1853-03-30",
+    "lmt_start": "19:44",
+    "lmt_mid": "19:48",
+    "lmt_end": "19:50",
+    "az": 276.4,
+    "alt": 18.06,
+    "sun_alt": -11.4,
+    "phase": 36.1,
+    "illum": 0.1,
+    "minutes": 8,
+    "ut_mid": "1853-04-11T18:58Z",
+    "fit": 0.6,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1854-07-28",
+    "date_julian": "1854-07-16",
+    "lmt_start": "19:48",
+    "lmt_mid": "20:00",
+    "lmt_end": "20:10",
+    "az": 267.8,
+    "alt": 15.34,
+    "sun_alt": -4.2,
+    "phase": 40.9,
+    "illum": 0.12,
+    "minutes": 24,
+    "ut_mid": "1854-07-28T19:10Z",
+    "fit": 0.67,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1853-08-07",
+    "date_julian": "1853-07-26",
+    "lmt_start": "19:22",
+    "lmt_mid": "19:30",
+    "lmt_end": "19:36",
+    "az": 267.1,
+    "alt": 14.77,
+    "sun_alt": -1.8,
+    "phase": 33.8,
+    "illum": 0.08,
+    "minutes": 16,
+    "ut_mid": "1853-08-07T18:40Z",
+    "fit": 0.75,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1854-06-28",
+    "date_julian": "1854-06-16",
+    "lmt_start": "20:16",
+    "lmt_mid": "20:20",
+    "lmt_end": "20:24",
+    "az": 282.2,
+    "alt": 18.0,
+    "sun_alt": -4.0,
+    "phase": 36.1,
+    "illum": 0.1,
+    "minutes": 10,
+    "ut_mid": "1854-06-28T19:30Z",
+    "fit": 0.87,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1854-04-29",
+    "date_julian": "1854-04-17",
+    "lmt_start": "19:30",
+    "lmt_mid": "19:32",
+    "lmt_end": "19:34",
+    "az": 282.4,
+    "alt": 18.43,
+    "sun_alt": -4.8,
+    "phase": 28.6,
+    "illum": 0.06,
+    "minutes": 6,
+    "ut_mid": "1854-04-29T18:42Z",
+    "fit": 0.94,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1853-07-08",
+    "date_julian": "1853-06-26",
+    "lmt_start": "19:48",
+    "lmt_mid": "19:48",
+    "lmt_end": "19:48",
+    "az": 282.8,
+    "alt": 16.16,
+    "sun_alt": -0.0,
+    "phase": 26.8,
+    "illum": 0.05,
+    "minutes": 2,
+    "ut_mid": "1853-07-08T18:58Z",
+    "fit": 0.98,
+    "clues_for": [],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 59,
+   "expected_by_chance": 9.92,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 2.0,
+  "confidence": "shortlist"
+ }
+}

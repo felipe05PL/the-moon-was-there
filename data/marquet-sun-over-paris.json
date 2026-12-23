@@ -1,0 +1,145 @@
+{
+ "id": "marquet-sun-over-paris",
+ "wikidata": "Q47461094",
+ "title": "Sun over Paris (Soleil à travers les arbres)",
+ "artist": "Albert Marquet",
+ "year_text": "1910",
+ "museum": "Pushkin Museum of Fine Arts",
+ "page_url": "https://pushkinmuseum.art/data/fonds/europe_and_america/j/2001_3000/zh_3391/",
+ "image": {
+  "commons_file": "Sun over Paris Albert Marquet (1910).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sun_over_Paris_Albert_Marquet_(1910).jpg",
+  "licence": "Public domain",
+  "credit": "Pushkin Museum of Fine Arts, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Painted from the same seventh-floor Quai du Louvre window as The Louvre Embankment, Albert Marquet's Sun over Paris looks across the bare winter trees and the Seine toward the Institut de France under a hazy afternoon Sun. Although Wikidata lists 1910, the Pushkin Museum catalog dates it to 1905, and the low south-southwestern Sun fits winter afternoons across those years rather than a unique date.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Small hazy yellow circular Sun disc with a pale bright core and blue-violet halo high above the Left Bank rooflines, casting broken warm reflections in the Seine; winter afternoon sun seen through river haze."
+ },
+ "site": {
+  "place": "Seventh-floor window on Quai du Louvre near Place de l'École, Paris, France",
+  "observer": {
+   "lat": 48.85905,
+   "lon": 2.34065,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Shows the identical foreground quay kiosk, moored barge, bare quay trees, and elevated view across the Seine toward the Institut de France and Pont des Arts as wa0003_3453, proving it was painted from the exact same Quai du Louvre window triangulated to ~48.85905, 2.34065.",
+  "sources": [
+   {
+    "url": "https://pushkinmuseum.art/data/fonds/europe_and_america/j/2001_3000/zh_3391/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1030
+  ],
+  "target": {
+   "x": 233.0,
+   "y": 74.1
+  },
+  "horizon_y": 245.4,
+  "azimuth": 218.0,
+  "azimuth_err": 8.0,
+  "how": "From the Quai du Louvre window (48.85905, 2.34065), Institut de France (x=196) lies at 232.1° and the right-bank abutment of Pont des Arts (x=465) at 268.5° (36.4° across 269 px = 0.135°/px). The Sun center (x=91) lies 105 px (~14.2°) left of the Institut dome, giving ~218°. The ±8° margin covers building-position uncertainty and lack of a confirmed distant spire on the far left.",
+  "altitude": 9.2,
+  "altitude_err": 3.0,
+  "landmarks": [
+   {
+    "name": "Institut de France dome apex",
+    "x": 501.8,
+    "y": 176.4,
+    "height": 79,
+    "lat": 48.85722,
+    "lon": 2.33708,
+    "source": "https://en.wikipedia.org/wiki/Institut_de_France"
+   },
+   {
+    "name": "Pont des Arts right-bank abutment",
+    "x": 1190.4,
+    "y": 388.5,
+    "height": 36,
+    "lat": 48.859,
+    "lon": 2.3378,
+    "source": "https://fr.wikipedia.org/wiki/Pont_des_Arts"
+   }
+  ]
+ },
+ "window": {
+  "start": "1905-01-01",
+  "end": "1910-12-31",
+  "why": "The Pushkin Museum catalog (inv. Ж-3391) dates the painting to 1905, matching Marquet's 1905–1906 Quai du Louvre window series, while Wikidata/Commons and some earlier catalogs list c. 1910; Ivan Morozov purchased it from Galerie Druet in 1913.",
+  "sources": [
+   {
+    "url": "https://pushkinmuseum.art/data/fonds/europe_and_america/j/2001_3000/zh_3391/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q47461094",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The quay trees in the foreground are completely bare, pointing to late autumn or winter (the Pushkin catalog likewise notes late autumn or early winter).",
+   "source": "https://pushkinmuseum.art/data/fonds/europe_and_america/j/2001_3000/zh_3391/",
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Purchased by Ivan Morozov from Eugène Druet in Paris in 1913 (inv. GMNZI 352 / Pushkin Ж-3391).",
+   "source": "https://pushkinmuseum.art/data/fonds/europe_and_america/j/2001_3000/zh_3391/",
+   "supports": {
+    "before": "1913-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The Sun's position repeats annually, preventing a single-day astronomical date.",
+  "Catalog date discrepancy between 1905 (Pushkin Museum) and 1910 (Wikidata/Wikimedia Commons).",
+  "A distant tower/dome at x=110 (possibly Saint-Germain-des-Prés or Saint-Sulpice) is too loosely painted for firm identification, leaving the left side of the panorama less tightly constrained."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://pushkinmuseum.art/data/fonds/europe_and_america/j/2001_3000/zh_3391/",
+   "what_it_supports": "Pushkin Museum catalog entry for Ж-3391 (Sun Seen Through the Trees / Sun over Paris, 1905, 65x82 cm, Morozov provenance)"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q47461094",
+   "what_it_supports": "Wikidata record listing title Sun over Paris and date 1910"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Sun_over_Paris_Albert_Marquet_(1910).jpg",
+   "what_it_supports": "Image file and museum inventory reference"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Institut_de_France",
+   "what_it_supports": "Coordinates of the Institut de France dome"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pont_des_Arts",
+   "what_it_supports": "Coordinates of Pont des Arts"
+  }
+ ],
+ "why_undatable": "The Sun beside the dome of the Institut can only be somewhere between November and March. The museum says 1905, other records say 1910, and Marquet had that window for years.",
+ "artist_dates": "1875-1947",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

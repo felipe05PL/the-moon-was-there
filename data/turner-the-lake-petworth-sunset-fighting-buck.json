@@ -1,0 +1,110 @@
+{
+ "id": "turner-the-lake-petworth-sunset-fighting-buck",
+ "wikidata": "Q28552943",
+ "title": "The Lake, Petworth: Sunset, Fighting Bucks",
+ "artist": "Joseph Mallord William Turner",
+ "year_text": "c.1829",
+ "museum": "Tate (in situ at Petworth House, National Trust)",
+ "page_url": "https://www.tate.org.uk/art/artworks/turner-the-lake-petworth-sunset-fighting-bucks-t03883",
+ "image": {
+  "commons_file": "Joseph Mallord William Turner (1775-1851) - The Lake, Petworth, Sunset, Fighting Bucks - T03883 - Tate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_(1775-1851)_-_The_Lake,_Petworth,_Sunset,_Fighting_Bucks_-_T03883_-_Tate.jpg",
+  "licence": "Public domain",
+  "credit": "Tate (in situ at Petworth House, National Trust), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Turner painted this glowing sunset scene of fighting bucks beside the lake at Petworth (Tate T03883, c. 1829) as a decorative wall panel for the Carved Room at Petworth House. Without a crisp solar disc or any identifiable distant building on the wooded horizon, the sky cannot be measured closely enough to narrow the date beyond Turner's autumn stays.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Broad diffuse golden-yellow sunset radiance filling the center-left sky above a wooded ridge and reflecting in a bright vertical shimmer across the lake in the foreground, with no crisp circular solar disc visible. The 256x256 WikiArt image is severely horizontally squashed from the wide architectural panel in Petworth House's Carved Room."
+ },
+ "site": {
+  "place": "Petworth Park overlooking the lake near Petworth House, West Sussex, England",
+  "observer": {
+   "lat": 50.9881,
+   "lon": -0.611,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "One of four landscape panels commissioned by the 3rd Earl of Egremont for the east wall of the Carved Room at Petworth House, mirroring the westward view over the park and lake from the room's windows.",
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/artworks/turner-the-lake-petworth-sunset-fighting-bucks-t03883",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   554
+  ],
+  "target": {
+   "x": 595.0,
+   "y": 201.3
+  },
+  "horizon_y": 419.8,
+  "azimuth": 270.0,
+  "azimuth_err": 30.0,
+  "how": "General westward outlook across Petworth Park lake echoing the west-facing Carved Room windows; unlike N00559, no distant church spire or architectural landmark appears to anchor an azimuth.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1827-10-01",
+  "end": "1829-12-31",
+  "why": "Dated c. 1829 by Tate (T03883), executed for the Carved Room panelling at Petworth House following Turner's autumn 1827 and subsequent 1828–1829 visits.",
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/artworks/turner-the-lake-petworth-sunset-fighting-bucks-t03883",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Rutting fallow deer / fighting bucks in the foreground park are characteristic of the autumn deer rut (typically October).",
+   "source": "https://www.tate.org.uk/art/artworks/turner-the-lake-petworth-sunset-fighting-bucks-t03883",
+   "supports": {
+    "months": [
+     10,
+     11
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Commissioned by the 3rd Earl of Egremont for the east wall of the Carved Room at Petworth House, c. 1829.",
+   "source": "https://www.tate.org.uk/art/artworks/turner-the-lake-petworth-sunset-fighting-bucks-t03883",
+   "supports": {
+    "after": "1827-10-01",
+    "before": "1829-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No identifiable distant architectural landmark (no church spire visible) to pin down solar azimuth.",
+  "Broad diffuse golden glare without a distinct solar disc edge.",
+  "Decorative architectural studio commission fitted into the Carved Room woodwork, and the 256x256 WikiArt image is heavily squashed horizontally."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.tate.org.uk/art/artworks/turner-the-lake-petworth-sunset-fighting-bucks-t03883",
+   "what_it_supports": "Tate catalogue entry for T03883 (c. 1829, Carved Room panel at Petworth House)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Petworth_House",
+   "what_it_supports": "Coordinates and Carved Room context of Petworth House (50.988111 N, -0.611000 E)"
+  }
+ ],
+ "why_undatable": "Turner came to Petworth in several autumns before this panel was finished, and the glow has no clear centre to measure.",
+ "artist_dates": "1775-1851",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

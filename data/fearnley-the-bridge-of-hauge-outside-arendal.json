@@ -1,0 +1,121 @@
+{
+ "id": "fearnley-the-bridge-of-hauge-outside-arendal",
+ "wikidata": "Q55422677",
+ "title": "The Bridge of Hauge outside Arendal",
+ "artist": "Thomas Fearnley",
+ "year_text": "1829",
+ "museum": "National Museum of Art, Architecture and Design",
+ "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04363",
+ "image": {
+  "commons_file": "Thomas Fearnley - The Bridge of Hauge outside Arendal - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Fearnley_-_The_Bridge_of_Hauge_outside_Arendal_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "National Museum of Art, Architecture and Design, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Thomas Fearnley painted this dramatic moonlit view of Hauge Bridge (Strubru) over the Nidelva river outside Arendal in Dresden in 1829, working from an on-site pencil drawing dated 4 September 1828. Because the finished canvas transforms a daytime pencil study into a theatrical Romantic nocturne with a tiny, cloud-veiled Moon tucked neatly under the bridge arch—and looks generally upstream (northward) along the river gorge—the sky is almost certainly a studio effect rather than a documented night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright white lunar glow partly veiled by dark storm clouds directly beneath the timber arch of the bridge (center around x=236, y=117), illuminating the swirling clouds and river rapids below; disc shape and phase are obscured by clouds and the bridge deck.",
+  "phase": null
+ },
+ "site": {
+  "place": "Gorge of the Nidelva river immediately downstream of Strubru (Hauge bro) near Rykene, Øyestad, outside Arendal, Norway",
+  "observer": {
+   "lat": 58.4039,
+   "lon": 8.6428,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "The painting and Fearnley's preparatory drawing ('Hauge bro ved Arendal i Øistad Sogn', NG.K&H.A.03772, 4 September 1828) depict the historic narrow-gorge bridge Strubru (Hauge bro) over the Nidelva river near Rykene (58°24'14\"N, 8°38'34\"E). White-water rapids rush toward the viewer from beneath the single-span bridge, placing the observer on the rocky riverbank immediately downstream looking upstream through the arch.",
+  "sources": [
+   {
+    "url": "https://no.wikipedia.org/wiki/Strubru",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   996
+  ],
+  "target": {
+   "x": 604.2,
+   "y": 299.6
+  },
+  "horizon_y": null,
+  "azimuth": 350,
+  "azimuth_err": 35,
+  "how": "Nidelva flows generally southward toward Arendal, so looking upstream through the narrow gorge beneath Strubru points roughly northward (~350° ± 35°, allowing for local river bends in the canyon—a direction where the Moon at 58.4° N never reaches high altitude, further confirming the dramatic nocturnal lighting is a studio invention).",
+  "altitude": 12.0,
+  "altitude_err": 6.0
+ },
+ "window": {
+  "start": "1828-09-01",
+  "end": "1828-09-10",
+  "why": "Fearnley drew the preparatory pencil sketch 'Hauge bro ved Arendal i Øistad Sogn' (NG.K&H.A.03772) on site on 4 September 1828, and painted this oil canvas in Dresden in 1829 while studying under Johan Christian Dahl.",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04363",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K&H.A.03772",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Preparatory pencil drawing 'Hauge bro' (Nasjonalmuseet NG.K&H.A.03772) is dated 4 September 1828.",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.K&H.A.03772",
+   "supports": {
+    "months": [
+     9
+    ],
+    "after": "1828-09-04",
+    "before": "1828-09-04"
+   },
+   "independent": true
+  },
+  {
+   "text": "Finished 57 x 73.5 cm oil painting was executed in Dresden in 1829 while Fearnley was a pupil of J. C. Dahl, turning the daylight pencil study into a dramatic Romantic nocturne.",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04363",
+   "supports": {
+    "after": "1829-01-01",
+    "before": "1829-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Painted in Dresden in 1829 from an on-site pencil drawing dated 4 September 1828; transforming a daylight topographical drawing into a storm-lit nocturne under Dahl's tutelage is a classic Romantic studio device.",
+  "The Moon is tiny, heavily veiled in clouds, and partially clipped by the bridge deck (phase completely obscured), with no true horizon visible inside the steep canyon.",
+  "Only one close-range landmark (the bridge itself, ~20–40 m away) is visible, and the local river bend direction at Strubru leaves ±35° azimuth uncertainty."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04363",
+   "what_it_supports": "Nasjonalmuseet Oslo catalogue entry for Hauge bro (1829, oil on canvas, 57 x 73.5 cm)."
+  },
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K&H.A.03772",
+   "what_it_supports": "Preparatory pencil drawing 'Hauge bro' dated 4 September 1828."
+  },
+  {
+   "url": "https://no.wikipedia.org/wiki/Strubru",
+   "what_it_supports": "Coordinates (58°24'14\"N, 8°38'34\"E) and identification of Strubru / Hauge bro over Nidelva."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q55422677",
+   "what_it_supports": "Wikidata record for The Bridge of Hauge outside Arendal."
+  }
+ ],
+ "why_undatable": "Fearnley drew the bridge on 4 September 1828 and painted it in Dresden the next year. On the evening of the drawing there was no Moon: a thin crescent rose after midnight. The moonlight was added in the studio.",
+ "artist_dates": "1802-1842",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

@@ -1,0 +1,127 @@
+{
+ "id": "grimshaw-old-chelsea",
+ "wikidata": null,
+ "title": "Old Chelsea",
+ "artist": "John Atkinson Grimshaw",
+ "year_text": "None",
+ "museum": null,
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Looking west-southwest down Lordship Place from Cheyne Row toward the illuminated clock tower of Chelsea Old Church, Grimshaw places a full Moon behind bare winter branches. Because he produced both nocturnal and daylight versions of this street view in 1893—the final year of his life, years after giving up his 1885–1887 Chelsea studio—the sky is almost certainly a studio composition over an earlier local study.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright pale-white full Moon veiled behind bare winter tree branches in the upper right of an overcast misty night sky. Stretched slightly horizontally (~11 x 8 px) because the 256x256 WikiArt thumbnail expands the portrait 20.6 x 17.2 cm board horizontally by ~1.2x.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Junction of Cheyne Row and Lordship Place looking WSW down Lordship Place toward Chelsea Old Church, Chelsea, London, England",
+  "observer": {
+   "lat": 51.48355,
+   "lon": -0.16985,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Christie's and Sotheby's catalogues for Grimshaw's 1893 Old Chelsea compositions identify this exact street view looking westwards along Lordship Place from Cheyne Row (beside Carlyle Mansions, 51.4834, -0.1698) straight toward the 1670 brick tower and illuminated clock of Chelsea Old Church (51.48311, -0.17081).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Chelsea_Old_Church",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 186,
+   "y": 50
+  },
+  "horizon_y": 194,
+  "azimuth": 245.0,
+  "azimuth_err": 12.0,
+  "how": "From the Cheyne Row / Lordship Place junction (~51.48355, -0.16985), Chelsea Old Church tower (x=114) lies ~83 m away at bearing ~234° (SW/WSW). Scaling from the tower width (~35 px ≈ 4.5–5° horizontally in the 1.2x stretched image, ~0.13°/px), the Moon at x=186 (72 px right of the tower center) lies around ~243°–246° (WSW); ±12° accounts for single-landmark scale and exact stance along Lordship Place.",
+  "altitude": 22.0,
+  "altitude_err": 6.0
+ },
+ "window": {
+  "start": "1885-01-01",
+  "end": "1893-10-13",
+  "why": "Undated in input metadata, though auction records date Grimshaw's 'Old Chelsea' (oil on board, 20.6 x 17.2 cm) and its companion 'An Idyll of Old Chelsea' to 1893, the year of his death (13 October 1893). Because Grimshaw leased his Chelsea studio at Trafalgar Studios, Manresa Road in 1885–1887 and likely painted 1893 Chelsea scenes from earlier sketches or photographs, the window spans 1885 through October 1893.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/John_Atkinson_Grimshaw",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chelsea_Old_Church",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Deciduous trees on both sides of the lane are completely bare of leaves, suggesting late autumn, winter, or early spring.",
+   "source": "https://en.wikipedia.org/wiki/Chelsea_Old_Church",
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Shows the pre-WWII 1670 tower of Chelsea Old Church (bombed in 1941 and later rebuilt) and 18th-century Lordship Place terrace houses.",
+   "source": "https://en.wikipedia.org/wiki/Chelsea_Old_Church",
+   "supports": {
+    "after": "1670-01-01",
+    "before": "1893-10-13"
+   },
+   "independent": true
+  },
+  {
+   "text": "Grimshaw painted at least two 1893 variations of this exact Lordship Place view ('Old Chelsea' at night and 'An Idyll of Old Chelsea' at dusk/daylight), pointing to studio rework from earlier Chelsea studies.",
+   "source": "https://en.wikipedia.org/wiki/John_Atkinson_Grimshaw",
+   "supports": {
+    "after": "1885-01-01",
+    "before": "1893-10-13"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Painted in 1893 in companion nocturnal and daylight variants, likely in Yorkshire from 1885–1887 Chelsea sketches or photographs rather than from a specific night's observation.",
+  "Only a single fixed landmark (Chelsea Old Church tower) is visible, widening azimuth and altitude error bars.",
+  "No museum catalogue entry verified; exact height of the pre-1941 tower is unverified and the 256x256 WikiArt thumbnail distorts the 20.6 x 17.2 cm board."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Chelsea_Old_Church",
+   "what_it_supports": "Chelsea Old Church coordinates (51.48311, -0.17081) and 1670 brick tower history"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cheyne_Row",
+   "what_it_supports": "Cheyne Row location and Carlyle's House coordinates (51.4843, -0.1700) adjacent to Lordship Place"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/John_Atkinson_Grimshaw",
+   "what_it_supports": "Grimshaw's 1885–1887 Chelsea studio dates and death date (13 October 1893)"
+  }
+ ],
+ "why_undatable": "A bare winter tree and a full Moon over Chelsea Old Church, but no reliable year.",
+ "artist_dates": "1836-1893",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

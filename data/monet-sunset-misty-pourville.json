@@ -1,0 +1,1360 @@
+{
+ "id": "monet-sunset-misty-pourville",
+ "wikidata": "Q104696638",
+ "title": "Sunset, Misty Weather, Pourville (Soleil couchant, temps brumeux, Pourville)",
+ "artist": "Claude Monet",
+ "year_text": "1882",
+ "museum": "Private collection",
+ "page_url": "https://www.wikidata.org/wiki/Q104696638",
+ "image": {
+  "commons_file": "'Soleil couchant, temp brumeux, Pourville' by Claude Monet, 1882. Oil on canvas.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:'Soleil_couchant,_temp_brumeux,_Pourville'_by_Claude_Monet,_1882._Oil_on_canvas.jpg",
+  "licence": "Public domain",
+  "credit": "Private collection, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A red Sun sinks into the haze just in front of the headland west of Pourville beach. It sets behind that stretch of cliff in the days around the equinoxes, and Monet was there for both of them in 1882.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Distinct small red-orange circular solar disc ringed by a soft pinkish halo, hovering low above the receding coastal cliffs of Varengeville and Pointe d'Ailly in hazy, broken clouds; clearly the setting Sun."
+ },
+ "site": {
+  "place": "Shingle beach at Pourville-sur-Mer (Hautot-sur-Mer), Seine-Maritime, France",
+  "observer": {
+   "lat": 49.916,
+   "lon": 1.028,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Monet lodged directly on the shingle beach at Pourville from 15 February 1882 ('on the shingle itself, and the waves beat at the foot of the house') and painted this identical western cliff sequence toward Varengeville and Pointe d'Ailly across W777, W781, and W782.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hautot-sur-Mer",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1057
+  ],
+  "target": {
+   "x": 605.1,
+   "y": 499.5
+  },
+  "horizon_y": 677.6,
+  "azimuth": 270.0,
+  "azimuth_err": 6.0,
+  "how": "From Pourville beach (49.916, 1.028), the seaward tip of Pointe d'Ailly (49.920, 0.954) bears 274.8 deg (272.8 deg from east beach 49.9175, 1.033). In this un-squashed 330x273 image (60x73 cm canvas), the solar disc (x=156) lies 21 px left (south) of the Pointe d'Ailly tip (x=177), placing the Sun ~3-4 deg south of the headland near ~270 deg.",
+  "altitude": 5.5,
+  "altitude_err": 2.5,
+  "landmarks": [
+   {
+    "name": "Pointe d'Ailly / Cap d'Ailly seaward headland tip",
+    "x": 686.5,
+    "y": 677.6,
+    "height": 30,
+    "lat": 49.92,
+    "lon": 0.954,
+    "source": "https://fr.wikipedia.org/wiki/Pointe_d%27Ailly"
+   },
+   {
+    "name": "Varengeville-sur-Mer / Petit Ailly cliff headland drop",
+    "x": 531.4,
+    "y": 588.5,
+    "height": 60,
+    "lat": 49.9179,
+    "lon": 0.9864,
+    "source": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer"
+   },
+   {
+    "name": "Gorge des Moutiers / east Varengeville cliff notch",
+    "x": 201.7,
+    "y": 441.4,
+    "height": 70,
+    "lat": 49.9158,
+    "lon": 1.0078,
+    "source": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer"
+   }
+  ]
+ },
+ "window": {
+  "start": "1882-02-15",
+  "end": "1882-10-10",
+  "why": "Signed 'Claude Monet 82' lower left (Wildenstein W782). Documented Pourville campaigns in 1882 ran from 15 February to mid-April 1882 and from mid-June to early October 1882 (absent late April to early June).",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q104696638",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Claude_Monet",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+   "source": "https://www.wikidata.org/wiki/Q104696638",
+   "supports": {
+    "after": "1882-02-15",
+    "before": "1882-10-15"
+   },
+   "independent": true
+  },
+  {
+   "text": "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October 1882 (not in Pourville late April to early June).",
+   "source": "https://en.wikipedia.org/wiki/Hautot-sur-Mer",
+   "supports": {
+    "months": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "after": "1882-02-15",
+    "before": "1882-10-15"
+   },
+   "independent": true
+  },
+  {
+   "text": "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+   "source": "https://www.wikidata.org/wiki/Q104696638",
+   "supports": {
+    "before": "1886-04-10"
+   },
+   "independent": true
+  },
+  {
+   "text": "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October.",
+   "independent": true,
+   "supports": {
+    "months": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "not_between": [
+     "1882-04-21",
+     "1882-06-09"
+    ]
+   },
+   "source": "https://www.christies.com.cn/lot/lot-5584708"
+  }
+ ],
+ "weak_points": [
+  "Sunset azimuth alone moves ~0.4 deg/day, so ±6 deg uncertainty spans roughly two weeks in spring (around the equinox) and two weeks in autumn.",
+  "Monet wrote in April 1882 that some Pourville canvases required multiple sittings, which could blur the exact day.",
+  "Exact observer position along Pourville's ~800 m beach is only known within a few hundred meters."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q104696638",
+   "what_it_supports": "Wikidata record for Soleil couchant, temps brumeux, Pourville (W782, 1882)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Claude_Monet",
+   "what_it_supports": "Wildenstein W782 catalogue listing (1882, 60x73 cm, private collection)"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pointe_d%27Ailly",
+   "what_it_supports": "Coordinates and cliff height (~30 m) of Pointe d'Ailly"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Varengeville-sur-Mer",
+   "what_it_supports": "Varengeville coastal cliff geography west of Pourville"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hautot-sur-Mer",
+   "what_it_supports": "Pourville-sur-Mer (Hautot-sur-Mer) location and Monet's 1882 Pourville stays"
+  }
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": {
+  "id": "monet-sunset-misty-pourville",
+  "computed_at": "2026-12-23T18:45",
+  "constraint": {
+   "lat": 49.916,
+   "lon": 1.028,
+   "start": "1882-02-15",
+   "end": "1882-10-10",
+   "body": "sun",
+   "az": 274.2,
+   "az_tol": 4.060788100849389,
+   "alt": [
+    -0.3079872407968902,
+    4.707987240796891
+   ],
+   "phase": null,
+   "phase_tol": 20,
+   "sun_alt": [
+    -90,
+    90
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 274.2,
+   "alt": 2.2,
+   "az_err": 1.0,
+   "alt_err": 0.5,
+   "fit_rms_deg": 0.5,
+   "scale_px_per_deg": 83.79,
+   "field_of_view_deg": 15.2,
+   "residuals_deg": [
+    0.35,
+    -0.75,
+    0.28
+   ],
+   "n_landmarks": 3
+  },
+  "n_sky_only": 48,
+  "n_after_clues": 48,
+  "lunations": [
+   [
+    "1882-03-19",
+    "1882-03-20",
+    "1882-03-21",
+    "1882-03-22",
+    "1882-03-23",
+    "1882-03-24",
+    "1882-03-25",
+    "1882-03-26",
+    "1882-03-27",
+    "1882-03-28",
+    "1882-03-29",
+    "1882-03-30",
+    "1882-03-31",
+    "1882-04-01",
+    "1882-04-02",
+    "1882-04-03",
+    "1882-04-04",
+    "1882-04-05",
+    "1882-04-06",
+    "1882-04-07",
+    "1882-04-08",
+    "1882-04-09",
+    "1882-04-10",
+    "1882-04-11"
+   ],
+   [
+    "1882-08-31",
+    "1882-09-01",
+    "1882-09-02",
+    "1882-09-03",
+    "1882-09-04",
+    "1882-09-05",
+    "1882-09-06",
+    "1882-09-07",
+    "1882-09-08",
+    "1882-09-09",
+    "1882-09-10",
+    "1882-09-11",
+    "1882-09-12",
+    "1882-09-13",
+    "1882-09-14",
+    "1882-09-15",
+    "1882-09-16",
+    "1882-09-17",
+    "1882-09-18",
+    "1882-09-19",
+    "1882-09-20",
+    "1882-09-21",
+    "1882-09-22",
+    "1882-09-23"
+   ]
+  ],
+  "runs": [
+   [
+    "1882-03-19",
+    "1882-04-11",
+    24
+   ],
+   [
+    "1882-08-31",
+    "1882-09-23",
+    24
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1882-09-12",
+    "date_julian": "1882-08-31",
+    "lmt_start": "17:48",
+    "lmt_mid": "18:04",
+    "lmt_end": "18:20",
+    "az": 274.1,
+    "alt": 2.1,
+    "sun_alt": 2.1,
+    "phase": 2.3,
+    "illum": 0.0,
+    "minutes": 34,
+    "ut_mid": "1882-09-12T17:59Z",
+    "fit": 0.04,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-30",
+    "date_julian": "1882-03-18",
+    "lmt_start": "17:56",
+    "lmt_mid": "18:12",
+    "lmt_end": "18:28",
+    "az": 274.0,
+    "alt": 2.09,
+    "sun_alt": 2.1,
+    "phase": 136.1,
+    "illum": 0.86,
+    "minutes": 34,
+    "ut_mid": "1882-03-30T18:07Z",
+    "fit": 0.05,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-31",
+    "date_julian": "1882-03-19",
+    "lmt_start": "17:58",
+    "lmt_mid": "18:14",
+    "lmt_end": "18:30",
+    "az": 274.7,
+    "alt": 2.02,
+    "sun_alt": 2.0,
+    "phase": 147.0,
+    "illum": 0.92,
+    "minutes": 34,
+    "ut_mid": "1882-03-31T18:09Z",
+    "fit": 0.05,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-11",
+    "date_julian": "1882-08-30",
+    "lmt_start": "17:50",
+    "lmt_mid": "18:06",
+    "lmt_end": "18:22",
+    "az": 274.7,
+    "alt": 2.13,
+    "sun_alt": 2.1,
+    "phase": 351.4,
+    "illum": 0.01,
+    "minutes": 34,
+    "ut_mid": "1882-09-11T18:01Z",
+    "fit": 0.09,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-29",
+    "date_julian": "1882-03-17",
+    "lmt_start": "17:54",
+    "lmt_mid": "18:10",
+    "lmt_end": "18:26",
+    "az": 273.3,
+    "alt": 2.16,
+    "sun_alt": 2.2,
+    "phase": 125.2,
+    "illum": 0.79,
+    "minutes": 34,
+    "ut_mid": "1882-03-29T18:05Z",
+    "fit": 0.14,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-01",
+    "date_julian": "1882-03-20",
+    "lmt_start": "18:00",
+    "lmt_mid": "18:16",
+    "lmt_end": "18:30",
+    "az": 275.4,
+    "alt": 1.95,
+    "sun_alt": 2.0,
+    "phase": 158.0,
+    "illum": 0.96,
+    "minutes": 32,
+    "ut_mid": "1882-04-01T18:11Z",
+    "fit": 0.14,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-10",
+    "date_julian": "1882-08-29",
+    "lmt_start": "17:52",
+    "lmt_mid": "18:08",
+    "lmt_end": "18:22",
+    "az": 275.2,
+    "alt": 2.15,
+    "sun_alt": 2.2,
+    "phase": 340.5,
+    "illum": 0.03,
+    "minutes": 32,
+    "ut_mid": "1882-09-10T18:03Z",
+    "fit": 0.16,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-13",
+    "date_julian": "1882-09-01",
+    "lmt_start": "17:46",
+    "lmt_mid": "18:02",
+    "lmt_end": "18:18",
+    "az": 273.5,
+    "alt": 2.08,
+    "sun_alt": 2.1,
+    "phase": 13.1,
+    "illum": 0.01,
+    "minutes": 34,
+    "ut_mid": "1882-09-13T17:57Z",
+    "fit": 0.16,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-14",
+    "date_julian": "1882-09-02",
+    "lmt_start": "17:46",
+    "lmt_mid": "18:02",
+    "lmt_end": "18:16",
+    "az": 273.4,
+    "alt": 1.75,
+    "sun_alt": 1.8,
+    "phase": 24.0,
+    "illum": 0.04,
+    "minutes": 32,
+    "ut_mid": "1882-09-14T17:57Z",
+    "fit": 0.21,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-28",
+    "date_julian": "1882-03-16",
+    "lmt_start": "17:56",
+    "lmt_mid": "18:10",
+    "lmt_end": "18:24",
+    "az": 273.0,
+    "alt": 1.93,
+    "sun_alt": 1.9,
+    "phase": 114.3,
+    "illum": 0.71,
+    "minutes": 30,
+    "ut_mid": "1882-03-28T18:05Z",
+    "fit": 0.23,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-02",
+    "date_julian": "1882-03-21",
+    "lmt_start": "18:00",
+    "lmt_mid": "18:14",
+    "lmt_end": "18:28",
+    "az": 275.3,
+    "alt": 2.48,
+    "sun_alt": 2.5,
+    "phase": 169.0,
+    "illum": 0.99,
+    "minutes": 30,
+    "ut_mid": "1882-04-02T18:09Z",
+    "fit": 0.23,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-09",
+    "date_julian": "1882-08-28",
+    "lmt_start": "17:54",
+    "lmt_mid": "18:08",
+    "lmt_end": "18:22",
+    "az": 275.4,
+    "alt": 2.48,
+    "sun_alt": 2.5,
+    "phase": 329.5,
+    "illum": 0.07,
+    "minutes": 30,
+    "ut_mid": "1882-09-09T18:03Z",
+    "fit": 0.23,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-15",
+    "date_julian": "1882-09-03",
+    "lmt_start": "17:48",
+    "lmt_mid": "18:02",
+    "lmt_end": "18:14",
+    "az": 273.2,
+    "alt": 1.43,
+    "sun_alt": 1.4,
+    "phase": 34.9,
+    "illum": 0.09,
+    "minutes": 28,
+    "ut_mid": "1882-09-15T17:57Z",
+    "fit": 0.31,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-27",
+    "date_julian": "1882-03-15",
+    "lmt_start": "17:58",
+    "lmt_mid": "18:12",
+    "lmt_end": "18:24",
+    "az": 273.1,
+    "alt": 1.41,
+    "sun_alt": 1.4,
+    "phase": 103.3,
+    "illum": 0.62,
+    "minutes": 28,
+    "ut_mid": "1882-03-27T18:07Z",
+    "fit": 0.32,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-03",
+    "date_julian": "1882-03-22",
+    "lmt_start": "18:02",
+    "lmt_mid": "18:14",
+    "lmt_end": "18:26",
+    "az": 275.6,
+    "alt": 2.71,
+    "sun_alt": 2.7,
+    "phase": 180.2,
+    "illum": 1.0,
+    "minutes": 26,
+    "ut_mid": "1882-04-03T18:09Z",
+    "fit": 0.33,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-08",
+    "date_julian": "1882-08-27",
+    "lmt_start": "17:56",
+    "lmt_mid": "18:10",
+    "lmt_end": "18:22",
+    "az": 276.0,
+    "alt": 2.5,
+    "sun_alt": 2.5,
+    "phase": 318.5,
+    "illum": 0.13,
+    "minutes": 28,
+    "ut_mid": "1882-09-08T18:05Z",
+    "fit": 0.34,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-07",
+    "date_julian": "1882-08-26",
+    "lmt_start": "17:58",
+    "lmt_mid": "18:10",
+    "lmt_end": "18:20",
+    "az": 276.1,
+    "alt": 2.82,
+    "sun_alt": 2.8,
+    "phase": 307.3,
+    "illum": 0.2,
+    "minutes": 24,
+    "ut_mid": "1882-09-07T18:05Z",
+    "fit": 0.38,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-16",
+    "date_julian": "1882-09-04",
+    "lmt_start": "17:48",
+    "lmt_mid": "18:00",
+    "lmt_end": "18:12",
+    "az": 272.6,
+    "alt": 1.41,
+    "sun_alt": 1.4,
+    "phase": 46.0,
+    "illum": 0.15,
+    "minutes": 26,
+    "ut_mid": "1882-09-16T17:55Z",
+    "fit": 0.39,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-26",
+    "date_julian": "1882-03-14",
+    "lmt_start": "18:00",
+    "lmt_mid": "18:12",
+    "lmt_end": "18:22",
+    "az": 272.7,
+    "alt": 1.18,
+    "sun_alt": 1.2,
+    "phase": 92.2,
+    "illum": 0.52,
+    "minutes": 24,
+    "ut_mid": "1882-03-26T18:07Z",
+    "fit": 0.41,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-04",
+    "date_julian": "1882-03-23",
+    "lmt_start": "18:04",
+    "lmt_mid": "18:16",
+    "lmt_end": "18:26",
+    "az": 276.3,
+    "alt": 2.64,
+    "sun_alt": 2.6,
+    "phase": 191.5,
+    "illum": 0.99,
+    "minutes": 24,
+    "ut_mid": "1882-04-04T18:11Z",
+    "fit": 0.42,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-17",
+    "date_julian": "1882-09-05",
+    "lmt_start": "17:48",
+    "lmt_mid": "18:00",
+    "lmt_end": "18:10",
+    "az": 272.4,
+    "alt": 1.09,
+    "sun_alt": 1.1,
+    "phase": 57.1,
+    "illum": 0.23,
+    "minutes": 24,
+    "ut_mid": "1882-09-17T17:55Z",
+    "fit": 0.44,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-25",
+    "date_julian": "1882-03-13",
+    "lmt_start": "18:02",
+    "lmt_mid": "18:12",
+    "lmt_end": "18:20",
+    "az": 272.4,
+    "alt": 0.96,
+    "sun_alt": 1.0,
+    "phase": 80.7,
+    "illum": 0.42,
+    "minutes": 20,
+    "ut_mid": "1882-03-25T18:07Z",
+    "fit": 0.49,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-05",
+    "date_julian": "1882-03-24",
+    "lmt_start": "18:06",
+    "lmt_mid": "18:16",
+    "lmt_end": "18:24",
+    "az": 276.6,
+    "alt": 2.87,
+    "sun_alt": 2.9,
+    "phase": 203.0,
+    "illum": 0.96,
+    "minutes": 20,
+    "ut_mid": "1882-04-05T18:11Z",
+    "fit": 0.49,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-06",
+    "date_julian": "1882-08-25",
+    "lmt_start": "18:00",
+    "lmt_mid": "18:10",
+    "lmt_end": "18:20",
+    "az": 276.3,
+    "alt": 3.14,
+    "sun_alt": 3.1,
+    "phase": 295.9,
+    "illum": 0.28,
+    "minutes": 22,
+    "ut_mid": "1882-09-06T18:05Z",
+    "fit": 0.5,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-06",
+    "date_julian": "1882-03-25",
+    "lmt_start": "18:06",
+    "lmt_mid": "18:14",
+    "lmt_end": "18:22",
+    "az": 276.5,
+    "alt": 3.41,
+    "sun_alt": 3.4,
+    "phase": 214.6,
+    "illum": 0.91,
+    "minutes": 18,
+    "ut_mid": "1882-04-06T18:09Z",
+    "fit": 0.56,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-05",
+    "date_julian": "1882-08-24",
+    "lmt_start": "18:02",
+    "lmt_mid": "18:10",
+    "lmt_end": "18:18",
+    "az": 276.5,
+    "alt": 3.47,
+    "sun_alt": 3.5,
+    "phase": 284.3,
+    "illum": 0.38,
+    "minutes": 18,
+    "ut_mid": "1882-09-05T18:05Z",
+    "fit": 0.57,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-18",
+    "date_julian": "1882-09-06",
+    "lmt_start": "17:50",
+    "lmt_mid": "17:58",
+    "lmt_end": "18:06",
+    "az": 271.9,
+    "alt": 1.06,
+    "sun_alt": 1.1,
+    "phase": 68.5,
+    "illum": 0.32,
+    "minutes": 18,
+    "ut_mid": "1882-09-18T17:53Z",
+    "fit": 0.57,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-24",
+    "date_julian": "1882-03-12",
+    "lmt_start": "18:02",
+    "lmt_mid": "18:10",
+    "lmt_end": "18:18",
+    "az": 271.7,
+    "alt": 1.02,
+    "sun_alt": 1.0,
+    "phase": 68.9,
+    "illum": 0.32,
+    "minutes": 18,
+    "ut_mid": "1882-03-24T18:05Z",
+    "fit": 0.58,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-19",
+    "date_julian": "1882-09-07",
+    "lmt_start": "17:50",
+    "lmt_mid": "17:58",
+    "lmt_end": "18:04",
+    "az": 271.7,
+    "alt": 0.75,
+    "sun_alt": 0.8,
+    "phase": 80.2,
+    "illum": 0.41,
+    "minutes": 16,
+    "ut_mid": "1882-09-19T17:53Z",
+    "fit": 0.62,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-04",
+    "date_julian": "1882-08-23",
+    "lmt_start": "18:06",
+    "lmt_mid": "18:12",
+    "lmt_end": "18:18",
+    "az": 277.1,
+    "alt": 3.48,
+    "sun_alt": 3.5,
+    "phase": 272.4,
+    "illum": 0.48,
+    "minutes": 14,
+    "ut_mid": "1882-09-04T18:07Z",
+    "fit": 0.63,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-07",
+    "date_julian": "1882-03-26",
+    "lmt_start": "18:08",
+    "lmt_mid": "18:14",
+    "lmt_end": "18:20",
+    "az": 276.8,
+    "alt": 3.64,
+    "sun_alt": 3.6,
+    "phase": 226.4,
+    "illum": 0.84,
+    "minutes": 14,
+    "ut_mid": "1882-04-07T18:09Z",
+    "fit": 0.64,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-23",
+    "date_julian": "1882-03-11",
+    "lmt_start": "18:04",
+    "lmt_mid": "18:12",
+    "lmt_end": "18:18",
+    "az": 271.8,
+    "alt": 0.52,
+    "sun_alt": 0.5,
+    "phase": 56.8,
+    "illum": 0.23,
+    "minutes": 16,
+    "ut_mid": "1882-03-23T18:07Z",
+    "fit": 0.67,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-20",
+    "date_julian": "1882-09-08",
+    "lmt_start": "17:52",
+    "lmt_mid": "17:58",
+    "lmt_end": "18:02",
+    "az": 271.5,
+    "alt": 0.45,
+    "sun_alt": 0.4,
+    "phase": 92.3,
+    "illum": 0.52,
+    "minutes": 12,
+    "ut_mid": "1882-09-20T17:53Z",
+    "fit": 0.7,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-08",
+    "date_julian": "1882-03-27",
+    "lmt_start": "18:10",
+    "lmt_mid": "18:16",
+    "lmt_end": "18:20",
+    "az": 277.5,
+    "alt": 3.56,
+    "sun_alt": 3.6,
+    "phase": 238.5,
+    "illum": 0.76,
+    "minutes": 12,
+    "ut_mid": "1882-04-08T18:11Z",
+    "fit": 0.71,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-03",
+    "date_julian": "1882-08-22",
+    "lmt_start": "18:08",
+    "lmt_mid": "18:12",
+    "lmt_end": "18:16",
+    "az": 277.2,
+    "alt": 3.81,
+    "sun_alt": 3.8,
+    "phase": 260.1,
+    "illum": 0.59,
+    "minutes": 10,
+    "ut_mid": "1882-09-03T18:07Z",
+    "fit": 0.75,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-22",
+    "date_julian": "1882-03-10",
+    "lmt_start": "18:06",
+    "lmt_mid": "18:12",
+    "lmt_end": "18:16",
+    "az": 271.5,
+    "alt": 0.31,
+    "sun_alt": 0.3,
+    "phase": 44.1,
+    "illum": 0.14,
+    "minutes": 12,
+    "ut_mid": "1882-03-22T18:07Z",
+    "fit": 0.76,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-09",
+    "date_julian": "1882-03-28",
+    "lmt_start": "18:12",
+    "lmt_mid": "18:16",
+    "lmt_end": "18:18",
+    "az": 277.8,
+    "alt": 3.79,
+    "sun_alt": 3.8,
+    "phase": 250.8,
+    "illum": 0.66,
+    "minutes": 8,
+    "ut_mid": "1882-04-09T18:11Z",
+    "fit": 0.78,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-02",
+    "date_julian": "1882-08-21",
+    "lmt_start": "18:10",
+    "lmt_mid": "18:14",
+    "lmt_end": "18:16",
+    "az": 277.8,
+    "alt": 3.82,
+    "sun_alt": 3.8,
+    "phase": 247.4,
+    "illum": 0.69,
+    "minutes": 8,
+    "ut_mid": "1882-09-02T18:09Z",
+    "fit": 0.79,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-21",
+    "date_julian": "1882-09-09",
+    "lmt_start": "17:52",
+    "lmt_mid": "17:56",
+    "lmt_end": "18:00",
+    "az": 270.9,
+    "alt": 0.42,
+    "sun_alt": 0.4,
+    "phase": 104.7,
+    "illum": 0.63,
+    "minutes": 10,
+    "ut_mid": "1882-09-21T17:51Z",
+    "fit": 0.8,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-21",
+    "date_julian": "1882-03-09",
+    "lmt_start": "18:08",
+    "lmt_mid": "18:12",
+    "lmt_end": "18:14",
+    "az": 271.2,
+    "alt": 0.09,
+    "sun_alt": 0.1,
+    "phase": 31.0,
+    "illum": 0.07,
+    "minutes": 8,
+    "ut_mid": "1882-03-21T18:07Z",
+    "fit": 0.84,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-10",
+    "date_julian": "1882-03-29",
+    "lmt_start": "18:12",
+    "lmt_mid": "18:14",
+    "lmt_end": "18:16",
+    "az": 277.7,
+    "alt": 4.33,
+    "sun_alt": 4.3,
+    "phase": 263.4,
+    "illum": 0.56,
+    "minutes": 6,
+    "ut_mid": "1882-04-10T18:09Z",
+    "fit": 0.85,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-22",
+    "date_julian": "1882-09-10",
+    "lmt_start": "17:54",
+    "lmt_mid": "17:56",
+    "lmt_end": "17:58",
+    "az": 270.8,
+    "alt": 0.12,
+    "sun_alt": 0.1,
+    "phase": 117.6,
+    "illum": 0.73,
+    "minutes": 6,
+    "ut_mid": "1882-09-22T17:51Z",
+    "fit": 0.85,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-01",
+    "date_julian": "1882-08-20",
+    "lmt_start": "18:12",
+    "lmt_mid": "18:14",
+    "lmt_end": "18:14",
+    "az": 278.0,
+    "alt": 4.14,
+    "sun_alt": 4.1,
+    "phase": 234.3,
+    "illum": 0.79,
+    "minutes": 4,
+    "ut_mid": "1882-09-01T18:09Z",
+    "fit": 0.9,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-20",
+    "date_julian": "1882-03-08",
+    "lmt_start": "18:10",
+    "lmt_mid": "18:12",
+    "lmt_end": "18:12",
+    "az": 270.9,
+    "alt": -0.12,
+    "sun_alt": -0.1,
+    "phase": 17.4,
+    "illum": 0.02,
+    "minutes": 4,
+    "ut_mid": "1882-03-20T18:07Z",
+    "fit": 0.91,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-11",
+    "date_julian": "1882-03-30",
+    "lmt_start": "18:14",
+    "lmt_mid": "18:14",
+    "lmt_end": "18:14",
+    "az": 278.0,
+    "alt": 4.56,
+    "sun_alt": 4.6,
+    "phase": 276.3,
+    "illum": 0.45,
+    "minutes": 2,
+    "ut_mid": "1882-04-11T18:09Z",
+    "fit": 0.94,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-09-23",
+    "date_julian": "1882-09-11",
+    "lmt_start": "17:54",
+    "lmt_mid": "17:56",
+    "lmt_end": "17:56",
+    "az": 270.6,
+    "alt": -0.17,
+    "sun_alt": -0.2,
+    "phase": 131.0,
+    "illum": 0.83,
+    "minutes": 4,
+    "ut_mid": "1882-09-23T17:51Z",
+    "fit": 0.95,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-08-31",
+    "date_julian": "1882-08-19",
+    "lmt_start": "18:14",
+    "lmt_mid": "18:14",
+    "lmt_end": "18:14",
+    "az": 278.1,
+    "alt": 4.45,
+    "sun_alt": 4.5,
+    "phase": 220.7,
+    "illum": 0.88,
+    "minutes": 2,
+    "ut_mid": "1882-08-31T18:09Z",
+    "fit": 0.97,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-03-19",
+    "date_julian": "1882-03-07",
+    "lmt_start": "18:10",
+    "lmt_mid": "18:10",
+    "lmt_end": "18:10",
+    "az": 270.2,
+    "alt": -0.06,
+    "sun_alt": -0.1,
+    "phase": 3.4,
+    "illum": 0.0,
+    "minutes": 2,
+    "ut_mid": "1882-03-19T18:05Z",
+    "fit": 0.99,
+    "clues_for": [
+     "Signed and dated 'Claude Monet 82' at lower left (Wildenstein W782, 60x73 cm).",
+     "Monet arrived in Pourville on 14-15 February 1882 (letter to Alice Hoschedé, 15 Feb 1882), left mid-April 1882, and returned mid-June through early October…",
+     "Exhibited in New York at the American Art Galleries / National Academy of Design Impressionist exhibition, April-June 1886.",
+     "Monet worked at Pourville from mid-February to mid-April 1882 and again from mid-June to early October."
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 239,
+   "expected_by_chance": 49.93,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.65,
+  "confidence": "approximate"
+ }
+}

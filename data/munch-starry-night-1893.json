@@ -1,0 +1,79 @@
+{
+ "id": "munch-starry-night-1893",
+ "published_id": "munch-starry-night-1893",
+ "wikidata": "Q18209775",
+ "artist": "Edvard Munch",
+ "title": "Starry Night",
+ "artist_dates": "1863-1944",
+ "year_text": "1893",
+ "museum": "J. Paul Getty Museum, Los Angeles",
+ "date": "1893-08-16",
+ "headline": "16 or 23 August 1893",
+ "summary": "A few stars shine at the upper left, over the fjord and a dark mound of lime trees. Donald Olson's team recognised Jupiter with the Pleiades. Our program agrees: late on those evenings Jupiter was rising in the east-north-east with the Pleiades 5° straight above it.",
+ "sky": {
+  "body": "jupiter",
+  "light": "night"
+ },
+ "site": {
+  "place": "Upper floor of the Grand Hotel, Åsgårdstrand",
+  "observer": {
+   "lat": 59.35,
+   "lon": 10.471
+  },
+  "certainty": "sure",
+  "how_identified": "The view is from the centre of the upper floor of the Grand Hotel. The lime trees still stand.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1893-08-16T22:03Z",
+  "lat": 59.35,
+  "lon": 10.471,
+  "ground": "water",
+  "fov": 45,
+  "caption": "The sky over Åsgårdstrand on 16 August 1893 at 10.45 pm.",
+  "az": 62,
+  "alt": 14
+ },
+ "clues": [
+  {
+   "text": "16 August, 10.30 pm: Jupiter 4.8° up at azimuth 60°, Pleiades 9.9° up at azimuth 59°."
+  },
+  {
+   "text": "23 August, 10.30 pm: Jupiter 7.6° up at azimuth 65°, Pleiades 12.9° up."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "We know the argument from a Smithsonian article, not from the original paper."
+ ],
+ "already_dated": {
+  "by": "Donald W. Olson and colleagues, Texas State University, Griffith Observer, August 2009",
+  "result": "16 or 23 August 1893, evening twilight"
+ },
+ "image": {
+  "commons_file": "Edvard Munch - Starry Night (1893 Getty).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Starry_Night_(1893_Getty).jpg",
+  "licence": "Public domain",
+  "credit": "J. Paul Getty Museum, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://www.smithsonianmag.com/science-nature/forensic-astronomer-tackles-three-more-munch-paintings-14643438/",
+   "what_it_supports": "dates, objects, viewpoint",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://www.smithsonianmag.com/arts-culture/how-astronomers-art-historians-working-together-identify-inspiration-behind-famous-works-art-180989649/",
+   "what_it_supports": "9 Jul-24 Sep 1893 window",
+   "seen": "opened"
+  }
+ ],
+ "frame": {
+  "x": 0.212,
+  "y": 0.341,
+  "hy": 0.525
+ },
+ "res": null
+}

@@ -1,0 +1,189 @@
+{
+ "id": "canaletto-san-pietro-di-castello",
+ "title": "La Vigilia di San Pietro",
+ "artist": "Canaletto",
+ "artist_dates": "1697-1768",
+ "museum": "Gemäldegalerie, Berlin (loan of the Streitsche Stiftung)",
+ "painted_from_nature": "no",
+ "why_nature": "Large night piece painted to order; the museum's texts describe studio commissions for Sigismund Streit.",
+ "year_text": "c. 1758/59",
+ "inventory": "Streit.4",
+ "page_url": "https://search.smb.museum/en/object/obj-870480",
+ "image": {
+  "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal_-_La_Vigilia_di_San_Pietro_-_Streit.4_-_Gem%C3%A4ldegalerie.jpg",
+  "licence": "Public domain",
+  "credit": "Staatliche Museen zu Berlin, Gemäldegalerie / Katrin Hammer",
+  "size_original": [
+   3000,
+   1890
+  ],
+  "commons_file": "Giovanni Antonio Canal - La Vigilia di San Pietro - Streit.4 - Gemäldegalerie.jpg"
+ },
+ "category": "site",
+ "summary": "The eve of Saint Peter outside Venice's old cathedral, always the night of 28 June. The Moon is not round: Canaletto painted it slightly flattened. If this is nightfall, only 1757 comes close between his return from England in 1755 and the engraving of 1763: 88 percent lit and 27 degrees up at sunset, about 10 degrees to the right of the painted place. Donald Olson had already proposed June 1757.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "lit_side": "upper left slightly brighter (uncertain)",
+  "why_phase": "Nearly full but visibly oval: width about 0.8-0.85 of the long axis, long axis tilted about 20 deg. Recorded as full; a gibbous Moon (about 85 per cent lit) is also possible and waxing or waning cannot be told apart reliably.",
+  "also_test": [
+   "gibbous_waxing",
+   "gibbous_waning"
+  ],
+  "other_bodies": []
+ },
+ "site": {
+  "place": "West bank of the Canale di San Pietro, opposite the basilica, Venice",
+  "country": "Italy",
+  "observer": {
+   "lat": 45.43478,
+   "lon": 12.35809,
+   "eye_m": 6,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "Church and detached bell tower are unmistakable. Standpoint solved from the pixel positions of facade, dome and tower (assuming a frontal facade): about 100 m WNW of the facade. Cross-check: tower height comes out about 57 m.",
+  "sources": [
+   {
+    "url": "https://search.smb.museum/en/object/obj-870480",
+    "what_it_supports": "view over the Canal di San Pietro to the church; feast on the eve of 29 June",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/138800730",
+    "what_it_supports": "church outline; west front faces about 297 deg",
+    "seen": "data"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/138802522",
+    "what_it_supports": "bell tower position",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   806
+  ],
+  "target": {
+   "x": 1104,
+   "y": 168
+  },
+  "horizon_y": 520,
+  "horizon_how": "Estimated from figure sizes, plus or minus 30 px.",
+  "azimuth": 150,
+  "azimuth_err": 10,
+  "altitude": 23,
+  "altitude_err": 6,
+  "how": "Heading about 117 deg (square to the church front), focal length about 700 px from facade, dome and tower; Moon 33 deg right of centre.",
+  "assumption": true,
+  "reference_points": [
+   {
+    "name": "Church facade centre",
+    "x": 375,
+    "y": 400,
+    "lat": 45.43467,
+    "lon": 12.35951
+   },
+   {
+    "name": "Dome",
+    "x": 455,
+    "y": 282,
+    "lat": 45.43449,
+    "lon": 12.36002
+   },
+   {
+    "name": "Bell tower",
+    "x": 818,
+    "y": 85,
+    "lat": 45.43425,
+    "lon": 12.35895
+   }
+  ]
+ },
+ "window": {
+  "start": "1755-06-28",
+  "end": "1763-06-28",
+  "why": "Feast night each year from Canaletto's return from England (1755) to the 1763 engraving after the painting. Museum: executed c.1758/59. Earlier memories of the feast (before 1746) cannot be excluded.",
+  "sources": [
+   {
+    "url": "https://search.smb.museum/en/object/obj-870480",
+    "what_it_supports": "execution c.1758/59; Brustolon engraving published 1763",
+    "seen": "page"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Canaletto",
+    "what_it_supports": "in England until 1755",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Vigil of Saint Peter: every year on the evening before 29 June. Only the night of 28-29 June counts.",
+   "independent": true,
+   "supports": {
+    "months": [
+     6
+    ]
+   },
+   "calendar_day": "06-28",
+   "calendar": "Gregorian",
+   "source": "https://search.smb.museum/en/object/obj-870480"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "by 1763",
+  "source": "https://search.smb.museum/en/object/obj-870480"
+ },
+ "already_dated": {
+  "by": "Donald W. Olson (2018)",
+  "result": "June 1757 (month only, from earlier project notes; day not seen)",
+  "source": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_3",
+  "seen": "snippet",
+  "assumption": true
+ },
+ "assumptions": [
+  "Church front parallel to the picture plane",
+  "Image centre taken as the optical axis",
+  "Eye height 6 m"
+ ],
+ "weak_points": [
+  "If the scene is after midnight, 1763 fits better than 1757: 87 percent lit and in the painted place between one and two in the morning. That is the year the engraving came out.",
+  "That the picture shows nightfall is our assumption. An hour after sunset the 1757 Moon was already 25 degrees too far to the right.",
+  "The direction of the Moon rests on an estimated width of view, good to about 10 degrees.",
+  "We have only seen a summary of Olson's result, with the month and not the day."
+ ],
+ "sources": [
+  {
+   "url": "https://search.smb.museum/en/object/obj-870480",
+   "what_it_supports": "text, dating, inventory, licence",
+   "seen": "page"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_3",
+   "what_it_supports": "Olson's proposal",
+   "seen": "snippet"
+  }
+ ],
+ "conf_fixed": "reported",
+ "date": "1757-06-28",
+ "headline": "28 June 1757 comes closest",
+ "notes_log": [
+  "2026-12-23: feast-night test with motor/fiesta.py, years 1727-1763. 1757-06-28 20:00 LMT az 159 alt 26.8 lit 88% (Sun -1.3); 21:00 az 175 alt 28.9."
+ ],
+ "real_sky": {
+  "ut": "1757-06-28T19:11Z",
+  "lat": 45.4348,
+  "lon": 12.3581,
+  "az": 150,
+  "alt": 13,
+  "fov": 62,
+  "ground": "water",
+  "caption": "The sky computed for San Pietro di Castello at nightfall on 28 June 1757, looking the way Canaletto painted."
+ },
+ "published_id": "canaletto-san-pietro-di-castello-night",
+ "res": null
+}

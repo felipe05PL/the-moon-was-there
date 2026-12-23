@@ -1,0 +1,517 @@
+{
+ "id": "homer-moonlight-wood-island-light",
+ "title": "Moonlight, Wood Island Light",
+ "artist": "Winslow Homer",
+ "artist_dates": "1836-1910",
+ "year_text": "1894",
+ "museum": "The Metropolitan Museum of Art, New York",
+ "inventory": "11.116.2",
+ "wikidata": "Q19923957",
+ "page_url": "https://www.metmuseum.org/art/collection/search/11127",
+ "image": {
+  "commons_file": "Winslow Homer - Moonlight, Wood Island Light.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Moonlight,_Wood_Island_Light.jpg",
+  "licence": "Public domain (The Met Open Access)",
+  "credit": "Winslow Homer, The Metropolitan Museum of Art, Gift of George A. Hearn, in memory of Arthur Hoppock Hearn, 1911"
+ },
+ "category": "site",
+ "summary": "Waves break on the rocks of Prouts Neck, Maine, in the glare of a Moon just outside the top of the picture. The red dot on the horizon is the lighthouse on Wood Island, 8 km away, which gives a fixed compass point. Homer's first biographer says he painted it in a single session on one summer night of 1894, working until one in the morning.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "The Moon is not visible: it is above the top edge, hidden behind a bright glow. Its phase cannot be seen, so none is given. It was bright enough to paint by for four or five hours.",
+  "hours": [
+   20,
+   1.5
+  ],
+  "hours_why": "Downes: four or five hours' work, ending at one in the morning, so from about 8 or 9 pm. Clock time was Eastern Standard Time; local mean time at Prouts Neck is about 19 minutes later. The range covers the whole session, because the painted moment is unknown.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Rocks below Winslow Homer's studio, Prouts Neck, Scarborough, Maine",
+  "country": "United States",
+  "observer": {
+   "lat": 43.52755,
+   "lon": -70.3203,
+   "eye_m": 6
+  },
+  "certainty": "sure",
+  "how_identified": "Downes says Homer went from the bench in front of his studio down over the rocks to the shore and worked there. The studio is at 43.5283 N, 70.3203 W and the shore below it is about 90 m to the south. Moving 200 m along the rocks changes the bearing of the lighthouse by only 1.5 degrees.",
+  "sources": [
+   {
+    "url": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt",
+    "what_it_supports": "Downes 1911, pp. 173-174: the session, the place, the hour, and the Moon outside the picture",
+    "seen": "page"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Winslow_Homer_Studio",
+    "what_it_supports": "Studio coordinates",
+    "seen": "API"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/1536603907",
+    "what_it_supports": "Shoreline below the studio",
+    "seen": "API"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   976
+  ],
+  "target": {
+   "x": 340,
+   "y": -20
+  },
+  "horizon_y": 325,
+  "horizon_how": "The sea horizon itself, visible across the picture (y=324-328).",
+  "azimuth": 162,
+  "azimuth_err": 7,
+  "altitude": 13.5,
+  "altitude_err": 4.5,
+  "how": "The Moon's x comes from the glow in the sky (centre x=322-354 near the top edge) and the glitter on the horizon (centre x=340-346), which agree. Its y is an estimate, since the Moon is above the top edge. The heading is fixed by the lighthouse (bearing 185.1 degrees at x=972). The scale comes from the low cape on the right: fitting the light, the tip of the cape and the lights of Biddeford Pool gives a field of view of 42-47 degrees and a Moon azimuth of 159-165 depending on where Homer stood. Fields of view from 35 to 55 degrees give 167 to 156 degrees and altitudes of 8 to 15 degrees.",
+  "landmarks_used": [
+   {
+    "name": "Wood Island Light (red dot)",
+    "x": 972,
+    "y": 313,
+    "lat": 43.45681,
+    "lon": -70.32902,
+    "height": 21.5,
+    "source": "https://uslhs.org/gr/light_lists/lighthouse_list.php?id=106 ; https://nominatim.openstreetmap.org/",
+    "identification": "sure"
+   },
+   {
+    "name": "Tip of the cape by Biddeford Pool (East Point)",
+    "x": 1041,
+    "lat": 43.4482,
+    "lon": -70.3328,
+    "source": "https://nominatim.openstreetmap.org/",
+    "identification": "probable",
+    "assumption": true
+   },
+   {
+    "name": "Lights on the cape, taken as Biddeford Pool village",
+    "x": 1165,
+    "lat": 43.4455,
+    "lon": -70.3435,
+    "source": "https://nominatim.openstreetmap.org/",
+    "identification": "probable",
+    "assumption": true
+   }
+  ],
+  "landmarks_note": "Stored as landmarks_used, not landmarks, on purpose: motor/medir.py does not converge on this set (all three lie within 7 degrees on the right-hand side; it returns a field of view of 0 and altitude 0). The azimuth above comes from a separate pinhole fit with the same landmarks."
+ },
+ "window": {
+  "start": "1894-06-01",
+  "end": "1894-09-30",
+  "why": "Downes says one night in the summer of 1894, and the canvas is signed and dated 1894. September is included because summer was meant loosely (assumption).",
+  "sources": [
+   {
+    "url": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt",
+    "what_it_supports": "One night in the summer of 1894",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.metmuseum.org/art/collection/search/11127",
+    "what_it_supports": "Signed and dated W H 1894",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Downes: one night in the summer of 1894.",
+   "independent": true,
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt"
+  },
+  {
+   "text": "Downes: a beautiful evening with quite a sea running but not much wind. This could be tested against 1894 weather records from Portland, Maine (not consulted).",
+   "independent": true,
+   "source": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt"
+  },
+  {
+   "text": "Homer was with his nephew Arthur that evening. A dated letter or visit by Arthur P. Homer to Prouts Neck in 1894 would narrow the night (none found).",
+   "independent": true,
+   "source": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1894",
+  "source": "https://www.metmuseum.org/art/collection/search/11127"
+ },
+ "already_dated": null,
+ "painted_from_nature": "yes",
+ "why_nature": "Downes says it was painted wholly by moonlight on the shore and never retouched.",
+ "assumptions": [
+  "The lights on the cape are Biddeford Pool village and set the scale",
+  "The Moon is just above the top edge, at the centre of the glow",
+  "The painted moment falls inside the four- or five-hour session",
+  "Downes's phrase 'the summer of 1894' is reliable"
+ ],
+ "weak_points": [
+  "The scale of the picture rests on the cape, which is only a dark streak: it moves the Moon by several degrees",
+  "The Moon itself is outside the picture, so its altitude is a minimum of about 8 degrees plus a guess",
+  "Over four or five hours the Moon moved some 60-70 degrees in azimuth, and the painting may mix several moments",
+  "The story was printed 17 years later; Downes thanks Arthur P. Homer, probably the nephew in it, for reminiscences",
+  "Bluff Island and Stratton Island, 2 km offshore between bearings of about 158 and 180 degrees, should lie under the moonlight but are not painted: Homer left them out, or they were too low and dark to show"
+ ],
+ "sources": [
+  {
+   "url": "https://archive.org/stream/lifeworksofwinsl00down/lifeworksofwinsl00down_djvu.txt",
+   "what_it_supports": "Primary account (Downes 1911, pp. 173-174)",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/11127",
+   "what_it_supports": "Date, signature, provenance (with Reichard until 1895), red spot is Wood Island Light",
+   "seen": "archived page"
+  },
+  {
+   "url": "https://uslhs.org/gr/light_lists/lighthouse_list.php?id=106",
+   "what_it_supports": "The light was red (fixed with red flash every 60 s) in the light lists from 1886 to 1915; focal height 70.5 ft in 1893",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Winslow_Homer_Studio",
+   "what_it_supports": "Studio coordinates",
+   "seen": "API"
+  }
+ ],
+ "headline": "A night around the full Moon of June, July or August 1894",
+ "res": {
+  "id": "homer-moonlight-wood-island-light",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 43.52755,
+   "lon": -70.3203,
+   "start": "1894-06-01",
+   "end": "1894-09-30",
+   "body": "moon",
+   "az": 162,
+   "az_tol": 7,
+   "alt": [
+    7.5,
+    19.5
+   ],
+   "phase": null,
+   "phase_tol": 20,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": [
+    20,
+    1.5
+   ],
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 13,
+  "n_after_clues": 13,
+  "lunations": [
+   [
+    "1894-06-15",
+    "1894-06-16",
+    "1894-06-17",
+    "1894-06-18",
+    "1894-06-20",
+    "1894-06-21"
+   ],
+   [
+    "1894-07-14",
+    "1894-07-15",
+    "1894-07-16",
+    "1894-07-17"
+   ],
+   [
+    "1894-08-12",
+    "1894-08-13",
+    "1894-08-14"
+   ]
+  ],
+  "runs": [
+   [
+    "1894-06-15",
+    "1894-06-21",
+    6
+   ],
+   [
+    "1894-07-14",
+    "1894-07-17",
+    4
+   ],
+   [
+    "1894-08-12",
+    "1894-08-14",
+    3
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1894-07-15",
+    "date_julian": "1894-07-03",
+    "lmt_start": "20:48",
+    "lmt_mid": "21:20",
+    "lmt_end": "21:52",
+    "az": 161.8,
+    "alt": 14.94,
+    "sun_alt": -14.2,
+    "phase": 160.0,
+    "illum": 0.97,
+    "minutes": 66,
+    "ut_mid": "1894-07-16T02:01Z",
+    "fit": 0.2,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-06-17",
+    "date_julian": "1894-06-05",
+    "lmt_start": "22:02",
+    "lmt_mid": "22:34",
+    "lmt_end": "23:04",
+    "az": 162.1,
+    "alt": 15.2,
+    "sun_alt": -19.6,
+    "phase": 178.2,
+    "illum": 1.0,
+    "minutes": 64,
+    "ut_mid": "1894-06-18T03:15Z",
+    "fit": 0.22,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-06-18",
+    "date_julian": "1894-06-06",
+    "lmt_start": "22:54",
+    "lmt_mid": "23:26",
+    "lmt_end": "23:56",
+    "az": 162.1,
+    "alt": 15.22,
+    "sun_alt": -22.1,
+    "phase": 189.6,
+    "illum": 0.99,
+    "minutes": 64,
+    "ut_mid": "1894-06-19T04:07Z",
+    "fit": 0.23,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-07-14",
+    "date_julian": "1894-07-02",
+    "lmt_start": "20:20",
+    "lmt_mid": "20:40",
+    "lmt_end": "21:00",
+    "az": 164.2,
+    "alt": 15.91,
+    "sun_alt": -9.0,
+    "phase": 148.7,
+    "illum": 0.93,
+    "minutes": 42,
+    "ut_mid": "1894-07-15T01:21Z",
+    "fit": 0.24,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-08-12",
+    "date_julian": "1894-07-31",
+    "lmt_start": "20:00",
+    "lmt_mid": "20:20",
+    "lmt_end": "20:40",
+    "az": 164.5,
+    "alt": 16.03,
+    "sun_alt": -11.8,
+    "phase": 141.6,
+    "illum": 0.89,
+    "minutes": 42,
+    "ut_mid": "1894-08-13T01:01Z",
+    "fit": 0.26,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-07-16",
+    "date_julian": "1894-07-04",
+    "lmt_start": "21:42",
+    "lmt_mid": "22:14",
+    "lmt_end": "22:44",
+    "az": 162.1,
+    "alt": 16.08,
+    "sun_alt": -19.8,
+    "phase": 171.3,
+    "illum": 0.99,
+    "minutes": 64,
+    "ut_mid": "1894-07-17T02:55Z",
+    "fit": 0.33,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-06-16",
+    "date_julian": "1894-06-04",
+    "lmt_start": "21:12",
+    "lmt_mid": "21:44",
+    "lmt_end": "22:14",
+    "az": 162.1,
+    "alt": 16.66,
+    "sun_alt": -15.6,
+    "phase": 166.7,
+    "illum": 0.99,
+    "minutes": 64,
+    "ut_mid": "1894-06-17T02:25Z",
+    "fit": 0.41,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-06-20",
+    "date_julian": "1894-06-08",
+    "lmt_start": "23:46",
+    "lmt_mid": "00:18",
+    "lmt_end": "00:48",
+    "az": 162.0,
+    "alt": 16.67,
+    "sun_alt": -22.4,
+    "phase": 201.0,
+    "illum": 0.97,
+    "minutes": 64,
+    "ut_mid": "1894-06-20T04:59Z",
+    "fit": 0.41,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-08-13",
+    "date_julian": "1894-08-01",
+    "lmt_start": "20:30",
+    "lmt_mid": "21:02",
+    "lmt_end": "21:32",
+    "az": 162.2,
+    "alt": 17.53,
+    "sun_alt": -18.1,
+    "phase": 152.8,
+    "illum": 0.94,
+    "minutes": 64,
+    "ut_mid": "1894-08-14T01:43Z",
+    "fit": 0.51,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-07-17",
+    "date_julian": "1894-07-05",
+    "lmt_start": "22:36",
+    "lmt_mid": "23:02",
+    "lmt_end": "23:26",
+    "az": 161.1,
+    "alt": 18.27,
+    "sun_alt": -23.3,
+    "phase": 182.6,
+    "illum": 1.0,
+    "minutes": 52,
+    "ut_mid": "1894-07-18T03:43Z",
+    "fit": 0.63,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-06-21",
+    "date_julian": "1894-06-09",
+    "lmt_start": "00:40",
+    "lmt_mid": "00:56",
+    "lmt_end": "01:10",
+    "az": 158.8,
+    "alt": 18.61,
+    "sun_alt": -21.4,
+    "phase": 212.2,
+    "illum": 0.92,
+    "minutes": 32,
+    "ut_mid": "1894-06-21T05:37Z",
+    "fit": 0.76,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-06-15",
+    "date_julian": "1894-06-03",
+    "lmt_start": "20:26",
+    "lmt_mid": "20:42",
+    "lmt_end": "20:56",
+    "az": 158.7,
+    "alt": 18.66,
+    "sun_alt": -8.5,
+    "phase": 155.1,
+    "illum": 0.95,
+    "minutes": 32,
+    "ut_mid": "1894-06-16T01:23Z",
+    "fit": 0.77,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1894-08-14",
+    "date_julian": "1894-08-02",
+    "lmt_start": "21:24",
+    "lmt_mid": "21:28",
+    "lmt_end": "21:32",
+    "az": 156.3,
+    "alt": 19.18,
+    "sun_alt": -21.7,
+    "phase": 163.9,
+    "illum": 0.98,
+    "minutes": 10,
+    "ut_mid": "1894-08-15T02:09Z",
+    "fit": 0.92,
+    "clues_for": [
+     "Downes: one night in the summer of 1894."
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 88,
+   "expected_by_chance": 11.84,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.33,
+  "confidence": "shortlist"
+ }
+}

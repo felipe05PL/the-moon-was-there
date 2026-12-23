@@ -1,0 +1,142 @@
+{
+ "id": "jongkind-etretat-harbor",
+ "wikidata": "Q22205249",
+ "title": "Saint-Valery-en-Caux, Sunset",
+ "artist": "Johan Jongkind",
+ "year_text": "1852",
+ "museum": "Kröller-Müller Museum",
+ "page_url": "https://krollermuller.nl/en/johan-barthold-jongkind-saint-valery-en-caux-sunset",
+ "image": {
+  "commons_file": "Johan Barthold Jongkind 002.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Barthold_Jongkind_002.jpg",
+  "licence": "Public domain",
+  "credit": "Kröller-Müller Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The Sun sets into the Channel off Saint-Valery-en-Caux, seen from the hill beside the harbour. Jongkind painted it in his studio after travelling the coast in 1850 and 1851.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Orange half-veiled disc in a red cloud band just above the sea horizon: the setting Sun, not the Moon. The headland is a plain chalk cliff with no arch; the museum identifies Saint-Valery-en-Caux, not Etretat."
+ },
+ "site": {
+  "place": "Slope of the Falaise d'Amont, east of Saint-Valery-en-Caux harbour, looking west-northwest",
+  "observer": {
+   "lat": 49.8697,
+   "lon": 0.716,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Sea on the right, town below, jetty light and a headland to the west fit this side of the harbour.",
+  "sources": [
+   {
+    "url": "https://krollermuller.nl/en/johan-barthold-jongkind-saint-valery-en-caux-sunset",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   774
+  ],
+  "target": {
+   "x": 470.0,
+   "y": 270.0
+  },
+  "horizon_y": 291.0,
+  "azimuth": 304,
+  "azimuth_err": 14,
+  "how": "Interpolated between the lighthouse (about 309 deg) and cliff edge (about 292 deg) from the assumed viewpoint.",
+  "altitude": 1.2,
+  "altitude_err": 1,
+  "landmarks_used": [
+   {
+    "name": "Jetty lighthouse at harbour mouth (modern position; 1850s tower may differ)",
+    "x": 499.0,
+    "lat": 49.873529,
+    "lon": 0.708732,
+    "source": "https://www.openstreetmap.org/"
+   },
+   {
+    "name": "Seaward edge of the Falaise d'Aval",
+    "x": 285.0,
+    "lat": 49.8722,
+    "lon": 0.7064,
+    "source": "https://www.openstreetmap.org/"
+   }
+  ]
+ },
+ "window": {
+  "start": "1850-01-01",
+  "end": "1851-12-31",
+  "why": "Jongkind toured this coast with Isabey in 1850 and 1851; the picture is dated 1852 and was shown at the 1852 Salon, so the view predates it and was finished in Paris.",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Johan_Barthold_Jongkind",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://jongkind.fr/jongkind-de-passage-en-normandie/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "http://saj.jongkind.online.fr/V1-2015/21-FR-BIOG.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Shown at the 1852 Salon as Saint-Valery-en-Caux.",
+   "source": "https://jongkind.fr/jongkind-de-passage-en-normandie/",
+   "supports": {
+    "before": "1852-03-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "People sitting out of doors, smoke from chimneys: mild season (weak).",
+   "source": "https://krollermuller.nl/en/johan-barthold-jongkind-saint-valery-en-caux-sunset",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "A Sun gives a season at best, not a date.",
+  "Viewpoint and lighthouse position assumed from modern map.",
+  "Studio painting with composed sky."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://krollermuller.nl/en/johan-barthold-jongkind-saint-valery-en-caux-sunset",
+   "what_it_supports": "Kroller-Muller identifies Saint-Valery-en-Caux, sunset, 1852"
+  },
+  {
+   "url": "https://jongkind.fr/jongkind-de-passage-en-normandie/",
+   "what_it_supports": "Normandy trips 1850-51, Salon 1852"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Johan_Barthold_Jongkind",
+   "what_it_supports": "Trip 1850-1851"
+  },
+  {
+   "url": "https://www.openstreetmap.org/",
+   "what_it_supports": "Lighthouse and cliff coordinates"
+  }
+ ],
+ "why_undatable": "This is not Étretat: the museum names the place as Saint-Valery-en-Caux. The Sun goes down where it does from May to August, but Jongkind was on this coast in 1850 and in 1851, and painted the canvas afterwards in Paris.",
+ "artist_dates": "1819-1891",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

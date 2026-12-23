@@ -1,0 +1,275 @@
+{
+ "id": "hassam-east-hampton-moonrise",
+ "title": "East Hampton (moonrise over the sea)",
+ "artist": "Childe Hassam",
+ "artist_dates": "1859-1935",
+ "year_text": "1920",
+ "page_url": "https://www.wikiart.org/en/childe-hassam/east-hampton-1",
+ "image": {
+  "page": "https://www.wikiart.org/en/childe-hassam/east-hampton-1",
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "inscribed",
+ "summary": "An orange Moon lifts over the Atlantic and lays a path across the surf. In the corner Hassam wrote a day in July 1920 that looks like \"2nd\". The Moon was full on 1 July and rose over that beach at about a quarter past eight on the 2nd, still 97 percent lit.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "why_phase": "The disc is round on top and on both sides; its base is cut by a band of cloud or haze. A gibbous Moon a day or two from full cannot be excluded.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Ocean beach at East Hampton, Long Island, New York",
+  "country": "United States",
+  "observer": {
+   "lat": 40.944,
+   "lon": -72.1908,
+   "eye_m": 4
+  },
+  "certainty": "probable",
+  "how_identified": "The inscription reads East Hampton and the picture looks straight out to sea from the sand. The exact stretch of beach is not identified; the point used is East Hampton Beach.",
+  "sources": [
+   {
+    "url": "https://www.wikiart.org/en/childe-hassam/east-hampton-1",
+    "what_it_supports": "Image with inscription 'July ... 1920 East Hampton'; title and year",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/relation/6720533",
+    "what_it_supports": "Beach coordinates",
+    "seen": "API"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   758
+  ],
+  "target": {
+   "x": 647,
+   "y": 122
+  },
+  "horizon_y": 263,
+  "horizon_how": "Sea horizon.",
+  "azimuth": 145,
+  "azimuth_err": 35,
+  "altitude": 6,
+  "altitude_err": 4,
+  "how": "No landmark. The surf lies level across the picture, so the painter faced roughly straight out to sea; the coast here runs about west-south-west to east-north-east (assumption from a map, about 150-160 degrees seaward), widened toward the east because the view may be squared up. Altitude from 141 pixels above the horizon with an assumed horizontal field of view of 40 to 60 degrees."
+ },
+ "window": {
+  "start": "1920-07-01",
+  "end": "1920-07-31",
+  "why": "Inscribed July 1920. The day looks like a number beginning with 2 followed by an ordinal (perhaps '2d'), but it is not legible with confidence in a 1280-pixel copy.",
+  "sources": [
+   {
+    "url": "https://www.wikiart.org/en/childe-hassam/east-hampton-1",
+    "what_it_supports": "Inscription on the painting",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Inscribed by the artist: July (day unclear) 1920, East Hampton.",
+   "independent": true,
+   "supports": {
+    "months": [
+     7
+    ]
+   },
+   "source": "https://www.wikiart.org/en/childe-hassam/east-hampton-1"
+  },
+  {
+   "text": "Hassam was in East Hampton in late July 1920: an etching plate there is inscribed July 28, 1920. This does not fix the day of the painting.",
+   "independent": true,
+   "source": "https://www.nga.gov/artworks/133426-old-doorway-easthampton"
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "A small sketch-like picture with a dated inscription suggests work close to the event, but nothing states it.",
+ "assumptions": [
+  "The inscription records the day the scene was seen",
+  "The painter faced roughly perpendicular to the shore",
+  "Field of view 40-60 degrees"
+ ],
+ "weak_points": [
+  "We read the day as \"2nd\" on a small photograph, and we already knew when the Moon was full. A sharp photograph could prove us wrong.",
+  "The full Moon at the end of July fits too, so the sky alone leaves five nights.",
+  "Owner, medium, size and catalogue title were not found",
+  "The image comes from an aggregator and its authenticity is not checked against a museum or sale record",
+  "Direction has no landmark and the painted Moon is probably enlarged",
+  "The inscription was read on a picture site, not on the museum's own photograph."
+ ],
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/childe-hassam/east-hampton-1",
+   "what_it_supports": "Image, title, year",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.nga.gov/artworks/133426-old-doorway-easthampton",
+   "what_it_supports": "Etching plate inscribed East Hampton July 28 1920",
+   "seen": "snippet"
+  }
+ ],
+ "headline": "Probably 2 July 1920",
+ "res": {
+  "id": "hassam-east-hampton-moonrise",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 40.944,
+   "lon": -72.1908,
+   "start": "1920-07-01",
+   "end": "1920-07-31",
+   "body": "moon",
+   "az": 145,
+   "az_tol": 35,
+   "alt": [
+    0,
+    12
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 5,
+  "n_after_clues": 5,
+  "lunations": [
+   [
+    "1920-07-01",
+    "1920-07-02"
+   ],
+   [
+    "1920-07-29",
+    "1920-07-30",
+    "1920-07-31"
+   ]
+  ],
+  "runs": [
+   [
+    "1920-07-01",
+    "1920-07-02",
+    2
+   ],
+   [
+    "1920-07-29",
+    "1920-07-31",
+    3
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1920-07-01",
+    "date_julian": "1920-06-18",
+    "lmt_start": "19:40",
+    "lmt_mid": "20:20",
+    "lmt_end": "20:58",
+    "az": 120.9,
+    "alt": 6.21,
+    "sun_alt": -7.0,
+    "phase": 187.5,
+    "illum": 1.0,
+    "minutes": 80,
+    "ut_mid": "1920-07-02T01:08Z",
+    "fit": 0.59,
+    "clues_for": [
+     "Inscribed by the artist: July (day unclear) 1920, East Hampton."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1920-07-29",
+    "date_julian": "1920-07-16",
+    "lmt_start": "19:18",
+    "lmt_mid": "19:26",
+    "lmt_end": "19:34",
+    "az": 123.8,
+    "alt": 10.77,
+    "sun_alt": -1.3,
+    "phase": 169.3,
+    "illum": 0.99,
+    "minutes": 18,
+    "ut_mid": "1920-07-30T00:14Z",
+    "fit": 0.64,
+    "clues_for": [
+     "Inscribed by the artist: July (day unclear) 1920, East Hampton."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1920-07-02",
+    "date_julian": "1920-06-19",
+    "lmt_start": "20:18",
+    "lmt_mid": "20:56",
+    "lmt_end": "21:32",
+    "az": 117.5,
+    "alt": 6.28,
+    "sun_alt": -12.1,
+    "phase": 198.8,
+    "illum": 0.97,
+    "minutes": 76,
+    "ut_mid": "1920-07-03T01:44Z",
+    "fit": 0.68,
+    "clues_for": [
+     "Inscribed by the artist: July (day unclear) 1920, East Hampton."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1920-07-30",
+    "date_julian": "1920-07-17",
+    "lmt_start": "19:18",
+    "lmt_mid": "19:42",
+    "lmt_end": "20:06",
+    "az": 116.6,
+    "alt": 8.11,
+    "sun_alt": -4.2,
+    "phase": 180.6,
+    "illum": 1.0,
+    "minutes": 50,
+    "ut_mid": "1920-07-31T00:30Z",
+    "fit": 0.74,
+    "clues_for": [
+     "Inscribed by the artist: July (day unclear) 1920, East Hampton."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1920-07-31",
+    "date_julian": "1920-07-18",
+    "lmt_start": "20:04",
+    "lmt_mid": "20:20",
+    "lmt_end": "20:34",
+    "az": 112.8,
+    "alt": 9.36,
+    "sun_alt": -10.5,
+    "phase": 192.2,
+    "illum": 0.99,
+    "minutes": 32,
+    "ut_mid": "1920-08-01T01:08Z",
+    "fit": 0.87,
+    "clues_for": [
+     "Inscribed by the artist: July (day unclear) 1920, East Hampton."
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 7,
+   "expected_by_chance": 4.34,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.08,
+  "confidence": "shortlist"
+ }
+}

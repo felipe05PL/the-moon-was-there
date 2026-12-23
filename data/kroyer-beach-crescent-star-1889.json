@@ -1,0 +1,102 @@
+{
+ "id": "kroyer-beach-crescent-star-1889",
+ "title": "Evening Beach Scenery with Two Figures",
+ "artist": "P.S. Krøyer",
+ "artist_dates": "1851–1909",
+ "year_text": "signed SK, no year",
+ "museum": "Private collection (sold 2006)",
+ "wikidata": "Q120411656",
+ "page_url": "https://www.wikidata.org/wiki/Q120411656",
+ "image": {
+  "commons_file": "Peder Severin Krøyer - Kystparti i måneskin med to figurer.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Peder_Severin_Krøyer_-_Kystparti_i_måneskin_med_to_figurer.png",
+  "licence": "Public domain (artist died 1909)",
+  "credit": "Bruun Rasmussen auction photo, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "why_undatable": "The painting carries no year and nothing identifies the shore, so the crescent and bright star cannot be tied to a date or a place.",
+ "summary": "Two figures by still water, a red afterglow, a crescent Moon and one bright point of light high on the left. It is a real-looking sky, but neither the year nor the shore is known.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waxing",
+  "light": "dusk",
+  "lit_side": "lower right",
+  "why_phase": "About a quarter of the disc lit (width about 14 px, diameter about 53 px), convex side to the lower right, towards the afterglow: an evening crescent.",
+  "other_bodies": [
+   {
+    "body": "bright planet or star, unidentified",
+    "x": 135.6,
+    "y": 124.2
+   }
+  ]
+ },
+ "site": {
+  "place": "unknown shore with water and a far coast",
+  "certainty": "weak",
+  "how_identified": "Not identified. Skagen's south beach looking across the bay is possible but unproven; the auction title names no place.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://bruun-rasmussen.dk/m/lots/5A7861E86A7B",
+    "what_it_supports": "title, initials SK, size; no year or place",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1186,
+   867
+  ],
+  "target": {
+   "x": 375.5,
+   "y": 400.5
+  },
+  "horizon_y": 470,
+  "horizon_how": "estimated eye level, +-25 px; no clear sea horizon",
+  "moon_diameter_px": 53,
+  "bright_limb_deg_below_right": 28,
+  "moon_diameter_err_px": 5,
+  "assumption": true,
+  "how": "Direction unknown; the afterglow to the right suggests a westward half of the sky."
+ },
+ "window": {
+  "start": "1870-01-01",
+  "end": "1909-11-30",
+  "why": "Krøyer's working life; no year on the painting (assumption).",
+  "assumption": true,
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:Peder_Severin_Krøyer_-_Kystparti_i_måneskin_med_to_figurer.png"
+  ]
+ },
+ "clues": [],
+ "painted_from_nature": "unknown",
+ "why_nature": "Small oil on board; no document found.",
+ "assumptions": [
+  "The bright dot is an intended star and not a paint fleck",
+  "Cusps measured by eye"
+ ],
+ "weak_points": [
+  "The year 1889 sometimes attached to this work has no source: Commons says 1869 to 1909 and the auction gives none.",
+  "A search over 40 years with unknown place would give many matches."
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Peder_Severin_Krøyer_-_Kystparti_i_måneskin_med_to_figurer.png",
+   "what_it_supports": "image, licence, title and inscription as catalogued",
+   "seen": "page"
+  },
+  {
+   "url": "https://bruun-rasmussen.dk/m/lots/5A7861E86A7B",
+   "what_it_supports": "auction 2006 record",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q120411656",
+   "what_it_supports": "date stored only with millennium precision",
+   "seen": "data"
+  }
+ ],
+ "already_dated": null,
+ "res": null
+}

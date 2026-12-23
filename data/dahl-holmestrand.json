@@ -1,0 +1,120 @@
+{
+ "id": "dahl-holmestrand",
+ "wikidata": null,
+ "title": "Holmestrand",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1843",
+ "museum": "Alte Nationalgalerie, Staatliche Museen zu Berlin",
+ "page_url": "https://www.freunde-der-nationalgalerie.de/",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Johan Christian Dahl painted this atmospheric fjord scene near Holmestrand in Dresden in 1843, drawing on an on-site sketch dated 1 October 1834. Because the finished painting was composed nine years later from memory, lacks identifiable landmarks to pin down the exact viewing direction, and depicts an ambiguous glowing horizon disc that could be either a rising Moon or a low Sun, it cannot be dated astronomically.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk",
+  "why_phase": "Low glowing yellow-white orb resting right on the distant fjord horizon at x=78, y=149, surrounded by a warm golden-peach glow and casting a vertical golden reflection across the calm water; the Alte Nationalgalerie catalogue describes it as an evening/nocturnal scene with a partly hidden Moon or evening light, but visually the bright warm horizon glow could equally be a low setting/rising Sun or a rising full Moon. Note: the 256x256 WikiArt image is horizontally squashed relative to the real 38 x 52.5 cm canvas (aspect ratio 1.38:1)."
+ },
+ "site": {
+  "place": "Shoreline of Holmestrandsfjorden near Holmestrand, Vestfold, Norway",
+  "observer": {
+   "lat": 59.489,
+   "lon": 10.316,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title ('Fjord bei Holmestrand') and Dahl's preparatory study inscribed 'Ved Holmestrand d 1st. Octbr. 1834 Dahl' place the motif along Holmestrandsfjorden. Steep wooded coastal slopes occupy the right side of the canvas and open fjord water lies to the left, consistent with standing on the western shore near Holmestrand looking roughly south-southeast across the fjord toward distant headlands, though no named building or headland fixes the exact standing spot.",
+  "sources": [
+   {
+    "url": "https://www.smb.museum/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 78,
+   "y": 149
+  },
+  "horizon_y": 152,
+  "azimuth": 155,
+  "azimuth_err": 45,
+  "how": "With Holmestrand's western wooded hillside on the right and open fjord water on the left, the line of sight runs roughly south-southeast (~155°), but without identifiable architectural or topographic landmarks and with a squashed square image, the azimuth uncertainty is at least ±45°.",
+  "altitude": 0.5,
+  "altitude_err": 1.5
+ },
+ "window": {
+  "start": "1834-10-01",
+  "end": "1843-12-31",
+  "why": "Alte Nationalgalerie notes this 1843 canvas (FNG 117/05) was painted in Dresden from earlier Norwegian travel studies—specifically a drawing inscribed 'Ved Holmestrand d 1st. Octbr. 1834 Dahl'—and an 1843 compositional sketch. Dahl did not travel to Norway in 1843 (his Norwegian journeys were 1826, 1834, 1839, 1844, and 1850).",
+  "sources": [
+   {
+    "url": "https://www.smb.museum/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://snl.no/Johan_Christian_Dahl",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Preparatory field drawing is inscribed 'Ved Holmestrand d 1st. Octbr. 1834 Dahl' (1 October 1834), during Dahl's return along the coast on his 1834 Norwegian trip.",
+   "source": "https://www.smb.museum/",
+   "supports": {
+    "months": [
+     10
+    ],
+    "after": "1834-10-01",
+    "before": "1834-10-01"
+   },
+   "independent": true
+  },
+  {
+   "text": "Shoreline trees on the right are in full leaf.",
+   "source": "https://www.freunde-der-nationalgalerie.de/",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Painted in Dresden in 1843—nine years after Dahl's 1 October 1834 drawing at Holmestrand—when Dahl was not in Norway, so the sky lighting is likely a studio composition.",
+  "Ambiguous celestial body: the warm golden horizon glow visually resembles a low Sun, while the museum catalogue describes it as evening/nocturnal light with a partly hidden Moon.",
+  "No identifiable landmarks pin down the exact viewing spot or azimuth (±45° error), and the available 256 x 256 WikiArt image is horizontally squashed (true canvas is 38 x 52.5 cm)."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.freunde-der-nationalgalerie.de/",
+   "what_it_supports": "Acquisition (FNG 117/05, 2005), title 'Fjord bei Holmestrand', date 1843, dimensions 38 x 52.5 cm."
+  },
+  {
+   "url": "https://www.smb.museum/",
+   "what_it_supports": "Alte Nationalgalerie Berlin catalogue notes referencing preparatory drawing 'Ved Holmestrand d 1st. Octbr. 1834 Dahl' and evening/moonlit subject."
+  },
+  {
+   "url": "https://snl.no/Johan_Christian_Dahl",
+   "what_it_supports": "Chronology of Dahl's Norwegian journeys (1826, 1834, 1839, 1844, 1850; none in 1843)."
+  }
+ ],
+ "why_undatable": "We could not decide whether the disc is the Sun or the Moon, and the title gives only the town.",
+ "artist_dates": "1788-1857",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

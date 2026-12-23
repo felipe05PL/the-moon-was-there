@@ -1,0 +1,82 @@
+{
+ "id": "monet-london-w1573",
+ "published_id": "monet-waterloo-w1573",
+ "wikidata": "Q59530379",
+ "artist": "Claude Monet",
+ "title": "Waterloo Bridge: the Sun in a Fog (W1573)",
+ "artist_dates": "1840-1926",
+ "year_text": "begun 1901, finished later",
+ "museum": "National Gallery of Canada",
+ "date": "1901-02-16",
+ "headline": "16 February 1901, 8.19 am",
+ "summary": "Monet watched the Sun over the Thames from his hotel window. A doctoral thesis measured the Sun against the bridge and the far bank and read the canvas like a clock. We fed the same two angles to our own program. It gives 13–18 February 1901 and the same clock time to the minute.",
+ "sky": {
+  "body": "sun",
+  "light": "sunrise"
+ },
+ "site": {
+  "place": "Fifth floor of the Savoy Hotel, London",
+  "observer": {
+   "lat": 51.5101,
+   "lon": -0.1203
+  },
+  "certainty": "sure",
+  "how_identified": "Monet's letters name the hotel, and Khan's thesis works out the rooms.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1901-02-16T08:19Z",
+  "lat": 51.5101,
+  "lon": -0.1203,
+  "ground": "water",
+  "caption": "The Sun over London on 16 February 1901 at 8.19 am, the moment published for this canvas.",
+  "az": 122.3,
+  "alt": 8.4,
+  "fov": 60
+ },
+ "clues": [
+  {
+   "text": "Published measurement: the Sun stood at 122.5° azimuth and 8.3° above the horizon."
+  },
+  {
+   "text": "Monet's letters to Alice Monet describe the weather and what he worked on, day by day."
+  }
+ ],
+ "clues_title": "What the date rests on",
+ "weak_points": [
+  "Monet reworked the London canvases in his studio for years, so the Sun may not be where he first put it.",
+  "The Sun moves little from one day to the next: the angles give about a week, and the exact day leans on the letters.",
+  "The thesis leaves the year open, 1900 or 1901, for several of these canvases."
+ ],
+ "already_dated": {
+  "by": "S. F. Khan, PhD thesis, University of Birmingham (2011)",
+  "result": "16 February 1901, 08:19"
+ },
+ "image": {
+  "commons_file": "Monet - Waterloobrücke - Sonne hinter Dunstschleier.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monet_-_Waterloobrücke_-_Sonne_hinter_Dunstschleier.jpg",
+  "licence": "Public domain",
+  "credit": "National Gallery of Canada, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+   "what_it_supports": "per-canvas solar az/alt and date",
+   "seen": "opened"
+  }
+ ],
+ "frame": {
+  "x": 0.605,
+  "y": 0.115,
+  "hy": 0.565
+ },
+ "view": {
+  "azimuth": 122.5,
+  "azimuth_err": 1,
+  "altitude": 8.32,
+  "how": "As published"
+ },
+ "res": null
+}

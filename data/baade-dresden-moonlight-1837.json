@@ -1,0 +1,601 @@
+{
+ "id": "baade-dresden-moonlight-1837",
+ "wikidata": "Q55412288",
+ "title": "Dresden by Moonlight (Dresden i måneskinn)",
+ "artist": "Knud Baade",
+ "year_text": "1837",
+ "museum": "National Museum of Art, Architecture and Design",
+ "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04256",
+ "image": {
+  "commons_file": "Knud Baade - Dresden i måneskinn - NG.M.04256 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Knud_Baade_-_Dresden_i_måneskinn_-_NG.M.04256_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "licence": "Public domain",
+  "credit": "National Museum of Art, Architecture and Design, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Knud Baade came to Dresden in 1836 to study with J. C. Dahl and painted the town from his teacher's favourite spot by the bridge. Four towers give the direction of the Moon, which shines through a gap in the clouds. Thirteen nights of 1836 and 1837 fit.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright disc partly hidden by cloud. Taken as full or nearly full.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Königsufer (Neustadt north bank of the Elbe), just downstream of the Augustusbrücke, Dresden, Germany",
+  "observer": {
+   "lat": 51.0571,
+   "lon": 13.7384,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Resection from Frauenkirche, Kreuzkirche, Hofkirche, and Hausmannsturm places Baade on the Neustadt bank immediately west of the Augustusbrücke (the same classic vantage point used by his teacher Dahl in 1838–1839), with the bridge arches crossing the Elbe in the left middle ground.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/192544387",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   907
+  ],
+  "target": {
+   "x": 401.9,
+   "y": 220.3
+  },
+  "horizon_y": 517.6,
+  "azimuth": 167.5,
+  "azimuth_err": 4.5,
+  "how": "Pinhole resection along the Königsufer bank (51.0569°–51.0575°N, 13.7380°–13.7388°E) fits Frauenkirche, Hofkirche, and Hausmannsturm to 0.5°–1.3° rms (with Kreuzkirche slightly shifted ~1.5°–3° left), placing the Moon at azimuth 163°–171° (south-southeast).",
+  "altitude": 12.0,
+  "altitude_err": 2.0,
+  "landmarks": [
+   {
+    "name": "Frauenkirche, top of lantern",
+    "x": 222.7,
+    "y": 315.1,
+    "height": 203,
+    "lat": 51.051955,
+    "lon": 13.741586,
+    "source": "https://www.openstreetmap.org/way/23040896"
+   },
+   {
+    "name": "Kreuzkirche, top of tower",
+    "x": 614.4,
+    "y": 389.4,
+    "height": 207,
+    "lat": 51.048748,
+    "lon": 13.738883,
+    "source": "https://www.openstreetmap.org/node/248966496"
+   },
+   {
+    "name": "Hofkirche (Catholic cathedral), top of tower",
+    "x": 816.6,
+    "y": 189.6,
+    "height": 195,
+    "lat": 51.053661,
+    "lon": 13.737874,
+    "source": "https://www.openstreetmap.org/way/219674329"
+   },
+   {
+    "name": "Hausmannsturm, Residenzschloss",
+    "x": 1026.6,
+    "y": 199.8,
+    "height": 212,
+    "lat": 51.053021,
+    "lon": 13.737043,
+    "source": "https://www.openstreetmap.org/way/23057821"
+   }
+  ]
+ },
+ "window": {
+  "start": "1836-01-01",
+  "end": "1837-12-31",
+  "why": "Dated 1837 in the Nasjonalmuseet collection (NG.M.04256); Baade arrived in Dresden in 1836 to study under J. C. Dahl and remained there until 1839.",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04256",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Knud_Baade",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04256",
+   "supports": {
+    "before": "1837-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+   "source": "https://en.wikipedia.org/wiki/Knud_Baade",
+   "supports": {
+    "after": "1836-01-01",
+    "before": "1839-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather.",
+   "source": "https://commons.wikimedia.org/wiki/File:Knud_Baade_-_Dresden_i_m%C3%A5neskinn_-_NG.M.04256_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "At 82.5 x 116 cm this is a large finished studio canvas; Baade may have chosen the Moon's position for dramatic lighting over the gap between the towers.",
+  "Kreuzkirche sits ~1.5°–3° left of its exact pinhole position relative to the three closer towers, widening the azimuth uncertainty to ±4.5°.",
+  "No archival letter, diary, or 1837 exhibition date narrows the 1836–1837 window to a specific month."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.04256",
+   "what_it_supports": "Nasjonalmuseet record: title, artist, date (1837), oil on canvas, 82.5 x 116 cm, acquired 1992"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q55412288",
+   "what_it_supports": "Wikidata metadata for NG.M.04256"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Knud_Baade_-_Dresden_i_m%C3%A5neskinn_-_NG.M.04256_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+   "what_it_supports": "Image"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Knud_Baade",
+   "what_it_supports": "Baade's Dresden stay (1836–1839) under Dahl"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/23040896",
+   "what_it_supports": "Frauenkirche coordinates and height"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/248966496",
+   "what_it_supports": "Kreuzkirche coordinates"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/219674329",
+   "what_it_supports": "Hofkirche coordinates and height"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/23057821",
+   "what_it_supports": "Hausmannsturm coordinates and height"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/192544387",
+   "what_it_supports": "Augustusbrücke coordinates"
+  }
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": {
+  "id": "baade-dresden-moonlight-1837",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 51.0571,
+   "lon": 13.7384,
+   "start": "1836-01-01",
+   "end": "1837-12-31",
+   "body": "moon",
+   "az": 166.4,
+   "az_tol": 6.095900261651268,
+   "alt": [
+    19.184524052577352,
+    25.01547594742265
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 166.4,
+   "alt": 22.1,
+   "az_err": 4.6,
+   "alt_err": 0.9,
+   "fit_rms_deg": 1.72,
+   "scale_px_per_deg": 21.52,
+   "field_of_view_deg": 54.9,
+   "residuals_deg": [
+    -0.08,
+    -1.76,
+    0.01,
+    2.95
+   ],
+   "n_landmarks": 4
+  },
+  "n_sky_only": 13,
+  "n_after_clues": 13,
+  "lunations": [
+   [
+    "1836-04-04"
+   ],
+   [
+    "1836-04-30",
+    "1836-05-01"
+   ],
+   [
+    "1836-05-28"
+   ],
+   [
+    "1836-07-30"
+   ],
+   [
+    "1836-08-25",
+    "1836-08-26"
+   ],
+   [
+    "1836-09-22"
+   ],
+   [
+    "1837-04-20",
+    "1837-04-22"
+   ],
+   [
+    "1837-05-18"
+   ],
+   [
+    "1837-08-17"
+   ],
+   [
+    "1837-09-12"
+   ]
+  ],
+  "runs": [
+   [
+    "1836-04-04",
+    "1836-04-04",
+    1
+   ],
+   [
+    "1836-04-30",
+    "1836-05-01",
+    2
+   ],
+   [
+    "1836-05-28",
+    "1836-05-28",
+    1
+   ],
+   [
+    "1836-07-30",
+    "1836-07-30",
+    1
+   ],
+   [
+    "1836-08-25",
+    "1836-08-26",
+    2
+   ],
+   [
+    "1836-09-22",
+    "1836-09-22",
+    1
+   ],
+   [
+    "1837-04-20",
+    "1837-04-22",
+    2
+   ],
+   [
+    "1837-05-18",
+    "1837-05-18",
+    1
+   ],
+   [
+    "1837-08-17",
+    "1837-08-17",
+    1
+   ],
+   [
+    "1837-09-12",
+    "1837-09-12",
+    1
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1837-05-18",
+    "date_julian": "1837-05-06",
+    "lmt_start": "21:24",
+    "lmt_mid": "21:48",
+    "lmt_end": "22:12",
+    "az": 166.3,
+    "alt": 21.93,
+    "sun_alt": -13.4,
+    "phase": 161.4,
+    "illum": 0.97,
+    "minutes": 50,
+    "ut_mid": "1837-05-18T20:53Z",
+    "fit": 0.06,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-05-28",
+    "date_julian": "1836-05-16",
+    "lmt_start": "20:58",
+    "lmt_mid": "21:22",
+    "lmt_end": "21:46",
+    "az": 166.4,
+    "alt": 22.32,
+    "sun_alt": -9.2,
+    "phase": 154.6,
+    "illum": 0.95,
+    "minutes": 50,
+    "ut_mid": "1836-05-28T20:27Z",
+    "fit": 0.07,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-09-22",
+    "date_julian": "1836-09-10",
+    "lmt_start": "21:04",
+    "lmt_mid": "21:26",
+    "lmt_end": "21:48",
+    "az": 166.8,
+    "alt": 21.9,
+    "sun_alt": -29.8,
+    "phase": 152.2,
+    "illum": 0.94,
+    "minutes": 46,
+    "ut_mid": "1836-09-22T20:31Z",
+    "fit": 0.07,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-04-04",
+    "date_julian": "1836-03-23",
+    "lmt_start": "00:34",
+    "lmt_mid": "00:58",
+    "lmt_end": "01:22",
+    "az": 166.4,
+    "alt": 22.4,
+    "sun_alt": -31.7,
+    "phase": 207.7,
+    "illum": 0.94,
+    "minutes": 50,
+    "ut_mid": "1836-04-04T00:03Z",
+    "fit": 0.08,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-07-30",
+    "date_julian": "1836-07-18",
+    "lmt_start": "00:34",
+    "lmt_mid": "00:58",
+    "lmt_end": "01:20",
+    "az": 166.6,
+    "alt": 21.54,
+    "sun_alt": -18.9,
+    "phase": 204.4,
+    "illum": 0.96,
+    "minutes": 48,
+    "ut_mid": "1836-07-30T00:03Z",
+    "fit": 0.17,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-08-17",
+    "date_julian": "1837-08-05",
+    "lmt_start": "23:36",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:22",
+    "az": 166.8,
+    "alt": 23.54,
+    "sun_alt": -24.9,
+    "phase": 190.4,
+    "illum": 0.99,
+    "minutes": 48,
+    "ut_mid": "1837-08-16T23:05Z",
+    "fit": 0.36,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-09-12",
+    "date_julian": "1837-08-31",
+    "lmt_start": "21:22",
+    "lmt_mid": "21:44",
+    "lmt_end": "22:04",
+    "az": 167.6,
+    "alt": 20.24,
+    "sun_alt": -27.7,
+    "phase": 156.1,
+    "illum": 0.96,
+    "minutes": 44,
+    "ut_mid": "1837-09-12T20:49Z",
+    "fit": 0.54,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-08-26",
+    "date_julian": "1836-08-14",
+    "lmt_start": "23:14",
+    "lmt_mid": "23:32",
+    "lmt_end": "23:48",
+    "az": 165.0,
+    "alt": 24.4,
+    "sun_alt": -28.0,
+    "phase": 185.0,
+    "illum": 1.0,
+    "minutes": 36,
+    "ut_mid": "1836-08-26T22:37Z",
+    "fit": 0.64,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-04-22",
+    "date_julian": "1837-04-10",
+    "lmt_start": "23:50",
+    "lmt_mid": "00:06",
+    "lmt_end": "00:22",
+    "az": 168.6,
+    "alt": 19.7,
+    "sun_alt": -26.4,
+    "phase": 193.8,
+    "illum": 0.99,
+    "minutes": 34,
+    "ut_mid": "1837-04-21T23:11Z",
+    "fit": 0.76,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-05-01",
+    "date_julian": "1836-04-19",
+    "lmt_start": "23:34",
+    "lmt_mid": "23:48",
+    "lmt_end": "00:02",
+    "az": 169.0,
+    "alt": 19.6,
+    "sun_alt": -23.1,
+    "phase": 188.6,
+    "illum": 0.99,
+    "minutes": 30,
+    "ut_mid": "1836-05-01T22:53Z",
+    "fit": 0.8,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-04-20",
+    "date_julian": "1837-04-08",
+    "lmt_start": "22:50",
+    "lmt_mid": "22:58",
+    "lmt_end": "23:06",
+    "az": 162.7,
+    "alt": 24.7,
+    "sun_alt": -25.4,
+    "phase": 180.7,
+    "illum": 1.0,
+    "minutes": 18,
+    "ut_mid": "1837-04-20T22:03Z",
+    "fit": 0.83,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-04-30",
+    "date_julian": "1836-04-18",
+    "lmt_start": "22:24",
+    "lmt_mid": "22:30",
+    "lmt_end": "22:36",
+    "az": 162.1,
+    "alt": 24.73,
+    "sun_alt": -20.8,
+    "phase": 174.1,
+    "illum": 1.0,
+    "minutes": 14,
+    "ut_mid": "1836-04-30T21:35Z",
+    "fit": 0.87,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-08-25",
+    "date_julian": "1836-08-13",
+    "lmt_start": "22:54",
+    "lmt_mid": "23:00",
+    "lmt_end": "23:04",
+    "az": 171.2,
+    "alt": 19.37,
+    "sun_alt": -26.5,
+    "phase": 171.2,
+    "illum": 0.99,
+    "minutes": 12,
+    "ut_mid": "1836-08-25T22:05Z",
+    "fit": 0.92,
+    "clues_for": [
+     "Painted and dated 1837 (Nasjonalmuseet NG.M.04256, 82.5 x 116 cm).",
+     "Knud Baade moved to Dresden in 1836 to study with J. C. Dahl (remaining until 1839).",
+     "Ice-free river, leafy bushes along the right bank, and evening strollers outdoors suggest mild, non-winter weather."
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 89,
+   "expected_by_chance": 14.94,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 2.0,
+  "confidence": "shortlist"
+ }
+}

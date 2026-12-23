@@ -1,0 +1,483 @@
+{
+ "id": "sargent-luxembourg-1879",
+ "title": "Luxembourg Gardens at Twilight",
+ "artist": "John Singer Sargent",
+ "artist_dates": "1856-1925",
+ "year_text": "1879",
+ "museum": "Minneapolis Institute of Art. A second version, In the Luxembourg Gardens, is in the Philadelphia Museum of Art",
+ "inventory": "16.20 (Philadelphia: John G. Johnson Collection, cat. 1080)",
+ "wikidata": "Q20890701",
+ "page_url": "https://collections.artsmia.org/art/77",
+ "image": {
+  "commons_file": "John Singer Sargent - Luxembourg Gardens at Twilight - 16.20 - Minneapolis Institute of Arts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Singer_Sargent_-_Luxembourg_Gardens_at_Twilight_-_16.20_-_Minneapolis_Institute_of_Arts.jpg",
+  "licence": "Public domain",
+  "credit": "Minneapolis Institute of Art, via Wikimedia Commons"
+ },
+ "other_version": {
+  "wikidata": "Q20810035",
+  "commons_file": "John Singer Sargent, American (active London, Florence, and Paris) - In the Luxembourg Gardens - Google Art Project.jpg",
+  "size": [
+   1920,
+   1343
+  ],
+  "moon_pixel": [
+   1318,
+   198
+  ],
+  "measurement": "Same spot, no dome: azimuth about 104 (100-108), altitude about 6 (5-9). Weaker fit (David column, terrace ends, one statue)."
+ },
+ "category": "site",
+ "summary": "The dome of the Panthéon and the statue on its column fix where the Moon stood: east-south-east, about eight degrees up. In 1879 a full Moon passed there at dusk on 2 and 3 August, from 30 August to 1 September and on 28 and 29 September. The best match is 31 August, almost to the degree. But Sargent spent about six weeks of that summer in Savoy, so 28 September, after his return and before he left for Madrid, may be the likelier evening.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk",
+  "lit_side": "none visible (full disc)",
+  "why_phase": "Round disc, low in a grey-blue twilight sky, reflected in the basin; lamps lit.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Jardin du Luxembourg, north-west of the Grand Bassin, looking to the eastern terrace",
+  "country": "France",
+  "observer": {
+   "lat": 48.847296,
+   "lon": 2.336518,
+   "eye_m": 46.2
+  },
+  "certainty": "probable",
+  "how_identified": "Panthéon dome, David column and the gap in the eastern terrace balustrade, matched to OpenStreetMap geometry; observer position solved by fitting these and the basin edge (eye height assumed). Position good to a few tens of metres.",
+  "sources": [
+   {
+    "url": "https://collections.artsmia.org/art/77",
+    "what_it_supports": "Museum record: the Minneapolis version, 1879, Luxembourg Gardens",
+    "seen": "api (search.artsmia.org/id/77)"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/4294027",
+    "what_it_supports": "Grand Bassin outline",
+    "seen": "api"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/194193442",
+    "what_it_supports": "Eastern terrace wall",
+    "seen": "api"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/3099206295",
+    "what_it_supports": "David statue position",
+    "seen": "api"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/16407465",
+    "what_it_supports": "Panthéon",
+    "seen": "api"
+   },
+   {
+    "url": "https://data.geopf.fr/altimetrie/1.0/calcul/alti/rest/elevation.json?lon=2.337204&lat=48.846913&resource=ign_rge_alti_wld&zonly=true",
+    "what_it_supports": "Ground altitudes (IGN)",
+    "seen": "api"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1920,
+   1527
+  ],
+  "target": {
+   "x": 1475,
+   "y": 246
+  },
+  "horizon_y": 615,
+  "horizon_how": "solved from the true heights of the Panthéon and terrace; matches the heads of standing figures",
+  "landmarks": [
+   {
+    "name": "Panthéon lantern (top)",
+    "x": 1121,
+    "y": 291,
+    "lat": 48.84621,
+    "lon": 2.34605,
+    "height": 141.5,
+    "source": "https://fr.wikipedia.org/wiki/Panth%C3%A9on_(Paris) (83 m dome) + IGN ground 58.4 m; https://www.openstreetmap.org/way/16407465"
+   },
+   {
+    "name": "David statue on its column",
+    "x": 1702,
+    "lat": 48.846901,
+    "lon": 2.337968,
+    "source": "https://www.openstreetmap.org/node/3099206295"
+   },
+   {
+    "name": "North end of the central gap in the eastern terrace",
+    "x": 1432,
+    "y": 563,
+    "lat": 48.846932,
+    "lon": 2.338369,
+    "height": 48.4,
+    "source": "https://www.openstreetmap.org/way/194193442 ; rail height is an estimate (ground 47.4 m + 1 m)"
+   }
+  ]
+ },
+ "window": {
+  "start": "1879-01-01",
+  "end": "1879-10-13",
+  "why": "Both versions are tied to 1879 (the Philadelphia one is signed and dated Paris 1879). Sargent was in Madrid from 14 October 1879. No exhibition date for either picture was found.",
+  "sources": [
+   {
+    "url": "https://www.si.edu/object/luxembourg-gardens-painting:siris_ari_210510",
+    "what_it_supports": "Signature 'Paris / 1879' on the Philadelphia version",
+    "seen": "snippet"
+   },
+   {
+    "url": "https://www.burlington.org.uk/free-download/generic/article-34784-6.pdf",
+    "what_it_supports": "Sargent in Madrid from 14 October to 22 November 1879, coming from Paris",
+    "seen": "snippet"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture, assumption).",
+   "independent": true,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "the painting itself",
+   "assumption": true
+  },
+  {
+   "text": "Sargent went to Ronjoux in Savoy in August 1879 and stayed about six weeks. The exact days of travel are not given. This speaks against 30 August to 1 September.",
+   "independent": true,
+   "source": "https://collections.lacma.org/object/28864"
+  },
+  {
+   "text": "From Ronjoux he is said to have joined his family at Aix-les-Bains. By 14 October he was in Madrid.",
+   "independent": true,
+   "source": "https://jssgallery.org/Thumbnails/Sargent_Paintings1879.htm"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1879",
+  "source": "signature/museum date; first exhibition not found"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Accurate topography, but two studio-size versions of one scene; on-the-spot work is not documented.",
+ "assumptions": [
+  "Terrace rail at 48.4 m above sea",
+  "Panthéon lantern top at 83 m above its ground",
+  "The Moon sits where Sargent saw it relative to the buildings"
+ ],
+ "weak_points": [
+  "The night that fits best falls when he was probably in Savoy. We could not find the day he came back to Paris.",
+  "The Moon may have been placed for composition; the two versions put it about 4 degrees apart in azimuth and 2 in altitude",
+  "Observer position is solved from the picture, not documented",
+  "Window relies on the year on the canvas; a memory of an earlier evening cannot be excluded"
+ ],
+ "sources": [
+  {
+   "url": "https://collections.artsmia.org/art/77",
+   "what_it_supports": "Two versions; Sargent could not recall the order",
+   "seen": "api"
+  },
+  {
+   "url": "https://jssgallery.org/Paintings/In_the_Luxembourg_Gardens.htm",
+   "what_it_supports": "Philadelphia version, 1879",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.burlington.org.uk/free-download/generic/article-34784-6.pdf",
+   "what_it_supports": "Sargent in Madrid from 14 October to 22 November 1879, coming from Paris",
+   "seen": "snippet"
+  }
+ ],
+ "headline": "Late summer 1879: seven nights",
+ "conf_cap": "shortlist",
+ "notes_log": [
+  "23 Dec 2026: confidence lowered by hand from probable to shortlist because the best night conflicts with the documented stay in Savoy"
+ ],
+ "margin_changes": [
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ],
+ "res": {
+  "id": "sargent-luxembourg-1879",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 48.847296,
+   "lon": 2.336518,
+   "start": "1879-01-01",
+   "end": "1879-10-13",
+   "body": "moon",
+   "az": 107.7,
+   "az_tol": 10.182828683622255,
+   "alt": [
+    3.3979171185828116,
+    13.002082881417188
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -12,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 107.7,
+   "alt": 8.2,
+   "az_err": 1.0,
+   "alt_err": 0.5,
+   "fit_rms_deg": 0.14,
+   "scale_px_per_deg": 43.13,
+   "field_of_view_deg": 42.5,
+   "residuals_deg": [
+    -0.2,
+    0.12,
+    0.07
+   ],
+   "n_landmarks": 3
+  },
+  "n_sky_only": 10,
+  "n_after_clues": 7,
+  "lunations": [
+   [
+    "1879-08-02",
+    "1879-08-03"
+   ],
+   [
+    "1879-08-30",
+    "1879-08-31",
+    "1879-09-01"
+   ],
+   [
+    "1879-09-28",
+    "1879-09-29"
+   ]
+  ],
+  "runs": [
+   [
+    "1879-08-02",
+    "1879-08-03",
+    2
+   ],
+   [
+    "1879-08-30",
+    "1879-09-01",
+    3
+   ],
+   [
+    "1879-09-28",
+    "1879-09-29",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1879-08-31",
+    "date_julian": "1879-08-19",
+    "lmt_start": "18:46",
+    "lmt_mid": "19:16",
+    "lmt_end": "19:46",
+    "az": 108.9,
+    "alt": 8.25,
+    "sun_alt": -5.1,
+    "phase": 180.1,
+    "illum": 1.0,
+    "minutes": 62,
+    "ut_mid": "1879-08-31T19:06Z",
+    "fit": 0.08,
+    "clues_for": [
+     "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1879-09-28",
+    "date_julian": "1879-09-16",
+    "lmt_start": "17:46",
+    "lmt_mid": "17:58",
+    "lmt_end": "18:08",
+    "az": 106.9,
+    "alt": 11.39,
+    "sun_alt": -2.1,
+    "phase": 161.2,
+    "illum": 0.97,
+    "minutes": 24,
+    "ut_mid": "1879-09-28T17:48Z",
+    "fit": 0.3,
+    "clues_for": [
+     "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1879-08-03",
+    "date_julian": "1879-07-22",
+    "lmt_start": "20:24",
+    "lmt_mid": "20:44",
+    "lmt_end": "21:04",
+    "az": 112.1,
+    "alt": 6.65,
+    "sun_alt": -9.4,
+    "phase": 199.2,
+    "illum": 0.97,
+    "minutes": 42,
+    "ut_mid": "1879-08-03T20:34Z",
+    "fit": 0.4,
+    "clues_for": [
+     "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1879-09-01",
+    "date_julian": "1879-08-20",
+    "lmt_start": "19:18",
+    "lmt_mid": "19:38",
+    "lmt_end": "19:58",
+    "az": 101.2,
+    "alt": 9.32,
+    "sun_alt": -8.8,
+    "phase": 192.0,
+    "illum": 0.99,
+    "minutes": 42,
+    "ut_mid": "1879-09-01T19:28Z",
+    "fit": 0.5,
+    "clues_for": [
+     "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1879-08-30",
+    "date_julian": "1879-08-18",
+    "lmt_start": "18:46",
+    "lmt_mid": "18:54",
+    "lmt_end": "19:00",
+    "az": 116.7,
+    "alt": 7.28,
+    "sun_alt": -1.3,
+    "phase": 167.9,
+    "illum": 0.99,
+    "minutes": 16,
+    "ut_mid": "1879-08-30T18:44Z",
+    "fit": 0.73,
+    "clues_for": [
+     "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1879-09-29",
+    "date_julian": "1879-09-17",
+    "lmt_start": "18:10",
+    "lmt_mid": "18:16",
+    "lmt_end": "18:22",
+    "az": 98.7,
+    "alt": 11.83,
+    "sun_alt": -5.5,
+    "phase": 172.8,
+    "illum": 1.0,
+    "minutes": 14,
+    "ut_mid": "1879-09-29T18:06Z",
+    "fit": 0.84,
+    "clues_for": [
+     "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1879-08-02",
+    "date_julian": "1879-07-21",
+    "lmt_start": "20:04",
+    "lmt_mid": "20:06",
+    "lmt_end": "20:08",
+    "az": 117.2,
+    "alt": 3.71,
+    "sun_alt": -4.2,
+    "phase": 186.6,
+    "illum": 1.0,
+    "minutes": 6,
+    "ut_mid": "1879-08-02T19:56Z",
+    "fit": 0.93,
+    "clues_for": [
+     "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1879-04-06",
+    "date_julian": "1879-03-25",
+    "lmt_start": "19:02",
+    "lmt_mid": "19:20",
+    "lmt_end": "19:38",
+    "az": 114.2,
+    "alt": 6.02,
+    "sun_alt": -7.0,
+    "phase": 178.1,
+    "illum": 1.0,
+    "minutes": 38,
+    "ut_mid": "1879-04-06T19:10Z",
+    "fit": 0.57,
+    "clues_for": [],
+    "clues_against": [
+     "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+    ]
+   },
+   {
+    "date": "1879-03-08",
+    "date_julian": "1879-02-24",
+    "lmt_start": "18:58",
+    "lmt_mid": "19:02",
+    "lmt_end": "19:04",
+    "az": 98.5,
+    "alt": 6.48,
+    "sun_alt": -11.4,
+    "phase": 183.3,
+    "illum": 1.0,
+    "minutes": 8,
+    "ut_mid": "1879-03-08T18:52Z",
+    "fit": 0.87,
+    "clues_for": [],
+    "clues_against": [
+     "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+    ]
+   },
+   {
+    "date": "1879-04-05",
+    "date_julian": "1879-03-24",
+    "lmt_start": "18:36",
+    "lmt_mid": "18:38",
+    "lmt_end": "18:38",
+    "az": 112.2,
+    "alt": 12.91,
+    "sun_alt": -0.5,
+    "phase": 163.4,
+    "illum": 0.98,
+    "minutes": 4,
+    "ut_mid": "1879-04-05T18:28Z",
+    "fit": 0.92,
+    "clues_for": [],
+    "clues_against": [
+     "Flower beds in full red bloom, people strolling and sitting outdoors in light clothes and a straw hat: late spring to early autumn (reading of the picture,…"
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 40,
+   "expected_by_chance": 6.82,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.78,
+  "confidence": "shortlist"
+ }
+}

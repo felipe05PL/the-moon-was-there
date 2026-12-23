@@ -1,0 +1,244 @@
+{
+ "id": "kirchner-winter-moonlit-night",
+ "title": "Winter Landscape in Moonlight (Wintermondlandschaft)",
+ "artist": "Ernst Ludwig Kirchner",
+ "artist_dates": "1880-1938",
+ "year_text": "1919",
+ "museum": "Detroit Institute of Arts",
+ "inventory": "40.58",
+ "wikidata": "Q27074619",
+ "page_url": "https://dia.org/collection/winter-landscape-moonlight-97833",
+ "image": {
+  "commons_file": "Ernst Ludwig Kirchner - Winter Landscape in Moonlight - 40.58 - Detroit Institute of Arts.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_-_Winter_Landscape_in_Moonlight_-_40.58_-_Detroit_Institute_of_Arts.jpg",
+  "licence": "Public domain",
+  "credit": "Detroit Institute of Arts, gift of Curt Valentin, 40.58"
+ },
+ "category": "impossible",
+ "summary": "On 20 January 1919 Kirchner wrote that he had seen a sickle Moon go down behind the mountains that morning, before sunrise. The Moon did sink towards the south-west that morning, above the ridge he shows, lit on its left side as painted. But it was no sickle: 84 percent of it was lit.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waning",
+  "light": "dusk",
+  "lit_side": "lower left",
+  "why_phase": "Painted as a narrow sickle with the rest of the disc outlined, lit limb lower left (towards a morning Sun for a south-west view). The letter also calls it a sickle moon, before sunrise.",
+  "alternative_readings": "A morning setting in the western half of the sky does not normally go with a thin crescent. If nothing fits, test the parts separately: (a) the letter date with no phase constraint, (b) a fuller Moon setting before sunrise, (c) a crescent hidden by or passing behind the ridge.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "House 'In den Laerchen', above the Laengmatte, Frauenkirch, Davos",
+  "country": "Switzerland",
+  "observer": {
+   "lat": 46.7622,
+   "lon": 9.786,
+   "eye_m": 4
+  },
+  "certainty": "probable",
+  "how_identified": "Staatsgalerie Stuttgart and Staedel say the woodcut of this scene is the view from his window in that house across the Laengmatte; not the Stafelalp hut. Coordinates are those of today's Laerchenweg in Frauenkirch (assumption, a few hundred metres).",
+  "sources": [
+   {
+    "url": "https://www.staatsgalerie.de/de/sammlung-digital/wintermondnacht",
+    "what_it_supports": "Letter of 20.1.1919 to Nele van de Velde verbatim; 6.2.1919 letter on the woodcut; view from the window of the house In den Laerchen, Altein behind the larches, Tinzenhorn closing the valley",
+    "seen": "page"
+   },
+   {
+    "url": "https://sammlung.staedelmuseum.de/en/work/laengmatte-bei-monduntergang",
+    "what_it_supports": "Colour woodcut titled Laengmatte bei Monduntergang; view from his window across the Laengmatte with Altein and Tinzenhorn",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.kettererkunst.com/details-e.php?obnr=120000214&anummer=514",
+    "what_it_supports": "In den Laerchen farmstead above the Laengmatte, Frauenkirch; Kirchner there from end of September 1918",
+    "seen": "snippet"
+   },
+   {
+    "url": "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Tinzenhorn&type=locations&sr=4326",
+    "what_it_supports": "swisstopo coordinates of Tinzenhorn, Altein area, Laerchenweg in Frauenkirch",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1280
+  ],
+  "target": {
+   "x": 743,
+   "y": 187
+  },
+  "azimuth": 235,
+  "azimuth_err": 25,
+  "altitude": 12,
+  "altitude_err": 6,
+  "how": "Judged. Bearing from the house: Tinzenhorn 208 deg (skyline elevation about 4.6 deg), painted at x=488; Altein ridge 220-260 deg (Alteingrat: 242 deg, about 9.4 deg high), taken to be the big peak at x=835 under the Moon. The Moon sits just above and slightly left of that peak. The painting is from memory, so no pixel fit is used.",
+  "skyline_landmarks": [
+   {
+    "name": "Tinzenhorn (Corn da Tinizong), flat-topped dark peak",
+    "x": 488,
+    "y": 465,
+    "lat": 46.612057,
+    "lon": 9.671323,
+    "height": 3172,
+    "source": "https://nominatim.openstreetmap.org/search?q=Tinzenhorn&format=json&extratags=1"
+   },
+   {
+    "name": "Altein ridge (Alteingrat taken as representative point; which summit is painted is not established)",
+    "x": 835,
+    "y": 272,
+    "lat": 46.743534,
+    "lon": 9.734477,
+    "height": 2366,
+    "assumption": true,
+    "source": "https://api3.geo.admin.ch/rest/services/height"
+   }
+  ]
+ },
+ "window": {
+  "start": "1918-10-01",
+  "end": "1919-01-20",
+  "why": "In the house from the end of September 1918; the letter with the sketch of this moonset is dated 20 January 1919. Snow cover assumed possible from October.",
+  "sources": [
+   {
+    "url": "https://www.kettererkunst.com/details-e.php?obnr=120000214&anummer=514",
+    "what_it_supports": "In den Laerchen farmstead above the Laengmatte, Frauenkirch; Kirchner there from end of September 1918",
+    "seen": "snippet"
+   },
+   {
+    "url": "https://www.staatsgalerie.de/de/sammlung-digital/wintermondnacht",
+    "what_it_supports": "Letter of 20.1.1919 to Nele van de Velde verbatim; 6.2.1919 letter on the woodcut; view from the window of the house In den Laerchen, Altein behind the larches, Tinzenhorn closing the valley",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Letter of 20.1.1919 to Nele van de Velde: the moonset was that morning, before sunrise",
+   "independent": true,
+   "supports": {
+    "after": "1919-01-20",
+    "before": "1919-01-20"
+   },
+   "source": "https://www.staatsgalerie.de/de/sammlung-digital/wintermondnacht"
+  },
+  {
+   "text": "Deep snow and hard frost: winter",
+   "independent": true,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "source": "image; letter"
+  }
+ ],
+ "letter": {
+  "date": "1919-01-20",
+  "to": [
+   "Nele van de Velde",
+   "Helene Spengler"
+  ],
+  "short_quote": "Heute frueh vor Sonnenaufgang war ein herrlicher Monduntergang",
+  "paraphrase": "To Nele: a splendid moonset before sunrise that morning, very blue mountains, reddish-violet sky with small pink clouds, a yellow sickle moon; beautiful but extremely cold. To Helene Spengler the same day: a wonderful moonset that morning, yellow moon on pink clouds, pure deep blue mountains.",
+  "full_text_at": "https://www.staatsgalerie.de/de/sammlung-digital/wintermondnacht"
+ },
+ "related_work": {
+  "title": "Wintermondnacht / Laengmatte bei Monduntergang, colour woodcut, 1919 (Dube H 390, Schiefler 360)",
+  "note": "Printed image is mirrored with respect to the painting and the geography (big peak under the Moon on the left). Also a crescent with the disc outlined, lit side right as printed. Announced in a letter of 6.2.1919 as cut after the sketch.",
+  "source": "https://sammlung.staedelmuseum.de/en/work/laengmatte-bei-monduntergang"
+ },
+ "finished_or_exhibited": {
+  "date": "1919",
+  "source": "https://dia.org/collection/winter-landscape-moonlight-97833"
+ },
+ "already_dated": {
+  "by": "Museum texts (DIA, Staatsgalerie), from the letter, not astronomically",
+  "result": "morning of 20 January 1919",
+  "source": "https://dia.org/collection/winter-landscape-moonlight-97833"
+ },
+ "painted_from_nature": "no",
+ "why_nature": "Painted from memory (DIA), after an observation through the window and a sketch.",
+ "assumptions": [
+  "House coordinates taken from today's Laerchenweg",
+  "The big peak under the Moon is the Altein",
+  "Azimuth and altitude are judged from composition",
+  "The sketched and painted moonset is the one in the 20 January letter",
+  "The frozen-window passage belongs to the Spengler letter (not verified)"
+ ],
+ "weak_points": [
+  "Sickle shape versus a morning moonset in the south-west is in tension; phase may be artistic or 'Monduntergang' loose",
+  "Expressionist composition from memory: peak sizes, Moon size and height are not to scale",
+  "Original letter edition not opened; wording from museum and secondary sources",
+  "Kirchner may have written 'this morning' about an experience of an earlier day"
+ ],
+ "sources": [
+  {
+   "url": "https://www.staatsgalerie.de/de/sammlung-digital/wintermondnacht",
+   "what_it_supports": "Letter of 20.1.1919 to Nele van de Velde verbatim; 6.2.1919 letter on the woodcut; view from the window of the house In den Laerchen, Altein behind the larches, Tinzenhorn closing the valley",
+   "seen": "page"
+  },
+  {
+   "url": "https://dia.org/collection/winter-landscape-moonlight-97833",
+   "what_it_supports": "Morning of 20 January 1919; painted from memory; flat-topped Tinzenhorn in the distance; inv. 40.58",
+   "seen": "page"
+  },
+  {
+   "url": "https://sammlung.staedelmuseum.de/en/work/laengmatte-bei-monduntergang",
+   "what_it_supports": "Colour woodcut titled Laengmatte bei Monduntergang; view from his window across the Laengmatte with Altein and Tinzenhorn",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikiquote.org/wiki/Ernst_Ludwig_Kirchner",
+   "what_it_supports": "English translation of a January 1919 letter (from Dube 1973, p.48): moonset that morning, window frozen",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.myheimat.de/gladenbach/c-kultur/thomas-beecht-im-informations-gespraech-ii-enr-schluesselbild-torso-wintermondnacht-romantik-el-kirchner-1919-biographie-tb_a2097049",
+   "what_it_supports": "Secondary transcription of the 20.1.1919 letter to Helene Spengler (citing Kirchner. Bergleben, Basel 2003, p.15): yellow moon, pink clouds, deep blue mountains that morning",
+   "seen": "page"
+  },
+  {
+   "url": "https://content.e-bookshelf.de/media/reading/L-16572520-7e51607f18.pdf",
+   "what_it_supports": "Book preview: same sickle-moon-before-sunrise passage, cited as Kirchner 1961 (letters to Nele), p.16",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.kettererkunst.com/details-e.php?obnr=120000214&anummer=514",
+   "what_it_supports": "In den Laerchen farmstead above the Laengmatte, Frauenkirch; Kirchner there from end of September 1918",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://api3.geo.admin.ch/rest/services/api/SearchServer?searchText=Tinzenhorn&type=locations&sr=4326",
+   "what_it_supports": "swisstopo coordinates of Tinzenhorn, Altein area, Laerchenweg in Frauenkirch",
+   "seen": "page"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Tinzenhorn&format=json&extratags=1",
+   "what_it_supports": "Tinzenhorn height 3172 m",
+   "seen": "page"
+  }
+ ],
+ "headline": "Right morning, wrong shape",
+ "why_undatable": "Kirchner's letter gives the morning, 20 January 1919. Direction and lit side agree, but the real Moon was 84 percent lit and he painted a sickle.",
+ "real_sky": {
+  "ut": "1919-01-20T06:20Z",
+  "lat": 46.7622,
+  "lon": 9.786,
+  "az": 240,
+  "alt": 14,
+  "fov": 60,
+  "caption": "The real sky over the ridge on the morning of 20 January 1919.",
+  "ground": "land"
+ },
+ "frame": {
+  "x": 0.58,
+  "y": 0.146,
+  "fov": 60,
+  "how": "Pixel reading; the width of the view is assumed."
+ },
+ "res": null
+}

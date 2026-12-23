@@ -1,0 +1,174 @@
+{
+ "id": "dahl-frederiksborg-moonlight-nivaagaard",
+ "title": "Frederiksborg Castle in Moonlight",
+ "artist": "Johan Christian Dahl",
+ "artist_dates": "1788-1857",
+ "year_text": "1817",
+ "museum": "Nivaagaards Malerisamling",
+ "inventory": "0189NMK",
+ "wikidata": "Q47346253",
+ "page_url": "https://nivaagaard.dk/en/?p=37972",
+ "image": {
+  "commons_file": "J.C. Dahl, Frederiksborg Slot i måneskin, 1817, 0189NMK, Nivaagaards Malerisamling.jpg",
+  "licence": "Public domain (Wikidata P6216)",
+  "credit": "Nivaagaards Malerisamling"
+ },
+ "category": "undatable",
+ "why_undatable": "No Moon is shown, and the bright sky lies to the north-north-west, too far north for a low Moon there (it looks like summer twilight or invention).",
+ "summary": "Frederiksborg Castle across its lake at nightfall, seen from the south. The viewpoint fits the real towers well, but there is no Moon in the picture to date.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "lit_side": "not visible; castle fronts facing the viewer are softly lit",
+  "why_phase": "No disc in the picture.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "South shore of the castle lake, Hillerød",
+  "country": "Denmark",
+  "observer": {
+   "lat": 55.9305,
+   "lon": 12.3022,
+   "eye_m": 33
+  },
+  "certainty": "probable",
+  "how_identified": "Least-squares fit of four towers (horizontal residuals 1-7 px at 1280 wide); Oestre Runddel dome agrees. Distance uncertain by about 200 m.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "tower positions and heights (Overpass)",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   893
+  ],
+  "target": {
+   "x": 340,
+   "y": 480
+  },
+  "horizon_y": 645,
+  "horizon_how": "Near the far waterline at right (assumption).",
+  "landmarks": [
+   {
+    "name": "Porttaarnet",
+    "x": 382,
+    "y": 366,
+    "lat": 55.934214,
+    "lon": 12.300342,
+    "height": 84,
+    "source": "OpenStreetMap building parts (height above ground) plus about 30 m ground level (EU-DEM via opentopodata)"
+   },
+   {
+    "name": "church tower",
+    "x": 634,
+    "y": 364,
+    "lat": 55.935075,
+    "lon": 12.300954,
+    "height": 96,
+    "source": "OpenStreetMap building parts (height above ground) plus about 30 m ground level (EU-DEM via opentopodata)"
+   },
+   {
+    "name": "north-west corner tower",
+    "x": 680,
+    "y": 440,
+    "lat": 55.935429,
+    "lon": 12.301,
+    "height": 89,
+    "source": "OpenStreetMap building parts (height above ground) plus about 30 m ground level (EU-DEM via opentopodata)"
+   },
+   {
+    "name": "east corner tower",
+    "x": 887,
+    "y": 392,
+    "lat": 55.935106,
+    "lon": 12.301947,
+    "height": 89,
+    "source": "OpenStreetMap building parts (height above ground) plus about 30 m ground level (EU-DEM via opentopodata)"
+   }
+  ],
+  "how": "target is the brightest patch of sky, not a Moon.",
+  "glow_direction": {
+   "azimuth": 343.4,
+   "azimuth_err": 8,
+   "altitude": 4.1,
+   "note": "direction of the glow from motor/medir.py on the listed towers; not a Moon measurement"
+  }
+ },
+ "window": {
+  "start": "1817-05-20",
+  "end": "1817-10-30",
+  "why": "Dahl drew at Frederiksborg on 20-21 May 1817; on 30 October 1817 he listed the paintings as done. Assumption: the light was observed in this span (he had also been there in 1814).",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.02578",
+    "what_it_supports": "Dahl drawing of Frederiksborg dated 20.05.1817",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q56793212",
+    "what_it_supports": "ARoS study 'Frederiksborg Castle in Moonlight', inscribed 'Dahl d. 21 Maj 1817'",
+    "seen": "page"
+   },
+   {
+    "url": "https://cms.dma.org/node/16006",
+    "what_it_supports": "1817 versions; letter of 30 Oct 1817 lists three finished; moonlight one for Frederik VI seen from farther off in the gardens",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dahl was at Frederiksborg on 20 and 21 May 1817 (dated drawings)",
+   "independent": false,
+   "source": "https://www.wikidata.org/wiki/Q56793212"
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Finished studio painting with accurate architecture.",
+ "assumptions": [
+  "Tower identifications",
+  "Ground level 30 m"
+ ],
+ "weak_points": [
+  "No Moon",
+  "Sky direction NNW suggests twilight or licence"
+ ],
+ "sources": [
+  {
+   "url": "https://nivaagaard.dk/en/?p=37972",
+   "what_it_supports": "title, size, inventory",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.02578",
+   "what_it_supports": "Dahl drawing of Frederiksborg dated 20.05.1817",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q56793212",
+   "what_it_supports": "ARoS study 'Frederiksborg Castle in Moonlight', inscribed 'Dahl d. 21 Maj 1817'",
+   "seen": "page"
+  },
+  {
+   "url": "https://cms.dma.org/node/16006",
+   "what_it_supports": "1817 versions; letter of 30 Oct 1817 lists three finished; moonlight one for Frederik VI seen from farther off in the gardens",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.openstreetmap.org/",
+   "what_it_supports": "tower positions and heights (Overpass)",
+   "seen": "data"
+  },
+  {
+   "url": "https://api.opentopodata.org/v1/eudem25m",
+   "what_it_supports": "ground elevation about 29-35 m",
+   "seen": "data"
+  }
+ ],
+ "res": null
+}

@@ -1,0 +1,77 @@
+{
+ "id": "monet-london-w1555",
+ "published_id": "monet-waterloo-w1555",
+ "wikidata": "Q47782162",
+ "artist": "Claude Monet",
+ "title": "Waterloo Bridge (W1555)",
+ "artist_dates": "1840-1926",
+ "year_text": "begun 1901, finished later",
+ "museum": "Santa Barbara Museum of Art",
+ "date": "1901-02-01",
+ "headline": "1 February 1901, 8.06 am",
+ "summary": "Monet watched the Sun over the Thames from his hotel window. A doctoral thesis measured the Sun against the bridge and the far bank and read the canvas like a clock. We fed the same two angles to our own program. It gives 27 January – 3 February 1901 and the same clock time to the minute.",
+ "sky": {
+  "body": "sun",
+  "light": "sunrise"
+ },
+ "site": {
+  "place": "Fifth floor of the Savoy Hotel, London",
+  "observer": {
+   "lat": 51.5101,
+   "lon": -0.1203
+  },
+  "certainty": "sure",
+  "how_identified": "Monet's letters name the hotel, and Khan's thesis works out the rooms.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1901-02-01T08:06Z",
+  "lat": 51.5101,
+  "lon": -0.1203,
+  "ground": "water",
+  "caption": "The Sun over London on 1 February 1901 at 8.06 am, the moment published for this canvas. Monet painted no disc here, only its light.",
+  "az": 122.4,
+  "alt": 6,
+  "fov": 60
+ },
+ "clues": [
+  {
+   "text": "Published measurement: the Sun stood at 122.5° azimuth and 2.6° above the horizon."
+  },
+  {
+   "text": "Monet's letters to Alice Monet describe the weather and what he worked on, day by day."
+  }
+ ],
+ "clues_title": "What the date rests on",
+ "weak_points": [
+  "Monet reworked the London canvases in his studio for years, so the Sun may not be where he first put it.",
+  "The Sun moves little from one day to the next: the angles give about a week, and the exact day leans on the letters.",
+  "The thesis leaves the year open, 1900 or 1901, for several of these canvases."
+ ],
+ "already_dated": {
+  "by": "S. F. Khan, PhD thesis, University of Birmingham (2011)",
+  "result": "1 February 1901, 08:06"
+ },
+ "image": {
+  "commons_file": "Claude Monet - Waterloo Bridge (W 1555).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Waterloo_Bridge_(W_1555).jpg",
+  "licence": "Public domain",
+  "credit": "Santa Barbara Museum of Art, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://etheses.bham.ac.uk/id/eprint/1555/1/Khan_11_PhD.pdf",
+   "what_it_supports": "per-canvas solar az/alt and date",
+   "seen": "opened"
+  }
+ ],
+ "view": {
+  "azimuth": 122.5,
+  "azimuth_err": 1,
+  "altitude": 2.64,
+  "how": "As published"
+ },
+ "res": null
+}

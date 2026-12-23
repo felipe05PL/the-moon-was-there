@@ -1,0 +1,124 @@
+{
+ "id": "caffi-s-mark-s-place-in-venice-at-moonlight",
+ "wikidata": "Q105834395",
+ "title": "Saint Mark's Place in Venice by Moonlight",
+ "artist": "Ippolito Caffi",
+ "year_text": "1850",
+ "museum": "",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Ippolito_Caffi_(attr)_Venezia.jpg",
+ "image": {
+  "commons_file": "Ippolito Caffi (attr) Venezia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ippolito_Caffi_(attr)_Venezia.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "This unattributed moonlit view of the Piazzetta di San Marco repeats a popular nineteenth-century commercial studio formula perfected by Ippolito Caffi and his imitators. Because the canvas has no verified provenance, carries only an arbitrary round date of 1850 when Caffi was actually exiled in Piedmont, and relies on a stock moonrise motif, it cannot be tied to any real night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright round yellowish-white full Moon emerging right beside the southwest corner of the Doge's Palace in a deep blue-green night sky with thin clouds, casting a glittering path across the Bacino di San Marco while gas streetlamps glow along the Molo.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Piazzetta di San Marco, Venice, looking southeast between the Doge's Palace (left) and the Column of Saint Mark (right)",
+  "observer": {
+   "lat": 45.4336,
+   "lon": 12.33965,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Topographical arrangement places the southwest corner of the Doge's Palace on the left, the Column of Saint Mark with the Winged Lion on the right, and San Giorgio Maggiore's campanile behind the column.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Columns_of_San_Marco_and_San_Todaro",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1043
+  ],
+  "target": {
+   "x": 471.0,
+   "y": 485.7
+  },
+  "horizon_y": 677.4,
+  "azimuth": 130.0,
+  "azimuth_err": 10.0,
+  "how": "From the Piazzetta just north of the Column of Saint Mark (45.43360, 12.33965), San Giorgio Maggiore campanile (x=448) bears 153.1° and San Servolo (x≈294) bears 140.4° (~0.083 deg/px), placing the Moon peeking beside the Doge's Palace corner (x=184) near ~130° SE.",
+  "altitude": 6.5,
+  "altitude_err": 3.0,
+  "landmarks": [
+   {
+    "name": "Campanile of San Giorgio Maggiore",
+    "x": 1146.9,
+    "y": 334.9,
+    "height": 60.0,
+    "lat": 45.42786,
+    "lon": 12.3438,
+    "source": "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore"
+   },
+   {
+    "name": "San Servolo island (distant church and dome across lagoon)",
+    "x": 752.6,
+    "y": 654.4,
+    "height": 20.0,
+    "lat": 45.4186,
+    "lon": 12.3573,
+    "source": "https://en.wikipedia.org/wiki/San_Servolo"
+   }
+  ]
+ },
+ "window": {
+  "start": null,
+  "end": null,
+  "why": null,
+  "sources": []
+ },
+ "clues": [
+  {
+   "text": "The Wikimedia Commons file lists the painting only as attributed to Ippolito Caffi ('attr') with no museum, signature, or provenance, and the round date '1850' conflicts with Caffi's documented political exile in Genoa, Switzerland, and Turin from late 1849 through 1851 following the fall of the Venetian Republic.",
+   "source": "https://en.wikipedia.org/wiki/Ippolito_Caffi",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Only attributed to Ippolito Caffi ('attr') with no recorded museum, signature, or provenance.",
+  "Caffi was in political exile in Piedmont (Genoa and Turin) in 1850, contradicting the round catalog date.",
+  "The low full Moon emerging beside the Doge's Palace with glowing Molo streetlamps was a standard repeatable studio veduta motif."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Ippolito_Caffi_(attr)_Venezia.jpg",
+   "what_it_supports": "Attribution ('attr'), title, and image"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q105834395",
+   "what_it_supports": "Wikidata catalog entry and 1850 date"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ippolito_Caffi",
+   "what_it_supports": "Caffi's 1849-1851 political exile in Genoa, Switzerland, and Turin"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore",
+   "what_it_supports": "Identification of San Giorgio Maggiore campanile"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/San_Servolo",
+   "what_it_supports": "Coordinates and location of San Servolo in the Venetian Lagoon"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Columns_of_San_Marco_and_San_Todaro",
+   "what_it_supports": "Location of the Column of Saint Mark in the Piazzetta"
+  }
+ ],
+ "why_undatable": "The place is clear, but the canvas has no recorded date we could rely on, and views like this were painted for decades.",
+ "artist_dates": "1809-1866",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

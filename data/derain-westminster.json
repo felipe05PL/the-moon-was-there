@@ -1,0 +1,131 @@
+{
+ "id": "derain-westminster",
+ "wikidata": "Q61653017",
+ "title": "Westminster",
+ "artist": "Andre Derain",
+ "year_text": "1906 (input lists 1905; Centre Pompidou dates it 1906)",
+ "museum": "Centre Pompidou (Musée national d'art moderne, Paris; on deposit at Musée de l'Annonciade, Saint-Tropez)",
+ "page_url": "https://www.wikidata.org/wiki/Q61653017",
+ "image": {
+  "commons_file": "Londres, Westminster par André Derain.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Londres,_Westminster_par_André_Derain.jpg",
+  "licence": "Public domain",
+  "credit": "Centre Pompidou (Musée national d'art moderne, Paris; on deposit at Musée de l'Annonciade, Saint-Tropez), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Andre Derain painted this vivid Fauvist view of the Palace of Westminster (1906, Centre Pompidou / Musée de l'Annonciade) on commission from Ambroise Vollard during or after his 1906-1907 London trips. Because his exact spot along Albert Embankment is unknown (creating a +/-22 deg azimuth swing) and the divisionist Sun and towering silhouette are heavily stylized and likely studio-finished, the sky cannot be reliably dated.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small bright white-yellow circular disc ringed in dark red right at the top frame edge (between Victoria Tower and Central Tower), surrounded by radiating divisionist/Fauve dashes and paired with a bold vertical band of orange-spotted reflection in the Thames below; stylized Fauvist Sun (could not be dated geometrically without risking severe artistic distortion)."
+ },
+ "site": {
+  "place": "Albert Embankment (south bank opposite Palace of Westminster, between Lambeth Palace and St Thomas' Hospital), London",
+  "observer": {
+   "lat": 51.4985,
+   "lon": -0.1194,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The low river-level foreground with barges, Victoria Tower Gardens trees at left, Victoria Tower at center, and Central Tower at right (with Westminster Bridge out of frame) places Derain along the Albert Embankment, as noted in scholarship on his Vollard London commission; however, his exact spot along this ~350 m stretch is undocumented.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q61653017",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1018
+  ],
+  "target": {
+   "x": 985.0,
+   "y": 23.9
+  },
+  "horizon_y": 668.1,
+  "azimuth": 278.0,
+  "azimuth_err": 22.0,
+  "how": "Because the exact vantage point along Albert Embankment is unknown, shifting 350 m north-south along the riverfront (from 51.5000, -0.1188 near north St Thomas' to 51.4968, -0.1201 near Lambeth Palace) moves the implied Sun azimuth (interpolated at x=197 between Victoria Tower x=145 and Central Tower x=223) all the way from ~256 deg to ~306 deg. Midpoint ~278 +/- 22 deg is far too wide for reliable dating.",
+  "altitude": 20.0,
+  "altitude_err": 8.0,
+  "landmarks": [
+   {
+    "name": "Victoria Tower (Palace of Westminster)",
+    "x": 725.0,
+    "y": 103.4,
+    "height": 98.5,
+    "lat": 51.4983,
+    "lon": -0.1254,
+    "source": "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+   },
+   {
+    "name": "Central Tower (Palace of Westminster)",
+    "x": 1115.0,
+    "y": 282.3,
+    "height": 91.4,
+    "lat": 51.4994,
+    "lon": -0.1247,
+    "source": "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+   }
+  ]
+ },
+ "window": {
+  "start": "1906-03-01",
+  "end": "1907-02-28",
+  "why": "Ambroise Vollard commissioned Derain to paint London views in 1906; correspondence places Derain in London across three stays: early March 1906 (~10 days), late March to mid-April 1906, and late January to early February 1907. Many canvases were reworked or completed in Paris from sketchbooks before delivery to Vollard by summer 1907.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q61653017",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Centre Pompidou inventory AM 3857 P ('Londres, Westminster', 1906, oil on canvas, 81.5 x 100.5 cm, Georges Grammont bequest 1959, on deposit at Musée de l'Annonciade since 1972).",
+   "source": "https://www.wikidata.org/wiki/Q61653017",
+   "supports": {
+    "after": "1906-03-01",
+    "before": "1907-08-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Painted during or from sketches made on Derain's three documented London stays for Ambroise Vollard (March 1906, late March-mid April 1906, Jan-Feb 1907); bold non-naturalistic Fauvist colors and divisionist brushwork.",
+   "source": "https://www.wikidata.org/wiki/Q61653017",
+   "supports": {
+    "months": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "after": "1906-03-01",
+    "before": "1907-02-28"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Exact viewpoint along Albert Embankment is undocumented; a 350 m shift changes the Sun's azimuth by ~50 deg (256-306 deg).",
+  "Extreme Fauvist/divisionist stylization, non-naturalistic color, concentric starburst brushwork, and ~1.5-2x vertical exaggeration of Victoria Tower.",
+  "Many canvases in Derain's London series for Vollard were reworked or painted in Paris from sketchbooks rather than completed strictly from nature."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q61653017",
+   "what_it_supports": "Title ('Londres, Westminster'), 1906 date, Centre Pompidou AM 3857 P / Musée de l'Annonciade deposit, dimensions (81.5 x 100.5 cm)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+   "what_it_supports": "Coordinates and heights of Victoria Tower (98.5 m) and Central Tower (91.4 m)"
+  }
+ ],
+ "why_undatable": "The Sun changes direction by fifty degrees depending on where along the embankment Derain stood, and he finished many of his London pictures in Paris.",
+ "artist_dates": "1880-1954",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

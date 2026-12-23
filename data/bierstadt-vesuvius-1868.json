@@ -1,0 +1,747 @@
+{
+ "id": "bierstadt-vesuvius-1868",
+ "title": "Mount Vesuvius at Midnight",
+ "artist": "Albert Bierstadt",
+ "artist_dates": "1830-1902",
+ "year_text": "1868",
+ "museum": "The Cleveland Museum of Art",
+ "inventory": "1949.541",
+ "page_url": "https://www.clevelandart.org/art/1949.541",
+ "image": {
+  "page": "https://www.clevelandart.org/art/1949.541",
+  "licence": "CC0",
+  "credit": "Cleveland Museum of Art, 1949.541"
+ },
+ "category": "event",
+ "summary": "A night eruption with snow on the ground and a Moon half covered by cloud. The eruption began in November 1867, but no letter or newspaper found says which night, if any, Bierstadt saw it; the museum itself is not certain he did.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Disc partly hidden by cloud; it looks round but the phase cannot be measured, so none is given.",
+  "other_bodies": [],
+  "hours": [
+   23.5,
+   0.5
+  ],
+  "hours_why": "Only the title says midnight."
+ },
+ "site": {
+  "place": "Western slope of Vesuvius, towards the Observatory side",
+  "country": "Italy",
+  "observer": {
+   "lat": 40.828,
+   "lon": 14.397,
+   "eye_m": 600
+  },
+  "certainty": "weak",
+  "assumption": true,
+  "how_identified": "A jagged ridge to the left of the cone matches Monte Somma seen from the west (Phillips: Somma on the left). The coordinates are the Observatory, taken as a stand-in. The ruin is unidentified.",
+  "sources": [
+   {
+    "url": "https://darwin-online.org.uk/converted/pdf/1869_Phillips_Vesuvius_DlibD_A5514.pdf",
+    "what_it_supports": "Appearance from the west; lava on the western side",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/734210221",
+    "what_it_supports": "Observatory coordinates",
+    "seen": "API"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   901
+  ],
+  "target": {
+   "x": 1080,
+   "y": 118
+  },
+  "horizon_y": 450,
+  "horizon_how": "Guess; no true horizon visible.",
+  "azimuth": 130,
+  "azimuth_err": 45,
+  "altitude": 18,
+  "altitude_err": 10,
+  "how": "Assumed view roughly eastward; the Moon is far to the right of the cone, so towards south-east. Field of view unknown.",
+  "assumption": true
+ },
+ "window": {
+  "start": "1867-11-13",
+  "end": "1868-06-30",
+  "why": "Cone active from 12-13 November 1867 (Phillips); the large original was exhibited in London by June 1868 (Birmingham Museum of Art).",
+  "sources": [
+   {
+    "url": "https://darwin-online.org.uk/converted/pdf/1869_Phillips_Vesuvius_DlibD_A5514.pdf",
+    "what_it_supports": "Eruption chronology",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.artsbma.org/collection/mount-vesuvius-at-midnight/",
+    "what_it_supports": "January 1868 sighting and June exhibition",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+   "independent": false,
+   "supports": {
+    "months": [
+     1
+    ]
+   },
+   "source": "https://www.artsbma.org/collection/mount-vesuvius-at-midnight/"
+  },
+  {
+   "text": "He painted a large canvas in his Rome studio that season.",
+   "independent": true,
+   "source": "https://americanart.si.edu/artwork/among-sierra-nevada-california-2059"
+  },
+  {
+   "text": "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867.",
+   "independent": true,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "source": "https://darwin-online.org.uk/converted/pdf/1869_Phillips_Vesuvius_DlibD_A5514.pdf"
+  },
+  {
+   "text": "Phillips: lava covered the western side from 26 January 1868; in March the main activity moved away from that side.",
+   "independent": true,
+   "source": "https://darwin-online.org.uk/converted/pdf/1869_Phillips_Vesuvius_DlibD_A5514.pdf"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "by 1868-06",
+  "source": "https://www.artsbma.org/collection/mount-vesuvius-at-midnight/"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "Cleveland: not certain that he saw an eruption; this is a small version of a lost larger canvas.",
+ "assumptions": [
+  "Viewpoint, direction, altitude and horizon"
+ ],
+ "weak_points": [
+  "No dated document of Bierstadt in Naples found",
+  "Possibly a studio invention, including the Moon",
+  "We could not search two large newspaper archives (Library of Congress and the California Digital Newspaper Collection)"
+ ],
+ "sources": [
+  {
+   "url": "https://www.clevelandart.org/art/1949.541",
+   "what_it_supports": "Museum text, signature date 68",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.artsbma.org/collection/mount-vesuvius-at-midnight/",
+   "what_it_supports": "January 1868 claim, June exhibition, New York Herald review quote",
+   "seen": "page"
+  },
+  {
+   "url": "https://darwin-online.org.uk/converted/pdf/1869_Phillips_Vesuvius_DlibD_A5514.pdf",
+   "what_it_supports": "Eruption chronology 1867-68",
+   "seen": "page"
+  },
+  {
+   "url": "https://americanart.si.edu/artwork/among-sierra-nevada-california-2059",
+   "what_it_supports": "Rome studio",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "No letter or newspaper says which night he saw the eruption, if he did, and the Moon is half behind cloud.",
+ "res": {
+  "id": "bierstadt-vesuvius-1868",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 40.828,
+   "lon": 14.397,
+   "start": "1867-11-13",
+   "end": "1868-06-30",
+   "body": "moon",
+   "az": 130,
+   "az_tol": 45,
+   "alt": [
+    8,
+    28
+   ],
+   "phase": null,
+   "phase_tol": 20,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": [
+    23.5,
+    0.5
+   ],
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 26,
+  "n_after_clues": 3,
+  "lunations": [
+   [
+    "1868-01-13",
+    "1868-01-15",
+    "1868-01-16"
+   ]
+  ],
+  "runs": [
+   [
+    "1868-01-13",
+    "1868-01-16",
+    3
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1868-01-15",
+    "date_julian": "1868-01-03",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 102.8,
+    "alt": 15.15,
+    "sun_alt": -70.2,
+    "phase": 248.5,
+    "illum": 0.68,
+    "minutes": 58,
+    "ut_mid": "1868-01-14T23:02Z",
+    "fit": 0.49,
+    "clues_for": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1868-01-13",
+    "date_julian": "1868-01-01",
+    "lmt_start": "23:32",
+    "lmt_mid": "23:48",
+    "lmt_end": "00:04",
+    "az": 106.1,
+    "alt": 25.07,
+    "sun_alt": -70.0,
+    "phase": 235.5,
+    "illum": 0.78,
+    "minutes": 34,
+    "ut_mid": "1868-01-13T22:50Z",
+    "fit": 0.57,
+    "clues_for": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1868-01-16",
+    "date_julian": "1868-01-04",
+    "lmt_start": "00:26",
+    "lmt_mid": "00:28",
+    "lmt_end": "00:28",
+    "az": 102.7,
+    "alt": 8.5,
+    "sun_alt": -69.8,
+    "phase": 261.2,
+    "illum": 0.58,
+    "minutes": 4,
+    "ut_mid": "1868-01-15T23:30Z",
+    "fit": 0.95,
+    "clues_for": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1868-04-11",
+    "date_julian": "1868-03-30",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 133.0,
+    "alt": 17.69,
+    "sun_alt": -40.5,
+    "phase": 225.3,
+    "illum": 0.85,
+    "minutes": 58,
+    "ut_mid": "1868-04-10T23:02Z",
+    "fit": 0.06,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-03-13",
+    "date_julian": "1868-03-01",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 123.8,
+    "alt": 16.68,
+    "sun_alt": -51.7,
+    "phase": 233.2,
+    "illum": 0.8,
+    "minutes": 58,
+    "ut_mid": "1868-03-12T23:02Z",
+    "fit": 0.08,
+    "clues_for": [
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given."
+    ]
+   },
+   {
+    "date": "1868-06-10",
+    "date_julian": "1868-05-29",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 125.9,
+    "alt": 13.02,
+    "sun_alt": -25.7,
+    "phase": 232.1,
+    "illum": 0.81,
+    "minutes": 58,
+    "ut_mid": "1868-06-09T23:02Z",
+    "fit": 0.09,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-06-09",
+    "date_julian": "1868-05-28",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 136.1,
+    "alt": 17.91,
+    "sun_alt": -25.8,
+    "phase": 221.2,
+    "illum": 0.88,
+    "minutes": 58,
+    "ut_mid": "1868-06-08T23:02Z",
+    "fit": 0.11,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-05-10",
+    "date_julian": "1868-04-28",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 140.6,
+    "alt": 19.34,
+    "sun_alt": -31.1,
+    "phase": 217.7,
+    "illum": 0.9,
+    "minutes": 58,
+    "ut_mid": "1868-05-09T23:02Z",
+    "fit": 0.14,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-05-11",
+    "date_julian": "1868-04-29",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 131.0,
+    "alt": 12.82,
+    "sun_alt": -30.9,
+    "phase": 228.9,
+    "illum": 0.83,
+    "minutes": 58,
+    "ut_mid": "1868-05-10T23:02Z",
+    "fit": 0.15,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-06-08",
+    "date_julian": "1868-05-27",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 146.9,
+    "alt": 22.37,
+    "sun_alt": -25.9,
+    "phase": 210.2,
+    "illum": 0.93,
+    "minutes": 58,
+    "ut_mid": "1868-06-07T23:02Z",
+    "fit": 0.24,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-02-13",
+    "date_julian": "1868-02-01",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 113.5,
+    "alt": 15.83,
+    "sun_alt": -62.5,
+    "phase": 241.1,
+    "illum": 0.74,
+    "minutes": 58,
+    "ut_mid": "1868-02-12T23:02Z",
+    "fit": 0.25,
+    "clues_for": [
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given."
+    ]
+   },
+   {
+    "date": "1868-02-11",
+    "date_julian": "1868-01-30",
+    "lmt_start": "23:32",
+    "lmt_mid": "23:48",
+    "lmt_end": "00:04",
+    "az": 117.4,
+    "alt": 25.25,
+    "sun_alt": -62.4,
+    "phase": 228.3,
+    "illum": 0.83,
+    "minutes": 34,
+    "ut_mid": "1868-02-11T22:50Z",
+    "fit": 0.46,
+    "clues_for": [
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given."
+    ]
+   },
+   {
+    "date": "1868-04-09",
+    "date_julian": "1868-03-28",
+    "lmt_start": "23:32",
+    "lmt_mid": "23:56",
+    "lmt_end": "00:18",
+    "az": 141.4,
+    "alt": 25.6,
+    "sun_alt": -40.8,
+    "phase": 213.3,
+    "illum": 0.92,
+    "minutes": 48,
+    "ut_mid": "1868-04-09T22:58Z",
+    "fit": 0.47,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-04-12",
+    "date_julian": "1868-03-31",
+    "lmt_start": "23:52",
+    "lmt_mid": "00:10",
+    "lmt_end": "00:28",
+    "az": 126.6,
+    "alt": 10.76,
+    "sun_alt": -40.1,
+    "phase": 237.0,
+    "illum": 0.77,
+    "minutes": 38,
+    "ut_mid": "1868-04-11T23:12Z",
+    "fit": 0.47,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-03-11",
+    "date_julian": "1868-02-28",
+    "lmt_start": "23:32",
+    "lmt_mid": "23:50",
+    "lmt_end": "00:08",
+    "az": 129.4,
+    "alt": 25.42,
+    "sun_alt": -51.9,
+    "phase": 220.8,
+    "illum": 0.88,
+    "minutes": 38,
+    "ut_mid": "1868-03-11T22:52Z",
+    "fit": 0.48,
+    "clues_for": [
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given."
+    ]
+   },
+   {
+    "date": "1868-05-09",
+    "date_julian": "1868-04-27",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 151.2,
+    "alt": 25.54,
+    "sun_alt": -31.4,
+    "phase": 206.1,
+    "illum": 0.95,
+    "minutes": 58,
+    "ut_mid": "1868-05-08T23:02Z",
+    "fit": 0.48,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-06-11",
+    "date_julian": "1868-05-30",
+    "lmt_start": "00:02",
+    "lmt_mid": "00:16",
+    "lmt_end": "00:28",
+    "az": 118.9,
+    "alt": 10.47,
+    "sun_alt": -25.5,
+    "phase": 243.1,
+    "illum": 0.73,
+    "minutes": 28,
+    "ut_mid": "1868-06-10T23:18Z",
+    "fit": 0.56,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-06-07",
+    "date_julian": "1868-05-26",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 158.5,
+    "alt": 26.21,
+    "sun_alt": -25.9,
+    "phase": 199.1,
+    "illum": 0.97,
+    "minutes": 58,
+    "ut_mid": "1868-06-06T23:02Z",
+    "fit": 0.61,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-03-14",
+    "date_julian": "1868-03-02",
+    "lmt_start": "00:08",
+    "lmt_mid": "00:18",
+    "lmt_end": "00:28",
+    "az": 120.2,
+    "alt": 9.62,
+    "sun_alt": -51.4,
+    "phase": 245.3,
+    "illum": 0.71,
+    "minutes": 22,
+    "ut_mid": "1868-03-13T23:20Z",
+    "fit": 0.68,
+    "clues_for": [
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given."
+    ]
+   },
+   {
+    "date": "1867-12-17",
+    "date_julian": "1867-12-05",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:28",
+    "az": 92.9,
+    "alt": 14.95,
+    "sun_alt": -72.4,
+    "phase": 255.0,
+    "illum": 0.63,
+    "minutes": 58,
+    "ut_mid": "1867-12-16T23:02Z",
+    "fit": 0.72,
+    "clues_for": [
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given."
+    ]
+   },
+   {
+    "date": "1867-12-15",
+    "date_julian": "1867-12-03",
+    "lmt_start": "23:32",
+    "lmt_mid": "23:48",
+    "lmt_end": "00:04",
+    "az": 96.5,
+    "alt": 24.98,
+    "sun_alt": -72.3,
+    "phase": 241.8,
+    "illum": 0.74,
+    "minutes": 34,
+    "ut_mid": "1867-12-15T22:50Z",
+    "fit": 0.74,
+    "clues_for": [
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given."
+    ]
+   },
+   {
+    "date": "1868-05-12",
+    "date_julian": "1868-04-30",
+    "lmt_start": "00:12",
+    "lmt_mid": "00:20",
+    "lmt_end": "00:28",
+    "az": 125.4,
+    "alt": 9.24,
+    "sun_alt": -30.3,
+    "phase": 240.1,
+    "illum": 0.75,
+    "minutes": 18,
+    "ut_mid": "1868-05-11T23:22Z",
+    "fit": 0.76,
+    "clues_for": [],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given.",
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ]
+   },
+   {
+    "date": "1868-02-14",
+    "date_julian": "1868-02-02",
+    "lmt_start": "00:20",
+    "lmt_mid": "00:24",
+    "lmt_end": "00:28",
+    "az": 112.0,
+    "alt": 8.92,
+    "sun_alt": -62.2,
+    "phase": 253.5,
+    "illum": 0.64,
+    "minutes": 10,
+    "ut_mid": "1868-02-13T23:26Z",
+    "fit": 0.84,
+    "clues_for": [
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given."
+    ]
+   },
+   {
+    "date": "1867-11-16",
+    "date_julian": "1867-11-04",
+    "lmt_start": "23:32",
+    "lmt_mid": "23:48",
+    "lmt_end": "00:04",
+    "az": 89.7,
+    "alt": 24.96,
+    "sun_alt": -67.8,
+    "phase": 247.0,
+    "illum": 0.7,
+    "minutes": 34,
+    "ut_mid": "1867-11-16T22:50Z",
+    "fit": 0.87,
+    "clues_for": [
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given."
+    ]
+   },
+   {
+    "date": "1867-11-18",
+    "date_julian": "1867-11-06",
+    "lmt_start": "00:00",
+    "lmt_mid": "00:14",
+    "lmt_end": "00:28",
+    "az": 87.3,
+    "alt": 17.79,
+    "sun_alt": -67.2,
+    "phase": 260.4,
+    "illum": 0.58,
+    "minutes": 30,
+    "ut_mid": "1867-11-17T23:16Z",
+    "fit": 0.9,
+    "clues_for": [
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given."
+    ]
+   },
+   {
+    "date": "1867-12-18",
+    "date_julian": "1867-12-06",
+    "lmt_start": "00:28",
+    "lmt_mid": "00:28",
+    "lmt_end": "00:28",
+    "az": 92.7,
+    "alt": 8.11,
+    "sun_alt": -71.2,
+    "phase": 267.9,
+    "illum": 0.52,
+    "minutes": 2,
+    "ut_mid": "1867-12-17T23:30Z",
+    "fit": 0.99,
+    "clues_for": [
+     "Snow on the foreground: winter. Phillips reports snow on the mountain with lava flows before 14 December 1867."
+    ],
+    "clues_against": [
+     "Birmingham Museum of Art: Bierstadt left London in late 1867 and saw the eruption in January 1868; no primary source given."
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 55,
+   "expected_by_chance": 18.09,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.63,
+  "confidence": "undatable"
+ }
+}

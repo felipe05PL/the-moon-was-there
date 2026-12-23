@@ -1,0 +1,119 @@
+{
+ "id": "martin-the-church-of-dalbade-in-toulouse",
+ "wikidata": null,
+ "title": "The Church of La Dalbade, Toulouse",
+ "artist": "Henri Martin",
+ "year_text": "None",
+ "museum": null,
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Standing on the left bank of the Garonne north of Toulouse's Pont-Neuf, Henri Martin painted a glowing orange full Moon rising beside the towering spire of Notre-Dame de la Dalbade. Although the intact spire proves the scene predates its collapse on 11 April 1926, the undated quarter-century window allows far too many matching moonrises to pinpoint a specific night.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Low warm yellow-orange round full disc to the left of the Dalbade spire in a pale lavender-grey twilight sky, casting a pink-orange vertical reflection on the Garonne. Looking southeast at ~127°, this is most likely a rising full Moon at dusk (matching companion wa0003_7758), though a very low winter sunrise cannot be completely excluded on color alone. The 256x256 WikiArt image is vertically compressed from a ~55x37.7 cm portrait panel (the disc measures ~16 px wide by ~11 px tall).",
+  "phase": "full"
+ },
+ "site": {
+  "place": "West (left) bank of the Garonne at Port Viguerie, below Hôtel-Dieu Saint-Jacques, north of Pont-Neuf, Toulouse, France",
+  "observer": {
+   "lat": 43.6008,
+   "lon": 1.4375,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Standing on the sloping west riverbank immediately downstream (north) of Pont-Neuf looking SE puts the grassy/gravel left bank in the right foreground, the Garonne on the left, Pont-Neuf's distinctive oculi-pierced arches spanning the middle ground, and Notre-Dame de la Dalbade rising just right of the main central arch (~132°), matching the exact alignment in the painting.",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Pont-Neuf_de_Toulouse",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 31,
+   "y": 41
+  },
+  "horizon_y": 100,
+  "azimuth": 127.0,
+  "azimuth_err": 10.0,
+  "how": "From Port Viguerie (~43.6008, 1.4375), Notre-Dame de la Dalbade lies at 132.3° (dist ~545 m) and the center of Pont-Neuf's main arch at 130.2°. Both pier-to-pier spacing (102 px ≈ 8.7° -> 0.085°/px) and the Dalbade spire height (81 m, 9.1° over 83 px vertically -> ~0.075°/px horizontally after accounting for the 1.46x portrait squash) give ~0.080°/px horizontally. The disc (x=31) sits 63 px (~5.0°) left of the spire (x=94), yielding ~127° ± 10° (allowing ±100 m along the bank and image distortion).",
+  "altitude": 6.5,
+  "altitude_err": 2.5,
+  "landmarks": [
+   {
+    "name": "Église Notre-Dame de la Dalbade spire apex (pre-1926)",
+    "x": 94,
+    "y": 17,
+    "height": 223,
+    "lat": 43.5975,
+    "lon": 1.4425,
+    "source": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame_de_la_Dalbade"
+   },
+   {
+    "name": "Pont-Neuf de Toulouse (central main arch)",
+    "x": 74,
+    "y": 96,
+    "height": 152,
+    "lat": 43.59944,
+    "lon": 1.43972,
+    "source": "https://fr.wikipedia.org/wiki/Pont-Neuf_de_Toulouse"
+   }
+  ]
+ },
+ "window": {
+  "start": "1900-01-01",
+  "end": "1926-04-11",
+  "why": "Undated oil-on-board study in Martin's mature Divisionist style, associated with his Toulouse/Capitole Garonne views starting around 1900; the 81 m spire of Notre-Dame de la Dalbade shown intact collapsed on the night of 11–12 April 1926 and was never rebuilt.",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame_de_la_Dalbade",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The 81-meter brick spire of Notre-Dame de la Dalbade is intact; it collapsed on the night of 11–12 April 1926 and was never rebuilt.",
+   "source": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame_de_la_Dalbade",
+   "supports": {
+    "before": "1926-04-11"
+   },
+   "independent": true
+  },
+  {
+   "text": "Green grass on the foreground riverbank and relatively low Garonne water level with exposed gravel bank.",
+   "source": "https://fr.wikipedia.org/wiki/Pont-Neuf_de_Toulouse",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No specific year or exhibition date is recorded for this private-collection study, leaving a ~26-year window (c. 1900–1926) with dozens of compatible moonrises.",
+  "Warm orange color at ~127° leaves a slight ambiguity between a rising full Moon and a winter sunrise.",
+  "The 256x256 WikiArt image is strongly compressed vertically from a portrait panel (~55x37.7 cm)."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://fr.wikipedia.org/wiki/%C3%89glise_Notre-Dame_de_la_Dalbade",
+   "what_it_supports": "Coordinates (43°35′51″N 1°26′33″E), 81 m spire height, and collapse date (night of 11–12 April 1926)"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pont-Neuf_de_Toulouse",
+   "what_it_supports": "Coordinates (43°35′58″N 1°26′23″E) and bridge architecture"
+  }
+ ],
+ "why_undatable": "The church spire and the Pont-Neuf give the Moon's direction, but Henri Martin painted Toulouse for a quarter of a century and nobody recorded the year.",
+ "artist_dates": "1860-1943",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

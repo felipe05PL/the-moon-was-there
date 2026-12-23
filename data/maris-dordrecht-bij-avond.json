@@ -1,0 +1,103 @@
+{
+ "id": "maris-dordrecht-bij-avond",
+ "wikidata": "Q17328029",
+ "title": "Dordrecht in the Evening",
+ "artist": "Jacob Maris",
+ "year_text": "1870 1899",
+ "museum": "Rijksmuseum, Amsterdam",
+ "page_url": "https://www.rijksmuseum.nl/en/collection/SK-A-2273",
+ "image": {
+  "commons_file": "Dordrecht bij avond Rijksmuseum SK-A-2273.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dordrecht_bij_avond_Rijksmuseum_SK-A-2273.jpeg",
+  "licence": "Public domain",
+  "credit": "Rijksmuseum, Amsterdam, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Jacob Maris painted this atmospheric twilight view of Dordrecht (Rijksmuseum SK-A-2273, undated c. 1870–1899) in his Hague studio from memory and imagination, freely combining Dutch harbor motifs rather than recording a real evening sky. Both his studio practice and the 30-year undated window rule out astronomical dating.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Thin pale crescent Moon lit along its lower/lower-left rim high in the upper-left olive-grey evening sky beside a ship's rigging and the silhouetted tower of the Grote Kerk in Dordrecht.",
+  "phase": "crescent_waxing"
+ },
+ "site": {
+  "place": "Dordrecht, Netherlands (composed in Jacob Maris's studio in The Hague)",
+  "observer": {
+   "lat": 51.81,
+   "lon": 4.67,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Evokes the unfinished 65 m tower of Dordrecht's Grote Kerk beside a snowy harbor and drawbridges, but Jacob Maris famously composed his Hague School townscapes in his studio from memory and imagination rather than strict topography.",
+  "sources": [
+   {
+    "url": "https://nl.wikipedia.org/wiki/Jacob_Maris",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1230
+  ],
+  "target": {
+   "x": 294.4,
+   "y": 110.2
+  },
+  "horizon_y": 896.9,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Studio imaginative cityscape ('Waarom zou ik zelf mijn eigen steden niet mogen bouwen?', quoted by Théophile de Bock); not a reliable topographical or astronomical observation.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1870-01-01",
+  "end": "1899-12-31",
+  "why": "Undated oil on canvas (45.5 x 47.5 cm, Rijksmuseum SK-A-2273), broadly catalogued by the museum as c. 1870–1899.",
+  "sources": [
+   {
+    "url": "https://www.rijksmuseum.nl/en/collection/SK-A-2273",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Snow-dusted harbor quay suggests a winter mood, though the work is a studio composition spanning an undated 30-year catalog range (1870–1899).",
+   "source": "https://www.rijksmuseum.nl/en/collection/SK-A-2273",
+   "supports": {
+    "months": [
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Jacob Maris explicitly painted his Hague School townscapes in his studio from memory and invention rather than on-site topographical accuracy.",
+  "Undated canvas spanning nearly thirty years (1870–1899)."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.rijksmuseum.nl/en/collection/SK-A-2273",
+   "what_it_supports": "Rijksmuseum catalogue record SK-A-2273, title, dimensions (45.5 x 47.5 cm), and c. 1870–1899 dating"
+  },
+  {
+   "url": "https://nl.wikipedia.org/wiki/Jacob_Maris",
+   "what_it_supports": "Jacob Maris's biography, Hague School studio practice, and Théophile de Bock quote on inventing townscape architecture in the studio"
+  }
+ ],
+ "why_undatable": "The museum can only say 1870 to 1899. A crescent returns every month for all those years.",
+ "artist_dates": "1837-1899",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

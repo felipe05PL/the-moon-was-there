@@ -1,0 +1,81 @@
+{
+ "id": "van-gogh-road-cypress-star",
+ "published_id": "van-gogh-road-with-cypress-and-star-1890",
+ "wikidata": "Q5930190",
+ "artist": "Vincent van Gogh",
+ "title": "Road with Cypress and Star",
+ "artist_dates": "1853-1890",
+ "year_text": "May 1890",
+ "museum": "Kröller-Müller Museum, Otterlo",
+ "date": "1890-04-20",
+ "headline": "19 or 20 April 1890",
+ "summary": "A thin Moon on one side of the cypress, a bright star and a faint one on the other. Venus and Mercury stood close together in the evening sky of April 1890, and on the 20th a very thin Moon joined them. Van Gogh painted it weeks later, and the pattern is reversed left to right.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk"
+ },
+ "site": {
+  "place": "Saint-Rémy-de-Provence, France",
+  "observer": {
+   "lat": 43.777,
+   "lon": 4.834
+  },
+  "certainty": "probable",
+  "how_identified": "The asylum at Saint-Rémy, where Van Gogh lived until 16 May 1890.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1890-04-20T18:59Z",
+  "lat": 43.777,
+  "lon": 4.834,
+  "ground": "land",
+  "fov": 26,
+  "caption": "The evening sky over Saint-Rémy on 20 April 1890: the Moon, Venus and Mercury within 7° of each other.",
+  "az": 284,
+  "alt": 10
+ },
+ "clues": [
+  {
+   "text": "20 April, 7.19 pm: Moon 2% lit, 8° up; Venus 8° up, 4° to its right; Mercury 6° up."
+  },
+  {
+   "text": "19 April at the same time: the Moon had already set, 3° below the horizon. On our figures the 20th fits and the 19th does not."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "Painted from memory about three weeks later.",
+  "The real Moon stood to the left of the planets. In the painting it is on the right.",
+  "We have not read the 1988 article itself."
+ ],
+ "already_dated": {
+  "by": "D. W. Olson and R. L. Doescher, Sky & Telescope, October 1988; F. Corbelli (2024)",
+  "result": "19 April 1890 (Olson, as quoted by others); 20 April 1890 (Corbelli)"
+ },
+ "image": {
+  "commons_file": "Vincent van Gogh - Road with Cypress and Star - c. 12-15 May 1890.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Road_with_Cypress_and_Star_-_c._12-15_May_1890.jpg",
+  "licence": "Public domain",
+  "credit": "Kröller-Müller Museum, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star",
+   "what_it_supports": "20 April conjunction, painted May",
+   "seen": "opened"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2411.16320",
+   "what_it_supports": "Corbelli's 20 April reconstruction, RM23 quote",
+   "seen": "opened"
+  },
+  {
+   "url": "https://www.toledoblade.com/Print-Furniture/2001/04/23/Wishing-on-Van-Gogh-s-star.print",
+   "what_it_supports": "mentions April 1890; names Mars with Venus, apparently an error",
+   "seen": "opened"
+  }
+ ],
+ "res": null
+}

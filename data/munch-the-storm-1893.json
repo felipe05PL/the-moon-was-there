@@ -1,0 +1,66 @@
+{
+ "id": "munch-the-storm-1893",
+ "published_id": "munch-the-storm-1893",
+ "wikidata": "Q18752525",
+ "artist": "Edvard Munch",
+ "title": "The Storm",
+ "artist_dates": "1863-1944",
+ "year_text": "1893",
+ "museum": "Museum of Modern Art, New York",
+ "date": "1893-08-19",
+ "headline": "19 August 1893, about 9.15 pm",
+ "summary": "A single star shines at the upper right, above the lit windows of the Grand Hotel. An Oslo newspaper reported a violent thunderstorm on 19 August 1893, and an eyewitness wrote that Munch painted this the day after such a change in the weather. Donald Olson's team took the star for Arcturus. In our program Arcturus was 25° up in the west at that hour.",
+ "sky": {
+  "body": "none",
+  "light": "dusk"
+ },
+ "site": {
+  "place": "Åsgårdstrand, Norway",
+  "observer": {
+   "lat": 59.35,
+   "lon": 10.471
+  },
+  "certainty": "sure",
+  "how_identified": "The building is the Grand Hotel, according to Olson's team.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1893-08-19T20:33Z",
+  "lat": 59.35,
+  "lon": 10.471,
+  "ground": "land",
+  "fov": 60,
+  "caption": "The western sky over Åsgårdstrand on 19 August 1893 at 9.15 pm. Look for Arcturus.",
+  "az": 267,
+  "alt": 14
+ },
+ "clues": [
+  {
+   "text": "Arcturus: azimuth 267°, 25° up, at 9.15 pm. The Sun was 10° below the horizon."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "A single star has no neighbours to confirm it."
+ ],
+ "already_dated": {
+  "by": "Donald W. Olson and colleagues, Texas State University, Griffith Observer, August 2009",
+  "result": "19 August 1893, about 9.15 pm"
+ },
+ "image": {
+  "commons_file": "Edvard Munch - The storm (1893).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_storm_(1893).jpg",
+  "licence": "Public domain",
+  "credit": "Museum of Modern Art, New York, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://www.smithsonianmag.com/science-nature/forensic-astronomer-tackles-three-more-munch-paintings-14643438/",
+   "what_it_supports": "date, time, Arcturus",
+   "seen": "snippet"
+  }
+ ],
+ "res": null
+}

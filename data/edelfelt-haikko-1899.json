@@ -1,0 +1,101 @@
+{
+ "id": "edelfelt-haikko-1899",
+ "title": "Summer Evening, Haikko Fiord",
+ "artist": "Albert Edelfelt",
+ "artist_dates": "1854–1905",
+ "year_text": "1899",
+ "museum": "Statens Museum for Kunst, Copenhagen",
+ "wikidata": "Q48448476",
+ "page_url": "https://www.wikidata.org/wiki/Q48448476",
+ "image": {
+  "commons_file": "Albert Edelfelt - Summer Evening, Haiko Fiord - DEP698 - Statens Museum for Kunst.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Summer_Evening,_Haiko_Fiord_-_DEP698_-_Statens_Museum_for_Kunst.jpg",
+  "licence": "Public domain (artist died 1905)",
+  "credit": "Statens Museum for Kunst, via Wikimedia Commons"
+ },
+ "inventory": "DEP698",
+ "category": "undatable",
+ "summary": "A half Moon over the Haikko fiord in the summer of 1899. We could not find the hill he painted from, so the direction is a guess, and 14 evenings from May to September fit.",
+ "sky": {
+  "body": "moon",
+  "phase": "half_waxing",
+  "light": "sunset",
+  "lit_side": "right",
+  "why_phase": "About half the disc lit, on the right; evening light on the shores.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Haikko (Haiko), near Porvoo",
+  "country": "Finland",
+  "observer": {
+   "lat": 60.35,
+   "lon": 25.624,
+   "eye_m": 25,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "Title names the Haikko fiord. The exact hill was not found; the point is taken near Villa Haikko.",
+  "sources": [
+   {
+    "url": "https://europeana.eu/en/item/2020903/DEP698",
+    "what_it_supports": "title, date 1899, museum",
+    "seen": "snippet"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Haikko,+Porvoo",
+    "what_it_supports": "Villa Haikko and manor coordinates",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   408
+  ],
+  "target": {
+   "x": 330,
+   "y": 66
+  },
+  "horizon_y": 150,
+  "horizon_how": "far shore line seen from a height",
+  "azimuth": 190,
+  "azimuth_err": 60,
+  "altitude": 9,
+  "altitude_err": 4,
+  "assumption": true,
+  "how": "No landmarks identified. Direction assumed from the fiord opening southwards from Haikko and a waxing evening Moon; altitude from an assumed focal length of 550+-150 px at 500 px width."
+ },
+ "window": {
+  "start": "1899-05-01",
+  "end": "1899-09-30",
+  "why": "Dated 1899; summer scene at his summer home.",
+  "assumption": true,
+  "sources": [
+   "https://europeana.eu/en/item/2020903/DEP698"
+  ]
+ },
+ "clues": [],
+ "painted_from_nature": "unknown",
+ "why_nature": "Large finished view; no letter about it was found.",
+ "assumptions": [
+  "Painted May to September",
+  "Direction roughly south",
+  "Observer near Villa Haikko"
+ ],
+ "weak_points": [
+  "No day or month is written or documented.",
+  "Viewpoint and direction are not verified.",
+  "A half Moon returns every month."
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Summer_Evening,_Haiko_Fiord_-_DEP698_-_Statens_Museum_for_Kunst.jpg",
+   "what_it_supports": "image, licence, title and inscription as catalogued",
+   "seen": "page"
+  }
+ ],
+ "already_dated": null,
+ "why_undatable": "A half Moon over the Haikko fiord in the summer of 1899. We could not find the hill he painted from, so the direction is a guess, and 14 evenings from May to September fit.",
+ "res": null
+}

@@ -1,0 +1,150 @@
+{
+ "id": "sohlberg-night-rros-church",
+ "wikidata": "Q118265032",
+ "title": "Night (Røros Church)",
+ "artist": "Harald Sohlberg",
+ "year_text": "1904",
+ "museum": "Trondheim  art museum",
+ "page_url": "https://trondheimkunstmuseum.no/en/harald-sohlberg",
+ "image": {
+  "commons_file": "Harald Sohlberg - Natt (Røros kirke) - TKM-143-1904 - Trondheim kunstmuseum (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Harald_Sohlberg_-_Natt_(Røros_kirke)_-_TKM-143-1904_-_Trondheim_kunstmuseum_(cropped).jpg",
+  "licence": "Public domain",
+  "credit": "Trondheim  art museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A pale full Moon sits low beside the smelter chimney as Sohlberg looks across the Roeros churchyard at dusk. The place is clear, but his earlier sketch has no Moon, so it may not record one particular night.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Round pale disc with a faint halo just above the dark hill, right of the smelter chimney, in a blue twilight sky. No terminator; read as a low full Moon. The 1903 oil sketch of the same view has NO disc.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Churchyard of Roeros church, north-west of the church, looking south-east",
+  "observer": {
+   "lat": 62.5782,
+   "lon": 11.3864,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Smelter (chimney) lies ESE of the church (OSM); to appear left of the church and beyond it the viewer must be NW of the church, where the churchyard rises. Position within the churchyard is assumed.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/165624467",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1076
+  ],
+  "target": {
+   "x": 343.0,
+   "y": 458.0
+  },
+  "horizon_y": 530.0,
+  "azimuth": 124,
+  "azimuth_err": 15,
+  "how": "Bearing from the assumed spot to the smelter is about 115-120 deg and to the church about 141-146 deg; the disc lies a quarter of the way from chimney to church.",
+  "altitude": 4,
+  "altitude_err": 2.5,
+  "landmarks": [
+   {
+    "name": "Roeros church tower",
+    "x": 639.0,
+    "lat": 62.577375,
+    "lon": 11.387789,
+    "source": "https://www.openstreetmap.org/way/165624467"
+   },
+   {
+    "name": "Smelter (Smelthytta) chimney; position of the 1904 chimney assumed equal to the building",
+    "x": 246.0,
+    "lat": 62.577056,
+    "lon": 11.391237,
+    "source": "https://www.openstreetmap.org/way/306413367"
+   }
+  ]
+ },
+ "window": {
+  "start": "1902-06-01",
+  "end": "1904-12-31",
+  "why": "Sohlberg lived at Roeros 1902-1905; sketch dated 1903; the finished canvas is signed 'Roeros 1904' and was bought in 1904.",
+  "sources": [
+   {
+    "url": "https://nkl.snl.no/Harald_Sohlberg",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01676",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://trondheimkunstmuseum.no/en/harald-sohlberg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed 'Sohlberg Roeros 1904'; bought by Trondhjem art society in 1904",
+   "source": "https://trondheimkunstmuseum.no/en/harald-sohlberg",
+   "supports": {
+    "before": "1904-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Ground without snow, flowers blooming on the front grave",
+   "source": "https://nkl.snl.no/Harald_Sohlberg",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Sketch of the same view dated 1903 without any Moon: the disc may be an addition",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01676",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Moon absent from the 1903 sketch.",
+  "Observer spot and chimney position are assumed.",
+  "No letter giving evenings or the Moon was found."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://nkl.snl.no/Harald_Sohlberg",
+   "what_it_supports": "Roeros 1902-1905, Natt the main work"
+  },
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01676",
+   "what_it_supports": "sketch dated 1903"
+  },
+  {
+   "url": "https://trondheimkunstmuseum.no/en/harald-sohlberg",
+   "what_it_supports": "purchase 1904"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/165624467",
+   "what_it_supports": "church position"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/306413367",
+   "what_it_supports": "smelter position"
+  }
+ ],
+ "why_undatable": "The church and the smelter chimney give the direction of the low, pale Moon, but the picture took two years and 39 nights fit. An oil sketch of 1903 shows the same view with no Moon at all.",
+ "artist_dates": "1869-1935",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

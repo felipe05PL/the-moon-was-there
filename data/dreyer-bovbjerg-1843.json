@@ -1,0 +1,392 @@
+{
+ "id": "dreyer-bovbjerg-1843",
+ "wikidata": "Q140177491",
+ "title": "Moonlight. The West Coast of Jutland at Bovbjerg",
+ "artist": "Dankvart Dreyer",
+ "year_text": "1843",
+ "museum": "Hirschsprung Collection",
+ "page_url": "https://www.wikidata.org/wiki/Q140177491",
+ "image": {
+  "commons_file": "Dankvart Dreyer - Moonlight. The west coast of Jutland at Bovbjerg - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Dankvart_Dreyer_-_Moonlight._The_west_coast_of_Jutland_at_Bovbjerg_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Hirschsprung Collection, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "In 1843 Dankvart Dreyer crossed Jutland as far as the North Sea, where few Danish painters went. Here he looks south along the cliffs of Bovbjerg, with a small hazy full Moon over the water. A full Moon stands that low in the south only in the summer half of the year, and only for a few nights each month.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small hazy pale-yellow circular full Moon shining through thick brooding brownish-amber clouds high in a nocturnal sky, casting a vertical shimmering path down onto the shallow North Sea water and wet beach boulders directly below it.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Beach at the foot of Bovbjerg Klint, West Jutland, Denmark, looking south along the coast toward Trans",
+  "observer": {
+   "lat": 56.5131,
+   "lon": 8.1196,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Dankvart Dreyer visited Bovbjerg and Trans in summer 1843, sketching the west-facing Jutland cliffs looking south toward Trans (documented in his 1843 SMK studies for 'Vestkysten af Jylland ved Bovbjerg og Trans'). With the steep glacial cliff on the left and the North Sea on the right, the viewer faces south along the Bovbjerg coastline.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bovbjerg",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   916
+  ],
+  "target": {
+   "x": 852.5,
+   "y": 220.0
+  },
+  "horizon_y": 550.1,
+  "azimuth": 195.0,
+  "azimuth_err": 22.0,
+  "how": "Along West Jutland at Bovbjerg (56.5131, 8.1196), the cliff coastline runs nearly due south (~180°–188°) toward Trans Kirke (56.4978, 8.1219). The Moon (x=333) sits seaward (to the right/west) of the distant cliff ridge and possible church silhouette (x=253) and inside the outermost coastal headland edge (x=427), indicating a south-southwest bearing of roughly 195° ± 22°.",
+  "altitude": 20.0,
+  "altitude_err": 7.0
+ },
+ "window": {
+  "start": "1843-05-01",
+  "end": "1843-10-31",
+  "why": "Dankvart Dreyer traveled to Bovbjerg and Trans on the west coast of Jutland during the summer season of 1843 (inscribing related studies 'Bovbjerg ved Lemvig. D. Dreyer 1843'); the Hirschsprung painting is dated 1843.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q140177491",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dankvart_Dreyer",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The museum dates the painting 1843.",
+   "source": "https://www.wikidata.org/wiki/Q140177491",
+   "independent": true
+  },
+  {
+   "text": "Dreyer reached the west coast of Jutland on his journey of 1843.",
+   "source": "https://en.wikipedia.org/wiki/Dankvart_Dreyer",
+   "supports": {
+    "after": "1843-01-01",
+    "before": "1843-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Exact observer position along the eroding Bovbjerg beach/cliff is uncertain by several hundred meters, and the tiny church silhouette on the distant ridge (possibly Trans Kirke) is tentative at 500 px.",
+  "Without two confirmed fixed landmarks, horizontal field of view and Moon azimuth carry ±22° uncertainty.",
+  "May be a Golden Age studio nocturne reworked from Dreyer's daytime 1843 pencil studies of Bovbjerg."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q140177491",
+   "what_it_supports": "Title, 1843 date, and Hirschsprung Collection provenance"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Dankvart_Dreyer_-_Moonlight._The_west_coast_of_Jutland_at_Bovbjerg_-_Google_Art_Project.jpg",
+   "what_it_supports": "Public-domain image showing Bovbjerg cliff on left, North Sea on right, distant coastline, boulders, and hazy full Moon"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bovbjerg",
+   "what_it_supports": "Coordinates of Bovbjerg Klint/Fyr (56.5131, 8.1196), 41 m cliff height, and West Jutland coast orientation"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dankvart_Dreyer",
+   "what_it_supports": "Dreyer's 1843 Jutland journey and artistic biography"
+  }
+ ],
+ "artist_dates": "1816-1852",
+ "assumptions": [
+  "He travelled between May and October. The month of the journey is not documented in the sources we could read."
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": {
+  "id": "dreyer-bovbjerg-1843",
+  "computed_at": "2026-12-23T22:13",
+  "constraint": {
+   "lat": 56.5131,
+   "lon": 8.1196,
+   "start": "1843-05-01",
+   "end": "1843-10-31",
+   "body": "moon",
+   "az": 195.0,
+   "az_tol": 22.0,
+   "alt": [
+    13.0,
+    27.0
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 10,
+  "n_after_clues": 10,
+  "lunations": [
+   [
+    "1843-05-11",
+    "1843-05-12"
+   ],
+   [
+    "1843-07-13"
+   ],
+   [
+    "1843-08-08",
+    "1843-08-10",
+    "1843-08-11",
+    "1843-08-12"
+   ],
+   [
+    "1843-09-06",
+    "1843-09-08"
+   ],
+   [
+    "1843-10-06"
+   ]
+  ],
+  "runs": [
+   [
+    "1843-05-11",
+    "1843-05-12",
+    2
+   ],
+   [
+    "1843-07-13",
+    "1843-07-13",
+    1
+   ],
+   [
+    "1843-08-08",
+    "1843-08-12",
+    4
+   ],
+   [
+    "1843-09-06",
+    "1843-09-08",
+    2
+   ],
+   [
+    "1843-10-06",
+    "1843-10-06",
+    1
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1843-09-06",
+    "date_julian": "1843-08-25",
+    "lmt_start": "22:06",
+    "lmt_mid": "23:32",
+    "lmt_end": "00:58",
+    "az": 195.5,
+    "alt": 21.51,
+    "sun_alt": -26.4,
+    "phase": 159.2,
+    "illum": 0.97,
+    "minutes": 174,
+    "ut_mid": "1843-09-06T22:59Z",
+    "fit": 0.16,
+    "clues_for": [
+     "Dreyer reached the west coast of Jutland on his journey of 1843."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1843-08-10",
+    "date_julian": "1843-07-29",
+    "lmt_start": "23:24",
+    "lmt_mid": "00:52",
+    "lmt_end": "02:20",
+    "az": 195.4,
+    "alt": 18.38,
+    "sun_alt": -16.4,
+    "phase": 177.8,
+    "illum": 1.0,
+    "minutes": 178,
+    "ut_mid": "1843-08-10T00:19Z",
+    "fit": 0.17,
+    "clues_for": [
+     "Dreyer reached the west coast of Jutland on his journey of 1843."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1843-05-11",
+    "date_julian": "1843-04-29",
+    "lmt_start": "23:04",
+    "lmt_mid": "23:44",
+    "lmt_end": "00:24",
+    "az": 206.1,
+    "alt": 15.95,
+    "sun_alt": -15.0,
+    "phase": 152.4,
+    "illum": 0.94,
+    "minutes": 82,
+    "ut_mid": "1843-05-11T23:11Z",
+    "fit": 0.28,
+    "clues_for": [
+     "Dreyer reached the west coast of Jutland on his journey of 1843."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1843-08-11",
+    "date_julian": "1843-07-30",
+    "lmt_start": "00:10",
+    "lmt_mid": "01:34",
+    "lmt_end": "02:58",
+    "az": 195.4,
+    "alt": 23.25,
+    "sun_alt": -15.0,
+    "phase": 189.8,
+    "illum": 0.99,
+    "minutes": 170,
+    "ut_mid": "1843-08-11T01:01Z",
+    "fit": 0.32,
+    "clues_for": [
+     "Dreyer reached the west coast of Jutland on his journey of 1843."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1843-07-13",
+    "date_julian": "1843-07-01",
+    "lmt_start": "00:42",
+    "lmt_mid": "01:30",
+    "lmt_end": "02:18",
+    "az": 185.0,
+    "alt": 16.61,
+    "sun_alt": -8.9,
+    "phase": 196.2,
+    "illum": 0.98,
+    "minutes": 98,
+    "ut_mid": "1843-07-13T00:57Z",
+    "fit": 0.48,
+    "clues_for": [
+     "Dreyer reached the west coast of Jutland on his journey of 1843."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1843-09-08",
+    "date_julian": "1843-08-27",
+    "lmt_start": "23:54",
+    "lmt_mid": "00:44",
+    "lmt_end": "01:34",
+    "az": 203.9,
+    "alt": 25.15,
+    "sun_alt": -26.3,
+    "phase": 171.2,
+    "illum": 0.99,
+    "minutes": 102,
+    "ut_mid": "1843-09-08T00:11Z",
+    "fit": 0.61,
+    "clues_for": [
+     "Dreyer reached the west coast of Jutland on his journey of 1843."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1843-08-08",
+    "date_julian": "1843-07-27",
+    "lmt_start": "22:34",
+    "lmt_mid": "23:34",
+    "lmt_end": "00:32",
+    "az": 187.7,
+    "alt": 14.85,
+    "sun_alt": -16.5,
+    "phase": 165.2,
+    "illum": 0.98,
+    "minutes": 120,
+    "ut_mid": "1843-08-08T23:01Z",
+    "fit": 0.71,
+    "clues_for": [
+     "Dreyer reached the west coast of Jutland on his journey of 1843."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1843-08-12",
+    "date_julian": "1843-07-31",
+    "lmt_start": "02:48",
+    "lmt_mid": "03:08",
+    "lmt_end": "03:28",
+    "az": 210.0,
+    "alt": 25.76,
+    "sun_alt": -8.2,
+    "phase": 202.0,
+    "illum": 0.96,
+    "minutes": 42,
+    "ut_mid": "1843-08-12T02:35Z",
+    "fit": 0.77,
+    "clues_for": [
+     "Dreyer reached the west coast of Jutland on his journey of 1843."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1843-05-12",
+    "date_julian": "1843-04-30",
+    "lmt_start": "22:26",
+    "lmt_mid": "23:16",
+    "lmt_end": "00:04",
+    "az": 185.1,
+    "alt": 14.37,
+    "sun_alt": -14.3,
+    "phase": 166.2,
+    "illum": 0.99,
+    "minutes": 100,
+    "ut_mid": "1843-05-12T22:43Z",
+    "fit": 0.78,
+    "clues_for": [
+     "Dreyer reached the west coast of Jutland on his journey of 1843."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1843-10-06",
+    "date_julian": "1843-09-24",
+    "lmt_start": "23:52",
+    "lmt_mid": "00:02",
+    "lmt_end": "00:10",
+    "az": 214.7,
+    "alt": 26.16,
+    "sun_alt": -37.8,
+    "phase": 152.6,
+    "illum": 0.94,
+    "minutes": 20,
+    "ut_mid": "1843-10-05T23:29Z",
+    "fit": 0.9,
+    "clues_for": [
+     "Dreyer reached the west coast of Jutland on his journey of 1843."
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 19,
+   "expected_by_chance": 8.79,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.5,
+  "confidence": "shortlist"
+ }
+}

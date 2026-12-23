@@ -1,0 +1,142 @@
+{
+ "id": "turner-fighting-temeraire",
+ "title": "The Fighting Temeraire, tugged to her last Berth to be broken up, 1838",
+ "artist": "Joseph Mallord William Turner",
+ "artist_dates": "1775-1851",
+ "year_text": "1839",
+ "museum": "National Gallery, London",
+ "inventory": "NG524",
+ "page_url": "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire",
+ "image": {
+  "commons_file": "The Fighting Temeraire, JMW Turner, National Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg",
+  "licence": "Public domain (artwork by Turner, died 1851); check the Commons file page",
+  "credit": "J.M.W. Turner, National Gallery London, via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "The old warship was towed up the Thames on 5 and 6 September 1838. Turner set the Sun on one side and a thin young Moon on the other. On both real evenings the Moon was more than 90 percent lit and still below the horizon when the Sun went down. The Moon in the picture belongs to the story, not to the day.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waxing",
+  "light": "sunset",
+  "lit_side": "right (slightly downward, toward the Sun)",
+  "why_phase": "Thin crescent high at upper left, bright limb to the right, with a low Sun to the right: read as an evening young Moon.",
+  "other_bodies": [
+   "Sun, low disc just above the horizon at about x=1000, y=668",
+   "reflection of the Moon in the water at lower left"
+  ]
+ },
+ "site": {
+  "place": "River Thames between Sheerness and Rotherhithe (no identifiable spot)",
+  "country": "England",
+  "observer": {
+   "lat": 51.5,
+   "lon": 0.05,
+   "eye_m": 5
+  },
+  "certainty": "weak",
+  "how_identified": "The event's route only. Coordinates are a nominal point on the lower Thames (assumption); the National Gallery catalogue calls the setting unidentifiable.",
+  "sources": [
+   {
+    "url": "https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/the-fighting-temeraire",
+    "what_it_supports": "route; setting unidentifiable",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   951
+  ],
+  "target": {
+   "x": 126,
+   "y": 175
+  },
+  "horizon_y": 712,
+  "horizon_how": "Far water line",
+  "altitude": 23,
+  "altitude_err": 10,
+  "how": "Estimated from the composition assuming a horizontal field of about 55 deg (assumption). No azimuth: no landmarks. Moon is about 537 px above the horizon; Sun about 44 px above it (about 2 deg on the same assumption) and about 870 px to the right of the Moon, roughly 39 deg of horizontal angle."
+ },
+ "travel_and_sun": {
+  "painted": "The tug and ship come toward the viewer, slightly to the right; the Sun is low in the distance behind them on the picture's right, that is astern, on the ship's port quarter (reading of the image).",
+  "real": "Going up the Thames is broadly westward, so a Sun astern would be in the east. Dafforne objected to this in 1877 (quoted in the NG catalogue).",
+  "source": "https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/the-fighting-temeraire"
+ },
+ "event": {
+  "days": [
+   "1838-09-05",
+   "1838-09-06"
+  ],
+  "departure": "No documented hour found. RMG blog, seen only as a search snippet: probably shortly after dawn on 5 September.",
+  "arrival": "Estimate by van der Merwe and Robson from 1838 tide tables: off Beatson's yard about 13:00 on 6 September, secured before 15:00; high water at London Docks 15:24. An estimate, not a log.",
+  "conditions": "The same reconstruction has the tow proceeding by morning light on both days.",
+  "tugs": "Sampson and London, Thames Steam Towing Company (Shipping and Mercantile Gazette, 15 September 1838)",
+  "sale": "16 August 1838, Somerset House, to John Beatson",
+  "source": "https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/the-fighting-temeraire"
+ },
+ "window": {
+  "start": "1838-09-05",
+  "end": "1838-09-06",
+  "why": "The two documented days of the tow",
+  "sources": [
+   {
+    "url": "https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/the-fighting-temeraire",
+    "what_it_supports": "tow on 5-6 September 1838",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.rmg.co.uk/stories/blog/curatorial/towing-temeraire-drawing-rediscovered",
+    "what_it_supports": "two days, arrival about midday on the 6th",
+    "seen": "snippet"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The NG catalogue states there was a full Moon on 4 September 1838, chosen for spring tides",
+   "independent": false,
+   "supports": {
+    "after": "1838-09-04"
+   },
+   "source": "https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/the-fighting-temeraire"
+  },
+  {
+   "text": "Ship is painted with masts and rigging, but was towed stripped of them: the picture is not an eyewitness record",
+   "independent": true,
+   "source": "https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/the-fighting-temeraire"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1839 (Royal Academy spring exhibition)",
+  "source": "https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/the-fighting-temeraire"
+ },
+ "already_dated": null,
+ "painted_from_nature": "no",
+ "why_nature": "NG catalogue: probably inspired by newspaper reports; Turner usually travelled abroad in August-September and may not have seen the tow. Studio oil on a reused canvas.",
+ "assumptions": [
+  "Painted crescent read as waxing (evening)",
+  "Field of view about 55 deg",
+  "Nominal observer position"
+ ],
+ "weak_points": [
+  "Turner is not known to have watched the tow, so nobody claims he painted what he saw.",
+  "An earlier crescent, seen on another evening, could have been reused."
+ ],
+ "sources": [
+  {
+   "url": "https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/the-fighting-temeraire",
+   "what_it_supports": "tow dates, tugs, arrival estimate, masts removed, sun direction, Turner's absence",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.rmg.co.uk/stories/blog/curatorial/towing-temeraire-drawing-rediscovered",
+   "what_it_supports": "tugs, timing",
+   "seen": "snippet"
+  }
+ ],
+ "headline": "No Moon at that sunset",
+ "why_undatable": "On the two days of the tow the Moon was nearly full and had not yet risen at sunset. The thin young Moon was added.",
+ "res": null
+}

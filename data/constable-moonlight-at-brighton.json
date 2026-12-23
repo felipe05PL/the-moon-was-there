@@ -1,0 +1,109 @@
+{
+ "id": "constable-moonlight-at-brighton",
+ "wikidata": "Q119036584",
+ "title": "Moonlight at Brighton",
+ "artist": "John Constable",
+ "year_text": "1824",
+ "museum": "Manchester Art Gallery",
+ "page_url": "https://artuk.org/discover/artworks/moonlight-at-brighton-204722",
+ "image": {
+  "commons_file": "John Constable (1776-1837) (attributed to) - Moonlight at Brighton - 1909.12 - Manchester Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Constable_(1776-1837)_(attributed_to)_-_Moonlight_at_Brighton_-_1909.12_-_Manchester_Art_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Manchester Art Gallery, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "This small nocturnal marine study in Manchester Art Gallery, attributed to John Constable around 1824–1825, shows a bright full Moon breaking through horizontal cloud bands over a featureless sea. With no landmarks on the horizon, over 100 degrees of directional uncertainty, and a tentative attribution, the painting cannot be astronomically dated.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright white circular disc peeking through horizontal slate-blue and grey cloud bands well above a flat open-sea horizon, casting a vertical pale shimmer across the water directly below; clearly the Moon at night, appearing full or nearly full though partially veiled by thin cloud.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Brighton seafront, East Sussex, England (attributed; exact spot unknown)",
+  "observer": {
+   "lat": 50.8208,
+   "lon": -0.1375,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Manchester Art Gallery (acc. 1909.12) catalogues the oil-on-panel sketch only as 'attributed to' John Constable, c. 1824–1825, with no landmark or shoreline feature confirming the exact point along the coast.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Brighton",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1029
+  ],
+  "target": {
+   "x": 550.4,
+   "y": 407.0
+  },
+  "horizon_y": 742.3,
+  "azimuth": 180.0,
+  "azimuth_err": 70.0,
+  "how": "Looking out over open sea from Brighton's south-facing coast covers roughly ESE to WSW (~110°–250°); with zero coastline, piers, or headlands visible, compass direction is unconstrained.",
+  "altitude": 15.0,
+  "altitude_err": 8.0
+ },
+ "window": {
+  "start": "1824-05-01",
+  "end": "1825-12-31",
+  "why": "Catalogued as c. 1824–1825 (matching Constable's Brighton visits beginning in May 1824 for his wife Maria's health), though the attribution to Constable is uncertain.",
+  "sources": [
+   {
+    "url": "https://artuk.org/discover/artworks/moonlight-at-brighton-204722",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q119036584",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Catalogued by Manchester Art Gallery (1909.12) as 'attributed to' John Constable, c. 1824–1825, oil on panel.",
+   "source": "https://www.wikidata.org/wiki/Q119036584",
+   "supports": {
+    "after": "1824-01-01",
+    "before": "1825-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Zero landmarks: completely open sea and sky with no coastline, pier, or headland to constrain azimuth (error >70°).",
+  "Only 'attributed to' John Constable by Manchester Art Gallery, with an approximate c. 1824–1825 date range.",
+  "No independent seasonal or documentary clues to narrow which night the Moon was seen."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://artuk.org/discover/artworks/moonlight-at-brighton-204722",
+   "what_it_supports": "Art UK record for Moonlight at Brighton (Manchester Art Gallery 1909.12)"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q119036584",
+   "what_it_supports": "Wikidata record for Manchester Art Gallery 1909.12, attributed to John Constable, c. 1824–1825, oil on panel"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:John_Constable_(1776-1837)_(attributed_to)_-_Moonlight_at_Brighton_-_1909.12_-_Manchester_Art_Gallery.jpg",
+   "what_it_supports": "Image and Manchester Art Gallery attribution metadata"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Brighton",
+   "what_it_supports": "Geographic coordinates of Brighton (50.82083 N, -0.13750 E)"
+  }
+ ],
+ "why_undatable": "Only sea and sky, with nothing to give a direction. The museum is not even sure that Constable painted it.",
+ "artist_dates": "1776-1837",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

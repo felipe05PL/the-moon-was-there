@@ -1,0 +1,115 @@
+{
+ "id": "cullen-dawn-on-the-ouse-trench",
+ "wikidata": "Q76214293",
+ "title": "Dawn on the Ouse Trench",
+ "artist": "Maurice Galbraith Cullen",
+ "year_text": "1918",
+ "museum": "Canadian War Museum",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Maurice_Galbraith_Cullen_-_Dawn_on_the_Ouse_Trench_CWM_19710261-0130.jpeg",
+ "image": {
+  "commons_file": "Maurice Galbraith Cullen - Dawn on the Ouse Trench CWM 19710261-0130.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maurice_Galbraith_Cullen_-_Dawn_on_the_Ouse_Trench_CWM_19710261-0130.jpeg",
+  "licence": "Public domain",
+  "credit": "Canadian War Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Soldiers wait in a chalk trench on the Western Front as day breaks, with a few bright points low in the sky. Canadian painter Maurice Cullen was at the front from June to September 1918.",
+ "sky": {
+  "body": "stars",
+  "light": "dusk",
+  "why_phase": "Compact group of bright white dots low in a dawn sky; could equally be flares or shell bursts. [x, y, relative flux]: [327.2,447.9,0.34], [446.9,415.7,0.33], [458.5,427.1,0.38], [468.5,449.3,1.00]. A faint greenish dot at [996.2,528.5,0.05] near the horizon looks like a flare. A faint pale streak left of the dot at 447,416 (about x 415-445, y 418-432)."
+ },
+ "site": {
+  "place": "'Ouse Trench', probably east of Arras in the Cherisy-Cagnicourt sector",
+  "observer": {
+   "lat": 50.235,
+   "lon": 2.913,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The only other mention found is the 16th Battalion war diary for early September 1918 (HQ in Ouse Trench, then Cagnicourt area); Cherisy used as a stand-in point",
+  "sources": [
+   {
+    "url": "https://vault.library.uvic.ca/concern/generic_works/812c2cff-c4d1-4789-ae9c-97e40d3d7c8b",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1024
+  ],
+  "target": {
+   "x": 468.5,
+   "y": 449.3
+  },
+  "horizon_y": 552.0,
+  "azimuth": 80,
+  "azimuth_err": 45,
+  "how": "Assumption: dawn glow and a trench facing the enemy, i.e. roughly east. Not measured.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1918-06-01",
+  "end": "1918-09-30",
+  "why": "Cullen was at the front in France June to September 1918 and painted later in London from sketches",
+  "sources": [
+   {
+    "url": "https://www.biographi.ca/en/bio/cullen_maurice_galbraith_16E.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "16th Battalion diary: reserve and advanced HQ in Ouse Trench at the start of September 1918 (seen in search summary; repository has a bot check)",
+   "source": "https://vault.library.uvic.ca/concern/generic_works/812c2cff-c4d1-4789-ae9c-97e40d3d7c8b",
+   "supports": {
+    "months": [
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Signed M. Cullen, 18",
+   "source": null,
+   "independent": true
+  },
+  {
+   "text": "Painted in London from sketches made at the front",
+   "source": "https://www.biographi.ca/en/bio/cullen_maurice_galbraith_16E.html",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Trench not located on a map",
+  "Points may be flares, not stars",
+  "Studio canvas worked up from sketches",
+  "Viewing direction is a guess"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.biographi.ca/en/bio/cullen_maurice_galbraith_16E.html",
+   "what_it_supports": "Cullen in London April 1918, at the front June-September 1918"
+  },
+  {
+   "url": "https://vault.library.uvic.ca/concern/generic_works/812c2cff-c4d1-4789-ae9c-97e40d3d7c8b",
+   "what_it_supports": "Ouse Trench in 16th Battalion diary, September 1918"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ch%C3%A9risy",
+   "what_it_supports": "Cherisy coordinates"
+  }
+ ],
+ "why_undatable": "Four bright points close together at dawn. They may be stars or flares. We could not find the trench on a map.",
+ "artist_dates": "1866-1934",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

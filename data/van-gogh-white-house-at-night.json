@@ -1,0 +1,84 @@
+{
+ "id": "van-gogh-white-house-at-night",
+ "published_id": "van-gogh-white-house-at-night-1890",
+ "wikidata": "Q1171740",
+ "artist": "Vincent van Gogh",
+ "title": "White House at Night",
+ "artist_dates": "1853-1890",
+ "year_text": "June 1890",
+ "museum": "State Hermitage Museum, St Petersburg",
+ "date": "1890-06-16",
+ "headline": "16 June 1890, about 8 pm",
+ "summary": "Van Gogh painted this house in Auvers six weeks before he died. The great star above it is Venus. Donald Olson and Russell Doescher found the house, and a letter and the weather records gave them the day. In our program Venus hangs 19° up in the west as the Sun sets.",
+ "sky": {
+  "body": "venus",
+  "light": "sunset"
+ },
+ "site": {
+  "place": "Auvers-sur-Oise, France",
+  "observer": {
+   "lat": 49.0711,
+   "lon": 2.1716
+  },
+  "certainty": "sure",
+  "how_identified": "",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1890-06-16T19:51Z",
+  "lat": 49.0711,
+  "lon": 2.1716,
+  "ground": "land",
+  "fov": 60,
+  "caption": "Venus over Auvers-sur-Oise on 16 June 1890 at 8 pm local mean time.",
+  "az": 283.5,
+  "alt": 18.8
+ },
+ "clues": [
+  {
+   "text": "Venus: azimuth 284°, 19° up, magnitude -3.9. The Sun was on the horizon."
+  },
+  {
+   "text": "Venus looked much the same for weeks. The day comes from the letter and the weather, not from the sky."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "Our coordinates are those of the town, not of the house."
+ ],
+ "already_dated": {
+  "by": "D. W. Olson and R. L. Doescher, Sky & Telescope, April 2001",
+  "result": "16 June 1890, about 8 pm"
+ },
+ "image": {
+  "commons_file": "Whitehousenight.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Whitehousenight.jpg",
+  "licence": "Public domain",
+  "credit": "State Hermitage Museum, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/White_House_at_Night",
+   "what_it_supports": "date, hour, Venus",
+   "seen": "opened"
+  },
+  {
+   "url": "https://www.smithsonianmag.com/arts-culture/forensic-astronomer-solves-fine-arts-puzzles-116770403/",
+   "what_it_supports": "Olson's method",
+   "seen": "opened"
+  },
+  {
+   "url": "https://www.toledoblade.com/Print-Furniture/2001/04/23/Wishing-on-Van-Gogh-s-star.print",
+   "what_it_supports": "contemporary press account",
+   "seen": "opened"
+  }
+ ],
+ "frame": {
+  "x": 0.747,
+  "y": 0.115,
+  "hy": 0.7
+ },
+ "res": null
+}

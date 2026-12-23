@@ -1,0 +1,941 @@
+{
+ "id": "dahl-dresden-moonlight-1839",
+ "title": "View of Dresden by Moonlight (Blick auf Dresden bei Vollmondschein)",
+ "artist": "Johan Christian Dahl",
+ "artist_dates": "1788-1857",
+ "year_text": "1839",
+ "museum": "Galerie Neue Meister (Albertinum), Staatliche Kunstsammlungen Dresden",
+ "inventory": "Gal.-Nr. 2206 D",
+ "wikidata": "Q18686613",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg",
+ "image": {
+  "commons_file": "Johan Christian Dahl - View of Dresden by Moonlight - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Johan Christian Dahl, Galerie Neue Meister, Dresden (Google Art Project)"
+ },
+ "category": "site",
+ "summary": "A full Moon breaks through the clouds over Dresden, seen from the meadow on the north bank of the Elbe beside the old Augustus Bridge. Four church and castle towers are drawn so accurately that Dahl's position and the Moon's direction can be measured to about one degree. A small version of 1838 shows the Moon in the same place, so the night he remembered, if it was a real one, came before that picture.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "lit_side": "whole disc, crossed by a thin bar of cloud",
+  "why_phase": "The disc is round and bright on every side, about 19 pixels wide; the German title says full moonlight.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Neustadt bank of the Elbe, just downstream of the Augustus Bridge, Dresden",
+  "country": "Germany",
+  "observer": {
+   "lat": 51.0569,
+   "lon": 13.73795,
+   "eye_m": 110
+  },
+  "certainty": "sure",
+  "how_identified": "Resection from the painted positions and heights of four towers that can be identified without doubt. The solution falls on the north bank about 200 m west of the northern end of the Augustus Bridge, which is where the bridge, the sloping meadow and the river in the picture require it to be. The Dresden city archive describes the view in a reproduction of a Dahl moonlight painting as taken from the Königsufer, the same bank.",
+  "sources": [
+   {
+    "url": "https://archiv.dresden.de/detail.aspx?ID=361116",
+    "what_it_supports": "Dahl's 'Blick auf Dresden bei Vollmondschein' described as seen from the Königsufer, with Frauenkirche, Augustus Bridge, Hofkirche and Hausmannsturm (record of a printed reproduction; which version is not stated)",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/192544387",
+    "what_it_supports": "Position of the Augustus Bridge; today's bridge is assumed to stand on the line of the old one",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   759
+  ],
+  "target": {
+   "x": 833.5,
+   "y": 294
+  },
+  "horizon_y": 475,
+  "horizon_how": "The heights of the four towers give 463, with a spread of about 8 pixels. The far waterline suggests 480 to 495. 475 is a compromise; moving it from 463 to 495 changes the altitude by only about 1 degree.",
+  "landmarks": [
+   {
+    "name": "Frauenkirche, top of the lantern",
+    "x": 591,
+    "y": 312,
+    "lat": 51.051955,
+    "lon": 13.741586,
+    "height": 203,
+    "source": "https://www.openstreetmap.org/way/23040896 (91.4 m high; ground 112 m assumed)"
+   },
+   {
+    "name": "Kreuzkirche, tower",
+    "x": 944.5,
+    "y": 368,
+    "lat": 51.048748,
+    "lon": 13.738883,
+    "height": 207,
+    "source": "https://www.openstreetmap.org/node/248966496 (position); height about 94 m is an assumption"
+   },
+   {
+    "name": "Hofkirche (Catholic cathedral), tower",
+    "x": 1038.5,
+    "y": 217,
+    "lat": 51.053661,
+    "lon": 13.737874,
+    "height": 195,
+    "source": "https://www.openstreetmap.org/way/219674329 (position), way/14879154 (83.3 m high; ground 112 m assumed)"
+   },
+   {
+    "name": "Hausmannsturm, tower of the Residence castle",
+    "x": 1192,
+    "y": 197,
+    "lat": 51.053021,
+    "lon": 13.737043,
+    "height": 212,
+    "source": "https://www.openstreetmap.org/way/23057821 (100.3 m high; ground 112 m assumed)"
+   }
+  ],
+  "how": "Pinhole view through the four towers: Moon at azimuth 169.7, altitude 9.9; the towers fit to 0.14 degrees rms. Shifting the pixels, heights and eye level at random moves the result by about 1 degree in each."
+ },
+ "window": {
+  "start": "1837-01-01",
+  "end": "1839-12-31",
+  "why": "The canvas is dated 1839 and the earliest known version of this composition is dated 1838. The start is an assumption that leaves a year before the first version; Dahl lived in Dresden, so an earlier night cannot be ruled out.",
+  "assumption": true,
+  "sources": [
+   "https://en.wikipedia.org/wiki/View_of_Dresden_by_Moonlight",
+   "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01243b"
+  ]
+ },
+ "clues": [
+  {
+   "text": "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+   "independent": true,
+   "supports": {
+    "before": "1838-12-31"
+   },
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01243b"
+  },
+  {
+   "text": "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+   "independent": true,
+   "supports": {
+    "before": "1838-08-31"
+   },
+   "strength": "weak",
+   "assumption": true,
+   "source": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_NG.M.01243b_-_National_Museum_of_Art,_Architecture_and_Design.jpg"
+  },
+  {
+   "text": "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year.",
+   "independent": true,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "strength": "weak",
+   "assumption": true,
+   "source": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1839",
+  "source": "https://en.wikipedia.org/wiki/View_of_Dresden_by_Moonlight"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "A 78 x 130 cm canvas repeating a small picture of 1838 is studio work. The towers are accurate enough to need a careful drawing made on the spot, but no source seen says whether the Moon was drawn there too.",
+ "versions": [
+  {
+   "what": "Dresden in the Moonlight, 1823, private collection; a more distant view",
+   "url": "https://en.wikipedia.org/wiki/View_of_Dresden_by_Moonlight"
+  },
+  {
+   "what": "Dresden by Moonlight, 1827, KODE Bergen, BB.M.00393",
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Dresden_by_Moonlight_-_KODE_Art_Museums_and_Composer_Homes_-_BB.M.00393.jpg"
+  },
+  {
+   "what": "View of Dresden by Moonlight, 1838, Nasjonalmuseet Oslo, NG.M.01243b, 18.5 x 34.5 cm; same viewpoint. Measured from the same spot, the Moon is at azimuth 170.5 (error 3), altitude 7 to 11",
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01243b"
+  },
+  {
+   "what": "Dresden by Moonlight, 1841, Landesmuseum Hannover, PNM 556",
+   "url": "https://commons.wikimedia.org/wiki/File:Dahl_Dresden_02.jpg"
+  },
+  {
+   "what": "Dresden by Moonlight, 1843, KODE Bergen, RMS.M.00090; a different, more distant view with the Moon much higher",
+   "url": "https://commons.wikimedia.org/wiki/File:%27Dresden_in_Moonlight%27_by_Johan_Christian_Dahl,_Bergen_Kunstmuseum.JPG"
+  },
+  {
+   "what": "Dresden by Moonlight, 1845, Nasjonalmuseet Oslo, NG.M.01550; nearly the same composition as the 1843 picture",
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Dresden_by_Moonlight_-_Google_Art_Project.jpg"
+  }
+ ],
+ "assumptions": [
+  "The painter's eye was at about 110 m above sea level and the ground at the towers at about 112 m.",
+  "The rebuilt Frauenkirche, Hausmannsturm and Kreuzkirche tower stand where the old ones did and are about as high.",
+  "The window begins in 1837."
+ ],
+ "weak_points": [
+  "Dahl painted Dresden by moonlight many times; the Moon may have been placed over the gap between the towers for effect.",
+  "No letter, diary or museum text about the making of this picture was found. The search was cut short, and M. L. Bang's 1987 catalogue raisonné was not consulted.",
+  "The date clues rest on the smaller 1838 version, and the month on our own reading of its inscription.",
+  "The Moon is painted about twice its true size, as is usual."
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/View_of_Dresden_by_Moonlight",
+   "what_it_supports": "Date, size, museum, acquisition in 1937, 1823 version",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01243b",
+   "what_it_supports": "1838 version: date, size, inventory number, bought in 1922",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_NG.M.01243b_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+   "what_it_supports": "Image of the 1838 version with its inscription",
+   "seen": "image"
+  },
+  {
+   "url": "https://archiv.dresden.de/detail.aspx?ID=361116",
+   "what_it_supports": "View taken from the Königsufer",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_View_of_Dresden_by_Moonlight_-_Google_Art_Project.jpg",
+   "what_it_supports": "Image and licence",
+   "seen": "page"
+  }
+ ],
+ "headline": "A summer night of 1837 or 1838",
+ "margin_changes": [
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ],
+ "res": {
+  "id": "dahl-dresden-moonlight-1839",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 51.0569,
+   "lon": 13.73795,
+   "start": "1837-01-01",
+   "end": "1839-12-31",
+   "body": "moon",
+   "az": 169.7,
+   "az_tol": 5.872818744010417,
+   "alt": [
+    7.207417596432748,
+    12.592582403567253
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 169.7,
+   "alt": 9.9,
+   "az_err": 1.0,
+   "alt_err": 0.5,
+   "fit_rms_deg": 0.14,
+   "scale_px_per_deg": 16.79,
+   "field_of_view_deg": 67.3,
+   "residuals_deg": [
+    0.21,
+    0.0,
+    -0.02,
+    -0.19
+   ],
+   "n_landmarks": 4
+  },
+  "n_sky_only": 28,
+  "n_after_clues": 18,
+  "lunations": [
+   [
+    "1837-05-20",
+    "1837-05-22"
+   ],
+   [
+    "1837-06-17",
+    "1837-06-18",
+    "1837-06-20"
+   ],
+   [
+    "1837-07-16",
+    "1837-07-17"
+   ],
+   [
+    "1837-08-14"
+   ],
+   [
+    "1838-05-11",
+    "1838-05-12"
+   ],
+   [
+    "1838-06-07",
+    "1838-06-08",
+    "1838-06-10"
+   ],
+   [
+    "1838-07-05",
+    "1838-07-06",
+    "1838-07-07"
+   ],
+   [
+    "1838-08-03",
+    "1838-08-04"
+   ]
+  ],
+  "runs": [
+   [
+    "1837-05-20",
+    "1837-05-22",
+    2
+   ],
+   [
+    "1837-06-17",
+    "1837-06-20",
+    3
+   ],
+   [
+    "1837-07-16",
+    "1837-07-17",
+    2
+   ],
+   [
+    "1837-08-14",
+    "1837-08-14",
+    1
+   ],
+   [
+    "1838-05-11",
+    "1838-05-12",
+    2
+   ],
+   [
+    "1838-06-07",
+    "1838-06-10",
+    3
+   ],
+   [
+    "1838-07-05",
+    "1838-07-07",
+    3
+   ],
+   [
+    "1838-08-03",
+    "1838-08-04",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1838-05-12",
+    "date_julian": "1838-04-30",
+    "lmt_start": "00:38",
+    "lmt_mid": "01:04",
+    "lmt_end": "01:30",
+    "az": 169.6,
+    "alt": 9.79,
+    "sun_alt": -18.9,
+    "phase": 207.6,
+    "illum": 0.94,
+    "minutes": 54,
+    "ut_mid": "1838-05-12T00:09Z",
+    "fit": 0.04,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-05-22",
+    "date_julian": "1837-05-10",
+    "lmt_start": "00:20",
+    "lmt_mid": "00:46",
+    "lmt_end": "01:12",
+    "az": 169.7,
+    "alt": 10.05,
+    "sun_alt": -17.3,
+    "phase": 202.5,
+    "illum": 0.96,
+    "minutes": 54,
+    "ut_mid": "1837-05-21T23:51Z",
+    "fit": 0.06,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-06-20",
+    "date_julian": "1837-06-08",
+    "lmt_start": "00:12",
+    "lmt_mid": "00:38",
+    "lmt_end": "01:04",
+    "az": 169.5,
+    "alt": 10.09,
+    "sun_alt": -14.5,
+    "phase": 198.6,
+    "illum": 0.97,
+    "minutes": 54,
+    "ut_mid": "1837-06-19T23:43Z",
+    "fit": 0.07,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-07-05",
+    "date_julian": "1838-06-23",
+    "lmt_start": "21:12",
+    "lmt_mid": "21:40",
+    "lmt_end": "22:06",
+    "az": 169.9,
+    "alt": 9.55,
+    "sun_alt": -9.0,
+    "phase": 157.6,
+    "illum": 0.96,
+    "minutes": 56,
+    "ut_mid": "1838-07-05T20:45Z",
+    "fit": 0.11,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-06-18",
+    "date_julian": "1837-06-06",
+    "lmt_start": "23:06",
+    "lmt_mid": "23:32",
+    "lmt_end": "23:58",
+    "az": 169.7,
+    "alt": 9.49,
+    "sun_alt": -14.7,
+    "phase": 183.9,
+    "illum": 1.0,
+    "minutes": 54,
+    "ut_mid": "1837-06-18T22:37Z",
+    "fit": 0.13,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-07-16",
+    "date_julian": "1837-07-04",
+    "lmt_start": "21:50",
+    "lmt_mid": "22:16",
+    "lmt_end": "22:42",
+    "az": 169.6,
+    "alt": 9.48,
+    "sun_alt": -13.2,
+    "phase": 164.9,
+    "illum": 0.98,
+    "minutes": 54,
+    "ut_mid": "1837-07-16T21:21Z",
+    "fit": 0.13,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-06-10",
+    "date_julian": "1838-05-29",
+    "lmt_start": "00:28",
+    "lmt_mid": "00:54",
+    "lmt_end": "01:20",
+    "az": 169.6,
+    "alt": 9.44,
+    "sun_alt": -14.4,
+    "phase": 202.8,
+    "illum": 0.96,
+    "minutes": 54,
+    "ut_mid": "1838-06-09T23:59Z",
+    "fit": 0.14,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-07-07",
+    "date_julian": "1838-06-25",
+    "lmt_start": "23:16",
+    "lmt_mid": "23:42",
+    "lmt_end": "00:08",
+    "az": 169.6,
+    "alt": 10.58,
+    "sun_alt": -15.7,
+    "phase": 184.7,
+    "illum": 1.0,
+    "minutes": 54,
+    "ut_mid": "1838-07-07T22:47Z",
+    "fit": 0.21,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-06-07",
+    "date_julian": "1838-05-26",
+    "lmt_start": "22:30",
+    "lmt_mid": "22:56",
+    "lmt_end": "23:22",
+    "az": 169.8,
+    "alt": 10.65,
+    "sun_alt": -14.3,
+    "phase": 176.5,
+    "illum": 1.0,
+    "minutes": 54,
+    "ut_mid": "1838-06-07T22:01Z",
+    "fit": 0.22,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-06-08",
+    "date_julian": "1838-05-27",
+    "lmt_start": "23:26",
+    "lmt_mid": "23:54",
+    "lmt_end": "00:20",
+    "az": 169.9,
+    "alt": 9.13,
+    "sun_alt": -15.5,
+    "phase": 189.5,
+    "illum": 0.99,
+    "minutes": 56,
+    "ut_mid": "1838-06-08T22:59Z",
+    "fit": 0.24,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-07-06",
+    "date_julian": "1838-06-24",
+    "lmt_start": "22:12",
+    "lmt_mid": "22:40",
+    "lmt_end": "23:06",
+    "az": 169.8,
+    "alt": 9.08,
+    "sun_alt": -13.4,
+    "phase": 170.9,
+    "illum": 0.99,
+    "minutes": 56,
+    "ut_mid": "1838-07-06T21:45Z",
+    "fit": 0.25,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-06-17",
+    "date_julian": "1837-06-05",
+    "lmt_start": "22:02",
+    "lmt_mid": "22:28",
+    "lmt_end": "22:54",
+    "az": 169.6,
+    "alt": 11.07,
+    "sun_alt": -12.2,
+    "phase": 169.5,
+    "illum": 0.99,
+    "minutes": 54,
+    "ut_mid": "1837-06-17T21:33Z",
+    "fit": 0.35,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-07-17",
+    "date_julian": "1837-07-05",
+    "lmt_start": "22:58",
+    "lmt_mid": "23:24",
+    "lmt_end": "23:50",
+    "az": 169.7,
+    "alt": 11.29,
+    "sun_alt": -16.7,
+    "phase": 179.8,
+    "illum": 1.0,
+    "minutes": 54,
+    "ut_mid": "1837-07-17T22:29Z",
+    "fit": 0.4,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-08-04",
+    "date_julian": "1838-07-23",
+    "lmt_start": "22:02",
+    "lmt_mid": "22:24",
+    "lmt_end": "22:44",
+    "az": 169.0,
+    "alt": 12.07,
+    "sun_alt": -17.7,
+    "phase": 165.7,
+    "illum": 0.98,
+    "minutes": 44,
+    "ut_mid": "1838-08-04T21:29Z",
+    "fit": 0.64,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-05-11",
+    "date_julian": "1838-04-29",
+    "lmt_start": "23:44",
+    "lmt_mid": "00:02",
+    "lmt_end": "00:20",
+    "az": 167.8,
+    "alt": 12.12,
+    "sun_alt": -20.7,
+    "phase": 194.9,
+    "illum": 0.98,
+    "minutes": 38,
+    "ut_mid": "1838-05-10T23:07Z",
+    "fit": 0.7,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-05-20",
+    "date_julian": "1837-05-08",
+    "lmt_start": "23:20",
+    "lmt_mid": "23:32",
+    "lmt_end": "23:42",
+    "az": 166.7,
+    "alt": 12.29,
+    "sun_alt": -18.1,
+    "phase": 188.4,
+    "illum": 0.99,
+    "minutes": 24,
+    "ut_mid": "1837-05-20T22:37Z",
+    "fit": 0.81,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-08-14",
+    "date_julian": "1837-08-02",
+    "lmt_start": "21:42",
+    "lmt_mid": "21:50",
+    "lmt_end": "21:58",
+    "az": 165.9,
+    "alt": 12.29,
+    "sun_alt": -17.9,
+    "phase": 160.4,
+    "illum": 0.97,
+    "minutes": 18,
+    "ut_mid": "1837-08-14T20:55Z",
+    "fit": 0.83,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-08-03",
+    "date_julian": "1838-07-22",
+    "lmt_start": "21:48",
+    "lmt_mid": "21:50",
+    "lmt_end": "21:50",
+    "az": 175.3,
+    "alt": 10.07,
+    "sun_alt": -14.7,
+    "phase": 152.0,
+    "illum": 0.94,
+    "minutes": 4,
+    "ut_mid": "1838-08-03T20:55Z",
+    "fit": 0.88,
+    "clues_for": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838.",
+     "The Oslo version seems to be signed 'Dahl / august 1838'. This is our own reading of a worn inscription in the photograph, not a museum statement.",
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1839-07-24",
+    "date_julian": "1839-07-12",
+    "lmt_start": "21:32",
+    "lmt_mid": "22:00",
+    "lmt_end": "22:26",
+    "az": 169.9,
+    "alt": 9.9,
+    "sun_alt": -13.3,
+    "phase": 160.5,
+    "illum": 0.97,
+    "minutes": 56,
+    "ut_mid": "1839-07-24T21:05Z",
+    "fit": 0.03,
+    "clues_for": [
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838."
+    ]
+   },
+   {
+    "date": "1839-05-28",
+    "date_julian": "1839-05-16",
+    "lmt_start": "23:06",
+    "lmt_mid": "23:32",
+    "lmt_end": "23:58",
+    "az": 169.6,
+    "alt": 10.28,
+    "sun_alt": -16.7,
+    "phase": 185.6,
+    "illum": 1.0,
+    "minutes": 54,
+    "ut_mid": "1839-05-28T22:37Z",
+    "fit": 0.12,
+    "clues_for": [
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838."
+    ]
+   },
+   {
+    "date": "1839-06-25",
+    "date_julian": "1839-06-13",
+    "lmt_start": "21:52",
+    "lmt_mid": "22:18",
+    "lmt_end": "22:44",
+    "az": 169.6,
+    "alt": 9.35,
+    "sun_alt": -11.5,
+    "phase": 167.1,
+    "illum": 0.99,
+    "minutes": 54,
+    "ut_mid": "1839-06-25T21:23Z",
+    "fit": 0.17,
+    "clues_for": [
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838."
+    ]
+   },
+   {
+    "date": "1839-06-26",
+    "date_julian": "1839-06-14",
+    "lmt_start": "22:46",
+    "lmt_mid": "23:14",
+    "lmt_end": "23:40",
+    "az": 169.9,
+    "alt": 9.24,
+    "sun_alt": -14.3,
+    "phase": 179.2,
+    "illum": 1.0,
+    "minutes": 56,
+    "ut_mid": "1839-06-26T22:19Z",
+    "fit": 0.21,
+    "clues_for": [
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838."
+    ]
+   },
+   {
+    "date": "1839-06-28",
+    "date_julian": "1839-06-16",
+    "lmt_start": "23:44",
+    "lmt_mid": "00:10",
+    "lmt_end": "00:36",
+    "az": 169.8,
+    "alt": 10.72,
+    "sun_alt": -15.0,
+    "phase": 191.5,
+    "illum": 0.99,
+    "minutes": 54,
+    "ut_mid": "1839-06-27T23:15Z",
+    "fit": 0.24,
+    "clues_for": [
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838."
+    ]
+   },
+   {
+    "date": "1839-05-30",
+    "date_julian": "1839-05-18",
+    "lmt_start": "23:58",
+    "lmt_mid": "00:26",
+    "lmt_end": "00:52",
+    "az": 169.9,
+    "alt": 9.13,
+    "sun_alt": -16.5,
+    "phase": 197.4,
+    "illum": 0.98,
+    "minutes": 56,
+    "ut_mid": "1839-05-29T23:31Z",
+    "fit": 0.25,
+    "clues_for": [
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838."
+    ]
+   },
+   {
+    "date": "1839-06-24",
+    "date_julian": "1839-06-12",
+    "lmt_start": "21:12",
+    "lmt_mid": "21:32",
+    "lmt_end": "21:52",
+    "az": 171.0,
+    "alt": 11.15,
+    "sun_alt": -7.9,
+    "phase": 155.3,
+    "illum": 0.95,
+    "minutes": 42,
+    "ut_mid": "1839-06-24T20:37Z",
+    "fit": 0.33,
+    "clues_for": [
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838."
+    ]
+   },
+   {
+    "date": "1839-05-01",
+    "date_julian": "1839-04-19",
+    "lmt_start": "00:20",
+    "lmt_mid": "00:46",
+    "lmt_end": "01:12",
+    "az": 169.7,
+    "alt": 11.81,
+    "sun_alt": -22.8,
+    "phase": 204.0,
+    "illum": 0.96,
+    "minutes": 54,
+    "ut_mid": "1839-04-30T23:51Z",
+    "fit": 0.56,
+    "clues_for": [
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838."
+    ]
+   },
+   {
+    "date": "1839-07-25",
+    "date_julian": "1839-07-13",
+    "lmt_start": "22:30",
+    "lmt_mid": "22:46",
+    "lmt_end": "23:02",
+    "az": 167.4,
+    "alt": 12.09,
+    "sun_alt": -16.6,
+    "phase": 173.0,
+    "illum": 1.0,
+    "minutes": 34,
+    "ut_mid": "1839-07-25T21:51Z",
+    "fit": 0.7,
+    "clues_for": [
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838."
+    ]
+   },
+   {
+    "date": "1839-05-27",
+    "date_julian": "1839-05-15",
+    "lmt_start": "22:18",
+    "lmt_mid": "22:26",
+    "lmt_end": "22:32",
+    "az": 165.9,
+    "alt": 12.33,
+    "sun_alt": -14.4,
+    "phase": 173.8,
+    "illum": 1.0,
+    "minutes": 16,
+    "ut_mid": "1839-05-27T21:31Z",
+    "fit": 0.85,
+    "clues_for": [
+     "Trees in full leaf, horses being watered or washed in the river and people sitting outdoors at night suggest the warm half of the year."
+    ],
+    "clues_against": [
+     "The Oslo version dated 1838 already has the same viewpoint and the Moon in the same place, so the night seen was before the end of 1838."
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 176,
+   "expected_by_chance": 19.49,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 3.0,
+  "confidence": "shortlist"
+ }
+}

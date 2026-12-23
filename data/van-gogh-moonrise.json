@@ -1,0 +1,336 @@
+{
+ "id": "van-gogh-moonrise",
+ "title": "Landscape with Wheat Sheaves and Rising Moon (Moonrise)",
+ "artist": "Vincent van Gogh",
+ "year_text": "1889",
+ "category": "published",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night"
+ },
+ "site": {
+  "place": "Saint-Paul asylum, Saint-Rémy-de-Provence",
+  "observer": {
+   "lat": 43.783,
+   "lon": 4.834,
+   "eye_m": 3
+  },
+  "certainty": "sure"
+ },
+ "view": {
+  "azimuth": 126,
+  "azimuth_err": 1,
+  "altitude": 4.6,
+  "altitude_err": 0.7
+ },
+ "window": {
+  "start": "1889-05-08",
+  "end": "1890-05-16",
+  "why": "Van Gogh's stay at the asylum"
+ },
+ "clues": [
+  {
+   "text": "Cut wheat in stacks: harvest is over, not yet cleared",
+   "independent": true,
+   "supports": {
+    "months": [
+     6,
+     7
+    ]
+   }
+  }
+ ],
+ "published_id": "van-gogh-moonrise-1889",
+ "museum": "Kröller-Müller Museum, Otterlo",
+ "artist_dates": "1853–1890",
+ "image": {
+  "page": "https://commons.wikimedia.org/wiki/File:Evening_landscape_at_moonrise_-_Van_Gogh.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Kröller-Müller Museum, Otterlo. Photo: GoldenArtists, via Wikimedia Commons"
+ },
+ "summary": "A swollen orange Moon climbs over the hills behind the asylum wall while the cut wheat stands in stacks. Donald Olson and colleagues measured the spot in Saint-Rémy and found the night. Our engine, given only their measurements, finds it again.",
+ "already_dated": {
+  "by": "Donald W. Olson, Russell L. Doescher and Marilynn S. Olson, Sky & Telescope, 2003",
+  "result": "13 July 1889, 21:08 local mean time"
+ },
+ "weak_points": [
+  "The nearly full Moon of 12–13 June also passes close to the spot at the edge of our wider margin; the cut wheat favours July"
+ ],
+ "headline": "13 July 1889",
+ "frame": {
+  "x": 0.608,
+  "y": 0.091,
+  "hy": 0.255,
+  "how": "Pixel reading; the horizon follows from the published altitude and scale."
+ },
+ "res": {
+  "id": "van-gogh-moonrise",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 43.783,
+   "lon": 4.834,
+   "start": "1889-05-08",
+   "end": "1890-05-16",
+   "body": "moon",
+   "az": 126,
+   "az_tol": 4,
+   "alt": [
+    -0.5,
+    10.6
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 11,
+  "n_after_clues": 4,
+  "lunations": [
+   [
+    "1889-06-13",
+    "1889-06-14"
+   ],
+   [
+    "1889-07-12",
+    "1889-07-13"
+   ]
+  ],
+  "runs": [
+   [
+    "1889-06-13",
+    "1889-06-14",
+    2
+   ],
+   [
+    "1889-07-12",
+    "1889-07-13",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1889-07-13",
+    "date_julian": "1889-07-01",
+    "lmt_start": "20:46",
+    "lmt_mid": "21:08",
+    "lmt_end": "21:28",
+    "az": 126.1,
+    "alt": 4.63,
+    "sun_alt": -12.3,
+    "phase": 193.9,
+    "illum": 0.99,
+    "minutes": 44,
+    "ut_mid": "1889-07-13T20:48Z",
+    "fit": 0.08,
+    "clues_for": [
+     "Cut wheat in stacks: harvest is over, not yet cleared"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1889-06-13",
+    "date_julian": "1889-06-01",
+    "lmt_start": "19:52",
+    "lmt_mid": "20:14",
+    "lmt_end": "20:36",
+    "az": 126.1,
+    "alt": 3.34,
+    "sun_alt": -4.7,
+    "phase": 183.5,
+    "illum": 1.0,
+    "minutes": 46,
+    "ut_mid": "1889-06-13T19:54Z",
+    "fit": 0.21,
+    "clues_for": [
+     "Cut wheat in stacks: harvest is over, not yet cleared"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1889-07-12",
+    "date_julian": "1889-06-30",
+    "lmt_start": "19:40",
+    "lmt_mid": "20:00",
+    "lmt_end": "20:20",
+    "az": 126.4,
+    "alt": 2.67,
+    "sun_alt": -3.0,
+    "phase": 179.2,
+    "illum": 1.0,
+    "minutes": 42,
+    "ut_mid": "1889-07-12T19:40Z",
+    "fit": 0.33,
+    "clues_for": [
+     "Cut wheat in stacks: harvest is over, not yet cleared"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1889-06-14",
+    "date_julian": "1889-06-02",
+    "lmt_start": "20:54",
+    "lmt_mid": "21:16",
+    "lmt_end": "21:36",
+    "az": 126.2,
+    "alt": 2.31,
+    "sun_alt": -12.5,
+    "phase": 198.4,
+    "illum": 0.97,
+    "minutes": 44,
+    "ut_mid": "1889-06-14T20:56Z",
+    "fit": 0.35,
+    "clues_for": [
+     "Cut wheat in stacks: harvest is over, not yet cleared"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1889-05-16",
+    "date_julian": "1889-05-04",
+    "lmt_start": "21:14",
+    "lmt_mid": "21:36",
+    "lmt_end": "21:56",
+    "az": 126.2,
+    "alt": 4.76,
+    "sun_alt": -18.7,
+    "phase": 202.7,
+    "illum": 0.96,
+    "minutes": 44,
+    "ut_mid": "1889-05-16T21:16Z",
+    "fit": 0.05,
+    "clues_for": [],
+    "clues_against": [
+     "Cut wheat in stacks: harvest is over, not yet cleared"
+    ]
+   },
+   {
+    "date": "1890-05-06",
+    "date_julian": "1890-04-24",
+    "lmt_start": "21:24",
+    "lmt_mid": "21:46",
+    "lmt_end": "22:08",
+    "az": 125.8,
+    "alt": 4.06,
+    "sun_alt": -22.1,
+    "phase": 206.3,
+    "illum": 0.95,
+    "minutes": 46,
+    "ut_mid": "1890-05-06T21:26Z",
+    "fit": 0.13,
+    "clues_for": [],
+    "clues_against": [
+     "Cut wheat in stacks: harvest is over, not yet cleared"
+    ]
+   },
+   {
+    "date": "1889-08-10",
+    "date_julian": "1889-07-29",
+    "lmt_start": "19:32",
+    "lmt_mid": "19:54",
+    "lmt_end": "20:16",
+    "az": 126.0,
+    "alt": 6.37,
+    "sun_alt": -7.2,
+    "phase": 174.8,
+    "illum": 1.0,
+    "minutes": 46,
+    "ut_mid": "1889-08-10T19:34Z",
+    "fit": 0.18,
+    "clues_for": [],
+    "clues_against": [
+     "Cut wheat in stacks: harvest is over, not yet cleared"
+    ]
+   },
+   {
+    "date": "1889-05-15",
+    "date_julian": "1889-05-03",
+    "lmt_start": "20:24",
+    "lmt_mid": "20:42",
+    "lmt_end": "20:58",
+    "az": 125.4,
+    "alt": 8.32,
+    "sun_alt": -12.5,
+    "phase": 188.1,
+    "illum": 1.0,
+    "minutes": 36,
+    "ut_mid": "1889-05-15T20:22Z",
+    "fit": 0.44,
+    "clues_for": [],
+    "clues_against": [
+     "Cut wheat in stacks: harvest is over, not yet cleared"
+    ]
+   },
+   {
+    "date": "1889-09-07",
+    "date_julian": "1889-08-26",
+    "lmt_start": "18:24",
+    "lmt_mid": "18:40",
+    "lmt_end": "18:56",
+    "az": 125.3,
+    "alt": 8.23,
+    "sun_alt": -2.9,
+    "phase": 156.0,
+    "illum": 0.96,
+    "minutes": 34,
+    "ut_mid": "1889-09-07T18:20Z",
+    "fit": 0.45,
+    "clues_for": [],
+    "clues_against": [
+     "Cut wheat in stacks: harvest is over, not yet cleared"
+    ]
+   },
+   {
+    "date": "1890-05-05",
+    "date_julian": "1890-04-23",
+    "lmt_start": "20:42",
+    "lmt_mid": "21:00",
+    "lmt_end": "21:16",
+    "az": 125.3,
+    "alt": 8.41,
+    "sun_alt": -17.0,
+    "phase": 192.7,
+    "illum": 0.99,
+    "minutes": 36,
+    "ut_mid": "1890-05-05T20:40Z",
+    "fit": 0.46,
+    "clues_for": [],
+    "clues_against": [
+     "Cut wheat in stacks: harvest is over, not yet cleared"
+    ]
+   },
+   {
+    "date": "1889-08-11",
+    "date_julian": "1889-07-30",
+    "lmt_start": "20:44",
+    "lmt_mid": "20:52",
+    "lmt_end": "21:00",
+    "az": 123.6,
+    "alt": 9.43,
+    "sun_alt": -16.0,
+    "phase": 189.0,
+    "illum": 0.99,
+    "minutes": 18,
+    "ut_mid": "1889-08-11T20:32Z",
+    "fit": 0.74,
+    "clues_for": [],
+    "clues_against": [
+     "Cut wheat in stacks: harvest is over, not yet cleared"
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 63,
+   "expected_by_chance": 9.39,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 1.02,
+  "confidence": "probable"
+ }
+}

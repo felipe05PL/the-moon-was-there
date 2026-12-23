@@ -1,0 +1,70 @@
+{
+ "id": "lear-karnak-930-1867",
+ "title": "Karnak, 9.30 pm, 22 January 1867",
+ "artist": "Edward Lear",
+ "artist_dates": "1812-1888",
+ "year_text": "1867",
+ "museum": "Yale Center for British Art, New Haven",
+ "category": "confirmed",
+ "date": "1867-01-22",
+ "headline": "22 January 1867, 9.30 pm",
+ "image": {
+  "page": "https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Karnak,_9-30_pm,_22_January_1867_(212)_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Yale Center for British Art, via Google Art Project"
+ },
+ "summary": "Lear wrote the hour on his drawing: 9.30 pm. He numbered the sheet 212. The computed Moon at that minute was 18 degrees up in the east, 92 percent lit, two days after full. He drew it round, as most people would see it, with its reflection in the water below the ruined gateway.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "over_water": true
+ },
+ "site": {
+  "place": "Karnak, Luxor",
+  "country": "Egypt",
+  "observer": {
+   "lat": 25.72,
+   "lon": 32.66,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "The place, day and hour are written on the sheet. Which gateway he drew, and in which direction he looked, has not been checked.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Karnak,_9-30_pm,_22_January_1867_(212)_-_Google_Art_Project.jpg",
+    "what_it_supports": "Inscription: 9.30 PM, Karnak, 22 Jan 1867, 212",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The artist wrote the day and the hour on the sheet.",
+   "independent": true,
+   "source": "https://commons.wikimedia.org/wiki/File:Edward_Lear_-_Karnak,_9-30_pm,_22_January_1867_(212)_-_Google_Art_Project.jpg"
+  }
+ ],
+ "weak_points": [
+  "Neither the direction nor the height can be measured on the drawing, so only the hour and the round shape are tested.",
+  "Egypt had no standard time in 1867. We read his 9.30 as local solar time.",
+  "A round Moon is easy to match: about one night in three would pass this test."
+ ],
+ "real_sky": {
+  "ut": "1867-01-22T19:19Z",
+  "lat": 25.72,
+  "lon": 32.66,
+  "az": 88,
+  "alt": 9,
+  "fov": 46,
+  "ground": "water",
+  "caption": "The sky computed for Karnak on 22 January 1867 at 9.30 pm, looking east. The direction is ours; Lear did not write it."
+ },
+ "frame": {
+  "x": 0.479,
+  "y": 0.059,
+  "hy": 0.405,
+  "how": "Pixel reading; the horizon is halfway between the Moon and its reflection."
+ },
+ "res": null
+}

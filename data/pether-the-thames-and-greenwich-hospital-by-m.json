@@ -1,0 +1,123 @@
+{
+ "id": "pether-the-thames-and-greenwich-hospital-by-m",
+ "wikidata": "Q50854396",
+ "title": "The Thames and Greenwich Hospital by Moonlight",
+ "artist": "Henry Pether",
+ "year_text": "c.1854-1860 (catalogue); 1859 (Wikidata)",
+ "museum": "National Maritime Museum, Greenwich (BHC3870)",
+ "page_url": "https://www.rmg.co.uk/collections/objects/rmgc-object-15343",
+ "image": {
+  "commons_file": "Henry Pether (1800-1880) - The Thames and Greenwich Hospital by Moonlight - BHC3870 - Royal Museums Greenwich.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_-_The_Thames_and_Greenwich_Hospital_by_Moonlight_-_BHC3870_-_Royal_Museums_Greenwich.jpg",
+  "licence": "Public domain",
+  "credit": "National Maritime Museum, Greenwich (BHC3870), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The Royal Hospital at Greenwich seen from the west, with the obelisk to the Arctic explorer Bellot. The full Moon hangs low down the river, east-north-east.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Large full disc above thin cloud, low over the river, strong reflection.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Off the west end of the Greenwich Hospital river front (pier area), looking east-north-east down the river",
+  "observer": {
+   "lat": 51.4837,
+   "lon": -0.009,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Catalogue says seen from the west; obelisk (Bellot Memorial) on the right, Isle of Dogs on the left.",
+  "sources": [
+   {
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-15343",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   830
+  ],
+  "target": {
+   "x": 346.0,
+   "y": 439.0
+  },
+  "horizon_y": 587.0,
+  "azimuth": 60,
+  "azimuth_err": 6,
+  "how": "The river front runs at bearing 62 (OpenStreetMap river wall) and vanishes at x about 390; with f about 1000 px the image centre is 76 and the Moon (x=346) is 60. The obelisk bearing agrees within 7 deg.",
+  "altitude": 8,
+  "altitude_err": 1.5,
+  "landmarks_used": [
+   {
+    "name": "Bellot Memorial obelisk",
+    "x": 1191.0,
+    "lat": 51.483633,
+    "lon": -0.007833,
+    "source": "https://nominatim.openstreetmap.org/search?q=Bellot+Memorial%2C+Greenwich&format=json"
+   },
+   {
+    "name": "Hospital river wall, west point of straight stretch",
+    "x": 870.0,
+    "lat": 51.483445,
+    "lon": -0.008189,
+    "source": "https://overpass-api.de/api/interpreter"
+   },
+   {
+    "name": "Hospital river wall, east point of straight stretch",
+    "x": 430.0,
+    "lat": 51.48452,
+    "lon": -0.005025,
+    "source": "https://overpass-api.de/api/interpreter"
+   }
+  ]
+ },
+ "window": {
+  "start": "1855-01-01",
+  "end": "1865-12-31",
+  "why": "Bellot Memorial erected 1855 (some say 1856); upper bound loose.",
+  "sources": [
+   {
+    "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-15343",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://britishlistedbuildings.co.uk/101211355-bellot-memorial-greenwich-west-ward",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed bottom right; Bellot Memorial present",
+   "source": "https://www.rmg.co.uk/collections/objects/rmgc-object-15343",
+   "supports": {
+    "after": "1855-01-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Pether repeated a moonlight formula with a full Moon; nothing documents that he painted this sky from nature.",
+  "The second landmark pixels are on the waterline, so the program fit should weight them as a line, not as points.",
+  "The catalogue mentions Crowley House (demolished about 1855) on this waterfront, which conflicts slightly with the obelisk date; it may be drawn from older studies."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-15343",
+   "what_it_supports": "viewpoint, signature, dating, Bellot Memorial, Isle of Dogs"
+  },
+  {
+   "url": "https://britishlistedbuildings.co.uk/101211355-bellot-memorial-greenwich-west-ward",
+   "what_it_supports": "memorial location"
+  }
+ ],
+ "why_undatable": "The sky is possible: a full Moon can stand there. But Pether used the same low Moon over water in picture after picture, and 89 winter nights fit.",
+ "artist_dates": "1800-1880",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

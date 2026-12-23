@@ -1,0 +1,347 @@
+{
+ "id": "csontvary-athens-new-moon",
+ "title": "Coaching in Athens at New Moon (Sétakocsizás újholdnál Athénban)",
+ "artist": "Tivadar Csontváry Kosztka",
+ "artist_dates": "1853-1919",
+ "year_text": "1904",
+ "museum": "Csontváry Museum (Janus Pannonius Museum), Pécs",
+ "wikidata": "Q141204517",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Drive_at_New_Moon_in_Athens.jpg",
+ "image": {
+  "commons_file": "Drive at New Moon in Athens.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Drive_at_New_Moon_in_Athens.jpg",
+  "licence": "Public domain",
+  "credit": "Tivadar Csontváry Kosztka, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A thin crescent Moon hangs in a pink evening sky above the Acropolis while carriages pass a lit house in Athens. The painter was in the city in autumn 1904, so the young Moon can in principle be matched to a few evenings, although the exact viewpoint is uncertain and the scene may be partly composed.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waxing",
+  "light": "dusk",
+  "lit_side": "right (lower right); the dark disc is visible (earthshine)",
+  "why_phase": "Thin crescent lit on the right in a twilight sky with pink glow on the right side; the title says new moon. A thin crescent lit on the west side in the evening is waxing.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Athens, east of the Acropolis (Amalias Avenue / Hadrian's Arch area)",
+  "country": "Greece",
+  "observer": {
+   "lat": 37.9702,
+   "lon": 23.7335
+  },
+  "certainty": "weak",
+  "how_identified": "City from title and artist's account. Viewpoint inferred from the picture: the Parthenon appears as two column groups with a gap, the rock drops off at the right, and the sky glow and young crescent require a roughly westward view. This fits a view from east or east-south-east of the Acropolis. The house has not been identified. Coordinates are an assumption.",
+  "sources": [
+   {
+    "url": "https://mek.oszk.hu/01300/01368/html/eletrajz.htm",
+    "what_it_supports": "Artist's autobiography passage: left the Carpathians in September for Athens, then went to Taormina",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1751
+  ],
+  "target": {
+   "x": 793,
+   "y": 330
+  },
+  "horizon_y": 1380,
+  "horizon_how": "assumption: about the height of the carriage riders' heads, for a standing observer at street level",
+  "azimuth": 270,
+  "azimuth_err": 35,
+  "altitude": 18,
+  "altitude_err": 12,
+  "how": "Assumption, not measured from landmarks. Azimuth: westward, from the twilight glow, an evening young Moon and the Acropolis seen from its east side. Altitude: rough scale from the Parthenon's painted width (about 605 px for a 70 m temple, foreshortened) against a viewing distance of 300-600 m; the focal length is very uncertain."
+ },
+ "window": {
+  "start": "1904-09-01",
+  "end": "1904-12-31",
+  "why": "The autobiography says he had to leave the Carpathians in September and went to Athens, where news of his father's death reached him; the father died on 13 October 1904. He then went to Taormina, where he stayed until summer 1905. The departure date from Athens was not found, so the end is an assumption.",
+  "sources": [
+   {
+    "url": "https://mek.oszk.hu/01300/01368/html/eletrajz.htm",
+    "what_it_supports": "September departure for Athens; news of father's death in Athens; on to Taormina",
+    "seen": "page"
+   },
+   {
+    "url": "https://real-j.mtak.hu/30005/1/jaszsagi_evkonyv_2022.pdf",
+    "what_it_supports": "Kosztka László died 13 October 1904 (death register)",
+    "seen": "pdf"
+   },
+   {
+    "url": "https://ojs3.mtak.hu/index.php/mba/article/download/16357/13461",
+    "what_it_supports": "Order Jerusalem, Tatra, Athens, Taormina (until summer 1905); three Athens paintings",
+    "seen": "pdf"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Artist was in Athens around mid-October 1904 (news of his father's death of 13 October reached him there).",
+   "independent": true,
+   "supports": {
+    "months": [
+     9,
+     10,
+     11
+    ]
+   },
+   "source": "https://mek.oszk.hu/01300/01368/html/eletrajz.htm"
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "The buildings look observed, but a twilight scene with moving carriages must have been finished from memory or studies; the Moon is drawn larger than life and as a neat disc.",
+ "assumptions": [
+  "Observer position and eye level",
+  "Azimuth and altitude estimates",
+  "End of Athens stay",
+  "The Moon was seen during this stay and in roughly this part of the sky"
+ ],
+ "weak_points": [
+  "The viewpoint is inferred from a simplified Acropolis; the house is unidentified and the composition may be assembled from separate views",
+  "The white blossoming shrub in the foreground does not obviously suit autumn",
+  "Crescent shape and position may be decorative",
+  "Athens departure date unknown; he may have left before the end of the year",
+  "A companion painting of the Olympian Zeus temple is said by a secondary source to show a full Moon; not used here"
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_works_by_Tivadar_Csontv%C3%A1ry_Kosztka",
+   "what_it_supports": "Year 1904, 92.5 x 70 cm, Janus Pannonius Museum",
+   "seen": "page"
+  },
+  {
+   "url": "https://ojs3.mtak.hu/index.php/mba/article/download/16357/13461",
+   "what_it_supports": "Athens paintings; full-moon temple picture",
+   "seen": "pdf"
+  }
+ ],
+ "headline": "One of three new Moons, September to November 1904",
+ "res": {
+  "id": "csontvary-athens-new-moon",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 37.9702,
+   "lon": 23.7335,
+   "start": "1904-09-01",
+   "end": "1904-12-31",
+   "body": "moon",
+   "az": 270,
+   "az_tol": 35,
+   "alt": [
+    6,
+    30
+   ],
+   "phase": 42,
+   "phase_tol": 34,
+   "sun_alt": [
+    -12,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 8,
+  "n_after_clues": 7,
+  "lunations": [
+   [
+    "1904-09-11",
+    "1904-09-12",
+    "1904-09-13"
+   ],
+   [
+    "1904-10-10",
+    "1904-10-11"
+   ],
+   [
+    "1904-11-08",
+    "1904-11-09"
+   ]
+  ],
+  "runs": [
+   [
+    "1904-09-11",
+    "1904-09-13",
+    3
+   ],
+   [
+    "1904-10-10",
+    "1904-10-11",
+    2
+   ],
+   [
+    "1904-11-08",
+    "1904-11-09",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1904-09-11",
+    "date_julian": "1904-08-29",
+    "lmt_start": "18:14",
+    "lmt_mid": "18:32",
+    "lmt_end": "18:50",
+    "az": 257.2,
+    "alt": 9.39,
+    "sun_alt": -3.5,
+    "phase": 26.1,
+    "illum": 0.05,
+    "minutes": 38,
+    "ut_mid": "1904-09-11T16:57Z",
+    "fit": 0.45,
+    "clues_for": [
+     "Artist was in Athens around mid-October 1904 (news of his father's death of 13 October reached him there)."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1904-09-12",
+    "date_julian": "1904-08-30",
+    "lmt_start": "18:14",
+    "lmt_mid": "18:44",
+    "lmt_end": "19:14",
+    "az": 246.8,
+    "alt": 14.19,
+    "sun_alt": -6.2,
+    "phase": 40.0,
+    "illum": 0.12,
+    "minutes": 62,
+    "ut_mid": "1904-09-12T17:09Z",
+    "fit": 0.58,
+    "clues_for": [
+     "Artist was in Athens around mid-October 1904 (news of his father's death of 13 October reached him there)."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1904-10-10",
+    "date_julian": "1904-09-27",
+    "lmt_start": "17:30",
+    "lmt_mid": "17:46",
+    "lmt_end": "18:00",
+    "az": 249.0,
+    "alt": 8.65,
+    "sun_alt": -3.3,
+    "phase": 20.1,
+    "illum": 0.03,
+    "minutes": 32,
+    "ut_mid": "1904-10-10T16:11Z",
+    "fit": 0.64,
+    "clues_for": [
+     "Artist was in Athens around mid-October 1904 (news of his father's death of 13 October reached him there)."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1904-10-11",
+    "date_julian": "1904-09-28",
+    "lmt_start": "17:36",
+    "lmt_mid": "18:02",
+    "lmt_end": "18:28",
+    "az": 239.9,
+    "alt": 13.0,
+    "sun_alt": -6.7,
+    "phase": 33.8,
+    "illum": 0.08,
+    "minutes": 54,
+    "ut_mid": "1904-10-11T16:27Z",
+    "fit": 0.75,
+    "clues_for": [
+     "Artist was in Athens around mid-October 1904 (news of his father's death of 13 October reached him there)."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1904-11-08",
+    "date_julian": "1904-10-26",
+    "lmt_start": "16:54",
+    "lmt_mid": "17:06",
+    "lmt_end": "17:16",
+    "az": 242.9,
+    "alt": 7.74,
+    "sun_alt": -2.3,
+    "phase": 13.4,
+    "illum": 0.01,
+    "minutes": 24,
+    "ut_mid": "1904-11-08T15:31Z",
+    "fit": 0.8,
+    "clues_for": [
+     "Artist was in Athens around mid-October 1904 (news of his father's death of 13 October reached him there)."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1904-09-13",
+    "date_julian": "1904-08-31",
+    "lmt_start": "18:48",
+    "lmt_mid": "19:00",
+    "lmt_end": "19:12",
+    "az": 237.2,
+    "alt": 17.92,
+    "sun_alt": -9.6,
+    "phase": 53.5,
+    "illum": 0.2,
+    "minutes": 26,
+    "ut_mid": "1904-09-13T17:25Z",
+    "fit": 0.87,
+    "clues_for": [
+     "Artist was in Athens around mid-October 1904 (news of his father's death of 13 October reached him there)."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1904-11-09",
+    "date_julian": "1904-10-27",
+    "lmt_start": "17:24",
+    "lmt_mid": "17:40",
+    "lmt_end": "17:54",
+    "az": 237.7,
+    "alt": 9.85,
+    "sun_alt": -9.0,
+    "phase": 26.8,
+    "illum": 0.05,
+    "minutes": 32,
+    "ut_mid": "1904-11-09T16:05Z",
+    "fit": 0.87,
+    "clues_for": [
+     "Artist was in Athens around mid-October 1904 (news of his father's death of 13 October reached him there)."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1904-12-08",
+    "date_julian": "1904-11-25",
+    "lmt_start": "17:06",
+    "lmt_mid": "17:20",
+    "lmt_end": "17:32",
+    "az": 237.6,
+    "alt": 8.2,
+    "sun_alt": -7.3,
+    "phase": 18.9,
+    "illum": 0.03,
+    "minutes": 28,
+    "ut_mid": "1904-12-08T15:45Z",
+    "fit": 0.9,
+    "clues_for": [],
+    "clues_against": [
+     "Artist was in Athens around mid-October 1904 (news of his father's death of 13 October reached him there)."
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 18,
+   "expected_by_chance": 11.18,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.33,
+  "confidence": "shortlist"
+ }
+}

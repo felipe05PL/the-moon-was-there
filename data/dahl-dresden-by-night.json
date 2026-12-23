@@ -1,0 +1,112 @@
+{
+ "id": "dahl-dresden-by-night",
+ "wikidata": "Q111267349",
+ "title": "Dresden by Night",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1845",
+ "museum": "",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Clausen_Dahl_-_Dresden_bei_Nacht,_1845.jpg",
+ "image": {
+  "commons_file": "Johan Christian Clausen Dahl - Dresden bei Nacht, 1845.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Clausen_Dahl_-_Dresden_bei_Nacht,_1845.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A tiny 1845 sketch by Dahl of a full Moon over a stone bridge on the Elbe in Dresden. It may be a keepsake of the bridge damaged by that spring's flood, painted from memory.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Large round bright disc in a warm halo of thin cloud, reflected on the river. Night, not Sun (torch or lantern lights under the arches, mauve night sky).",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Elbe bank in Dresden near the Augustus Bridge (assumption: Altstadt bank just downstream, looking upstream)",
+  "observer": {
+   "lat": 51.0548,
+   "lon": 13.735,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Multi-arched stone bridge, river on the left and a high quay wall with a terrace and willow on the right. From the bank below the Bruehl Terrace looking at the bridge the wall would be on the LEFT, so that spot does not fit. No tower is identifiable.",
+  "sources": [
+   {
+    "url": "https://lempertz.com/en/catalogues/lot/1002-1/1512-johan-christian-clausen-dahl.html",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   796
+  ],
+  "target": {
+   "x": 778.0,
+   "y": 172.0
+  },
+  "horizon_y": 390.0,
+  "azimuth": 100,
+  "azimuth_err": 45,
+  "how": "Only the assumed viewpoint (looking roughly east, upstream). If the view is instead from the north bank looking downstream it would be roughly opposite.",
+  "altitude": 13,
+  "altitude_err": 6
+ },
+ "window": {
+  "start": "1845-01-01",
+  "end": "1845-12-31",
+  "why": "Signed 'Dahl 1845' (the digits read as 1845 on enlargement, the last one less clear). Dahl lived in Dresden.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Clausen_Dahl_-_Dresden_bei_Nacht,_1845.jpg",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://lempertz.com/en/catalogues/lot/1002-1/1512-johan-christian-clausen-dahl.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Lempertz sold two small Dresden moonlight sketches together; a verso label commemorates the bridge damaged by the flood of 31 March 1845. The page does not say which sketch carries it.",
+   "source": "https://lempertz.com/en/catalogues/lot/1002-1/1512-johan-christian-clausen-dahl.html",
+   "independent": true
+  },
+  {
+   "text": "Bridge shown whole, river calm, willow in leaf: not the flood itself; either before 31 March 1845, after repair, or from memory (assumption)",
+   "source": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Clausen_Dahl_-_Dresden_bei_Nacht,_1845.jpg",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Direction rests on an assumed viewpoint.",
+  "A 7 x 11 cm commemorative sketch may not record a real night.",
+  "Year digits are small in the reproduction."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Clausen_Dahl_-_Dresden_bei_Nacht,_1845.jpg",
+   "what_it_supports": "signature, 7 x 11.3 cm, Lempertz 2012 lot 1512"
+  },
+  {
+   "url": "https://lempertz.com/en/catalogues/lot/1002-1/1512-johan-christian-clausen-dahl.html",
+   "what_it_supports": "pair of sketches, flood label, Bang references"
+  }
+ ],
+ "why_undatable": "The year, 1845, is on the picture, but not the month, and the bank he stood on is a guess. Twenty-one nights of that year fit.",
+ "artist_dates": "1788-1857",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

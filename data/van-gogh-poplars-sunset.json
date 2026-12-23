@@ -1,0 +1,84 @@
+{
+ "id": "van-gogh-poplars-sunset",
+ "published_id": "van-gogh-lane-of-poplars-at-sunset-1884",
+ "wikidata": "Q4828221",
+ "artist": "Vincent van Gogh",
+ "title": "Lane of Poplars at Sunset",
+ "artist_dates": "1853-1890",
+ "year_text": "1884",
+ "museum": "Kröller-Müller Museum, Otterlo",
+ "date": "1884-11-13",
+ "headline": "13 or 14 November 1884",
+ "summary": "The Sun sets exactly at the end of a lane in Nuenen. Donald Olson, Louis Verbraak and Ferry Zijp found the lane, whose direction allows only a few days a year, and the letters narrowed them to two. In our program the Sun stood over the road less than a degree above the horizon.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset"
+ },
+ "site": {
+  "place": "Weverstraat, Nuenen, Netherlands",
+  "observer": {
+   "lat": 51.473,
+   "lon": 5.55
+  },
+  "certainty": "sure",
+  "how_identified": "The road still exists. Its direction is 240° to 244°.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1884-11-13T15:42Z",
+  "lat": 51.473,
+  "lon": 5.55,
+  "ground": "land",
+  "fov": 60,
+  "caption": "The Sun at the end of the lane in Nuenen on 13 November 1884 at 4.05 pm.",
+  "az": 239.4,
+  "alt": 6
+ },
+ "clues": [
+  {
+   "text": "13 November, 4.05 pm: Sun at azimuth 239°, 0.8° up."
+  },
+  {
+   "text": "9 November: when the Sun was over the road it was still 1.5° up, too high for the painting."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "Our coordinates are those of the village, not of the spot on the road."
+ ],
+ "already_dated": {
+  "by": "D. W. Olson, L. Verbraak and F. Zijp, Sky & Telescope, November 2024",
+  "result": "13 or 14 November 1884, shortly before sunset"
+ },
+ "image": {
+  "commons_file": "Van Gogh -Pappelallee bei Sonnenuntergang.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-Pappelallee_bei_Sonnenuntergang.jpeg",
+  "licence": "Public domain",
+  "credit": "Kröller-Müller Museum, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://news.txst.edu/research-and-innovation/2024/celestial-sleuth-pinpoints-van-goghs-iconic-treehenge-lane.html",
+   "what_it_supports": "dates, site, azimuth",
+   "seen": "opened"
+  },
+  {
+   "url": "https://www.universetoday.com/articles/astronomer-calculates-when-van-gogh-painted-this",
+   "what_it_supports": "summary",
+   "seen": "opened"
+  },
+  {
+   "url": "https://link.springer.com/book/10.1007/978-3-032-09989-1",
+   "what_it_supports": "book chapter",
+   "seen": "opened"
+  }
+ ],
+ "frame": {
+  "x": 0.443,
+  "y": 0.674,
+  "hy": 0.71
+ },
+ "res": null
+}

@@ -1,0 +1,349 @@
+{
+ "id": "constable-dedham-vale-evening-1802",
+ "title": "Dedham Vale: Evening",
+ "artist": "John Constable",
+ "artist_dates": "1776-1837",
+ "year_text": "July 1802",
+ "museum": "Victoria and Albert Museum, London",
+ "inventory": "587-1888",
+ "wikidata": "Q119026226",
+ "page_url": "https://collections.vam.ac.uk/item/O125078/dedham-vale-evening-oil-painting-constable-john-ra",
+ "image": {
+  "commons_file": "Constable - Dedham Vale, Evening, 1802, 587-1888.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Constable_-_Dedham_Vale,_Evening,_1802,_587-1888.jpg",
+  "licence": "Public domain",
+  "credit": "Victoria and Albert Museum painting; reproduction via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A faint young Moon hangs over the Stour valley, and the stretcher says July 1802. That month the thin evening Moon was up from about the 2nd to the 7th. The four evenings from the 3rd to the 6th fit the height and direction of the painted one best.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waxing",
+  "light": "dusk",
+  "lit_side": "right",
+  "why_phase": "Thin crescent with its bright curve to the right, in a sky still glowing after or near sunset: an evening (waxing) Moon.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Dedham Vale near East Bergholt, Suffolk, looking up the Stour valley",
+  "country": "United Kingdom",
+  "observer": {
+   "lat": 51.968,
+   "lon": 1.01,
+   "eye_m": 35
+  },
+  "certainty": "weak",
+  "assumption": true,
+  "how_identified": "The title gives Dedham Vale. The observer point on the East Bergholt side and the westward view are assumed from the evening glow; no building could be matched.",
+  "sources": [
+   {
+    "url": "https://api.vam.ac.uk/v2/object/O125078",
+    "what_it_supports": "Title, date and inscriptions; no viewpoint is stated",
+    "seen": "api"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   579
+  ],
+  "target": {
+   "x": 36,
+   "y": 41
+  },
+  "horizon_y": 405,
+  "horizon_how": "level of the distant ridge, seen from a raised viewpoint (assumption)",
+  "azimuth": 245,
+  "azimuth_err": 35,
+  "altitude": 23,
+  "altitude_err": 7,
+  "how": "Assumed view centre 270 +/-30 degrees (sunset glow right of centre) and field of view 55 +/-15 degrees. The Moon is about 25 degrees left of centre and about 23 degrees up. Margins set before any date was computed.",
+  "assumption": true
+ },
+ "window": {
+  "start": "1802-05-30",
+  "end": "1802-07-31",
+  "why": "On 29 May 1802 Constable wrote from London that he would go back to Bergholt. The painting is inscribed July 1802. The start is the day after the letter.",
+  "sources": [
+   {
+    "url": "https://www.nationalgallery.org.uk/archive/record/NG72/24/8",
+    "what_it_supports": "Letter to Dunthorne dated 29 May 1802",
+    "seen": "snippet"
+   },
+   {
+    "url": "https://api.vam.ac.uk/v2/object/O125078",
+    "what_it_supports": "Inscriptions 'July 1802'; production date July 1802",
+    "seen": "api"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/36931.txt.utf-8",
+    "what_it_supports": "Letter written in London: he shall return to Bergholt",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893, so these presumably copy the original.",
+   "independent": true,
+   "supports": {
+    "months": [
+     7
+    ]
+   },
+   "source": "https://api.vam.ac.uk/v2/object/O125078"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1802",
+  "source": "https://api.vam.ac.uk/v2/object/O125078"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Small oil study of an evening effect from his summer in Suffolk; on-the-spot work is likely but not documented.",
+ "assumptions": [
+  "The view faces roughly west",
+  "Field of view about 55 degrees",
+  "The crescent was painted where and as he saw it",
+  "July 1802 is the month of the observation, not only of the finishing"
+ ],
+ "weak_points": [
+  "The inscription on the stretcher is a later copy: it calls Constable \"RA\", a title he did not have in 1802.",
+  "We do not know exactly where he stood, so the direction is only a guess.",
+  "The Moon is painted larger than life and may have been added for effect."
+ ],
+ "sources": [
+  {
+   "url": "https://collections.vam.ac.uk/item/O125078/dedham-vale-evening-oil-painting-constable-john-ra",
+   "what_it_supports": "Museum record for 587-1888",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://api.vam.ac.uk/v2/object/O125078",
+   "what_it_supports": "Inscriptions, date, size, given by Isabel Constable",
+   "seen": "api"
+  },
+  {
+   "url": "https://www.nationalgallery.org.uk/archive/record/NG72/24/8",
+   "what_it_supports": "Constable to Dunthorne, 29 May 1802",
+   "seen": "snippet"
+  }
+ ],
+ "headline": "3 to 6 July 1802",
+ "real_sky": {
+  "ut": "1802-07-06T20:36Z",
+  "lat": 51.968,
+  "lon": 1.01,
+  "az": 262,
+  "alt": 14,
+  "fov": 62,
+  "ground": "land",
+  "caption": "The sky computed for Dedham Vale near East Bergholt, Suffolk, looking west on 6 July 1802, the best of the four evenings."
+ },
+ "res": {
+  "id": "constable-dedham-vale-evening-1802",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 51.968,
+   "lon": 1.01,
+   "start": "1802-05-30",
+   "end": "1802-07-31",
+   "body": "moon",
+   "az": 245,
+   "az_tol": 35,
+   "alt": [
+    16,
+    30
+   ],
+   "phase": 42,
+   "phase_tol": 34,
+   "sun_alt": [
+    -12,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 8,
+  "n_after_clues": 4,
+  "lunations": [
+   [
+    "1802-07-03",
+    "1802-07-04",
+    "1802-07-05",
+    "1802-07-06"
+   ]
+  ],
+  "runs": [
+   [
+    "1802-07-03",
+    "1802-07-06",
+    4
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1802-07-06",
+    "date_julian": "1802-06-24",
+    "lmt_start": "20:20",
+    "lmt_mid": "20:40",
+    "lmt_end": "21:00",
+    "az": 241.2,
+    "alt": 18.84,
+    "sun_alt": -2.4,
+    "phase": 75.0,
+    "illum": 0.37,
+    "minutes": 42,
+    "ut_mid": "1802-07-06T20:35Z",
+    "fit": 0.23,
+    "clues_for": [
+     "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1802-07-05",
+    "date_julian": "1802-06-23",
+    "lmt_start": "20:20",
+    "lmt_mid": "20:37",
+    "lmt_end": "20:54",
+    "az": 252.5,
+    "alt": 18.4,
+    "sun_alt": -2.1,
+    "phase": 64.1,
+    "illum": 0.28,
+    "minutes": 36,
+    "ut_mid": "1802-07-05T20:33Z",
+    "fit": 0.28,
+    "clues_for": [
+     "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1802-07-04",
+    "date_julian": "1802-06-22",
+    "lmt_start": "20:20",
+    "lmt_mid": "20:32",
+    "lmt_end": "20:43",
+    "az": 262.8,
+    "alt": 17.85,
+    "sun_alt": -1.4,
+    "phase": 53.2,
+    "illum": 0.2,
+    "minutes": 26,
+    "ut_mid": "1802-07-04T20:27Z",
+    "fit": 0.48,
+    "clues_for": [
+     "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1802-07-03",
+    "date_julian": "1802-06-21",
+    "lmt_start": "20:20",
+    "lmt_mid": "20:24",
+    "lmt_end": "20:28",
+    "az": 272.6,
+    "alt": 16.87,
+    "sun_alt": -0.4,
+    "phase": 42.3,
+    "illum": 0.13,
+    "minutes": 10,
+    "ut_mid": "1802-07-03T20:19Z",
+    "fit": 0.79,
+    "clues_for": [
+     "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1802-06-06",
+    "date_julian": "1802-05-25",
+    "lmt_start": "20:52",
+    "lmt_mid": "21:38",
+    "lmt_end": "22:22",
+    "az": 261.8,
+    "alt": 23.12,
+    "sun_alt": -8.7,
+    "phase": 72.2,
+    "illum": 0.35,
+    "minutes": 92,
+    "ut_mid": "1802-06-06T21:33Z",
+    "fit": 0.39,
+    "clues_for": [],
+    "clues_against": [
+     "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+    ]
+   },
+   {
+    "date": "1802-06-05",
+    "date_julian": "1802-05-24",
+    "lmt_start": "20:36",
+    "lmt_mid": "21:22",
+    "lmt_end": "22:06",
+    "az": 270.3,
+    "alt": 22.83,
+    "sun_alt": -7.5,
+    "phase": 61.2,
+    "illum": 0.26,
+    "minutes": 92,
+    "ut_mid": "1802-06-05T21:17Z",
+    "fit": 0.58,
+    "clues_for": [],
+    "clues_against": [
+     "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+    ]
+   },
+   {
+    "date": "1802-06-04",
+    "date_julian": "1802-05-23",
+    "lmt_start": "20:10",
+    "lmt_mid": "20:42",
+    "lmt_end": "21:12",
+    "az": 274.4,
+    "alt": 25.13,
+    "sun_alt": -3.6,
+    "phase": 50.0,
+    "illum": 0.18,
+    "minutes": 64,
+    "ut_mid": "1802-06-04T20:37Z",
+    "fit": 0.74,
+    "clues_for": [],
+    "clues_against": [
+     "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+    ]
+   },
+   {
+    "date": "1802-06-03",
+    "date_julian": "1802-05-22",
+    "lmt_start": "20:10",
+    "lmt_mid": "20:10",
+    "lmt_end": "20:10",
+    "az": 279.8,
+    "alt": 24.95,
+    "sun_alt": -0.1,
+    "phase": 38.6,
+    "illum": 0.11,
+    "minutes": 2,
+    "ut_mid": "1802-06-03T20:05Z",
+    "fit": 1.0,
+    "clues_for": [],
+    "clues_against": [
+     "The V&A records the inscription 'July 1802', and 'Towards Evening painted by J constable RA 1802' in pencil on the stretcher. The canvas was relined in 1893,…"
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 9,
+   "expected_by_chance": 5.67,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.17,
+  "confidence": "shortlist"
+ }
+}

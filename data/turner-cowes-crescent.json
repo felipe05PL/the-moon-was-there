@@ -1,0 +1,217 @@
+{
+ "id": "turner-cowes-crescent",
+ "title": "West Cowes, Isle of Wight",
+ "artist": "Joseph Mallord William Turner",
+ "artist_dates": "1775-1851",
+ "year_text": "c.1827 (engraved 1830)",
+ "museum": "Private collection",
+ "inventory": "Wilton 816 (Sotheby's; Tate prints 818); not a museum number",
+ "page_url": "https://www.sothebys.com/en/auctions/ecatalogue/2018/old-master-british-works-on-paper-l18040/lot.201.html",
+ "image": {
+  "page": "https://www.sothebys.com/en/auctions/ecatalogue/2018/old-master-british-works-on-paper-l18040/lot.201.html",
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "site",
+ "summary": "Cowes harbour at dusk, with ships at anchor and a thin crescent Moon. Turner stayed across the river in the summer of 1827 and sketched crescent Moons there, so the painted sky can be tested against that summer. The watercolour itself was finished in the studio.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waxing",
+  "light": "dusk",
+  "lit_side": "lower right",
+  "why_phase": "Thin crescent with the bulge to the lower right, towards a Sun just set, in a view facing west.",
+  "other_bodies": [
+   {
+    "body": "star (unidentified), only in the 1830 engraving",
+    "engraving_offset_from_moon_px": {
+     "left": 155,
+     "down": 105
+    },
+    "engraving_width_px": 1280,
+    "note": "A small cross-shaped star in Wallis's engraving (Tate T06086). Not visible in the photograph of the watercolour. It may be an engraving addition; do not use it as a firm constraint.",
+    "assumption": true
+   }
+  ]
+ },
+ "site": {
+  "place": "Mouth of the River Medina, looking to West Cowes",
+  "country": "England",
+  "observer": {
+   "lat": 50.763,
+   "lon": -1.29,
+   "eye_m": 3
+  },
+  "certainty": "probable",
+  "how_identified": "Sale catalogue: seen from the Medina mouth, looking west to West Cowes and St Mary's Church tower. Observer coordinates and eye height are estimates.",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2018/old-master-british-works-on-paper-l18040/lot.201.html",
+    "what_it_supports": "Watercolour c.1827, engraved 1830; view west from Medina mouth; evening; Cowes Regatta sketchbook studies",
+    "seen": "page"
+   },
+   {
+    "url": "https://overpass-api.de/api/interpreter",
+    "what_it_supports": "OSM: St Mary the Virgin, Cowes, 50.7630 N 1.3019 W",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   887
+  ],
+  "target": {
+   "x": 308,
+   "y": 61
+  },
+  "horizon_y": 565,
+  "horizon_how": "Slightly above the far waterline; low viewpoint on the water (assumption).",
+  "azimuth": 258,
+  "azimuth_err": 20,
+  "altitude": 25,
+  "altitude_err": 10,
+  "landmarks_note": "Only one usable landmark: St Mary's tower at x=541, y=510; bearing about 270 deg from the assumed spot.",
+  "how": "Church bearing about 270; Moon 233 px left of the tower; horizontal field assumed about 60 deg (1246 px), giving 12 deg left and about 25 deg up. Turner often enlarges and rearranges.",
+  "assumption": true
+ },
+ "window": {
+  "start": "1827-07-25",
+  "end": "1827-09-15",
+  "why": "Guest of John Nash from late July to early September 1827; a letter to his father is dated 8 September. Margins assumed.",
+  "alternative_windows": [
+   {
+    "start": "1826-08-01",
+    "end": "1826-09-15",
+    "why": "Warrell proposes an otherwise undocumented 1826 visit; weak, use only as a check"
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/visit-to-the-isle-of-wight-and-the-1827-cowes-regatta-and-other-south-of-england-subjects-r1183233",
+    "what_it_supports": "Stay late July to early September 1827; last letter dated 8 September",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/chronology-r1109229",
+    "what_it_supports": "Dates of 1827 and 1841-44 journeys",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Summer subject; drawings for it are in the Cowes Regatta sketchbook (1827)",
+   "independent": false,
+   "supports": {
+    "months": [
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "https://www.sothebys.com/en/auctions/ecatalogue/2018/old-master-british-works-on-paper-l18040/lot.201.html"
+  },
+  {
+   "text": "Blue-paper drawings of the same stay record new crescent Moons (D20811, D20824, D20843, D24866) and full Moons",
+   "independent": true,
+   "supports": {
+    "months": [
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "https://www.tate.org.uk/art/research-publications/jmw-turner/the-house-and-grounds-at-east-cowes-castle-r1182665"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "Engraving published 1830; watercolour exhibited 1833",
+  "source": "https://www.sothebys.com/en/auctions/ecatalogue/2018/old-master-british-works-on-paper-l18040/lot.201.html"
+ },
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Studio watercolour based on pencil studies from the spot and probably remembered skies.",
+ "assumptions": [
+  "Observer on the east side of the Medina mouth",
+  "Field of view about 60 deg",
+  "The crescent records an evening of the 1827 stay"
+ ],
+ "weak_points": [
+  "Moon may be invented or moved for the composition",
+  "Crescent may be remembered from any evening; no sketch shows this exact composition with the Moon",
+  "Star absent from the watercolour photograph",
+  "Position in the sky is poorly constrained"
+ ],
+ "sources": [
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2018/old-master-british-works-on-paper-l18040/lot.201.html",
+   "what_it_supports": "Watercolour c.1827, engraved 1830; view west from Medina mouth; evening; Cowes Regatta sketchbook studies",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/artworks/turner-cowes-isle-of-wight-engraved-by-r-wallis-t06086",
+   "what_it_supports": "Wallis engraving, published 1830 (image shows crescent and a small star)",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/visit-to-the-isle-of-wight-and-the-1827-cowes-regatta-and-other-south-of-england-subjects-r1183233",
+   "what_it_supports": "Stay late July to early September 1827; last letter dated 8 September",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/the-house-and-grounds-at-east-cowes-castle-r1182665",
+   "what_it_supports": "Stay sketches show both full moons and new crescents",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-cowes-and-the-river-medina-from-east-cowes-by-the-new-moon-r1183442",
+   "what_it_supports": "Blue-paper view by new moon; crescent recurs in the watercolour",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/chronology-r1109229",
+   "what_it_supports": "Dates of 1827 and 1841-44 journeys",
+   "seen": "page"
+  }
+ ],
+ "why_undatable": "No evening of his 1827 stay puts a thin crescent that high in the west. Turner finished the watercolour in the studio.",
+ "res": {
+  "id": "turner-cowes-crescent",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 50.763,
+   "lon": -1.29,
+   "start": "1827-07-25",
+   "end": "1827-09-15",
+   "body": "moon",
+   "az": 258,
+   "az_tol": 20,
+   "alt": [
+    15,
+    35
+   ],
+   "phase": 42,
+   "phase_tol": 34,
+   "sun_alt": [
+    -12,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 0,
+  "n_after_clues": 0,
+  "lunations": [],
+  "runs": [],
+  "candidates": [],
+  "chance": {
+   "nights_any_azimuth": 2,
+   "expected_by_chance": 1.32,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.14,
+  "confidence": "no_match"
+ }
+}

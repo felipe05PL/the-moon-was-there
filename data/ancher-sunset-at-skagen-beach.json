@@ -1,0 +1,85 @@
+{
+ "id": "ancher-sunset-at-skagen-beach",
+ "wikidata": "Q110442077",
+ "title": "Sunset at Skagen Beach",
+ "artist": "Michael Ancher",
+ "year_text": "1906",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q110442077",
+ "image": {
+  "commons_file": "Michael Ancher - Solnedgang ved Skagen strand - 1906.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Ancher_-_Solnedgang_ved_Skagen_strand_-_1906.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The Sun sits low in cloud over the sea at Skagen in a small sketch of 1906. Nothing in it narrows the day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Orange half-disc emerging from a grey cloud band, yellow lit clouds and a broken reflection; bright daylight sea. The warm clouds point to the Sun; a sunrise over the Kattegat would look the same."
+ },
+ "site": {
+  "place": "A Skagen beach, which one unknown",
+  "observer": {
+   "lat": 57.73,
+   "lon": 10.6,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; flat sea and a sand shore, no landmarks.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   972
+  ],
+  "target": {
+   "x": 627.0,
+   "y": 405.0
+  },
+  "horizon_y": 465.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Not determinable: west/north-west if a sunset (west or north beach), east if in fact a sunrise.",
+  "altitude": 2,
+  "altitude_err": 1.5
+ },
+ "window": {
+  "start": "1906-01-01",
+  "end": "1906-12-31",
+  "why": "Signed 'M.A. 06'.",
+  "sources": [
+   {
+    "url": "https://bruun-rasmussen.dk/m/lots/F4A9298F5F2D",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated M.A. 06, 28 x 37 cm",
+   "source": "https://bruun-rasmussen.dk/m/lots/F4A9298F5F2D",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No month, no landmark, Sun only."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://bruun-rasmussen.dk/m/lots/F4A9298F5F2D",
+   "what_it_supports": "date, title, size"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Michael_Ancher_-_Solnedgang_ved_Skagen_strand_-_1906.jpg",
+   "what_it_supports": "image"
+  }
+ ],
+ "why_undatable": "The Sun, the sea and nothing else. Without a landmark there is no direction, and 1906 has 365 sunsets.",
+ "artist_dates": "1849-1927",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

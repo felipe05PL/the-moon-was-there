@@ -1,0 +1,143 @@
+{
+ "id": "jorde-nordseter-1903",
+ "title": "Moonlight by Nordseter",
+ "artist": "Lars Jorde",
+ "artist_dates": "1865-1939",
+ "year_text": "1903",
+ "museum": "Lillehammer Kunstmuseum",
+ "inventory": "LKM.000145",
+ "wikidata": "Q116260462",
+ "image": {
+  "commons_file": "Lars Jorde - Moonlight by Nordseter - LKM.000145 - Lillehammer Kunstmuseum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lars_Jorde_-_Moonlight_by_Nordseter_-_LKM.000145_-_Lillehammer_Kunstmuseum.jpg",
+  "licence": "Public domain",
+  "credit": "Lillehammer Kunstmuseum, via DigitaltMuseum / Wikimedia Commons"
+ },
+ "category": "undatable",
+ "why_undatable": "Six bright points shine over the snow, but the Moon is out of the picture and nothing shows which way the painter was facing. We could not match the points to real stars.",
+ "summary": "Six bright points shine over the snow, but the Moon is out of the picture and nothing shows which way the painter was facing. We could not match the points to real stars.",
+ "sky": {
+  "body": "stars",
+  "light": "night",
+  "lit_side": "Moon not in view; tree shadows fall to the left",
+  "other_bodies": [
+   {
+    "body": "bright points (stars or planets), unidentified",
+    "stars": [
+     {
+      "n": 1,
+      "x": 461,
+      "y": 74,
+      "flux_rel": 1.0
+     },
+     {
+      "n": 2,
+      "x": 925,
+      "y": 48,
+      "flux_rel": 0.49
+     },
+     {
+      "n": 3,
+      "x": 651,
+      "y": 48,
+      "flux_rel": 0.45
+     },
+     {
+      "n": 4,
+      "x": 855,
+      "y": 266,
+      "flux_rel": 0.43
+     },
+     {
+      "n": 5,
+      "x": 602,
+      "y": 85,
+      "flux_rel": 0.4
+     },
+     {
+      "n": 6,
+      "x": 377,
+      "y": 121,
+      "flux_rel": 0.32
+     }
+    ],
+    "how": "Centroid and summed green-channel brightness above the local sky, in the 1280 px image. Painted glows, so brightness is only relative."
+   }
+  ]
+ },
+ "site": {
+  "place": "Nordseter, above Lillehammer",
+  "country": "Norway",
+  "observer": {
+   "lat": 61.1756,
+   "lon": 10.6148,
+   "eye_m": 770
+  },
+  "certainty": "probable",
+  "how_identified": "Named in the title; the exact spot and height are assumed.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/258768998",
+    "what_it_supports": "Location of Nordseter",
+    "seen": "api"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1015
+  ],
+  "horizon_y": 400,
+  "horizon_how": "Far snowy ridge; approximate."
+ },
+ "window": {
+  "start": "1902-11-01",
+  "end": "1903-04-30",
+  "why": "Signed 1903; deep snow points to the winter of 1902-03 or late 1903.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Lars_Jorde_-_Moonlight_by_Nordseter_-_LKM.000145_-_Lillehammer_Kunstmuseum.jpg",
+    "what_it_supports": "Signature and year visible",
+    "seen": "api"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Deep snow on the trees: winter.",
+   "independent": true,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "source": "the painting itself",
+   "assumption": true
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "No document found.",
+ "assumptions": [
+  "The bright points are real stars"
+ ],
+ "weak_points": [
+  "The star pattern may be free invention; one of the points could be a planet"
+ ],
+ "sources": [
+  {
+   "url": "https://www.openstreetmap.org/node/258768998",
+   "what_it_supports": "Nordseter",
+   "seen": "api"
+  }
+ ],
+ "res": null
+}

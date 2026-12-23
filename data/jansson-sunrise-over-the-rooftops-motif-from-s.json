@@ -1,0 +1,110 @@
+{
+ "id": "jansson-sunrise-over-the-rooftops-motif-from-s",
+ "wikidata": "Q18573991",
+ "title": "Sunrise over the Rooftops, Stockholm",
+ "artist": "Eugène Jansson",
+ "year_text": "1903",
+ "museum": "Nationalmuseum",
+ "page_url": "https://www.wikidata.org/wiki/Q18573991",
+ "image": {
+  "commons_file": "Sunrise over the Rooftops. Motif from Stockholm (Eugène Jansson) - Nationalmuseum - 18872.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_the_Rooftops._Motif_from_Stockholm_(Eugène_Jansson)_-_Nationalmuseum_-_18872.tif",
+  "licence": "Public domain",
+  "credit": "Nationalmuseum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A winter sunrise over snowy Stockholm roofs, probably seen from Eugène Jansson's home on the heights of Mariaberget. The canvas is dated 1903; the exact view and direction remain an informed guess.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small orange-gold disc with a red halo just above a hazy horizon, winter roofs under snow; titled sunrise."
+ },
+ "site": {
+  "place": "Jansson's flat, Bastugatan 40, Mariaberget, Stockholm",
+  "observer": {
+   "lat": 59.32006,
+   "lon": 18.05836,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Documented home; that the view is from its window is only suggested by Nationalmuseum (assumption).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Jansson",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   954
+  ],
+  "target": {
+   "x": 854.0,
+   "y": 376.0
+  },
+  "horizon_y": null,
+  "azimuth": 135,
+  "azimuth_err": 30,
+  "how": "If the dome is Katarina church (bearing about 106 deg from Bastugatan 40) and the horizontal field is about 55 deg (f about 1230 px, assumed), the Sun lies about 33 deg to the right of it. Rough.",
+  "altitude": 3.5,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1902-11-01",
+  "end": "1903-12-31",
+  "why": "Signed and dated 1903; snow on the roofs means a winter (late 1902 to early 1903, or late 1903).",
+  "sources": [
+   {
+    "url": "https://www.nationalmuseum.se/min-utsikt",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Snow on all roofs, smoking chimneys",
+   "source": null,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Signature and date 'Eugène Jansson 1903' on the canvas",
+   "source": "https://www.nationalmuseum.se/min-utsikt",
+   "supports": {
+    "before": "1903-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "View from the flat window is not documented",
+  "Dome identification and field of view are assumptions",
+  "Large studio canvas (150 x 210 cm), may combine several mornings",
+  "Winter window spans two seasons"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Jansson",
+   "what_it_supports": "Home at Bastugatan 40 with view"
+  },
+  {
+   "url": "https://www.nationalmuseum.se/min-utsikt",
+   "what_it_supports": "Painted 1903; museum wonders whether it is the studio-window view"
+  }
+ ],
+ "why_undatable": "A winter sunrise, dated 1903 on the canvas. No roof or tower is certain, and the low Sun fits some 200 mornings of two winters.",
+ "artist_dates": "1862-1915",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

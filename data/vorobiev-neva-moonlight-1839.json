@@ -1,0 +1,701 @@
+{
+ "id": "vorobiev-neva-moonlight-1839",
+ "title": "Moonlit Night in St Petersburg",
+ "artist": "Maxim Vorobiev",
+ "artist_dates": "1787-1855",
+ "year_text": "1839",
+ "museum": "State Russian Museum, St Petersburg (not verified)",
+ "page_url": "https://www.wikiart.org/en/maxim-vorobiev/moonlit-night-in-st-petersburg-1839",
+ "image": {
+  "page": "https://www.wikiart.org/en/maxim-vorobiev/moonlit-night-in-st-petersburg-1839",
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "site",
+ "summary": "The Moon hangs over the Neva, seen from beside the Peter and Paul Fortress looking south-west towards the old Stock Exchange and its two red columns. The spot and direction are clear, but the painter may have composed the night from memory.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "unknown",
+  "why_phase": "Small round-looking disc; at this resolution a gibbous Moon cannot be excluded.",
+  "assumption": true,
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Neva shore below the Naryshkin bastion, Peter and Paul Fortress, St Petersburg",
+  "country": "Russia",
+  "observer": {
+   "lat": 59.9486,
+   "lon": 30.3187,
+   "eye_m": 3,
+   "assumption": true
+  },
+  "certainty": "sure",
+  "how_identified": "Bastion wall with sentry turret and flag tower with tall spire at right (Naryshkin bastion); across the water the Exchange between the two Rostral Columns; Palace Embankment at left. Exact standing point fitted from these, +/- 50 m.",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D1%8B%D1%88%D0%BA%D0%B8%D0%BD_%D0%B1%D0%B0%D1%81%D1%82%D0%B8%D0%BE%D0%BD",
+    "what_it_supports": "Naryshkin bastion carries a flag tower with flagstaff built 1731",
+    "seen": "page"
+   },
+   {
+    "url": "https://overpass-api.de/api/interpreter",
+    "what_it_supports": "coordinates of bastion, flag tower, Exchange and columns",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   831,
+   519
+  ],
+  "target": {
+   "x": 304,
+   "y": 181
+  },
+  "horizon_y": 337,
+  "horizon_how": "waterline of the far bank, seen from a low shore",
+  "landmarks": [
+   {
+    "name": "Southern Rostral Column (top)",
+    "x": 448,
+    "y": 300,
+    "lat": 59.9431,
+    "lon": 30.3069,
+    "height": 33,
+    "source": "OpenStreetMap; height 32 m plus quay (assumption)"
+   },
+   {
+    "name": "Stock Exchange (pediment)",
+    "x": 517,
+    "y": 315,
+    "lat": 59.94349,
+    "lon": 30.3046,
+    "source": "OpenStreetMap"
+   },
+   {
+    "name": "Northern Rostral Column (top)",
+    "x": 600,
+    "y": 308,
+    "lat": 59.94467,
+    "lon": 30.30503,
+    "height": 33,
+    "source": "OpenStreetMap; assumption as above"
+   },
+   {
+    "name": "Flag tower spire, Naryshkin bastion",
+    "x": 800,
+    "y": 52,
+    "lat": 59.94842,
+    "lon": 30.31763,
+    "source": "OpenStreetMap"
+   }
+  ],
+  "azimuth": 214,
+  "azimuth_err": 8,
+  "altitude": 14,
+  "altitude_err": 4,
+  "how": "Columns and Exchange give a focal length of about 610 px (horizontal field about 68 deg); Moon is 20 deg left of the Exchange (bearing about 234) and 14 deg above eye level. Small columns in a low-resolution image: the northern one (x=600) is the least secure."
+ },
+ "window": {
+  "start": "1837-04-01",
+  "end": "1839-11-30",
+  "why": "Painting dated 1839; a night remembered from the preceding open-water seasons is possible. Gregorian dates; Russian sources use the Julian calendar, 12 days behind in this period.",
+  "assumption": true,
+  "sources": [
+   "https://www.wikiart.org/en/maxim-vorobiev/moonlit-night-in-st-petersburg-1839"
+  ]
+ },
+ "clues": [
+  {
+   "text": "Open, calm water with sailing ships and boats: navigation season, no ice",
+   "independent": true,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "source": "image"
+  },
+  {
+   "text": "Bright warm glow strongest at the right (west to north-west): evening afterglow, possibly",
+   "independent": false,
+   "source": "image"
+  },
+  {
+   "text": "Men at work in shirts on rafts: mild weather",
+   "independent": true,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "image"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1839",
+  "source": "https://www.wikiart.org/en/maxim-vorobiev/moonlit-night-in-st-petersburg-1839"
+ },
+ "already_dated": null,
+ "painted_from_nature": "no",
+ "why_nature": "Large atmospheric night view, very probably painted in the studio from topographic knowledge (assumption).",
+ "assumptions": [
+  "Moon placed as observed from this spot",
+  "Eye about 3 m above the river"
+ ],
+ "weak_points": [
+  "Moon may be a compositional choice",
+  "Phase not resolvable",
+  "Year of the observed night is not documented",
+  "Museum and inventory number not confirmed",
+  "The year 1839 comes from a picture site, not from a museum."
+ ],
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/maxim-vorobiev/moonlit-night-in-st-petersburg-1839",
+   "what_it_supports": "title, year, image",
+   "seen": "page"
+  },
+  {
+   "url": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D1%80%D1%8B%D1%88%D0%BA%D0%B8%D0%BD_%D0%B1%D0%B0%D1%81%D1%82%D0%B8%D0%BE%D0%BD",
+   "what_it_supports": "flag tower",
+   "seen": "page"
+  },
+  {
+   "url": "https://overpass-api.de/api/interpreter",
+   "what_it_supports": "coordinates",
+   "seen": "page"
+  },
+  {
+   "url": "https://allrus.me/maxim-vorobiev-artist-and-teacher/",
+   "what_it_supports": "lists the work as 1839; page returned 404 when opened",
+   "seen": "snippet"
+  }
+ ],
+ "margin_changes": [
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ],
+ "res": {
+  "id": "vorobiev-neva-moonlight-1839",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 59.9486,
+   "lon": 30.3187,
+   "start": "1837-04-01",
+   "end": "1839-11-30",
+   "body": "moon",
+   "az": 218.1,
+   "az_tol": 4.940647730814254,
+   "alt": [
+    6.946335124175307,
+    14.453664875824693
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 218.1,
+   "alt": 10.7,
+   "az_err": 3.0,
+   "alt_err": 1.4,
+   "fit_rms_deg": 0.96,
+   "scale_px_per_deg": 13.87,
+   "field_of_view_deg": 55.2,
+   "residuals_deg": [
+    1.4,
+    -0.71,
+    -0.95,
+    0.51
+   ],
+   "n_landmarks": 4
+  },
+  "n_sky_only": 19,
+  "n_after_clues": 11,
+  "lunations": [
+   [
+    "1837-05-19"
+   ],
+   [
+    "1837-08-17"
+   ],
+   [
+    "1837-09-13",
+    "1837-09-14"
+   ],
+   [
+    "1838-05-08",
+    "1838-05-09"
+   ],
+   [
+    "1838-08-07"
+   ],
+   [
+    "1838-09-04"
+   ],
+   [
+    "1839-05-26"
+   ],
+   [
+    "1839-08-25"
+   ],
+   [
+    "1839-09-22"
+   ]
+  ],
+  "runs": [
+   [
+    "1837-05-19",
+    "1837-05-19",
+    1
+   ],
+   [
+    "1837-08-17",
+    "1837-08-17",
+    1
+   ],
+   [
+    "1837-09-13",
+    "1837-09-14",
+    2
+   ],
+   [
+    "1838-05-08",
+    "1838-05-09",
+    2
+   ],
+   [
+    "1838-08-07",
+    "1838-08-07",
+    1
+   ],
+   [
+    "1838-09-04",
+    "1838-09-04",
+    1
+   ],
+   [
+    "1839-05-26",
+    "1839-05-26",
+    1
+   ],
+   [
+    "1839-08-25",
+    "1839-08-25",
+    1
+   ],
+   [
+    "1839-09-22",
+    "1839-09-22",
+    1
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1839-08-25",
+    "date_julian": "1839-08-13",
+    "lmt_start": "02:22",
+    "lmt_mid": "02:42",
+    "lmt_end": "03:02",
+    "az": 218.0,
+    "alt": 11.39,
+    "sun_alt": -11.6,
+    "phase": 181.7,
+    "illum": 1.0,
+    "minutes": 42,
+    "ut_mid": "1839-08-25T00:40Z",
+    "fit": 0.15,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-08-17",
+    "date_julian": "1837-08-05",
+    "lmt_start": "03:08",
+    "lmt_mid": "03:30",
+    "lmt_end": "03:50",
+    "az": 218.4,
+    "alt": 9.82,
+    "sun_alt": -5.1,
+    "phase": 191.8,
+    "illum": 0.99,
+    "minutes": 44,
+    "ut_mid": "1837-08-17T01:28Z",
+    "fit": 0.16,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-05-08",
+    "date_julian": "1838-04-26",
+    "lmt_start": "00:48",
+    "lmt_mid": "01:08",
+    "lmt_end": "01:28",
+    "az": 218.0,
+    "alt": 11.55,
+    "sun_alt": -11.2,
+    "phase": 160.0,
+    "illum": 0.97,
+    "minutes": 42,
+    "ut_mid": "1838-05-07T23:06Z",
+    "fit": 0.17,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-09-04",
+    "date_julian": "1838-08-23",
+    "lmt_start": "02:00",
+    "lmt_mid": "02:22",
+    "lmt_end": "02:42",
+    "az": 218.4,
+    "alt": 11.92,
+    "sun_alt": -16.4,
+    "phase": 176.5,
+    "illum": 1.0,
+    "minutes": 44,
+    "ut_mid": "1838-09-04T00:20Z",
+    "fit": 0.25,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-08-07",
+    "date_julian": "1838-07-26",
+    "lmt_start": "03:26",
+    "lmt_mid": "03:40",
+    "lmt_end": "03:54",
+    "az": 216.4,
+    "alt": 9.05,
+    "sun_alt": -1.5,
+    "phase": 195.8,
+    "illum": 0.98,
+    "minutes": 30,
+    "ut_mid": "1838-08-07T01:38Z",
+    "fit": 0.43,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-09-14",
+    "date_julian": "1837-09-02",
+    "lmt_start": "01:46",
+    "lmt_mid": "02:04",
+    "lmt_end": "02:22",
+    "az": 218.8,
+    "alt": 13.11,
+    "sun_alt": -21.2,
+    "phase": 172.1,
+    "illum": 1.0,
+    "minutes": 38,
+    "ut_mid": "1837-09-14T00:02Z",
+    "fit": 0.52,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-05-19",
+    "date_julian": "1837-05-07",
+    "lmt_start": "01:02",
+    "lmt_mid": "01:14",
+    "lmt_end": "01:24",
+    "az": 216.1,
+    "alt": 7.75,
+    "sun_alt": -8.2,
+    "phase": 162.6,
+    "illum": 0.98,
+    "minutes": 24,
+    "ut_mid": "1837-05-18T23:12Z",
+    "fit": 0.68,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1839-09-22",
+    "date_julian": "1839-09-10",
+    "lmt_start": "01:22",
+    "lmt_mid": "01:28",
+    "lmt_end": "01:34",
+    "az": 221.3,
+    "alt": 13.91,
+    "sun_alt": -26.2,
+    "phase": 162.0,
+    "illum": 0.98,
+    "minutes": 14,
+    "ut_mid": "1839-09-21T23:26Z",
+    "fit": 0.81,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-09-13",
+    "date_julian": "1837-09-01",
+    "lmt_start": "00:56",
+    "lmt_mid": "01:02",
+    "lmt_end": "01:06",
+    "az": 214.9,
+    "alt": 7.33,
+    "sun_alt": -24.3,
+    "phase": 157.4,
+    "illum": 0.96,
+    "minutes": 12,
+    "ut_mid": "1837-09-12T23:00Z",
+    "fit": 0.83,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1838-05-09",
+    "date_julian": "1838-04-27",
+    "lmt_start": "01:38",
+    "lmt_mid": "01:42",
+    "lmt_end": "01:44",
+    "az": 214.1,
+    "alt": 7.18,
+    "sun_alt": -9.4,
+    "phase": 171.6,
+    "illum": 0.99,
+    "minutes": 8,
+    "ut_mid": "1838-05-08T23:40Z",
+    "fit": 0.9,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1839-05-26",
+    "date_julian": "1839-05-14",
+    "lmt_start": "00:18",
+    "lmt_mid": "00:22",
+    "lmt_end": "00:24",
+    "az": 214.3,
+    "alt": 7.16,
+    "sun_alt": -8.3,
+    "phase": 152.2,
+    "illum": 0.94,
+    "minutes": 8,
+    "ut_mid": "1839-05-25T22:20Z",
+    "fit": 0.9,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1837-04-21",
+    "date_julian": "1837-04-09",
+    "lmt_start": "02:20",
+    "lmt_mid": "02:40",
+    "lmt_end": "03:00",
+    "az": 218.2,
+    "alt": 10.41,
+    "sun_alt": -10.8,
+    "phase": 182.1,
+    "illum": 1.0,
+    "minutes": 42,
+    "ut_mid": "1837-04-21T00:38Z",
+    "fit": 0.08,
+    "clues_for": [],
+    "clues_against": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ]
+   },
+   {
+    "date": "1839-04-28",
+    "date_julian": "1839-04-16",
+    "lmt_start": "01:34",
+    "lmt_mid": "01:54",
+    "lmt_end": "02:14",
+    "az": 218.1,
+    "alt": 9.46,
+    "sun_alt": -12.0,
+    "phase": 171.2,
+    "illum": 0.99,
+    "minutes": 42,
+    "ut_mid": "1839-04-27T23:52Z",
+    "fit": 0.25,
+    "clues_for": [],
+    "clues_against": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ]
+   },
+   {
+    "date": "1838-04-11",
+    "date_julian": "1838-03-30",
+    "lmt_start": "02:54",
+    "lmt_mid": "03:16",
+    "lmt_end": "03:36",
+    "az": 218.5,
+    "alt": 9.27,
+    "sun_alt": -11.3,
+    "phase": 190.8,
+    "illum": 0.99,
+    "minutes": 44,
+    "ut_mid": "1838-04-11T01:14Z",
+    "fit": 0.26,
+    "clues_for": [],
+    "clues_against": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ]
+   },
+   {
+    "date": "1839-03-31",
+    "date_julian": "1839-03-19",
+    "lmt_start": "02:54",
+    "lmt_mid": "03:12",
+    "lmt_end": "03:30",
+    "az": 218.8,
+    "alt": 13.05,
+    "sun_alt": -16.0,
+    "phase": 190.3,
+    "illum": 0.99,
+    "minutes": 38,
+    "ut_mid": "1839-03-31T01:10Z",
+    "fit": 0.5,
+    "clues_for": [],
+    "clues_against": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ]
+   },
+   {
+    "date": "1839-04-01",
+    "date_julian": "1839-03-20",
+    "lmt_start": "03:36",
+    "lmt_mid": "03:52",
+    "lmt_end": "04:06",
+    "az": 216.9,
+    "alt": 8.08,
+    "sun_alt": -11.5,
+    "phase": 201.5,
+    "illum": 0.97,
+    "minutes": 32,
+    "ut_mid": "1839-04-01T01:50Z",
+    "fit": 0.58,
+    "clues_for": [],
+    "clues_against": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ]
+   },
+   {
+    "date": "1838-04-10",
+    "date_julian": "1838-03-29",
+    "lmt_start": "02:36",
+    "lmt_mid": "02:40",
+    "lmt_end": "02:44",
+    "az": 221.7,
+    "alt": 14.11,
+    "sun_alt": -14.9,
+    "phase": 179.3,
+    "illum": 1.0,
+    "minutes": 10,
+    "ut_mid": "1838-04-10T00:38Z",
+    "fit": 0.86,
+    "clues_for": [],
+    "clues_against": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ]
+   },
+   {
+    "date": "1839-04-27",
+    "date_julian": "1839-04-15",
+    "lmt_start": "01:16",
+    "lmt_mid": "01:22",
+    "lmt_end": "01:26",
+    "az": 221.9,
+    "alt": 13.91,
+    "sun_alt": -14.0,
+    "phase": 160.1,
+    "illum": 0.97,
+    "minutes": 12,
+    "ut_mid": "1839-04-26T23:20Z",
+    "fit": 0.86,
+    "clues_for": [],
+    "clues_against": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice",
+     "Men at work in shirts on rafts: mild weather"
+    ]
+   },
+   {
+    "date": "1838-10-02",
+    "date_julian": "1838-09-20",
+    "lmt_start": "01:08",
+    "lmt_mid": "01:10",
+    "lmt_end": "01:12",
+    "az": 222.3,
+    "alt": 14.19,
+    "sun_alt": -30.9,
+    "phase": 156.6,
+    "illum": 0.96,
+    "minutes": 6,
+    "ut_mid": "1838-10-01T23:08Z",
+    "fit": 0.93,
+    "clues_for": [
+     "Open, calm water with sailing ships and boats: navigation season, no ice"
+    ],
+    "clues_against": [
+     "Men at work in shirts on rafts: mild weather"
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 121,
+   "expected_by_chance": 17.4,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 2.66,
+  "confidence": "shortlist"
+ }
+}

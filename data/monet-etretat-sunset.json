@@ -1,0 +1,76 @@
+{
+ "id": "monet-etretat-sunset",
+ "published_id": "monet-cliff-etretat-sunset-1883",
+ "wikidata": "Q22205300",
+ "artist": "Claude Monet",
+ "title": "The Cliff, Étretat, Sunset",
+ "artist_dates": "1840-1926",
+ "year_text": "1883",
+ "museum": "North Carolina Museum of Art, Raleigh",
+ "date": "1883-02-05",
+ "headline": "5 February 1883, 4.53 pm",
+ "summary": "The Sun drops beside the needle rock at Étretat. Donald Olson's team walked the beach until the rocks lined up as Monet painted them, then used the Sun's path, the tide and Monet's letters to reach a single minute. In our program the Sun is one degree above the sea at that minute.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset"
+ },
+ "site": {
+  "place": "Beach at Étretat, Normandy",
+  "observer": {
+   "lat": 49.7095,
+   "lon": 0.2075
+  },
+  "certainty": "sure",
+  "how_identified": "Olson's team found the spot by lining up the arch and the needle.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1883-02-05T16:52Z",
+  "lat": 49.7095,
+  "lon": 0.2075,
+  "ground": "water",
+  "fov": 60,
+  "caption": "The Sun from the beach at Étretat on 5 February 1883 at 4.53 pm.",
+  "az": 244.4,
+  "alt": 6
+ },
+ "clues": [
+  {
+   "text": "The Sun was 0.9° above the horizon at azimuth 244°, just before it set."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "Our coordinates for the beach are approximate. The exact spot, about 425 yards from the Porte d'Amont, is Olson's."
+ ],
+ "already_dated": {
+  "by": "Donald W. Olson and colleagues, Texas State University, Sky & Telescope, February 2014",
+  "result": "5 February 1883, 4.53 pm local mean time"
+ },
+ "image": {
+  "commons_file": "Monet - Sonnenaufgang bei Etretat.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Monet_-_Sonnenaufgang_bei_Etretat.jpg",
+  "licence": "Public domain",
+  "credit": "North Carolina Museum of Art, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://www.foxnews.com/science/team-of-scientists-date-monet-masterpiece-down-to-the-minute",
+   "what_it_supports": "date, time, method",
+   "seen": "opened"
+  },
+  {
+   "url": "https://link.springer.com/book/10.1007/978-1-4614-8403-5",
+   "what_it_supports": "book",
+   "seen": "opened"
+  }
+ ],
+ "frame": {
+  "x": 0.72,
+  "y": 0.468,
+  "hy": 0.567
+ },
+ "res": null
+}

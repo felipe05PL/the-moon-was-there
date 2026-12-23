@@ -1,0 +1,91 @@
+{
+ "id": "hassam-nocturne-hyde-park-corner",
+ "wikidata": null,
+ "title": "Nocturne, Hyde Park Corner",
+ "artist": "Childe Hassam",
+ "year_text": "1898",
+ "museum": "Private collection",
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Childe Hassam painted this misty London twilight view of Hyde Park Corner in 1898, apparently after returning to New York from his 1897 European trip. Neither the viewing direction at the multi-way junction nor the identity and phase of the blurry bright patch in the foggy sky can be reliably established.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk",
+  "why_phase": "Very blurry, pale yellowish-white patch in a hazy lavender-blue twilight sky (centered near x=94, y=81 in the 256x256 WikiArt image). It has no crisp rim or identifiable phase and could be a foggy Moon, a low hazy Sun breaking through London mist, or a bright cloud break."
+ },
+ "site": {
+  "place": "Hyde Park Corner, London, United Kingdom",
+  "observer": {
+   "lat": 51.50278,
+   "lon": -0.15125,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The title names Hyde Park Corner, and the streetscape shows a classical corner facade on the far left edge, lit gas lamps, horse-drawn hansom cab and omnibus, and park trees ahead, though the exact corner and viewing axis cannot be verified from the loosely brushed 256x256 image.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hyde_Park_Corner",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 94,
+   "y": 81
+  },
+  "horizon_y": 175,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Cannot be determined: Hyde Park Corner is a multi-road junction bordered by parks and classical facades (Apsley House, St George's Hospital, Piccadilly), and the cropped, impressionistic building edge on the far left does not fix a reliable compass bearing.",
+  "altitude": 14.0,
+  "altitude_err": 7.0
+ },
+ "window": {
+  "start": "1897-01-01",
+  "end": "1898-12-31",
+  "why": "Hassam visited London during his 1896–1897 European trip and returned to New York in late 1897; this oil painting is dated 1898, indicating it was likely painted or finished in the studio after his 1897 London visit.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hyde_Park_Corner",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Hassam traveled to Europe (Naples, Florence, Paris, London) in 1896–1897 and returned to New York in 1897; dating the canvas 1898 suggests studio execution from earlier sketches or memory.",
+   "source": "https://en.wikipedia.org/wiki/Hyde_Park_Corner",
+   "supports": {
+    "after": "1897-01-01",
+    "before": "1898-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Private-collection work known here only from a low-resolution 256x256 WikiArt thumbnail with no verified museum catalogue entry or exact canvas dimensions.",
+  "The blurry bright glow in the misty sky has no clear edge or lunar phase and could be a hazy Moon, low Sun, or cloud break.",
+  "The cropped classical facade on the left is too loosely painted to identify the exact street corner and compass direction at Hyde Park Corner.",
+  "Dated 1898 after Hassam's 1897 London visit, pointing to studio completion rather than direct observation."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hyde_Park_Corner",
+   "what_it_supports": "Coordinates (51.50278, -0.15125) and layout of Hyde Park Corner, London"
+  }
+ ],
+ "why_undatable": "The bright patch in the fog may be the Moon or a lamp, and six roads meet at this corner.",
+ "artist_dates": "1859-1935",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

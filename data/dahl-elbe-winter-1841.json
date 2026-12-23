@@ -1,0 +1,537 @@
+{
+ "id": "dahl-elbe-winter-1841",
+ "wikidata": "Q57983718",
+ "title": "The Elbe in Moonlight",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1841",
+ "museum": "KODE Art museums and composer homes",
+ "page_url": "https://digitaltmuseum.no/021047904301/maneskinn-over-elben-maleri",
+ "image": {
+  "commons_file": "Johan Christian Dahl - The Elbe in Moonlight - Måneskinn over Elben - KODE Art Museums and Composer Homes - RMS.M.00089.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_The_Elbe_in_Moonlight_-_Måneskinn_over_Elben_-_KODE_Art_Museums_and_Composer_Homes_-_RMS.M.00089.jpg",
+  "licence": "Public domain",
+  "credit": "KODE Art museums and composer homes, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Snow on the roofs, ice along the banks and a big orange Moon coming up behind Dresden. The painting is dated 1841 and the season is plain, so the full Moons of two winters are the candidates. No tower fixes the direction to better than 15 degrees.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Large, bright pale-yellow full Moon hovering low just above a band of dark haze over the distant hills, casting a bright reflection on the dark open water between icy riverbanks.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Augustusbrücke looking upstream along the Elbe, Dresden, Germany",
+  "observer": {
+   "lat": 51.0552,
+   "lon": 13.7395,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Matches the upstream Elbe corridor seen in Dahl's 1824 view (Q57312688), but positioned slightly further out over the river: the stone bastion and row of bare Lombardy poplars on the Neustadt shore stand on the left, snow-covered Terrassenufer buildings and the edge of the Brühlsche Terrasse on the right, and the Elbhänge hills across the center.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/192544387",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   745
+  ],
+  "target": {
+   "x": 473.6,
+   "y": 314.9
+  },
+  "horizon_y": 440.3,
+  "azimuth": 78.0,
+  "azimuth_err": 15.0,
+  "how": "Looking upstream (ENE/E) from near the Augustusbrücke along the Elbe corridor toward Albertbrücke (bearing ~78°) and Loschwitz (bearing ~91°), with the Neustadt poplars left and Terrassenufer houses right; the Moon hangs over the left-center of the river channel.",
+  "altitude": 5.0,
+  "altitude_err": 2.5
+ },
+ "window": {
+  "start": "1840-12-01",
+  "end": "1841-12-31",
+  "why": "Dated 1841 (KODE RMS.M.00089, Bang 950); Dahl resided in Dresden throughout 1841. Snow and ice on the Elbe point specifically to winter months in 1841 (or possibly late 1840 if painted from a sketch).",
+  "sources": [
+   {
+    "url": "https://digitaltmuseum.no/021047904301/maneskinn-over-elben-maleri",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q57983718",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+   "source": "https://www.wikidata.org/wiki/Q57983718",
+   "supports": {
+    "after": "1841-01-01",
+    "before": "1841-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-winter.",
+   "source": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_The_Elbe_in_Moonlight_-_M%C3%A5neskinn_over_Elben_-_KODE_Art_Museums_and_Composer_Homes_-_RMS.M.00089.jpg",
+   "supports": {
+    "months": [
+     1,
+     2,
+     3,
+     11,
+     12
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No distant church spires fix the azimuth more tightly than ~±15°.",
+  "No month or day is inscribed; a winter 1840–41 scene could have been observed in late December 1840 or early 1841.",
+  "The Moon disc is painted markedly larger than its true half-degree angular size."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://digitaltmuseum.no/021047904301/maneskinn-over-elben-maleri",
+   "what_it_supports": "KODE Bergen catalog record (RMS.M.00089, 1841)"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q57983718",
+   "what_it_supports": "Title, date (1841), dimensions (14.5 x 23.3 cm), Bang no. 950"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_The_Elbe_in_Moonlight_-_M%C3%A5neskinn_over_Elben_-_KODE_Art_Museums_and_Composer_Homes_-_RMS.M.00089.jpg",
+   "what_it_supports": "Image showing winter snow, ice, poplars, and Terrassenufer buildings"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/192544387",
+   "what_it_supports": "Augustusbrücke position"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Albertbr%C3%BCcke_(Dresden)",
+   "what_it_supports": "Upstream Elbe bearing (~78°)"
+  }
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": {
+  "id": "dahl-elbe-winter-1841",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 51.0552,
+   "lon": 13.7395,
+   "start": "1840-12-01",
+   "end": "1841-12-31",
+   "body": "moon",
+   "az": 78.0,
+   "az_tol": 15.0,
+   "alt": [
+    -0.5,
+    11.0
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 16,
+  "n_after_clues": 10,
+  "lunations": [
+   [
+    "1841-01-07",
+    "1841-01-08"
+   ],
+   [
+    "1841-02-05",
+    "1841-02-06",
+    "1841-02-07"
+   ],
+   [
+    "1841-03-07"
+   ],
+   [
+    "1841-11-28",
+    "1841-11-30"
+   ],
+   [
+    "1841-12-28",
+    "1841-12-29"
+   ]
+  ],
+  "runs": [
+   [
+    "1841-01-07",
+    "1841-01-08",
+    2
+   ],
+   [
+    "1841-02-05",
+    "1841-02-07",
+    3
+   ],
+   [
+    "1841-03-07",
+    "1841-03-07",
+    1
+   ],
+   [
+    "1841-11-28",
+    "1841-11-30",
+    2
+   ],
+   [
+    "1841-12-28",
+    "1841-12-29",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1841-02-06",
+    "date_julian": "1841-01-25",
+    "lmt_start": "17:44",
+    "lmt_mid": "18:26",
+    "lmt_end": "19:06",
+    "az": 78.3,
+    "alt": 5.01,
+    "sun_alt": -13.2,
+    "phase": 188.8,
+    "illum": 0.99,
+    "minutes": 84,
+    "ut_mid": "1841-02-06T17:31Z",
+    "fit": 0.04,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1841-02-07",
+    "date_julian": "1841-01-26",
+    "lmt_start": "19:12",
+    "lmt_mid": "19:42",
+    "lmt_end": "20:10",
+    "az": 87.3,
+    "alt": 3.62,
+    "sun_alt": -25.0,
+    "phase": 203.0,
+    "illum": 0.96,
+    "minutes": 60,
+    "ut_mid": "1841-02-07T18:47Z",
+    "fit": 0.52,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1841-01-08",
+    "date_julian": "1840-12-27",
+    "lmt_start": "18:00",
+    "lmt_mid": "18:24",
+    "lmt_end": "18:48",
+    "az": 67.5,
+    "alt": 7.44,
+    "sun_alt": -19.2,
+    "phase": 195.6,
+    "illum": 0.98,
+    "minutes": 50,
+    "ut_mid": "1841-01-08T17:29Z",
+    "fit": 0.6,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1841-12-29",
+    "date_julian": "1841-12-17",
+    "lmt_start": "18:16",
+    "lmt_mid": "18:40",
+    "lmt_end": "19:04",
+    "az": 67.5,
+    "alt": 7.57,
+    "sun_alt": -23.1,
+    "phase": 200.4,
+    "illum": 0.97,
+    "minutes": 50,
+    "ut_mid": "1841-12-29T17:45Z",
+    "fit": 0.61,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1841-03-07",
+    "date_julian": "1841-02-23",
+    "lmt_start": "18:28",
+    "lmt_mid": "18:32",
+    "lmt_end": "18:36",
+    "az": 92.2,
+    "alt": 3.28,
+    "sun_alt": -6.7,
+    "phase": 182.2,
+    "illum": 1.0,
+    "minutes": 10,
+    "ut_mid": "1841-03-07T17:37Z",
+    "fit": 0.89,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1841-12-28",
+    "date_julian": "1841-12-16",
+    "lmt_start": "17:28",
+    "lmt_mid": "17:34",
+    "lmt_end": "17:40",
+    "az": 64.4,
+    "alt": 9.93,
+    "sun_alt": -13.2,
+    "phase": 185.8,
+    "illum": 1.0,
+    "minutes": 14,
+    "ut_mid": "1841-12-28T16:39Z",
+    "fit": 0.89,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1841-01-07",
+    "date_julian": "1840-12-26",
+    "lmt_start": "17:12",
+    "lmt_mid": "17:18",
+    "lmt_end": "17:22",
+    "az": 64.1,
+    "alt": 10.25,
+    "sun_alt": -9.4,
+    "phase": 180.8,
+    "illum": 1.0,
+    "minutes": 12,
+    "ut_mid": "1841-01-07T16:23Z",
+    "fit": 0.92,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1841-02-05",
+    "date_julian": "1841-01-24",
+    "lmt_start": "17:38",
+    "lmt_mid": "17:40",
+    "lmt_end": "17:40",
+    "az": 75.9,
+    "alt": 10.9,
+    "sun_alt": -6.4,
+    "phase": 174.6,
+    "illum": 1.0,
+    "minutes": 4,
+    "ut_mid": "1841-02-05T16:45Z",
+    "fit": 0.93,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1841-11-28",
+    "date_julian": "1841-11-16",
+    "lmt_start": "16:42",
+    "lmt_mid": "16:44",
+    "lmt_end": "16:46",
+    "az": 63.7,
+    "alt": 10.59,
+    "sun_alt": -6.4,
+    "phase": 178.4,
+    "illum": 1.0,
+    "minutes": 6,
+    "ut_mid": "1841-11-28T15:49Z",
+    "fit": 0.95,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1841-11-30",
+    "date_julian": "1841-11-18",
+    "lmt_start": "18:48",
+    "lmt_mid": "18:50",
+    "lmt_end": "18:50",
+    "az": 63.6,
+    "alt": 10.88,
+    "sun_alt": -25.7,
+    "phase": 206.5,
+    "illum": 0.95,
+    "minutes": 4,
+    "ut_mid": "1841-11-30T17:55Z",
+    "fit": 0.98,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded.",
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1841-10-01",
+    "date_julian": "1841-09-19",
+    "lmt_start": "18:16",
+    "lmt_mid": "18:28",
+    "lmt_end": "18:40",
+    "az": 81.9,
+    "alt": 8.9,
+    "sun_alt": -8.0,
+    "phase": 192.5,
+    "illum": 0.99,
+    "minutes": 26,
+    "ut_mid": "1841-10-01T17:33Z",
+    "fit": 0.32,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded."
+    ],
+    "clues_against": [
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ]
+   },
+   {
+    "date": "1841-10-02",
+    "date_julian": "1841-09-20",
+    "lmt_start": "18:14",
+    "lmt_mid": "18:38",
+    "lmt_end": "19:02",
+    "az": 71.8,
+    "alt": 7.19,
+    "sun_alt": -10.0,
+    "phase": 204.7,
+    "illum": 0.95,
+    "minutes": 50,
+    "ut_mid": "1841-10-02T17:43Z",
+    "fit": 0.39,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded."
+    ],
+    "clues_against": [
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ]
+   },
+   {
+    "date": "1841-10-30",
+    "date_julian": "1841-10-18",
+    "lmt_start": "17:18",
+    "lmt_mid": "17:26",
+    "lmt_end": "17:32",
+    "az": 70.8,
+    "alt": 9.85,
+    "sun_alt": -7.4,
+    "phase": 185.5,
+    "illum": 1.0,
+    "minutes": 16,
+    "ut_mid": "1841-10-30T16:31Z",
+    "fit": 0.6,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded."
+    ],
+    "clues_against": [
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ]
+   },
+   {
+    "date": "1841-10-31",
+    "date_julian": "1841-10-19",
+    "lmt_start": "17:52",
+    "lmt_mid": "18:00",
+    "lmt_end": "18:08",
+    "az": 64.7,
+    "alt": 9.63,
+    "sun_alt": -13.0,
+    "phase": 198.6,
+    "illum": 0.97,
+    "minutes": 18,
+    "ut_mid": "1841-10-31T17:05Z",
+    "fit": 0.86,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded."
+    ],
+    "clues_against": [
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ]
+   },
+   {
+    "date": "1841-09-02",
+    "date_julian": "1841-08-21",
+    "lmt_start": "19:24",
+    "lmt_mid": "19:28",
+    "lmt_end": "19:30",
+    "az": 92.4,
+    "alt": 5.62,
+    "sun_alt": -6.8,
+    "phase": 199.4,
+    "illum": 0.97,
+    "minutes": 8,
+    "ut_mid": "1841-09-02T18:33Z",
+    "fit": 0.91,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded."
+    ],
+    "clues_against": [
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ]
+   },
+   {
+    "date": "1841-09-30",
+    "date_julian": "1841-09-18",
+    "lmt_start": "18:18",
+    "lmt_mid": "18:20",
+    "lmt_end": "18:22",
+    "az": 92.3,
+    "alt": 10.28,
+    "sun_alt": -6.4,
+    "phase": 180.5,
+    "illum": 1.0,
+    "minutes": 6,
+    "ut_mid": "1841-09-30T17:25Z",
+    "fit": 0.93,
+    "clues_for": [
+     "Cataloged as 1841 (Bang no. 950, KODE RMS.M.00089); no specific month is recorded."
+    ],
+    "clues_against": [
+     "Thick snow on roofs, quay walls, and riverbanks, ice shelves lining both shores of the Elbe, bare Lombardy poplars, and smoking chimneys clearly indicate mid-…"
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 69,
+   "expected_by_chance": 13.1,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 1.08,
+  "confidence": "shortlist"
+ }
+}

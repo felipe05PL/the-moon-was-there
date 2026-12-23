@@ -1,0 +1,495 @@
+{
+ "id": "csontvary-mount-of-olives-1905",
+ "title": "The Mount of Olives in Jerusalem (Az Olajfák hegye Jeruzsálemben)",
+ "artist": "Tivadar Csontváry Kosztka",
+ "artist_dates": "1853-1919",
+ "year_text": "1905",
+ "museum": "Csontváry Museum (Janus Pannonius Museum), Pécs",
+ "wikidata": "Q112052805",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Cskt-olajfak_hegye_jeruzsalemben_(1905).jpg",
+ "image": {
+  "commons_file": "Cskt-olajfak hegye jeruzsalemben (1905).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cskt-olajfak_hegye_jeruzsalemben_(1905).jpg",
+  "licence": "Public domain",
+  "credit": "Tivadar Csontváry Kosztka, via Wikimedia Commons (Fine Arts in Hungary)"
+ },
+ "category": "site",
+ "summary": "A pale round Moon rises over the Mount of Olives, seen across the roofs of Jerusalem's Old City. The Russian bell tower on the ridge and the minaret in front give a good direction, almost due east. Csontváry was in Jerusalem from December 1903 and perhaps again in 1905. Eleven evenings fit, and nothing found so far separates them.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "sunset",
+  "lit_side": "whole disc; no terminator visible",
+  "why_phase": "Round pale disc low in the east while walls are warmly lit: consistent with a Moon near full around sunset. A gibbous Moon cannot be excluded at this painted size.",
+  "assumption": true,
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Old City of Jerusalem, a roof west-northwest of the Ghawanima minaret, looking east to the Mount of Olives",
+  "country": "Jerusalem",
+  "observer": {
+   "lat": 31.78014,
+   "lon": 35.23263,
+   "eye_m": 765,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "Own identification: the tall pointed tower on the ridge matches the Russian Ascension bell tower, the thin tower beside it the Ascension mosque minaret. The big square-shafted minaret with a wooden canopy matches the type of the Ghawanima minaret, and its position fits a three-point geometric fit. The roof itself is not identified.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Minarets_of_Al-Aqsa",
+    "what_it_supports": "Ghawanima minaret: square shaft, muqarnas, timber canopy, turret above, 38.5 m",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q25450229",
+    "what_it_supports": "Ghawanima minaret coordinates",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/437683921",
+    "what_it_supports": "Russian bell tower position, 64 m",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/node/5907613150",
+    "what_it_supports": "Minaret tower by the Chapel of the Ascension",
+    "seen": "page"
+   },
+   {
+    "url": "https://api.opentopodata.org/v1/srtm30m?locations=31.779117,35.247686|31.779972,35.233743",
+    "what_it_supports": "SRTM ground heights: 810 m at bell tower, 753 m at minaret",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1032,
+   1049
+  ],
+  "target": {
+   "x": 78,
+   "y": 356
+  },
+  "horizon_y": 465,
+  "horizon_how": "assumption: derived from the bell tower's top (874 m) and the fitted focal length",
+  "landmarks": [
+   {
+    "name": "Russian Ascension bell tower, spire top",
+    "x": 161,
+    "y": 337,
+    "lat": 31.779117,
+    "lon": 35.247686,
+    "height": 874,
+    "source": "https://www.openstreetmap.org/way/437683921",
+    "assumption": true
+   },
+   {
+    "name": "Minaret at the Chapel of the Ascension",
+    "x": 229,
+    "lat": 31.778899,
+    "lon": 35.24493,
+    "source": "https://www.openstreetmap.org/node/5907613150",
+    "assumption": true
+   },
+   {
+    "name": "Ghawanima minaret, finial",
+    "x": 332,
+    "y": 10,
+    "lat": 31.779972,
+    "lon": 35.233743,
+    "height": 792,
+    "source": "https://www.wikidata.org/wiki/Q25450229",
+    "assumption": true
+   }
+  ],
+  "azimuth": 92,
+  "azimuth_err": 4,
+  "altitude": 3.3,
+  "altitude_err": 2,
+  "how": "motor/medir.py pinhole fit to the three landmarks, tried at three observer positions: azimuth 90-93 deg, altitude 2.4-4.0 deg. Heights are ground elevation plus building height (assumption). The observer position was itself chosen to fit these landmarks."
+ },
+ "window": {
+  "start": "1903-12-15",
+  "end": "1905-12-31",
+  "why": "A scholarly article puts his arrival in Jerusalem in December 1903, with departure for the Tatra in 1904. The painting is dated 1905 and a chronology on the autobiography page has him painting in Jerusalem again around 1905 before Damascus; he was in Taormina until summer 1905. Exact months of a 1905 stay were not found, so the window keeps both visits.",
+  "sources": [
+   {
+    "url": "https://ojs3.mtak.hu/index.php/mba/article/download/16357/13461",
+    "what_it_supports": "Arrived Jerusalem December 1903; Taormina until summer 1905; painting dated 1905",
+    "seen": "pdf"
+   },
+   {
+    "url": "https://mek.oszk.hu/01300/01368/html/eletrajz.htm",
+    "what_it_supports": "Autobiography and chronology: Jerusalem, then Damascus",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Terraces and hillside look dry and tawny, more like summer or autumn than the green Jerusalem winter. Weak: palette may be artistic, so no filter is set.",
+   "independent": true,
+   "source": "https://commons.wikimedia.org/wiki/File:Cskt-olajfak_hegye_jeruzsalemben_(1905).jpg",
+   "assumption": true
+  },
+  {
+   "text": "Catalogued 1905; if painted from that year's observation, evenings of autumn 1905 are the most natural. Not a filter, since he may have used 1904 studies.",
+   "independent": false,
+   "source": "https://ojs3.mtak.hu/index.php/mba/article/download/16357/13461",
+   "assumption": true
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "partly",
+ "why_nature": "Skyline is topographically coherent, but the Moon is drawn about three times too large and the large canvas may have been composed later.",
+ "assumptions": [
+  "Identification of the three towers",
+  "Observer position and height",
+  "Landmark heights",
+  "Moon phase",
+  "The minaret looked before the 1920s restorations as painted (no period photograph checked)"
+ ],
+ "weak_points": [
+  "The minaret's upper tiers differ from today's restored Ghawanima minaret; no pre-1920 photograph was compared",
+  "Exact dates of the 1905 Jerusalem stay unknown",
+  "The Moon may have been placed for composition; its height above the ridge is only a few degrees",
+  "The viewpoint was fitted, not identified"
+ ],
+ "sources": [
+  {
+   "url": "https://ojs3.mtak.hu/index.php/mba/article/download/16357/13461",
+   "what_it_supports": "Museum, year, chronology",
+   "seen": "pdf"
+  },
+  {
+   "url": "https://mek.oszk.hu/01300/01368/html/eletrajz.htm",
+   "what_it_supports": "Autobiography",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Minarets_of_Al-Aqsa",
+   "what_it_supports": "Minaret description",
+   "seen": "page"
+  }
+ ],
+ "headline": "Eleven evenings, 1904 to 1905",
+ "res": {
+  "id": "csontvary-mount-of-olives-1905",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 31.78014,
+   "lon": 35.23263,
+   "start": "1903-12-15",
+   "end": "1905-12-31",
+   "body": "moon",
+   "az": 91.9,
+   "az_tol": 8.050465825031491,
+   "alt": [
+    0.4751190503186624,
+    5.724880949681338
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -4,
+    4
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 91.9,
+   "alt": 3.1,
+   "az_err": 1.0,
+   "alt_err": 0.5,
+   "fit_rms_deg": 0.02,
+   "scale_px_per_deg": 30.1,
+   "field_of_view_deg": 33.3,
+   "residuals_deg": [
+    -0.01,
+    -0.02,
+    0.03
+   ],
+   "n_landmarks": 3
+  },
+  "n_sky_only": 11,
+  "n_after_clues": 11,
+  "lunations": [
+   [
+    "1904-03-01"
+   ],
+   [
+    "1904-03-31"
+   ],
+   [
+    "1904-08-26"
+   ],
+   [
+    "1904-09-23",
+    "1904-09-24"
+   ],
+   [
+    "1904-10-23"
+   ],
+   [
+    "1905-03-20"
+   ],
+   [
+    "1905-09-13"
+   ],
+   [
+    "1905-10-11",
+    "1905-10-12"
+   ],
+   [
+    "1905-11-10"
+   ]
+  ],
+  "runs": [
+   [
+    "1904-03-01",
+    "1904-03-01",
+    1
+   ],
+   [
+    "1904-03-31",
+    "1904-03-31",
+    1
+   ],
+   [
+    "1904-08-26",
+    "1904-08-26",
+    1
+   ],
+   [
+    "1904-09-23",
+    "1904-09-24",
+    2
+   ],
+   [
+    "1904-10-23",
+    "1904-10-23",
+    1
+   ],
+   [
+    "1905-03-20",
+    "1905-03-20",
+    1
+   ],
+   [
+    "1905-09-13",
+    "1905-09-13",
+    1
+   ],
+   [
+    "1905-10-11",
+    "1905-10-12",
+    2
+   ],
+   [
+    "1905-11-10",
+    "1905-11-10",
+    1
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1905-10-12",
+    "date_julian": "1905-09-29",
+    "lmt_start": "17:22",
+    "lmt_mid": "17:34",
+    "lmt_end": "17:46",
+    "az": 91.4,
+    "alt": 3.03,
+    "sun_alt": -0.5,
+    "phase": 171.0,
+    "illum": 0.99,
+    "minutes": 26,
+    "ut_mid": "1905-10-12T15:13Z",
+    "fit": 0.06,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1904-09-24",
+    "date_julian": "1904-09-11",
+    "lmt_start": "17:58",
+    "lmt_mid": "18:06",
+    "lmt_end": "18:12",
+    "az": 92.8,
+    "alt": 2.25,
+    "sun_alt": -2.6,
+    "phase": 179.1,
+    "illum": 1.0,
+    "minutes": 16,
+    "ut_mid": "1904-09-24T15:45Z",
+    "fit": 0.18,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1905-03-20",
+    "date_julian": "1905-03-07",
+    "lmt_start": "17:50",
+    "lmt_mid": "17:56",
+    "lmt_end": "18:00",
+    "az": 88.3,
+    "alt": 4.79,
+    "sun_alt": 2.6,
+    "phase": 172.1,
+    "illum": 1.0,
+    "minutes": 12,
+    "ut_mid": "1905-03-20T15:35Z",
+    "fit": 0.49,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1904-03-31",
+    "date_julian": "1904-03-18",
+    "lmt_start": "18:28",
+    "lmt_mid": "18:32",
+    "lmt_end": "18:36",
+    "az": 95.5,
+    "alt": 1.31,
+    "sun_alt": -3.0,
+    "phase": 182.0,
+    "illum": 1.0,
+    "minutes": 10,
+    "ut_mid": "1904-03-31T16:11Z",
+    "fit": 0.52,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1904-10-23",
+    "date_julian": "1904-10-10",
+    "lmt_start": "17:04",
+    "lmt_mid": "17:18",
+    "lmt_end": "17:30",
+    "az": 86.0,
+    "alt": 3.13,
+    "sun_alt": 0.1,
+    "phase": 170.7,
+    "illum": 0.99,
+    "minutes": 28,
+    "ut_mid": "1904-10-23T14:57Z",
+    "fit": 0.62,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1904-09-23",
+    "date_julian": "1904-09-10",
+    "lmt_start": "17:36",
+    "lmt_mid": "17:44",
+    "lmt_end": "17:50",
+    "az": 98.7,
+    "alt": 4.36,
+    "sun_alt": 2.0,
+    "phase": 168.1,
+    "illum": 0.99,
+    "minutes": 16,
+    "ut_mid": "1904-09-23T15:23Z",
+    "fit": 0.71,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1905-10-11",
+    "date_julian": "1905-09-28",
+    "lmt_start": "17:12",
+    "lmt_mid": "17:14",
+    "lmt_end": "17:14",
+    "az": 97.7,
+    "alt": 5.45,
+    "sun_alt": 3.5,
+    "phase": 159.9,
+    "illum": 0.97,
+    "minutes": 4,
+    "ut_mid": "1905-10-11T14:53Z",
+    "fit": 0.74,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1905-09-13",
+    "date_julian": "1905-08-31",
+    "lmt_start": "18:14",
+    "lmt_mid": "18:20",
+    "lmt_end": "18:26",
+    "az": 98.3,
+    "alt": 1.63,
+    "sun_alt": -2.4,
+    "phase": 179.0,
+    "illum": 1.0,
+    "minutes": 14,
+    "ut_mid": "1905-09-13T15:59Z",
+    "fit": 0.76,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1905-11-10",
+    "date_julian": "1905-10-28",
+    "lmt_start": "16:42",
+    "lmt_mid": "16:48",
+    "lmt_end": "16:54",
+    "az": 84.6,
+    "alt": 4.48,
+    "sun_alt": 2.7,
+    "phase": 162.4,
+    "illum": 0.98,
+    "minutes": 14,
+    "ut_mid": "1905-11-10T14:27Z",
+    "fit": 0.84,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1904-08-26",
+    "date_julian": "1904-08-13",
+    "lmt_start": "18:50",
+    "lmt_mid": "18:50",
+    "lmt_end": "18:50",
+    "az": 99.1,
+    "alt": 0.69,
+    "sun_alt": -3.9,
+    "phase": 187.0,
+    "illum": 1.0,
+    "minutes": 2,
+    "ut_mid": "1904-08-26T16:29Z",
+    "fit": 0.92,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1904-03-01",
+    "date_julian": "1904-02-17",
+    "lmt_start": "17:52",
+    "lmt_mid": "17:54",
+    "lmt_end": "17:54",
+    "az": 84.4,
+    "alt": 5.41,
+    "sun_alt": 0.4,
+    "phase": 173.3,
+    "illum": 1.0,
+    "minutes": 4,
+    "ut_mid": "1904-03-01T15:33Z",
+    "fit": 0.94,
+    "clues_for": [],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 46,
+   "expected_by_chance": 9.99,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 2.05,
+  "confidence": "shortlist"
+ }
+}

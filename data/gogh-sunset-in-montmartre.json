@@ -1,0 +1,109 @@
+{
+ "id": "gogh-sunset-in-montmartre",
+ "wikidata": "Q19836037",
+ "title": "Sunset in Montmartre",
+ "artist": "Vincent van Gogh",
+ "year_text": "1887",
+ "museum": "Van Gogh Museum",
+ "page_url": "https://vangoghworldwide.org/artwork/F266a",
+ "image": {
+  "commons_file": "Zonsondergang te Montmartre - s0133M1970 - Van Gogh Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zonsondergang_te_Montmartre_-_s0133M1970_-_Van_Gogh_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "Van Gogh Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Vincent van Gogh painted this narrow panoramic sketch from the slopes of Montmartre in February–March 1887, showing a low reddish sun (or possibly dusk moon) above distant hills and smoking factory chimneys. Because neither the exact vantage point on Montmartre nor any individual factory or hill landmark can be identified, the azimuth cannot be measured and the scene cannot be astronomically dated.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small, low reddish-orange disc suspended just above a distant ridge behind bare twigs and a wooden fence in a cool grey-green sky; catalogued by the Van Gogh Museum as 'Sunset at Montmartre' (F266a), though some secondary titles have called it 'Factories Seen from a Hillside in Moonlight'—so a low full Moon at dusk cannot be completely ruled out visually."
+ },
+ "site": {
+  "place": "Hillside of Montmartre, Paris, France (exact spot unknown)",
+  "observer": {
+   "lat": 48.88694,
+   "lon": 2.34111,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Van Gogh Museum (s0133M1970, F266a / JH1223) locates the view on the hillside of Montmartre looking out over industrial outskirts with smoking factory chimneys, but no exact street or standing spot on Butte Montmartre is documented.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Montmartre",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   567
+  ],
+  "target": {
+   "x": 225.0,
+   "y": 275.7
+  },
+  "horizon_y": 330.1,
+  "azimuth": 255,
+  "azimuth_err": 40,
+  "how": "No specific smokestack, building, or hilltop ridge is securely geolocated; broadly westward looking from the slopes of Montmartre toward the western/northwestern industrial suburbs if a sunset (error ±40°).",
+  "altitude": 2.5,
+  "altitude_err": 2.0
+ },
+ "window": {
+  "start": "1887-02-01",
+  "end": "1887-03-31",
+  "why": "Van Gogh Museum (s0133M1970, F266a / JH1223) dates the canvas to Paris, February–March 1887, matching the bare winter/early-spring trees.",
+  "sources": [
+   {
+    "url": "https://vangoghworldwide.org/artwork/F266a",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "http://www.vangoghmuseum.nl/nl/collectie/s0133M1970",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Bare, leafless shrubs and branches in front of the wooden fence confirm winter or early spring (February–March 1887 per Van Gogh Museum dating).",
+   "source": "http://www.vangoghmuseum.nl/nl/collectie/s0133M1970",
+   "supports": {
+    "months": [
+     2,
+     3
+    ],
+    "after": "1887-02-01",
+    "before": "1887-03-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No identifiable geolocated landmarks on the skyline or industrial plain, leaving azimuth unmeasurable (±40°).",
+  "Exact standing spot on Butte Montmartre is unknown.",
+  "Cool grey-green palette leaves minor ambiguity between setting Sun and low dusk Moon (earlier literature occasionally titled it moonlight).",
+  "If it is the Sun, a low sunset repeats daily across February–March 1887."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "http://www.vangoghmuseum.nl/nl/collectie/s0133M1970",
+   "what_it_supports": "Title 'Sunset at Montmartre' (Zonsondergang te Montmartre), date February–March 1887, dimensions 21.5 x 46.4 cm, inventory s0133M1970."
+  },
+  {
+   "url": "https://vangoghworldwide.org/artwork/F266a",
+   "what_it_supports": "Catalogue raisonné reference F266a / JH1223."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Montmartre",
+   "what_it_supports": "General coordinates of Montmartre, Paris (48.886944, 2.341111)."
+  }
+ ],
+ "why_undatable": "The museum says February or March 1887. No chimney or hill in the view can be identified, so the Sun adds nothing.",
+ "artist_dates": "1853-1890",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

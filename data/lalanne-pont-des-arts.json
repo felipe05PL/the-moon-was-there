@@ -1,0 +1,124 @@
+{
+ "id": "lalanne-pont-des-arts",
+ "wikidata": null,
+ "title": "Pont des Arts",
+ "artist": "Maxime Lalanne",
+ "year_text": "1868",
+ "museum": "National Gallery of Art, Washington",
+ "page_url": "https://www.nga.gov/artworks/154068",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Maxime Lalanne's 1868 etching of the Pont des Arts and the Institut de France under a full Moon is a studio book illustration created to accompany Sainte-Beuve's moonlit sonnet of the same name in Sonnets et eaux-fortes (1869). Although the Parisian riverfront architecture is topographically accurate, the Moon is a poetic motif composed in the studio rather than a record of a specific night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small pale circular full Moon etched high above and to the left of the Institut de France dome in a dark hatched nocturnal sky, accompanied by glowing gas lamps along the Quai de Conti and reflections in the Seine.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Right bank of the Seine (Port du Louvre / Quai du Louvre) immediately upstream (east) of Pont des Arts, Paris, France",
+  "observer": {
+   "lat": 48.859,
+   "lon": 2.3381,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "The stone piers of the Pont des Arts recede from the right foreground straight to the classical facade and dome of the Institut de France dead ahead, matching a view from the right bank immediately east of the bridge looking SSW (~201°).",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Pont_des_Arts",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   323,
+   500
+  ],
+  "target": {
+   "x": 81,
+   "y": 121
+  },
+  "horizon_y": 240,
+  "azimuth": 194.0,
+  "azimuth_err": 10.0,
+  "how": "From the right bank just east of Pont des Arts (~48.8590, 2.3381), the Institut de France dome (x=139) lies at ~201° (dist ~210 m). The dome drum width (~38 px ≈ 4.6°) and height (~89 px ≈ 11.3°) give ~0.12°/px, placing the etched Moon (x=81, 58 px left) around ~194° — recorded for reference only, as this is a studio literary illustration.",
+  "altitude": 15.0,
+  "altitude_err": 3.0,
+  "landmarks": [
+   {
+    "name": "Institut de France dome apex",
+    "x": 139,
+    "y": 151,
+    "height": 79,
+    "lat": 48.85722,
+    "lon": 2.33708,
+    "source": "https://en.wikipedia.org/wiki/Institut_de_France"
+   },
+   {
+    "name": "Pont des Arts (span across the Seine)",
+    "x": 180,
+    "y": 232,
+    "height": 36,
+    "lat": 48.85833,
+    "lon": 2.3375,
+    "source": "https://fr.wikipedia.org/wiki/Pont_des_Arts"
+   }
+  ]
+ },
+ "window": {
+  "start": "1868-01-01",
+  "end": "1868-12-31",
+  "why": "Etched in 1868 (Villet 2010, no. 44, state i/iii) for Philippe Burty's anthology Sonnets et eaux-fortes (Paris: Alphonse Lemerre, 1869); this NGA proof is inscribed in graphite 'A Monsieur Sainte-Beuve / Maxime Lalanne'.",
+  "sources": [
+   {
+    "url": "https://www.nga.gov/artworks/154068",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://fr.wikipedia.org/wiki/Sonnets_et_eaux-fortes",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Commissioned literary illustration accompanying Charles-Augustin Sainte-Beuve's moonlit sonnet 'Le Pont des Arts' in Sonnets et eaux-fortes (Paris, 1869).",
+   "source": "https://fr.wikipedia.org/wiki/Sonnets_et_eaux-fortes",
+   "supports": {
+    "before": "1869-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio etching commissioned to illustrate Sainte-Beuve's poem about moonlight on the Pont des Arts; no reason to assume the Moon records an actual observed night."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nga.gov/artworks/154068",
+   "what_it_supports": "National Gallery of Art catalog record (2010.131.1, Villet 44 state i/iii, 1868, inscribed to Sainte-Beuve, for Sonnets et Eaux-Fortes)"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Sonnets_et_eaux-fortes",
+   "what_it_supports": "Publication history of Sonnets et eaux-fortes (1869) and pairing of Lalanne's etching with Sainte-Beuve's sonnet 'Le Pont des Arts'"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Institut_de_France",
+   "what_it_supports": "Coordinates of the Institut de France"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Pont_des_Arts",
+   "what_it_supports": "Coordinates of the Pont des Arts"
+  }
+ ],
+ "why_undatable": "An illustration made in 1868 for a poem by Sainte-Beuve about moonlight on this bridge. Full Moons stand over the Institut every month.",
+ "artist_dates": "1827-1886",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

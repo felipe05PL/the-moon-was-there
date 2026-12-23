@@ -1,0 +1,100 @@
+{
+ "id": "kroyer-fishing-boats",
+ "wikidata": null,
+ "title": "Fishing Boats",
+ "artist": "P.S. Krøyer",
+ "year_text": "1884",
+ "museum": "Musée d'Orsay, Paris",
+ "page_url": "https://en.wikipedia.org/wiki/Peder_Severin_Kr%C3%B8yer",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "P.S. Krøyer's monumental 1884 Musée d'Orsay canvas depicts Skagen fishermen setting out for night fishing under a rising full Moon during the late-summer 'blue hour'. With no fixed landmarks anywhere on the open sea horizon and a studio-scale 160 x 245 cm composition, neither the Moon's compass bearing nor its altitude can be measured.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Bright white-yellow round full Moon glowing softly near the upper-right corner of a deep 'blue hour' twilight sky over calm sea, casting a shimmer down onto the water and wet beach at right. The 256x256 WikiArt image is heavily squashed horizontally compared to the monumental 160 x 245 cm original canvas.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Skagen beach (likely Sønderstrand / South Beach), Skagen, Denmark",
+  "observer": {
+   "lat": 57.717,
+   "lon": 10.598,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Original Danish title 'Skagboere går ud på nattefiskeri. Sildig sommeraften' (Musée d'Orsay: 'Bateaux de pêche', 1884, 160 x 245 cm, gift of Albert Besnard in 1899) places the scene on Skagen beach where local fishermen launched their boats at dusk, most likely Sønderstrand.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Peder_Severin_Kr%C3%B8yer",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 235,
+   "y": 16
+  },
+  "horizon_y": 66,
+  "azimuth": 135.0,
+  "azimuth_err": 60.0,
+  "how": "Zero fixed landmarks appear in the painting—only open sea, fishing boats, and beach sand. If looking seaward from Skagen's Sønderstrand toward the Kattegat, the open horizon spans roughly ENE to SSW (~75°–195°), leaving the azimuth far too wide to date.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1884-06-01",
+  "end": "1884-09-30",
+  "why": "Danish title specifies 'Sildig sommeraften' (Late summer evening) and the work is dated 1884, during Krøyer's summer season in Skagen (when he also painted 'Summer Day on Skagen's South Beach', 1884).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Peder_Severin_Kr%C3%B8yer",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Original Danish title 'Skagboere går ud på nattefiskeri. Sildig sommeraften' (Musée d'Orsay, oil on canvas, 160 x 245 cm, 1884) specifies a late summer evening at Skagen.",
+   "source": "https://en.wikipedia.org/wiki/Peder_Severin_Kr%C3%B8yer",
+   "supports": {
+    "months": [
+     7,
+     8,
+     9
+    ],
+    "after": "1884-06-01",
+    "before": "1884-09-30"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No fixed geographic landmarks anywhere in the frame.",
+  "Monumental exhibition canvas (160 x 245 cm) composed from studies rather than a single instant plein-air sky sketch.",
+  "WikiArt 256x256 image is heavily compressed horizontally (1:1 vs. actual 1.53:1 aspect ratio).",
+  "Azimuth uncertainty (~±60°) is far too large to narrow down a date."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Peder_Severin_Kr%C3%B8yer",
+   "what_it_supports": "Artist biography, 1884 Skagen summer period, Danish title 'Skagboere går ud på nattefiskeri. Sildig sommeraften', and Musée d'Orsay collection"
+  }
+ ],
+ "why_undatable": "A late summer evening off Skagen in 1884, says the title. The Moon stands over open sea, with no coast to give its direction.",
+ "artist_dates": "1851-1909",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

@@ -1,0 +1,178 @@
+{
+ "id": "canaletto-santa-marta",
+ "title": "La Vigilia di Santa Marta",
+ "artist": "Canaletto",
+ "artist_dates": "1697-1768",
+ "museum": "Gemäldegalerie, Berlin (loan of the Streitsche Stiftung)",
+ "painted_from_nature": "no",
+ "why_nature": "Large night piece painted to order; the museum's texts describe studio commissions for Sigismund Streit.",
+ "year_text": "c. 1758/59",
+ "inventory": "Streit.6",
+ "page_url": "https://search.smb.museum/en/object/obj-870481",
+ "image": {
+  "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Antonio_Canal_(1697-1768)_-_La_Vigilia_di_Santa_Marta_-_Streit.6_-_Gem%C3%A4ldegalerie.jpg",
+  "licence": "Public domain",
+  "credit": "Staatliche Museen zu Berlin, Gemäldegalerie / Katrin Hammer",
+  "size_original": [
+   3000,
+   1881
+  ],
+  "commons_file": "Giovanni Antonio Canal (1697-1768) - La Vigilia di Santa Marta - Streit.6 - Gemäldegalerie.jpg"
+ },
+ "category": "published",
+ "summary": "Venice celebrates the eve of Saint Martha, always the night of 28 July, so only the year is open. Donald Olson proposed the early hours of 29 July 1757. We tried every year from 1755, when Canaletto came back from England, to 1763, when the picture was engraved, and 1757 is the best one: the Moon was nearly full and close to this direction. The doubt is the height. We estimate that he painted it 12 to 20 degrees up, and the real one was setting, less than 7 degrees up.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "lit_side": "whole disc",
+  "why_phase": "Disc measured on the 3000 px image: axes 44 and 45 px, round, no terminator. Vertical column of glitter on the water below it.",
+  "other_bodies": [],
+  "other_note": "Tiny light specks in the sky; not identifiable as stars and possibly surface damage."
+ },
+ "site": {
+  "place": "Shore of the Giudecca canal just east of the church of Santa Marta, Venice",
+  "country": "Italy",
+  "observer": {
+   "lat": 45.4322,
+   "lon": 12.3133,
+   "eye_m": 8,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "Museum: southern shore looking west, church of Santa Marta at the end of the point. The church building still exists (OSM). The distant island with a tower matches San Giorgio in Alga by position (our identification). Exact standpoint and height assumed.",
+  "sources": [
+   {
+    "url": "https://search.smb.museum/en/object/obj-870481",
+    "what_it_supports": "view west, Santa Marta church, full Moon, feast on the eve of 29 July",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/138841234",
+    "what_it_supports": "church still standing at 45.43207, 12.31114; long axis 70-250 deg",
+    "seen": "data"
+   },
+   {
+    "url": "https://www.openstreetmap.org/way/23074658",
+    "what_it_supports": "San Giorgio in Alga at 45.42483, 12.29216",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   803
+  ],
+  "target": {
+   "x": 146,
+   "y": 152
+  },
+  "horizon_y": 492,
+  "horizon_how": "Distant water horizon.",
+  "azimuth": 241,
+  "azimuth_err": 5,
+  "altitude": 15,
+  "altitude_err": 6,
+  "how": "Moon stands 61 px left of the island tower (x 207), whose bearing from the assumed standpoint is about 244 deg. Azimuth changes little for focal lengths 800-1500 px. Altitude is weaker: 20 to 12 deg over the same range.",
+  "assumption": true,
+  "reference_points": [
+   {
+    "name": "San Giorgio in Alga (island tower)",
+    "x": 207,
+    "y": 473,
+    "lat": 45.42483,
+    "lon": 12.29216
+   },
+   {
+    "name": "Church of Santa Marta (front)",
+    "x": 590,
+    "y": 418,
+    "lat": 45.43207,
+    "lon": 12.31134
+   }
+  ]
+ },
+ "window": {
+  "start": "1755-07-28",
+  "end": "1763-07-28",
+  "why": "Feast night each year from Canaletto's return from England (1755) to the 1763 engraving after the painting. Museum: executed c.1758/59. Earlier memories of the feast (before 1746) cannot be excluded.",
+  "sources": [
+   {
+    "url": "https://search.smb.museum/en/object/obj-870481",
+    "what_it_supports": "execution c.1758/59; Brustolon engraving published 1763",
+    "seen": "page"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Canaletto",
+    "what_it_supports": "in England until 1755",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Vigil of Saint Martha: every year on the evening before 29 July. Only the night of 28-29 July counts.",
+   "independent": true,
+   "supports": {
+    "months": [
+     7
+    ]
+   },
+   "calendar_day": "07-28",
+   "calendar": "Gregorian",
+   "source": "https://search.smb.museum/en/object/obj-870481"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "by 1763",
+  "source": "https://search.smb.museum/en/object/obj-870481"
+ },
+ "already_dated": {
+  "by": "Donald W. Olson (2018)",
+  "result": "early hours of 29 July 1757, nearly full Moon (as reported by a secondary source; disputed by S. Trainor)",
+  "source": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_3",
+  "seen": "snippet"
+ },
+ "assumptions": [
+  "Standpoint about 150 m east of the church, eye 8 m",
+  "Island silhouette is San Giorgio in Alga",
+  "Image centre taken as the optical axis"
+ ],
+ "weak_points": [
+  "The painted height depends on the width of view, which we only estimate. Olson measured the Moon near 7 degrees, according to a secondary source. If he is right, the doubt goes away.",
+  "Stephen Trainor of The Photographer's Ephemeris has also questioned the 1757 date.",
+  "The standpoint is assumed, about 150 metres east of the church."
+ ],
+ "sources": [
+  {
+   "url": "https://search.smb.museum/en/object/obj-870481",
+   "what_it_supports": "text, dating, inventory, licence",
+   "seen": "page"
+  },
+  {
+   "url": "https://link.springer.com/chapter/10.1007/978-3-319-70320-6_3",
+   "what_it_supports": "Olson's proposal",
+   "seen": "snippet"
+  }
+ ],
+ "headline": "29 July 1757, with a doubt about the height",
+ "why_undatable": "On the feast night, 28 July, a full Moon in this direction is about to set. The painted one stands far too high.",
+ "notes_log": [
+  "2026-12-23: feast-night test with motor/fiesta.py. 1757-07-29 01:00 LMT az 231 alt 6.8; 01:30 az 238 alt 1.3; 94% lit waxing."
+ ],
+ "real_sky": {
+  "ut": "1757-07-29T01:38Z",
+  "lat": 45.4322,
+  "lon": 12.3133,
+  "az": 238,
+  "alt": 10,
+  "fov": 55,
+  "ground": "water",
+  "caption": "The sky computed for Santa Marta before dawn on 29 July 1757, shortly before the Moon set."
+ },
+ "conf_fixed": "reported",
+ "date": "1757-07-29",
+ "published_id": "canaletto-santa-marta-night-festival",
+ "res": null
+}

@@ -1,0 +1,175 @@
+{
+ "id": "van-gogh-cypresses-crescent",
+ "title": "Cypresses",
+ "artist": "Vincent van Gogh",
+ "artist_dates": "1853-1890",
+ "year_text": "June 1889",
+ "museum": "The Metropolitan Museum of Art, New York",
+ "inventory": "49.30",
+ "wikidata": "Q867510",
+ "page_url": "https://www.metmuseum.org/art/collection/search/437980",
+ "image": {
+  "commons_file": "Cypresses MET DP130999.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cypresses_MET_DP130999.jpg",
+  "licence": "CC0",
+  "credit": "The Metropolitan Museum of Art, New York, Rogers Fund, 1949"
+ },
+ "category": "undatable",
+ "why_undatable": "Neither the spot nor the compass direction can be recovered, and the Met says the painter reshaped the crescent at least three times, so its outline is not a record of one sky.",
+ "summary": "Two huge cypresses rise against a green and pink sky with a thin yellow crescent. Letters pin the canvas to June 1889 and grit in the paint shows it was worked on outdoors, but the lit side of the Moon points up and to the right, which can only happen in full daylight with the Sun high. With no known viewpoint, and a Moon the painter reshaped several times, the sky cannot give a night.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waxing",
+  "light": "day",
+  "lit_side": "right, pointing 34 degrees ABOVE the horizontal (range 21 to 40 depending on where the upper horn is taken to end)",
+  "why_phase": "The lit side is on the right, so seen from the northern hemisphere the Moon is west-lit, i.e. waxing. Because the lit side points upwards, the Sun must be above the horizon: this is a daytime crescent, not an evening one.",
+  "crescent": {
+   "horns_px": [
+    [
+     940,
+     144
+    ],
+    [
+     1028,
+     276
+    ]
+   ],
+   "disc_centre_px": [
+    1017,
+    188
+   ],
+   "disc_radius_px": 92,
+   "tilt_deg_above_horizontal": 34,
+   "tilt_err": 10,
+   "max_thickness_over_diameter": 0.1,
+   "note": "A thickness of 0.10 would mean about 37 degrees from the Sun if drawn true. The disc is far too large for any realistic field of view. A faint yellow trace continues the upper horn to about (935,168)."
+  },
+  "light_note": "Turquoise sky, cream and pink clouds, no clear cast shadows. The letter calls it a green and pink sky and does not give an hour. 'day' is inferred from the tilt and is an assumption; pink clouds would suit sunrise or sunset, when this tilt is impossible.",
+  "geometry_check": {
+   "method": "Spherical trigonometry only (latitude 43.78 N, Sun on the ecliptic for the season, any Moon 15-70 degrees from the Sun and up to 5.3 degrees off the ecliptic). No ephemeris, no real Moon dates.",
+   "result": "For a June Moon 25-50 degrees from the Sun, a tilt of 34+-8 needs the Sun at least 18 degrees up (typically 48 to 68) and, typically, the Moon 57 to 68 degrees high in the south-east to south. In June twilight a waxing crescent's lit side always points 15 to 61 degrees BELOW the horizontal. A waning crescent at dawn is lit on the lower left."
+  },
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Countryside near the asylum of Saint-Paul-de-Mausole, Saint-Remy-de-Provence",
+  "country": "France",
+  "observer": {
+   "lat": 43.783,
+   "lon": 4.834,
+   "eye_m": 2,
+   "assumption": true,
+   "note": "Position of the asylum area, not of the easel"
+  },
+  "certainty": "weak",
+  "how_identified": "By 9 June he had been going out to work in the neighbourhood for a few days, and the hills are the Alpilles. No source found names the trees or the spot. The canvas was certainly outdoors: sand, limestone pebbles and plant matter are stuck in the paint.",
+  "sources": [
+   {
+    "url": "https://vangoghletters.org/vg/letters/let779/letter.html",
+    "what_it_supports": "Working outside in the neighbourhood for a few days by 9 June 1889",
+    "seen": "opened (Internet Archive copy, 2020, of the letters edition)"
+   },
+   {
+    "url": "https://www.theartnewspaper.com/2023/05/19/van-goghs-cypresses-are-the-focus-of-an-exhibition-opening-at-the-met-in-new-york",
+    "what_it_supports": "Met conservators found sand and limestone pebbles in the paint; painted outside, later retouched, presumably in the studio",
+    "seen": "opened"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1614
+  ],
+  "target": {
+   "x": 1017,
+   "y": 188
+  },
+  "azimuth": 125,
+  "azimuth_err": 35,
+  "how": "General direction only. The hills climb to the right and fall away to the left. A terrain-model skyline computed from five points around the asylum does this mainly between east and south-east; most of the best fits to the painted ridge are centred at 79 to 144 degrees, but a few face south or south-west, so the match is not unique. The Moon is right of centre.",
+  "altitude_note": "No altitude given: the scale is unknown. By the scale of the hills the Moon stands very roughly 18 to 37 degrees up, well below the 57 to 68 the tilt normally requires; only with a looser tilt (+-14) do morning solutions at 20 to 40 degrees appear, towards the east-north-east.",
+  "source": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N43/N43E004.hgt.gz"
+ },
+ "window": {
+  "start": "1889-06-05",
+  "end": "1889-07-01",
+  "why": "He started working outside the asylum a few days before 9 June 1889. The finished composition, crescent included, is sketched in letter 783, dated 25 June. That date is Jo van Gogh-Bonger's, adopted for lack of other leads; the firm limit is letter 784 of 2 July, which was written later and went with the drawing made after this canvas.",
+  "sources": [
+   {
+    "url": "https://vangoghletters.org/vg/letters/let779/letter.html",
+    "what_it_supports": "9 June 1889: out of doors for a few days; the two canvases then in progress are other works",
+    "seen": "opened (Internet Archive copy, 2020, of the letters edition)"
+   },
+   {
+    "url": "https://vangoghletters.org/vg/letters/let783/letter.html",
+    "what_it_supports": "Two cypress studies in progress; sketch and description with crescent; how the date was set",
+    "seen": "opened (Internet Archive copy, 2020, of the letters edition)"
+   },
+   {
+    "url": "https://vangoghletters.org/vg/letters/let784/letter.html",
+    "what_it_supports": "2 July 1889: drawing F 1525 after this painting sent to Theo",
+    "seen": "opened (Internet Archive copy, 2020, of the letters edition)"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Letter of 25 June 1889 already describes and sketches the canvas with its crescent Moon",
+   "independent": true,
+   "supports": {
+    "before": "1889-06-25"
+   },
+   "source": "https://vangoghletters.org/vg/letters/let783/letter.html",
+   "note": "Editors adopted this date from the 1914 edition"
+  },
+  {
+   "text": "Letter of about 18 June lists new canvases (olive trees, starry sky) but not the cypresses, which suggests they were painted after it",
+   "independent": true,
+   "assumption": true,
+   "source": "https://vangoghletters.org/vg/letters/let782/letter.html",
+   "note": "Argument from silence, so not used as a limit"
+  },
+  {
+   "text": "The Met's label says the crescent's shape was changed at least three times",
+   "independent": true,
+   "source": "https://www.flickr.com/photos/183785896@N02/52981060662/",
+   "note": "Label text read on a visitor's photo page; we could not read the Met's own page"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1889-09-28",
+  "source": "https://vangoghletters.org/vg/letters/let806/letter.html",
+  "note": "Sent to Theo with other canvases on that day ('Study of cypresses')"
+ },
+ "already_dated": null,
+ "prior_work": "No astronomical date found. An astronomer's blog (25 January 2024) had already pointed out that this crescent is lit from the upper right like a rising, daytime Moon and would be very hard to see; it proposes no date. Olson, Whitney and Boime turn up only for other Van Gogh skies. Olson's book chapter and Whitney's 1986 article could not be read in full, so a passing mention there is possible.",
+ "painted_from_nature": "partly",
+ "why_nature": "Trees and ground were painted outdoors (grit in the paint); the crescent was reworked several times and part of the surface was retouched later.",
+ "assumptions": [
+  "Observer placed at the asylum for lack of a known spot",
+  "Light set to 'day' because the tilt demands it, not because the picture shows sunlight clearly",
+  "The hills keep their real left-right order"
+ ],
+ "weak_points": [
+  "The crescent is probably a design element: reshaped at least three times, oversized, bright yellow although a daytime crescent is pale",
+  "Tilt and apparent height disagree with each other unless the tilt is read loosely",
+  "Viewpoint and direction are not identified; the skyline match is not unique",
+  "Not impossible: a waxing crescent can look like this in full daylight, but it would be hard to notice",
+  "The crescent in his own later copies (Brooklyn Museum drawing 38.123 and the sketch in letter 783) was not compared: the images could not be downloaded"
+ ],
+ "engine_hint": "The window is under four weeks, so a yes/no test is still worthwhile: was any waxing crescent up in daylight in this window? A 'no' would show the Moon was not copied from the sky of those days.",
+ "sources": [
+  {
+   "url": "https://note.com/astro_dialog/n/n82291cfa0239",
+   "what_it_supports": "Earlier remark that the crescent is lit from the upper right, as in daytime",
+   "seen": "opened (Japanese)"
+  },
+  {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437980",
+   "what_it_supports": "Title, inventory, credit line, public domain status",
+   "seen": "opened"
+  }
+ ],
+ "res": null
+}

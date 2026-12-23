@@ -1,0 +1,142 @@
+{
+ "id": "whistler-southampton-water-1872",
+ "title": "Nocturne: Blue and Gold - Southampton Water",
+ "artist": "James McNeill Whistler",
+ "artist_dates": "1834-1903",
+ "year_text": "1872",
+ "museum": "Art Institute of Chicago",
+ "inventory": "1900.52",
+ "wikidata": "Q20270171",
+ "page_url": "https://www.artic.edu/artworks/56905/nocturne-blue-and-gold-southampton-water",
+ "image": {
+  "commons_file": "James McNeill Whistler - Nocturne, Blue and Gold—Southampton Water - 1900.52 - Art Institute of Chicago.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_McNeill_Whistler_-_Nocturne,_Blue_and_Gold%E2%80%94Southampton_Water_-_1900.52_-_Art_Institute_of_Chicago.jpg",
+  "licence": "Public domain (museum marks the work public domain)",
+  "credit": "Art Institute of Chicago, Stickney Fund"
+ },
+ "category": "undatable",
+ "why_undatable": "No documented viewpoint or visit night was found, and a low orange Moon painted from memory in a simplified harbour would fit many evenings over about two years.",
+ "summary": "A large orange Moon sits low over a misty harbour with anchored boats and a few lamps. The Glasgow catalogue places the scene on Southampton Water, but nothing found says where Whistler stood or which evening he saw it.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "lit_side": "whole disc; lower part cut by a band of haze, with a separate sliver below",
+  "why_phase": "assumption: broad round disc low in a twilight sky; a gibbous Moon cannot be excluded.",
+  "light": "dusk_or_night",
+  "other_bodies": [],
+  "assumption": true
+ },
+ "site": {
+  "place": "Southampton Water, England",
+  "country": "United Kingdom",
+  "certainty": "weak",
+  "observer": {
+   "lat": 50.88,
+   "lon": -1.39,
+   "assumption": true
+  },
+  "how_identified": "Title used from the 1892 Goupil catalogue; the Glasgow catalogue says it is the Solent near Southampton, not the Thames. No shore or boat position is recorded.",
+  "sources": [
+   {
+    "url": "https://whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y117",
+    "what_it_supports": "title history, site, date, exhibitions",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1920,
+   1269
+  ],
+  "target": {
+   "x": 603,
+   "y": 355
+  },
+  "horizon_y": 400,
+  "horizon_how": "assumption: far waterline",
+  "azimuth": 120,
+  "azimuth_err": 40,
+  "altitude": 2,
+  "altitude_err": 1.5,
+  "assumption": true,
+  "how": "Not measured: no identifiable landmark. Assumes a rising Moon (eastern sky) seen down Southampton Water from near Southampton. Disc is about 83 px wide, so probably enlarged. For information only; do not date from this."
+ },
+ "window": {
+  "start": "1871-01-01",
+  "end": "1872-10-24",
+  "why": "assumption: start is arbitrary (catalogue dates it 1872, older 1871/2); end is just before a Globe review of 25 October 1872 of the Dudley show where it was probably exhibited.",
+  "sources": [
+   {
+    "url": "https://whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y117",
+    "what_it_supports": "probable Dudley Gallery exhibition 1872, cat. 187; review dates",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The Athenaeum (2 November 1872), describing the probable exhibit, speaks of deep warm twilight and a Moon near the horizon to the left.",
+   "independent": false,
+   "source": "https://whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y117"
+  },
+  {
+   "text": "Whistler inscribed a date read as 187[2?]; the last digit is indistinct.",
+   "independent": true,
+   "supports": {
+    "before": "1872-12-31"
+   },
+   "source": "https://whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y117"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1872 (probably Dudley Gallery, cat. 187)",
+  "source": "https://whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y117"
+ },
+ "already_dated": null,
+ "painted_from_nature": "no",
+ "why_nature": "assumption: the Nocturnes were studio pictures painted from memory; no on-site record found for this one.",
+ "assumptions": [
+  "Phase",
+  "View direction and height",
+  "Window start"
+ ],
+ "weak_points": [
+  "Identification with the 1872 Dudley exhibit is only probable",
+  "We could not read Whistler's letters online. A dated visit to Southampton in one of them could reopen the case.",
+  "The mother's remarks on an 1871 moonlight found in the catalogue concern the Thames picture Nocturne: Blue and Silver - Chelsea, not this one"
+ ],
+ "sources": [
+  {
+   "url": "https://whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y117",
+   "what_it_supports": "identity, site, dates, reviews",
+   "seen": "page"
+  },
+  {
+   "url": "https://whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y103",
+   "what_it_supports": "mother's 1871 letter refers to the Thames nocturne",
+   "seen": "page"
+  },
+  {
+   "url": "https://whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y071",
+   "what_it_supports": "related Solent nocturne, undated visit",
+   "seen": "page"
+  },
+  {
+   "url": "https://whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y179",
+   "what_it_supports": "later Southampton nocturne; Heinemann's moonrise remark concerns it, 1881",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.artic.edu/artworks/56905/nocturne-blue-and-gold-southampton-water",
+   "what_it_supports": "museum description",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.gutenberg.org/ebooks/47363",
+   "what_it_supports": "Pennell biography: searched, no Southampton visit for this picture found",
+   "seen": "page"
+  }
+ ],
+ "res": null
+}

@@ -1,0 +1,127 @@
+{
+ "id": "gauguin-vaugirard-church-by-night",
+ "wikidata": "Q26953397",
+ "title": "Vaugirard Church by Night",
+ "artist": "Paul Gauguin",
+ "year_text": "1879",
+ "museum": "Groninger Museum",
+ "page_url": "https://www.wikidata.org/wiki/Q26953397",
+ "image": {
+  "commons_file": "Paul Gauguin, L'Eglise de Vaugirard, 1879.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paul_Gauguin,_L'Eglise_de_Vaugirard,_1879.jpg",
+  "licence": "Public domain",
+  "credit": "Groninger Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Gauguin's parish church at Vaugirard stands under a deep blue night sky with a single bright point beside the spire. One dot, perhaps a planet, is too little to fix a date on its own, though it can be tested.",
+ "sky": {
+  "body": "stars",
+  "light": "night",
+  "why_phase": "One clear point only: warm white dab at pixel 208,580, left of the spire (brightest thing in the sky, so a bright planet or first-magnitude star). A far fainter bluish speck near 144,417 may be a second star or just paint. Other flecks are brushwork. No Moon; long shadows on the ground and lit walls suggest moonlight or the street lamp."
+ },
+ "site": {
+  "place": "Rue Carcel side of Saint-Lambert de Vaugirard, Paris, looking south-west",
+  "observer": {
+   "lat": 48.8401,
+   "lon": 2.299,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Bell tower stands at the south-east end of the church (OSM); it is at the left in the picture, so the painter looks south-west at the north-east flank. Exact spot assumed",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/14349317",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1903
+  ],
+  "target": {
+   "x": 208.0,
+   "y": 580.0
+  },
+  "horizon_y": 1150.0,
+  "azimuth": 207,
+  "azimuth_err": 30,
+  "how": "Bearing to the tower from rue Carcel is about 207 deg; the star is left of the tower (would be less) while the view may be turned further west",
+  "altitude": 19,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1879-01-01",
+  "end": "1881-04-01",
+  "why": "Museum/Commons date 1879 (Wikipedia list says 1880); 'Une nuit a Vaugirard' was no. 30 of the April 1881 Impressionist exhibition (identification probable, not certain). He lived at 74 rue des Fourneaux 1877-80 and 8 rue Carcel from October 1880",
+  "sources": [
+   {
+    "url": "https://www.paris15histoire.com/gauguin",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.stephanieabrown.net/post/32-winter",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.impressionism.nl/catalogue-6th-impressionist-exposition/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Thin, partly bare tree with some yellow leaves at left: autumn or early spring (assumption)",
+   "source": null,
+   "supports": {
+    "months": [
+     10,
+     11,
+     3,
+     4
+    ],
+    "before": "1881-04-01"
+   },
+   "independent": true
+  },
+  {
+   "text": "Moved into 8 rue Carcel, beside the church, in October 1880; earlier home was about 1 km away",
+   "source": "https://www.stephanieabrown.net/post/32-winter",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Only one star: many planet or star matches possible",
+  "It could be a decorative dab",
+  "Date 1879 vs 1880 unresolved",
+  "Direction from a single landmark"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.paris15histoire.com/gauguin",
+   "what_it_supports": "addresses"
+  },
+  {
+   "url": "https://www.stephanieabrown.net/post/32-winter",
+   "what_it_supports": "move in October 1880"
+  },
+  {
+   "url": "https://www.impressionism.nl/catalogue-6th-impressionist-exposition/",
+   "what_it_supports": "1881 no. 30"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Paul_Gauguin",
+   "what_it_supports": "dated 1880, W.30/69"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/14349317",
+   "what_it_supports": "church outline and tower"
+  }
+ ],
+ "why_undatable": "One bright star beside the spire of the parish church. Seen from that street, Sirius stands at that height every winter, and one star alone cannot say which year or night.",
+ "artist_dates": "1848-1903",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

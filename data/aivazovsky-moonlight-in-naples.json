@@ -1,0 +1,137 @@
+{
+ "id": "aivazovsky-moonlight-in-naples",
+ "wikidata": "Q111428136",
+ "title": "Moonlight in Naples",
+ "artist": "Ivan Aivazovsky",
+ "year_text": "1842",
+ "museum": "Lahti Art Museum (formerly Viipuri Art Museum)",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Aivazovsky,_Moonlight_in_Naples.jpg",
+ "image": {
+  "commons_file": "Aivazovsky, Moonlight in Naples.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Aivazovsky,_Moonlight_in_Naples.jpg",
+  "licence": "Public domain",
+  "credit": "Lahti Art Museum (formerly Viipuri Art Museum), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Ivan Aivazovsky painted this small 1842 canvas during his Italian sojourn as one of many studio variations on the popular Posillipo-and-Vesuvius moonrise motif. Because he worked from memory, exaggerated Vesuvius's height roughly threefold, and repeated this stock full-moon composition across multiple years, it is a Romantic studio invention rather than a datable sky.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Luminous round pale-yellow full Moon (~21 px wide) shining through thin horizontal cloud bands above the southern slope of Mount Vesuvius and the Bay of Naples, casting a bright silver glitter path across the water.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Posillipo hillside overlooking Mergellina and the Bay of Naples, looking east-southeast toward Mount Vesuvius and the Sorrentine Peninsula",
+  "observer": {
+   "lat": 40.818,
+   "lon": 14.212,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Classic Posillipo pine-and-shrine vantage overlooking the Bay of Naples with Monte Somma behind the left flank of Vesuvius's smoking cone and the Sorrentine Peninsula on the right.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Posillipo",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1034
+  ],
+  "target": {
+   "x": 791.0,
+   "y": 406.9
+  },
+  "horizon_y": 739.7,
+  "azimuth": 103.0,
+  "azimuth_err": 12.0,
+  "how": "From Posillipo (40.818, 14.212), Vesuvius (x=213) bears 88.7° and the Sorrentine Peninsula ridge (x≈465) bears ~127.4° (~0.154 deg/px horizontally), placing the Moon (x=309) at ~103° ESE.",
+  "altitude": 10.0,
+  "altitude_err": 5.0,
+  "landmarks": [
+   {
+    "name": "Mount Vesuvius summit",
+    "x": 545.3,
+    "y": 534.9,
+    "height": 1281.0,
+    "lat": 40.82139,
+    "lon": 14.42611,
+    "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+   },
+   {
+    "name": "Sorrentine Peninsula ridge (Monte Faito area)",
+    "x": 1190.4,
+    "y": 645.0,
+    "height": 1131.0,
+    "lat": 40.665,
+    "lon": 14.475,
+    "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+   }
+  ]
+ },
+ "window": {
+  "start": "1840-07-01",
+  "end": "1842-12-31",
+  "why": "Signed and dated 1842 at lower left (oil on canvas, 31 x 38 cm, Lahti Art Museum); painted during Aivazovsky's Italian sojourn (1840-1842), when he produced numerous studio variations of the Bay of Naples by moonlight.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Aivazovsky,_Moonlight_in_Naples.jpg",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q111428136",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ivan_Aivazovsky",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Oil on canvas, 31 x 38 cm, signed and dated 1842 at lower left; formerly William Grompé collection and Viipuri Art Museum, now Lahti Art Museum. Aivazovsky painted multiple studio versions of Naples and Vesuvius by moonlight from memory (1840, 1841, 1842 Feodosia version, and later).",
+   "source": "https://commons.wikimedia.org/wiki/File:Aivazovsky,_Moonlight_in_Naples.jpg",
+   "supports": {
+    "after": "1840-07-01",
+    "before": "1842-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Stock Romantic Posillipo-pine-and-Vesuvius formula repeated by Aivazovsky in numerous studio canvases (1840, 1841, 1842, and later).",
+  "Vesuvius's cone is vertically stretched ~3x relative to the horizontal Bay of Naples span, making the sky geometry uncalibrated.",
+  "Aivazovsky notoriously composed his moonlit marines from memory in the studio rather than painting specific nights from nature."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Aivazovsky,_Moonlight_in_Naples.jpg",
+   "what_it_supports": "Image file, 1842 date, 31 x 38 cm dimensions, Grompé/Viipuri/Lahti Art Museum provenance"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q111428136",
+   "what_it_supports": "Wikidata catalog entry and Lahti Art Museum location"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Ivan_Aivazovsky",
+   "what_it_supports": "1840-1842 Italian sojourn and studio-from-memory method"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Posillipo",
+   "what_it_supports": "Coordinates of Posillipo overlooking the Bay of Naples"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+   "what_it_supports": "Coordinates and 1,281 m height of Mount Vesuvius"
+  }
+ ],
+ "why_undatable": "Vesuvius is about three times too tall. If the volcano was changed, the Moon beside it proves nothing.",
+ "artist_dates": "1817-1900",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

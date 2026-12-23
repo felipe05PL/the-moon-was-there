@@ -1,0 +1,240 @@
+{
+ "id": "kroyer-badende-drenge-1908",
+ "wikidata": "Q21092992",
+ "title": "Bathing Boys (Badende drenge)",
+ "artist": "Peder Severin Krøyer",
+ "year_text": "1908",
+ "museum": "Johannes Larsen Museet",
+ "page_url": "https://www.wikidata.org/wiki/Q21092992",
+ "image": {
+  "commons_file": "Badende drenge.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Badende_drenge.jpg",
+  "licence": "Public domain",
+  "credit": "Johannes Larsen Museet, via Wikimedia Commons"
+ },
+ "category": "shortlist",
+ "summary": "An orange Moon has just come out of the sea while two boys bathe. Krøyer wrote \"SK. Aug. 1908\" in the corner: Skagen, August 1908. The month had one full Moon, and on four evenings, from 10 to 13 August, it came up over the sea around sunset, as he painted it.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Round orange disc about 37 x 38 px (no visible flattening or terminator), crossed by a thin cloud streak, long broken reflection; blue evening sky. Read as the rising Moon, not a setting Sun: the sky round it is cool and not glowing, and the boys' backs, facing the viewer, are lit, so the low light source is behind the painter, opposite the disc. Height: centre 45 px above the horizon = 0.046 of picture height = about 1.2 disc diameters (lower limb about 0.7), less than two diameters.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Skagen Sonderstrand (south beach)",
+  "observer": {
+   "lat": 57.718,
+   "lon": 10.595,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Calm open sea with no land, rising disc over sea: east/south-east facing beach. Coordinates reused from the finished Kroyer 1899 case in this project; exact spot unknown.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   984
+  ],
+  "target": {
+   "x": 117.0,
+   "y": 460.0
+  },
+  "horizon_y": 505.0,
+  "azimuth": 115,
+  "azimuth_err": 35,
+  "how": "Seaward normal of the south beach (south-east, a judgement), disc left of picture centre. No landmarks.",
+  "altitude": 1.7,
+  "altitude_err": 1.5
+ },
+ "window": {
+  "start": "1908-08-01",
+  "end": "1908-08-31",
+  "why": "Inscribed 'SK. Aug. 1908' (re-read enlarged; last digit is an 8).",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Badende_drenge.jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Inscription 'SK. Aug. 1908.' lower right",
+   "source": "https://commons.wikimedia.org/wiki/File:Badende_drenge.jpg",
+   "supports": {
+    "months": [
+     8
+    ],
+    "after": "1908-08-01",
+    "before": "1908-08-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Boys bathing: summer",
+   "source": "https://commons.wikimedia.org/wiki/File:Badende_drenge.jpg",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No letter or diary found that places Kroyer at Skagen on particular days of August 1908; where he lodged that month was not confirmed.",
+  "'Aug. 1908' may be the month of finishing; he had painted the same motif in the 1890s and could be reworking it.",
+  "Azimuth is not measured.",
+  "\"August 1908\" may be the month he finished the canvas. He had painted the same subject before."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Badende_drenge.jpg",
+   "what_it_supports": "image, date 1908, credit to Johannes Larsen Museet"
+  },
+  {
+   "url": "https://biografiskleksikon.lex.dk/P.S._Kr%C3%B8yer",
+   "what_it_supports": "biography (nothing specific to August 1908)"
+  }
+ ],
+ "artist_dates": "1851-1909",
+ "headline": "Four August evenings at Skagen",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": {
+  "id": "kroyer-badende-drenge-1908",
+  "computed_at": "2026-12-23T22:37",
+  "constraint": {
+   "lat": 57.718,
+   "lon": 10.595,
+   "start": "1908-08-01",
+   "end": "1908-08-31",
+   "body": "moon",
+   "az": 115,
+   "az_tol": 35,
+   "alt": [
+    -0.5,
+    7.7
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -12,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 4,
+  "n_after_clues": 4,
+  "lunations": [
+   [
+    "1908-08-10",
+    "1908-08-11",
+    "1908-08-12",
+    "1908-08-13"
+   ]
+  ],
+  "runs": [
+   [
+    "1908-08-10",
+    "1908-08-13",
+    4
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1908-08-13",
+    "date_julian": "1908-07-31",
+    "lmt_start": "20:50",
+    "lmt_mid": "21:20",
+    "lmt_end": "21:50",
+    "az": 116.3,
+    "alt": 2.75,
+    "sun_alt": -9.5,
+    "phase": 203.6,
+    "illum": 0.96,
+    "minutes": 62,
+    "ut_mid": "1908-08-13T20:37Z",
+    "fit": 0.07,
+    "clues_for": [
+     "Inscription 'SK. Aug. 1908.' lower right",
+     "Boys bathing: summer"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1908-08-12",
+    "date_julian": "1908-07-30",
+    "lmt_start": "20:32",
+    "lmt_mid": "21:14",
+    "lmt_end": "21:54",
+    "az": 129.3,
+    "alt": 3.66,
+    "sun_alt": -8.7,
+    "phase": 189.3,
+    "illum": 0.99,
+    "minutes": 84,
+    "ut_mid": "1908-08-12T20:31Z",
+    "fit": 0.33,
+    "clues_for": [
+     "Inscription 'SK. Aug. 1908.' lower right",
+     "Boys bathing: summer"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1908-08-11",
+    "date_julian": "1908-07-29",
+    "lmt_start": "20:06",
+    "lmt_mid": "20:54",
+    "lmt_end": "21:42",
+    "az": 139.5,
+    "alt": 3.57,
+    "sun_alt": -6.5,
+    "phase": 174.8,
+    "illum": 1.0,
+    "minutes": 98,
+    "ut_mid": "1908-08-11T20:11Z",
+    "fit": 0.55,
+    "clues_for": [
+     "Inscription 'SK. Aug. 1908.' lower right",
+     "Boys bathing: summer"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1908-08-10",
+    "date_julian": "1908-07-28",
+    "lmt_start": "19:56",
+    "lmt_mid": "20:16",
+    "lmt_end": "20:36",
+    "az": 145.6,
+    "alt": 3.0,
+    "sun_alt": -2.3,
+    "phase": 160.2,
+    "illum": 0.97,
+    "minutes": 42,
+    "ut_mid": "1908-08-10T19:33Z",
+    "fit": 0.76,
+    "clues_for": [
+     "Inscription 'SK. Aug. 1908.' lower right",
+     "Boys bathing: summer"
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 4,
+   "expected_by_chance": 2.96,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.08,
+  "confidence": "shortlist"
+ }
+}

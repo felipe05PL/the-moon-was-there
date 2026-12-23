@@ -1,0 +1,90 @@
+{
+ "id": "thaulow-midnight-in-amiens",
+ "wikidata": "Q55411466",
+ "title": "Midnight in Amiens",
+ "artist": "Frits Thaulow",
+ "year_text": "1897",
+ "museum": "National Museum of Art, Architecture and Design",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_Midnight_in_Amiens_-_NG.M.00483_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+ "image": {
+  "commons_file": "Frits Thaulow - Midnight in Amiens - NG.M.00483 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frits_Thaulow_-_Midnight_in_Amiens_-_NG.M.00483_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "licence": "Public domain",
+  "credit": "National Museum of Art, Architecture and Design, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A moonlit canal and old stone bridge in Amiens, with a single bright point over the rooftops. The bridge and the painter's dates there are not pinned down.",
+ "sky": {
+  "body": "unclear",
+  "light": "night",
+  "why_phase": "One small yellowish point high above the roofs in a cloudy moonlit night sky; strong light on the white walls suggests the Moon is out of frame. Could be a planet or a star."
+ },
+ "site": {
+  "place": "A canal in the Saint-Leu quarter, Amiens (bridge not identified)",
+  "observer": {
+   "lat": 49.8985,
+   "lon": 2.2995,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Canal and two-arch bridge with a domed tower taken to be the Beffroi",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   994
+  ],
+  "target": {
+   "x": 495.0,
+   "y": 73.0
+  },
+  "horizon_y": 440.0,
+  "azimuth": 206,
+  "azimuth_err": 45,
+  "how": "Bearing from the assumed spot to the belfry (217 deg) minus about 11 deg for the point's offset to the left, with an assumed focal length of 1370 px",
+  "altitude": 15,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1896-01-01",
+  "end": "1897-12-31",
+  "why": "Dated about 1897 and bought by the museum in 1897; his days in Amiens were not found",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00483",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Acquired 1897, so painted before the end of 1897",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00483",
+   "supports": {
+    "before": "1897-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Bridge not identified",
+  "Dome identification assumed",
+  "Point cannot be identified from one dot"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00483",
+   "what_it_supports": "Date c.1897, bought 1897"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Beffroi_d%27Amiens",
+   "what_it_supports": "Belfry coordinates, dome"
+  }
+ ],
+ "why_undatable": "The bridge could not be identified, and it is not clear if the light in the sky is the Moon.",
+ "artist_dates": "1847-1906",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

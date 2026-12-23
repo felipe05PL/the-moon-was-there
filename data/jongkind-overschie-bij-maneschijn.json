@@ -1,0 +1,102 @@
+{
+ "id": "jongkind-overschie-bij-maneschijn",
+ "wikidata": "Q13974100",
+ "title": "Overschie by Moonlight",
+ "artist": "Johan Jongkind",
+ "year_text": "1871",
+ "museum": "Rijksmuseum, Amsterdam",
+ "page_url": "https://www.rijksmuseum.nl/nl/collectie/SK-A-2924",
+ "image": {
+  "commons_file": "Johan Barthold Jongkind - Overschie bij maneschijn.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Barthold_Jongkind_-_Overschie_bij_maneschijn.jpg",
+  "licence": "Public domain",
+  "credit": "Rijksmuseum, Amsterdam, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Johan Barthold Jongkind painted this moonlit canal view of Overschie (Rijksmuseum SK-A-2924) in his Paris studio in 1871 from memory and earlier sketches, two years after his last visit to the Netherlands in August 1869. Because the sky is a studio invention rather than a dated night observation, it cannot be astronomically dated.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Pale yellow crescent Moon lit on the right/lower-right emerging from behind a dark cloud near the Grote Kerk Overschie spire, with bright reflections in the canal below.",
+  "phase": "crescent_waxing"
+ },
+ "site": {
+  "place": "Canal near the Grote Kerk, Overschie (Rotterdam), Netherlands (painted in studio in Paris)",
+  "observer": {
+   "lat": 51.93913,
+   "lon": 4.41992,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Shows the medieval Grote Kerk tower of Overschie along one of the Schie canals, but Jongkind made his last visit to the Netherlands in August 1869 and painted this 1871 canvas in his Paris studio from memory and earlier sketches.",
+  "sources": [
+   {
+    "url": "https://nl.wikipedia.org/wiki/Overschie_bij_maneschijn",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1001
+  ],
+  "target": {
+   "x": 581.1,
+   "y": 373.8
+  },
+  "horizon_y": 755.2,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Studio composition painted in Paris two years after Jongkind's final visit to the Netherlands (August 1869); four branches of the Schie meet at Overschie and the single tower does not fix a real nocturnal sighting.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1871-01-01",
+  "end": "1871-12-31",
+  "why": "Signed and dated 'Jongkind 1871' at lower right; painted in Paris after his final Dutch visit of August 1869.",
+  "sources": [
+   {
+    "url": "https://nl.wikipedia.org/wiki/Overschie_bij_maneschijn",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.rijksmuseum.nl/nl/collectie/SK-A-2924",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Jongkind's final trip to the Netherlands took place in August 1869; this oil on canvas (22 x 27.5 cm, SK-A-2924) was painted in his Paris studio in 1871 from memory and earlier sketches.",
+   "source": "https://nl.wikipedia.org/wiki/Overschie_bij_maneschijn",
+   "supports": {
+    "after": "1871-01-01",
+    "before": "1871-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Painted in Paris in 1871 after Jongkind stopped visiting the Netherlands in August 1869; part of his studio series of Vues de Hollande painted from memory and older drawings."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://nl.wikipedia.org/wiki/Overschie_bij_maneschijn",
+   "what_it_supports": "Title, 1871 date, dimensions 22 x 27.5 cm, Rijksmuseum SK-A-2924, Paris studio execution from memory/sketches after 1869 last trip to the Netherlands"
+  },
+  {
+   "url": "https://www.rijksmuseum.nl/nl/collectie/SK-A-2924",
+   "what_it_supports": "Rijksmuseum collection record SK-A-2924"
+  }
+ ],
+ "why_undatable": "Jongkind had last seen Holland in 1869 and painted this in Paris in 1871, from memory and old sketches.",
+ "artist_dates": "1819-1891",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

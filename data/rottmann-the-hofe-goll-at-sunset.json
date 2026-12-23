@@ -1,0 +1,114 @@
+{
+ "id": "rottmann-the-hofe-goll-at-sunset",
+ "wikidata": "Q111646244",
+ "title": "The Hoher Göll at Sunset",
+ "artist": "Carl Rottmann",
+ "year_text": "1848",
+ "museum": "Munich Central Collecting Point|Art collection of the Federal Republic of Germany|Führermuseum",
+ "page_url": null,
+ "image": {
+  "commons_file": "Carl Rottmann (1798-1850) - Der hohe Göll mit Hintersee - 2576 - Führermuseum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Rottmann_(1798-1850)_-_Der_hohe_Göll_mit_Hintersee_-_2576_-_Führermuseum.jpg",
+  "licence": "Public domain",
+  "credit": "Munich Central Collecting Point|Art collection of the Federal Republic of Germany|Führermuseum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Evening light reddens the Hoher Goell above the Hintersee with a small Moon beside it. Rottmann repeated this successful composition in the studio, so the Moon is unlikely to record a particular evening.",
+ "sky": {
+  "body": "moon",
+  "light": "sunset",
+  "why_phase": "Small disc in a black-and-white photo: full outline visible, lower-right limb bright, upper left dimmer. Could be a crescent with earthshine or a nearly full Moon with dark markings. A crescent in the east at sunset would be impossible.",
+  "phase": null
+ },
+ "site": {
+  "place": "Hintersee near Ramsau, looking east to the Hoher Goell",
+  "observer": {
+   "lat": 47.6047,
+   "lon": 12.8486,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title names the Hintersee; Rottmann painted the Goell in alpenglow from there.",
+  "sources": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Hintersee_(Ramsau)",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1043
+  ],
+  "target": {
+   "x": 731.0,
+   "y": 299.0
+  },
+  "horizon_y": 497.0,
+  "azimuth": 107,
+  "azimuth_err": 20,
+  "how": "Goell bears about 94 deg from the lake; Moon is about 240 px to its right (roughly 13 deg with an assumed 55 deg field).",
+  "altitude": 10,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1797-01-11",
+  "end": "1848-12-31",
+  "why": "Studio repetition: visit dates were not found; only the upper bound from the 1848 canvas is used (start is Rottmann's birth, i.e. unbounded).",
+  "sources": [
+   {
+    "url": "https://www.ramsau.de/sommerurlaub/themenwege/der-maler-rundweg-von-ramsau.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "King Ludwig I bought the Alpengluehen version and Rottmann painted several repetitions; this 1848 canvas is likely one.",
+   "source": "https://www.ramsau.de/sommerurlaub/themenwege/der-maler-rundweg-von-ramsau.html",
+   "independent": true
+  },
+  {
+   "text": "Snow on the summit.",
+   "source": "https://www.ramsau.de/sommerurlaub/themenwege/der-maler-rundweg-von-ramsau.html",
+   "supports": {
+    "months": [
+     10,
+     11,
+     12,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Black-and-white photograph only.",
+  "Phase ambiguous.",
+  "1848 date and lake come from the catalogue title; other versions dated about 1845-46."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.ramsau.de/sommerurlaub/themenwege/der-maler-rundweg-von-ramsau.html",
+   "what_it_supports": "Purchase by Ludwig I and later repetitions"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hoher_G%C3%B6ll",
+   "what_it_supports": "Summit coordinates and height"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Hintersee_(Ramsau)",
+   "what_it_supports": "Lake coordinates"
+  }
+ ],
+ "why_undatable": "Rottmann repeated this mountain in the studio for years, after a trip whose date we did not find.",
+ "artist_dates": "1797-1850",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

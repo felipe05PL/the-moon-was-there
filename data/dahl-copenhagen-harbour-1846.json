@@ -1,0 +1,159 @@
+{
+ "id": "dahl-copenhagen-harbour-1846",
+ "title": "Copenhagen Harbor by Moonlight",
+ "artist": "Johan Christian Dahl",
+ "artist_dates": "1788-1857",
+ "year_text": "1846",
+ "museum": "The Metropolitan Museum of Art",
+ "inventory": "2019.167.2",
+ "wikidata": "Q78637493",
+ "page_url": "https://www.metmuseum.org/art/collection/search/439343",
+ "image": {
+  "commons_file": "Johan Christian Dahl - Copenhagen Harbor by Moonlight - 2019.167.2 - Metropolitan Museum of Art.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Copenhagen_Harbor_by_Moonlight_-_2019.167.2_-_Metropolitan_Museum_of_Art.jpg",
+  "licence": "CC0",
+  "credit": "The Metropolitan Museum of Art, gift of Christen Sveaas, 2019"
+ },
+ "category": "undatable",
+ "why_undatable": "The view is exact, but it is a large 1846 studio picture (he lived in Dresden) and no dated study or note ties its Moon to any night of his Copenhagen visits.",
+ "summary": "A round Moon hangs low in the south over Copenhagen harbour, beside the twisted spire of Our Saviour's Church. The viewpoint checks out very closely against the map, but the painting was made long after any sketching, so its Moon cannot be tied to a night.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "round disc",
+  "why_phase": "Disc looks round, partly edged by cloud.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Larsens Plads quay, looking south along the inner harbour",
+  "country": "Denmark",
+  "observer": {
+   "lat": 55.6834,
+   "lon": 12.5946,
+   "eye_m": 8
+  },
+  "certainty": "sure",
+  "how_identified": "Mast crane (Christiansholm), Our Saviour's spire and Christian's Church fit a simple camera model with residuals near 0.1 deg. The exact spot along the quay is loose (several hundred metres).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Copenhagen_Harbor_by_Moonlight",
+    "what_it_supports": "Painting shows Larsens Plads",
+    "seen": "page"
+   },
+   {
+    "url": "https://cphmuseum.kk.dk/om-museet/historier-fra-koebenhavn/bygninger-forsvinder/det-boer-bevares-paa-papiroeen",
+    "what_it_supports": "Mast crane on the west side of Christiansholm, 1754-1869",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   836
+  ],
+  "target": {
+   "x": 561,
+   "y": 405
+  },
+  "horizon_y": 485,
+  "horizon_how": "Estimated eye level at the far waterfront, raised viewpoint.",
+  "landmarks": [
+   {
+    "name": "Christiansholm mast crane (demolished 1869)",
+    "x": 88,
+    "lat": 55.6793,
+    "lon": 12.5968,
+    "source": "https://cphmuseum.kk.dk/om-museet/historier-fra-koebenhavn/bygninger-forsvinder/det-boer-bevares-paa-papiroeen",
+    "assumption": true
+   },
+   {
+    "name": "Vor Frelsers Kirke spire",
+    "x": 470,
+    "y": 363,
+    "lat": 55.67291,
+    "lon": 12.59425,
+    "height": 90,
+    "source": "https://www.openstreetmap.org/way/25607908",
+    "assumption": true
+   },
+   {
+    "name": "Christians Kirke spire",
+    "x": 826,
+    "lat": 55.67233,
+    "lon": 12.58718,
+    "source": "https://www.openstreetmap.org/way/40106991",
+    "assumption": true
+   }
+  ],
+  "azimuth": 186,
+  "azimuth_err": 5,
+  "altitude": 3,
+  "altitude_err": 1.5,
+  "how": "motor/medir.py fit over a range of quay positions gives azimuth 182-191 and altitude 2.3-3.7. Spire height 90 m (Wikipedia, Church of Our Saviour)."
+ },
+ "window": {
+  "start": "1811-01-01",
+  "end": "1846-12-31",
+  "why": "He studied in Copenhagen before moving to Dresden in 1818 and passed through later, e.g. June and autumn 1844. Too wide to date.",
+  "assumption": true,
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2014/19th-century-european-paintings-l14102/lot.39.html",
+    "what_it_supports": "Bang: in Copenhagen until 25 June 1844, and again before returning to Dresden in October",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [],
+ "finished_or_exhibited": {
+  "date": "1846",
+  "source": "https://collectionapi.metmuseum.org/public/collection/v1/objects/439343"
+ },
+ "already_dated": null,
+ "painted_from_nature": "no",
+ "why_nature": "Large canvas dated 1846, when he lived in Dresden; preparatory drawings for figures (Met); no sky study found.",
+ "assumptions": [
+  "Painted in Dresden, where he lived from 1818",
+  "Crane position on Christiansholm's west side"
+ ],
+ "weak_points": [
+  "A dated 1844 (or earlier) sky study in Bang's catalogue could change the verdict",
+  "We could not read the essay on the Met's web pages.",
+  "Met study record reportedly says begun 1824 (search summary only)"
+ ],
+ "sources": [
+  {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/439343",
+   "what_it_supports": "Date, size, licence",
+   "seen": "API"
+  },
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2014/19th-century-european-paintings-l14102/lot.39.html",
+   "what_it_supports": "1844 itinerary",
+   "seen": "page"
+  },
+  {
+   "url": "https://cphmuseum.kk.dk/om-museet/historier-fra-koebenhavn/bygninger-forsvinder/det-boer-bevares-paa-papiroeen",
+   "what_it_supports": "Mast crane",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/898727",
+   "what_it_supports": "Study for the painting; begun 1824, per search summary",
+   "seen": "snippet"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Church_of_Our_Saviour,_Copenhagen",
+   "what_it_supports": "Spire height 90 m",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Johan_Christian_Dahl",
+   "what_it_supports": "Copenhagen Academy from 1811, Dresden from 1818",
+   "seen": "page"
+  }
+ ],
+ "res": null
+}

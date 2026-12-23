@@ -1,0 +1,112 @@
+{
+ "id": "monet-soleil-d-hiver-a-lavacourt",
+ "wikidata": "Q50775646",
+ "title": "Winter Sun at Lavacourt (Soleil d'hiver à Lavacourt)",
+ "artist": "Claude Monet",
+ "year_text": "1879",
+ "museum": "MuMa Museum of modern art André Malraux",
+ "page_url": "https://www.muma-lehavre.fr/fr/collections/oeuvres-commentees/impressionnisme/monet-soleil-dhiver-lavacourt",
+ "image": {
+  "commons_file": "MuMA - Monet - Soleil d'hiver à Lavacourt.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MuMA_-_Monet_-_Soleil_d'hiver_à_Lavacourt.jpg",
+  "licence": "Public domain",
+  "credit": "MuMa Museum of modern art André Malraux, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Painted outdoors from Vétheuil looking southwest across the ice-choked Seine toward Lavacourt (W557, MuMa Le Havre), this canvas captures a low red winter Sun during the historic 1879–1880 freeze. While the frozen river tightly brackets the scene to December 1879 or early January 1880, uncertainty in Monet's exact riverbank vantage point leaves the Sun's azimuth too broad to isolate a single evening.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small distinct red-orange circular solar disc low in a pale rosy-grey winter sky directly above the houses of Lavacourt, with a frozen, ice-choked Seine in the foreground; clearly the low winter setting Sun."
+ },
+ "site": {
+  "place": "Right bank of the Seine at Vétheuil (or nearby riverbank/studio boat), looking across the frozen Seine to Lavacourt, France",
+  "observer": {
+   "lat": 49.065,
+   "lon": 1.701,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "MuMa Le Havre catalogue states Monet painted this view during the severe 1879-1880 freeze from his home/riverbank or floating studio boat at Vétheuil looking southwest across the frozen Seine toward the hamlet of Lavacourt.",
+  "sources": [
+   {
+    "url": "https://www.muma-lehavre.fr/fr/collections/oeuvres-commentees/impressionnisme/monet-soleil-dhiver-lavacourt",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   855
+  ],
+  "target": {
+   "x": 453.1,
+   "y": 320.0
+  },
+  "horizon_y": 389.1,
+  "azimuth": 238.0,
+  "azimuth_err": 20.0,
+  "how": "Looking across the Seine from the Vétheuil bank (~49.065, 1.701) toward Lavacourt (~49.0629, 1.6948) gives ~243 deg (southwest to west-southwest, matching MuMa's 'southwest' description), with ±20 deg uncertainty because Monet's exact spot along the Vétheuil bank is unknown within ~300-400 m across the ~550 m channel.",
+  "altitude": 2.5,
+  "altitude_err": 1.5
+ },
+ "window": {
+  "start": "1879-12-01",
+  "end": "1880-01-20",
+  "why": "Wildenstein W557 (MuMa Inv. A 485, 55x81 cm) depicts the frozen/ice-packed Seine during the exceptionally severe winter of 1879-1880: the Seine froze deeply in December 1879 and broke up violently in the débâcle beginning the night of 4-5 January 1880, with drifting ice clearing by mid-January.",
+  "sources": [
+   {
+    "url": "https://www.muma-lehavre.fr/fr/collections/oeuvres-commentees/impressionnisme/monet-soleil-dhiver-lavacourt",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q50775646",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The Seine is frozen / covered in thick ice floes and snow, and foreground bushes are completely bare—corresponding to the historic December 1879 deep freeze and early January 1880 thaw (débâcle starting 4-5 January 1880).",
+   "source": "https://www.muma-lehavre.fr/fr/collections/oeuvres-commentees/impressionnisme/monet-soleil-dhiver-lavacourt",
+   "supports": {
+    "months": [
+     12,
+     1
+    ],
+    "after": "1879-12-01",
+    "before": "1880-01-20"
+   },
+   "independent": true
+  },
+  {
+   "text": "Catalogued as Wildenstein W557, MuMa Inv. A 485 (55x81 cm, signed 'Claude Monet' lower right), dated 1879-1880.",
+   "source": "https://www.wikidata.org/wiki/Q50775646",
+   "supports": {
+    "after": "1879-12-01",
+    "before": "1880-03-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Monet's exact spot along the Vétheuil bank or nearby islets is uncertain by ~300-400 m across a ~550 m river, yielding ~±20 deg uncertainty in azimuth.",
+  "No individual house or spire in Lavacourt has pinpoint map coordinates to anchor a tighter bearing.",
+  "Low winter Sun at southwest azimuth occurs daily throughout December and January; weather/ice narrows the window to ~6 weeks, not a single day."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.muma-lehavre.fr/fr/collections/oeuvres-commentees/impressionnisme/monet-soleil-dhiver-lavacourt",
+   "what_it_supports": "MuMa Le Havre catalogue commentary (title, 1879-1880 date, 1879-1880 Seine freeze, Vétheuil-to-Lavacourt southwest view)"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q50775646",
+   "what_it_supports": "Wikidata record for Soleil d'hiver à Lavacourt (W557, MuMa Le Havre, 55x81 cm)"
+  }
+ ],
+ "why_undatable": "The ice on the Seine means the great frost of December 1879 and January 1880. In those weeks the Sun hardly changes the place where it sets, so it cannot choose the day.",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

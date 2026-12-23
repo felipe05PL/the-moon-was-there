@@ -1,0 +1,292 @@
+{
+ "id": "ge-lerici-moonlight",
+ "title": "View from San Terenzo of Lerici by Night",
+ "artist": "Nikolai Ge",
+ "artist_dates": "1831-1894",
+ "year_text": "1860s",
+ "page_url": "https://www.wikiart.org/en/nikolai-ge/the-view-from-santo-terenzo-at-lerici-by-night-1862",
+ "image": {
+  "page": "https://valentina-site.ru/russkie-hudojzniki/hudozhnik-nikolai-ge/italjanskie-peizazhi",
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "site",
+ "summary": "A full Moon hangs over Lerici castle and lays a path of light across the bay, seen from the beach at San Terenzo. The direction can be measured well, but Ge spent several summers there, so many full Moons may match.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "full disc",
+  "why_phase": "Painted as a complete round disc with a strong glitter path.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Beach at San Terenzo, facing Lerici castle, Gulf of La Spezia",
+  "country": "Italy",
+  "observer": {
+   "lat": 44.0825,
+   "lon": 9.899,
+   "eye_m": 3
+  },
+  "certainty": "probable",
+  "how_identified": "Title gives San Terenzo looking to Lerici; castle silhouette on the headland fits. Exact point on the shore is an assumption.",
+  "sources": [
+   {
+    "url": "https://www.wikiart.org/en/nikolai-ge/the-view-from-santo-terenzo-at-lerici-by-night-1862",
+    "what_it_supports": "Title: view from Santo Terenzo at Lerici by night",
+    "seen": "page"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Castello+di+Lerici",
+    "what_it_supports": "Castle and Maralunga coordinates",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1720,
+   1120
+  ],
+  "target": {
+   "x": 862,
+   "y": 176
+  },
+  "horizon_y": 628,
+  "horizon_how": "Sea horizon at the right of the picture",
+  "landmarks": [
+   {
+    "name": "Lerici castle",
+    "x": 877,
+    "lat": 44.07285,
+    "lon": 9.90721,
+    "source": "OpenStreetMap Nominatim"
+   },
+   {
+    "name": "Maralunga headland tip (assumption: silhouette end)",
+    "x": 1430,
+    "lat": 44.06846,
+    "lon": 9.90625,
+    "source": "OpenStreetMap Nominatim"
+   }
+  ],
+  "how": "Two landmarks give azimuth about 148 deg, altitude about 9 deg, field 34 deg. Moving the observer along the shore gives azimuth 139-156, altitude 6-13."
+ },
+ "window": {
+  "start": "1862-05-01",
+  "end": "1868-09-10",
+  "why": "Summers at San Terenzo documented 1863, 1865, 1867, 1868 (left for Florence early September); 1862 kept because WikiArt dates the picture so. Ge's dates may be Julian in Russian sources; year/month level only.",
+  "sources": [
+   {
+    "url": "https://www.tretyakovgallerymagazine.com/articles/3-2011-32/nikolai-ge-chronicle-artist-life-and-work",
+    "what_it_supports": "San Terenzo summers 1863, 1865, 1867, 1868; Livorno summer 1862",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Documented stays at San Terenzo are summers (1863, 1865, 1867, 1868).",
+   "independent": true,
+   "strength": "weak",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "source": "https://www.tretyakovgallerymagazine.com/articles/3-2011-32/nikolai-ge-chronicle-artist-life-and-work"
+  }
+ ],
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "Correct topography, but a night scene may have been painted from memory or a sketch.",
+ "assumptions": [
+  "Observer on San Terenzo beach",
+  "Second landmark is Maralunga tip",
+  "Moon position is faithful, not placed for composition"
+ ],
+ "weak_points": [
+  "Moon placed exactly above the castle may be composition",
+  "Observer position changes azimuth by about 17 deg",
+  "Year 1862 conflicts with the chronology (first San Terenzo summer 1863)",
+  "Holding museum and inventory not found",
+  "Long window: many full Moons"
+ ],
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/nikolai-ge/the-view-from-santo-terenzo-at-lerici-by-night-1862",
+   "what_it_supports": "Title, year 1862, oil on canvas, public domain",
+   "seen": "page"
+  },
+  {
+   "url": "https://valentina-site.ru/russkie-hudojzniki/hudozhnik-nikolai-ge/italjanskie-peizazhi",
+   "what_it_supports": "Larger reproduction",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.tretyakovgallerymagazine.com/articles/3-2011-32/nikolai-ge-chronicle-artist-life-and-work",
+   "what_it_supports": "Ge's stays",
+   "seen": "page"
+  },
+  {
+   "url": "https://my.tretyakov.ru/app/masterpiece/10978",
+   "what_it_supports": "Russian colony at San Terenzo summer 1867; related bay studies dated 1867",
+   "seen": "page"
+  }
+ ],
+ "margin_changes": [
+  "23 Dec 2026, after the first computation: a new rule adds the uncertainty of the painter's exact spot to the direction. It widened the margin and added a few nights."
+ ],
+ "res": {
+  "id": "ge-lerici-moonlight",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 44.0825,
+   "lon": 9.899,
+   "start": "1862-05-01",
+   "end": "1868-09-10",
+   "body": "moon",
+   "az": 148.3,
+   "az_tol": 8.814193099768131,
+   "alt": [
+    6.442933948882715,
+    11.757066051117285
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 148.3,
+   "alt": 9.1,
+   "az_err": 1.0,
+   "alt_err": 0.5,
+   "fit_rms_deg": 0.0,
+   "scale_px_per_deg": 49.23,
+   "field_of_view_deg": 33.9,
+   "residuals_deg": [
+    0.0,
+    0.0
+   ],
+   "n_landmarks": 2
+  },
+  "n_sky_only": 4,
+  "n_after_clues": 4,
+  "lunations": [
+   [
+    "1862-05-14",
+    "1862-05-15"
+   ],
+   [
+    "1862-06-11",
+    "1862-06-12"
+   ]
+  ],
+  "runs": [
+   [
+    "1862-05-14",
+    "1862-05-15",
+    2
+   ],
+   [
+    "1862-06-11",
+    "1862-06-12",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1862-06-11",
+    "date_julian": "1862-05-30",
+    "lmt_start": "20:38",
+    "lmt_mid": "20:44",
+    "lmt_end": "20:48",
+    "az": 141.0,
+    "alt": 11.22,
+    "sun_alt": -8.7,
+    "phase": 174.0,
+    "illum": 1.0,
+    "minutes": 12,
+    "ut_mid": "1862-06-11T20:04Z",
+    "fit": 0.83,
+    "clues_for": [
+     "Documented stays at San Terenzo are summers (1863, 1865, 1867, 1868)."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1862-05-14",
+    "date_julian": "1862-05-02",
+    "lmt_start": "21:56",
+    "lmt_mid": "22:00",
+    "lmt_end": "22:02",
+    "az": 140.5,
+    "alt": 11.4,
+    "sun_alt": -21.3,
+    "phase": 193.3,
+    "illum": 0.99,
+    "minutes": 8,
+    "ut_mid": "1862-05-14T21:20Z",
+    "fit": 0.89,
+    "clues_for": [
+     "Documented stays at San Terenzo are summers (1863, 1865, 1867, 1868)."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1862-06-12",
+    "date_julian": "1862-05-31",
+    "lmt_start": "21:44",
+    "lmt_mid": "21:46",
+    "lmt_end": "21:48",
+    "az": 140.1,
+    "alt": 11.37,
+    "sun_alt": -15.6,
+    "phase": 188.7,
+    "illum": 0.99,
+    "minutes": 6,
+    "ut_mid": "1862-06-12T21:06Z",
+    "fit": 0.93,
+    "clues_for": [
+     "Documented stays at San Terenzo are summers (1863, 1865, 1867, 1868)."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1862-05-15",
+    "date_julian": "1862-05-03",
+    "lmt_start": "23:00",
+    "lmt_mid": "23:00",
+    "lmt_end": "23:00",
+    "az": 139.7,
+    "alt": 10.55,
+    "sun_alt": -25.2,
+    "phase": 208.0,
+    "illum": 0.94,
+    "minutes": 2,
+    "ut_mid": "1862-05-15T22:20Z",
+    "fit": 0.98,
+    "clues_for": [
+     "Documented stays at San Terenzo are summers (1863, 1865, 1867, 1868)."
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 384,
+   "expected_by_chance": 68.62,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 6.36,
+  "confidence": "shortlist"
+ }
+}

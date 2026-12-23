@@ -1,0 +1,107 @@
+{
+ "id": "eugen-sunset-from-the-blue-villa",
+ "wikidata": "Q123514558",
+ "title": "Sunset from the Blue Villa",
+ "artist": "Prince Eugen of Sweden",
+ "year_text": "1898",
+ "museum": "Prince Eugens Waldemarsudde",
+ "page_url": "https://www.wikidata.org/wiki/Q123514558",
+ "image": {
+  "commons_file": "Solnedgång från blå villan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Solnedgång_från_blå_villan.jpg",
+  "licence": "Public domain",
+  "credit": "Prince Eugens Waldemarsudde, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Prince Eugen's stylised sunset seen from the garden of the blue villa he rented in Florence, marked 1898. Without knowing where the villa stood or which way its garden faced, no particular day can be tested.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Half disc setting (or rising) on a flat ridge, decorative gold-leaf rays; garden axis with exedra and cypresses points straight near it."
+ },
+ "site": {
+  "place": "Rented 'blue villa', Florence (location not found)",
+  "certainty": "weak",
+  "how_identified": "Inscription reads 'Florens 1898'; no source found that locates the villa.",
+  "sources": [
+   {
+    "url": "https://www.facebook.com/prinseugenswaldemarsudde/videos/den-bl%C3%A5-villan/394459925126331/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1937
+  ],
+  "target": {
+   "x": 668.0,
+   "y": 985.0
+  },
+  "horizon_y": 990.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 0.5,
+  "altitude_err": 2
+ },
+ "window": {
+  "start": "1898-01-01",
+  "end": "1898-03-31",
+  "why": "Inscribed Florens 1898; the prince was in Italy from October 1897 to March 1898.",
+  "sources": [
+   {
+    "url": "https://www.facebook.com/prinseugenswaldemarsudde/videos/den-bl%C3%A5-villan/394459925126331/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://sok.riksarkivet.se/sbl/Artikel/15534",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Inscription 'Florens 1898' at the bottom",
+   "source": null,
+   "supports": {
+    "after": "1898-01-01"
+   },
+   "independent": true
+  },
+  {
+   "text": "In Florence over the winter 1897-98, left by March 1898 (from search summary of a museum post)",
+   "source": "https://www.facebook.com/prinseugenswaldemarsudde/videos/den-bl%C3%A5-villan/394459925126331/",
+   "supports": {
+    "months": [
+     1,
+     2,
+     3
+    ],
+    "before": "1898-03-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Villa not located, so no direction",
+  "Decorative, stylised composition with gold leaf",
+  "Could have been finished from memory"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.facebook.com/prinseugenswaldemarsudde/videos/den-bl%C3%A5-villan/394459925126331/",
+   "what_it_supports": "In Italy October 1897 to March 1898, rented a villa in Florence (seen in search result, page itself needs login and was not opened)"
+  },
+  {
+   "url": "https://sok.riksarkivet.se/sbl/Artikel/15534",
+   "what_it_supports": "Winter 1897-98 in Florence"
+  }
+ ],
+ "why_undatable": "Prince Eugen wrote \"Florens 1898\" on it. We could not find where his rented blue villa stood, so the Sun has no direction.",
+ "artist_dates": "1865-1947",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

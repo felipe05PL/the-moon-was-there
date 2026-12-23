@@ -1,0 +1,117 @@
+{
+ "id": "gogh-the-sower-sower-at-sunset",
+ "wikidata": "Q24020423",
+ "title": "The Sower",
+ "artist": "Vincent van Gogh",
+ "year_text": "1888",
+ "museum": "Kröller-Müller Museum",
+ "page_url": "https://vangoghworldwide.org/artwork/F422",
+ "image": {
+  "commons_file": "Sower at Sunset - Vincent Van Gogh.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sower_at_Sunset_-_Vincent_Van_Gogh.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Kröller-Müller Museum, Otterlo. Photo: GoldenArtists, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Vincent van Gogh painted The Sower in Arles in mid-to-late June 1888, documented in his letters to Émile Bernard and Theo. Because the huge sun is heavily stylized for symbolic and chromatic effect, the canvas was reworked in the studio after Millet, and the flat horizon contains no identifiable landmarks, it cannot be astronomically dated.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Enormous, heavily stylized lemon-yellow solar disc (~12% of the canvas width, ~10x realistic angular diameter) resting directly on the flat wheat-field horizon with radiating impasto rays; clearly a symbolic/expressive setting Sun."
+ },
+ "site": {
+  "place": "Unidentified wheat field near Arles, Provence, France",
+  "observer": {
+   "lat": 43.677,
+   "lon": 4.628,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Painted in Arles in June 1888 (F422 / JH1470, Kröller-Müller Museum KM 106.399) in homage to Millet's Sower and reworked in the studio; no specific field or viewpoint around Arles is identifiable.",
+  "sources": [
+   {
+    "url": "https://vangoghworldwide.org/artwork/F422",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1001
+  ],
+  "target": {
+   "x": 609.0,
+   "y": 124.2
+  },
+  "horizon_y": 194.0,
+  "azimuth": 295,
+  "azimuth_err": 45,
+  "how": "No identifiable landmarks exist on the flat horizon (only a tiny generic farmhouse on the far left); broadly westward if a June sunset, purely assumed.",
+  "altitude": 1.0,
+  "altitude_err": 3.0
+ },
+ "window": {
+  "start": "1888-06-14",
+  "end": "1888-06-28",
+  "why": "Van Gogh described and sketched F422 in Letter 628 to Émile Bernard (c. 19 June 1888) and Letter 629 to Theo (c. 21 June 1888), then reworked it in his studio in late June 1888.",
+  "sources": [
+   {
+    "url": "https://vangoghletters.org/vg/letters/let628/letter.html",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://vangoghletters.org/vg/letters/let629/letter.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Letter 628 to Émile Bernard (c. 19 June 1888) includes a pen sketch of The Sower (F422) and describes the ripe wheat field, violet ploughed earth, and chrome-yellow sky with yellow sun.",
+   "source": "https://vangoghletters.org/vg/letters/let628/letter.html",
+   "supports": {
+    "months": [
+     6
+    ],
+    "after": "1888-06-14",
+    "before": "1888-06-28"
+   },
+   "independent": true
+  },
+  {
+   "text": "Van Gogh explicitly notes working on complementary yellow-violet color theory after Millet's Sower and reworking the canvas in the studio.",
+   "source": "https://vangoghletters.org/vg/letters/let629/letter.html",
+   "supports": {
+    "months": [
+     6
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Zero identifiable geographic landmarks on the flat horizon.",
+  "The Sun is hugely exaggerated (~10x realistic diameter) and composed as a symbolic/chromatic experiment reworked in the studio.",
+  "Letters already date the painting to c. 14–28 June 1888 without any astronomical constraint."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://vangoghworldwide.org/artwork/F422",
+   "what_it_supports": "Catalogue raisonné reference F422 / JH1470, June 1888, Kröller-Müller Museum KM 106.399."
+  },
+  {
+   "url": "https://vangoghletters.org/vg/letters/let628/letter.html",
+   "what_it_supports": "Letter to Émile Bernard (c. 19 June 1888) describing and sketching F422."
+  },
+  {
+   "url": "https://vangoghletters.org/vg/letters/let629/letter.html",
+   "what_it_supports": "Letter to Theo van Gogh (c. 21 June 1888) describing F422 and its color contrasts."
+  }
+ ],
+ "why_undatable": "Van Gogh's letters place it in the second half of June 1888. The Sun he painted is a symbol, many times too large, over a horizon with nothing to measure.",
+ "artist_dates": "1853-1890",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

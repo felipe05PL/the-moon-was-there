@@ -1,0 +1,113 @@
+{
+ "id": "astrup-night-in-spring",
+ "wikidata": "Q110763048",
+ "title": "Night in Spring",
+ "artist": "Nikolai Astrup",
+ "year_text": "1909",
+ "museum": "Art Museums of Bergen",
+ "page_url": "https://www.wikidata.org/wiki/Q110763048",
+ "image": {
+  "commons_file": "'Night in Spring' by Nikolai Astrup, 1909, Bergen Kunstmuseum.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:'Night_in_Spring'_by_Nikolai_Astrup,_1909,_Bergen_Kunstmuseum.JPG",
+  "licence": "Public domain",
+  "credit": "Art Museums of Bergen, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The same garden, apple tree and full Moon as Astrup's other Spring Night in the Garden. It shows the same composed evening; the recurring motif cannot be dated to a particular night.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Full pale-yellow disc with a faint halo above the snow mountain, reflected in the lake.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Garden near the old Alhus parsonage, Jolster, looking across Jolstravatnet",
+  "observer": {
+   "lat": 61.5308,
+   "lon": 6.2341,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Recurring motif tied by writers to the gardens of Astrup's childhood parsonage (seen only in search summaries); coordinates are those of Alhus church. Exact garden not identified.",
+  "sources": [
+   {
+    "url": "https://ws.geonorge.no/stedsnavn/v1/navn?sok=%C3%85lhus%20kyrkje",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1085
+  ],
+  "target": {
+   "x": 479.0,
+   "y": 198.0
+  },
+  "horizon_y": null,
+  "azimuth": 160,
+  "azimuth_err": 40,
+  "how": "From the north shore at Alhus the lake and the high ground lie to the south. The green hill and snow mountain were not identified peak by peak.",
+  "altitude": 11,
+  "altitude_err": 6
+ },
+ "window": {
+  "start": "1903-05-01",
+  "end": "1909-06-30",
+  "why": "The same composition already exists in a canvas catalogued as 1903; this version is dated 1909. Apple blossom places the scene in late spring.",
+  "sources": [
+   {
+    "url": "https://nikolai-astrup.no/en/artwork/6724",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://nikolai-astrup.no/en/artwork/4149",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Apple tree in full blossom, fresh leaves, snow still on the far mountain, people planting",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "A 1903 canvas of the same title and motif is in the artist's catalogue site",
+   "source": "https://nikolai-astrup.no/en/artwork/6724",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Motif repeated over years, painted as a remembered or composed scene",
+  "Mountains not identified; viewpoint and direction are assumptions",
+  "Astrup reshapes topography",
+  "No letter found that ties the picture to a particular evening"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://nikolai-astrup.no/en/artwork/4149",
+   "what_it_supports": "1909 version, sold by Astrup in 1909; lists the other versions"
+  },
+  {
+   "url": "https://nikolai-astrup.no/en/artwork/6724",
+   "what_it_supports": "Earlier version catalogued 1903"
+  },
+  {
+   "url": "https://eclecticlight.co/2017/03/06/nikolai-astrup-dark-sunlight-2-1906-10/",
+   "what_it_supports": "Garden-by-the-lake moonlight series; old parsonage demolished 1907"
+  }
+ ],
+ "why_undatable": "The same garden and the same full Moon as in Astrup's other Spring Night. He repeated the scene for years.",
+ "artist_dates": "1880-1928",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

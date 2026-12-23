@@ -1,0 +1,147 @@
+{
+ "id": "grimshaw-battersea-bridge",
+ "wikidata": null,
+ "title": "Battersea Bridge",
+ "artist": "John Atkinson Grimshaw",
+ "year_text": "1885",
+ "museum": null,
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Standing on Chelsea Embankment looking upstream toward the old wooden Battersea Bridge shortly before its autumn 1885 demolition, Grimshaw places a full Moon above the Battersea shore amid lingering western dusk light. Because the artist regularly composed moonlit skies in his studio from sketches and photographs and the exact spot along the embankment is uncertain, the geometry is only approximate.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Bright pale full Moon with a wide greenish-yellow halo high above the southern (left) end of Old Battersea Bridge amid broken twilight clouds. The 256x256 WikiArt thumbnail compresses the 81 x 46 cm landscape canvas horizontally by ~1.76x, turning the circular Moon into a vertical oval (~5 x 12 px).",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Chelsea Embankment (north bank of the Thames), ~250 m east of Old Battersea Bridge, Chelsea, London, England",
+  "observer": {
+   "lat": 51.4826,
+   "lon": -0.1688,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The granite parapet wall of Chelsea Embankment (completed 1874, which ran east of Battersea Bridge along Cheyne Walk) runs away along the right foreground toward the north abutment of the timber Old Battersea Bridge. Looking WSW upstream puts the Battersea south bank (Morgan Crucible clock tower and industrial chimneys) on the left and a warm twilight glow on the western horizon behind the bridge.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Battersea_Bridge",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 82,
+   "y": 51
+  },
+  "horizon_y": 169,
+  "azimuth": 225.0,
+  "azimuth_err": 10.0,
+  "how": "From Chelsea Embankment ~250 m east of the bridge (51.4826, -0.1688), the bridge spans from ~223.4° (south end, x=75) through ~237.1° (center span, x=142) to ~259.9° (north end, x=230), with the Morgan Crucible tower on the left at ~209.7° (x=19). The Moon (x=82) sits immediately right of the south abutment, giving ~225° (SW); the ±10° margin accounts for ~±100 m uncertainty in observer distance along the embankment.",
+  "altitude": 16.0,
+  "altitude_err": 4.0,
+  "landmarks": [
+   {
+    "name": "Morgan Crucible Company clock tower (south bank, Battersea)",
+    "x": 19,
+    "lat": 51.4802,
+    "lon": -0.171,
+    "source": "https://en.wikipedia.org/wiki/Battersea_Bridge"
+   },
+   {
+    "name": "Old Battersea Bridge south abutment (Battersea side)",
+    "x": 75,
+    "y": 157,
+    "height": 8,
+    "lat": 51.4801,
+    "lon": -0.1726,
+    "source": "https://en.wikipedia.org/wiki/Battersea_Bridge"
+   },
+   {
+    "name": "Old Battersea Bridge central navigation truss span",
+    "x": 142,
+    "y": 150,
+    "height": 12,
+    "lat": 51.48111,
+    "lon": -0.1725,
+    "source": "https://en.wikipedia.org/wiki/Battersea_Bridge"
+   },
+   {
+    "name": "Old Battersea Bridge north abutment (Chelsea side)",
+    "x": 230,
+    "y": 156,
+    "height": 8,
+    "lat": 51.4822,
+    "lon": -0.1724,
+    "source": "https://en.wikipedia.org/wiki/Battersea_Bridge"
+   }
+  ]
+ },
+ "window": {
+  "start": "1884-01-01",
+  "end": "1885-10-31",
+  "why": "Dated 1885, the year Grimshaw took his studio at Trafalgar Studios, Manresa Road in Chelsea (1885–1887). Old Battersea Bridge (1771) was demolished in autumn 1885, setting a firm upper limit if observed from life; starting in 1884 allows for earlier London visits.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Battersea_Bridge",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/John_Atkinson_Grimshaw",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Depicts the wooden Old Battersea Bridge (1771), which was closed to vehicles in 1883 and demolished in autumn 1885 before being replaced by Bazalgette's cast-iron bridge in 1890.",
+   "source": "https://en.wikipedia.org/wiki/Battersea_Bridge",
+   "supports": {
+    "after": "1874-05-09",
+    "before": "1885-11-30"
+   },
+   "independent": true
+  },
+  {
+   "text": "Chelsea Embankment stone parapet (completed 1874) appears in the right foreground.",
+   "source": "https://en.wikipedia.org/wiki/Chelsea_Embankment",
+   "supports": {
+    "after": "1874-05-09"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Grimshaw habitually painted nocturnal Thames scenes in the studio with stylized Whistler-inspired moonlights, so the Moon may not record a real evening.",
+  "Exact stance along Chelsea Embankment is undocumented (~±100 m), shifting bearings to the nearby bridge by ~±8–10°.",
+  "The 256x256 WikiArt image is severely compressed horizontally (1.76x from 81 x 46 cm) and lacks a verified museum catalogue entry."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Battersea_Bridge",
+   "what_it_supports": "Old Battersea Bridge coordinates (51.48111, -0.17250), 1883 vehicle closure, and autumn 1885 demolition"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Chelsea_Embankment",
+   "what_it_supports": "Chelsea Embankment 1874 completion along north bank east of Battersea Bridge"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/John_Atkinson_Grimshaw",
+   "what_it_supports": "Grimshaw's biography and 1885–1887 Chelsea studio period"
+  }
+ ],
+ "why_undatable": "The old bridge gives a direction, but we only have a small, squashed picture and no museum record. The Moon would stand there only before dawn, and Grimshaw lit the scene like an evening.",
+ "artist_dates": "1836-1893",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

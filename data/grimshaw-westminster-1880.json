@@ -1,0 +1,967 @@
+{
+ "id": "grimshaw-westminster-1880",
+ "title": "Reflections on the Thames, Westminster",
+ "artist": "John Atkinson Grimshaw",
+ "artist_dates": "1836-1893",
+ "year_text": "1880",
+ "museum": "Leeds Art Gallery",
+ "inventory": "LEEAG.PA.1900.0181",
+ "wikidata": "Q110724954",
+ "page_url": "https://victorianweb.org/painting/grimshaw/paintings/21.html",
+ "image": {
+  "commons_file": "John Atkinson Grimshaw (1836-1893) - Reflections on the Thames, Westminster, London - LEEAG.PA.1900.0181 - Leeds Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Reflections_on_the_Thames,_Westminster,_London_-_LEEAG.PA.1900.0181_-_Leeds_Art_Gallery.jpg",
+  "licence": "Public domain painting (artist died 1893); check the Commons file page before publishing",
+  "credit": "Leeds Art Gallery, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A bright Moon hangs over the Thames beyond Westminster Bridge, seen from the Victoria Embankment with the Houses of Parliament and the Big Ben tower on the right. The place is clear, but the painter rearranged the buildings somewhat and the clock hands cannot be read, so only an approximate direction can be given.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "lit_side": "whole disc (not resolvable)",
+  "why_phase": "A small bright round spot with a halo; no terminator can be seen at this resolution, so a gibbous Moon cannot be excluded.",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Victoria Embankment, looking south to Westminster Bridge",
+  "country": "England",
+  "observer": {
+   "lat": 51.5033,
+   "lon": -0.1231,
+   "eye_m": 7
+  },
+  "certainty": "sure",
+  "how_identified": "River wall, bridge and Clock Tower fix the viewpoint as the Embankment north of the bridge. The distance along it (about 51.5025 to 51.5040) is an estimate.",
+  "sources": [
+   {
+    "url": "https://victorianweb.org/painting/grimshaw/paintings/21.html",
+    "what_it_supports": "title, accession, size",
+    "seen": "page"
+   },
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "coordinates of the buildings",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   475
+  ],
+  "target": {
+   "x": 267,
+   "y": 140
+  },
+  "horizon_y": 292,
+  "horizon_how": "assumption: heads of distant walkers on the pavement and the level of the bridge deck; about 8 px uncertainty",
+  "azimuth": 155,
+  "azimuth_err": 15,
+  "altitude": 18,
+  "altitude_err": 6,
+  "how": "From Nominatim bearings of the Clock Tower (x 624) and the east end of Westminster Bridge (x 148), seen from 51.5033,-0.1231, the focal length is about 445 px and the Moon is at roughly 155 deg, 18 deg up. Trial observer positions from 51.5025 to 51.5040 give 148-160 deg; other landmark choices give 140-164 deg."
+ },
+ "landmarks_checked_do_not_fit_as_a_set": [
+  {
+   "name": "Elizabeth (Clock) Tower, dial centre",
+   "x": 624,
+   "y": 176,
+   "lat": 51.50069,
+   "lon": -0.12458,
+   "source": "https://nominatim.openstreetmap.org/",
+   "note": "reliable identification"
+  },
+  {
+   "name": "Westminster Bridge, east (Surrey) end",
+   "x": 148,
+   "y": 295,
+   "lat": 51.5007,
+   "lon": -0.11998,
+   "source": "https://nominatim.openstreetmap.org/",
+   "note": "approximate pixel"
+  },
+  {
+   "name": "Westminster Bridge, west end",
+   "x": 456,
+   "y": 290,
+   "lat": 51.50099,
+   "lon": -0.12358,
+   "source": "https://nominatim.openstreetmap.org/",
+   "note": "end hidden behind the embankment curve"
+  },
+  {
+   "name": "Victoria Tower (assumed to be the square tower with lantern)",
+   "x": 586,
+   "y": 160,
+   "lat": 51.49833,
+   "lon": -0.12536,
+   "source": "https://nominatim.openstreetmap.org/",
+   "note": "does not fit the map: it should nearly align with the central spire from this bank"
+  }
+ ],
+ "window": {
+  "start": "1878-12-01",
+  "end": "1880-12-31",
+  "why": "assumption: white globe lamps along the Embankment look like the electric lights first lit in December 1878; the picture is dated 1880 (one site says 1879). If the lamps are gas, the start is not constrained by them.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Victoria_Embankment",
+    "what_it_supports": "electric lighting from December 1878 until June 1884",
+    "seen": "snippet"
+   },
+   {
+    "url": "https://victorianweb.org/painting/grimshaw/paintings/21.html",
+    "what_it_supports": "Victorian Web gives 1879 where others give 1880",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The plane trees are completely bare, so late autumn to early spring.",
+   "independent": true,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "source": "image"
+  },
+  {
+   "text": "Big Ben's dial is lit, but no hands are legible at the largest size found (1000 px wide; the Commons original is only 800 px), so no hour is recorded.",
+   "independent": true,
+   "source": "image"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1880",
+  "source": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Reflections_on_the_Thames,_Westminster,_London_-_LEEAG.PA.1900.0181_-_Leeds_Art_Gallery.jpg"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "No letter, diary or sketch date found; the finish suggests studio work.",
+ "assumptions": [
+  "Observer position along the Embankment and eye height",
+  "Lamps are the 1878 electric lights",
+  "Phase full",
+  "Moon placed faithfully"
+ ],
+ "weak_points": [
+  "The buildings are not mutually consistent with the map (heights exaggerated, palace towers shifted)",
+  "The Moon may be placed for composition",
+  "Clock hands unreadable; a higher-resolution image from Leeds could change this",
+  "No astronomical dating by Olson or others found in one search"
+ ],
+ "sources": [
+  {
+   "url": "https://victorianweb.org/painting/grimshaw/paintings/21.html",
+   "what_it_supports": "accession, date 1879, 1000 px image used to inspect the clock",
+   "seen": "page"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Reflections_on_the_Thames,_Westminster,_London_-_LEEAG.PA.1900.0181_-_Leeds_Art_Gallery.jpg",
+   "what_it_supports": "image used for measurement",
+   "seen": "snippet",
+   "assumption": true
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/",
+   "what_it_supports": "coordinates",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Victoria_Embankment",
+   "what_it_supports": "electric lamps",
+   "seen": "snippet"
+  }
+ ],
+ "res": {
+  "id": "grimshaw-westminster-1880",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 51.5033,
+   "lon": -0.1231,
+   "start": "1878-12-01",
+   "end": "1880-12-31",
+   "body": "moon",
+   "az": 155,
+   "az_tol": 15,
+   "alt": [
+    12,
+    24
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 37,
+  "n_after_clues": 8,
+  "lunations": [
+   [
+    "1879-03-09"
+   ],
+   [
+    "1879-04-06",
+    "1879-04-07"
+   ],
+   [
+    "1880-03-26",
+    "1880-03-27"
+   ],
+   [
+    "1880-04-23",
+    "1880-04-24",
+    "1880-04-25"
+   ]
+  ],
+  "runs": [
+   [
+    "1879-03-09",
+    "1879-03-09",
+    1
+   ],
+   [
+    "1879-04-06",
+    "1879-04-07",
+    2
+   ],
+   [
+    "1880-03-26",
+    "1880-03-27",
+    2
+   ],
+   [
+    "1880-04-23",
+    "1880-04-25",
+    3
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1879-04-07",
+    "date_julian": "1879-03-26",
+    "lmt_start": "22:06",
+    "lmt_mid": "23:10",
+    "lmt_end": "00:14",
+    "az": 154.7,
+    "alt": 17.06,
+    "sun_alt": -30.0,
+    "phase": 194.8,
+    "illum": 0.98,
+    "minutes": 130,
+    "ut_mid": "1879-04-07T23:10Z",
+    "fit": 0.1,
+    "clues_for": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1880-04-24",
+    "date_julian": "1880-04-12",
+    "lmt_start": "21:08",
+    "lmt_mid": "22:10",
+    "lmt_end": "23:12",
+    "az": 154.9,
+    "alt": 16.84,
+    "sun_alt": -20.7,
+    "phase": 179.6,
+    "illum": 1.0,
+    "minutes": 126,
+    "ut_mid": "1880-04-24T22:10Z",
+    "fit": 0.12,
+    "clues_for": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1880-03-27",
+    "date_julian": "1880-03-15",
+    "lmt_start": "22:28",
+    "lmt_mid": "23:30",
+    "lmt_end": "00:32",
+    "az": 154.4,
+    "alt": 19.33,
+    "sun_alt": -34.5,
+    "phase": 199.1,
+    "illum": 0.97,
+    "minutes": 126,
+    "ut_mid": "1880-03-27T23:30Z",
+    "fit": 0.16,
+    "clues_for": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1880-04-23",
+    "date_julian": "1880-04-11",
+    "lmt_start": "20:20",
+    "lmt_mid": "21:08",
+    "lmt_end": "21:56",
+    "az": 151.8,
+    "alt": 21.43,
+    "sun_alt": -15.3,
+    "phase": 165.2,
+    "illum": 0.98,
+    "minutes": 98,
+    "ut_mid": "1880-04-23T21:08Z",
+    "fit": 0.43,
+    "clues_for": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1879-04-06",
+    "date_julian": "1879-03-25",
+    "lmt_start": "21:22",
+    "lmt_mid": "21:58",
+    "lmt_end": "22:32",
+    "az": 149.0,
+    "alt": 21.79,
+    "sun_alt": -25.6,
+    "phase": 179.7,
+    "illum": 1.0,
+    "minutes": 72,
+    "ut_mid": "1879-04-06T21:58Z",
+    "fit": 0.53,
+    "clues_for": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1880-04-25",
+    "date_julian": "1880-04-13",
+    "lmt_start": "22:56",
+    "lmt_mid": "23:34",
+    "lmt_end": "00:10",
+    "az": 161.6,
+    "alt": 14.15,
+    "sun_alt": -24.3,
+    "phase": 194.4,
+    "illum": 0.98,
+    "minutes": 76,
+    "ut_mid": "1880-04-25T23:34Z",
+    "fit": 0.58,
+    "clues_for": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1880-03-26",
+    "date_julian": "1880-03-14",
+    "lmt_start": "21:46",
+    "lmt_mid": "22:06",
+    "lmt_end": "22:26",
+    "az": 144.9,
+    "alt": 22.37,
+    "sun_alt": -29.8,
+    "phase": 184.9,
+    "illum": 1.0,
+    "minutes": 42,
+    "ut_mid": "1880-03-26T22:06Z",
+    "fit": 0.71,
+    "clues_for": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1879-03-09",
+    "date_julian": "1879-02-25",
+    "lmt_start": "22:50",
+    "lmt_mid": "23:00",
+    "lmt_end": "23:10",
+    "az": 142.8,
+    "alt": 23.06,
+    "sun_alt": -40.2,
+    "phase": 199.7,
+    "illum": 0.97,
+    "minutes": 22,
+    "ut_mid": "1879-03-09T23:00Z",
+    "fit": 0.84,
+    "clues_for": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1879-07-06",
+    "date_julian": "1879-06-24",
+    "lmt_start": "23:14",
+    "lmt_mid": "00:18",
+    "lmt_end": "01:20",
+    "az": 154.7,
+    "alt": 18.15,
+    "sun_alt": -15.1,
+    "phase": 207.4,
+    "illum": 0.94,
+    "minutes": 128,
+    "ut_mid": "1879-07-06T00:18Z",
+    "fit": 0.03,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-08-18",
+    "date_julian": "1880-08-06",
+    "lmt_start": "20:06",
+    "lmt_mid": "21:10",
+    "lmt_end": "22:12",
+    "az": 154.7,
+    "alt": 18.67,
+    "sun_alt": -15.0,
+    "phase": 161.9,
+    "illum": 0.98,
+    "minutes": 128,
+    "ut_mid": "1880-08-18T21:10Z",
+    "fit": 0.08,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-08-29",
+    "date_julian": "1879-08-17",
+    "lmt_start": "19:46",
+    "lmt_mid": "20:50",
+    "lmt_end": "21:52",
+    "az": 154.7,
+    "alt": 18.9,
+    "sun_alt": -16.2,
+    "phase": 156.8,
+    "illum": 0.96,
+    "minutes": 128,
+    "ut_mid": "1879-08-29T20:50Z",
+    "fit": 0.1,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-07-21",
+    "date_julian": "1880-07-09",
+    "lmt_start": "21:36",
+    "lmt_mid": "22:34",
+    "lmt_end": "23:30",
+    "az": 156.6,
+    "alt": 16.61,
+    "sun_alt": -14.9,
+    "phase": 180.9,
+    "illum": 1.0,
+    "minutes": 116,
+    "ut_mid": "1880-07-21T22:34Z",
+    "fit": 0.19,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-08-01",
+    "date_julian": "1879-07-20",
+    "lmt_start": "21:16",
+    "lmt_mid": "22:12",
+    "lmt_end": "23:08",
+    "az": 156.7,
+    "alt": 16.38,
+    "sun_alt": -15.7,
+    "phase": 175.3,
+    "illum": 1.0,
+    "minutes": 114,
+    "ut_mid": "1879-08-01T22:12Z",
+    "fit": 0.21,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-05-04",
+    "date_julian": "1879-04-22",
+    "lmt_start": "20:12",
+    "lmt_mid": "21:04",
+    "lmt_end": "21:56",
+    "az": 156.8,
+    "alt": 20.78,
+    "sun_alt": -12.1,
+    "phase": 160.2,
+    "illum": 0.97,
+    "minutes": 106,
+    "ut_mid": "1879-05-04T21:04Z",
+    "fit": 0.24,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-08-02",
+    "date_julian": "1879-07-21",
+    "lmt_start": "21:58",
+    "lmt_mid": "22:58",
+    "lmt_end": "23:58",
+    "az": 154.2,
+    "alt": 20.92,
+    "sun_alt": -18.7,
+    "phase": 188.2,
+    "illum": 0.99,
+    "minutes": 122,
+    "ut_mid": "1879-08-02T22:58Z",
+    "fit": 0.31,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-07-22",
+    "date_julian": "1880-07-10",
+    "lmt_start": "22:26",
+    "lmt_mid": "23:22",
+    "lmt_end": "00:18",
+    "az": 153.2,
+    "alt": 20.92,
+    "sun_alt": -17.2,
+    "phase": 195.1,
+    "illum": 0.98,
+    "minutes": 114,
+    "ut_mid": "1880-07-22T23:22Z",
+    "fit": 0.34,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-05-05",
+    "date_julian": "1879-04-23",
+    "lmt_start": "21:10",
+    "lmt_mid": "22:02",
+    "lmt_end": "22:52",
+    "az": 158.2,
+    "alt": 15.45,
+    "sun_alt": -17.2,
+    "phase": 175.1,
+    "illum": 1.0,
+    "minutes": 104,
+    "ut_mid": "1879-05-05T22:02Z",
+    "fit": 0.36,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-05-22",
+    "date_julian": "1880-05-10",
+    "lmt_start": "20:46",
+    "lmt_mid": "21:18",
+    "lmt_end": "21:50",
+    "az": 162.0,
+    "alt": 16.21,
+    "sun_alt": -9.4,
+    "phase": 160.3,
+    "illum": 0.97,
+    "minutes": 66,
+    "ut_mid": "1880-05-22T21:18Z",
+    "fit": 0.36,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-06-24",
+    "date_julian": "1880-06-12",
+    "lmt_start": "23:18",
+    "lmt_mid": "00:04",
+    "lmt_end": "00:48",
+    "az": 159.5,
+    "alt": 15.24,
+    "sun_alt": -14.5,
+    "phase": 200.2,
+    "illum": 0.97,
+    "minutes": 92,
+    "ut_mid": "1880-06-24T00:04Z",
+    "fit": 0.41,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-07-04",
+    "date_julian": "1879-06-22",
+    "lmt_start": "23:02",
+    "lmt_mid": "23:44",
+    "lmt_end": "00:24",
+    "az": 160.3,
+    "alt": 14.85,
+    "sun_alt": -15.0,
+    "phase": 194.3,
+    "illum": 0.98,
+    "minutes": 84,
+    "ut_mid": "1879-07-04T23:44Z",
+    "fit": 0.47,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-08-19",
+    "date_julian": "1880-08-07",
+    "lmt_start": "21:10",
+    "lmt_mid": "21:38",
+    "lmt_end": "22:06",
+    "az": 146.8,
+    "alt": 21.79,
+    "sun_alt": -18.2,
+    "phase": 175.7,
+    "illum": 1.0,
+    "minutes": 58,
+    "ut_mid": "1880-08-19T21:38Z",
+    "fit": 0.6,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-08-30",
+    "date_julian": "1879-08-18",
+    "lmt_start": "20:44",
+    "lmt_mid": "21:10",
+    "lmt_end": "21:36",
+    "az": 146.3,
+    "alt": 21.78,
+    "sun_alt": -18.8,
+    "phase": 169.1,
+    "illum": 0.99,
+    "minutes": 54,
+    "ut_mid": "1879-08-30T21:10Z",
+    "fit": 0.61,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-07-20",
+    "date_julian": "1880-07-08",
+    "lmt_start": "21:20",
+    "lmt_mid": "21:54",
+    "lmt_end": "22:28",
+    "az": 162.1,
+    "alt": 13.95,
+    "sun_alt": -11.9,
+    "phase": 166.5,
+    "illum": 0.99,
+    "minutes": 70,
+    "ut_mid": "1880-07-20T21:54Z",
+    "fit": 0.61,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-06-02",
+    "date_julian": "1879-05-21",
+    "lmt_start": "21:00",
+    "lmt_mid": "21:16",
+    "lmt_end": "21:32",
+    "az": 166.1,
+    "alt": 14.67,
+    "sun_alt": -7.6,
+    "phase": 156.3,
+    "illum": 0.96,
+    "minutes": 34,
+    "ut_mid": "1879-06-02T21:16Z",
+    "fit": 0.62,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-07-31",
+    "date_julian": "1879-07-19",
+    "lmt_start": "21:12",
+    "lmt_mid": "21:42",
+    "lmt_end": "22:10",
+    "az": 163.2,
+    "alt": 13.73,
+    "sun_alt": -12.9,
+    "phase": 162.2,
+    "illum": 0.98,
+    "minutes": 60,
+    "ut_mid": "1879-07-31T21:42Z",
+    "fit": 0.67,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-05-23",
+    "date_julian": "1880-05-11",
+    "lmt_start": "22:02",
+    "lmt_mid": "22:28",
+    "lmt_end": "22:52",
+    "az": 164.5,
+    "alt": 13.26,
+    "sun_alt": -14.6,
+    "phase": 175.2,
+    "illum": 1.0,
+    "minutes": 52,
+    "ut_mid": "1880-05-23T22:28Z",
+    "fit": 0.75,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-06-22",
+    "date_julian": "1880-06-10",
+    "lmt_start": "23:00",
+    "lmt_mid": "23:22",
+    "lmt_end": "23:44",
+    "az": 164.7,
+    "alt": 13.1,
+    "sun_alt": -14.0,
+    "phase": 185.7,
+    "illum": 1.0,
+    "minutes": 46,
+    "ut_mid": "1880-06-22T23:22Z",
+    "fit": 0.77,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-08-03",
+    "date_julian": "1879-07-22",
+    "lmt_start": "22:56",
+    "lmt_mid": "23:06",
+    "lmt_end": "23:16",
+    "az": 142.8,
+    "alt": 22.98,
+    "sun_alt": -19.3,
+    "phase": 200.5,
+    "illum": 0.97,
+    "minutes": 22,
+    "ut_mid": "1879-08-03T23:06Z",
+    "fit": 0.83,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-05-06",
+    "date_julian": "1879-04-24",
+    "lmt_start": "23:16",
+    "lmt_mid": "23:34",
+    "lmt_end": "23:52",
+    "az": 165.9,
+    "alt": 12.79,
+    "sun_alt": -21.2,
+    "phase": 190.3,
+    "illum": 0.99,
+    "minutes": 38,
+    "ut_mid": "1879-05-06T23:34Z",
+    "fit": 0.84,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-07-03",
+    "date_julian": "1879-06-21",
+    "lmt_start": "22:58",
+    "lmt_mid": "23:12",
+    "lmt_end": "23:26",
+    "az": 166.8,
+    "alt": 12.61,
+    "sun_alt": -14.1,
+    "phase": 180.9,
+    "illum": 1.0,
+    "minutes": 30,
+    "ut_mid": "1879-07-03T23:12Z",
+    "fit": 0.88,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-05-26",
+    "date_julian": "1880-05-14",
+    "lmt_start": "00:36",
+    "lmt_mid": "00:50",
+    "lmt_end": "01:02",
+    "az": 167.2,
+    "alt": 12.58,
+    "sun_alt": -15.9,
+    "phase": 205.0,
+    "illum": 0.95,
+    "minutes": 28,
+    "ut_mid": "1880-05-26T00:50Z",
+    "fit": 0.88,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-06-20",
+    "date_julian": "1880-06-08",
+    "lmt_start": "21:16",
+    "lmt_mid": "21:26",
+    "lmt_end": "21:34",
+    "az": 168.2,
+    "alt": 12.81,
+    "sun_alt": -7.1,
+    "phase": 156.1,
+    "illum": 0.96,
+    "minutes": 20,
+    "ut_mid": "1880-06-20T21:26Z",
+    "fit": 0.88,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-07-19",
+    "date_julian": "1880-07-07",
+    "lmt_start": "21:00",
+    "lmt_mid": "21:12",
+    "lmt_end": "21:24",
+    "az": 167.3,
+    "alt": 12.57,
+    "sun_alt": -7.8,
+    "phase": 152.1,
+    "illum": 0.94,
+    "minutes": 26,
+    "ut_mid": "1880-07-19T21:12Z",
+    "fit": 0.88,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-09-16",
+    "date_julian": "1880-09-04",
+    "lmt_start": "19:56",
+    "lmt_mid": "20:02",
+    "lmt_end": "20:08",
+    "az": 141.5,
+    "alt": 23.31,
+    "sun_alt": -16.8,
+    "phase": 156.7,
+    "illum": 0.96,
+    "minutes": 14,
+    "ut_mid": "1880-09-16T20:02Z",
+    "fit": 0.9,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-05-24",
+    "date_julian": "1880-05-12",
+    "lmt_start": "23:42",
+    "lmt_mid": "23:50",
+    "lmt_end": "23:56",
+    "az": 168.5,
+    "alt": 12.3,
+    "sun_alt": -17.0,
+    "phase": 190.2,
+    "illum": 0.99,
+    "minutes": 16,
+    "ut_mid": "1880-05-24T23:50Z",
+    "fit": 0.94,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1880-06-21",
+    "date_julian": "1880-06-09",
+    "lmt_start": "22:26",
+    "lmt_mid": "22:32",
+    "lmt_end": "22:38",
+    "az": 168.3,
+    "alt": 12.25,
+    "sun_alt": -11.9,
+    "phase": 171.0,
+    "illum": 0.99,
+    "minutes": 14,
+    "ut_mid": "1880-06-21T22:32Z",
+    "fit": 0.95,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1879-06-03",
+    "date_julian": "1879-05-22",
+    "lmt_start": "22:32",
+    "lmt_mid": "22:34",
+    "lmt_end": "22:34",
+    "az": 169.9,
+    "alt": 12.05,
+    "sun_alt": -13.3,
+    "phase": 171.2,
+    "illum": 0.99,
+    "minutes": 4,
+    "ut_mid": "1879-06-03T22:34Z",
+    "fit": 1.0,
+    "clues_for": [],
+    "clues_against": [
+     "The plane trees are completely bare, so late autumn to early spring."
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 119,
+   "expected_by_chance": 35.83,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 2.08,
+  "confidence": "shortlist"
+ }
+}

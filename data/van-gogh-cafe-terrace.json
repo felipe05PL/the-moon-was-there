@@ -1,0 +1,76 @@
+{
+ "id": "van-gogh-cafe-terrace",
+ "published_id": "van-gogh-cafe-terrace-1888",
+ "wikidata": "Q1025704",
+ "artist": "Vincent van Gogh",
+ "title": "Café Terrace at Night",
+ "artist_dates": "1853-1890",
+ "year_text": "September 1888",
+ "museum": "Kröller-Müller Museum, Otterlo",
+ "date": "1888-09-16",
+ "headline": "September 1888. The stars are disputed",
+ "summary": "Van Gogh told his sister he painted this café on the spot, at night. That gives mid-September 1888. Which stars fill the gap between the roofs is another matter: Aquarius for some, the Summer Triangle for others, nobody in particular for the rest.",
+ "sky": {
+  "body": "moon",
+  "light": "night"
+ },
+ "site": {
+  "place": "Place du Forum, Arles",
+  "observer": {
+   "lat": 43.6777,
+   "lon": 4.6271
+  },
+  "certainty": "sure",
+  "how_identified": "The café stood on the Place du Forum.",
+  "sources": []
+ },
+ "real_sky": {
+  "ut": "1888-09-16T22:11Z",
+  "lat": 43.6777,
+  "lon": 4.6271,
+  "ground": "land",
+  "fov": 60,
+  "caption": "The southern sky over Arles on 16 September 1888 at 10.30 pm.",
+  "az": 195,
+  "alt": 22
+ },
+ "clues": [
+  {
+   "text": "16 September, 10.30 pm: a bright Moon, 89% lit, stood 26° up in the south. It would have drowned faint stars such as those of Aquarius. No Moon is painted."
+  }
+ ],
+ "clues_title": "Our check of that sky",
+ "weak_points": [
+  "Three studies name three different groups of stars."
+ ],
+ "already_dated": {
+  "by": "A. Boime (1984), J.-P. Luminet (2019), S. Kim and colleagues (2026)",
+  "result": "Early to mid-September 1888, 10 to 11 pm"
+ },
+ "image": {
+  "commons_file": "Van Gogh - Terrace of a Café at Night (Place du Forum) 1888.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Terrace_of_a_Café_at_Night_(Place_du_Forum)_1888.jpg",
+  "licence": "Public domain",
+  "credit": "Kröller-Müller Museum, via Wikimedia Commons"
+ },
+ "category": "published",
+ "conf_fixed": "reported",
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+   "what_it_supports": "Boime date and Aquarius",
+   "seen": "opened"
+  },
+  {
+   "url": "https://blogs.futura-sciences.com/e-luminet/2019/09/23/the-starry-nights-of-vincent-van-gogh-1-cafe-terrace-at-night-in-arles/",
+   "what_it_supports": "Luminet dates and coordinates",
+   "seen": "opened"
+  },
+  {
+   "url": "https://doi.org/10.1038/s41598-026-73025-5",
+   "what_it_supports": "Kim result, Whitney position",
+   "seen": "opened"
+  }
+ ],
+ "res": null
+}

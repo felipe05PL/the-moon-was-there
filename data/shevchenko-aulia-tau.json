@@ -1,0 +1,547 @@
+{
+ "artist": "Taras Shevchenko",
+ "artist_dates": "1814-1861",
+ "already_dated": null,
+ "id": "shevchenko-aulia-tau",
+ "title": "Aulia-Tau (Holy Mountain)",
+ "year_text": "1851",
+ "museum": "Original lost; known from a 1914 autotype",
+ "page_url": "https://t-shevchenko.name/en/Painting/ExpeditionToKara-Tau1851/AulyaTau.html",
+ "image": {
+  "page": "https://t-shevchenko.name/en/Painting/ExpeditionToKara-Tau1851/AulyaTau.html",
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "site",
+ "summary": "A full Moon rises or sets beside a dark mountain above the tents of a survey party in the Mangyshlak Karatau in 1851. The painting is lost and the exact spot and direction are unknown, so only a short list of nights is possible.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "lit_side": "whole disc",
+  "why_phase": "Complete bright circle crossed by a thin cloud; disc about 49 px of 800 (enlarged)."
+ },
+ "site": {
+  "place": "Karatau mountains, Mangyshlak (probably Apazyr valley)",
+  "country": "Kazakhstan",
+  "observer": {
+   "lat": 44.22,
+   "lon": 51.79,
+   "eye_m": 200
+  },
+  "certainty": "weak",
+  "how_identified": "Catalogue title and inscription; editors only say the mountain setting implies a date no earlier than arrival at Apazyr. Coordinates are a generic Karatau point (assumption); Aulie-Tau was not located.",
+  "sources": [
+   {
+    "url": "https://wildticketasia.com/419-karatau-mountains-mangyshlak-kazakhstan.html",
+    "what_it_supports": "Coordinates of three points of the Mangyshlak Karatau",
+    "seen": "page"
+   },
+   {
+    "url": "https://silkadv.com/en/content/karatauskaya-ekspediciya-ai-antipova",
+    "what_it_supports": "Expedition route: Apazyr from 1 June 1851 (Julian), return 7 September",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.t-shevchenko.name/uk/Painting/ExpeditionToKara-Tau1851/AulyaTau.html",
+    "what_it_supports": "Inscription 'Aulya-Tau (holy mountain) drawn from nature'; not earlier than Apazyr",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   428
+  ],
+  "target": {
+   "x": 436,
+   "y": 251
+  },
+  "horizon_y": 345,
+  "horizon_how": "Far edge of the pale sheet (water or mist) below the hills (assumption).",
+  "altitude": 6.3,
+  "altitude_err": 4,
+  "how": "No azimuth. Altitude assumes a 50 deg horizontal field (assumption)."
+ },
+ "window": {
+  "start": "1851-06-12",
+  "end": "1851-09-19",
+  "why": "Arrival at Apazyr 31 May / 1 June to return to the fort 7 September 1851 (Julian). Sources use the Julian calendar; all dates here are Gregorian (Julian + 12 days).",
+  "sources": [
+   {
+    "url": "http://litopys.org.ua/shevchenko/litzhur12.htm",
+    "what_it_supports": "Chronicle: 31 May arrival, 1-22 June at Apazyr",
+    "seen": "page"
+   },
+   {
+    "url": "https://silkadv.com/en/content/karatauskaya-ekspediciya-ai-antipova",
+    "what_it_supports": "Return on 7 September",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a preference only.",
+   "independent": true,
+   "assumption": true,
+   "supports": {
+    "months": [
+     6,
+     7
+    ]
+   },
+   "source": "http://litopys.org.ua/shevchenko/litzhur12.htm"
+  }
+ ],
+ "painted_from_nature": "partly",
+ "why_nature": "Inscription says drawn from nature; night watercolour may have been finished later (assumption).",
+ "assumptions": [
+  "Full Moon.",
+  "Observer position is a generic Karatau point.",
+  "Altitude from an assumed field of view."
+ ],
+ "weak_points": [
+  "Original lost: colours and detail come from a 1914 print.",
+  "Spot and direction unknown.",
+  "June assignment rests on secondary chronology, not on an inscription."
+ ],
+ "sources": [
+  {
+   "url": "https://t-shevchenko.name/en/Painting/ExpeditionToKara-Tau1851/AulyaTau.html",
+   "what_it_supports": "Catalogue: 1.VI-VIII 1851, lost original, inscription",
+   "seen": "page"
+  },
+  {
+   "url": "http://litopys.org.ua/shevchenko/litzhur12.htm",
+   "what_it_supports": "Zhur chronicle of 1851",
+   "seen": "page"
+  }
+ ],
+ "res": {
+  "id": "shevchenko-aulia-tau",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 44.22,
+   "lon": 51.79,
+   "start": "1851-06-12",
+   "end": "1851-09-19",
+   "body": "moon",
+   "az": null,
+   "az_tol": 20,
+   "alt": [
+    0.2999999999999998,
+    12.3
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 19,
+  "n_after_clues": 9,
+  "lunations": [
+   [
+    "1851-06-12",
+    "1851-06-13",
+    "1851-06-14",
+    "1851-06-15"
+   ],
+   [
+    "1851-07-11",
+    "1851-07-12",
+    "1851-07-13",
+    "1851-07-14",
+    "1851-07-15"
+   ]
+  ],
+  "runs": [
+   [
+    "1851-06-12",
+    "1851-06-15",
+    4
+   ],
+   [
+    "1851-07-11",
+    "1851-07-15",
+    5
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1851-06-12",
+    "date_julian": "1851-05-31",
+    "lmt_start": "02:02",
+    "lmt_mid": "02:42",
+    "lmt_end": "03:22",
+    "az": 240.4,
+    "alt": 6.28,
+    "sun_alt": -12.5,
+    "phase": 157.6,
+    "illum": 0.96,
+    "minutes": 82,
+    "ut_mid": "1851-06-11T23:14Z",
+    "fit": 0.0,
+    "clues_for": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1851-07-11",
+    "date_julian": "1851-06-29",
+    "lmt_start": "01:14",
+    "lmt_mid": "01:56",
+    "lmt_end": "02:38",
+    "az": 233.0,
+    "alt": 6.28,
+    "sun_alt": -18.3,
+    "phase": 152.4,
+    "illum": 0.94,
+    "minutes": 86,
+    "ut_mid": "1851-07-10T22:28Z",
+    "fit": 0.0,
+    "clues_for": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1851-07-14",
+    "date_julian": "1851-07-02",
+    "lmt_start": "03:42",
+    "lmt_mid": "04:06",
+    "lmt_end": "04:28",
+    "az": 228.0,
+    "alt": 9.17,
+    "sun_alt": -3.5,
+    "phase": 188.2,
+    "illum": 0.99,
+    "minutes": 48,
+    "ut_mid": "1851-07-14T00:38Z",
+    "fit": 0.0,
+    "clues_for": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1851-06-13",
+    "date_julian": "1851-06-01",
+    "lmt_start": "02:34",
+    "lmt_mid": "03:18",
+    "lmt_end": "04:00",
+    "az": 235.4,
+    "alt": 6.25,
+    "sun_alt": -8.2,
+    "phase": 170.4,
+    "illum": 0.99,
+    "minutes": 88,
+    "ut_mid": "1851-06-12T23:50Z",
+    "fit": 0.01,
+    "clues_for": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1851-06-14",
+    "date_julian": "1851-06-02",
+    "lmt_start": "20:24",
+    "lmt_mid": "21:10",
+    "lmt_end": "21:56",
+    "az": 129.8,
+    "alt": 6.63,
+    "sun_alt": -11.6,
+    "phase": 191.5,
+    "illum": 0.99,
+    "minutes": 94,
+    "ut_mid": "1851-06-14T17:42Z",
+    "fit": 0.01,
+    "clues_for": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1851-06-15",
+    "date_julian": "1851-06-03",
+    "lmt_start": "21:16",
+    "lmt_mid": "22:02",
+    "lmt_end": "22:48",
+    "az": 129.8,
+    "alt": 6.52,
+    "sun_alt": -16.7,
+    "phase": 203.6,
+    "illum": 0.96,
+    "minutes": 94,
+    "ut_mid": "1851-06-15T18:34Z",
+    "fit": 0.01,
+    "clues_for": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1851-07-12",
+    "date_julian": "1851-06-30",
+    "lmt_start": "01:54",
+    "lmt_mid": "02:40",
+    "lmt_end": "03:24",
+    "az": 230.7,
+    "alt": 6.35,
+    "sun_alt": -14.3,
+    "phase": 164.6,
+    "illum": 0.98,
+    "minutes": 92,
+    "ut_mid": "1851-07-11T23:12Z",
+    "fit": 0.01,
+    "clues_for": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1851-07-13",
+    "date_julian": "1851-07-01",
+    "lmt_start": "02:44",
+    "lmt_mid": "03:30",
+    "lmt_end": "04:16",
+    "az": 230.2,
+    "alt": 6.49,
+    "sun_alt": -8.4,
+    "phase": 176.6,
+    "illum": 1.0,
+    "minutes": 94,
+    "ut_mid": "1851-07-13T00:02Z",
+    "fit": 0.01,
+    "clues_for": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1851-07-15",
+    "date_julian": "1851-07-03",
+    "lmt_start": "21:14",
+    "lmt_mid": "21:56",
+    "lmt_end": "22:36",
+    "az": 122.1,
+    "alt": 6.55,
+    "sun_alt": -17.3,
+    "phase": 207.7,
+    "illum": 0.94,
+    "minutes": 84,
+    "ut_mid": "1851-07-15T18:28Z",
+    "fit": 0.01,
+    "clues_for": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1851-08-10",
+    "date_julian": "1851-07-29",
+    "lmt_start": "19:12",
+    "lmt_mid": "19:40",
+    "lmt_end": "20:06",
+    "az": 130.6,
+    "alt": 8.98,
+    "sun_alt": -4.5,
+    "phase": 166.4,
+    "illum": 0.99,
+    "minutes": 56,
+    "ut_mid": "1851-08-10T16:12Z",
+    "fit": 0.0,
+    "clues_for": [],
+    "clues_against": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ]
+   },
+   {
+    "date": "1851-08-13",
+    "date_julian": "1851-08-01",
+    "lmt_start": "20:14",
+    "lmt_mid": "20:52",
+    "lmt_end": "21:30",
+    "az": 113.0,
+    "alt": 6.28,
+    "sun_alt": -16.0,
+    "phase": 199.9,
+    "illum": 0.97,
+    "minutes": 78,
+    "ut_mid": "1851-08-13T17:24Z",
+    "fit": 0.0,
+    "clues_for": [],
+    "clues_against": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ]
+   },
+   {
+    "date": "1851-09-09",
+    "date_julian": "1851-08-28",
+    "lmt_start": "18:22",
+    "lmt_mid": "18:58",
+    "lmt_end": "19:34",
+    "az": 115.2,
+    "alt": 6.59,
+    "sun_alt": -6.4,
+    "phase": 169.9,
+    "illum": 0.99,
+    "minutes": 74,
+    "ut_mid": "1851-09-09T15:30Z",
+    "fit": 0.0,
+    "clues_for": [],
+    "clues_against": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ]
+   },
+   {
+    "date": "1851-08-11",
+    "date_julian": "1851-07-30",
+    "lmt_start": "02:34",
+    "lmt_mid": "03:18",
+    "lmt_end": "04:02",
+    "az": 233.8,
+    "alt": 6.5,
+    "sun_alt": -15.3,
+    "phase": 169.9,
+    "illum": 0.99,
+    "minutes": 90,
+    "ut_mid": "1851-08-10T23:50Z",
+    "fit": 0.01,
+    "clues_for": [],
+    "clues_against": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ]
+   },
+   {
+    "date": "1851-08-12",
+    "date_julian": "1851-07-31",
+    "lmt_start": "03:38",
+    "lmt_mid": "04:20",
+    "lmt_end": "05:00",
+    "az": 238.1,
+    "alt": 6.39,
+    "sun_alt": -6.4,
+    "phase": 181.5,
+    "illum": 1.0,
+    "minutes": 84,
+    "ut_mid": "1851-08-12T00:52Z",
+    "fit": 0.01,
+    "clues_for": [],
+    "clues_against": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ]
+   },
+   {
+    "date": "1851-09-10",
+    "date_julian": "1851-08-29",
+    "lmt_start": "03:38",
+    "lmt_mid": "04:16",
+    "lmt_end": "04:54",
+    "az": 247.3,
+    "alt": 6.35,
+    "sun_alt": -13.4,
+    "phase": 174.1,
+    "illum": 1.0,
+    "minutes": 78,
+    "ut_mid": "1851-09-10T00:48Z",
+    "fit": 0.01,
+    "clues_for": [],
+    "clues_against": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ]
+   },
+   {
+    "date": "1851-09-11",
+    "date_julian": "1851-08-30",
+    "lmt_start": "19:08",
+    "lmt_mid": "19:44",
+    "lmt_end": "20:18",
+    "az": 102.7,
+    "alt": 6.27,
+    "sun_alt": -14.9,
+    "phase": 192.0,
+    "illum": 0.99,
+    "minutes": 72,
+    "ut_mid": "1851-09-11T16:16Z",
+    "fit": 0.01,
+    "clues_for": [],
+    "clues_against": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ]
+   },
+   {
+    "date": "1851-09-08",
+    "date_julian": "1851-08-27",
+    "lmt_start": "18:24",
+    "lmt_mid": "18:48",
+    "lmt_end": "19:10",
+    "az": 123.7,
+    "alt": 9.13,
+    "sun_alt": -4.3,
+    "phase": 159.0,
+    "illum": 0.97,
+    "minutes": 48,
+    "ut_mid": "1851-09-08T15:20Z",
+    "fit": 0.02,
+    "clues_for": [],
+    "clues_against": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ]
+   },
+   {
+    "date": "1851-09-12",
+    "date_julian": "1851-08-31",
+    "lmt_start": "19:32",
+    "lmt_mid": "20:08",
+    "lmt_end": "20:42",
+    "az": 96.6,
+    "alt": 6.43,
+    "sun_alt": -19.2,
+    "phase": 203.2,
+    "illum": 0.96,
+    "minutes": 72,
+    "ut_mid": "1851-09-12T16:40Z",
+    "fit": 0.02,
+    "clues_for": [],
+    "clues_against": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ]
+   },
+   {
+    "date": "1851-08-09",
+    "date_julian": "1851-07-28",
+    "lmt_start": "19:14",
+    "lmt_mid": "19:20",
+    "lmt_end": "19:26",
+    "az": 137.1,
+    "alt": 11.57,
+    "sun_alt": -1.0,
+    "phase": 155.0,
+    "illum": 0.95,
+    "minutes": 14,
+    "ut_mid": "1851-08-09T15:52Z",
+    "fit": 0.76,
+    "clues_for": [],
+    "clues_against": [
+     "A chronicle assigns this watercolour to the Apazyr stay, 1-22 June Julian (13 June - 4 July Gregorian). The catalogue allows June to August, so treat as a…"
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 21,
+   "expected_by_chance": null,
+   "p_at_least_one": null
+  },
+  "years_searched": 0.27,
+  "confidence": "shortlist"
+ }
+}

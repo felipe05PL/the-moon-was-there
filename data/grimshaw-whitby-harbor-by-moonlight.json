@@ -1,0 +1,108 @@
+{
+ "id": "grimshaw-whitby-harbor-by-moonlight",
+ "wikidata": null,
+ "title": "Whitby Harbor by Moonlight",
+ "artist": "John Atkinson Grimshaw",
+ "year_text": "None",
+ "museum": null,
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Looking nearly due south along Whitby's west-side harbour walkway toward the 1835 Swing Bridge, Grimshaw centers a full Moon directly over the bridge arch in a mackerel sky. Because this specific canvas has no verified date, museum provenance, or seasonal clues—and Grimshaw painted Whitby Harbour nocturnes repeatedly from 1867 to 1893—it cannot be narrowed to a date.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright full Moon shining through mackerel-sky altocumulus clouds directly above the center of Whitby Swing Bridge, casting a vertical reflection down the River Esk and sharp shadows from the boardwalk railing posts to the lower right. Slightly horizontally compressed (~5 x 7 px) in the 256x256 WikiArt thumbnail.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "West-side harbour walkway / Pier Road quay north of Whitby Swing Bridge, looking south up the River Esk, Whitby, North Yorkshire, England",
+  "observer": {
+   "lat": 54.4892,
+   "lon": -0.613,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "A timber-planked harbour walkway with handrail runs along the right (west) edge toward the lit waterfront buildings of St Ann's Staith on the west bank, with East Side buildings (Church Street / Tin Ghaut) on the left and Francis Pickernell's 1835 four-arched swing bridge straight ahead across the River Esk.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Whitby_Swing_Bridge",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 125,
+   "y": 46
+  },
+  "horizon_y": 138,
+  "azimuth": 178.0,
+  "azimuth_err": 8.0,
+  "how": "From the west quay / Pier Road boardwalk north of the bridge (~54.4892, -0.6130), the center of Whitby Swing Bridge (54.48694, -0.61278) lies almost due south at ~177°–178°. Because the Moon (x=125) sits directly over the central arch (x=124), its azimuth is ~178° ± 8°, covering observer position along the west quay.",
+  "altitude": 14.0,
+  "altitude_err": 5.0
+ },
+ "window": {
+  "start": "1867-01-01",
+  "end": "1893-10-13",
+  "why": "Undated in input metadata and lacking a verified museum record. Literature dates Grimshaw's earliest 'Whitby Harbour by Moonlight' to 1867 (and photo-archive/print listings to 1870), while he painted Whitby Harbour nocturnes repeatedly through the 1870s–1880s (especially during his 1876–1879 Scarborough residence) until his death in October 1893.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/John_Atkinson_Grimshaw",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Whitby_Swing_Bridge",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Depicts Francis Pickernell's 1835 four-arched bridge with central cast-iron swivel span, which stood until replaced by the current electric swing bridge in 1908–1909.",
+   "source": "https://en.wikipedia.org/wiki/Whitby_Swing_Bridge",
+   "supports": {
+    "after": "1835-03-01",
+    "before": "1908-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Crisp railing-post shadows cast diagonally across the wooden boardwalk directly away from the Moon; no seasonal clues visible.",
+   "source": "https://en.wikipedia.org/wiki/Whitby_Swing_Bridge",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No verified date, inscription, dimensions, or museum/collection provenance for this specific WikiArt image, leaving a 26-year window (1867–1893).",
+  "Only one fixed landmark (Whitby Swing Bridge) is identifiable, and the exact stance along the west quay is uncertain.",
+  "The 256x256 WikiArt image is horizontally compressed, and Grimshaw frequently composed Whitby moonlights in the studio."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Whitby_Swing_Bridge",
+   "what_it_supports": "Whitby Swing Bridge coordinates (54.48694, -0.61278) and 1835–1908 predecessor bridge"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Whitby",
+   "what_it_supports": "Whitby Harbour geography and River Esk orientation"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/John_Atkinson_Grimshaw",
+   "what_it_supports": "Grimshaw's biography, Yorkshire coastal period, and death date (13 October 1893)"
+  }
+ ],
+ "why_undatable": "The Moon stands due south over the bridge, as every full Moon does around midnight. Grimshaw painted Whitby for more than twenty years and this version is not dated.",
+ "artist_dates": "1836-1893",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

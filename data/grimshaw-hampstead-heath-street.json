@@ -1,0 +1,769 @@
+{
+ "id": "grimshaw-hampstead-heath-street",
+ "title": "View of Heath Street by Night",
+ "artist": "John Atkinson Grimshaw",
+ "artist_dates": "1836-1893",
+ "year_text": "1882",
+ "museum": "Tate Britain",
+ "inventory": "T00626",
+ "page_url": "https://en.wikipedia.org/wiki/View_of_Heath_Street_by_Night",
+ "image": {
+  "commons_file": "John Atkinson Grimshaw (1836-1893) - View of Heath Street by Night - T00626 - Tate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_View_of_Heath_Street_by_Night_-_T00626_-_Tate.jpg",
+  "licence": "Public domain",
+  "credit": "Tate, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "The trees on Heath Street are bare, yet the full Moon hangs low in the south, about 15 degrees up. From London a full Moon is that low in the south only in the summer months. Three April nights in 1881 and 1882 just squeeze in, with the last bare trees and the Moon higher than painted. Grimshaw may also have joined a summer Moon to a winter street, as he did in Leeds.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "lit_side": "whole disc (slightly ragged, haze)",
+  "why_phase": "Round disc with no clear terminator; a gibbous Moon near full cannot be excluded.",
+  "light": "dusk_or_night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Heath Street, Hampstead, by The Mount, looking south",
+  "country": "England",
+  "observer": {
+   "lat": 51.5583,
+   "lon": -0.17852,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title names the street. The raised walled pavement on the right matches The Mount on the west side, with a railed terrace on the left (east); the ramp meets the street further on, so the view is southwards. The exact spot is assumed.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/View_of_Heath_Street_by_Night",
+    "what_it_supports": "title, date 1882, Tate",
+    "seen": "page"
+   },
+   {
+    "url": "https://overpass-api.de/api/interpreter",
+    "what_it_supports": "Heath Street, The Mount and building outlines",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1536,
+   1058
+  ],
+  "target": {
+   "x": 238,
+   "y": 278
+  },
+  "horizon_y": 730,
+  "horizon_how": "assumption: heads of distant walkers and the far street, allowing for the downhill slope; 700-760",
+  "azimuth": 168,
+  "azimuth_err": 8,
+  "altitude": 15,
+  "altitude_err": 4,
+  "how": "Three points (far end of the street, corner of the block south of The Mount, far end of its north face) solved with motor/medir.py for observers 51.5582-51.5585 give azimuth 162-170 deg, altitude 11-18 deg, field of view 38-60 deg.",
+  "landmarks_crosscheck": [
+   {
+    "name": "Heath Street, far straight stretch (vanishing point)",
+    "x": 400,
+    "lat": 51.557,
+    "lon": -0.17831,
+    "source": "https://overpass-api.de/api/interpreter",
+    "assumption": true
+   },
+   {
+    "name": "North-east corner of the block just south of The Mount junction",
+    "x": 610,
+    "lat": 51.55767,
+    "lon": -0.17853,
+    "source": "https://overpass-api.de/api/interpreter",
+    "assumption": true
+   },
+   {
+    "name": "North face of that block where The Mount's ramp passes it",
+    "x": 835,
+    "lat": 51.55769,
+    "lon": -0.17867,
+    "source": "https://overpass-api.de/api/interpreter",
+    "assumption": true
+   }
+  ]
+ },
+ "window": {
+  "start": "1881-01-01",
+  "end": "1882-12-31",
+  "why": "Signed and dated 1882; the year before is allowed.",
+  "sources": [
+   {
+    "url": "https://victorianweb.org/painting/grimshaw/paintings/15.html",
+    "what_it_supports": "date 1882, size 368 x 537 mm",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees are completely bare, so late autumn to early spring.",
+   "independent": true,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "source": "image"
+  },
+  {
+   "text": "Wet road and umbrellas: it has just rained.",
+   "independent": true,
+   "source": "image"
+  },
+  {
+   "text": "No clock face is visible.",
+   "independent": true,
+   "source": "image"
+  }
+ ],
+ "finished_or_exhibited": {
+  "date": "1882",
+  "source": "https://victorianweb.org/painting/grimshaw/paintings/15.html"
+ },
+ "already_dated": null,
+ "painted_from_nature": "unknown",
+ "why_nature": "No letter or diary found.",
+ "assumptions": [
+  "Observer on the east pavement near 51.5583",
+  "Buildings at the junction stood where today's outlines are",
+  "Phase full",
+  "Moon placed faithfully"
+ ],
+ "weak_points": [
+  "All three nights sit at the edge of the margins.",
+  "The standpoint is known to within tens of metres, and the corner buildings used are modern outlines.",
+  "Grimshaw often placed the Moon for effect."
+ ],
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/View_of_Heath_Street_by_Night",
+   "what_it_supports": "identity and image",
+   "seen": "page"
+  },
+  {
+   "url": "https://victorianweb.org/painting/grimshaw/paintings/15.html",
+   "what_it_supports": "date, size, inventory",
+   "seen": "page"
+  },
+  {
+   "url": "https://overpass-api.de/api/interpreter",
+   "what_it_supports": "coordinates",
+   "seen": "page"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "headline": "Three nights in April, or none",
+ "notes_log": [
+  "2026-12-23: lowered by hand from probable to shortlist: the best fits without the season clue are June and July; April nights are at the edge."
+ ],
+ "wikidata": "Q28551844",
+ "frame": {
+  "x": 0.141,
+  "y": 0.239,
+  "hy": 0.68,
+  "how": "Read on the published copy, whose edges differ from the one measured."
+ },
+ "res": {
+  "id": "grimshaw-hampstead-heath-street",
+  "computed_at": "2026-12-23T18:41",
+  "constraint": {
+   "lat": 51.5583,
+   "lon": -0.17852,
+   "start": "1881-01-01",
+   "end": "1882-12-31",
+   "body": "moon",
+   "az": 168,
+   "az_tol": 8,
+   "alt": [
+    9,
+    21
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 28,
+  "n_after_clues": 3,
+  "lunations": [
+   [
+    "1881-04-14",
+    "1881-04-16"
+   ],
+   [
+    "1882-04-06"
+   ]
+  ],
+  "runs": [
+   [
+    "1881-04-14",
+    "1881-04-16",
+    2
+   ],
+   [
+    "1882-04-06",
+    "1882-04-06",
+    1
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1881-04-16",
+    "date_julian": "1881-04-04",
+    "lmt_start": "23:50",
+    "lmt_mid": "00:24",
+    "lmt_end": "00:56",
+    "az": 168.2,
+    "alt": 17.58,
+    "sun_alt": -27.7,
+    "phase": 199.4,
+    "illum": 0.97,
+    "minutes": 68,
+    "ut_mid": "1881-04-16T00:24Z",
+    "fit": 0.37,
+    "clues_for": [
+     "Trees are completely bare, so late autumn to early spring."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1882-04-06",
+    "date_julian": "1882-03-25",
+    "lmt_start": "00:22",
+    "lmt_mid": "00:54",
+    "lmt_end": "01:26",
+    "az": 168.1,
+    "alt": 19.8,
+    "sun_alt": -30.6,
+    "phase": 206.2,
+    "illum": 0.95,
+    "minutes": 66,
+    "ut_mid": "1882-04-06T00:54Z",
+    "fit": 0.67,
+    "clues_for": [
+     "Trees are completely bare, so late autumn to early spring."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1881-04-14",
+    "date_julian": "1881-04-02",
+    "lmt_start": "23:00",
+    "lmt_mid": "23:10",
+    "lmt_end": "23:20",
+    "az": 162.6,
+    "alt": 20.57,
+    "sun_alt": -27.3,
+    "phase": 186.0,
+    "illum": 1.0,
+    "minutes": 22,
+    "ut_mid": "1881-04-14T23:10Z",
+    "fit": 0.88,
+    "clues_for": [
+     "Trees are completely bare, so late autumn to early spring."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1881-06-10",
+    "date_julian": "1881-05-29",
+    "lmt_start": "21:14",
+    "lmt_mid": "21:48",
+    "lmt_end": "22:22",
+    "az": 168.1,
+    "alt": 14.82,
+    "sun_alt": -9.4,
+    "phase": 161.1,
+    "illum": 0.97,
+    "minutes": 70,
+    "ut_mid": "1881-06-10T21:48Z",
+    "fit": 0.03,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1881-06-12",
+    "date_julian": "1881-05-31",
+    "lmt_start": "23:18",
+    "lmt_mid": "23:52",
+    "lmt_end": "00:26",
+    "az": 167.9,
+    "alt": 14.51,
+    "sun_alt": -14.7,
+    "phase": 189.8,
+    "illum": 0.99,
+    "minutes": 70,
+    "ut_mid": "1881-06-12T23:52Z",
+    "fit": 0.07,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1881-07-10",
+    "date_julian": "1881-06-28",
+    "lmt_start": "22:02",
+    "lmt_mid": "22:36",
+    "lmt_end": "23:08",
+    "az": 168.2,
+    "alt": 15.54,
+    "sun_alt": -13.2,
+    "phase": 170.8,
+    "illum": 0.99,
+    "minutes": 68,
+    "ut_mid": "1881-07-10T22:36Z",
+    "fit": 0.08,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-06-29",
+    "date_julian": "1882-06-17",
+    "lmt_start": "21:24",
+    "lmt_mid": "21:58",
+    "lmt_end": "22:32",
+    "az": 168.0,
+    "alt": 15.52,
+    "sun_alt": -9.8,
+    "phase": 162.5,
+    "illum": 0.98,
+    "minutes": 70,
+    "ut_mid": "1882-06-29T21:58Z",
+    "fit": 0.08,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-06-01",
+    "date_julian": "1882-05-20",
+    "lmt_start": "22:42",
+    "lmt_mid": "23:16",
+    "lmt_end": "23:48",
+    "az": 168.2,
+    "alt": 15.65,
+    "sun_alt": -15.2,
+    "phase": 181.4,
+    "illum": 1.0,
+    "minutes": 68,
+    "ut_mid": "1882-06-01T23:16Z",
+    "fit": 0.09,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-06-03",
+    "date_julian": "1882-05-22",
+    "lmt_start": "23:38",
+    "lmt_mid": "00:12",
+    "lmt_end": "00:46",
+    "az": 168.0,
+    "alt": 15.76,
+    "sun_alt": -15.6,
+    "phase": 194.6,
+    "illum": 0.98,
+    "minutes": 70,
+    "ut_mid": "1882-06-03T00:12Z",
+    "fit": 0.11,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1881-05-13",
+    "date_julian": "1881-05-01",
+    "lmt_start": "22:32",
+    "lmt_mid": "23:06",
+    "lmt_end": "23:40",
+    "az": 167.9,
+    "alt": 15.93,
+    "sun_alt": -18.5,
+    "phase": 180.4,
+    "illum": 1.0,
+    "minutes": 70,
+    "ut_mid": "1881-05-13T23:06Z",
+    "fit": 0.13,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1881-05-15",
+    "date_julian": "1881-05-03",
+    "lmt_start": "23:30",
+    "lmt_mid": "00:06",
+    "lmt_end": "00:40",
+    "az": 168.2,
+    "alt": 14.13,
+    "sun_alt": -19.0,
+    "phase": 194.3,
+    "illum": 0.98,
+    "minutes": 72,
+    "ut_mid": "1881-05-15T00:06Z",
+    "fit": 0.13,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1881-07-09",
+    "date_julian": "1881-06-27",
+    "lmt_start": "20:56",
+    "lmt_mid": "21:32",
+    "lmt_end": "22:06",
+    "az": 168.2,
+    "alt": 13.96,
+    "sun_alt": -8.3,
+    "phase": 156.1,
+    "illum": 0.96,
+    "minutes": 72,
+    "ut_mid": "1881-07-09T21:32Z",
+    "fit": 0.15,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-05-05",
+    "date_julian": "1882-04-23",
+    "lmt_start": "23:56",
+    "lmt_mid": "00:30",
+    "lmt_end": "01:02",
+    "az": 168.1,
+    "alt": 16.2,
+    "sun_alt": -21.4,
+    "phase": 200.0,
+    "illum": 0.97,
+    "minutes": 68,
+    "ut_mid": "1882-05-05T00:30Z",
+    "fit": 0.17,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1881-06-11",
+    "date_julian": "1881-05-30",
+    "lmt_start": "22:14",
+    "lmt_mid": "22:48",
+    "lmt_end": "23:22",
+    "az": 167.8,
+    "alt": 13.77,
+    "sun_alt": -13.1,
+    "phase": 175.3,
+    "illum": 1.0,
+    "minutes": 70,
+    "ut_mid": "1881-06-11T22:48Z",
+    "fit": 0.18,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-06-30",
+    "date_julian": "1882-06-18",
+    "lmt_start": "22:24",
+    "lmt_mid": "22:58",
+    "lmt_end": "23:30",
+    "az": 168.3,
+    "alt": 16.46,
+    "sun_alt": -13.4,
+    "phase": 176.0,
+    "illum": 1.0,
+    "minutes": 68,
+    "ut_mid": "1882-06-30T22:58Z",
+    "fit": 0.2,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-05-31",
+    "date_julian": "1882-05-19",
+    "lmt_start": "21:48",
+    "lmt_mid": "22:22",
+    "lmt_end": "22:54",
+    "az": 168.4,
+    "alt": 16.85,
+    "sun_alt": -13.0,
+    "phase": 168.6,
+    "illum": 0.99,
+    "minutes": 68,
+    "ut_mid": "1882-05-31T22:22Z",
+    "fit": 0.25,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1881-06-14",
+    "date_julian": "1881-06-02",
+    "lmt_start": "00:22",
+    "lmt_mid": "00:56",
+    "lmt_end": "01:28",
+    "az": 168.0,
+    "alt": 17.0,
+    "sun_alt": -13.6,
+    "phase": 204.4,
+    "illum": 0.96,
+    "minutes": 68,
+    "ut_mid": "1881-06-14T00:56Z",
+    "fit": 0.29,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-06-04",
+    "date_julian": "1882-05-23",
+    "lmt_start": "00:36",
+    "lmt_mid": "00:48",
+    "lmt_end": "01:00",
+    "az": 162.8,
+    "alt": 16.43,
+    "sun_alt": -14.7,
+    "phase": 207.9,
+    "illum": 0.94,
+    "minutes": 26,
+    "ut_mid": "1882-06-04T00:48Z",
+    "fit": 0.32,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-07-28",
+    "date_julian": "1882-07-16",
+    "lmt_start": "21:06",
+    "lmt_mid": "21:40",
+    "lmt_end": "22:12",
+    "az": 168.2,
+    "alt": 17.5,
+    "sun_alt": -12.1,
+    "phase": 156.9,
+    "illum": 0.96,
+    "minutes": 68,
+    "ut_mid": "1882-07-28T21:40Z",
+    "fit": 0.35,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-05-03",
+    "date_julian": "1882-04-21",
+    "lmt_start": "23:06",
+    "lmt_mid": "23:38",
+    "lmt_end": "00:10",
+    "az": 168.1,
+    "alt": 18.07,
+    "sun_alt": -22.0,
+    "phase": 187.5,
+    "illum": 1.0,
+    "minutes": 66,
+    "ut_mid": "1882-05-03T23:38Z",
+    "fit": 0.43,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1881-07-11",
+    "date_julian": "1881-06-29",
+    "lmt_start": "23:06",
+    "lmt_mid": "23:40",
+    "lmt_end": "00:12",
+    "az": 168.2,
+    "alt": 18.81,
+    "sun_alt": -15.7,
+    "phase": 185.6,
+    "illum": 1.0,
+    "minutes": 68,
+    "ut_mid": "1881-07-11T23:40Z",
+    "fit": 0.52,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-07-01",
+    "date_julian": "1882-06-19",
+    "lmt_start": "23:24",
+    "lmt_mid": "23:56",
+    "lmt_end": "00:28",
+    "az": 167.9,
+    "alt": 18.74,
+    "sun_alt": -14.8,
+    "phase": 189.9,
+    "illum": 0.99,
+    "minutes": 66,
+    "ut_mid": "1882-07-01T23:56Z",
+    "fit": 0.52,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-05-30",
+    "date_julian": "1882-05-18",
+    "lmt_start": "20:58",
+    "lmt_mid": "21:30",
+    "lmt_end": "22:02",
+    "az": 168.2,
+    "alt": 19.15,
+    "sun_alt": -9.2,
+    "phase": 156.0,
+    "illum": 0.96,
+    "minutes": 66,
+    "ut_mid": "1882-05-30T21:30Z",
+    "fit": 0.58,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1881-05-12",
+    "date_julian": "1881-04-30",
+    "lmt_start": "21:40",
+    "lmt_mid": "22:12",
+    "lmt_end": "22:44",
+    "az": 168.1,
+    "alt": 19.15,
+    "sun_alt": -15.9,
+    "phase": 166.8,
+    "illum": 0.99,
+    "minutes": 66,
+    "ut_mid": "1881-05-12T22:12Z",
+    "fit": 0.59,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-07-29",
+    "date_julian": "1882-07-17",
+    "lmt_start": "22:08",
+    "lmt_mid": "22:34",
+    "lmt_end": "22:58",
+    "az": 166.7,
+    "alt": 20.28,
+    "sun_alt": -16.4,
+    "phase": 171.1,
+    "illum": 0.99,
+    "minutes": 52,
+    "ut_mid": "1882-07-29T22:34Z",
+    "fit": 0.75,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1881-08-08",
+    "date_julian": "1881-07-27",
+    "lmt_start": "21:48",
+    "lmt_mid": "22:06",
+    "lmt_end": "22:24",
+    "az": 164.5,
+    "alt": 20.27,
+    "sun_alt": -17.2,
+    "phase": 166.3,
+    "illum": 0.99,
+    "minutes": 38,
+    "ut_mid": "1881-08-08T22:06Z",
+    "fit": 0.8,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-05-02",
+    "date_julian": "1882-04-20",
+    "lmt_start": "22:18",
+    "lmt_mid": "22:34",
+    "lmt_end": "22:50",
+    "az": 164.3,
+    "alt": 20.41,
+    "sun_alt": -20.0,
+    "phase": 175.1,
+    "illum": 1.0,
+    "minutes": 34,
+    "ut_mid": "1882-05-02T22:34Z",
+    "fit": 0.83,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   },
+   {
+    "date": "1882-07-03",
+    "date_julian": "1882-06-21",
+    "lmt_start": "00:24",
+    "lmt_mid": "00:24",
+    "lmt_end": "00:24",
+    "az": 160.1,
+    "alt": 20.99,
+    "sun_alt": -14.8,
+    "phase": 203.8,
+    "illum": 0.96,
+    "minutes": 2,
+    "ut_mid": "1882-07-03T00:24Z",
+    "fit": 1.0,
+    "clues_for": [],
+    "clues_against": [
+     "Trees are completely bare, so late autumn to early spring."
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 117,
+   "expected_by_chance": 32.04,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 2.0,
+  "confidence": "probable"
+ }
+}

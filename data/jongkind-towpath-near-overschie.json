@@ -1,0 +1,95 @@
+{
+ "id": "jongkind-towpath-near-overschie",
+ "wikidata": "Q21712414",
+ "title": "Towpath near Overschie",
+ "artist": "Johan Jongkind",
+ "year_text": "1865",
+ "museum": "Museo Nacional Thyssen-Bornemisza, Madrid",
+ "page_url": "https://www.museothyssen.org/en/collection/artists/jongkind-johan-barthold/towpath-near-overschie",
+ "image": {
+  "commons_file": "Johan Barthold Jongkind - Jaagpad bij Overschie.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Barthold_Jongkind_-_Jaagpad_bij_Overschie.jpg",
+  "licence": "Public domain",
+  "credit": "Museo Nacional Thyssen-Bornemisza, Madrid, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Signed and dated 1865, this moonlit canal view near Overschie (Museo Nacional Thyssen-Bornemisza, CTB.1998.59) was composed by Jongkind in his French studio from memory and earlier Dutch sketches. With no direct nocturnal observation and only a single distant church silhouette on an unidentified branch of the Schie, the sky cannot be astronomically dated.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Round bright pale-yellow full Moon disc with a glowing halo high in a blue nocturnal/twilight sky above trees on the right canal bank, reflecting across the canal water below.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Canal towpath near Overschie (Rotterdam), Netherlands (painted in studio in France)",
+  "observer": {
+   "lat": 51.93913,
+   "lon": 4.41992,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Depicts the Grote Kerk spire of Overschie in the left distance along a canal towpath, but the Museo Nacional Thyssen-Bornemisza notes that after relocating to France in 1860 Jongkind composed his Dutch moonlit scenes from memory and earlier sketches; in summer 1865 he painted in Normandy rather than the Netherlands.",
+  "sources": [
+   {
+    "url": "https://www.museothyssen.org/en/collection/artists/jongkind-johan-barthold/towpath-near-overschie",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   988
+  ],
+  "target": {
+   "x": 806.4,
+   "y": 312.3
+  },
+  "horizon_y": 762.8,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Studio composition painted in France from memory and earlier Dutch sketches; only one distant church silhouette is visible along an unidentified branch of the Schie canals.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1865-01-01",
+  "end": "1865-12-31",
+  "why": "Signed and dated 'Jongkind 1865' at lower right (oil on canvas, 33.6 x 43.5 cm, inv. CTB.1998.59); painted in France during a year when his documented summer campaign was in Normandy.",
+  "sources": [
+   {
+    "url": "https://www.museothyssen.org/en/collection/artists/jongkind-johan-barthold/towpath-near-overschie",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The Thyssen-Bornemisza Museum notes that after returning to France in 1860 Jongkind regularly composed his Dutch canal moonlight scenes in his French studio from memory or earlier sketches.",
+   "source": "https://www.museothyssen.org/en/collection/artists/jongkind-johan-barthold/towpath-near-overschie",
+   "supports": {
+    "after": "1865-01-01",
+    "before": "1865-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Painted in France from memory and older sketches rather than from a real nocturnal observation in Overschie.",
+  "Only one distant spire appears, leaving both the exact Schie canal branch and viewing direction unconstrained."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.museothyssen.org/en/collection/artists/jongkind-johan-barthold/towpath-near-overschie",
+   "what_it_supports": "Museum catalogue entry for Towpath near Overschie (1865, CTB.1998.59, 33.6 x 43.5 cm), confirming moonlit subject and studio execution from memory/sketches after 1860"
+  }
+ ],
+ "why_undatable": "Signed in 1865, when Jongkind was working in France. The Dutch canal comes from memory.",
+ "artist_dates": "1819-1891",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude",
+ "res": null
+}

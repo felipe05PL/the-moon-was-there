@@ -1,0 +1,135 @@
+{
+ "id": "pether-cheyne-walk-in-chelsea-london-by-moonl",
+ "wikidata": "Q119076092",
+ "title": "Cheyne Walk in Chelsea, London, by Moonlight",
+ "artist": "Henry Pether",
+ "year_text": "c.1850",
+ "museum": "London Museum (57.68/1)",
+ "page_url": "https://www.londonmuseum.org.uk/collections/v/object-102172/cheyne-walk-in-chelsea-by-moonlight/",
+ "image": {
+  "commons_file": "Henry Pether (1800-1880) - Cheyne Walk in Chelsea, London, by Moonlight - 57.68-1 - London Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_-_Cheyne_Walk_in_Chelsea,_London,_by_Moonlight_-_57.68-1_-_London_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "London Museum (57.68/1), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Chelsea's riverside and old church at low tide. A full Moon hangs low over the river to the east.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Pale yellow full disc in a still-bright evening sky; could look like a low Sun, but the disc is crisp and the museum calls it moonlight.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Low-tide foreshore just east of old Battersea Bridge, looking east along Cheyne Walk",
+  "observer": {
+   "lat": 51.48232,
+   "lon": -0.1721,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Museum description as reported by search; Chelsea Old Church on the left.",
+  "sources": [
+   {
+    "url": "https://www.londonmuseum.org.uk/collections/v/object-102172/cheyne-walk-in-chelsea-by-moonlight/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   835
+  ],
+  "target": {
+   "x": 987.0,
+   "y": 425.0
+  },
+  "horizon_y": 612.0,
+  "azimuth": 83,
+  "azimuth_err": 6,
+  "how": "Church (bearing 44) and pier (81) with f about 1000 px give the image centre as 63-66; the Moon is 347 px right of centre. The river wall's vanishing point agrees.",
+  "altitude": 10,
+  "altitude_err": 2,
+  "landmarks": [
+   {
+    "name": "Chelsea Old Church tower",
+    "x": 295.0,
+    "lat": 51.4830335,
+    "lon": -0.1709957,
+    "source": "https://nominatim.openstreetmap.org/search?q=Chelsea+Old+Church&format=json"
+   },
+   {
+    "name": "Structure in the river, taken to be Cadogan Pier",
+    "x": 920.0,
+    "lat": 51.48286,
+    "lon": -0.16636,
+    "source": "https://overpass-api.de/api/interpreter"
+   }
+  ]
+ },
+ "window": {
+  "start": "1841-01-01",
+  "end": "1850-12-31",
+  "why": "Cadogan Pier built 1841; museum date c.1850.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cadogan_Pier",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.londonmuseum.org.uk/collections/v/object-102172/cheyne-walk-in-chelsea-by-moonlight/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Cadogan Pier opened by 1841",
+   "source": "https://en.wikipedia.org/wiki/Cadogan_Pier",
+   "supports": {
+    "after": "1841-01-01"
+   },
+   "independent": true
+  },
+  {
+   "text": "Trees in leaf",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Pether repeated a moonlight formula with a full Moon; nothing documents that he painted this sky from nature.",
+  "Pier identification is inferred from its bearing.",
+  "Another version signed and dated 1859 was sold at Sotheby's, so the composition was repeated."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.londonmuseum.org.uk/collections/v/object-102172/cheyne-walk-in-chelsea-by-moonlight/",
+   "what_it_supports": "viewpoint and date c.1850 (seen in search results; page refused automated fetch)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cadogan_Pier",
+   "what_it_supports": "pier built 1841"
+  },
+  {
+   "url": "https://sothebys.com/en/buy/auction/2022/old-masters-day-sale/london-a-view-of-the-thames-at-chelsea-reach-by",
+   "what_it_supports": "1859 version (search result)"
+  }
+ ],
+ "why_undatable": "The sky is possible: a full Moon can stand there. But Pether used the same low Moon over water in picture after picture, and he sold another version of this one, dated 1859.",
+ "artist_dates": "1800-1880",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}
