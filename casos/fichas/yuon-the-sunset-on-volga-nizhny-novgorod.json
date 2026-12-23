@@ -1,0 +1,161 @@
+{
+ "id": "yuon-the-sunset-on-volga-nizhny-novgorod",
+ "wikidata": null,
+ "title": "Sunset on the Volga, Nizhny Novgorod",
+ "artist": "Konstantin Yuon",
+ "year_text": "1911",
+ "museum": "Nizhny Novgorod State Art Museum (НГХМ)",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/r/wa0004_395.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Nizhny Novgorod State Art Museum (НГХМ), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Konstantin Yuon painted this sunset panorama in 1911 from the high slope inside Nizhny Novgorod Kremlin, looking northwest past the now-rebuilt Church of Simeon the Stylite and Ivanovskaya Tower across the confluence of the Oka and Volga rivers. Because the setting Sun is aligned with the upstream Volga channel and landmarks fix its northwest bearing, the sky can narrow down the time of summer in 1911, though a solar azimuth cannot isolate a single day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small pale-yellow setting Sun disc surrounded by a large warm orange glow high above the Volga upstream horizon, casting a vertical golden reflection across the river; clouds are stylized blue tufts. Note: the 256x256 WikiArt image is squashed horizontally from the original 80.5 x 107.5 cm landscape canvas."
+ },
+ "source_batch": "R08-rusia",
+ "site": {
+  "place": "Upper terrace / Kremlin slope inside Nizhny Novgorod Kremlin, above Governor's Garden and southeast of the Church of Simeon the Stylite, looking northwest over the Ivanovsky Descent and the Oka–Volga confluence (Strelka)",
+  "observer": {
+   "lat": 56.3293,
+   "lon": 44.0033,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The viewer looks down from the elevated Kremlin terrace over the Ivanovsky Descent road leading to the white-topped Ivanovskaya gate tower on the far left (aligned vertically beneath Alexander Nevsky Cathedral on the Strelka across the river), with the arched inner Kremlin wall running across the foreground and the single-domed, tent-bell-towered Church of Simeon the Stylite in the right foreground.",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/Церковь_Симеона_Столпника_(Нижний_Новгород)",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 158,
+   "y": 61
+  },
+  "horizon_y": 99,
+  "azimuth": 304.0,
+  "azimuth_err": 8.0,
+  "how": "From the upper Kremlin terrace (56.3293, 44.0033), Alexander Nevsky Cathedral (x=10) and Ivanovskaya Tower (x=16) align at ~284°–285°, the upstream Volga channel vanishing below the Sun (x=158) bears ~299°, and the Church of Simeon the Stylite (x=198–243) bears ~317°. Linear interpolation gives ~307° while direct alignment with the distant Volga channel gives ~299°–304°; ±8° covers both and the foreground-vs-background compression.",
+  "altitude": 5.0,
+  "altitude_err": 3.5,
+  "landmarks_used": [
+   {
+    "name": "Alexander Nevsky Cathedral (Strelka, Nizhny Novgorod)",
+    "x": 10,
+    "y": 100,
+    "height": 155.0,
+    "lat": 56.3336,
+    "lon": 43.9712,
+    "source": "https://ru.wikipedia.org/wiki/Собор_Александра_Невского_(Нижний_Новгород)"
+   },
+   {
+    "name": "Ivanovskaya Tower (Nizhny Novgorod Kremlin)",
+    "x": 16,
+    "y": 175,
+    "height": 115.0,
+    "lat": 56.33,
+    "lon": 43.99861,
+    "source": "https://ru.wikipedia.org/wiki/Нижегородский_кремль"
+   },
+   {
+    "name": "Volga upstream channel toward Borsky Bridge",
+    "x": 158,
+    "y": 99,
+    "height": 68.0,
+    "lat": 56.35361,
+    "lon": 43.92361,
+    "source": "https://ru.wikipedia.org/wiki/Борские_мосты"
+   },
+   {
+    "name": "Church of Simeon the Stylite (Nizhny Novgorod Kremlin, bell tower)",
+    "x": 198,
+    "y": 127,
+    "height": 130.0,
+    "lat": 56.33006,
+    "lon": 44.00201,
+    "source": "https://ru.wikipedia.org/wiki/Церковь_Симеона_Столпника_(Нижний_Новгород)"
+   }
+  ]
+ },
+ "window": {
+  "start": "1911-04-15",
+  "end": "1911-10-15",
+  "why": "Yuon visited Nizhny Novgorod in 1911 and painted this canvas (80.5 x 107.5 cm, Nizhny Novgorod State Art Museum) during his 1911 Volga trip; no exact month is recorded in the museum catalogue, while full green trees on the Kremlin slope and busy steamboat traffic on the ice-free Volga restrict the scene to the warm navigation season of 1911.",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/Нижегородский_государственный_художественный_музей",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/Церковь_Симеона_Столпника_(Нижний_Новгород)",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dense green foliage on the trees along the Kremlin slope and active steamboats/barges on the ice-free Volga indicate late spring to early autumn.",
+   "source": "https://ru.wikipedia.org/wiki/Церковь_Симеона_Столпника_(Нижний_Новгород)",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Painted during Yuon's documented 1911 trip to Nizhny Novgorod and the Volga; the Church of Simeon the Stylite shown in the right foreground stood until its demolition in 1928 (rebuilt 2020–2021).",
+   "source": "https://ru.wikipedia.org/wiki/Церковь_Симеона_Столпника_(Нижний_Новгород)",
+   "supports": {
+    "after": "1911-01-01",
+    "before": "1911-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The 256x256 WikiArt image is squashed horizontally compared to the 80.5 x 107.5 cm original canvas.",
+  "Yuon's panoramic composition slightly shifts foreground Kremlin architecture relative to the distant Strelka and Volga bend, and the work was likely finished in the studio from 1911 studies.",
+  "No letter or exhibition date narrows Yuon's 1911 Nizhny Novgorod stay to specific weeks, and a setting Sun repeats symmetrically before and after the summer solstice."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://ru.wikipedia.org/wiki/Церковь_Симеона_Столпника_(Нижний_Новгород)",
+   "what_it_supports": "Identification of the foreground church in Yuon's 1911 painting, its coordinates (56.33006, 44.00201), height (~30 m), and demolition/reconstruction history"
+  },
+  {
+   "url": "https://ru.wikipedia.org/wiki/Нижегородский_государственный_художественный_музей",
+   "what_it_supports": "Collection holding Yuon's 1911 painting in Nizhny Novgorod Kremlin"
+  },
+  {
+   "url": "https://ru.wikipedia.org/wiki/Собор_Александра_Невского_(Нижний_Новгород)",
+   "what_it_supports": "Coordinates of Alexander Nevsky Cathedral on the Strelka (56.3336, 43.9712)"
+  },
+  {
+   "url": "https://ru.wikipedia.org/wiki/Борские_мосты",
+   "what_it_supports": "Coordinates of the upstream Volga channel crossing (56.35361, 43.92361)"
+  }
+ ],
+ "why_undatable": "We know the terrace and the year, 1911, but the Sun sets in that direction on 110 evenings from May to August.",
+ "artist_dates": "1875-1958",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

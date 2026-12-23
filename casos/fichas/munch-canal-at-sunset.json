@@ -1,0 +1,119 @@
+{
+ "id": "munch-canal-at-sunset",
+ "wikidata": "Q18889590",
+ "title": "Canal at Sunset",
+ "artist": "Edvard Munch",
+ "year_text": "1908",
+ "museum": "Munch Museum (MUNCH), Oslo",
+ "page_url": "https://foto.munchmuseet.no/fotoweb/archives/5026-Malerier/Arkiv/M0586_20160815.tif.info",
+ "image": {
+  "local": "datos/img/1280/90/Q18889590.jpg",
+  "commons_file": "Edvard Munch - Canal at Sunset.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Canal_at_Sunset.jpg",
+  "licence": "Public domain",
+  "credit": "Munch Museum (MUNCH), Oslo, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Edvard Munch painted Canal at Sunset in Warnemünde in 1908 during his 18-month stay on the German Baltic coast before entering a Copenhagen clinic in autumn 1908. Because the exact vantage point along Warnemünde's channels and the tiny spire on the far skyline cannot be securely identified—and the Sun itself does not yield a unique date without tight azimuth—the canvas cannot be dated beyond the warm season of 1908.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Glowing white-greenish solar disc ringed by concentric red-orange halos and radiating dashes just above the distant shoreline across the water; unmistakably a low Sun at sunset (or possibly sunrise if looking east across the Warnemünde channels)."
+ },
+ "source_batch": "R09-munch",
+ "site": {
+  "place": "Warnemünde, Rostock, Germany (exact canal bank not identified)",
+  "observer": {
+   "lat": 54.17619,
+   "lon": 12.08831,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Munch Museum (MM.M.00586, Woll M 801) identifies the painting as 'Kanal i solnedgang' / 'Kanal bei Sonnenuntergang, Warnemünde' (1908). Munch lived at Am Strom 53 (54.17619° N, 12.08831° E) and Am Strom 30 in Warnemünde from May 1907 to October 1908, though the exact bank (e.g., Hohe Düne, Mittelmole, or along the Warnow/Alter Strom) from which this garden-foreground canal view was painted is undocumented.",
+  "sources": [
+   {
+    "url": "https://foto.munchmuseet.no/fotoweb/archives/5026-Malerier/Arkiv/M0586_20160815.tif.info",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1585
+  ],
+  "target": {
+   "x": 696.3,
+   "y": 268.9
+  },
+  "horizon_y": 373.8,
+  "azimuth": 290,
+  "azimuth_err": 40,
+  "how": "Assuming a summer sunset in Warnemünde (consistent with the museum title and lush green foliage), the setting Sun lies in the west to northwest (~250°–320°); a thin vertical spire or tower appears left of the Sun on the distant skyline at px [148, 124], but because Munch's standing spot is unverified, it cannot be securely identified (possible candidates include Warnemünde Church or lighthouse if viewed from east of the Neuer Strom/Hohe Düne, or a mast/chimney).",
+  "altitude": 4.0,
+  "altitude_err": 3.0
+ },
+ "window": {
+  "start": "1908-05-01",
+  "end": "1908-10-15",
+  "why": "Dated 1908 (Woll M 801, MM.M.00586). Munch stayed in Warnemünde from May 1907 until late September/October 1908, when he left for Dr. Daniel Jacobson's psychiatric clinic in Copenhagen; lush green foliage in the foreground restricts the 1908 scene to late spring through early autumn.",
+  "sources": [
+   {
+    "url": "https://foto.munchmuseet.no/fotoweb/archives/5026-Malerier/Arkiv/M0586_20160815.tif.info",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q18889590",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+   "source": "https://foto.munchmuseet.no/fotoweb/archives/5026-Malerier/Arkiv/M0586_20160815.tif.info",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen.",
+   "source": "https://www.wikidata.org/wiki/Q18889590",
+   "supports": {
+    "after": "1908-01-01",
+    "before": "1908-10-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Exact standing spot in Warnemünde is undocumented; Am Strom 53 faces east across Alter Strom, whereas a sunset requires looking west across a canal/channel (e.g., from Hohe Düne or Mittelmole).",
+  "The narrow vertical feature on the distant horizon (x=148, y=124) is too sketchy to identify securely as a specific spire, lighthouse, or chimney.",
+  "The Sun's azimuth changes slowly day to day and repeats symmetrically around the summer solstice, so without a verified landmark and vantage point it cannot isolate dates."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://foto.munchmuseet.no/fotoweb/archives/5026-Malerier/Arkiv/M0586_20160815.tif.info",
+   "what_it_supports": "Munch Museum record (MM.M.00586 / M0586): Kanal i solnedgang (Canal at Sunset), 1908, 80.5 x 65 cm, Woll M 801, Warnemünde."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q18889590",
+   "what_it_supports": "Wikidata record Q18889590 for Canal at Sunset (1908), Munch Museum."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Warnem%C3%BCnde",
+   "what_it_supports": "Geography of Warnemünde, Alter Strom, Neuer Strom, Hohe Düne, and coordinates."
+  }
+ ],
+ "why_undatable": "Painted at Warnemünde in 1908. We could not find the canal bank, and 153 evenings fit.",
+ "artist_dates": "1863-1944",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

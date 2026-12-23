@@ -1,0 +1,122 @@
+{
+ "id": "munch-the-voice",
+ "wikidata": null,
+ "title": "The Voice",
+ "artist": "Edvard Munch",
+ "year_text": "1893",
+ "museum": "Museum of Fine Arts, Boston",
+ "page_url": "https://collections.mfa.org/objects/33634",
+ "image": {
+  "local": "datos/img/r/wa0001_10046.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Museum of Fine Arts, Boston, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Edvard Munch painted Summer Night's Dream (The Voice) in 1893 as a Symbolist evocation of a Nordic summer night in the Borre woods near Åsgårdstrand. Because the Moon rests directly on a stylized vertical reflection pillar with no horizon line, no identifiable landmarks, and a wide open fjord bearing, the painting cannot be dated astronomically.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Pale yellow round full Moon disc at top center-right, sitting directly atop a stylized vertical yellow reflection pillar on the water with no clear sea horizon separating sky and water; widely interpreted as a stylized Symbolist motif.",
+  "phase": "full"
+ },
+ "source_batch": "R09-munch",
+ "site": {
+  "place": "Åsgårdstrand / Borre forest shoreline on the Oslofjord, Norway",
+  "observer": {
+   "lat": 59.34938,
+   "lon": 10.46948,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "MFA Boston (59.301, Woll M 319) identifies the coastal setting as the Borre forest along the Oslofjord near Åsgårdstrand, evoking Munch's 1885 summer nights there, though the exact spot along the wooded shore is not fixed and the composition is heavily stylized.",
+  "sources": [
+   {
+    "url": "https://collections.mfa.org/objects/33634",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 139,
+   "y": 12
+  },
+  "horizon_y": 22,
+  "azimuth": 115,
+  "azimuth_err": 50,
+  "how": "The western shore of the Oslofjord around Åsgårdstrand and Borre faces broadly east to southeast across the fjord toward Moss/Østfold; with no distant coastline features or fixed landmarks visible through the pine trunks, the viewing direction cannot be narrowed beyond roughly east-southeast (115° ± 50°).",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1893-05-01",
+  "end": "1893-11-30",
+  "why": "Painted in 1893 (Woll M 319), drawing on Munch's summer/autumn 1893 stay in Norway/Åsgårdstrand (and his 1885 memories of Borre forest and Milly Thaulow), before being exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (the opening work of the Frieze of Life).",
+  "sources": [
+   {
+    "url": "https://collections.mfa.org/objects/33634",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q18890990",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+   "source": "https://collections.mfa.org/objects/33634",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life).",
+   "source": "https://collections.mfa.org/objects/33634",
+   "supports": {
+    "before": "1893-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Heavily stylized Symbolist composition evoking Munch's 1885 romance with Milly Thaulow rather than a documentary sky observation.",
+  "No identifiable distant landmarks or clear horizon line; the Moon disc merges directly into its vertical reflection pillar.",
+  "The provided WikiArt image (256x256 px) is horizontally squashed relative to the landscape canvas (87.9 x 108 cm), distorting vertical/horizontal proportions."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collections.mfa.org/objects/33634",
+   "what_it_supports": "MFA Boston object record (59.301): title Summer Night's Dream (The Voice), date 1893, Borre forest / Oslofjord midsummer night setting, Frieze of Life context."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q18890990",
+   "what_it_supports": "Wikidata record linking MFA Boston 59.301 and Woll M 319."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/%C3%85sg%C3%A5rdstrand",
+   "what_it_supports": "Coordinates of Åsgårdstrand (59.34938° N, 10.46948° E) on the western shore of the Oslofjord."
+  }
+ ],
+ "why_undatable": "A summer night in the woods near Åsgårdstrand. The Moon and its reflection are one single golden shape, and there is no landmark across the fjord.",
+ "artist_dates": "1863-1944",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

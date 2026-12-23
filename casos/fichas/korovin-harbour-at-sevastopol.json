@@ -1,0 +1,131 @@
+{
+ "id": "korovin-harbour-at-sevastopol",
+ "wikidata": null,
+ "title": "Harbour at Sevastopol",
+ "artist": "Konstantin Korovin",
+ "year_text": "1916",
+ "museum": "Krasnodar Regional Art Museum named after F. A. Kovalenko",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/r/wa0004_13617.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Krasnodar Regional Art Museum named after F. A. Kovalenko, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Konstantin Korovin painted this moonlit harbour study in 1916, probably from the balcony of the Kist Hotel on Nakhimov Square in Sevastopol looking east past Grafskaya Pristan across the bay. While the approximate east-northeast bearing of the full Moon over the warships can be estimated, the loose impressionist style, lack of sharp distant landmarks, and a full-year 1916 date leave multiple moonlit nights possible.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Round pale yellowish-white full Moon encircled by a soft blue-violet halo high above the warships on the left side of the harbour in a cloudy night sky. Note: the 256x256 WikiArt image is squashed horizontally from the original ~66 x 87 cm (or 67 x 89 cm) horizontal painting.",
+  "phase": "full"
+ },
+ "source_batch": "R08-rusia",
+ "site": {
+  "place": "Balcony of the Kist Hotel, Nakhimov Square 2, Sevastopol, looking east across Grafskaya Pristan and the entrance of South Bay / Sevastopol Bay",
+  "observer": {
+   "lat": 44.61722,
+   "lon": 33.52583,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Russian museum notes identify the viewpoint as the balcony of the Kist Hotel on Nakhimov Square overlooking Grafskaya Pristan and South Bay; the white neoclassical pavilion of Grafskaya Pristan stands in the right foreground with warships in the bay to the left and the hills of Korabelnaya Side across the water.",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/Графская_пристань",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 73,
+   "y": 32
+  },
+  "horizon_y": 105,
+  "azimuth": 82.0,
+  "azimuth_err": 15.0,
+  "how": "From Kist Hotel (44.61722, 33.52583), Grafskaya Pristan (x=210) bears 109.5° ESE and Pavlovsky Cape (x=190) bears 101.8°. With an estimated horizontal scale of ~0.18 deg/px (corrected for the 87/66 horizontal squash on the 256x256 image), the Moon at x=73 lies roughly 25°–30° left of Grafskaya Pristan, pointing ~82° E/ENE across Sevastopol Bay; wide ±15° margin reflects the loose impressionist handling and lack of sharp distant towers.",
+  "altitude": 10.0,
+  "altitude_err": 4.5,
+  "landmarks_used": [
+   {
+    "name": "Grafskaya Pristan (Count's Quay pavilion, Sevastopol)",
+    "x": 210,
+    "y": 120,
+    "height": 10.0,
+    "lat": 44.61694,
+    "lon": 33.52694,
+    "source": "https://ru.wikipedia.org/wiki/Графская_пристань"
+   },
+   {
+    "name": "Korabelnaya Side / Pavlovsky Cape across South Bay",
+    "x": 190,
+    "y": 82,
+    "height": 45.0,
+    "lat": 44.616,
+    "lon": 33.534,
+    "source": "https://ru.wikipedia.org/wiki/Корабельная_сторона"
+   }
+  ]
+ },
+ "window": {
+  "start": "1916-01-01",
+  "end": "1917-01-13",
+  "why": "Signed and dated 1916 at lower left; Korovin painted a Crimean/Sevastopol series in 1916 while staying in Sevastopol (including winter and harbour scenes). Russia still used the Julian calendar in 1916 (+13 days in the 20th century, so Julian 1916 spans 1916-01-14 to 1917-01-13 Gregorian; start kept at 1916-01-01 to cover both).",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/Графская_пристань",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://ru.wikipedia.org/wiki/Южная_бухта_(Севастополь)",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916).",
+   "source": "https://ru.wikipedia.org/wiki/Графская_пристань",
+   "supports": {
+    "after": "1916-01-01",
+    "before": "1917-01-13"
+   },
+   "independent": true
+  },
+  {
+   "text": "Pedestrians on the waterfront wear dark coats/overcoats and the trees behind the quay appear bare/dark, suggesting cooler months (autumn–spring), though no snow is visible.",
+   "source": "https://ru.wikipedia.org/wiki/Графская_пристань",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The 256x256 WikiArt image is squashed horizontally compared to the ~66 x 87 cm original study.",
+  "Loose impressionist brushwork and the absence of sharp distant towers/spires on the far shore force a wide ±15° azimuth margin.",
+  "No dated letter or diary narrows Korovin's 1916 Sevastopol harbour study to a specific month."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://ru.wikipedia.org/wiki/Графская_пристань",
+   "what_it_supports": "Coordinates of Grafskaya Pristan (44.61694, 33.52694) on the west shore of South Bay at Nakhimov Square"
+  },
+  {
+   "url": "https://ru.wikipedia.org/wiki/Южная_бухта_(Севастополь)",
+   "what_it_supports": "Geography of South Bay and Sevastopol harbour"
+  },
+  {
+   "url": "https://ru.wikipedia.org/wiki/Корабельная_сторона",
+   "what_it_supports": "Location of Korabelnaya Side opposite Grafskaya Pristan across South Bay"
+  }
+ ],
+ "why_undatable": "Korovin painted it in 1916, probably from a hotel balcony. The full Moon fits 23 nights of that year.",
+ "artist_dates": "1861-1939",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

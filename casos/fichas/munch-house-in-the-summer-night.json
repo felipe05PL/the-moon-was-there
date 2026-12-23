@@ -1,0 +1,113 @@
+{
+ "id": "munch-house-in-the-summer-night",
+ "wikidata": "Q18890159",
+ "title": "House in the Summer Night",
+ "artist": "Edvard Munch",
+ "year_text": "1902",
+ "museum": "Private collection (sold Sotheby's New York, 14 May 2018, Lot 36)",
+ "page_url": "https://www.sothebys.com/en/auctions/ecatalogue/2018/impressionist-modern-art-evening-sale-n09860/lot.36.html",
+ "image": {
+  "local": "datos/img/1280/59/Q18890159.jpg",
+  "commons_file": "Munch - Sommernatt (Summer Night), lot.36.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Munch_-_Sommernatt_(Summer_Night),_lot.36.jpg",
+  "licence": "Public domain",
+  "credit": "Private collection (sold Sotheby's New York, 14 May 2018, Lot 36), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Edvard Munch painted House in the Summer Night (Sommernatt) in 1902 showing the twilight garden outside his house in Åsgårdstrand. Because the sky contains only a loose scatter of stylized star dots with no Moon, no identifiable planet, and no recognizable constellation, the scene cannot be dated astronomically.",
+ "sky": {
+  "body": "stars",
+  "light": "night",
+  "why_phase": "About seven to eight small yellowish-white star dots scattered across a bright teal Nordic summer twilight sky above the house roof; no Moon, no single dominant planet, and no recognizable constellation pattern."
+ },
+ "source_batch": "R09-munch",
+ "site": {
+  "place": "Garden outside Edvard Munch's house (Edvard Munchs gate 25), Åsgårdstrand, Norway",
+  "observer": {
+   "lat": 59.35221,
+   "lon": 10.46751,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Sotheby's (14 May 2018, Lot 36, Woll M 533) describes the painting as taking as its starting point the summer night scene just outside Munch's house in Åsgårdstrand (acquired 1898), located at Edvard Munchs gate 25 (59.35221° N, 10.46751° E).",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2018/impressionist-modern-art-evening-sale-n09860/lot.36.html",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1467
+  ],
+  "target": {
+   "x": 476.2,
+   "y": 122.9
+  },
+  "horizon_y": null,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "View looks closely at the wooden house facade, veranda stairs, garden bench, and dark tree mass with no distant horizon or sky-mapped landmarks; exact camera bearing around the house/garden is not established.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1902-05-01",
+  "end": "1902-09-30",
+  "why": "Dated 1902 (Woll M 533); depicts the lush green garden and bright Nordic summer night ('sommernatt') outside Munch's house in Åsgårdstrand.",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2018/impressionist-modern-art-evening-sale-n09860/lot.36.html",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q18890159",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Lush green garden foliage, tall summer plants, and bright teal Nordic twilight sky point to summer 1902 in Åsgårdstrand.",
+   "source": "https://www.sothebys.com/en/auctions/ecatalogue/2018/impressionist-modern-art-evening-sale-n09860/lot.36.html",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Scattered star dots have no recognizable constellation geometry and no Moon or identifiable planet to constrain a date.",
+  "At 59.35° N in mid-summer, Nordic twilight washes out faint stars, indicating the evenly bright dots are atmospheric/expressive.",
+  "No distant horizon or far landmarks to calibrate direction or elevation."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2018/impressionist-modern-art-evening-sale-n09860/lot.36.html",
+   "what_it_supports": "Sotheby's NY 14 May 2018 Lot 36: Sommernatt (House in the Summer Night), 1902, Woll 533, 115.5 x 101.5 cm, outside Munch's house in Åsgårdstrand."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q18890159",
+   "what_it_supports": "Wikidata Q18890159 for House in the Summer Night (1902), Woll 533."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/%C3%85sg%C3%A5rdstrand",
+   "what_it_supports": "Coordinates of Åsgårdstrand and Munch's house (Edvard Munchs gate 25, 59.35221° N, 10.46751° E)."
+  }
+ ],
+ "why_undatable": "His garden in Åsgårdstrand, under a scatter of dots. No constellation can be recognised.",
+ "artist_dates": "1863-1944",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

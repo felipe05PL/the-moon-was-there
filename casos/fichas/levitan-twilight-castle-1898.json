@@ -1,0 +1,121 @@
+{
+ "id": "levitan-twilight-castle-1898",
+ "wikidata": "Q141547182",
+ "title": "Twilight. Castle",
+ "artist": "Isaac Levitan",
+ "year_text": "1898",
+ "museum": "Borys Voznytskyi Lviv National Art Gallery",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Левитан_Сумерки._Замок.JPG",
+ "image": {
+  "local": "datos/img/1280/82/Q141547182.jpg",
+  "commons_file": "Левитан Сумерки. Замок.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Левитан_Сумерки._Замок.JPG",
+  "licence": "Public domain",
+  "credit": "Borys Voznytskyi Lviv National Art Gallery, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A very thin Moon hangs in a green dusk beside a dark mock-Gothic castle. It is the house of the Morozov estate at Uspenskoye, near Moscow, where Levitan is said to have painted it in the summer of 1898. The house stands at an angle to the compass, and that is what narrows the date: from the lawn, a crescent that high and that far left of the spire was there only from 22 to 25 May.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Crisp, very thin pale-yellow waxing crescent Moon illuminated on the lower-right side, high in a greenish-teal twilight sky above the left wing of the Neo-Gothic castle, with faint pinkish-orange sunset afterglow on low clouds near the horizon.",
+  "phase": "crescent_waxing"
+ },
+ "source_batch": "R08-rusia",
+ "site": {
+  "place": "The lawn south-east of the manor house at Uspenskoye, near Moscow",
+  "observer": {
+   "lat": 55.7153,
+   "lon": 37.0628,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Art-historical and heritage records identify the building as the Neo-Gothic manor house built by architect Pyotr Boytsov in the 1880s at S. T. Morozov's Uspenskoye estate (55.715833, 37.062222). The painting shows the East (main entrance) facade—characterized by the entrance driveway, low entrance porch, stepped gables, and protruding faceted staircase tower with crenellations and tall conical spire—meaning Levitan stood east of the house looking west into the evening twilight.",
+  "sources": [
+   {
+    "url": "https://ru.wikipedia.org/wiki/Успенское_(усадьба)",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1008
+  ],
+  "target": {
+   "x": 258.6,
+   "y": 207.2
+  },
+  "horizon_y": 703.6,
+  "azimuth": 289,
+  "azimuth_err": 15,
+  "how": "OpenStreetMap shows the long axis of the house running at 36 degrees, so its two long fronts face south-east and north-west. A thin evening crescent belongs in the west, so Levitan was looking north-west, at about 306 degrees. The Moon is some 17 degrees left of the spire.",
+  "altitude": 21.0,
+  "altitude_err": 6.0
+ },
+ "window": {
+  "start": "1898-05-01",
+  "end": "1898-09-30",
+  "why": "The MacDougall sale catalogue of 2009, on a study for this picture, says it was painted in the summer of 1898 at Uspenskoye. May is included because the trees are already in leaf.",
+  "sources": [
+   {
+    "url": "https://macdougallauction.com/en/catalogue/view?id=3598",
+    "what_it_supports": "Summer of 1898, Uspenskoye"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Canvas dated 1898 and exhibited at the First Mir Iskusstva exhibition opening 18 January 1899 (Julian = 30 January 1899 Gregorian).",
+   "source": "https://www.wikidata.org/wiki/Q141547182",
+   "supports": {
+    "after": "1897-05-01",
+    "before": "1899-01-30"
+   },
+   "independent": true
+  },
+  {
+   "text": "Full dark summer foliage on the tall trees on the left, trimmed round shrubs along the manor front, green lawn, and no snow indicate May–October.",
+   "source": "https://commons.wikimedia.org/wiki/File:Левитан_Сумерки._Замок.JPG",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "A crescent this thin, this high and at this point of the sky fits late May. If the picture really shows high summer, he moved the Moon or added it in the studio.",
+  "One building gives the direction and the scale, so both are approximate.",
+  "Levitan had already stayed on the estate in 1897. In that year the best evenings are 3 to 6 May and 3 to 5 June."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q141547182",
+   "what_it_supports": "Work identity, 1898 date, Borys Voznytskyi Lviv National Art Gallery collection"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Левитан_Сумерки._Замок.JPG",
+   "what_it_supports": "Unsquashed public-domain image (500x394) showing the East facade and waxing crescent Moon"
+  },
+  {
+   "url": "https://ru.wikipedia.org/wiki/Успенское_(усадьба)",
+   "what_it_supports": "Coordinates (55.715833, 37.062222), Pyotr Boytsov's Neo-Gothic design, East entrance facade with spire tower and stepped gables, and Levitan/Chekhov 1897 visit"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1860-1900",
+ "headline": "Four evenings in May 1898",
+ "margin_changes": [
+  "The first reading took the front of the house to face due east and put the Moon at 253 degrees. The map showed the house is turned, so the direction was corrected to 289. The margins did not change."
+ ],
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

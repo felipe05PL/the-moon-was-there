@@ -1,0 +1,111 @@
+{
+ "id": "munch-summer-night-by-the-beach",
+ "wikidata": "Q18890986",
+ "title": "Summer Night by the Beach",
+ "artist": "Edvard Munch",
+ "year_text": "1902–1903",
+ "museum": "Hasso Plattner Collection (formerly Österreichische Galerie Belvedere; restituted 2007)",
+ "page_url": "https://www.wikidata.org/wiki/Q18890986",
+ "image": {
+  "local": "datos/img/1280/86/Q18890986.jpg",
+  "commons_file": "Edvard Munch - Summer night by the beach (1902-03).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Summer_night_by_the_beach_(1902-03).jpg",
+  "licence": "Public domain",
+  "credit": "Hasso Plattner Collection (formerly Österreichische Galerie Belvedere; restituted 2007), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Edvard Munch painted Summer Night by the Beach in 1902–1903 along the boulder-strewn Åsgårdstrand shore of the Oslofjord. Although the full Moon and its calm vertical reflection look broadly east-southeast across the fjord, the featureless distant horizon and two-summer date range leave far too many compatible nights to date.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small round yellow full Moon centered near the top of a quiet grey-blue Nordic summer night sky, casting a straight vertical yellow reflection pillar across the calm fjord water toward the rocky beach.",
+  "phase": "full"
+ },
+ "source_batch": "R09-munch",
+ "site": {
+  "place": "Åsgårdstrand shoreline, Oslofjord, Norway",
+  "observer": {
+   "lat": 59.34938,
+   "lon": 10.46948,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Gerd Woll (M 536) and Munch literature locate the motif on the rocky boulder beach of Åsgårdstrand looking out across the Oslofjord, where Munch owned a house from 1898 and spent summers in 1902 and 1903; exact spot along the shoreline is not documented.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q18890986",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1095
+  ],
+  "target": {
+   "x": 634.9,
+   "y": 43.5
+  },
+  "horizon_y": 166.3,
+  "azimuth": 115,
+  "azimuth_err": 45,
+  "how": "Looking out from the Åsgårdstrand boulder shoreline across the Oslofjord faces roughly east-southeast (azimuth ~70°–160°); the distant eastern shore at y=65 is rendered as an almost featureless flat grey band with no distinguishable towers, headlands, or peaks.",
+  "altitude": 7.0,
+  "altitude_err": 4.0
+ },
+ "window": {
+  "start": "1902-05-01",
+  "end": "1903-09-30",
+  "why": "Cataloged by Gerd Woll (M 536) as 1902–1903; depicts a snow-free green Nordic summer night along the Åsgårdstrand shore where Munch stayed during the summers of 1902 and 1903.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q18890986",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.welt.de/kultur/article93435/Oesterreich-trennt-sich-von-Munch-Gemaelde.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Green coastal shrubs/grass, snow-free boulders, and bright twilight-blue Nordic summer night sky indicate warm-season months (May–September).",
+   "source": "https://www.wikidata.org/wiki/Q18890986",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No identifiable landmarks on the flat, featureless distant fjord shoreline to measure azimuth or field of view.",
+  "Exact stretch of the Åsgårdstrand coastline and whether painted in summer 1902 or summer 1903 are undocumented.",
+  "Full Moon rises and transits across the east-southeast sector of the Oslofjord on multiple nights each summer."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q18890986",
+   "what_it_supports": "Wikidata record Q18890986: title Summer Night by the Beach (Sommernatt ved stranden), date 1902–1903, Woll M 536, 103 x 120 cm."
+  },
+  {
+   "url": "https://www.welt.de/kultur/article93435/Oesterreich-trennt-sich-von-Munch-Gemaelde.html",
+   "what_it_supports": "Provenance and 2006–2007 restitution of Munch's 1902–1903 Sommernacht am Strand (formerly Alma Mahler / Belvedere)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/%C3%85sg%C3%A5rdstrand",
+   "what_it_supports": "Coordinates of Åsgårdstrand (59.34938° N, 10.46948° E) on the western shore of the Oslofjord."
+  }
+ ],
+ "why_undatable": "The same shore and the same Moon as in his other pictures of Åsgårdstrand, with no landmark and two possible summers.",
+ "artist_dates": "1863-1944",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

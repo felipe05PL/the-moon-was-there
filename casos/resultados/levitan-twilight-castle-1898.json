@@ -1,0 +1,133 @@
+{
+ "id": "levitan-twilight-castle-1898",
+ "computed_at": "2026-12-23T22:56",
+ "constraint": {
+  "lat": 55.7153,
+  "lon": 37.0628,
+  "start": "1898-05-01",
+  "end": "1898-09-30",
+  "body": "moon",
+  "az": 289,
+  "az_tol": 15,
+  "alt": [
+   15.0,
+   27.0
+  ],
+  "phase": 42,
+  "phase_tol": 34,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 4,
+ "n_after_clues": 4,
+ "lunations": [
+  [
+   "1898-05-22",
+   "1898-05-23",
+   "1898-05-24",
+   "1898-05-25"
+  ]
+ ],
+ "runs": [
+  [
+   "1898-05-22",
+   "1898-05-25",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1898-05-23",
+   "date_julian": "1898-05-11",
+   "lmt_start": "20:18",
+   "lmt_mid": "20:38",
+   "lmt_end": "20:58",
+   "az": 286.1,
+   "alt": 17.65,
+   "sun_alt": -2.2,
+   "phase": 35.1,
+   "illum": 0.09,
+   "minutes": 42,
+   "ut_mid": "1898-05-23T18:09Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Canvas dated 1898 and exhibited at the First Mir Iskusstva exhibition opening 18 January 1899 (Julian = 30 January 1899 Gregorian).",
+    "Full dark summer foliage on the tall trees on the left, trimmed round shrubs along the manor front, green lawn, and no snow indicate May–October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1898-05-24",
+   "date_julian": "1898-05-12",
+   "lmt_start": "20:32",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:30",
+   "az": 280.1,
+   "alt": 19.01,
+   "sun_alt": -4.3,
+   "phase": 46.1,
+   "illum": 0.15,
+   "minutes": 60,
+   "ut_mid": "1898-05-24T18:33Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Canvas dated 1898 and exhibited at the First Mir Iskusstva exhibition opening 18 January 1899 (Julian = 30 January 1899 Gregorian).",
+    "Full dark summer foliage on the tall trees on the left, trimmed round shrubs along the manor front, green lawn, and no snow indicate May–October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1898-05-25",
+   "date_julian": "1898-05-13",
+   "lmt_start": "21:28",
+   "lmt_mid": "21:42",
+   "lmt_end": "21:56",
+   "az": 276.8,
+   "alt": 17.19,
+   "sun_alt": -7.5,
+   "phase": 57.3,
+   "illum": 0.23,
+   "minutes": 30,
+   "ut_mid": "1898-05-25T19:13Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Canvas dated 1898 and exhibited at the First Mir Iskusstva exhibition opening 18 January 1899 (Julian = 30 January 1899 Gregorian).",
+    "Full dark summer foliage on the tall trees on the left, trimmed round shrubs along the manor front, green lawn, and no snow indicate May–October."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1898-05-22",
+   "date_julian": "1898-05-10",
+   "lmt_start": "20:16",
+   "lmt_mid": "20:16",
+   "lmt_end": "20:16",
+   "az": 292.0,
+   "alt": 15.06,
+   "sun_alt": -0.1,
+   "phase": 24.1,
+   "illum": 0.04,
+   "minutes": 2,
+   "ut_mid": "1898-05-22T17:47Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Canvas dated 1898 and exhibited at the First Mir Iskusstva exhibition opening 18 January 1899 (Julian = 30 January 1899 Gregorian).",
+    "Full dark summer foliage on the tall trees on the left, trimmed round shrubs along the manor front, green lawn, and no snow indicate May–October."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 7,
+  "expected_by_chance": 3.51,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.42,
+ "confidence": "probable"
+}

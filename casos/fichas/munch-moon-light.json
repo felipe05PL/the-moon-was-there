@@ -1,0 +1,119 @@
+{
+ "id": "munch-moon-light",
+ "wikidata": "Q18880211",
+ "title": "Moonlight",
+ "artist": "Edvard Munch",
+ "year_text": "1895",
+ "museum": "Nasjonalmuseet, Oslo",
+ "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02815",
+ "image": {
+  "local": "datos/img/1280/11/Q18880211.jpg",
+  "commons_file": "Edvard Munch - Moonlight - NG.M.02815 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Moonlight_-_NG.M.02815_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "licence": "Public domain",
+  "credit": "Nasjonalmuseet, Oslo, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Edvard Munch painted Moonlight (Måneskinn) in 1895 from the wooded shore believed to be Fjugstadskogen just north of Åsgårdstrand, looking east across the Oslofjord. Because the heavily simplified Neo-Romantic landscape lacks identifiable landmarks on the far shore and has a broad ~90° azimuth uncertainty, the full Moon cannot be tied to a single night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright yellow-white round full Moon in a deep blue Nordic night sky just right of a dark cloud/foliage mass, casting a crisp vertical yellow pillar of light across the blue water of the Oslofjord.",
+  "phase": "full"
+ },
+ "source_batch": "R09-munch",
+ "site": {
+  "place": "Fjugstadskogen shoreline just north of Åsgårdstrand, Oslofjord, Norway",
+  "observer": {
+   "lat": 59.3625,
+   "lon": 10.4589,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Nasjonalmuseet (NG.M.02815, Woll M 381) notes that the motif is believed to depict Fjugstadskogen just north of Åsgårdstrand looking out over the Oslofjord, though the specific geographic subtitle ('Aasgaardstrand 1895') was first recorded at the 1927 retrospective.",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02815",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1076
+  ],
+  "target": {
+   "x": 770.0,
+   "y": 71.5
+  },
+  "horizon_y": 159.7,
+  "azimuth": 110,
+  "azimuth_err": 45,
+  "how": "The Fjugstadskogen–Åsgårdstrand coast faces broadly east to east-southeast across the Oslofjord toward Bastøy and Jeløya/Moss; the low dark horizontal strip across the fjord at y=35 has no distinct, uniquely identifiable point (headland edge, lighthouse, or tower) to lock the azimuth more tightly.",
+  "altitude": 6.0,
+  "altitude_err": 5.0
+ },
+ "window": {
+  "start": "1895-05-01",
+  "end": "1895-10-31",
+  "why": "Painted in 1895 (Woll M 381) during Munch's summer stay alternating between Nordstrand and Åsgårdstrand, and likely exhibited in Kristiania at Dioramalokalet in autumn 1895.",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02815",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q18880211",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Luminous blue Nordic summer night atmosphere with green-tinted forest shore and open water (no snow or ice).",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02815",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Likely shown at Munch's autumn 1895 exhibition in Kristiania (Dioramalokalet / Blomqvist).",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02815",
+   "supports": {
+    "before": "1895-11-30"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No uniquely identifiable fixed landmark on the low, heavily simplified distant fjord shoreline.",
+  "Broad east-southeast azimuth uncertainty (±45°) allows multiple summer full-Moon nights in 1895.",
+  "Highly stylized Neo-Romantic composition; the provided WikiArt image (256x256 px) is horizontally squashed from the original 93 x 110 cm canvas."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.02815",
+   "what_it_supports": "Nasjonalmuseet record (NG.M.02815): title Måneskinn, date 1895, 93 x 110 cm, Fjugstadskogen near Åsgårdstrand motif, 1895 Kristiania exhibition note."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q18880211",
+   "what_it_supports": "Wikidata record Q18880211 linking NG.M.02815 and Woll M 381."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/%C3%85sg%C3%A5rdstrand",
+   "what_it_supports": "Coordinates and Oslofjord geography of Åsgårdstrand."
+  }
+ ],
+ "why_undatable": "He looked east over the Oslo fjord, but nothing on the far shore fixes the direction, and 15 nights of 1895 fit.",
+ "artist_dates": "1863-1944",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}
