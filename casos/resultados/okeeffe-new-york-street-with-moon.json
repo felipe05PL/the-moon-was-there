@@ -1,0 +1,85 @@
+{
+ "id": "okeeffe-new-york-street-with-moon",
+ "computed_at": "2026-12-24T03:30",
+ "constraint": {
+  "lat": 40.7562,
+  "lon": -73.9754,
+  "start": "1925-01-09",
+  "end": "1925-01-10",
+  "body": "moon",
+  "az": null,
+  "az_tol": 8,
+  "alt": [
+   0,
+   80
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 2,
+ "n_after_clues": 2,
+ "lunations": [
+  [
+   "1925-01-09",
+   "1925-01-10"
+  ]
+ ],
+ "runs": [
+  [
+   "1925-01-09",
+   "1925-01-10",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1925-01-09",
+   "date_julian": "1924-12-27",
+   "lmt_start": "00:00",
+   "lmt_mid": "03:24",
+   "lmt_end": "06:48",
+   "az": 265.7,
+   "alt": 35.97,
+   "sun_alt": -44.5,
+   "phase": 171.7,
+   "illum": 0.99,
+   "minutes": 410,
+   "ut_mid": "1925-01-09T08:19Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1925-01-10",
+   "date_julian": "1924-12-28",
+   "lmt_start": "17:26",
+   "lmt_mid": "00:08",
+   "lmt_end": "06:50",
+   "az": 178.3,
+   "alt": 68.75,
+   "sun_alt": -71.1,
+   "phase": 181.0,
+   "illum": 1.0,
+   "minutes": 806,
+   "ut_mid": "1925-01-10T05:03Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 3,
+  "expected_by_chance": null,
+  "p_at_least_one": null
+ },
+ "years_searched": 0.0,
+ "confidence": "shortlist"
+}

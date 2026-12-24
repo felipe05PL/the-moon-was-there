@@ -1,0 +1,97 @@
+{
+ "id": "north-turtle-pool-1883",
+ "wikidata": "Q119125701",
+ "title": "Moon Reflected in a Turtle Pool, Seychelles",
+ "artist": "Marianne North",
+ "year_text": "1883",
+ "museum": "Marianne North Gallery, Kew",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Marianne_North_(1830-1890)_-_Moon_Reflected_in_a_Turtle_Pool,_Seychelles_-_MN481_-_Marianne_North_Gallery.jpg",
+ "image": {
+  "local": "datos/img/r/north-turtle.jpg",
+  "commons_file": "Marianne North (1830-1890) - Moon Reflected in a Turtle Pool, Seychelles - MN481 - Marianne North Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marianne_North_(1830-1890)_-_Moon_Reflected_in_a_Turtle_Pool,_Seychelles_-_MN481_-_Marianne_North_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Marianne North Gallery, Royal Botanic Gardens, Kew, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A full Moon over the island of Sainte-Anne, mirrored in a pool where turtles were kept for the table. Kew's catalogue says it is the view from Marianne North's window on Mahé. In her memoirs she describes that window, in the last house on the north side of the bay. From there the island covers some twenty degrees of the horizon, which gives both the scale and the direction of the Moon.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright white circular full Moon [311, 77] in a violet-lavender cloudy night or late-twilight sky above a coconut palm frond and a prominent peaked mountainous island across the sea (horizon y=209), casting a bright vertical glitter path on the water and a crisp round reflection inside a rectangular stone coastal turtle pool in the foreground.",
+  "phase": "full"
+ },
+ "source_batch": "R17-nueva-york-varios",
+ "site": {
+  "place": "The last house on the north side of the bay, Victoria, Mahé, Seychelles",
+  "observer": {
+   "lat": -4.6125,
+   "lon": 55.4525,
+   "eye_m": 15
+  },
+  "certainty": "probable",
+  "how_identified": "Kew: view of St Anne's Island from the artist's window at Mahé. Her memoirs put that window in the house of a Mrs E., \"the very last on the north side of the bay\".",
+  "sources": [
+   {
+    "url": "https://images.kew.org/botanical-art/marianne-north/481-moon-reflected-turtle-pool-seychelles-5081290.html",
+    "what_it_supports": "View of St Anne's Island from her window at Mahé"
+   },
+   {
+    "url": "https://archive.org/details/b21782301_0002",
+    "what_it_supports": "Recollections of a Happy Life, volume 2, pages 284 to 309"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   871
+  ],
+  "target": {
+   "x": 747,
+   "y": 185
+  },
+  "horizon_y": 501,
+  "azimuth": 78,
+  "azimuth_err": 8,
+  "how": "On the map, Sainte-Anne runs from 73 to 93 degrees as seen from the north shore of the bay. In the picture it is 492 pixels wide, so 24 pixels make one degree. The Moon is 5 degrees to the right of its northern end and 13 degrees above the sea. Moving the house along the shore changes the direction by up to 8 degrees.",
+  "altitude": 13,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1883-10-13",
+  "end": "1884-02-23",
+  "why": "Her stay in the Seychelles. She sailed to Praslin on 22 October, came back some weeks later, and was at this house for Christmas and New Year. On 7 January she went up to the hills.",
+  "sources": [
+   {
+    "url": "https://archive.org/details/b21782301_0002",
+    "what_it_supports": "Dates of the stay, in her memoirs"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "The exact house is not known, only its place on the bay.",
+  "She does not say when she came back from Praslin, so the full Moon of November is possible but less likely.",
+  "The margins were written down after we had seen a table of the full Moons of those months. They come only from the map, and every full Moon of the stay was tested with the same ones."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://images.kew.org/botanical-art/marianne-north/481-moon-reflected-turtle-pool-seychelles-5081290.html",
+   "what_it_supports": "Painting 481, view from the window at Mahé"
+  },
+  {
+   "url": "https://archive.org/details/b21782301_0002",
+   "what_it_supports": "Recollections of a Happy Life, volume 2"
+  },
+  {
+   "url": "https://www.openstreetmap.org/",
+   "what_it_supports": "Outline of the island (OpenStreetMap contributors, ODbL)"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "headline": "A full Moon between October 1883 and February 1884",
+ "artist_dates": "1830-1890",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

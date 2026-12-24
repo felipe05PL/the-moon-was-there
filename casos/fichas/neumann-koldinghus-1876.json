@@ -1,0 +1,111 @@
+{
+ "id": "neumann-koldinghus-1876",
+ "clues": [
+  {
+   "text": "The big trees on the shore are in full leaf.",
+   "kind": "season",
+   "strength": "strong",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "source": "https://commons.wikimedia.org/wiki/File:Carl_Neumann_-_Aftenstemning_ved_Koldinghus_-_1876.png",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The title says evening. On most of these nights the Moon stood there around midnight or later; before midnight only in early June, July, August and September.",
+  "The picture was surely finished indoors, and nothing says he put the Moon where he saw it.",
+  "The church tower of the town, which should show to the right of the castle from some points of the shore, is missing.",
+  "The margins were written after a first look at the table of full Moons of 1876. They come only from the map."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Carl_Neumann_-_Aftenstemning_ved_Koldinghus_-_1876.png",
+   "what_it_supports": "Signed CN 76; sold at Bruun Rasmussen in 2004"
+  },
+  {
+   "url": "https://lex.dk/Koldinghus",
+   "what_it_supports": "Fire of 1808 and the ruin (in Danish)"
+  }
+ ],
+ "wikidata": "Q136793869",
+ "title": "Evening at Koldinghus",
+ "artist": "Carl Neumann",
+ "artist_dates": "1833-1891",
+ "year_text": "1876",
+ "museum": "Private collection",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Carl_Neumann_-_Aftenstemning_ved_Koldinghus_-_1876.png",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "phase": "full",
+  "why_phase": "A round disc, partly behind a bank of cloud, with its reflection on the lake."
+ },
+ "category": "site",
+ "conf_cap": "shortlist",
+ "image": {
+  "local": "datos/img/r/neumann-koldinghus.jpg",
+  "commons_file": "Carl Neumann - Aftenstemning ved Koldinghus - 1876.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Neumann_-_Aftenstemning_ved_Koldinghus_-_1876.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "summary": "The castle of Koldinghus burned in 1808 and stood as a ruin for generations. Neumann looks across the castle lake from its north side, with the broken tower on the right, just as photographs of 1888 show it. The full Moon hangs almost due south and only ten degrees up. In Denmark a full Moon stays that low in the south only from late spring to the end of summer.",
+ "headline": "A full Moon between May and early September 1876",
+ "site": {
+  "place": "North shore of the castle lake (Slotssøen), Kolding, Denmark",
+  "observer": {
+   "lat": 55.4945,
+   "lon": 9.4748,
+   "eye_m": 3
+  },
+  "certainty": "probable",
+  "how_identified": "Title, and the ruin seen from the same side in stereo photographs of 1888.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Slotssøen_og_Koldinghus,_1888.jpg",
+    "what_it_supports": "The ruin from the north shore, tower on the right"
+   },
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   824
+  ],
+  "target": {
+   "x": 525,
+   "y": 240
+  },
+  "horizon_y": 590,
+  "azimuth": 192,
+  "azimuth_err": 18,
+  "altitude": 10,
+  "altitude_err": 3,
+  "how": "From the north shore the castle covers about 8 degrees on the map. In the picture it is 278 pixels wide, so 34 pixels make one degree. The Moon stands just to the right of the tower, 10 degrees above the far shore. The painter's exact spot on the shore is not known, and that is the margin."
+ },
+ "window": {
+  "start": "1876-01-01",
+  "end": "1876-12-31",
+  "why": "Signed and dated 76. The trees are in full leaf.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Carl_Neumann_-_Aftenstemning_ved_Koldinghus_-_1876.png",
+    "what_it_supports": "Inscription CN 76"
+   }
+  ]
+ },
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

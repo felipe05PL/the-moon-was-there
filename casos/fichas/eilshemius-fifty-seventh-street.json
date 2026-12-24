@@ -1,0 +1,106 @@
+{
+ "id": "eilshemius-fifty-seventh-street",
+ "wikidata": "Q20488185",
+ "title": "Fifty-Seventh Street",
+ "artist": "Louis M. Eilshemius",
+ "year_text": "1908",
+ "museum": "Smithsonian American Art Museum",
+ "page_url": "https://americanart.si.edu/collections/search/artwork/?id=7971",
+ "image": {
+  "local": "datos/img/1280/85/Q20488185.jpg",
+  "commons_file": "Louis M. Eilshemius - Fifty-Seventh Street - 1989.43.2 - Smithsonian American Art Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Louis_M._Eilshemius_-_Fifty-Seventh_Street_-_1989.43.2_-_Smithsonian_American_Art_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "Smithsonian American Art Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Louis Eilshemius painted a tall, moody dusk view looking west-northwest down Manhattan's 57th Street—where he lived at 118 East 57th Street—under a single bright evening star or planet. Because a lone pinpoint star over an entire year has no unique date, no specific buildings calibrate its elevation, and Eilshemius painted in a visionary memory-based style, the painting cannot be dated astronomically.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk",
+  "why_phase": "A single bright white point of light (evening star/planet such as Venus or Jupiter, or a stylized visionary star) sits very high in a dark purple-grey cloudy twilight sky above a golden-yellow sunset afterglow at the far end of a narrow brownstone street canyon. No Moon or constellation pattern is visible."
+ },
+ "source_batch": "R17-nueva-york-varios",
+ "site": {
+  "place": "Near 118 East 57th Street (between Park Avenue and Lexington Avenue), Manhattan, New York",
+  "observer": {
+   "lat": 40.7621,
+   "lon": -73.9693,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Eilshemius lived and worked for decades in his family's brownstone at 118 East 57th Street and painted local neighborhood street and rooftop nocturnes in 1908. The exact block of 57th Street depicted cannot be verified from the generalized dark brownstone silhouettes.",
+  "sources": [
+   {
+    "url": "https://americanart.si.edu/collections/search/artwork/?id=7971",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   3680
+  ],
+  "target": {
+   "x": 389.9,
+   "y": 265.5
+  },
+  "horizon_y": 2986.8,
+  "azimuth": 299.0,
+  "azimuth_err": 15.0,
+  "how": "57th Street follows the Manhattan Commissioners' Plan cross-street grid rotated ~28.9° clockwise from due east-west (~299° looking west-northwest). The bright golden afterglow at the bottom of the street canyon indicates a westward dusk view, though the exact horizontal offset and block are uncertain.",
+  "altitude": 35.0,
+  "altitude_err": 15.0
+ },
+ "window": {
+  "start": "1908-01-01",
+  "end": "1908-12-31",
+  "why": "Dated 1908 by the Smithsonian American Art Museum (acc. no. 1989.43.2, oil on fiberboard); no month or day is documented.",
+  "sources": [
+   {
+    "url": "https://americanart.si.edu/collections/search/artwork/?id=7971",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Museum catalog dates the painting to 1908 (oil on fiberboard, 25 15/16 x 9 1/2 in.).",
+   "source": "https://americanart.si.edu/collections/search/artwork/?id=7971",
+   "supports": {
+    "after": "1908-01-01",
+    "before": "1908-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Eilshemius worked in an idiosyncratic, visionary studio style influenced by Albert Pinkham Ryder rather than strict topographical plein-air recording.",
+   "source": "https://en.wikipedia.org/wiki/Louis_Eilshemius",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Only a single bright point of light (possibly Venus, Jupiter, or an invented evening star) appears, with no Moon or constellation.",
+  "No identifiable individual buildings establish the exact block on 57th Street or the vertical angular scale.",
+  "Eilshemius's elongated format and Ryder-influenced visionary nocturne style strongly suggest poetic studio execution rather than precise sky measurement."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://americanart.si.edu/collections/search/artwork/?id=7971",
+   "what_it_supports": "Title, 1908 date, oil on fiberboard medium, 65.9 x 24.1 cm dimensions, and accession number 1989.43.2 at Smithsonian American Art Museum"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Louis_Eilshemius",
+   "what_it_supports": "Artist biography, visionary/imaginative painting style, and New York career"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Manhattanhenge",
+   "what_it_supports": "57th Street alignment ~28.9° clockwise from E-W (~299° azimuth looking west-northwest)"
+  }
+ ],
+ "why_undatable": "One bright star at dusk above 57th Street, some time in 1908. It could be Venus, but nothing in the street gives a month.",
+ "artist_dates": "1864-1941",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

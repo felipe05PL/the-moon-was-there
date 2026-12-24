@@ -1,0 +1,143 @@
+{
+ "id": "bierstadt-donner-lake-from-the-summit",
+ "wikidata": "Q108695474",
+ "title": "Donner Lake from the Summit",
+ "artist": "Albert Bierstadt",
+ "year_text": "1873",
+ "museum": "New-York Historical Society",
+ "page_url": "https://www.wikidata.org/wiki/Q108695474",
+ "image": {
+  "local": "datos/img/1280/74/Q108695474.jpg",
+  "commons_file": "Donner Lake from the Summit 20080311.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Donner_Lake_from_the_Summit_20080311.jpeg",
+  "licence": "Public domain",
+  "credit": "New-York Historical Society, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Albert Bierstadt painted this monumental 6-by-10-foot canvas in his studio by January 1873 from 1871–1872 sketches made at Donner Pass for railroad magnate Collis P. Huntington. Because the finished exhibition piece dramatizes the Sierra topography and shows a high, diffuse morning Sun that crosses this eastern sky on dozens of mornings each year, it cannot be tied to a specific day.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Bright pale-yellow solar disc high in a golden-yellow morning haze above Donner Lake, with a diffuse vertical glare column descending toward the distant horizon; clearly the morning Sun rather than the Moon."
+ },
+ "source_batch": "R07-america-sol",
+ "site": {
+  "place": "Near Donner Pass summit overlooking Donner Lake, Sierra Nevada, California, USA",
+  "observer": {
+   "lat": 39.31444,
+   "lon": -120.32694,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Elevated eastward view from the Sierra Nevada crest near Donner Pass looking down into the Donner Lake basin with the Central Pacific Railroad snowsheds curving along the mountainside.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Donner_Pass",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   775
+  ],
+  "target": {
+   "x": 495.0,
+   "y": 72.7
+  },
+  "horizon_y": 302.7,
+  "azimuth": 75.0,
+  "azimuth_err": 20.0,
+  "how": "Donner Pass looks toward Donner Lake at ~80 deg and Schallenberger Ridge at ~100 deg; the Sun sits left of the lake axis over the northern ridge (~75 deg), with wide uncertainty from Bierstadt's theatrical studio composition and compressed WikiArt aspect ratio.",
+  "altitude": 20.0,
+  "altitude_err": 10.0,
+  "landmarks_used": [
+   {
+    "name": "Donner Lake (center of lake)",
+    "x": 720.0,
+    "y": 399.6,
+    "height": 1810,
+    "lat": 39.32274,
+    "lon": -120.26519,
+    "source": "https://en.wikipedia.org/wiki/Donner_Lake"
+   },
+   {
+    "name": "Schallenberger Ridge (right flank above lake)",
+    "x": 1140.0,
+    "y": 115.0,
+    "height": 2185,
+    "lat": 39.30713,
+    "lon": -120.27159,
+    "source": "https://en.wikipedia.org/wiki/Donner_Pass"
+   }
+  ]
+ },
+ "window": {
+  "start": "1871-06-01",
+  "end": "1872-12-31",
+  "why": "Bierstadt traveled to California and sketched Donner Pass in 1871-1872 for Collis P. Huntington's commission (preceded by his 1871-1872 oil study View of Donner Lake, California) before unveiling the monumental finished canvas in San Francisco in January 1873.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q108695474",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Albert_Bierstadt",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Central Pacific Railroad timber snowsheds (completed with the transcontinental railroad in 1869) are depicted along the mountainside.",
+   "source": "https://www.wikidata.org/wiki/Q108695474",
+   "supports": {
+    "after": "1869-05-10",
+    "before": "1873-01-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Snow-free slopes and foreground trail point to summer or autumn rather than deep Sierra winter.",
+   "source": "https://www.wikidata.org/wiki/Q108695474",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Monumental 1873 studio synthesis (72 x 120 in, NYHS 1909.16) heavily dramatized from 1871-1872 field studies rather than a single timed sky observation.",
+  "High morning Sun in the east-northeast is non-diagnostic across many spring, summer, and early autumn mornings.",
+  "Provided WikiArt image (256x256) is severely horizontally compressed from the 1.67:1 canvas aspect ratio."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q108695474",
+   "what_it_supports": "Wikidata record for Donner Lake from the Summit (1873, New-York Historical Society, 1909.16)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Albert_Bierstadt",
+   "what_it_supports": "Biographical context for Bierstadt's 1871-1873 California stay and monumental studio landscapes"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Donner_Pass",
+   "what_it_supports": "Geographic coordinates and elevation of Donner Pass (39.31444 N, -120.32694 W, 2151 m)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Donner_Lake",
+   "what_it_supports": "Geographic coordinates and elevation of Donner Lake (39.32274 N, -120.26519 W, 1810 m)"
+  }
+ ],
+ "why_undatable": "A huge studio canvas of 1873, made from sketches of the two years before. The Sun stands high over the pass, its direction is only roughly known, and more than 200 mornings fit.",
+ "artist_dates": "1830-1902",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

@@ -597,6 +597,63 @@
   ]
  },
  {
+  "event": "hudson-fireships-1776",
+  "name": "Fire ships attack Phoenix and Rose",
+  "date": "1776-08-16",
+  "dates": [
+   "1776-08-16"
+  ],
+  "date_original": "1776-08-16",
+  "place": "Hudson River off Yonkers, New York",
+  "lat": 40.94,
+  "lon": -73.91,
+  "hours": [
+   "23:00",
+   "25:00"
+  ],
+  "hours_certainty": "likely",
+  "story": "In the dark, American crews steered burning ships at two British warships anchored in the Hudson. Phoenix was grappled for some minutes but broke free.",
+  "testimony": null,
+  "weather": {
+   "text": "Very dark before the fire ships were lit; they came on a rising tide (modern account).",
+   "source": "https://nyacknewsandviews.com/?p=153757"
+  },
+  "sources": [
+   {
+    "url": "http://dansamericanrevolutionblog.blogspot.com/2015/02/testing-batteries.html",
+    "supports": "about 23:00, anchorage south of Yonkers"
+   },
+   {
+    "url": "https://nyacknewsandviews.com/?p=153757",
+    "supports": "dark night, rising tide"
+   },
+   {
+    "url": "https://founders.archives.gov/documents/Washington/03-06-02-0046",
+    "supports": "Heath's report of the grapple (search result only)"
+   }
+  ],
+  "real_phase": 32.3,
+  "real_text": "waxing crescent, 8% lit; below the horizon during the scene",
+  "real_up_hours": 0.0,
+  "real_alt": null,
+  "paintings": [
+   {
+    "id": "Q52234730",
+    "title": "American Fireships on the Hudson, 16 August 1776",
+    "artist": "Dominic Serres",
+    "year": 1777,
+    "museum": "National Trust",
+    "commons_file": "Dominic Serres (1722-1793) - American Fire Ships on the Hudson, 16 August 1776 - 926826 - National Trust.jpg",
+    "kind": null,
+    "side": null,
+    "painted_text": "No Moon in the picture",
+    "confidence": "sure",
+    "scene": "night",
+    "verdict": "no moon painted"
+   }
+  ]
+ },
+ {
   "event": "delaware-1776",
   "name": "Washington crosses the Delaware",
   "date": "1776-12-25",
@@ -656,6 +713,81 @@
     "confidence": "probable",
     "scene": "unclear",
     "verdict": "no moon painted"
+   }
+  ]
+ },
+ {
+  "event": "belle-poule-1778",
+  "name": "Belle Poule against Arethusa",
+  "date": "1778-06-17",
+  "dates": [
+   "1778-06-17"
+  ],
+  "date_original": "1778-06-17",
+  "place": "Off Plouescat / Goulven bay, northern Brittany",
+  "lat": 48.8,
+  "lon": -4.3,
+  "hours": [
+   "18:30",
+   "23:30"
+  ],
+  "hours_certainty": "documented",
+  "story": "A French and a British frigate fought at close range from early evening until late at night. The British ship lost a mast and drew off, and the battered Belle Poule reached the Breton coast.",
+  "testimony": null,
+  "weather": {
+   "text": "Light breeze at 18:30, barely steerage way; wind rose about 23:00.",
+   "source": "https://www.weihsien-paintings.org/books(other)/MauriceLoir/1778-1789.htm"
+  },
+  "sources": [
+   {
+    "url": "https://www.weihsien-paintings.org/books(other)/MauriceLoir/1778-1789.htm",
+    "supports": "start 18:30, night fell and firing continued, breeze at 23:00"
+   },
+   {
+    "url": "https://fr.wikipedia.org/wiki/Combat_du_17_juin_1778",
+    "supports": "five hours, late into the night, off Goulven bay"
+   },
+   {
+    "url": "https://fr.wikipedia.org/wiki/Belle_Poule_(1765)",
+    "supports": "evening fight, between Plouescat and the Lizard"
+   }
+  ],
+  "real_phase": 267.9,
+  "real_text": "waning half, 52% lit; below the horizon during the scene",
+  "real_up_hours": 0.0,
+  "real_alt": null,
+  "paintings": [
+   {
+    "id": "Q106136198",
+    "title": "Combat de la Belle-Poule contre l'Arethuse, 17 juin 1778",
+    "artist": "Auguste-Louis de Rossel de Cercy",
+    "year": 1789,
+    "museum": "Collections du Musée national de la Marine de Brest",
+    "commons_file": "Combat de la Belle Poule et de l'Aréthusa.jpg",
+    "kind": null,
+    "side": null,
+    "painted_text": "No Moon in the picture",
+    "confidence": "probable",
+    "scene": "dusk",
+    "verdict": "no moon painted"
+   },
+   {
+    "id": "Q28016966",
+    "title": "The Engagement between\" The Arethusa\" and \"La Belle Poule\", 17 June 1778.",
+    "artist": "Francis Swaine",
+    "year": 1780,
+    "museum": "Royal Collection",
+    "commons_file": "Francis Swaine (d. 1782) - The Engagement between\" The Arethusa\" and \"La Belle Poule\", 17 June 1778. - RCIN 405446 - Royal Collection.jpg",
+    "kind": "gibbous",
+    "side": "right",
+    "painted_text": "A gibbous Moon among clouds, left of centre",
+    "confidence": "probable",
+    "scene": "night",
+    "verdict": "contradicts",
+    "failed": [
+     "up"
+    ],
+    "easy": 0.2
    }
   ]
  },
@@ -1005,6 +1137,60 @@
     "verdict": "agrees",
     "failed": [],
     "easy": 0.33
+   }
+  ]
+ },
+ {
+  "event": "trinidad-1797",
+  "name": "Spanish squadron burnt at Chaguaramas",
+  "date": "1797-02-16",
+  "dates": [
+   "1797-02-16"
+  ],
+  "date_original": "1797-02-16",
+  "place": "Chaguaramas Bay, Trinidad",
+  "lat": 10.69,
+  "lon": -61.64,
+  "hours": [
+   "26:00",
+   "30:00"
+  ],
+  "hours_certainty": "documented",
+  "story": "Rather than let them be captured, the Spanish set their own warships on fire in the night. The British watched them burn until daylight and saved one ship of the line.",
+  "testimony": null,
+  "weather": null,
+  "sources": [
+   {
+    "url": "https://www.thegazette.co.uk/London/issue/13995/page/283/data.pdf",
+    "supports": "fire seen at 2 a.m. on the 17th"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Invasion_of_Trinidad_(1797)",
+    "supports": "burned until daylight"
+   },
+   {
+    "url": "https://militarymaps.rct.uk/french-revolutionary-wars-1792-1802/map-of-chaguaramas-1797-chaguaramas-trinidad-and-tobago-10deg4121n-61deg3822w",
+    "supports": "position"
+   }
+  ],
+  "real_phase": 255.5,
+  "real_text": "waning gibbous, 63% lit; up from 23:03 to 11:04",
+  "real_up_hours": 4.0,
+  "real_alt": 65.9,
+  "paintings": [
+   {
+    "id": "Q50894530",
+    "title": "The capture of Trinidad, 17 February 1797",
+    "artist": "Nicholas Pocock",
+    "year": 1800,
+    "museum": "Royal Museums Greenwich",
+    "commons_file": "The capture of Trinidad, 17 February 1797 RMG BHC0494.tiff",
+    "kind": null,
+    "side": null,
+    "painted_text": "No Moon in the picture",
+    "confidence": "sure",
+    "scene": "night",
+    "verdict": "no moon painted"
    }
   ]
  },
@@ -1555,6 +1741,60 @@
   ]
  },
  {
+  "event": "vienna-1809",
+  "name": "French bombardment of Vienna",
+  "date": "1809-05-11",
+  "dates": [
+   "1809-05-11"
+  ],
+  "date_original": "1809-05-11",
+  "place": "Vienna inner city, shelled from the Spittelberg",
+  "lat": 48.206,
+  "lon": 16.365,
+  "hours": [
+   "21:00",
+   "27:00"
+  ],
+  "hours_certainty": "likely",
+  "story": "French howitzers shelled Vienna through the night, causing fires and panic. The city surrendered soon afterwards.",
+  "testimony": null,
+  "weather": null,
+  "sources": [
+   {
+    "url": "https://direno.noe.gv.at/api/object/o:2518/download",
+    "supports": "9 p.m. start, about six hours (search result)"
+   },
+   {
+    "url": "https://www.geschichtewiki.wien.gv.at/Spittelberg",
+    "supports": "howitzers on the Spittelberg"
+   },
+   {
+    "url": "https://www.historyofwar.org/articles/siege_vienna_1809.html",
+    "supports": "twenty howitzers, panic"
+   }
+  ],
+  "real_phase": 331.6,
+  "real_text": "waning crescent, 6% lit; below the horizon during the scene",
+  "real_up_hours": 0.0,
+  "real_alt": null,
+  "paintings": [
+   {
+    "id": "Q134355748",
+    "title": "Bombardement de Vienne, 11 mai 1809",
+    "artist": "Louis Albert Guislain Bacler d'Albe",
+    "year": 1850,
+    "museum": "Palace of Versailles",
+    "commons_file": "Bombardement de Vienne.jpg",
+    "kind": null,
+    "side": null,
+    "painted_text": "No Moon in the picture",
+    "confidence": "probable",
+    "scene": "night",
+    "verdict": "no moon painted"
+   }
+  ]
+ },
+ {
   "event": "soufriere-1812",
   "name": "Eruption of the Soufriere, St Vincent",
   "date": "1812-04-30",
@@ -1805,6 +2045,54 @@
     "confidence": "sure",
     "scene": "night",
     "verdict": "no moon painted"
+   }
+  ]
+ },
+ {
+  "event": "greek-pirate-1825",
+  "name": "A Greek pirate boat is taken",
+  "date": "1825-01-31",
+  "dates": [
+   "1825-01-31"
+  ],
+  "date_original": "1825-01-31",
+  "place": "Channel of Negropont (Euboea), Greece",
+  "lat": 38.4,
+  "lon": 23.7,
+  "hours": [
+   "17:00",
+   "31:00"
+  ],
+  "hours_certainty": "guess",
+  "story": "Boats from two British frigates chased a pair of pirate vessels that had been robbing merchant ships, and boarded them after a hard fight. The letter to the Admiralty gives the day and the place, but not the hour.",
+  "testimony": null,
+  "weather": null,
+  "sources": [
+   {
+    "url": "https://en.wikisource.org/wiki/Royal_Naval_Biography/Hamilton,_Gawen_William",
+    "supports": "31 January 1825, Channel of Negropont, boats of the Cambrian and the Seringapatam"
+   }
+  ],
+  "real_phase": 144.8,
+  "real_text": "waxing gibbous, 91% lit; up from 14:05 to 05:14",
+  "real_up_hours": 12.2,
+  "real_alt": 74.1,
+  "paintings": [
+   {
+    "id": "Q116152485",
+    "title": "The Capture of a Greek Pirate Vessel by boats of the British Navy, 31st January 1825",
+    "artist": "Nicholas Condy",
+    "year": 1850,
+    "museum": null,
+    "commons_file": "Nicholas Condy - The Capture of a Greek Pirate Vessel by boats of the British Navy, 31st January 1825.jpg",
+    "kind": "round",
+    "side": null,
+    "painted_text": "A round Moon in a cloud gap, upper right",
+    "confidence": "sure",
+    "scene": "night",
+    "verdict": "agrees",
+    "failed": [],
+    "easy": 0.27
    }
   ]
  },
@@ -2448,6 +2736,62 @@
   ]
  },
  {
+  "event": "von-der-tann-1850",
+  "name": "Gunboat Von der Tann blows up off Neustadt",
+  "date": "1850-07-20",
+  "dates": [
+   "1850-07-20"
+  ],
+  "date_original": "1850-07-20",
+  "place": "Neustadt bay, grounded off Sierksdorf, Holstein",
+  "lat": 54.08,
+  "lon": 10.79,
+  "hours": [
+   "23:45",
+   "26:00"
+  ],
+  "hours_certainty": "documented",
+  "story": "Chased by Danish warships, the small gunboat ran aground off Neustadt. Her crew set her alight, escaped ashore, and she blew up at about two in the morning. The title of the picture gives 25 July, but a letter written that same morning is dated 21 July.",
+  "testimony": {
+   "text": "A witness on shore saw her arrive shortly before midnight \"bei halber Mondhelle\", in half moonlight.",
+   "source": "https://brema.suub.uni-bremen.de/grenzboten/download/pdf/167213"
+  },
+  "weather": {
+   "text": "Calm, lovely evening; northwest wind earlier in the day.",
+   "source": "https://brema.suub.uni-bremen.de/grenzboten/download/pdf/167213"
+  },
+  "sources": [
+   {
+    "url": "https://brema.suub.uni-bremen.de/grenzboten/download/pdf/167213",
+    "supports": "eyewitness letter: midnight arrival, battle, 2 a.m. explosion"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Von_der_Tann_(gunboat)",
+    "supports": "night of 20/21 July, grounding, fire"
+   }
+  ],
+  "real_phase": 144.7,
+  "real_text": "waxing gibbous, 91% lit; up from 17:12 to 01:42",
+  "real_up_hours": 1.7,
+  "real_alt": 10.4,
+  "paintings": [
+   {
+    "id": "Q116447165",
+    "title": "Den tyske dampskruekanonbåd \"von der Tann\" i brand, 25. juli 1850",
+    "artist": "Vilhelm Melbye",
+    "year": 1855,
+    "museum": "The Museum of National History at Frederiksborg Castle",
+    "commons_file": "Von der Tann i brand 25 juli 1850.jpg",
+    "kind": null,
+    "side": null,
+    "painted_text": "No Moon in the picture",
+    "confidence": "probable",
+    "scene": "dusk",
+    "verdict": "no moon painted"
+   }
+  ]
+ },
+ {
   "event": "sinope-1853",
   "name": "Night after the Battle of Sinop",
   "date": "1853-11-30",
@@ -2512,6 +2856,60 @@
   ]
  },
  {
+  "event": "bath-church-1854",
+  "name": "Burning of the Old South Church, Bath, Maine",
+  "date": "1854-07-06",
+  "dates": [
+   "1854-07-06"
+  ],
+  "date_original": "1854-07-06",
+  "place": "Old South Church, Bath, Maine (town-centre coordinates, approximate)",
+  "lat": 43.91,
+  "lon": -69.82,
+  "hours": [
+   "19:00",
+   "24:00"
+  ],
+  "hours_certainty": "likely",
+  "story": "A crowd stirred up against Catholics broke into the church they were using and set it on fire. John Hilling painted it with the clock on the tower at about ten to nine. The hour may be right, but the Moon is not.",
+  "testimony": null,
+  "weather": null,
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bath,_Maine,_anti-Catholic_riot_of_1854",
+    "supports": "date, late-afternoon march, fire, crowd all night"
+   },
+   {
+    "url": "https://newenglandhistoricalsociety.com/the-angel-gabriel-blows-into-maine-john-sayer-orrs-trail-of-trouble-from-bath-to-boston-and-beyond/",
+    "supports": "Orr's preaching and the crowd (search result)"
+   }
+  ],
+  "real_phase": 135.5,
+  "real_text": "waxing gibbous, 86% lit; up from 15:58 to 01:35",
+  "real_up_hours": 4.8,
+  "real_alt": 25.2,
+  "paintings": [
+   {
+    "id": "Q20188049",
+    "title": "Burning of Old South Church, Bath, Maine",
+    "artist": "John Hilling",
+    "year": 1854,
+    "museum": "National Gallery of Art, Washington",
+    "commons_file": "John Hilling, Burning of Old South Church, Bath, Maine, c. 1854, NGA 45858.jpg",
+    "kind": "crescent",
+    "side": "right",
+    "painted_text": "A crescent Moon in blue gap, upper left",
+    "confidence": "sure",
+    "scene": "night",
+    "verdict": "contradicts",
+    "failed": [
+     "phase"
+    ],
+    "easy": 0.2
+   }
+  ]
+ },
+ {
   "event": "burke-wills-1861",
   "name": "Burke, Wills and King reach the deserted depot",
   "date": "1861-04-21",
@@ -2560,6 +2958,60 @@
     "verdict": "agrees",
     "failed": [],
     "easy": 0.33
+   }
+  ]
+ },
+ {
+  "event": "frederik-vii-1863",
+  "name": "Frederik VII's coffin arrives in Copenhagen",
+  "date": "1863-12-02",
+  "dates": [
+   "1863-12-02"
+  ],
+  "date_original": "1863-12-02",
+  "place": "Nyhavn / harbour to Christiansborg Palace, Copenhagen",
+  "lat": 55.678,
+  "lon": 12.585,
+  "hours": [
+   "16:00",
+   "20:00"
+  ],
+  "hours_certainty": "guess",
+  "story": "The dead king's coffin came home by steamer. It was escorted through the city to Christiansborg Palace to lie in state.",
+  "testimony": null,
+  "weather": null,
+  "sources": [
+   {
+    "url": "http://arslonga.dk/REGENTER_Frederik_7.htm",
+    "supports": "transport on the Slesvig, 2 December"
+   },
+   {
+    "url": "https://www.ellinge.dk/anneksgarden.html",
+    "supports": "guardsman: received at Toejhusbroen, followed to Christiansborg"
+   },
+   {
+    "url": "https://open.smk.dk/artwork/image/KMS1341",
+    "supports": "evening, torches, Nyhavn (search result, picture description)"
+   }
+  ],
+  "real_phase": 261.0,
+  "real_text": "waning half, 58% lit; below the horizon during the scene",
+  "real_up_hours": 0.0,
+  "real_alt": null,
+  "paintings": [
+   {
+    "id": "Q20440905",
+    "title": "Frederik VII's ligfærd d. 2. december 1863",
+    "artist": "Carl Locher",
+    "year": 1889,
+    "museum": "National Gallery of Denmark",
+    "commons_file": "Carl Locher - Frederik VII's ligfærd d. 2. december 1863 - KMS1341 - Statens Museum for Kunst.jpg",
+    "kind": null,
+    "side": null,
+    "painted_text": "No Moon in the picture",
+    "confidence": "probable",
+    "scene": "night",
+    "verdict": "no moon painted"
    }
   ]
  },

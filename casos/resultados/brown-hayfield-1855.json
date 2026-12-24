@@ -1,0 +1,67 @@
+{
+ "id": "brown-hayfield-1855",
+ "computed_at": "2026-12-24T03:14",
+ "constraint": {
+  "lat": 51.59,
+  "lon": -0.23,
+  "start": "1855-07-27",
+  "end": "1855-07-27",
+  "body": "moon",
+  "az": null,
+  "az_tol": 8,
+  "alt": [
+   1.0,
+   15.0
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 1,
+ "n_after_clues": 1,
+ "lunations": [
+  [
+   "1855-07-27"
+  ]
+ ],
+ "runs": [
+  [
+   "1855-07-27",
+   "1855-07-27",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1855-07-27",
+   "date_julian": "1855-07-15",
+   "lmt_start": "19:56",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:42",
+   "az": 154.4,
+   "alt": 6.37,
+   "sun_alt": -6.7,
+   "phase": 160.3,
+   "illum": 0.97,
+   "minutes": 108,
+   "ut_mid": "1855-07-27T20:50Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 1,
+  "expected_by_chance": null,
+  "p_at_least_one": null
+ },
+ "years_searched": 0.0,
+ "confidence": "shortlist"
+}

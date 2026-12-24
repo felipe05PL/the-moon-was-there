@@ -32,6 +32,38 @@
    null,
    "hidden",
    null
+  ],
+  [
+   "B04",
+   "Q106521698",
+   "unclear",
+   null,
+   "none",
+   null
+  ],
+  [
+   "B10",
+   "Q119626750",
+   "hidden",
+   null,
+   "unclear",
+   null
+  ],
+  [
+   "B14",
+   "Q94929327",
+   "unclear",
+   null,
+   "unclear",
+   null
+  ],
+  [
+   "B16",
+   "Q50853606",
+   "unclear",
+   null,
+   "none",
+   null
   ]
  ],
  "labels": {
@@ -1504,6 +1536,96 @@
    "text": "No Moon in the picture",
    "confidence": "sure",
    "number": "151"
+  },
+  "Q50894530": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "B01"
+  },
+  "Q116152485": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "round",
+   "lit_side": null,
+   "where": "high, right",
+   "text": "A round Moon in a cloud gap, upper right",
+   "confidence": "sure",
+   "number": "B02"
+  },
+  "Q52234730": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "sure",
+   "number": "B03"
+  },
+  "Q116447165": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "B06"
+  },
+  "Q20188049": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "crescent",
+   "lit_side": "right",
+   "where": "high, left",
+   "text": "A crescent Moon in blue gap, upper left",
+   "confidence": "sure",
+   "number": "B07"
+  },
+  "Q20440905": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "B08"
+  },
+  "Q106136198": {
+   "scene": "dusk",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "B09"
+  },
+  "Q28016966": {
+   "scene": "night",
+   "moon": "disc",
+   "shape": "gibbous",
+   "lit_side": "right",
+   "where": "high, centre",
+   "text": "A gibbous Moon among clouds, left of centre",
+   "confidence": "probable",
+   "number": "B13"
+  },
+  "Q134355748": {
+   "scene": "night",
+   "moon": "none",
+   "shape": null,
+   "lit_side": null,
+   "where": null,
+   "text": "No Moon in the picture",
+   "confidence": "probable",
+   "number": "B15"
   }
  }
 }

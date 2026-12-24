@@ -1,0 +1,104 @@
+{
+ "id": "homer-searchlight-on-harbor-entrance-santiag",
+ "wikidata": "Q19924223",
+ "title": "Searchlight on Harbor Entrance, Santiago de Cuba",
+ "artist": "Winslow Homer",
+ "year_text": "1902",
+ "museum": "The Metropolitan Museum of Art",
+ "page_url": "https://www.metmuseum.org/art/collection/search/11136",
+ "image": {
+  "local": "datos/img/1280/23/Q19924223.jpg",
+  "commons_file": "Winslow Homer - Searchlight on Harbor Entrance, Santiago de Cuba.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Searchlight_on_Harbor_Entrance,_Santiago_de_Cuba.jpg",
+  "licence": "Public domain",
+  "credit": "The Metropolitan Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Winslow Homer painted this dramatic nocturne in his Maine studio in 1901 by combining his 1885 travel sketches of Morro Castle in Santiago de Cuba with news accounts of U.S. Navy searchlights during the 1898 blockade. Because he never witnessed the wartime scene at night, the half Moon in the upper left is a studio invention rather than an observed sky.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small, crisp white half-to-gibbous Moon [84, 28] lit on the right side peeking through dark night clouds at upper left, visually paired against the bright beam of an electric naval searchlight rising over the harbor entrance below. Pure studio composition: Homer was not in Cuba during the 1898 blockade and combined his 1885 sketches of Morro Castle with 1898 wartime accounts in his Prouts Neck, Maine studio in 1901.",
+  "phase": "half_waxing"
+ },
+ "source_batch": "R17-nueva-york-varios",
+ "site": {
+  "place": "Santísima Trinidad battery, Castillo de San Pedro de la Roca (El Morro), Santiago de Cuba (depicted from 1885 sketches, painted in Maine studio)",
+  "observer": {
+   "lat": 19.9687,
+   "lon": -75.8703,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The Met catalog and Wikipedia identify the stone parapet, garita turret, and antique Spanish cannon as the Santísima Trinidad platform of Morro Castle guarding the entrance to Santiago de Cuba harbor, drawn by Homer during his 1885 trip to Cuba.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Searchlight_on_Harbor_Entrance,_Santiago_de_Cuba",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   761
+  ],
+  "target": {
+   "x": 179.2,
+   "y": 57.3
+  },
+  "horizon_y": 456.2,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1901-01-01",
+  "end": "1902-12-31",
+  "why": "Painted in 1901 (cataloged as 1901/1902 by the Metropolitan Museum of Art, acc. 06.1282) in Maine from Homer's 1885 Cuban sketches combined with 1898 Spanish-American War blockade imagery.",
+  "sources": [
+   {
+    "url": "https://www.metmuseum.org/art/collection/search/11136",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Searchlight_on_Harbor_Entrance,_Santiago_de_Cuba",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Homer sketched Morro Castle in Santiago de Cuba in 1885, never witnessed the 1898 Spanish-American War naval blockade in Cuba, and synthesized the night searchlight and Moon in his Prouts Neck, Maine studio in 1901.",
+   "source": "https://www.metmuseum.org/art/collection/search/11136",
+   "supports": {
+    "after": "1901-01-01",
+    "before": "1902-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio composite executed in Prouts Neck, Maine in 1901 combining 1885 sketches with an 1898 naval blockade Homer did not witness.",
+  "The Moon was added in the studio as a symbolic foil to the modern electric searchlight."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/11136",
+   "what_it_supports": "Title, 1902 date, accession 06.1282, 1885 Cuban sketches and 1898 Spanish-American War searchlight context"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Searchlight_on_Harbor_Entrance,_Santiago_de_Cuba",
+   "what_it_supports": "Identification of the Santísima Trinidad platform at Morro Castle, Santiago de Cuba, and 1901 studio creation from 1885 sketches"
+  }
+ ],
+ "why_undatable": "Homer never saw this night. He put together drawings he had made in Cuba in 1885 and newspaper reports of the blockade of 1898, in his studio in Maine.",
+ "artist_dates": "1836-1910",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

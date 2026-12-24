@@ -1,0 +1,116 @@
+{
+ "id": "inness-spring-blossoms-montclair-new-jersey",
+ "wikidata": "Q19924773",
+ "title": "Spring Blossoms, Montclair, New Jersey",
+ "artist": "George Inness",
+ "year_text": "ca. 1891",
+ "museum": "The Metropolitan Museum of Art",
+ "page_url": "https://www.metmuseum.org/art/collection/search/11234",
+ "image": {
+  "local": "datos/img/1280/73/Q19924773.jpg",
+  "commons_file": "Spring Blossoms, Montclair, New Jersey MET DT98.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Spring_Blossoms,_Montclair,_New_Jersey_MET_DT98.jpg",
+  "licence": "Public domain",
+  "credit": "The Metropolitan Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "George Inness painted this hazy spring orchard in Montclair, New Jersey, with a pale daytime Moon floating above blossoming fruit trees. Because there are no identifiable topographic landmarks to determine compass direction, the year is only approximate (ca. 1891), and Inness's late Tonalist landscapes were poetic studio syntheses from memory, the scene cannot be dated astronomically.",
+ "sky": {
+  "body": "moon",
+  "light": "day",
+  "why_phase": "Faint, pale whitish-grey daytime or twilight Moon [179, 95] high in a hazy soft-blue sky above bare tall trees and a gabled house on the left, beside bright blossoming white and pink fruit trees. The softly scumbled brushwork leaves the exact lunar phase unclear (gibbous or partial disc, slightly brighter along the upper-left limb).",
+  "phase": null
+ },
+ "source_batch": "R17-nueva-york-varios",
+ "site": {
+  "place": "Montclair, New Jersey (near Inness's home and studio around Grove Street and Columbus Avenue)",
+  "observer": {
+   "lat": 40.817,
+   "lon": -74.215,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title places the scene in Montclair, New Jersey, where Inness lived and maintained a studio near Grove Street and Columbus Avenue during his final years; however, the specific orchard and gabled building cannot be pinned to an exact parcel or viewing azimuth.",
+  "sources": [
+   {
+    "url": "https://www.metmuseum.org/art/collection/search/11234",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   856
+  ],
+  "target": {
+   "x": 381.9,
+   "y": 202.8
+  },
+  "horizon_y": 508.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1889-04-01",
+  "end": "1894-05-31",
+  "why": "Dated 'ca. 1891' (signed lower left, date partly illegible) by The Metropolitan Museum of Art; Inness lived in Montclair from 1885 until his death in August 1894, and fruit-tree blossoms in northern New Jersey occur in April-May.",
+  "sources": [
+   {
+    "url": "https://www.metmuseum.org/art/collection/search/11234",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/George_Inness",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Fruit trees in full pink and white spring blossom in Montclair, New Jersey, indicating April or May.",
+   "source": "https://www.metmuseum.org/art/collection/search/11234",
+   "supports": {
+    "months": [
+     4,
+     5
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Met catalog notes this late Montclair work exemplifies Inness's atmospheric, Swedenborgian Tonalist phase, painted away from strict topographical realism in the studio from memory.",
+   "source": "https://www.metmuseum.org/art/collection/search/11234",
+   "supports": {
+    "after": "1889-01-01",
+    "before": "1894-08-03"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No identifiable topographic landmarks exist to determine the observer's exact position or viewing azimuth.",
+  "Soft, scumbled brushwork leaves the Moon's phase indistinct.",
+  "Date is approximate ('ca. 1891') and Inness's late Montclair works were studio compositions painted from memory rather than literal plein-air transcriptions."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/11234",
+   "what_it_supports": "Title, 'ca. 1891' date, oil and crayon/charcoal medium, 73.7 x 114.9 cm dimensions, accession 11.116.4, and Tonalist Montclair context"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/George_Inness",
+   "what_it_supports": "Artist biography (1825-1894), Montclair residence, and late Tonalist studio practice"
+  }
+ ],
+ "why_undatable": "A pale Moon over an orchard in bloom. Inness lived in Montclair for nine springs, the date on the canvas cannot be read, and nothing gives a direction.",
+ "artist_dates": "1825-1894",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}

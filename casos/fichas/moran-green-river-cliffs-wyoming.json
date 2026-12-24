@@ -1,0 +1,124 @@
+{
+ "id": "moran-green-river-cliffs-wyoming",
+ "wikidata": "Q20188880",
+ "title": "Green River Cliffs, Wyoming",
+ "artist": "Thomas Moran",
+ "year_text": "1881",
+ "museum": "National Gallery of Art, Washington",
+ "page_url": "https://www.nga.gov/artworks/82648",
+ "image": {
+  "local": "datos/img/1280/80/Q20188880.jpg",
+  "commons_file": "Thomas Moran, Green River Cliffs, Wyoming, 1881, oil on canvas.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Moran,_Green_River_Cliffs,_Wyoming,_1881,_oil_on_canvas.jpg",
+  "licence": "Public domain",
+  "credit": "National Gallery of Art, Washington, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Thomas Moran painted this large studio panorama in 1881, a decade after his June 1871 visit to Green River, Wyoming, deliberately erasing the railroad boomtown to create an idealized pre-industrial Western scene. Because the glowing low disc and theatrical sunset lighting are studio inventions composed years later from cliff sketches, the sky cannot be dated.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small pale peach-yellow round disc (~10 px diameter) hovering low over the flat left horizon while warm golden light strikes the left (west-facing) faces of Castle Rock and the Palisades; described as a low setting Sun, though its muted pale disc on a cool pink-violet horizon can visually resemble a low Moon."
+ },
+ "source_batch": "R07-america-sol",
+ "site": {
+  "place": "Southwest bank across the Green River facing Castle Rock and Tollgate Rock, Green River, Wyoming, USA",
+  "observer": {
+   "lat": 41.525,
+   "lon": -109.485,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Matches Moran's recurring Green River vantage looking north-northeast across the river toward Tollgate Rock / Palisades (center-left) and Castle Rock (right), though idealized and widened in the studio.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Green_River,_Wyoming",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   509
+  ],
+  "target": {
+   "x": 220.2,
+   "y": 260.9
+  },
+  "horizon_y": 286.5,
+  "azimuth": 315.0,
+  "azimuth_err": 25.0,
+  "how": "From southwest of Green River, Tollgate Rock lies roughly north (~5-20 deg) and Castle Rock east-northeast (~55-75 deg), placing the far-left disc roughly west-northwest (~300-335 deg), but Moran's panoramic studio exaggeration prevents reliable angular measurement.",
+  "altitude": 2.0,
+  "altitude_err": 2.0,
+  "landmarks_used": [
+   {
+    "name": "Castle Rock (prominent banded sandstone butte on right)",
+    "x": 883.2,
+    "y": 71.6,
+    "height": 2016,
+    "lat": 41.5338,
+    "lon": -109.4679,
+    "source": "https://en.wikipedia.org/wiki/Green_River,_Wyoming"
+   },
+   {
+    "name": "Tollgate Rock / Green River Palisades (cliff left of Castle Rock)",
+    "x": 691.2,
+    "y": 173.9,
+    "height": 1965,
+    "lat": 41.5447,
+    "lon": -109.4826,
+    "source": "https://en.wikipedia.org/wiki/Green_River,_Wyoming"
+   }
+  ]
+ },
+ "window": {
+  "start": "1871-06-01",
+  "end": "1881-12-31",
+  "why": "Painted in Moran's studio in 1881 (NGA 2011.2.1), ten years after his first June 1871 stop at Green River on the Hayden Expedition and two years after his 1879 return.",
+  "sources": [
+   {
+    "url": "https://www.nga.gov/artworks/82648",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Thomas_Moran",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Moran deliberately erased the bustling Union Pacific railroad town, tracks, and bridge that stood at Green River in 1871-1881, replacing them with romanticized Native American riders in an idealized pre-industrial studio reconstruction.",
+   "source": "https://www.nga.gov/artworks/82648",
+   "supports": {
+    "after": "1871-06-01",
+    "before": "1881-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio fabrication painted in 1881 from 1871 and 1879 cliff sketches, explicitly erasing the real Green River railroad town and adding invented figures and lighting.",
+  "Panoramic composition stretches and theatricalizes the cliffs and horizon, preventing reliable angular calibration."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nga.gov/artworks/82648",
+   "what_it_supports": "National Gallery of Art catalog record for Green River Cliffs, Wyoming (1881, 2011.2.1, 63.5 x 157.5 cm, idealized studio painting based on 1871 visit)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Thomas_Moran",
+   "what_it_supports": "Moran's 1871 Hayden Expedition and 1879 western travels and studio working method"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Green_River,_Wyoming",
+   "what_it_supports": "Geographic location and coordinates of Green River, Castle Rock (41.5338 N, -109.4679 W), and Tollgate Rock (41.5447 N, -109.4826 W)"
+  }
+ ],
+ "why_undatable": "Moran painted the cliffs in his studio ten years after his first visit and left out the railway town below them. The small disc on the left goes with the scene. It is not a record of one evening.",
+ "artist_dates": "1837-1926",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus"
+}
