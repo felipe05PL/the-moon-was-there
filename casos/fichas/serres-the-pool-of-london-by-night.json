@@ -1,0 +1,121 @@
+{
+ "id": "serres-the-pool-of-london-by-night",
+ "wikidata": "Q52136048",
+ "title": "The Pool of London by Night",
+ "artist": "John Thomas Serres",
+ "year_text": "1779-1825 (Wikidata prints 1802 with those limits)",
+ "museum": "National Trust, Anglesey Abbey, NT 515779",
+ "page_url": "https://www.nationaltrustcollections.org.uk/object/515779",
+ "image": {
+  "local": "datos/img/330/48/Q52136048.jpg",
+  "commons_file": "John Thomas Serres (1759-1825) - The Pool of London by Night - 515779 - National Trust.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Thomas_Serres_(1759-1825)_-_The_Pool_of_London_by_Night_-_515779_-_National_Trust.jpg",
+  "licence": "Public domain",
+  "credit": "National Trust, Anglesey Abbey, NT 515779, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A marine painter shows ships below the Tower of London under a full Moon. It is a composed city view with no known day or year.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Round pale full disc among lit clouds, right of centre.",
+  "phase": "full"
+ },
+ "source_batch": "X5",
+ "site": {
+  "place": "On the Thames above the Custom House, looking east (downstream) to the Tower",
+  "observer": {
+   "lat": 51.5075,
+   "lon": -0.086,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Custom House on the left, White Tower with its four turrets right of it, forest of masts in the Pool; a topographic composition seen from the water.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Tower+of+London+White+Tower",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   330,
+   247
+  ],
+  "target": {
+   "x": 257,
+   "y": 94
+  },
+  "horizon_y": 180,
+  "azimuth": 105,
+  "azimuth_err": 30,
+  "how": "White Tower roughly due east of the assumed spot; Moon drawn about 120 px to its right, field assumed 50-55 deg.",
+  "altitude": 14,
+  "altitude_err": 7,
+  "landmarks_used": [
+   {
+    "name": "Custom House (river front, centre)",
+    "x": 30,
+    "lat": 51.50882,
+    "lon": -0.08237,
+    "source": "https://nominatim.openstreetmap.org/search?q=Custom+House+Lower+Thames+Street"
+   },
+   {
+    "name": "White Tower",
+    "x": 138,
+    "lat": 51.5081,
+    "lon": -0.07609,
+    "source": "https://nominatim.openstreetmap.org/search?q=Tower+of+London+White+Tower"
+   }
+  ]
+ },
+ "window": {
+  "start": "1779-01-01",
+  "end": "1814-02-11",
+  "why": "Assumption: the plain three/four-storey Custom House is taken as Ripley's building, burnt on 12 February 1814, not Laing's colonnaded front of 1817. Lower limit is the National Trust/Wikidata range.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Custom_House,_City_of_London",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q52136048",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Custom House burnt 12 February 1814 (identification of the painted building is our assumption).",
+   "source": "https://en.wikipedia.org/wiki/Custom_House,_City_of_London",
+   "supports": {
+    "before": "1814-02-12"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Decades-wide window: a full Moon there recurs monthly, so no date can be fixed.",
+  "National Trust page returned Page Not Found and Art UK refused access; signature date unread.",
+  "Moon placement is likely pictorial."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nationaltrustcollections.org.uk/object/515779",
+   "what_it_supports": "signature and date range (search summary only)"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q52136048",
+   "what_it_supports": "1802 with limits 1779-1825"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Custom_House,_City_of_London",
+   "what_it_supports": "Custom House history"
+  }
+ ],
+ "why_undatable": "We know the stretch of the Thames, but not the year, and 1,300 nights fit.",
+ "artist_dates": "1759-1825",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

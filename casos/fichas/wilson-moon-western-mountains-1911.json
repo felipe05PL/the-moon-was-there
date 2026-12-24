@@ -1,0 +1,114 @@
+{
+ "id": "wilson-moon-western-mountains-1911",
+ "artist": "Edward Adrian Wilson",
+ "artist_dates": "1872-1912",
+ "museum": "Plate in Scott's Last Expedition, 1913",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Scott%27s_last_expedition_BHL48066061.jpg",
+ "image": {
+  "local": "datos/img/casos/wilson-moon-western-mountains-1911.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Scott%27s_last_expedition_BHL48066061.jpg",
+  "commons_file": "Scott's last expedition BHL48066061.jpg",
+  "licence": "Public domain",
+  "credit": "Scott's Last Expedition, 1913, via Wikimedia Commons"
+ },
+ "title": "Moonlight over the Western Mountains, Looking West from Cape Evans",
+ "year_text": "August 1911",
+ "category": "shortlist",
+ "conf_cap": "shortlist",
+ "headline": "Most likely the morning of 12 August 1911",
+ "summary": "A small round Moon with a yellow glow hangs over the mountains across McMurdo Sound. Wilson wrote \"Aug. 1911, looking West from Cape Evans\" and left the day blank. So close to the Pole the full Moon can go round the sky for days without setting, and it is only low in the west for a few hours. That August a round Moon was there on just three mornings, the 10th, the 11th and the 12th. Scott's diary helps with the rest. On the 11th a blizzard was blowing, and on the 10th the Moon was still too high. The 12th was the first of \"two delightfully calm days\", and it fits best.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "why_phase": "Small round disc",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Cape Evans, Ross Island, Antarctica",
+  "country": "Antarctica",
+  "observer": {
+   "lat": -77.636,
+   "lon": 166.4,
+   "eye_m": 8
+  },
+  "certainty": "sure",
+  "how_identified": "Written on the sheet: looking West from Cape Evans.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Scott%27s_last_expedition_BHL48066061.jpg",
+    "what_it_supports": "Inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   958
+  ],
+  "target": {
+   "x": 395,
+   "y": 310
+  },
+  "horizon_y": 595,
+  "azimuth": 270,
+  "azimuth_err": 30,
+  "altitude": 10,
+  "altitude_err": 8,
+  "how": "He wrote that he was looking west. The Moon is left of the middle, so we allow 30 degrees either way. The mountains across the Sound are only 1 or 2 degrees high, which makes the Moon a few degrees up, but he may have stretched them."
+ },
+ "window": {
+  "start": "1911-08-01",
+  "end": "1911-08-31",
+  "why": "Written on the sheet: August 1911, with the day left blank.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Scott%27s_last_expedition_BHL48066061.jpg",
+    "what_it_supports": "Inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Scott, 11 August 1911: \"The long-expected blizzard came in the night; it is still blowing hard with drift.\"",
+   "source": "https://www.gutenberg.org/ebooks/11579",
+   "independent": true,
+   "supports": {
+    "not_between": [
+     "1911-08-11",
+     "1911-08-11"
+    ]
+   }
+  },
+  {
+   "text": "Scott, 14 August: since Friday's storm \"we have had two delightfully calm days\".",
+   "source": "https://www.gutenberg.org/ebooks/11579",
+   "independent": true
+  },
+  {
+   "text": "Scott, 10 August: the day before, the full Moon opposite the twilight lit the icebergs \"by the yellow lunar light\".",
+   "source": "https://www.gutenberg.org/ebooks/11579",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The direction is only as good as the word \"west\". The free terrain model of Antarctica is too coarse to measure it on the mountains.",
+  "On the 13th, also calm, the Moon was 92% lit and lower. If he painted it rounder than it was, that morning is possible too.",
+  "He often worked up his pencil notes into watercolours days later."
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Scott%27s_last_expedition_BHL48066061.jpg",
+   "what_it_supports": "Inscription and image",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.gutenberg.org/ebooks/11579",
+   "what_it_supports": "Weather and Moon in August 1911",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude"
+}

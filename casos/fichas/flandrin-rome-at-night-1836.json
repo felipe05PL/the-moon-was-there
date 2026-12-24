@@ -1,0 +1,149 @@
+{
+ "id": "flandrin-rome-at-night-1836",
+ "wikidata": null,
+ "title": "View of Rome at Night",
+ "artist": "Hippolyte Flandrin",
+ "year_text": "1836",
+ "museum": "Städel Museum, Frankfurt am Main",
+ "page_url": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+ "image": {
+  "local": "datos/img/pal/staedview-of-rome-at-night.jpg",
+  "commons_file": "",
+  "page": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+  "licence": "Public domain",
+  "credit": "Städel Museum, Frankfurt am Main"
+ },
+ "category": "shortlist",
+ "summary": "Hippolyte Flandrin was living at the Villa Medici, the French Academy in Rome, when he made this watercolour. He wrote on it where he stood, on the loggia, and the year. The tower on the left is on the Capitol and the dome is the Gesù, so he was looking south. On 29 August 1836 he told a friend in a letter that \"the other evening\", before going to bed, he had taken a chair out to the loggia to enjoy the city by moonlight, with the light behind the buildings. The Moon was full on the 26th. Late in the evening on those nights it stood exactly there, in the south behind the rooftops, but at least 20 degrees up and not 6.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Whitish round disc behind thin cloud bands, upper left; city silhouetted against a lighter lower sky. Museum indexes it as full moon.",
+  "phase": "full"
+ },
+ "source_batch": "X5",
+ "site": {
+  "place": "Loggia of the Villa Medici, Rome",
+  "observer": {
+   "lat": 41.9083,
+   "lon": 12.4825,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Inscribed by the artist 'de la Loge de la Villa Medicis / Hte Flandrin. Rome. 1836.'",
+  "sources": [
+   {
+    "url": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   900,
+   563
+  ],
+  "target": {
+   "x": 162,
+   "y": 58
+  },
+  "horizon_y": 278,
+  "azimuth": 176,
+  "azimuth_err": 20,
+  "how": "The tower of the Palazzo Senatorio, the dome of the Gesù and the column of Marcus Aurelius give the direction and the scale. The Moon is just left of the tower, almost due south.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ],
+  "landmarks_used": [
+   {
+    "name": "Campidoglio, tower of Palazzo Senatorio (identification by bearing fit)",
+    "x": 225,
+    "lat": 41.89291,
+    "lon": 12.48335,
+    "source": "https://nominatim.openstreetmap.org/search?q=Palazzo+Senatorio+Roma"
+   },
+   {
+    "name": "Dome of the Gesu (identification by bearing fit)",
+    "x": 693,
+    "lat": 41.89588,
+    "lon": 12.47982,
+    "source": "https://nominatim.openstreetmap.org/search?q=Chiesa+del+Gesu+Roma"
+   },
+   {
+    "name": "Column of Marcus Aurelius (identification by bearing fit)",
+    "x": 862,
+    "lat": 41.90085,
+    "lon": 12.47999,
+    "source": "https://nominatim.openstreetmap.org/search?q=Colonna+di+Marco+Aurelio+Roma"
+   }
+  ]
+ },
+ "window": {
+  "start": "1836-01-01",
+  "end": "1836-12-31",
+  "why": "Dated 1836; he was a pensioner at the Villa Medici all year (autumn fever; in Albano 2-18 December).",
+  "sources": [
+   {
+    "url": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.mba-lyon.fr/sites/mba/files/medias/images/2021-03/Chronologie_Freres_Flandrin.pdf",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://archive.org/details/lettresetpense00flanuoft",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\".",
+   "source": "https://archive.org/details/lettresetpense00flanuoft",
+   "supports": {
+    "after": "1836-08-20",
+    "before": "1836-08-29"
+   },
+   "independent": true
+  },
+  {
+   "text": "Signed: \"de la Loge de la Villa Medicis, Hte Flandrin. Rome. 1836\"",
+   "source": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+   "independent": true
+  },
+  {
+   "text": "He spent 2 to 18 December 1836 in Albano.",
+   "source": "https://www.mba-lyon.fr/sites/mba/files/medias/images/2021-03/Chronologie_Freres_Flandrin.pdf",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The letter does not mention a watercolour. Without it, every full Moon of 1836 is possible.",
+  "He painted the Moon about 6 degrees above the horizon. In the south of Rome it never got lower than 20 degrees that year.",
+  "The last figure of the year is small. The museum reads 1836.",
+  "We take \"the other evening\" to mean the nine days before the letter. That is our assumption."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+   "what_it_supports": "inscription, date, full-moon index"
+  },
+  {
+   "url": "https://archive.org/details/lettresetpense00flanuoft",
+   "what_it_supports": "Delaborde 1865, letter of 29 August 1836"
+  },
+  {
+   "url": "https://www.mba-lyon.fr/sites/mba/files/medias/images/2021-03/Chronologie_Freres_Flandrin.pdf",
+   "what_it_supports": "Flandrin chronology 1836"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1809-1864",
+ "inventory": "16722 Z",
+ "headline": "The nights of 24 to 27 August 1836, if his letter is about this evening",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

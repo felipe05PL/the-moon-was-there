@@ -1,0 +1,57 @@
+{
+ "written_at": "2026-12-24 before calculation",
+ "work": "Nansen, The Waning Polar Day, printed date 22 September 1893, pastel, Farthest North (1897)",
+ "drawn": "One thin pale curved stroke at the upper left, about 13 px wide x 33 px high on an 869 px plate, bulging to the lower left, open to the upper right. It reads as a very thin crescent with its bright side at about 235-250 degrees (left, slightly down). Red and yellow glow along the whole horizon, strongest left of centre; dark water or ice below. No Sun.",
+ "doubt": "The caption says the original was injured by damp. The stroke could be a scratch, but it has a clean crescent curve.",
+ "verdict_waning_polar_day": "The crescent-like stroke is NOT in another copy of the same plate (Harper edition, Project Gutenberg scan). It is a scratch on one scan, not the Moon. Discarded.",
+ "halo_plates": {
+  "written_at": "2026-12-24 20:05, before computing any altitude",
+  "rule": "The ring and the mock moons are 22 degrees from the Moon. Altitude = (horizon y - Moon y) / ring radius x 22. Margin fixed now: 4 degrees (hand drawing). All show a round Moon.",
+  "images": "Project Gutenberg 30197 and 34120, 720 px wide",
+  "VIII": {
+   "printed": "1893-11-22",
+   "moon": [
+    332,
+    208
+   ],
+   "horizon": 252,
+   "ring_radius": 271
+  },
+  "IX": {
+   "printed": "1893-11-22",
+   "moon": [
+    341,
+    215
+   ],
+   "horizon": 306,
+   "ring_radius": 190
+  },
+  "X": {
+   "printed": "1893-11-24",
+   "moon": [
+    345,
+    203
+   ],
+   "horizon": 307,
+   "ring_radius": 150
+  },
+  "XI": {
+   "printed": "1893-11-24",
+   "moon": [
+    345,
+    200
+   ],
+   "horizon": 317,
+   "ring_radius": 165
+  },
+  "XII": {
+   "printed": "November 1893",
+   "moon": [
+    370,
+    264
+   ],
+   "horizon": 305,
+   "ring_radius": 262
+  }
+ }
+}

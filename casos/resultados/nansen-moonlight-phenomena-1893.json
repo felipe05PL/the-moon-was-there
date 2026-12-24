@@ -1,0 +1,85 @@
+{
+ "id": "nansen-moonlight-phenomena-1893",
+ "computed_at": "2026-12-24T20:01",
+ "constraint": {
+  "lat": 78.2,
+  "lon": 138.5,
+  "start": "1893-11-01",
+  "end": "1893-11-30",
+  "body": "moon",
+  "az": null,
+  "az_tol": 4,
+  "alt": [
+   -0.5,
+   9.4
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 2,
+ "n_after_clues": 2,
+ "lunations": [
+  [
+   "1893-11-22",
+   "1893-11-23"
+  ]
+ ],
+ "runs": [
+  [
+   "1893-11-22",
+   "1893-11-23",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1893-11-22",
+   "date_julian": "1893-11-10",
+   "lmt_start": "05:00",
+   "lmt_mid": "09:42",
+   "lmt_end": "14:24",
+   "az": 354.0,
+   "alt": 2.4,
+   "sun_alt": -9.4,
+   "phase": 155.8,
+   "illum": 0.96,
+   "minutes": 566,
+   "ut_mid": "1893-11-22T00:28Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1893-11-23",
+   "date_julian": "1893-11-11",
+   "lmt_start": "08:48",
+   "lmt_mid": "10:46",
+   "lmt_end": "12:42",
+   "az": 355.9,
+   "alt": 8.09,
+   "sun_alt": -8.4,
+   "phase": 170.3,
+   "illum": 0.99,
+   "minutes": 236,
+   "ut_mid": "1893-11-23T01:32Z",
+   "fit": 0.74,
+   "clues_for": [],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 3,
+  "expected_by_chance": null,
+  "p_at_least_one": null
+ },
+ "years_searched": 0.08,
+ "confidence": "shortlist"
+}

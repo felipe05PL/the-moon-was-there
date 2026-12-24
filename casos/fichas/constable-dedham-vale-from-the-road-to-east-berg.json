@@ -1,0 +1,108 @@
+{
+ "id": "constable-dedham-vale-from-the-road-to-east-berg",
+ "wikidata": "Q104774657",
+ "title": "Dedham Vale from the Road to East Bergholt, Sunset",
+ "artist": "John Constable",
+ "year_text": "1810",
+ "museum": "Clark Art Institute, 2007.8.21",
+ "page_url": "https://clarkart.edu/artpiece/detail/Dedham-Vale-from-the-Road-to-East-Bergholt,-Su-(1)",
+ "image": {
+  "local": "datos/img/500/57/Q104774657.jpg",
+  "commons_file": "John Constable - Dedham Vale from the Road to East Bergholt, Sunset - 2007.8.21 - Clark Art Institute.tiff",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Constable_-_Dedham_Vale_from_the_Road_to_East_Bergholt,_Sunset_-_2007.8.21_-_Clark_Art_Institute.tiff",
+  "licence": "Public domain",
+  "credit": "Clark Art Institute, 2007.8.21, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Constable sketched the evening over his home valley in 1810, preparing a larger painting. The Sun gives a direction and season at best, not a day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Pale glow with a faint round core behind haze, low over the far horizon; no crisp disc."
+ },
+ "source_batch": "X5",
+ "site": {
+  "place": "Road from East Bergholt towards Flatford, near Fen Lane, looking west over Dedham Vale",
+  "observer": {
+   "lat": 51.9647,
+   "lon": 1.015,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title; the East Bergholt Society places the related 1811 'Dedham Vale: Morning' at the Fen Lane junction looking west. Coordinates are approximate (Flatford Road).",
+  "sources": [
+   {
+    "url": "https://www.ebsoc.org.uk/?p=1582",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   289
+  ],
+  "target": {
+   "x": 212,
+   "y": 112
+  },
+  "horizon_y": 173,
+  "azimuth": 265,
+  "azimuth_err": 30,
+  "how": "Westward view along the Stour valley (bearing to Dedham church from there about 246 deg); no landmark securely identified in the small image.",
+  "altitude": 8,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1810-05-01",
+  "end": "1810-11-15",
+  "why": "Dated 1810; Constable usually spent summers at East Bergholt and a dated Stour sketch places him there on 27 September 1810. Limits are an assumption.",
+  "sources": [
+   {
+    "url": "https://clarkart.edu/artpiece/detail/Dedham-Vale-from-the-Road-to-East-Bergholt,-Su-(1)",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://digital.nga.gov.au/archive/exhibition/constable/detail.cfm%3firn=145034.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture).",
+   "source": "https://clarkart.edu/artpiece/detail/Dedham-Vale-from-the-Road-to-East-Bergholt,-Su-(1)",
+   "supports": {
+    "months": [
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The Clark's pages answered HTTP 402 and were not read; details come from search summaries.",
+  "Back of the canvas not seen; no day or month found.",
+  "Viewpoint transferred from the related painting."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://clarkart.edu/artpiece/detail/Dedham-Vale-from-the-Road-to-East-Bergholt,-Su-(1)",
+   "what_it_supports": "date, title, preparatory sketch (search summary)"
+  },
+  {
+   "url": "https://www.ebsoc.org.uk/?p=1582",
+   "what_it_supports": "viewpoint of the 1811 painting (search summary)"
+  },
+  {
+   "url": "https://digital.nga.gov.au/archive/exhibition/constable/detail.cfm%3firn=145034.html",
+   "what_it_supports": "sketch dated 27 September 1810 (search summary)"
+  }
+ ],
+ "why_undatable": "Constable looked west along the road at sunset, in 1810. The direction is good to 30 degrees, and that leaves August, September and October.",
+ "artist_dates": "1776-1837",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

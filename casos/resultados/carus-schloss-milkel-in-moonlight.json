@@ -1,0 +1,2281 @@
+{
+ "id": "carus-schloss-milkel-in-moonlight",
+ "computed_at": "2026-12-24T19:52",
+ "constraint": {
+  "lat": 51.2998,
+  "lon": 14.46,
+  "start": "1833-01-01",
+  "end": "1835-12-31",
+  "body": "moon",
+  "az": 75,
+  "az_tol": 45,
+  "alt": [
+   0,
+   60
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 112,
+ "n_after_clues": 41,
+ "lunations": [
+  [
+   "1833-09-01"
+  ],
+  [
+   "1833-09-27",
+   "1833-09-28",
+   "1833-09-29",
+   "1833-09-30"
+  ],
+  [
+   "1833-10-26",
+   "1833-10-27",
+   "1833-10-28",
+   "1833-10-29",
+   "1833-10-30"
+  ],
+  [
+   "1833-11-25",
+   "1833-11-26",
+   "1833-11-27",
+   "1833-11-28"
+  ],
+  [
+   "1834-09-16",
+   "1834-09-17",
+   "1834-09-18",
+   "1834-09-19"
+  ],
+  [
+   "1834-10-15",
+   "1834-10-16",
+   "1834-10-17",
+   "1834-10-18",
+   "1834-10-19"
+  ],
+  [
+   "1834-11-14",
+   "1834-11-15",
+   "1834-11-16",
+   "1834-11-17",
+   "1834-11-18"
+  ],
+  [
+   "1835-09-06",
+   "1835-09-07",
+   "1835-09-08"
+  ],
+  [
+   "1835-10-04",
+   "1835-10-05",
+   "1835-10-06",
+   "1835-10-07",
+   "1835-10-08"
+  ],
+  [
+   "1835-11-03",
+   "1835-11-04",
+   "1835-11-05",
+   "1835-11-06",
+   "1835-11-07"
+  ]
+ ],
+ "runs": [
+  [
+   "1833-09-01",
+   "1833-09-01",
+   1
+  ],
+  [
+   "1833-09-27",
+   "1833-09-30",
+   4
+  ],
+  [
+   "1833-10-26",
+   "1833-10-30",
+   5
+  ],
+  [
+   "1833-11-25",
+   "1833-11-28",
+   4
+  ],
+  [
+   "1834-09-16",
+   "1834-09-19",
+   4
+  ],
+  [
+   "1834-10-15",
+   "1834-10-19",
+   5
+  ],
+  [
+   "1834-11-14",
+   "1834-11-18",
+   5
+  ],
+  [
+   "1835-09-06",
+   "1835-09-08",
+   3
+  ],
+  [
+   "1835-10-04",
+   "1835-10-08",
+   5
+  ],
+  [
+   "1835-11-03",
+   "1835-11-07",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1834-11-18",
+   "date_julian": "1834-11-06",
+   "lmt_start": "17:24",
+   "lmt_mid": "20:20",
+   "lmt_end": "23:14",
+   "az": 82.6,
+   "alt": 24.06,
+   "sun_alt": -38.4,
+   "phase": 206.3,
+   "illum": 0.95,
+   "minutes": 352,
+   "ut_mid": "1834-11-18T19:22Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-11-07",
+   "date_julian": "1835-10-26",
+   "lmt_start": "17:22",
+   "lmt_mid": "20:14",
+   "lmt_end": "23:04",
+   "az": 83.3,
+   "alt": 23.84,
+   "sun_alt": -35.4,
+   "phase": 205.7,
+   "illum": 0.95,
+   "minutes": 344,
+   "ut_mid": "1835-11-07T19:16Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-11-28",
+   "date_julian": "1833-11-16",
+   "lmt_start": "17:04",
+   "lmt_mid": "19:52",
+   "lmt_end": "22:40",
+   "az": 83.8,
+   "alt": 23.24,
+   "sun_alt": -35.3,
+   "phase": 198.4,
+   "illum": 0.97,
+   "minutes": 338,
+   "ut_mid": "1833-11-28T18:54Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-11-17",
+   "date_julian": "1834-11-05",
+   "lmt_start": "16:52",
+   "lmt_mid": "19:34",
+   "lmt_end": "22:16",
+   "az": 85.1,
+   "alt": 22.83,
+   "sun_alt": -31.2,
+   "phase": 194.7,
+   "illum": 0.98,
+   "minutes": 326,
+   "ut_mid": "1834-11-17T18:36Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-11-27",
+   "date_julian": "1833-11-15",
+   "lmt_start": "16:42",
+   "lmt_mid": "19:10",
+   "lmt_end": "21:38",
+   "az": 87.9,
+   "alt": 23.37,
+   "sun_alt": -28.7,
+   "phase": 185.6,
+   "illum": 1.0,
+   "minutes": 298,
+   "ut_mid": "1833-11-27T18:12Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-11-06",
+   "date_julian": "1835-10-25",
+   "lmt_start": "17:06",
+   "lmt_mid": "19:38",
+   "lmt_end": "22:08",
+   "az": 87.7,
+   "alt": 22.95,
+   "sun_alt": -29.7,
+   "phase": 194.6,
+   "illum": 0.98,
+   "minutes": 304,
+   "ut_mid": "1835-11-06T18:40Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-10-30",
+   "date_julian": "1833-10-18",
+   "lmt_start": "17:54",
+   "lmt_mid": "20:22",
+   "lmt_end": "22:48",
+   "az": 88.8,
+   "alt": 21.28,
+   "sun_alt": -34.6,
+   "phase": 205.3,
+   "illum": 0.95,
+   "minutes": 296,
+   "ut_mid": "1833-10-30T19:24Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-11-16",
+   "date_julian": "1834-11-04",
+   "lmt_start": "16:52",
+   "lmt_mid": "19:06",
+   "lmt_end": "21:18",
+   "az": 91.1,
+   "alt": 23.18,
+   "sun_alt": -26.7,
+   "phase": 183.4,
+   "illum": 1.0,
+   "minutes": 268,
+   "ut_mid": "1834-11-16T18:08Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-11-26",
+   "date_julian": "1833-11-14",
+   "lmt_start": "16:44",
+   "lmt_mid": "18:40",
+   "lmt_end": "20:36",
+   "az": 94.5,
+   "alt": 24.02,
+   "sun_alt": -23.9,
+   "phase": 173.2,
+   "illum": 1.0,
+   "minutes": 234,
+   "ut_mid": "1833-11-26T17:42Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-11-05",
+   "date_julian": "1835-10-24",
+   "lmt_start": "17:08",
+   "lmt_mid": "19:10",
+   "lmt_end": "21:10",
+   "az": 93.7,
+   "alt": 22.28,
+   "sun_alt": -25.1,
+   "phase": 183.6,
+   "illum": 1.0,
+   "minutes": 244,
+   "ut_mid": "1835-11-05T18:12Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-10-19",
+   "date_julian": "1834-10-07",
+   "lmt_start": "18:00",
+   "lmt_mid": "20:14",
+   "lmt_end": "22:28",
+   "az": 91.3,
+   "alt": 19.64,
+   "sun_alt": -30.1,
+   "phase": 203.0,
+   "illum": 0.96,
+   "minutes": 270,
+   "ut_mid": "1834-10-19T19:16Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-10-29",
+   "date_julian": "1833-10-17",
+   "lmt_start": "17:30",
+   "lmt_mid": "19:38",
+   "lmt_end": "21:46",
+   "az": 92.4,
+   "alt": 19.0,
+   "sun_alt": -27.8,
+   "phase": 193.1,
+   "illum": 0.99,
+   "minutes": 258,
+   "ut_mid": "1833-10-29T18:40Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-11-15",
+   "date_julian": "1834-11-03",
+   "lmt_start": "16:54",
+   "lmt_mid": "18:38",
+   "lmt_end": "20:22",
+   "az": 97.2,
+   "alt": 22.53,
+   "sun_alt": -22.1,
+   "phase": 172.2,
+   "illum": 1.0,
+   "minutes": 210,
+   "ut_mid": "1834-11-15T17:40Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-11-25",
+   "date_julian": "1833-11-13",
+   "lmt_start": "16:44",
+   "lmt_mid": "18:10",
+   "lmt_end": "19:36",
+   "az": 101.0,
+   "alt": 23.5,
+   "sun_alt": -19.1,
+   "phase": 161.1,
+   "illum": 0.97,
+   "minutes": 174,
+   "ut_mid": "1833-11-25T17:12Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-10-08",
+   "date_julian": "1835-09-26",
+   "lmt_start": "18:18",
+   "lmt_mid": "20:20",
+   "lmt_end": "22:22",
+   "az": 94.0,
+   "alt": 18.38,
+   "sun_alt": -27.1,
+   "phase": 203.4,
+   "illum": 0.96,
+   "minutes": 246,
+   "ut_mid": "1835-10-08T19:22Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-11-04",
+   "date_julian": "1835-10-23",
+   "lmt_start": "17:10",
+   "lmt_mid": "18:42",
+   "lmt_end": "20:14",
+   "az": 99.9,
+   "alt": 20.76,
+   "sun_alt": -20.5,
+   "phase": 172.5,
+   "illum": 1.0,
+   "minutes": 186,
+   "ut_mid": "1835-11-04T17:44Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-10-18",
+   "date_julian": "1834-10-06",
+   "lmt_start": "17:44",
+   "lmt_mid": "19:38",
+   "lmt_end": "21:32",
+   "az": 95.6,
+   "alt": 17.22,
+   "sun_alt": -24.5,
+   "phase": 191.9,
+   "illum": 0.99,
+   "minutes": 230,
+   "ut_mid": "1834-10-18T18:40Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-10-28",
+   "date_julian": "1833-10-16",
+   "lmt_start": "17:22",
+   "lmt_mid": "19:06",
+   "lmt_end": "20:48",
+   "az": 98.1,
+   "alt": 17.66,
+   "sun_alt": -22.6,
+   "phase": 181.2,
+   "illum": 1.0,
+   "minutes": 208,
+   "ut_mid": "1833-10-28T18:08Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-11-14",
+   "date_julian": "1834-11-02",
+   "lmt_start": "16:56",
+   "lmt_mid": "18:12",
+   "lmt_end": "19:26",
+   "az": 103.6,
+   "alt": 21.34,
+   "sun_alt": -17.9,
+   "phase": 161.1,
+   "illum": 0.97,
+   "minutes": 152,
+   "ut_mid": "1834-11-14T17:14Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-10-07",
+   "date_julian": "1835-09-25",
+   "lmt_start": "18:04",
+   "lmt_mid": "19:46",
+   "lmt_end": "21:26",
+   "az": 98.9,
+   "alt": 15.57,
+   "sun_alt": -21.9,
+   "phase": 192.1,
+   "illum": 0.99,
+   "minutes": 204,
+   "ut_mid": "1835-10-07T18:48Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-09-30",
+   "date_julian": "1833-09-18",
+   "lmt_start": "18:44",
+   "lmt_mid": "20:22",
+   "lmt_end": "21:58",
+   "az": 99.6,
+   "alt": 14.76,
+   "sun_alt": -24.7,
+   "phase": 200.6,
+   "illum": 0.97,
+   "minutes": 196,
+   "ut_mid": "1833-09-30T19:24Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-10-17",
+   "date_julian": "1834-10-05",
+   "lmt_start": "17:42",
+   "lmt_mid": "19:10",
+   "lmt_end": "20:38",
+   "az": 101.3,
+   "alt": 15.41,
+   "sun_alt": -19.9,
+   "phase": 180.8,
+   "illum": 1.0,
+   "minutes": 178,
+   "ut_mid": "1834-10-17T18:12Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-11-03",
+   "date_julian": "1835-10-22",
+   "lmt_start": "17:12",
+   "lmt_mid": "18:16",
+   "lmt_end": "19:18",
+   "az": 106.4,
+   "alt": 18.89,
+   "sun_alt": -16.1,
+   "phase": 161.2,
+   "illum": 0.97,
+   "minutes": 128,
+   "ut_mid": "1835-11-03T17:18Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-10-27",
+   "date_julian": "1833-10-15",
+   "lmt_start": "17:22",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:52",
+   "az": 104.3,
+   "alt": 16.24,
+   "sun_alt": -17.9,
+   "phase": 169.6,
+   "illum": 0.99,
+   "minutes": 152,
+   "ut_mid": "1833-10-27T17:40Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-09-19",
+   "date_julian": "1834-09-07",
+   "lmt_start": "19:06",
+   "lmt_mid": "20:28",
+   "lmt_end": "21:48",
+   "az": 103.0,
+   "alt": 12.34,
+   "sun_alt": -21.2,
+   "phase": 200.2,
+   "illum": 0.97,
+   "minutes": 164,
+   "ut_mid": "1834-09-19T19:30Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-09-29",
+   "date_julian": "1833-09-17",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:44",
+   "lmt_end": "21:02",
+   "az": 103.5,
+   "alt": 11.61,
+   "sun_alt": -18.9,
+   "phase": 189.0,
+   "illum": 0.99,
+   "minutes": 158,
+   "ut_mid": "1833-09-29T18:46Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-10-06",
+   "date_julian": "1835-09-24",
+   "lmt_start": "18:06",
+   "lmt_mid": "19:18",
+   "lmt_end": "20:28",
+   "az": 105.0,
+   "alt": 13.25,
+   "sun_alt": -17.3,
+   "phase": 180.6,
+   "illum": 1.0,
+   "minutes": 144,
+   "ut_mid": "1835-10-06T18:20Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-10-16",
+   "date_julian": "1834-10-04",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:44",
+   "az": 107.3,
+   "alt": 13.51,
+   "sun_alt": -15.5,
+   "phase": 169.7,
+   "illum": 0.99,
+   "minutes": 122,
+   "ut_mid": "1834-10-16T17:46Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-10-26",
+   "date_julian": "1833-10-14",
+   "lmt_start": "17:24",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:56",
+   "az": 110.2,
+   "alt": 14.39,
+   "sun_alt": -13.2,
+   "phase": 158.1,
+   "illum": 0.96,
+   "minutes": 94,
+   "ut_mid": "1833-10-26T17:12Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-09-01",
+   "date_julian": "1833-08-20",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:18",
+   "az": 101.0,
+   "alt": 5.51,
+   "sun_alt": -16.2,
+   "phase": 207.7,
+   "illum": 0.94,
+   "minutes": 78,
+   "ut_mid": "1833-09-01T19:42Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-09-08",
+   "date_julian": "1835-08-27",
+   "lmt_start": "19:30",
+   "lmt_mid": "20:36",
+   "lmt_end": "21:42",
+   "az": 106.4,
+   "alt": 9.85,
+   "sun_alt": -18.0,
+   "phase": 200.1,
+   "illum": 0.97,
+   "minutes": 134,
+   "ut_mid": "1835-09-08T19:38Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-09-18",
+   "date_julian": "1834-09-06",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:54",
+   "az": 107.0,
+   "alt": 8.95,
+   "sun_alt": -15.9,
+   "phase": 189.0,
+   "illum": 0.99,
+   "minutes": 126,
+   "ut_mid": "1834-09-18T18:54Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-09-28",
+   "date_julian": "1833-09-16",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:16",
+   "lmt_end": "20:08",
+   "az": 109.1,
+   "alt": 9.78,
+   "sun_alt": -14.3,
+   "phase": 177.7,
+   "illum": 1.0,
+   "minutes": 106,
+   "ut_mid": "1833-09-28T18:18Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-10-05",
+   "date_julian": "1835-09-23",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:32",
+   "az": 111.2,
+   "alt": 10.73,
+   "sun_alt": -12.7,
+   "phase": 168.9,
+   "illum": 0.99,
+   "minutes": 86,
+   "ut_mid": "1835-10-05T17:52Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-10-15",
+   "date_julian": "1834-10-03",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:50",
+   "az": 113.3,
+   "alt": 11.44,
+   "sun_alt": -11.1,
+   "phase": 158.6,
+   "illum": 0.97,
+   "minutes": 66,
+   "ut_mid": "1834-10-15T17:20Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-09-07",
+   "date_julian": "1835-08-26",
+   "lmt_start": "19:16",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:42",
+   "az": 111.2,
+   "alt": 6.36,
+   "sun_alt": -12.9,
+   "phase": 188.1,
+   "illum": 1.0,
+   "minutes": 88,
+   "ut_mid": "1835-09-07T19:02Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-09-27",
+   "date_julian": "1833-09-15",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:14",
+   "az": 114.9,
+   "alt": 8.26,
+   "sun_alt": -10.0,
+   "phase": 166.5,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1833-09-27T17:52Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-09-17",
+   "date_julian": "1834-09-05",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:26",
+   "lmt_end": "20:00",
+   "az": 112.9,
+   "alt": 7.1,
+   "sun_alt": -11.7,
+   "phase": 177.8,
+   "illum": 1.0,
+   "minutes": 72,
+   "ut_mid": "1834-09-17T18:28Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-10-04",
+   "date_julian": "1835-09-22",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:34",
+   "az": 117.5,
+   "alt": 8.29,
+   "sun_alt": -7.9,
+   "phase": 157.0,
+   "illum": 0.96,
+   "minutes": 26,
+   "ut_mid": "1835-10-04T17:24Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-09-06",
+   "date_julian": "1835-08-25",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:30",
+   "lmt_end": "19:42",
+   "az": 117.4,
+   "alt": 4.12,
+   "sun_alt": -8.2,
+   "phase": 175.8,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1835-09-06T18:32Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1834-09-16",
+   "date_julian": "1834-09-04",
+   "lmt_start": "18:52",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:04",
+   "az": 118.4,
+   "alt": 5.24,
+   "sun_alt": -7.1,
+   "phase": 166.5,
+   "illum": 0.99,
+   "minutes": 14,
+   "ut_mid": "1834-09-16T18:00Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1835-12-06",
+   "date_julian": "1835-11-24",
+   "lmt_start": "16:38",
+   "lmt_mid": "19:44",
+   "lmt_end": "22:50",
+   "az": 80.1,
+   "alt": 25.46,
+   "sun_alt": -34.5,
+   "phase": 196.8,
+   "illum": 0.98,
+   "minutes": 374,
+   "ut_mid": "1835-12-06T18:46Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-12-16",
+   "date_julian": "1834-12-04",
+   "lmt_start": "16:38",
+   "lmt_mid": "19:22",
+   "lmt_end": "22:04",
+   "az": 84.5,
+   "alt": 27.08,
+   "sun_alt": -30.9,
+   "phase": 186.5,
+   "illum": 1.0,
+   "minutes": 328,
+   "ut_mid": "1834-12-16T18:24Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-12-17",
+   "date_julian": "1834-12-05",
+   "lmt_start": "16:52",
+   "lmt_mid": "19:56",
+   "lmt_end": "23:00",
+   "az": 80.6,
+   "alt": 24.31,
+   "sun_alt": -36.2,
+   "phase": 198.5,
+   "illum": 0.97,
+   "minutes": 370,
+   "ut_mid": "1834-12-17T18:58Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-01-13",
+   "date_julian": "1835-01-01",
+   "lmt_start": "17:02",
+   "lmt_mid": "18:56",
+   "lmt_end": "20:50",
+   "az": 93.4,
+   "alt": 34.87,
+   "sun_alt": -23.4,
+   "phase": 166.3,
+   "illum": 0.99,
+   "minutes": 230,
+   "ut_mid": "1835-01-13T17:58Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-01-14",
+   "date_julian": "1835-01-02",
+   "lmt_start": "17:02",
+   "lmt_mid": "19:24",
+   "lmt_end": "21:44",
+   "az": 88.6,
+   "alt": 30.24,
+   "sun_alt": -27.6,
+   "phase": 178.6,
+   "illum": 1.0,
+   "minutes": 284,
+   "ut_mid": "1835-01-14T18:26Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-12-05",
+   "date_julian": "1835-11-23",
+   "lmt_start": "16:38",
+   "lmt_mid": "19:16",
+   "lmt_end": "21:54",
+   "az": 85.1,
+   "alt": 27.69,
+   "sun_alt": -30.0,
+   "phase": 185.7,
+   "illum": 1.0,
+   "minutes": 318,
+   "ut_mid": "1835-12-05T18:18Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-01-12",
+   "date_julian": "1834-12-31",
+   "lmt_start": "17:00",
+   "lmt_mid": "18:26",
+   "lmt_end": "19:52",
+   "az": 99.1,
+   "alt": 37.9,
+   "sun_alt": -18.9,
+   "phase": 154.3,
+   "illum": 0.95,
+   "minutes": 174,
+   "ut_mid": "1835-01-12T17:28Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-12-27",
+   "date_julian": "1833-12-15",
+   "lmt_start": "16:44",
+   "lmt_mid": "19:36",
+   "lmt_end": "22:28",
+   "az": 83.0,
+   "alt": 23.97,
+   "sun_alt": -32.2,
+   "phase": 191.5,
+   "illum": 0.99,
+   "minutes": 346,
+   "ut_mid": "1833-12-27T18:38Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-01-23",
+   "date_julian": "1834-01-11",
+   "lmt_start": "17:16",
+   "lmt_mid": "18:44",
+   "lmt_end": "20:10",
+   "az": 99.4,
+   "alt": 37.09,
+   "sun_alt": -19.4,
+   "phase": 157.4,
+   "illum": 0.96,
+   "minutes": 176,
+   "ut_mid": "1834-01-23T17:46Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-12-26",
+   "date_julian": "1833-12-14",
+   "lmt_start": "16:42",
+   "lmt_mid": "19:06",
+   "lmt_end": "21:28",
+   "az": 88.6,
+   "alt": 28.3,
+   "sun_alt": -27.6,
+   "phase": 178.2,
+   "illum": 1.0,
+   "minutes": 288,
+   "ut_mid": "1833-12-26T18:08Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-01-24",
+   "date_julian": "1834-01-12",
+   "lmt_start": "17:18",
+   "lmt_mid": "19:14",
+   "lmt_end": "21:08",
+   "az": 93.8,
+   "alt": 31.93,
+   "sun_alt": -23.9,
+   "phase": 171.0,
+   "illum": 0.99,
+   "minutes": 232,
+   "ut_mid": "1834-01-24T18:16Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-12-15",
+   "date_julian": "1834-12-03",
+   "lmt_start": "16:38",
+   "lmt_mid": "18:52",
+   "lmt_end": "21:06",
+   "az": 90.0,
+   "alt": 29.23,
+   "sun_alt": -26.2,
+   "phase": 174.8,
+   "illum": 1.0,
+   "minutes": 270,
+   "ut_mid": "1834-12-15T17:54Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-12-07",
+   "date_julian": "1835-11-25",
+   "lmt_start": "17:18",
+   "lmt_mid": "18:52",
+   "lmt_end": "20:24",
+   "az": 62.1,
+   "alt": 10.96,
+   "sun_alt": -26.3,
+   "phase": 207.3,
+   "illum": 0.94,
+   "minutes": 188,
+   "ut_mid": "1835-12-07T17:54Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-01-15",
+   "date_julian": "1835-01-03",
+   "lmt_start": "17:04",
+   "lmt_mid": "19:48",
+   "lmt_end": "22:32",
+   "az": 84.3,
+   "alt": 23.94,
+   "sun_alt": -31.2,
+   "phase": 191.1,
+   "illum": 0.99,
+   "minutes": 330,
+   "ut_mid": "1835-01-15T18:50Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-12-04",
+   "date_julian": "1835-11-22",
+   "lmt_start": "16:38",
+   "lmt_mid": "18:48",
+   "lmt_end": "20:58",
+   "az": 90.9,
+   "alt": 28.8,
+   "sun_alt": -25.6,
+   "phase": 174.7,
+   "illum": 1.0,
+   "minutes": 262,
+   "ut_mid": "1835-12-04T17:50Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-12-28",
+   "date_julian": "1833-12-16",
+   "lmt_start": "17:46",
+   "lmt_mid": "20:36",
+   "lmt_end": "23:24",
+   "az": 84.0,
+   "alt": 22.89,
+   "sun_alt": -41.4,
+   "phase": 205.2,
+   "illum": 0.95,
+   "minutes": 340,
+   "ut_mid": "1833-12-28T19:38Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-01-05",
+   "date_julian": "1832-12-24",
+   "lmt_start": "16:52",
+   "lmt_mid": "18:56",
+   "lmt_end": "21:00",
+   "az": 92.2,
+   "alt": 29.2,
+   "sun_alt": -24.7,
+   "phase": 171.9,
+   "illum": 0.99,
+   "minutes": 250,
+   "ut_mid": "1833-01-05T17:58Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-01-06",
+   "date_julian": "1832-12-25",
+   "lmt_start": "16:54",
+   "lmt_mid": "19:28",
+   "lmt_end": "22:02",
+   "az": 86.5,
+   "alt": 24.16,
+   "sun_alt": -29.6,
+   "phase": 186.3,
+   "illum": 1.0,
+   "minutes": 310,
+   "ut_mid": "1833-01-06T18:30Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-12-25",
+   "date_julian": "1833-12-13",
+   "lmt_start": "16:42",
+   "lmt_mid": "18:34",
+   "lmt_end": "20:24",
+   "az": 94.8,
+   "alt": 30.9,
+   "sun_alt": -22.7,
+   "phase": 165.2,
+   "illum": 0.98,
+   "minutes": 224,
+   "ut_mid": "1833-12-25T17:36Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-02-03",
+   "date_julian": "1833-01-22",
+   "lmt_start": "17:34",
+   "lmt_mid": "19:08",
+   "lmt_end": "20:40",
+   "az": 98.6,
+   "alt": 32.66,
+   "sun_alt": -20.6,
+   "phase": 165.4,
+   "illum": 0.98,
+   "minutes": 188,
+   "ut_mid": "1833-02-03T18:10Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-02-11",
+   "date_julian": "1835-01-30",
+   "lmt_start": "17:48",
+   "lmt_mid": "19:06",
+   "lmt_end": "20:22",
+   "az": 101.2,
+   "alt": 38.5,
+   "sun_alt": -18.4,
+   "phase": 158.2,
+   "illum": 0.96,
+   "minutes": 156,
+   "ut_mid": "1835-02-11T18:08Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-02-12",
+   "date_julian": "1835-01-31",
+   "lmt_start": "17:48",
+   "lmt_mid": "19:28",
+   "lmt_end": "21:08",
+   "az": 96.6,
+   "alt": 31.2,
+   "sun_alt": -21.6,
+   "phase": 171.1,
+   "illum": 0.99,
+   "minutes": 202,
+   "ut_mid": "1835-02-12T18:30Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-01-04",
+   "date_julian": "1832-12-23",
+   "lmt_start": "16:52",
+   "lmt_mid": "18:24",
+   "lmt_end": "19:54",
+   "az": 99.2,
+   "alt": 32.77,
+   "sun_alt": -19.9,
+   "phase": 157.7,
+   "illum": 0.96,
+   "minutes": 184,
+   "ut_mid": "1833-01-04T17:26Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-01-25",
+   "date_julian": "1834-01-13",
+   "lmt_start": "17:20",
+   "lmt_mid": "19:42",
+   "lmt_end": "22:02",
+   "az": 89.3,
+   "alt": 25.23,
+   "sun_alt": -28.1,
+   "phase": 184.9,
+   "illum": 1.0,
+   "minutes": 284,
+   "ut_mid": "1834-01-25T18:44Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-12-14",
+   "date_julian": "1834-12-02",
+   "lmt_start": "16:38",
+   "lmt_mid": "18:24",
+   "lmt_end": "20:08",
+   "az": 96.3,
+   "alt": 30.41,
+   "sun_alt": -21.9,
+   "phase": 163.2,
+   "illum": 0.98,
+   "minutes": 212,
+   "ut_mid": "1834-12-14T17:26Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-01-07",
+   "date_julian": "1832-12-26",
+   "lmt_start": "17:48",
+   "lmt_mid": "20:24",
+   "lmt_end": "22:58",
+   "az": 86.6,
+   "alt": 21.61,
+   "sun_alt": -38.1,
+   "phase": 200.9,
+   "illum": 0.97,
+   "minutes": 312,
+   "ut_mid": "1833-01-07T19:26Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-02-22",
+   "date_julian": "1834-02-10",
+   "lmt_start": "18:06",
+   "lmt_mid": "19:22",
+   "lmt_end": "20:36",
+   "az": 102.5,
+   "alt": 32.98,
+   "sun_alt": -18.0,
+   "phase": 164.4,
+   "illum": 0.98,
+   "minutes": 152,
+   "ut_mid": "1834-02-22T18:24Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-01-16",
+   "date_julian": "1835-01-04",
+   "lmt_start": "18:08",
+   "lmt_mid": "20:42",
+   "lmt_end": "23:16",
+   "az": 86.7,
+   "alt": 21.27,
+   "sun_alt": -39.3,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 310,
+   "ut_mid": "1835-01-16T19:44Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-12-03",
+   "date_julian": "1835-11-21",
+   "lmt_start": "16:40",
+   "lmt_mid": "18:20",
+   "lmt_end": "20:00",
+   "az": 97.1,
+   "alt": 28.8,
+   "sun_alt": -21.2,
+   "phase": 163.7,
+   "illum": 0.98,
+   "minutes": 202,
+   "ut_mid": "1835-12-03T17:22Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-02-04",
+   "date_julian": "1833-01-23",
+   "lmt_start": "17:36",
+   "lmt_mid": "19:36",
+   "lmt_end": "21:34",
+   "az": 93.8,
+   "alt": 25.43,
+   "sun_alt": -24.8,
+   "phase": 179.9,
+   "illum": 1.0,
+   "minutes": 240,
+   "ut_mid": "1833-02-04T18:38Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-01-26",
+   "date_julian": "1834-01-14",
+   "lmt_start": "18:02",
+   "lmt_mid": "20:26",
+   "lmt_end": "22:48",
+   "az": 89.1,
+   "alt": 20.07,
+   "sun_alt": -34.7,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 288,
+   "ut_mid": "1834-01-26T19:28Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-12-24",
+   "date_julian": "1833-12-12",
+   "lmt_start": "17:02",
+   "lmt_mid": "18:12",
+   "lmt_end": "19:22",
+   "az": 103.5,
+   "alt": 33.49,
+   "sun_alt": -19.4,
+   "phase": 152.6,
+   "illum": 0.94,
+   "minutes": 142,
+   "ut_mid": "1833-12-24T17:14Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-02-13",
+   "date_julian": "1835-02-01",
+   "lmt_start": "17:50",
+   "lmt_mid": "19:50",
+   "lmt_end": "21:50",
+   "az": 93.4,
+   "alt": 23.09,
+   "sun_alt": -24.8,
+   "phase": 184.3,
+   "illum": 1.0,
+   "minutes": 242,
+   "ut_mid": "1835-02-13T18:52Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-02-23",
+   "date_julian": "1834-02-11",
+   "lmt_start": "18:08",
+   "lmt_mid": "19:44",
+   "lmt_end": "21:20",
+   "az": 98.3,
+   "alt": 24.08,
+   "sun_alt": -21.2,
+   "phase": 178.7,
+   "illum": 1.0,
+   "minutes": 194,
+   "ut_mid": "1834-02-23T18:46Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-02-05",
+   "date_julian": "1833-01-24",
+   "lmt_start": "18:00",
+   "lmt_mid": "20:12",
+   "lmt_end": "22:22",
+   "az": 92.1,
+   "alt": 18.77,
+   "sun_alt": -30.1,
+   "phase": 194.5,
+   "illum": 0.98,
+   "minutes": 264,
+   "ut_mid": "1833-02-05T19:14Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-12-02",
+   "date_julian": "1835-11-20",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:52",
+   "lmt_end": "19:04",
+   "az": 103.5,
+   "alt": 27.77,
+   "sun_alt": -16.8,
+   "phase": 152.7,
+   "illum": 0.94,
+   "minutes": 146,
+   "ut_mid": "1835-12-02T16:54Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-03-05",
+   "date_julian": "1833-02-21",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:52",
+   "az": 103.6,
+   "alt": 24.48,
+   "sun_alt": -17.8,
+   "phase": 174.0,
+   "illum": 1.0,
+   "minutes": 148,
+   "ut_mid": "1833-03-05T18:42Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-02-14",
+   "date_julian": "1835-02-02",
+   "lmt_start": "18:30",
+   "lmt_mid": "20:30",
+   "lmt_end": "22:28",
+   "az": 94.6,
+   "alt": 17.07,
+   "sun_alt": -30.6,
+   "phase": 198.0,
+   "illum": 0.98,
+   "minutes": 240,
+   "ut_mid": "1835-02-14T19:32Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-03-04",
+   "date_julian": "1833-02-20",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:16",
+   "lmt_end": "20:08",
+   "az": 107.6,
+   "alt": 32.99,
+   "sun_alt": -14.4,
+   "phase": 159.6,
+   "illum": 0.97,
+   "minutes": 106,
+   "ut_mid": "1833-03-04T18:18Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-02-24",
+   "date_julian": "1834-02-12",
+   "lmt_start": "18:24",
+   "lmt_mid": "20:14",
+   "lmt_end": "22:02",
+   "az": 96.9,
+   "alt": 15.87,
+   "sun_alt": -25.5,
+   "phase": 193.2,
+   "illum": 0.99,
+   "minutes": 220,
+   "ut_mid": "1834-02-24T19:16Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-03-13",
+   "date_julian": "1835-03-01",
+   "lmt_start": "18:38",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:22",
+   "az": 107.8,
+   "alt": 30.04,
+   "sun_alt": -14.2,
+   "phase": 164.3,
+   "illum": 0.98,
+   "minutes": 106,
+   "ut_mid": "1835-03-13T18:32Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-03-14",
+   "date_julian": "1835-03-02",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:58",
+   "az": 104.9,
+   "alt": 20.66,
+   "sun_alt": -17.0,
+   "phase": 178.1,
+   "illum": 1.0,
+   "minutes": 140,
+   "ut_mid": "1835-03-14T18:52Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-03-06",
+   "date_julian": "1833-02-22",
+   "lmt_start": "18:28",
+   "lmt_mid": "20:00",
+   "lmt_end": "21:32",
+   "az": 100.0,
+   "alt": 15.15,
+   "sun_alt": -20.5,
+   "phase": 188.2,
+   "illum": 0.99,
+   "minutes": 186,
+   "ut_mid": "1833-03-06T19:02Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-03-24",
+   "date_julian": "1834-03-12",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:30",
+   "az": 109.5,
+   "alt": 21.32,
+   "sun_alt": -13.2,
+   "phase": 173.1,
+   "illum": 1.0,
+   "minutes": 94,
+   "ut_mid": "1834-03-24T18:46Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-03-15",
+   "date_julian": "1835-03-03",
+   "lmt_start": "18:54",
+   "lmt_mid": "20:14",
+   "lmt_end": "21:32",
+   "az": 103.4,
+   "alt": 11.51,
+   "sun_alt": -20.2,
+   "phase": 192.2,
+   "illum": 0.99,
+   "minutes": 160,
+   "ut_mid": "1835-03-15T19:16Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-03-07",
+   "date_julian": "1833-02-23",
+   "lmt_start": "19:38",
+   "lmt_mid": "20:54",
+   "lmt_end": "22:10",
+   "az": 103.8,
+   "alt": 10.84,
+   "sun_alt": -28.0,
+   "phase": 202.6,
+   "illum": 0.96,
+   "minutes": 154,
+   "ut_mid": "1833-03-07T19:56Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-02-25",
+   "date_julian": "1834-02-13",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:28",
+   "lmt_end": "21:06",
+   "az": 93.0,
+   "alt": 5.24,
+   "sun_alt": -27.3,
+   "phase": 207.6,
+   "illum": 0.94,
+   "minutes": 78,
+   "ut_mid": "1834-02-25T19:30Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-03-25",
+   "date_julian": "1834-03-13",
+   "lmt_start": "18:58",
+   "lmt_mid": "20:04",
+   "lmt_end": "21:08",
+   "az": 106.5,
+   "alt": 11.41,
+   "sun_alt": -15.9,
+   "phase": 187.7,
+   "illum": 1.0,
+   "minutes": 132,
+   "ut_mid": "1834-03-25T19:06Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-12-13",
+   "date_julian": "1834-12-01",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:10",
+   "az": 112.1,
+   "alt": 36.56,
+   "sun_alt": -24.1,
+   "phase": 152.3,
+   "illum": 0.94,
+   "minutes": 66,
+   "ut_mid": "1834-12-13T17:40Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-04-04",
+   "date_julian": "1833-03-23",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:58",
+   "lmt_end": "20:40",
+   "az": 110.9,
+   "alt": 12.46,
+   "sun_alt": -12.2,
+   "phase": 182.4,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1833-04-04T19:00Z",
+   "fit": 0.7,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-03-23",
+   "date_julian": "1834-03-11",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:52",
+   "az": 113.3,
+   "alt": 31.04,
+   "sun_alt": -10.5,
+   "phase": 158.6,
+   "illum": 0.97,
+   "minutes": 58,
+   "ut_mid": "1834-03-23T18:26Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-04-03",
+   "date_julian": "1833-03-22",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:04",
+   "az": 114.6,
+   "alt": 21.72,
+   "sun_alt": -9.9,
+   "phase": 168.6,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1833-04-03T18:42Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-03-16",
+   "date_julian": "1835-03-04",
+   "lmt_start": "20:20",
+   "lmt_mid": "21:14",
+   "lmt_end": "22:06",
+   "az": 109.1,
+   "alt": 7.39,
+   "sun_alt": -28.0,
+   "phase": 206.8,
+   "illum": 0.95,
+   "minutes": 108,
+   "ut_mid": "1835-03-16T20:16Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-08-31",
+   "date_julian": "1833-08-19",
+   "lmt_start": "19:44",
+   "lmt_mid": "20:32",
+   "lmt_end": "21:20",
+   "az": 110.3,
+   "alt": 6.74,
+   "sun_alt": -14.8,
+   "phase": 196.7,
+   "illum": 0.98,
+   "minutes": 98,
+   "ut_mid": "1833-08-31T19:34Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-03-26",
+   "date_julian": "1834-03-14",
+   "lmt_start": "20:10",
+   "lmt_mid": "20:58",
+   "lmt_end": "21:44",
+   "az": 110.3,
+   "alt": 6.43,
+   "sun_alt": -22.8,
+   "phase": 202.5,
+   "illum": 0.96,
+   "minutes": 96,
+   "ut_mid": "1834-03-26T20:00Z",
+   "fit": 0.79,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-04-05",
+   "date_julian": "1833-03-24",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:34",
+   "lmt_end": "21:16",
+   "az": 111.2,
+   "alt": 6.02,
+   "sun_alt": -16.7,
+   "phase": 196.1,
+   "illum": 0.98,
+   "minutes": 88,
+   "ut_mid": "1833-04-05T19:36Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-04-13",
+   "date_julian": "1835-04-01",
+   "lmt_start": "19:32",
+   "lmt_mid": "20:04",
+   "lmt_end": "20:36",
+   "az": 113.4,
+   "alt": 6.41,
+   "sun_alt": -10.7,
+   "phase": 187.0,
+   "illum": 1.0,
+   "minutes": 66,
+   "ut_mid": "1835-04-13T19:06Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-08-21",
+   "date_julian": "1834-08-09",
+   "lmt_start": "20:30",
+   "lmt_mid": "20:46",
+   "lmt_end": "21:00",
+   "az": 103.8,
+   "alt": 2.4,
+   "sun_alt": -13.1,
+   "phase": 207.9,
+   "illum": 0.94,
+   "minutes": 32,
+   "ut_mid": "1834-08-21T19:48Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-04-12",
+   "date_julian": "1835-03-31",
+   "lmt_start": "19:30",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:00",
+   "az": 116.8,
+   "alt": 16.55,
+   "sun_alt": -8.4,
+   "phase": 172.6,
+   "illum": 1.0,
+   "minutes": 32,
+   "ut_mid": "1835-04-12T18:48Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-08-10",
+   "date_julian": "1835-07-29",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:26",
+   "lmt_end": "21:56",
+   "az": 113.9,
+   "alt": 4.31,
+   "sun_alt": -14.1,
+   "phase": 207.4,
+   "illum": 0.94,
+   "minutes": 64,
+   "ut_mid": "1835-08-10T20:28Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-08-30",
+   "date_julian": "1833-08-18",
+   "lmt_start": "19:32",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:26",
+   "az": 114.8,
+   "alt": 4.66,
+   "sun_alt": -10.2,
+   "phase": 185.5,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1833-08-30T19:02Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-08-20",
+   "date_julian": "1834-08-08",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:42",
+   "lmt_end": "21:12",
+   "az": 114.0,
+   "alt": 4.02,
+   "sun_alt": -12.3,
+   "phase": 196.7,
+   "illum": 0.98,
+   "minutes": 62,
+   "ut_mid": "1834-08-20T19:44Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-04-23",
+   "date_julian": "1834-04-11",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:02",
+   "lmt_end": "20:14",
+   "az": 117.4,
+   "alt": 7.72,
+   "sun_alt": -7.7,
+   "phase": 182.6,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1834-04-23T19:04Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-08-02",
+   "date_julian": "1833-07-21",
+   "lmt_start": "21:00",
+   "lmt_mid": "21:18",
+   "lmt_end": "21:36",
+   "az": 116.3,
+   "alt": 2.43,
+   "sun_alt": -11.3,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 38,
+   "ut_mid": "1833-08-02T20:20Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-04-02",
+   "date_julian": "1833-03-21",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:20",
+   "lmt_end": "19:26",
+   "az": 118.6,
+   "alt": 30.72,
+   "sun_alt": -7.2,
+   "phase": 154.7,
+   "illum": 0.95,
+   "minutes": 14,
+   "ut_mid": "1833-04-02T18:22Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-05-04",
+   "date_julian": "1833-04-22",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:26",
+   "az": 118.6,
+   "alt": 2.44,
+   "sun_alt": -7.2,
+   "phase": 189.9,
+   "illum": 0.99,
+   "minutes": 16,
+   "ut_mid": "1833-05-04T19:22Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-04-14",
+   "date_julian": "1835-04-02",
+   "lmt_start": "20:46",
+   "lmt_mid": "21:00",
+   "lmt_end": "21:14",
+   "az": 117.2,
+   "alt": 1.65,
+   "sun_alt": -17.5,
+   "phase": 201.8,
+   "illum": 0.96,
+   "minutes": 30,
+   "ut_mid": "1835-04-14T20:02Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-04-24",
+   "date_julian": "1834-04-12",
+   "lmt_start": "20:30",
+   "lmt_mid": "20:42",
+   "lmt_end": "20:54",
+   "az": 117.5,
+   "alt": 1.48,
+   "sun_alt": -12.5,
+   "phase": 196.9,
+   "illum": 0.98,
+   "minutes": 26,
+   "ut_mid": "1834-04-24T19:44Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1834-08-19",
+   "date_julian": "1834-08-07",
+   "lmt_start": "19:56",
+   "lmt_mid": "20:06",
+   "lmt_end": "20:14",
+   "az": 118.1,
+   "alt": 1.66,
+   "sun_alt": -7.4,
+   "phase": 185.2,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1834-08-19T19:08Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1835-08-09",
+   "date_julian": "1835-07-28",
+   "lmt_start": "20:36",
+   "lmt_mid": "20:46",
+   "lmt_end": "20:54",
+   "az": 118.3,
+   "alt": 1.29,
+   "sun_alt": -9.4,
+   "phase": 194.8,
+   "illum": 0.98,
+   "minutes": 20,
+   "ut_mid": "1835-08-09T19:48Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  },
+  {
+   "date": "1833-08-01",
+   "date_julian": "1833-07-20",
+   "lmt_start": "20:36",
+   "lmt_mid": "20:40",
+   "lmt_end": "20:42",
+   "az": 119.5,
+   "alt": 0.61,
+   "sun_alt": -6.9,
+   "phase": 193.0,
+   "illum": 0.99,
+   "minutes": 8,
+   "ut_mid": "1833-08-01T19:42Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Leaves thinning on the shrubs, possibly autumn"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 178,
+  "expected_by_chance": 114.84,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 3.0,
+ "confidence": "undatable"
+}

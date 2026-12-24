@@ -1,0 +1,97 @@
+{
+ "id": "wilson-paraselene-1911",
+ "artist": "Edward Adrian Wilson",
+ "artist_dates": "1872-1912",
+ "museum": "Plate in Scott's Last Expedition, 1913",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Paraselene,_June_15th,_1911.jpg",
+ "image": {
+  "local": "datos/img/casos/wilson-paraselene-1911.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paraselene,_June_15th,_1911.jpg",
+  "commons_file": "Paraselene, June 15th, 1911.jpg",
+  "licence": "Public domain",
+  "credit": "Scott's Last Expedition, 1913, via Wikimedia Commons"
+ },
+ "title": "Paraselene, June 15th, 1911",
+ "year_text": "15 June 1911",
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1911-06-15",
+ "headline": "15 June 1911, half past nine at night: the ring puts the Moon where it was",
+ "summary": "Edward Wilson was the doctor and the artist of Scott's last expedition. In the middle of the Antarctic night he painted the Moon with two rings around it, over the snow slope behind the hut, and wrote the day, the hour and the place at the bottom. The inner ring always has a radius of 22 degrees, so it gives us a ruler. He put the Moon 18 degrees above the edge of the slope. At that hour the real one was 23 to 26 degrees above the horizon, in the east, and a slope 5 to 8 degrees high makes up the difference. The hut stands on the shore with the rising ground on its east side. Scott's diary agrees too: he wrote that the sky was overcast that day \"till 5.30 p.m.\". Nine months later both men died on the way back from the South Pole.",
+ "sky": {
+  "body": "moon",
+  "phase": null,
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Cape Evans, Ross Island, Antarctica",
+  "country": "Antarctica",
+  "observer": {
+   "lat": -77.636,
+   "lon": 166.4,
+   "eye_m": 8
+  },
+  "certainty": "sure",
+  "how_identified": "Written on the sheet: Cape Evans, McMurdo Sound.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Paraselene,_June_15th,_1911.jpg",
+    "what_it_supports": "Inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "What he painted and what was there",
+ "clues": [
+  {
+   "text": "Written at the bottom: \"Paraselene, June 15. 11. 9.30 pm. Cape Evans. McMurdo Sound\". The hour could also be 9.20.",
+   "source": "https://commons.wikimedia.org/wiki/File:Paraselene,_June_15th,_1911.jpg"
+  },
+  {
+   "text": "Real Moon at that hour: 89% lit, 23 degrees up in the direction 99 if the hut kept time 12 hours ahead of Greenwich, or 26 degrees up in the direction 85 if it was 11 hours.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Scott, 15 June 1911: \"Keen cold wind overcast sky till 5.30 P.M.\"",
+   "source": "https://www.gutenberg.org/ebooks/11579"
+  },
+  {
+   "text": "Another of his ring paintings does not pass the test. It is inscribed \"June 20. 11. 10.30 am\", with the Moon 19 degrees above the sea ice. That morning it was only 7 to 11 degrees up, and half lit. That height fits the middle of June better.",
+   "source": "https://commons.wikimedia.org/wiki/File:Worst_Journey_in_the_World-2-008.jpg"
+  }
+ ],
+ "weak_points": [
+  "The slope hides the horizon, so we only know the height above the slope.",
+  "We do not know for sure which time the hut kept, so we give both. The Moon would be in the right place either way.",
+  "The Moon is painted as a glow, so its shape cannot be checked. We leave it out of the score on the \"Painters under oath\" page."
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Paraselene,_June_15th,_1911.jpg",
+   "what_it_supports": "Title, inscription and image",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.gutenberg.org/ebooks/11579",
+   "what_it_supports": "Weather that day",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/22%C2%B0_halo",
+   "what_it_supports": "Size of the ring",
+   "seen": "page"
+  }
+ ],
+ "real_sky": {
+  "ut": "1911-06-15T09:30Z",
+  "lat": -77.636,
+  "lon": 166.4,
+  "az": 99,
+  "alt": 18,
+  "fov": 75,
+  "ground": "land",
+  "caption": "The real sky over Cape Evans on 15 June 1911 at half past nine in the evening, looking east."
+ },
+ "researched_by": "Claude"
+}

@@ -1,0 +1,105 @@
+{
+ "id": "caffi-venice-view-of-the-molo-looking-west-t",
+ "wikidata": "Q105850779",
+ "title": "Venice, View of the Molo Looking West",
+ "artist": "Ippolito Caffi",
+ "year_text": "1850",
+ "museum": "",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/330/79/Q105850779.jpg",
+  "commons_file": "VENICE, VIEW OF THE MOLO LOOKING WEST TOWARDS LA SALUTE.PNG",
+  "page": "https://commons.wikimedia.org/wiki/File:VENICE,_VIEW_OF_THE_MOLO_LOOKING_WEST_TOWARDS_LA_SALUTE.PNG",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Caffi's moonlit view looks from the Venetian waterfront towards the Salute. He was away from the city in 1850, so the night is a studio recollection.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small full disc among clouds, above and left of the Salute.",
+  "phase": "full"
+ },
+ "source_batch": "X6",
+ "site": {
+  "place": "Riva degli Schiavoni near the Ponte della Paglia, looking west-south-west",
+  "observer": {
+   "lat": 45.4337,
+   "lon": 12.3413,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Doge's Palace south front at right, the two Piazzetta columns, the Library, and the Salute across the water",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   330,
+   253
+  ],
+  "target": {
+   "x": 46,
+   "y": 127
+  },
+  "horizon_y": 188,
+  "azimuth": 232,
+  "azimuth_err": 10,
+  "how": "Bearing from viewpoint to the Salute about 236 deg; Moon about 23 px left of the dome with focal length about 320 px",
+  "altitude": 11,
+  "altitude_err": 5,
+  "landmarks": [
+   {
+    "name": "Santa Maria della Salute, main dome",
+    "x": 69,
+    "lat": 45.43057,
+    "lon": 12.33472,
+    "source": "https://www.openstreetmap.org/way/138801509"
+   },
+   {
+    "name": "Piazzetta columns",
+    "x": 193,
+    "lat": 45.4333,
+    "lon": 12.3398,
+    "source": null
+   }
+  ]
+ },
+ "window": {
+  "start": "1830-01-01",
+  "end": "1850-12-31",
+  "why": "Painting dated 1850; in 1849-50 Caffi was away from Venice (Genoa, Switzerland, Turin), so it rests on memory or earlier studies. Start date is a rough assumption for his earlier Venice years.",
+  "sources": [
+   {
+    "url": "https://museionline.info/pittori/ippolito-caffi",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Painted when the artist was in exile from Venice",
+   "source": "https://museionline.info/pittori/ippolito-caffi",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio nocturne",
+  "Small reproduction (330 px)",
+  "Chronology read from search results"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://museionline.info/pittori/ippolito-caffi",
+   "what_it_supports": "1849-50 whereabouts, seen in search result"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/138801509",
+   "what_it_supports": "Salute position"
+  }
+ ],
+ "why_undatable": "The buildings give the direction to one degree. But Caffi painted this view many times, often far from Venice, and there is no year.",
+ "artist_dates": "1809-1866",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,3922 @@
+{
+ "id": "constable-dedham-vale-from-the-road-to-east-berg",
+ "computed_at": "2026-12-24T19:52",
+ "constraint": {
+  "lat": 51.9647,
+  "lon": 1.015,
+  "start": "1810-05-01",
+  "end": "1810-11-15",
+  "body": "sun",
+  "az": 265,
+  "az_tol": 30,
+  "alt": [
+   2,
+   14
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 199,
+ "n_after_clues": 92,
+ "lunations": [
+  [
+   "1810-08-01",
+   "1810-08-02",
+   "1810-08-03",
+   "1810-08-04",
+   "1810-08-05",
+   "1810-08-06",
+   "1810-08-07",
+   "1810-08-08",
+   "1810-08-09",
+   "1810-08-10",
+   "1810-08-11",
+   "1810-08-12",
+   "1810-08-13",
+   "1810-08-14",
+   "1810-08-15",
+   "1810-08-16",
+   "1810-08-17",
+   "1810-08-18",
+   "1810-08-19",
+   "1810-08-20",
+   "1810-08-21",
+   "1810-08-22",
+   "1810-08-23",
+   "1810-08-24",
+   "1810-08-25",
+   "1810-08-26",
+   "1810-08-27",
+   "1810-08-28",
+   "1810-08-29",
+   "1810-08-30",
+   "1810-08-31",
+   "1810-09-01",
+   "1810-09-02",
+   "1810-09-03",
+   "1810-09-04",
+   "1810-09-05",
+   "1810-09-06",
+   "1810-09-07",
+   "1810-09-08",
+   "1810-09-09",
+   "1810-09-10",
+   "1810-09-11",
+   "1810-09-12",
+   "1810-09-13",
+   "1810-09-14",
+   "1810-09-15",
+   "1810-09-16",
+   "1810-09-17",
+   "1810-09-18",
+   "1810-09-19",
+   "1810-09-20",
+   "1810-09-21",
+   "1810-09-22",
+   "1810-09-23",
+   "1810-09-24",
+   "1810-09-25",
+   "1810-09-26",
+   "1810-09-27",
+   "1810-09-28",
+   "1810-09-29",
+   "1810-09-30",
+   "1810-10-01",
+   "1810-10-02",
+   "1810-10-03",
+   "1810-10-04",
+   "1810-10-05",
+   "1810-10-06",
+   "1810-10-07",
+   "1810-10-08",
+   "1810-10-09",
+   "1810-10-10",
+   "1810-10-11",
+   "1810-10-12",
+   "1810-10-13",
+   "1810-10-14",
+   "1810-10-15",
+   "1810-10-16",
+   "1810-10-17",
+   "1810-10-18",
+   "1810-10-19",
+   "1810-10-20",
+   "1810-10-21",
+   "1810-10-22",
+   "1810-10-23",
+   "1810-10-24",
+   "1810-10-25",
+   "1810-10-26",
+   "1810-10-27",
+   "1810-10-28",
+   "1810-10-29",
+   "1810-10-30",
+   "1810-10-31"
+  ]
+ ],
+ "runs": [
+  [
+   "1810-08-01",
+   "1810-10-31",
+   92
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1810-09-15",
+   "date_julian": "1810-09-03",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:22",
+   "lmt_end": "18:00",
+   "az": 265.4,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 212.5,
+   "illum": 0.92,
+   "minutes": 80,
+   "ut_mid": "1810-09-15T17:17Z",
+   "fit": 0.0,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-14",
+   "date_julian": "1810-09-02",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:24",
+   "lmt_end": "18:02",
+   "az": 265.9,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 199.6,
+   "illum": 0.97,
+   "minutes": 80,
+   "ut_mid": "1810-09-14T17:19Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-16",
+   "date_julian": "1810-09-04",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:56",
+   "az": 264.4,
+   "alt": 7.92,
+   "sun_alt": 7.9,
+   "phase": 225.0,
+   "illum": 0.85,
+   "minutes": 80,
+   "ut_mid": "1810-09-16T17:13Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-13",
+   "date_julian": "1810-09-01",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:26",
+   "lmt_end": "18:04",
+   "az": 266.5,
+   "alt": 7.77,
+   "sun_alt": 7.8,
+   "phase": 186.3,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1810-09-13T17:21Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-17",
+   "date_julian": "1810-09-05",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:54",
+   "az": 263.8,
+   "alt": 7.87,
+   "sun_alt": 7.9,
+   "phase": 237.1,
+   "illum": 0.77,
+   "minutes": 80,
+   "ut_mid": "1810-09-17T17:11Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-12",
+   "date_julian": "1810-08-31",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:28",
+   "lmt_end": "18:06",
+   "az": 267.1,
+   "alt": 7.81,
+   "sun_alt": 7.8,
+   "phase": 172.7,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1810-09-12T17:23Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-18",
+   "date_julian": "1810-09-06",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:52",
+   "az": 263.3,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 248.9,
+   "illum": 0.68,
+   "minutes": 80,
+   "ut_mid": "1810-09-18T17:09Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-11",
+   "date_julian": "1810-08-30",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:08",
+   "az": 267.6,
+   "alt": 7.86,
+   "sun_alt": 7.9,
+   "phase": 158.9,
+   "illum": 0.97,
+   "minutes": 80,
+   "ut_mid": "1810-09-11T17:25Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-19",
+   "date_julian": "1810-09-07",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:11",
+   "lmt_end": "17:50",
+   "az": 262.7,
+   "alt": 7.77,
+   "sun_alt": 7.8,
+   "phase": 260.3,
+   "illum": 0.58,
+   "minutes": 80,
+   "ut_mid": "1810-09-19T17:07Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-10",
+   "date_julian": "1810-08-29",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:32",
+   "lmt_end": "18:09",
+   "az": 268.2,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 145.1,
+   "illum": 0.91,
+   "minutes": 80,
+   "ut_mid": "1810-09-10T17:27Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-09",
+   "date_julian": "1810-08-28",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:12",
+   "az": 268.8,
+   "alt": 7.94,
+   "sun_alt": 7.9,
+   "phase": 131.3,
+   "illum": 0.83,
+   "minutes": 78,
+   "ut_mid": "1810-09-09T17:29Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-20",
+   "date_julian": "1810-09-08",
+   "lmt_start": "16:28",
+   "lmt_mid": "17:08",
+   "lmt_end": "17:48",
+   "az": 261.7,
+   "alt": 8.01,
+   "sun_alt": 8.0,
+   "phase": 271.4,
+   "illum": 0.49,
+   "minutes": 82,
+   "ut_mid": "1810-09-20T17:03Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-21",
+   "date_julian": "1810-09-09",
+   "lmt_start": "16:26",
+   "lmt_mid": "17:05",
+   "lmt_end": "17:46",
+   "az": 261.2,
+   "alt": 7.96,
+   "sun_alt": 8.0,
+   "phase": 282.4,
+   "illum": 0.39,
+   "minutes": 82,
+   "ut_mid": "1810-09-21T17:01Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-08",
+   "date_julian": "1810-08-27",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:37",
+   "lmt_end": "18:16",
+   "az": 269.7,
+   "alt": 7.68,
+   "sun_alt": 7.7,
+   "phase": 117.7,
+   "illum": 0.73,
+   "minutes": 80,
+   "ut_mid": "1810-09-08T17:33Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-22",
+   "date_julian": "1810-09-10",
+   "lmt_start": "16:24",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:42",
+   "az": 260.6,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 293.3,
+   "illum": 0.3,
+   "minutes": 80,
+   "ut_mid": "1810-09-22T16:59Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-07",
+   "date_julian": "1810-08-26",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:18",
+   "az": 270.3,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 104.3,
+   "illum": 0.62,
+   "minutes": 80,
+   "ut_mid": "1810-09-07T17:35Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-23",
+   "date_julian": "1810-09-11",
+   "lmt_start": "16:22",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:40",
+   "az": 260.0,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 304.2,
+   "illum": 0.22,
+   "minutes": 80,
+   "ut_mid": "1810-09-23T16:57Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-06",
+   "date_julian": "1810-08-25",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:20",
+   "az": 270.8,
+   "alt": 7.75,
+   "sun_alt": 7.8,
+   "phase": 91.2,
+   "illum": 0.51,
+   "minutes": 80,
+   "ut_mid": "1810-09-06T17:37Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-24",
+   "date_julian": "1810-09-12",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:37",
+   "az": 259.1,
+   "alt": 8.08,
+   "sun_alt": 8.1,
+   "phase": 315.1,
+   "illum": 0.15,
+   "minutes": 82,
+   "ut_mid": "1810-09-24T16:53Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-05",
+   "date_julian": "1810-08-24",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:43",
+   "lmt_end": "18:22",
+   "az": 271.4,
+   "alt": 7.78,
+   "sun_alt": 7.8,
+   "phase": 78.5,
+   "illum": 0.4,
+   "minutes": 80,
+   "ut_mid": "1810-09-05T17:39Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-04",
+   "date_julian": "1810-08-23",
+   "lmt_start": "17:05",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:24",
+   "az": 272.0,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 66.0,
+   "illum": 0.3,
+   "minutes": 80,
+   "ut_mid": "1810-09-04T17:41Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-25",
+   "date_julian": "1810-09-13",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:36",
+   "az": 258.5,
+   "alt": 8.02,
+   "sun_alt": 8.0,
+   "phase": 326.1,
+   "illum": 0.09,
+   "minutes": 82,
+   "ut_mid": "1810-09-25T16:51Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-03",
+   "date_julian": "1810-08-22",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:26",
+   "az": 272.5,
+   "alt": 7.85,
+   "sun_alt": 7.8,
+   "phase": 53.9,
+   "illum": 0.21,
+   "minutes": 80,
+   "ut_mid": "1810-09-03T17:43Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-26",
+   "date_julian": "1810-09-14",
+   "lmt_start": "16:13",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:34",
+   "az": 257.9,
+   "alt": 7.96,
+   "sun_alt": 8.0,
+   "phase": 337.2,
+   "illum": 0.04,
+   "minutes": 82,
+   "ut_mid": "1810-09-26T16:49Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-27",
+   "date_julian": "1810-09-15",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:30",
+   "az": 257.3,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 348.5,
+   "illum": 0.01,
+   "minutes": 80,
+   "ut_mid": "1810-09-27T16:47Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-02",
+   "date_julian": "1810-08-21",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:28",
+   "az": 273.1,
+   "alt": 7.87,
+   "sun_alt": 7.9,
+   "phase": 42.0,
+   "illum": 0.13,
+   "minutes": 80,
+   "ut_mid": "1810-09-02T17:45Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-28",
+   "date_julian": "1810-09-16",
+   "lmt_start": "16:07",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:28",
+   "az": 256.4,
+   "alt": 8.14,
+   "sun_alt": 8.1,
+   "phase": 0.1,
+   "illum": 0.0,
+   "minutes": 82,
+   "ut_mid": "1810-09-28T16:43Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-31",
+   "date_julian": "1810-08-19",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:34",
+   "az": 274.6,
+   "alt": 7.62,
+   "sun_alt": 7.6,
+   "phase": 18.9,
+   "illum": 0.03,
+   "minutes": 80,
+   "ut_mid": "1810-08-31T17:51Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-01",
+   "date_julian": "1810-08-20",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:30",
+   "az": 273.6,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 30.4,
+   "illum": 0.07,
+   "minutes": 78,
+   "ut_mid": "1810-09-01T17:47Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-29",
+   "date_julian": "1810-09-17",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:46",
+   "lmt_end": "17:26",
+   "az": 255.8,
+   "alt": 8.08,
+   "sun_alt": 8.1,
+   "phase": 11.8,
+   "illum": 0.01,
+   "minutes": 82,
+   "ut_mid": "1810-09-29T16:41Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-30",
+   "date_julian": "1810-08-18",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:35",
+   "az": 275.1,
+   "alt": 7.64,
+   "sun_alt": 7.6,
+   "phase": 7.6,
+   "illum": 0.0,
+   "minutes": 80,
+   "ut_mid": "1810-08-30T17:53Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-09-30",
+   "date_julian": "1810-09-18",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:44",
+   "lmt_end": "17:24",
+   "az": 255.2,
+   "alt": 8.02,
+   "sun_alt": 8.0,
+   "phase": 23.8,
+   "illum": 0.04,
+   "minutes": 82,
+   "ut_mid": "1810-09-30T16:39Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-29",
+   "date_julian": "1810-08-17",
+   "lmt_start": "17:20",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:38",
+   "az": 275.7,
+   "alt": 7.66,
+   "sun_alt": 7.7,
+   "phase": 356.4,
+   "illum": 0.0,
+   "minutes": 80,
+   "ut_mid": "1810-08-29T17:55Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-01",
+   "date_julian": "1810-09-19",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:42",
+   "lmt_end": "17:22",
+   "az": 254.6,
+   "alt": 7.96,
+   "sun_alt": 8.0,
+   "phase": 36.0,
+   "illum": 0.1,
+   "minutes": 82,
+   "ut_mid": "1810-10-01T16:37Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-27",
+   "date_julian": "1810-08-15",
+   "lmt_start": "17:24",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:41",
+   "az": 276.8,
+   "alt": 7.68,
+   "sun_alt": 7.7,
+   "phase": 334.5,
+   "illum": 0.05,
+   "minutes": 80,
+   "ut_mid": "1810-08-27T17:59Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-28",
+   "date_julian": "1810-08-16",
+   "lmt_start": "17:22",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:40",
+   "az": 276.3,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 345.4,
+   "illum": 0.02,
+   "minutes": 80,
+   "ut_mid": "1810-08-28T17:57Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-02",
+   "date_julian": "1810-09-20",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:39",
+   "lmt_end": "17:20",
+   "az": 254.1,
+   "alt": 7.89,
+   "sun_alt": 7.9,
+   "phase": 48.5,
+   "illum": 0.17,
+   "minutes": 84,
+   "ut_mid": "1810-10-02T16:35Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-26",
+   "date_julian": "1810-08-14",
+   "lmt_start": "17:26",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:44",
+   "az": 277.4,
+   "alt": 7.69,
+   "sun_alt": 7.7,
+   "phase": 323.6,
+   "illum": 0.1,
+   "minutes": 80,
+   "ut_mid": "1810-08-26T18:01Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-03",
+   "date_julian": "1810-09-21",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:38",
+   "lmt_end": "17:18",
+   "az": 253.5,
+   "alt": 7.83,
+   "sun_alt": 7.8,
+   "phase": 61.1,
+   "illum": 0.26,
+   "minutes": 84,
+   "ut_mid": "1810-10-03T16:33Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-04",
+   "date_julian": "1810-09-22",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:14",
+   "az": 252.5,
+   "alt": 8.06,
+   "sun_alt": 8.1,
+   "phase": 73.9,
+   "illum": 0.36,
+   "minutes": 82,
+   "ut_mid": "1810-10-04T16:29Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-25",
+   "date_julian": "1810-08-13",
+   "lmt_start": "17:28",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:46",
+   "az": 277.9,
+   "alt": 7.7,
+   "sun_alt": 7.7,
+   "phase": 312.7,
+   "illum": 0.16,
+   "minutes": 80,
+   "ut_mid": "1810-08-25T18:03Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-05",
+   "date_julian": "1810-09-23",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:11",
+   "az": 251.9,
+   "alt": 8.0,
+   "sun_alt": 8.0,
+   "phase": 86.9,
+   "illum": 0.47,
+   "minutes": 84,
+   "ut_mid": "1810-10-05T16:27Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-24",
+   "date_julian": "1810-08-12",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:09",
+   "lmt_end": "18:48",
+   "az": 278.5,
+   "alt": 7.7,
+   "sun_alt": 7.7,
+   "phase": 301.8,
+   "illum": 0.24,
+   "minutes": 80,
+   "ut_mid": "1810-08-24T18:05Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-23",
+   "date_julian": "1810-08-11",
+   "lmt_start": "17:32",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:50",
+   "az": 279.0,
+   "alt": 7.71,
+   "sun_alt": 7.7,
+   "phase": 290.8,
+   "illum": 0.32,
+   "minutes": 80,
+   "ut_mid": "1810-08-23T18:07Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-06",
+   "date_julian": "1810-09-24",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:10",
+   "az": 251.4,
+   "alt": 7.94,
+   "sun_alt": 7.9,
+   "phase": 100.1,
+   "illum": 0.59,
+   "minutes": 84,
+   "ut_mid": "1810-10-06T16:25Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-22",
+   "date_julian": "1810-08-10",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:52",
+   "az": 279.6,
+   "alt": 7.7,
+   "sun_alt": 7.7,
+   "phase": 279.7,
+   "illum": 0.42,
+   "minutes": 80,
+   "ut_mid": "1810-08-22T18:09Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-07",
+   "date_julian": "1810-09-25",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:08",
+   "az": 250.8,
+   "alt": 7.88,
+   "sun_alt": 7.9,
+   "phase": 113.4,
+   "illum": 0.7,
+   "minutes": 84,
+   "ut_mid": "1810-10-07T16:23Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-21",
+   "date_julian": "1810-08-09",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:54",
+   "az": 280.1,
+   "alt": 7.7,
+   "sun_alt": 7.7,
+   "phase": 268.3,
+   "illum": 0.51,
+   "minutes": 80,
+   "ut_mid": "1810-08-21T18:11Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-08",
+   "date_julian": "1810-09-26",
+   "lmt_start": "15:41",
+   "lmt_mid": "16:24",
+   "lmt_end": "17:05",
+   "az": 249.8,
+   "alt": 8.1,
+   "sun_alt": 8.1,
+   "phase": 126.8,
+   "illum": 0.8,
+   "minutes": 86,
+   "ut_mid": "1810-10-08T16:19Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-20",
+   "date_julian": "1810-08-08",
+   "lmt_start": "17:37",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:56",
+   "az": 280.7,
+   "alt": 7.69,
+   "sun_alt": 7.7,
+   "phase": 256.6,
+   "illum": 0.62,
+   "minutes": 80,
+   "ut_mid": "1810-08-20T18:13Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-19",
+   "date_julian": "1810-08-07",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:58",
+   "az": 281.2,
+   "alt": 7.68,
+   "sun_alt": 7.7,
+   "phase": 244.6,
+   "illum": 0.71,
+   "minutes": 80,
+   "ut_mid": "1810-08-19T18:15Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-09",
+   "date_julian": "1810-09-27",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:22",
+   "lmt_end": "17:04",
+   "az": 249.2,
+   "alt": 8.04,
+   "sun_alt": 8.0,
+   "phase": 140.1,
+   "illum": 0.88,
+   "minutes": 86,
+   "ut_mid": "1810-10-09T16:17Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-10",
+   "date_julian": "1810-09-28",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:20",
+   "lmt_end": "17:00",
+   "az": 248.6,
+   "alt": 7.98,
+   "sun_alt": 8.0,
+   "phase": 153.5,
+   "illum": 0.95,
+   "minutes": 84,
+   "ut_mid": "1810-10-10T16:15Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-18",
+   "date_julian": "1810-08-06",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:22",
+   "lmt_end": "19:00",
+   "az": 281.8,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 232.1,
+   "illum": 0.81,
+   "minutes": 80,
+   "ut_mid": "1810-08-18T18:17Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-11",
+   "date_julian": "1810-09-29",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:58",
+   "az": 247.7,
+   "alt": 8.21,
+   "sun_alt": 8.2,
+   "phase": 166.6,
+   "illum": 0.99,
+   "minutes": 86,
+   "ut_mid": "1810-10-11T16:11Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-17",
+   "date_julian": "1810-08-05",
+   "lmt_start": "17:43",
+   "lmt_mid": "18:24",
+   "lmt_end": "19:02",
+   "az": 282.3,
+   "alt": 7.65,
+   "sun_alt": 7.6,
+   "phase": 219.2,
+   "illum": 0.89,
+   "minutes": 80,
+   "ut_mid": "1810-08-17T18:19Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-12",
+   "date_julian": "1810-09-30",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:13",
+   "lmt_end": "16:56",
+   "az": 247.1,
+   "alt": 8.15,
+   "sun_alt": 8.1,
+   "phase": 179.6,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1810-10-12T16:09Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-16",
+   "date_julian": "1810-08-04",
+   "lmt_start": "17:43",
+   "lmt_mid": "18:24",
+   "lmt_end": "19:04",
+   "az": 282.5,
+   "alt": 7.92,
+   "sun_alt": 7.9,
+   "phase": 205.8,
+   "illum": 0.95,
+   "minutes": 82,
+   "ut_mid": "1810-08-16T18:19Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-15",
+   "date_julian": "1810-08-03",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:26",
+   "lmt_end": "19:06",
+   "az": 283.0,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 192.0,
+   "illum": 0.99,
+   "minutes": 82,
+   "ut_mid": "1810-08-15T18:21Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-13",
+   "date_julian": "1810-10-01",
+   "lmt_start": "15:30",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:54",
+   "az": 246.5,
+   "alt": 8.09,
+   "sun_alt": 8.1,
+   "phase": 192.3,
+   "illum": 0.99,
+   "minutes": 86,
+   "ut_mid": "1810-10-13T16:07Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-14",
+   "date_julian": "1810-08-02",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:28",
+   "lmt_end": "19:07",
+   "az": 283.5,
+   "alt": 7.87,
+   "sun_alt": 7.9,
+   "phase": 178.0,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1810-08-14T18:23Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-14",
+   "date_julian": "1810-10-02",
+   "lmt_start": "15:26",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:52",
+   "az": 245.9,
+   "alt": 8.03,
+   "sun_alt": 8.0,
+   "phase": 204.8,
+   "illum": 0.95,
+   "minutes": 88,
+   "ut_mid": "1810-10-14T16:05Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-12",
+   "date_julian": "1810-07-31",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:12",
+   "az": 284.6,
+   "alt": 7.8,
+   "sun_alt": 7.8,
+   "phase": 149.6,
+   "illum": 0.93,
+   "minutes": 82,
+   "ut_mid": "1810-08-12T18:27Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-13",
+   "date_julian": "1810-08-01",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:10",
+   "az": 284.1,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 82,
+   "ut_mid": "1810-08-13T18:25Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-15",
+   "date_julian": "1810-10-03",
+   "lmt_start": "15:24",
+   "lmt_mid": "16:07",
+   "lmt_end": "16:50",
+   "az": 245.3,
+   "alt": 7.97,
+   "sun_alt": 8.0,
+   "phase": 216.8,
+   "illum": 0.9,
+   "minutes": 88,
+   "ut_mid": "1810-10-15T16:03Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-11",
+   "date_julian": "1810-07-30",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:13",
+   "az": 285.2,
+   "alt": 7.76,
+   "sun_alt": 7.8,
+   "phase": 135.6,
+   "illum": 0.86,
+   "minutes": 82,
+   "ut_mid": "1810-08-11T18:29Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-16",
+   "date_julian": "1810-10-04",
+   "lmt_start": "15:22",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:48",
+   "az": 244.8,
+   "alt": 7.92,
+   "sun_alt": 7.9,
+   "phase": 228.6,
+   "illum": 0.83,
+   "minutes": 88,
+   "ut_mid": "1810-10-16T16:01Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-17",
+   "date_julian": "1810-10-05",
+   "lmt_start": "15:22",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:46",
+   "az": 244.2,
+   "alt": 7.87,
+   "sun_alt": 7.9,
+   "phase": 240.0,
+   "illum": 0.75,
+   "minutes": 86,
+   "ut_mid": "1810-10-17T15:59Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-10",
+   "date_julian": "1810-07-29",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:16",
+   "az": 285.7,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 121.9,
+   "illum": 0.76,
+   "minutes": 82,
+   "ut_mid": "1810-08-10T18:31Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-09",
+   "date_julian": "1810-07-28",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:18",
+   "az": 286.2,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 108.7,
+   "illum": 0.66,
+   "minutes": 84,
+   "ut_mid": "1810-08-09T18:33Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-18",
+   "date_julian": "1810-10-06",
+   "lmt_start": "15:22",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:44",
+   "az": 244.0,
+   "alt": 7.54,
+   "sun_alt": 7.5,
+   "phase": 251.2,
+   "illum": 0.66,
+   "minutes": 84,
+   "ut_mid": "1810-10-18T15:59Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-08",
+   "date_julian": "1810-07-27",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:20",
+   "az": 286.8,
+   "alt": 7.62,
+   "sun_alt": 7.6,
+   "phase": 95.8,
+   "illum": 0.55,
+   "minutes": 84,
+   "ut_mid": "1810-08-08T18:35Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-07",
+   "date_julian": "1810-07-26",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:20",
+   "az": 286.9,
+   "alt": 7.86,
+   "sun_alt": 7.9,
+   "phase": 83.4,
+   "illum": 0.44,
+   "minutes": 82,
+   "ut_mid": "1810-08-07T18:35Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-19",
+   "date_julian": "1810-10-07",
+   "lmt_start": "15:22",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:39",
+   "az": 243.4,
+   "alt": 7.49,
+   "sun_alt": 7.5,
+   "phase": 262.2,
+   "illum": 0.57,
+   "minutes": 80,
+   "ut_mid": "1810-10-19T15:57Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-05",
+   "date_julian": "1810-07-24",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:41",
+   "lmt_end": "19:20",
+   "az": 287.6,
+   "alt": 8.03,
+   "sun_alt": 8.0,
+   "phase": 59.7,
+   "illum": 0.25,
+   "minutes": 80,
+   "ut_mid": "1810-08-05T18:37Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-06",
+   "date_julian": "1810-07-25",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:41",
+   "lmt_end": "19:20",
+   "az": 287.5,
+   "alt": 7.8,
+   "sun_alt": 7.8,
+   "phase": 71.4,
+   "illum": 0.34,
+   "minutes": 80,
+   "ut_mid": "1810-08-06T18:37Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-20",
+   "date_julian": "1810-10-08",
+   "lmt_start": "15:24",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:38",
+   "az": 243.3,
+   "alt": 7.17,
+   "sun_alt": 7.2,
+   "phase": 273.1,
+   "illum": 0.47,
+   "minutes": 76,
+   "ut_mid": "1810-10-20T15:57Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-21",
+   "date_julian": "1810-10-09",
+   "lmt_start": "15:24",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:36",
+   "az": 242.7,
+   "alt": 7.13,
+   "sun_alt": 7.1,
+   "phase": 284.0,
+   "illum": 0.38,
+   "minutes": 74,
+   "ut_mid": "1810-10-21T15:55Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-03",
+   "date_julian": "1810-07-22",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:41",
+   "lmt_end": "19:18",
+   "az": 287.9,
+   "alt": 8.47,
+   "sun_alt": 8.5,
+   "phase": 36.9,
+   "illum": 0.1,
+   "minutes": 74,
+   "ut_mid": "1810-08-03T18:37Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-04",
+   "date_julian": "1810-07-23",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:41",
+   "lmt_end": "19:18",
+   "az": 287.8,
+   "alt": 8.25,
+   "sun_alt": 8.3,
+   "phase": 48.2,
+   "illum": 0.17,
+   "minutes": 76,
+   "ut_mid": "1810-08-04T18:37Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-22",
+   "date_julian": "1810-10-10",
+   "lmt_start": "15:26",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:34",
+   "az": 242.5,
+   "alt": 6.82,
+   "sun_alt": 6.8,
+   "phase": 294.9,
+   "illum": 0.29,
+   "minutes": 70,
+   "ut_mid": "1810-10-22T15:55Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-02",
+   "date_julian": "1810-07-21",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:18",
+   "az": 288.4,
+   "alt": 8.39,
+   "sun_alt": 8.4,
+   "phase": 25.8,
+   "illum": 0.05,
+   "minutes": 72,
+   "ut_mid": "1810-08-02T18:39Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-08-01",
+   "date_julian": "1810-07-20",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:41",
+   "lmt_end": "19:16",
+   "az": 288.2,
+   "alt": 8.88,
+   "sun_alt": 8.9,
+   "phase": 14.8,
+   "illum": 0.02,
+   "minutes": 70,
+   "ut_mid": "1810-08-01T18:37Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-23",
+   "date_julian": "1810-10-11",
+   "lmt_start": "15:26",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:32",
+   "az": 242.4,
+   "alt": 6.51,
+   "sun_alt": 6.5,
+   "phase": 305.9,
+   "illum": 0.21,
+   "minutes": 68,
+   "ut_mid": "1810-10-23T15:55Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-24",
+   "date_julian": "1810-10-12",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:30",
+   "az": 241.8,
+   "alt": 6.47,
+   "sun_alt": 6.5,
+   "phase": 317.1,
+   "illum": 0.13,
+   "minutes": 66,
+   "ut_mid": "1810-10-24T15:53Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-25",
+   "date_julian": "1810-10-13",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:28",
+   "az": 241.6,
+   "alt": 6.17,
+   "sun_alt": 6.2,
+   "phase": 328.6,
+   "illum": 0.07,
+   "minutes": 62,
+   "ut_mid": "1810-10-25T15:53Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-26",
+   "date_julian": "1810-10-14",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:26",
+   "az": 241.4,
+   "alt": 5.88,
+   "sun_alt": 5.9,
+   "phase": 340.3,
+   "illum": 0.03,
+   "minutes": 60,
+   "ut_mid": "1810-10-26T15:53Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-27",
+   "date_julian": "1810-10-15",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:24",
+   "az": 240.9,
+   "alt": 5.85,
+   "sun_alt": 5.8,
+   "phase": 352.4,
+   "illum": 0.0,
+   "minutes": 58,
+   "ut_mid": "1810-10-27T15:51Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-28",
+   "date_julian": "1810-10-16",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:22",
+   "az": 240.7,
+   "alt": 5.56,
+   "sun_alt": 5.6,
+   "phase": 4.8,
+   "illum": 0.0,
+   "minutes": 54,
+   "ut_mid": "1810-10-28T15:51Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-29",
+   "date_julian": "1810-10-17",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:20",
+   "az": 240.5,
+   "alt": 5.28,
+   "sun_alt": 5.3,
+   "phase": 17.4,
+   "illum": 0.02,
+   "minutes": 52,
+   "ut_mid": "1810-10-29T15:51Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-30",
+   "date_julian": "1810-10-18",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:18",
+   "az": 240.3,
+   "alt": 5.0,
+   "sun_alt": 5.0,
+   "phase": 30.3,
+   "illum": 0.07,
+   "minutes": 48,
+   "ut_mid": "1810-10-30T15:51Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-10-31",
+   "date_julian": "1810-10-19",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:16",
+   "az": 239.8,
+   "alt": 4.99,
+   "sun_alt": 5.0,
+   "phase": 43.4,
+   "illum": 0.14,
+   "minutes": 46,
+   "ut_mid": "1810-10-31T15:49Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1810-05-01",
+   "date_julian": "1810-04-19",
+   "lmt_start": "17:43",
+   "lmt_mid": "18:24",
+   "lmt_end": "19:04",
+   "az": 284.6,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 338.0,
+   "illum": 0.04,
+   "minutes": 82,
+   "ut_mid": "1810-05-01T18:19Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-02",
+   "date_julian": "1810-04-20",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:26",
+   "lmt_end": "19:06",
+   "az": 285.2,
+   "alt": 7.75,
+   "sun_alt": 7.7,
+   "phase": 350.0,
+   "illum": 0.01,
+   "minutes": 82,
+   "ut_mid": "1810-05-02T18:21Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-03",
+   "date_julian": "1810-04-21",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:28",
+   "lmt_end": "19:07",
+   "az": 285.8,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 1.8,
+   "illum": 0.0,
+   "minutes": 84,
+   "ut_mid": "1810-05-03T18:23Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-04",
+   "date_julian": "1810-04-22",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:10",
+   "az": 286.4,
+   "alt": 7.59,
+   "sun_alt": 7.6,
+   "phase": 13.4,
+   "illum": 0.01,
+   "minutes": 84,
+   "ut_mid": "1810-05-04T18:25Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-05",
+   "date_julian": "1810-04-23",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:10",
+   "az": 286.6,
+   "alt": 7.8,
+   "sun_alt": 7.8,
+   "phase": 24.8,
+   "illum": 0.05,
+   "minutes": 82,
+   "ut_mid": "1810-05-05T18:25Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-06",
+   "date_julian": "1810-04-24",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:12",
+   "az": 287.1,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 36.0,
+   "illum": 0.1,
+   "minutes": 84,
+   "ut_mid": "1810-05-06T18:27Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-07",
+   "date_julian": "1810-04-25",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:10",
+   "az": 287.3,
+   "alt": 7.92,
+   "sun_alt": 7.9,
+   "phase": 47.1,
+   "illum": 0.16,
+   "minutes": 80,
+   "ut_mid": "1810-05-07T18:27Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-08",
+   "date_julian": "1810-04-26",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:10",
+   "az": 287.5,
+   "alt": 8.13,
+   "sun_alt": 8.1,
+   "phase": 58.0,
+   "illum": 0.24,
+   "minutes": 78,
+   "ut_mid": "1810-05-08T18:27Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-09",
+   "date_julian": "1810-04-27",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:10",
+   "az": 287.7,
+   "alt": 8.33,
+   "sun_alt": 8.3,
+   "phase": 68.9,
+   "illum": 0.32,
+   "minutes": 78,
+   "ut_mid": "1810-05-09T18:27Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-10",
+   "date_julian": "1810-04-28",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:07",
+   "az": 287.9,
+   "alt": 8.53,
+   "sun_alt": 8.5,
+   "phase": 79.8,
+   "illum": 0.41,
+   "minutes": 74,
+   "ut_mid": "1810-05-10T18:27Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-11",
+   "date_julian": "1810-04-29",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:07",
+   "az": 288.4,
+   "alt": 8.43,
+   "sun_alt": 8.4,
+   "phase": 90.9,
+   "illum": 0.51,
+   "minutes": 72,
+   "ut_mid": "1810-05-11T18:29Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-12",
+   "date_julian": "1810-04-30",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:06",
+   "az": 288.2,
+   "alt": 8.92,
+   "sun_alt": 8.9,
+   "phase": 102.0,
+   "illum": 0.6,
+   "minutes": 70,
+   "ut_mid": "1810-05-12T18:27Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-13",
+   "date_julian": "1810-05-01",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:06",
+   "az": 288.7,
+   "alt": 8.82,
+   "sun_alt": 8.8,
+   "phase": 113.5,
+   "illum": 0.7,
+   "minutes": 68,
+   "ut_mid": "1810-05-13T18:29Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-31",
+   "date_julian": "1810-07-19",
+   "lmt_start": "18:09",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:16",
+   "az": 288.7,
+   "alt": 8.8,
+   "sun_alt": 8.8,
+   "phase": 3.8,
+   "illum": 0.0,
+   "minutes": 68,
+   "ut_mid": "1810-07-31T18:39Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-14",
+   "date_julian": "1810-05-02",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:06",
+   "az": 288.9,
+   "alt": 9.01,
+   "sun_alt": 9.0,
+   "phase": 125.3,
+   "illum": 0.79,
+   "minutes": 66,
+   "ut_mid": "1810-05-14T18:29Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-30",
+   "date_julian": "1810-07-18",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:16",
+   "az": 288.9,
+   "alt": 8.99,
+   "sun_alt": 9.0,
+   "phase": 352.9,
+   "illum": 0.0,
+   "minutes": 66,
+   "ut_mid": "1810-07-30T18:39Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-29",
+   "date_julian": "1810-07-17",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:13",
+   "az": 289.0,
+   "alt": 9.18,
+   "sun_alt": 9.2,
+   "phase": 342.0,
+   "illum": 0.02,
+   "minutes": 64,
+   "ut_mid": "1810-07-29T18:39Z",
+   "fit": 0.68,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-15",
+   "date_julian": "1810-05-03",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:04",
+   "az": 289.0,
+   "alt": 9.2,
+   "sun_alt": 9.2,
+   "phase": 137.5,
+   "illum": 0.87,
+   "minutes": 64,
+   "ut_mid": "1810-05-15T18:29Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-16",
+   "date_julian": "1810-05-04",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:04",
+   "az": 289.2,
+   "alt": 9.38,
+   "sun_alt": 9.4,
+   "phase": 150.0,
+   "illum": 0.93,
+   "minutes": 62,
+   "ut_mid": "1810-05-16T18:29Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-28",
+   "date_julian": "1810-07-16",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:13",
+   "az": 289.1,
+   "alt": 9.37,
+   "sun_alt": 9.4,
+   "phase": 331.1,
+   "illum": 0.06,
+   "minutes": 62,
+   "ut_mid": "1810-07-28T18:39Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-17",
+   "date_julian": "1810-05-05",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:02",
+   "az": 289.3,
+   "alt": 9.56,
+   "sun_alt": 9.6,
+   "phase": 163.1,
+   "illum": 0.98,
+   "minutes": 60,
+   "ut_mid": "1810-05-17T18:29Z",
+   "fit": 0.7,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-27",
+   "date_julian": "1810-07-15",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:13",
+   "az": 289.3,
+   "alt": 9.55,
+   "sun_alt": 9.5,
+   "phase": 320.1,
+   "illum": 0.12,
+   "minutes": 62,
+   "ut_mid": "1810-07-27T18:39Z",
+   "fit": 0.7,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-18",
+   "date_julian": "1810-05-06",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:02",
+   "az": 289.4,
+   "alt": 9.74,
+   "sun_alt": 9.7,
+   "phase": 176.4,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1810-05-18T18:29Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-26",
+   "date_julian": "1810-07-14",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:12",
+   "az": 289.4,
+   "alt": 9.72,
+   "sun_alt": 9.7,
+   "phase": 309.1,
+   "illum": 0.18,
+   "minutes": 58,
+   "ut_mid": "1810-07-26T18:39Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-19",
+   "date_julian": "1810-05-07",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:02",
+   "az": 290.0,
+   "alt": 9.63,
+   "sun_alt": 9.6,
+   "phase": 190.2,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1810-05-19T18:31Z",
+   "fit": 0.72,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-25",
+   "date_julian": "1810-07-13",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:12",
+   "az": 289.6,
+   "alt": 9.89,
+   "sun_alt": 9.9,
+   "phase": 297.9,
+   "illum": 0.27,
+   "minutes": 58,
+   "ut_mid": "1810-07-25T18:39Z",
+   "fit": 0.72,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-20",
+   "date_julian": "1810-05-08",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:02",
+   "az": 290.1,
+   "alt": 9.8,
+   "sun_alt": 9.8,
+   "phase": 204.0,
+   "illum": 0.96,
+   "minutes": 56,
+   "ut_mid": "1810-05-20T18:31Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-24",
+   "date_julian": "1810-07-12",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:12",
+   "az": 290.1,
+   "alt": 9.76,
+   "sun_alt": 9.8,
+   "phase": 286.6,
+   "illum": 0.36,
+   "minutes": 56,
+   "ut_mid": "1810-07-24T18:41Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-21",
+   "date_julian": "1810-05-09",
+   "lmt_start": "18:09",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:00",
+   "az": 290.2,
+   "alt": 9.97,
+   "sun_alt": 10.0,
+   "phase": 218.0,
+   "illum": 0.89,
+   "minutes": 52,
+   "ut_mid": "1810-05-21T18:31Z",
+   "fit": 0.74,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-22",
+   "date_julian": "1810-05-10",
+   "lmt_start": "18:09",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:00",
+   "az": 290.3,
+   "alt": 10.13,
+   "sun_alt": 10.1,
+   "phase": 231.8,
+   "illum": 0.81,
+   "minutes": 52,
+   "ut_mid": "1810-05-22T18:31Z",
+   "fit": 0.74,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-23",
+   "date_julian": "1810-07-11",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:10",
+   "az": 290.2,
+   "alt": 9.92,
+   "sun_alt": 9.9,
+   "phase": 274.9,
+   "illum": 0.46,
+   "minutes": 52,
+   "ut_mid": "1810-07-23T18:41Z",
+   "fit": 0.74,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-22",
+   "date_julian": "1810-07-10",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:10",
+   "az": 290.3,
+   "alt": 10.07,
+   "sun_alt": 10.1,
+   "phase": 263.0,
+   "illum": 0.56,
+   "minutes": 52,
+   "ut_mid": "1810-07-22T18:41Z",
+   "fit": 0.75,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-23",
+   "date_julian": "1810-05-11",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:35",
+   "lmt_end": "19:00",
+   "az": 290.4,
+   "alt": 10.29,
+   "sun_alt": 10.3,
+   "phase": 245.4,
+   "illum": 0.71,
+   "minutes": 50,
+   "ut_mid": "1810-05-23T18:31Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-24",
+   "date_julian": "1810-05-12",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:35",
+   "lmt_end": "18:58",
+   "az": 290.5,
+   "alt": 10.45,
+   "sun_alt": 10.5,
+   "phase": 258.7,
+   "illum": 0.6,
+   "minutes": 48,
+   "ut_mid": "1810-05-24T18:31Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-21",
+   "date_julian": "1810-07-09",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:10",
+   "az": 290.5,
+   "alt": 10.22,
+   "sun_alt": 10.2,
+   "phase": 250.6,
+   "illum": 0.67,
+   "minutes": 50,
+   "ut_mid": "1810-07-21T18:41Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-25",
+   "date_julian": "1810-05-13",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:35",
+   "lmt_end": "18:58",
+   "az": 290.6,
+   "alt": 10.61,
+   "sun_alt": 10.6,
+   "phase": 271.7,
+   "illum": 0.49,
+   "minutes": 46,
+   "ut_mid": "1810-05-25T18:31Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-19",
+   "date_julian": "1810-07-07",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:07",
+   "az": 290.7,
+   "alt": 10.49,
+   "sun_alt": 10.5,
+   "phase": 224.5,
+   "illum": 0.86,
+   "minutes": 48,
+   "ut_mid": "1810-07-19T18:41Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-20",
+   "date_julian": "1810-07-08",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:07",
+   "az": 290.6,
+   "alt": 10.36,
+   "sun_alt": 10.4,
+   "phase": 237.8,
+   "illum": 0.77,
+   "minutes": 48,
+   "ut_mid": "1810-07-20T18:41Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-26",
+   "date_julian": "1810-05-14",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:35",
+   "lmt_end": "18:58",
+   "az": 290.7,
+   "alt": 10.76,
+   "sun_alt": 10.8,
+   "phase": 284.4,
+   "illum": 0.38,
+   "minutes": 46,
+   "ut_mid": "1810-05-26T18:31Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-18",
+   "date_julian": "1810-07-06",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:07",
+   "az": 290.9,
+   "alt": 10.62,
+   "sun_alt": 10.6,
+   "phase": 210.7,
+   "illum": 0.93,
+   "minutes": 46,
+   "ut_mid": "1810-07-18T18:41Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-01",
+   "date_julian": "1810-10-20",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:13",
+   "az": 239.6,
+   "alt": 4.72,
+   "sun_alt": 4.7,
+   "phase": 56.5,
+   "illum": 0.22,
+   "minutes": 44,
+   "ut_mid": "1810-11-01T15:49Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-27",
+   "date_julian": "1810-05-15",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:58",
+   "az": 291.2,
+   "alt": 10.63,
+   "sun_alt": 10.6,
+   "phase": 296.8,
+   "illum": 0.27,
+   "minutes": 44,
+   "ut_mid": "1810-05-27T18:33Z",
+   "fit": 0.79,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-17",
+   "date_julian": "1810-07-05",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:06",
+   "az": 291.0,
+   "alt": 10.74,
+   "sun_alt": 10.7,
+   "phase": 196.6,
+   "illum": 0.98,
+   "minutes": 44,
+   "ut_mid": "1810-07-17T18:41Z",
+   "fit": 0.79,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-28",
+   "date_julian": "1810-05-16",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:35",
+   "lmt_end": "18:56",
+   "az": 290.9,
+   "alt": 11.06,
+   "sun_alt": 11.1,
+   "phase": 308.9,
+   "illum": 0.19,
+   "minutes": 42,
+   "ut_mid": "1810-05-28T18:31Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-29",
+   "date_julian": "1810-05-17",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:56",
+   "az": 291.3,
+   "alt": 10.91,
+   "sun_alt": 10.9,
+   "phase": 320.8,
+   "illum": 0.11,
+   "minutes": 40,
+   "ut_mid": "1810-05-29T18:33Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-14",
+   "date_julian": "1810-07-02",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:04",
+   "az": 291.3,
+   "alt": 11.07,
+   "sun_alt": 11.1,
+   "phase": 153.7,
+   "illum": 0.95,
+   "minutes": 40,
+   "ut_mid": "1810-07-14T18:41Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-15",
+   "date_julian": "1810-07-03",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:06",
+   "az": 291.2,
+   "alt": 10.97,
+   "sun_alt": 11.0,
+   "phase": 167.9,
+   "illum": 0.99,
+   "minutes": 42,
+   "ut_mid": "1810-07-15T18:41Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-16",
+   "date_julian": "1810-07-04",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:06",
+   "az": 291.1,
+   "alt": 10.86,
+   "sun_alt": 10.9,
+   "phase": 182.3,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1810-07-16T18:41Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-02",
+   "date_julian": "1810-10-21",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:12",
+   "az": 239.4,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 69.7,
+   "illum": 0.33,
+   "minutes": 40,
+   "ut_mid": "1810-11-02T15:49Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-03",
+   "date_julian": "1810-10-22",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:10",
+   "az": 238.8,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 82.9,
+   "illum": 0.44,
+   "minutes": 38,
+   "ut_mid": "1810-11-03T15:47Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-30",
+   "date_julian": "1810-05-18",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:56",
+   "az": 291.4,
+   "alt": 11.05,
+   "sun_alt": 11.1,
+   "phase": 332.5,
+   "illum": 0.06,
+   "minutes": 40,
+   "ut_mid": "1810-05-30T18:33Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-05-31",
+   "date_julian": "1810-05-19",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:56",
+   "az": 291.5,
+   "alt": 11.18,
+   "sun_alt": 11.2,
+   "phase": 344.0,
+   "illum": 0.02,
+   "minutes": 38,
+   "ut_mid": "1810-05-31T18:33Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-01",
+   "date_julian": "1810-05-20",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:56",
+   "az": 291.5,
+   "alt": 11.32,
+   "sun_alt": 11.3,
+   "phase": 355.3,
+   "illum": 0.0,
+   "minutes": 38,
+   "ut_mid": "1810-06-01T18:33Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-02",
+   "date_julian": "1810-05-21",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:56",
+   "az": 292.0,
+   "alt": 11.16,
+   "sun_alt": 11.2,
+   "phase": 6.5,
+   "illum": 0.0,
+   "minutes": 36,
+   "ut_mid": "1810-06-02T18:35Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-12",
+   "date_julian": "1810-06-30",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:04",
+   "az": 291.6,
+   "alt": 11.26,
+   "sun_alt": 11.3,
+   "phase": 126.3,
+   "illum": 0.8,
+   "minutes": 38,
+   "ut_mid": "1810-07-12T18:41Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-13",
+   "date_julian": "1810-07-01",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:04",
+   "az": 291.5,
+   "alt": 11.17,
+   "sun_alt": 11.2,
+   "phase": 139.8,
+   "illum": 0.88,
+   "minutes": 38,
+   "ut_mid": "1810-07-13T18:41Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-04",
+   "date_julian": "1810-10-23",
+   "lmt_start": "15:35",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:07",
+   "az": 238.7,
+   "alt": 4.21,
+   "sun_alt": 4.2,
+   "phase": 96.1,
+   "illum": 0.55,
+   "minutes": 34,
+   "ut_mid": "1810-11-04T15:47Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-03",
+   "date_julian": "1810-05-22",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:56",
+   "az": 292.0,
+   "alt": 11.28,
+   "sun_alt": 11.3,
+   "phase": 17.6,
+   "illum": 0.02,
+   "minutes": 36,
+   "ut_mid": "1810-06-03T18:35Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-09",
+   "date_julian": "1810-06-27",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:02",
+   "az": 291.9,
+   "alt": 11.5,
+   "sun_alt": 11.5,
+   "phase": 88.7,
+   "illum": 0.49,
+   "minutes": 34,
+   "ut_mid": "1810-07-09T18:41Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-10",
+   "date_julian": "1810-06-28",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:02",
+   "az": 291.8,
+   "alt": 11.43,
+   "sun_alt": 11.4,
+   "phase": 100.8,
+   "illum": 0.59,
+   "minutes": 34,
+   "ut_mid": "1810-07-10T18:41Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-11",
+   "date_julian": "1810-06-29",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:02",
+   "az": 291.7,
+   "alt": 11.35,
+   "sun_alt": 11.3,
+   "phase": 113.3,
+   "illum": 0.7,
+   "minutes": 36,
+   "ut_mid": "1810-07-11T18:41Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-04",
+   "date_julian": "1810-05-23",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:54",
+   "az": 291.7,
+   "alt": 11.68,
+   "sun_alt": 11.7,
+   "phase": 28.6,
+   "illum": 0.06,
+   "minutes": 34,
+   "ut_mid": "1810-06-04T18:33Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-05",
+   "date_julian": "1810-05-24",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:54",
+   "az": 292.1,
+   "alt": 11.51,
+   "sun_alt": 11.5,
+   "phase": 39.5,
+   "illum": 0.11,
+   "minutes": 32,
+   "ut_mid": "1810-06-05T18:35Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-06",
+   "date_julian": "1810-05-25",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:54",
+   "az": 292.1,
+   "alt": 11.62,
+   "sun_alt": 11.6,
+   "phase": 50.4,
+   "illum": 0.18,
+   "minutes": 32,
+   "ut_mid": "1810-06-06T18:35Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-07",
+   "date_julian": "1810-06-25",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:00",
+   "az": 292.1,
+   "alt": 11.63,
+   "sun_alt": 11.6,
+   "phase": 65.7,
+   "illum": 0.29,
+   "minutes": 32,
+   "ut_mid": "1810-07-07T18:41Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-08",
+   "date_julian": "1810-06-26",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:02",
+   "az": 292.0,
+   "alt": 11.57,
+   "sun_alt": 11.6,
+   "phase": 77.0,
+   "illum": 0.39,
+   "minutes": 34,
+   "ut_mid": "1810-07-08T18:41Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-05",
+   "date_julian": "1810-10-24",
+   "lmt_start": "15:35",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:06",
+   "az": 238.5,
+   "alt": 3.96,
+   "sun_alt": 4.0,
+   "phase": 109.2,
+   "illum": 0.66,
+   "minutes": 32,
+   "ut_mid": "1810-11-05T15:47Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-06",
+   "date_julian": "1810-06-24",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:00",
+   "az": 292.2,
+   "alt": 11.69,
+   "sun_alt": 11.7,
+   "phase": 54.5,
+   "illum": 0.21,
+   "minutes": 32,
+   "ut_mid": "1810-07-06T18:41Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-06",
+   "date_julian": "1810-10-25",
+   "lmt_start": "15:35",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:04",
+   "az": 237.9,
+   "alt": 3.98,
+   "sun_alt": 4.0,
+   "phase": 122.1,
+   "illum": 0.77,
+   "minutes": 30,
+   "ut_mid": "1810-11-06T15:45Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-07",
+   "date_julian": "1810-05-26",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:54",
+   "az": 292.2,
+   "alt": 11.72,
+   "sun_alt": 11.7,
+   "phase": 61.3,
+   "illum": 0.26,
+   "minutes": 30,
+   "ut_mid": "1810-06-07T18:35Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-08",
+   "date_julian": "1810-05-27",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:54",
+   "az": 292.2,
+   "alt": 11.82,
+   "sun_alt": 11.8,
+   "phase": 72.3,
+   "illum": 0.35,
+   "minutes": 30,
+   "ut_mid": "1810-06-08T18:35Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-09",
+   "date_julian": "1810-05-28",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:40",
+   "lmt_end": "18:54",
+   "az": 292.2,
+   "alt": 11.92,
+   "sun_alt": 11.9,
+   "phase": 83.5,
+   "illum": 0.44,
+   "minutes": 30,
+   "ut_mid": "1810-06-09T18:35Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-10",
+   "date_julian": "1810-05-29",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:41",
+   "lmt_end": "18:54",
+   "az": 292.6,
+   "alt": 11.73,
+   "sun_alt": 11.7,
+   "phase": 94.9,
+   "illum": 0.54,
+   "minutes": 28,
+   "ut_mid": "1810-06-10T18:37Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-04",
+   "date_julian": "1810-06-22",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:00",
+   "az": 292.4,
+   "alt": 11.78,
+   "sun_alt": 11.8,
+   "phase": 32.5,
+   "illum": 0.08,
+   "minutes": 30,
+   "ut_mid": "1810-07-04T18:41Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-05",
+   "date_julian": "1810-06-23",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:00",
+   "az": 292.3,
+   "alt": 11.74,
+   "sun_alt": 11.7,
+   "phase": 43.5,
+   "illum": 0.14,
+   "minutes": 30,
+   "ut_mid": "1810-07-05T18:41Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-11",
+   "date_julian": "1810-05-30",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:41",
+   "lmt_end": "18:54",
+   "az": 292.6,
+   "alt": 11.81,
+   "sun_alt": 11.8,
+   "phase": 106.7,
+   "illum": 0.64,
+   "minutes": 28,
+   "ut_mid": "1810-06-11T18:37Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-12",
+   "date_julian": "1810-05-31",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:41",
+   "lmt_end": "18:54",
+   "az": 292.6,
+   "alt": 11.89,
+   "sun_alt": 11.9,
+   "phase": 118.8,
+   "illum": 0.74,
+   "minutes": 28,
+   "ut_mid": "1810-06-12T18:37Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-13",
+   "date_julian": "1810-06-01",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:41",
+   "lmt_end": "18:54",
+   "az": 292.6,
+   "alt": 11.97,
+   "sun_alt": 12.0,
+   "phase": 131.4,
+   "illum": 0.83,
+   "minutes": 28,
+   "ut_mid": "1810-06-13T18:37Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-14",
+   "date_julian": "1810-06-02",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:41",
+   "lmt_end": "18:54",
+   "az": 292.6,
+   "alt": 12.04,
+   "sun_alt": 12.0,
+   "phase": 144.5,
+   "illum": 0.91,
+   "minutes": 26,
+   "ut_mid": "1810-06-14T18:37Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-15",
+   "date_julian": "1810-06-03",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:41",
+   "lmt_end": "18:54",
+   "az": 292.6,
+   "alt": 12.11,
+   "sun_alt": 12.1,
+   "phase": 158.0,
+   "illum": 0.96,
+   "minutes": 26,
+   "ut_mid": "1810-06-15T18:37Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-30",
+   "date_julian": "1810-06-18",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:46",
+   "lmt_end": "18:58",
+   "az": 292.7,
+   "alt": 11.9,
+   "sun_alt": 11.9,
+   "phase": 348.8,
+   "illum": 0.01,
+   "minutes": 28,
+   "ut_mid": "1810-06-30T18:41Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-01",
+   "date_julian": "1810-06-19",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:46",
+   "lmt_end": "18:58",
+   "az": 292.6,
+   "alt": 11.88,
+   "sun_alt": 11.9,
+   "phase": 359.8,
+   "illum": 0.0,
+   "minutes": 28,
+   "ut_mid": "1810-07-01T18:41Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-02",
+   "date_julian": "1810-06-20",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:46",
+   "lmt_end": "18:58",
+   "az": 292.5,
+   "alt": 11.85,
+   "sun_alt": 11.9,
+   "phase": 10.7,
+   "illum": 0.01,
+   "minutes": 28,
+   "ut_mid": "1810-07-02T18:41Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-07-03",
+   "date_julian": "1810-06-21",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:46",
+   "lmt_end": "18:58",
+   "az": 292.4,
+   "alt": 11.82,
+   "sun_alt": 11.8,
+   "phase": 21.6,
+   "illum": 0.04,
+   "minutes": 28,
+   "ut_mid": "1810-07-03T18:41Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-07",
+   "date_julian": "1810-10-26",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:02",
+   "az": 237.7,
+   "alt": 3.74,
+   "sun_alt": 3.7,
+   "phase": 135.0,
+   "illum": 0.85,
+   "minutes": 26,
+   "ut_mid": "1810-11-07T15:45Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-08",
+   "date_julian": "1810-10-27",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:02",
+   "az": 237.6,
+   "alt": 3.51,
+   "sun_alt": 3.5,
+   "phase": 147.7,
+   "illum": 0.92,
+   "minutes": 26,
+   "ut_mid": "1810-11-08T15:45Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-16",
+   "date_julian": "1810-06-04",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:41",
+   "lmt_end": "18:54",
+   "az": 292.6,
+   "alt": 12.17,
+   "sun_alt": 12.2,
+   "phase": 171.9,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1810-06-16T18:37Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-17",
+   "date_julian": "1810-06-05",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:41",
+   "lmt_end": "18:54",
+   "az": 292.6,
+   "alt": 12.23,
+   "sun_alt": 12.2,
+   "phase": 186.1,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1810-06-17T18:37Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-18",
+   "date_julian": "1810-06-06",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:41",
+   "lmt_end": "18:54",
+   "az": 292.6,
+   "alt": 12.28,
+   "sun_alt": 12.3,
+   "phase": 200.4,
+   "illum": 0.97,
+   "minutes": 26,
+   "ut_mid": "1810-06-18T18:37Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-19",
+   "date_julian": "1810-06-07",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:54",
+   "az": 292.9,
+   "alt": 12.04,
+   "sun_alt": 12.0,
+   "phase": 214.6,
+   "illum": 0.91,
+   "minutes": 24,
+   "ut_mid": "1810-06-19T18:39Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-20",
+   "date_julian": "1810-06-08",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:54",
+   "az": 292.9,
+   "alt": 12.08,
+   "sun_alt": 12.1,
+   "phase": 228.5,
+   "illum": 0.83,
+   "minutes": 24,
+   "ut_mid": "1810-06-20T18:39Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-21",
+   "date_julian": "1810-06-09",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:54",
+   "az": 292.8,
+   "alt": 12.12,
+   "sun_alt": 12.1,
+   "phase": 242.0,
+   "illum": 0.73,
+   "minutes": 24,
+   "ut_mid": "1810-06-21T18:39Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-22",
+   "date_julian": "1810-06-10",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:54",
+   "az": 292.8,
+   "alt": 12.15,
+   "sun_alt": 12.1,
+   "phase": 255.2,
+   "illum": 0.63,
+   "minutes": 24,
+   "ut_mid": "1810-06-22T18:39Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-23",
+   "date_julian": "1810-06-11",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:56",
+   "az": 292.7,
+   "alt": 12.17,
+   "sun_alt": 12.2,
+   "phase": 267.9,
+   "illum": 0.52,
+   "minutes": 26,
+   "ut_mid": "1810-06-23T18:39Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-25",
+   "date_julian": "1810-06-13",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:56",
+   "az": 292.6,
+   "alt": 12.2,
+   "sun_alt": 12.2,
+   "phase": 292.1,
+   "illum": 0.31,
+   "minutes": 26,
+   "ut_mid": "1810-06-25T18:39Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-26",
+   "date_julian": "1810-06-14",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:56",
+   "az": 292.6,
+   "alt": 12.21,
+   "sun_alt": 12.2,
+   "phase": 303.8,
+   "illum": 0.22,
+   "minutes": 26,
+   "ut_mid": "1810-06-26T18:39Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-27",
+   "date_julian": "1810-06-15",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:56",
+   "az": 292.5,
+   "alt": 12.21,
+   "sun_alt": 12.2,
+   "phase": 315.3,
+   "illum": 0.14,
+   "minutes": 26,
+   "ut_mid": "1810-06-27T18:39Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-28",
+   "date_julian": "1810-06-16",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:56",
+   "az": 292.5,
+   "alt": 12.21,
+   "sun_alt": 12.2,
+   "phase": 326.6,
+   "illum": 0.08,
+   "minutes": 26,
+   "ut_mid": "1810-06-28T18:39Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-29",
+   "date_julian": "1810-06-17",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:46",
+   "lmt_end": "18:58",
+   "az": 292.8,
+   "alt": 11.92,
+   "sun_alt": 11.9,
+   "phase": 337.8,
+   "illum": 0.04,
+   "minutes": 28,
+   "ut_mid": "1810-06-29T18:41Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-06-24",
+   "date_julian": "1810-06-12",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:56",
+   "az": 292.7,
+   "alt": 12.19,
+   "sun_alt": 12.2,
+   "phase": 280.2,
+   "illum": 0.41,
+   "minutes": 26,
+   "ut_mid": "1810-06-24T18:39Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-09",
+   "date_julian": "1810-10-28",
+   "lmt_start": "15:40",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:00",
+   "az": 237.4,
+   "alt": 3.29,
+   "sun_alt": 3.3,
+   "phase": 160.3,
+   "illum": 0.97,
+   "minutes": 22,
+   "ut_mid": "1810-11-09T15:45Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-10",
+   "date_julian": "1810-10-29",
+   "lmt_start": "15:40",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:58",
+   "az": 237.2,
+   "alt": 3.07,
+   "sun_alt": 3.1,
+   "phase": 172.7,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1810-11-10T15:45Z",
+   "fit": 0.9,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-11",
+   "date_julian": "1810-10-30",
+   "lmt_start": "15:40",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:56",
+   "az": 236.6,
+   "alt": 3.11,
+   "sun_alt": 3.1,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 18,
+   "ut_mid": "1810-11-11T15:43Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-12",
+   "date_julian": "1810-10-31",
+   "lmt_start": "15:41",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:54",
+   "az": 236.5,
+   "alt": 2.9,
+   "sun_alt": 2.9,
+   "phase": 196.7,
+   "illum": 0.98,
+   "minutes": 14,
+   "ut_mid": "1810-11-12T15:43Z",
+   "fit": 0.93,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-13",
+   "date_julian": "1810-11-01",
+   "lmt_start": "15:41",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:52",
+   "az": 236.3,
+   "alt": 2.7,
+   "sun_alt": 2.7,
+   "phase": 208.3,
+   "illum": 0.94,
+   "minutes": 12,
+   "ut_mid": "1810-11-13T15:43Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-14",
+   "date_julian": "1810-11-02",
+   "lmt_start": "15:44",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:52",
+   "az": 236.1,
+   "alt": 2.51,
+   "sun_alt": 2.5,
+   "phase": 219.7,
+   "illum": 0.88,
+   "minutes": 10,
+   "ut_mid": "1810-11-14T15:43Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  },
+  {
+   "date": "1810-11-15",
+   "date_julian": "1810-11-03",
+   "lmt_start": "15:44",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:50",
+   "az": 236.0,
+   "alt": 2.32,
+   "sun_alt": 2.3,
+   "phase": 230.9,
+   "illum": 0.82,
+   "minutes": 8,
+   "ut_mid": "1810-11-15T15:43Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Brown and olive foliage and field suggest late summer or autumn (assumption from the picture)."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 200,
+  "expected_by_chance": 99.47,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.54,
+ "confidence": "undatable"
+}

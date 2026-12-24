@@ -1,0 +1,1974 @@
+{
+ "id": "sandby-caernarvon-castle-night",
+ "computed_at": "2026-12-24T19:52",
+ "constraint": {
+  "lat": 53.1381,
+  "lon": -4.2764,
+  "start": "1770-01-01",
+  "end": "1771-09-04",
+  "body": "moon",
+  "az": 310,
+  "az_tol": 30,
+  "alt": [
+   5,
+   19
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 91,
+ "n_after_clues": 9,
+ "lunations": [
+  [
+   "1770-05-02"
+  ],
+  [
+   "1770-05-26",
+   "1770-05-27",
+   "1770-05-28",
+   "1770-05-29"
+  ],
+  [
+   "1771-05-16",
+   "1771-05-17",
+   "1771-05-18",
+   "1771-05-19"
+  ]
+ ],
+ "runs": [
+  [
+   "1770-05-02",
+   "1770-05-02",
+   1
+  ],
+  [
+   "1770-05-26",
+   "1770-05-29",
+   4
+  ],
+  [
+   "1771-05-16",
+   "1771-05-19",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1771-05-16",
+   "date_julian": "1771-05-05",
+   "lmt_start": "20:43",
+   "lmt_mid": "20:58",
+   "lmt_end": "21:12",
+   "az": 293.6,
+   "alt": 6.83,
+   "sun_alt": -7.5,
+   "phase": 28.9,
+   "illum": 0.06,
+   "minutes": 30,
+   "ut_mid": "1771-05-16T21:15Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Trees in full leaf",
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1770-05-27",
+   "date_julian": "1770-05-16",
+   "lmt_start": "21:04",
+   "lmt_mid": "21:28",
+   "lmt_end": "21:52",
+   "az": 289.6,
+   "alt": 8.3,
+   "sun_alt": -8.2,
+   "phase": 39.7,
+   "illum": 0.12,
+   "minutes": 50,
+   "ut_mid": "1770-05-27T21:45Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Trees in full leaf",
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1771-05-17",
+   "date_julian": "1771-05-06",
+   "lmt_start": "20:46",
+   "lmt_mid": "21:24",
+   "lmt_end": "22:02",
+   "az": 287.0,
+   "alt": 10.23,
+   "sun_alt": -9.8,
+   "phase": 42.3,
+   "illum": 0.13,
+   "minutes": 78,
+   "ut_mid": "1771-05-17T21:41Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Trees in full leaf",
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1771-05-18",
+   "date_julian": "1771-05-07",
+   "lmt_start": "21:52",
+   "lmt_mid": "22:18",
+   "lmt_end": "22:44",
+   "az": 284.9,
+   "alt": 8.74,
+   "sun_alt": -13.6,
+   "phase": 56.0,
+   "illum": 0.22,
+   "minutes": 54,
+   "ut_mid": "1771-05-18T22:35Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Trees in full leaf",
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1770-05-28",
+   "date_julian": "1770-05-17",
+   "lmt_start": "21:46",
+   "lmt_mid": "22:07",
+   "lmt_end": "22:30",
+   "az": 284.1,
+   "alt": 8.09,
+   "sun_alt": -11.1,
+   "phase": 53.8,
+   "illum": 0.2,
+   "minutes": 46,
+   "ut_mid": "1770-05-28T22:25Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Trees in full leaf",
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1770-05-02",
+   "date_julian": "1770-04-21",
+   "lmt_start": "23:58",
+   "lmt_mid": "00:14",
+   "lmt_end": "00:28",
+   "az": 283.0,
+   "alt": 7.17,
+   "sun_alt": -20.9,
+   "phase": 85.1,
+   "illum": 0.46,
+   "minutes": 32,
+   "ut_mid": "1770-05-02T00:31Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Trees in full leaf",
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1771-05-19",
+   "date_julian": "1771-05-08",
+   "lmt_start": "23:00",
+   "lmt_mid": "23:10",
+   "lmt_end": "23:20",
+   "az": 282.2,
+   "alt": 6.45,
+   "sun_alt": -15.8,
+   "phase": 69.8,
+   "illum": 0.33,
+   "minutes": 22,
+   "ut_mid": "1771-05-19T23:27Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Trees in full leaf",
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1770-05-26",
+   "date_julian": "1770-05-15",
+   "lmt_start": "21:04",
+   "lmt_mid": "21:04",
+   "lmt_end": "21:04",
+   "az": 297.8,
+   "alt": 5.13,
+   "sun_alt": -6.2,
+   "phase": 25.5,
+   "illum": 0.05,
+   "minutes": 2,
+   "ut_mid": "1770-05-26T21:21Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Trees in full leaf",
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1770-05-29",
+   "date_julian": "1770-05-18",
+   "lmt_start": "22:56",
+   "lmt_mid": "22:58",
+   "lmt_end": "23:00",
+   "az": 280.5,
+   "alt": 5.29,
+   "sun_alt": -13.5,
+   "phase": 67.8,
+   "illum": 0.31,
+   "minutes": 6,
+   "ut_mid": "1770-05-29T23:15Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Trees in full leaf",
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1770-01-09",
+   "date_julian": "1769-12-29",
+   "lmt_start": "03:18",
+   "lmt_mid": "04:10",
+   "lmt_end": "05:00",
+   "az": 291.0,
+   "alt": 11.62,
+   "sun_alt": -34.6,
+   "phase": 144.3,
+   "illum": 0.91,
+   "minutes": 104,
+   "ut_mid": "1770-01-09T04:27Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-02-06",
+   "date_julian": "1770-01-26",
+   "lmt_start": "02:04",
+   "lmt_mid": "02:56",
+   "lmt_end": "03:46",
+   "az": 290.8,
+   "alt": 11.65,
+   "sun_alt": -40.6,
+   "phase": 124.4,
+   "illum": 0.78,
+   "minutes": 104,
+   "ut_mid": "1770-02-06T03:13Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-01-10",
+   "date_julian": "1769-12-30",
+   "lmt_start": "04:20",
+   "lmt_mid": "05:11",
+   "lmt_end": "06:02",
+   "az": 290.4,
+   "alt": 11.58,
+   "sun_alt": -25.3,
+   "phase": 158.9,
+   "illum": 0.97,
+   "minutes": 104,
+   "ut_mid": "1770-01-10T05:29Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-05",
+   "date_julian": "1770-02-22",
+   "lmt_start": "23:56",
+   "lmt_mid": "00:48",
+   "lmt_end": "01:38",
+   "az": 290.6,
+   "alt": 11.53,
+   "sun_alt": -42.0,
+   "phase": 92.3,
+   "illum": 0.52,
+   "minutes": 104,
+   "ut_mid": "1770-03-05T01:05Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-02-05",
+   "date_julian": "1770-01-25",
+   "lmt_start": "01:00",
+   "lmt_mid": "01:52",
+   "lmt_end": "02:43",
+   "az": 289.9,
+   "alt": 11.75,
+   "sun_alt": -47.9,
+   "phase": 110.4,
+   "illum": 0.67,
+   "minutes": 106,
+   "ut_mid": "1770-02-05T02:09Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-31",
+   "date_julian": "1770-03-20",
+   "lmt_start": "21:48",
+   "lmt_mid": "22:39",
+   "lmt_end": "23:30",
+   "az": 289.8,
+   "alt": 11.65,
+   "sun_alt": -29.3,
+   "phase": 61.2,
+   "illum": 0.26,
+   "minutes": 104,
+   "ut_mid": "1770-03-31T22:57Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-04-01",
+   "date_julian": "1770-03-21",
+   "lmt_start": "22:48",
+   "lmt_mid": "23:37",
+   "lmt_end": "00:28",
+   "az": 289.4,
+   "alt": 11.74,
+   "sun_alt": -31.3,
+   "phase": 74.8,
+   "illum": 0.37,
+   "minutes": 102,
+   "ut_mid": "1770-04-01T23:55Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-04-28",
+   "date_julian": "1770-04-17",
+   "lmt_start": "20:37",
+   "lmt_mid": "21:30",
+   "lmt_end": "22:20",
+   "az": 289.6,
+   "alt": 11.73,
+   "sun_alt": -14.9,
+   "phase": 43.4,
+   "illum": 0.14,
+   "minutes": 104,
+   "ut_mid": "1770-04-28T21:47Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-06",
+   "date_julian": "1770-02-23",
+   "lmt_start": "00:52",
+   "lmt_mid": "01:42",
+   "lmt_end": "02:32",
+   "az": 289.2,
+   "alt": 11.79,
+   "sun_alt": -38.7,
+   "phase": 105.9,
+   "illum": 0.64,
+   "minutes": 102,
+   "ut_mid": "1770-03-06T01:59Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-01-08",
+   "date_julian": "1769-12-28",
+   "lmt_start": "02:14",
+   "lmt_mid": "03:02",
+   "lmt_end": "03:50",
+   "az": 289.1,
+   "alt": 11.34,
+   "sun_alt": -44.5,
+   "phase": 129.9,
+   "illum": 0.82,
+   "minutes": 98,
+   "ut_mid": "1770-01-08T03:19Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-03",
+   "date_julian": "1770-02-20",
+   "lmt_start": "22:56",
+   "lmt_mid": "23:46",
+   "lmt_end": "00:34",
+   "az": 289.4,
+   "alt": 11.26,
+   "sun_alt": -42.7,
+   "phase": 78.7,
+   "illum": 0.4,
+   "minutes": 100,
+   "ut_mid": "1770-03-04T00:03Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-04-27",
+   "date_julian": "1770-04-16",
+   "lmt_start": "20:05",
+   "lmt_mid": "20:42",
+   "lmt_end": "21:18",
+   "az": 291.8,
+   "alt": 9.64,
+   "sun_alt": -10.3,
+   "phase": 29.4,
+   "illum": 0.06,
+   "minutes": 74,
+   "ut_mid": "1770-04-27T20:59Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-02-07",
+   "date_julian": "1770-01-27",
+   "lmt_start": "03:04",
+   "lmt_mid": "03:52",
+   "lmt_end": "04:39",
+   "az": 289.0,
+   "alt": 11.42,
+   "sun_alt": -32.8,
+   "phase": 138.5,
+   "illum": 0.87,
+   "minutes": 98,
+   "ut_mid": "1770-02-07T04:09Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-12-03",
+   "date_julian": "1770-11-22",
+   "lmt_start": "05:58",
+   "lmt_mid": "06:34",
+   "lmt_end": "07:07",
+   "az": 286.8,
+   "alt": 12.79,
+   "sun_alt": -10.7,
+   "phase": 185.2,
+   "illum": 1.0,
+   "minutes": 72,
+   "ut_mid": "1770-12-03T06:51Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-12-31",
+   "date_julian": "1770-12-20",
+   "lmt_start": "04:38",
+   "lmt_mid": "05:26",
+   "lmt_end": "06:12",
+   "az": 288.9,
+   "alt": 11.13,
+   "sun_alt": -23.3,
+   "phase": 164.0,
+   "illum": 0.98,
+   "minutes": 96,
+   "ut_mid": "1770-12-31T05:43Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-01-27",
+   "date_julian": "1771-01-16",
+   "lmt_start": "02:18",
+   "lmt_mid": "03:06",
+   "lmt_end": "03:52",
+   "az": 288.9,
+   "alt": 11.02,
+   "sun_alt": -41.6,
+   "phase": 128.6,
+   "illum": 0.81,
+   "minutes": 96,
+   "ut_mid": "1771-01-27T03:23Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-30",
+   "date_julian": "1770-03-19",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:38",
+   "lmt_end": "22:22",
+   "az": 288.4,
+   "alt": 10.98,
+   "sun_alt": -24.6,
+   "phase": 47.4,
+   "illum": 0.16,
+   "minutes": 90,
+   "ut_mid": "1770-03-30T21:55Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-04-29",
+   "date_julian": "1770-04-18",
+   "lmt_start": "21:44",
+   "lmt_mid": "22:30",
+   "lmt_end": "23:14",
+   "az": 288.7,
+   "alt": 10.88,
+   "sun_alt": -19.1,
+   "phase": 57.5,
+   "illum": 0.23,
+   "minutes": 92,
+   "ut_mid": "1770-04-29T22:47Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-12-30",
+   "date_julian": "1770-12-19",
+   "lmt_start": "03:38",
+   "lmt_mid": "04:24",
+   "lmt_end": "05:08",
+   "az": 288.6,
+   "alt": 10.99,
+   "sun_alt": -32.7,
+   "phase": 149.8,
+   "illum": 0.93,
+   "minutes": 92,
+   "ut_mid": "1770-12-30T04:41Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-02-24",
+   "date_julian": "1771-02-13",
+   "lmt_start": "01:04",
+   "lmt_mid": "01:50",
+   "lmt_end": "02:34",
+   "az": 288.4,
+   "alt": 11.05,
+   "sun_alt": -42.0,
+   "phase": 108.7,
+   "illum": 0.66,
+   "minutes": 92,
+   "ut_mid": "1771-02-24T02:07Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-03-22",
+   "date_julian": "1771-03-11",
+   "lmt_start": "23:00",
+   "lmt_mid": "23:43",
+   "lmt_end": "00:28",
+   "az": 288.4,
+   "alt": 10.86,
+   "sun_alt": -35.4,
+   "phase": 77.1,
+   "illum": 0.39,
+   "minutes": 90,
+   "ut_mid": "1771-03-23T00:01Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-01-28",
+   "date_julian": "1771-01-17",
+   "lmt_start": "03:20",
+   "lmt_mid": "04:04",
+   "lmt_end": "04:48",
+   "az": 288.2,
+   "alt": 11.05,
+   "sun_alt": -33.3,
+   "phase": 142.7,
+   "illum": 0.9,
+   "minutes": 90,
+   "ut_mid": "1771-01-28T04:21Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-02-23",
+   "date_julian": "1771-02-12",
+   "lmt_start": "00:08",
+   "lmt_mid": "00:52",
+   "lmt_end": "01:36",
+   "az": 288.1,
+   "alt": 10.96,
+   "sun_alt": -45.8,
+   "phase": 95.4,
+   "illum": 0.55,
+   "minutes": 90,
+   "ut_mid": "1771-02-23T01:09Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-02-04",
+   "date_julian": "1770-01-24",
+   "lmt_start": "00:08",
+   "lmt_mid": "00:50",
+   "lmt_end": "01:32",
+   "az": 288.1,
+   "alt": 10.72,
+   "sun_alt": -52.2,
+   "phase": 96.8,
+   "illum": 0.56,
+   "minutes": 86,
+   "ut_mid": "1770-02-04T01:07Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-04-03",
+   "date_julian": "1770-03-23",
+   "lmt_start": "23:52",
+   "lmt_mid": "00:34",
+   "lmt_end": "01:16",
+   "az": 287.9,
+   "alt": 10.8,
+   "sun_alt": -30.8,
+   "phase": 88.5,
+   "illum": 0.49,
+   "minutes": 86,
+   "ut_mid": "1770-04-03T00:51Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-12-02",
+   "date_julian": "1770-11-21",
+   "lmt_start": "05:00",
+   "lmt_mid": "05:43",
+   "lmt_end": "06:26",
+   "az": 288.2,
+   "alt": 10.58,
+   "sun_alt": -17.8,
+   "phase": 171.3,
+   "illum": 0.99,
+   "minutes": 88,
+   "ut_mid": "1770-12-02T06:01Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-04-18",
+   "date_julian": "1771-04-07",
+   "lmt_start": "20:56",
+   "lmt_mid": "21:40",
+   "lmt_end": "22:22",
+   "az": 288.3,
+   "alt": 10.68,
+   "sun_alt": -18.8,
+   "phase": 46.4,
+   "illum": 0.16,
+   "minutes": 88,
+   "ut_mid": "1771-04-18T21:57Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-01-11",
+   "date_julian": "1769-12-31",
+   "lmt_start": "05:26",
+   "lmt_mid": "06:09",
+   "lmt_end": "06:52",
+   "az": 288.1,
+   "alt": 10.62,
+   "sun_alt": -16.5,
+   "phase": 173.6,
+   "illum": 1.0,
+   "minutes": 88,
+   "ut_mid": "1770-01-11T06:27Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-01-26",
+   "date_julian": "1771-01-15",
+   "lmt_start": "01:24",
+   "lmt_mid": "02:05",
+   "lmt_end": "02:46",
+   "az": 287.9,
+   "alt": 10.46,
+   "sun_alt": -49.0,
+   "phase": 115.1,
+   "illum": 0.71,
+   "minutes": 84,
+   "ut_mid": "1771-01-26T02:23Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-03-21",
+   "date_julian": "1771-03-10",
+   "lmt_start": "22:06",
+   "lmt_mid": "22:48",
+   "lmt_end": "23:28",
+   "az": 287.9,
+   "alt": 10.44,
+   "sun_alt": -33.5,
+   "phase": 64.2,
+   "illum": 0.28,
+   "minutes": 84,
+   "ut_mid": "1771-03-21T23:05Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-03-24",
+   "date_julian": "1771-03-13",
+   "lmt_start": "23:58",
+   "lmt_mid": "00:40",
+   "lmt_end": "01:20",
+   "az": 287.9,
+   "alt": 10.45,
+   "sun_alt": -34.7,
+   "phase": 90.3,
+   "illum": 0.5,
+   "minutes": 84,
+   "ut_mid": "1771-03-24T00:57Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-04-19",
+   "date_julian": "1771-04-08",
+   "lmt_start": "21:52",
+   "lmt_mid": "22:34",
+   "lmt_end": "23:16",
+   "az": 287.7,
+   "alt": 10.83,
+   "sun_alt": -22.5,
+   "phase": 59.6,
+   "illum": 0.25,
+   "minutes": 86,
+   "ut_mid": "1771-04-19T22:51Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-01-01",
+   "date_julian": "1770-12-21",
+   "lmt_start": "05:46",
+   "lmt_mid": "06:26",
+   "lmt_end": "07:06",
+   "az": 287.6,
+   "alt": 10.44,
+   "sun_alt": -14.5,
+   "phase": 178.6,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1771-01-01T06:43Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-07",
+   "date_julian": "1770-02-24",
+   "lmt_start": "01:58",
+   "lmt_mid": "02:37",
+   "lmt_end": "03:18",
+   "az": 287.4,
+   "alt": 10.51,
+   "sun_alt": -33.2,
+   "phase": 119.7,
+   "illum": 0.75,
+   "minutes": 82,
+   "ut_mid": "1770-03-07T02:55Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-02",
+   "date_julian": "1770-02-19",
+   "lmt_start": "22:07",
+   "lmt_mid": "22:46",
+   "lmt_end": "23:22",
+   "az": 287.4,
+   "alt": 9.9,
+   "sun_alt": -40.2,
+   "phase": 65.4,
+   "illum": 0.29,
+   "minutes": 76,
+   "ut_mid": "1770-03-02T23:03Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-02-25",
+   "date_julian": "1771-02-14",
+   "lmt_start": "02:08",
+   "lmt_mid": "02:48",
+   "lmt_end": "03:26",
+   "az": 287.6,
+   "alt": 10.25,
+   "sun_alt": -35.8,
+   "phase": 122.5,
+   "illum": 0.77,
+   "minutes": 80,
+   "ut_mid": "1771-02-25T03:05Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-04-17",
+   "date_julian": "1771-04-06",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:42",
+   "lmt_end": "21:20",
+   "az": 287.2,
+   "alt": 10.24,
+   "sun_alt": -13.1,
+   "phase": 33.4,
+   "illum": 0.08,
+   "minutes": 78,
+   "ut_mid": "1771-04-17T20:59Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-12-29",
+   "date_julian": "1770-12-18",
+   "lmt_start": "02:46",
+   "lmt_mid": "03:24",
+   "lmt_end": "04:00",
+   "az": 287.3,
+   "alt": 9.82,
+   "sun_alt": -41.5,
+   "phase": 136.0,
+   "illum": 0.86,
+   "minutes": 76,
+   "ut_mid": "1770-12-29T03:41Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-02-21",
+   "date_julian": "1771-02-10",
+   "lmt_start": "23:20",
+   "lmt_mid": "23:56",
+   "lmt_end": "00:32",
+   "az": 287.0,
+   "alt": 9.96,
+   "sun_alt": -46.7,
+   "phase": 82.6,
+   "illum": 0.44,
+   "minutes": 74,
+   "ut_mid": "1771-02-22T00:13Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-02-08",
+   "date_julian": "1770-01-28",
+   "lmt_start": "04:13",
+   "lmt_mid": "04:48",
+   "lmt_end": "05:22",
+   "az": 286.5,
+   "alt": 9.82,
+   "sun_alt": -24.4,
+   "phase": 152.8,
+   "illum": 0.94,
+   "minutes": 70,
+   "ut_mid": "1770-02-08T05:05Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-01-07",
+   "date_julian": "1769-12-27",
+   "lmt_start": "01:26",
+   "lmt_mid": "02:00",
+   "lmt_end": "02:34",
+   "az": 286.7,
+   "alt": 9.58,
+   "sun_alt": -52.2,
+   "phase": 116.0,
+   "illum": 0.72,
+   "minutes": 70,
+   "ut_mid": "1770-01-07T02:17Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-01-29",
+   "date_julian": "1771-01-18",
+   "lmt_start": "04:28",
+   "lmt_mid": "05:04",
+   "lmt_end": "05:37",
+   "az": 286.7,
+   "alt": 9.72,
+   "sun_alt": -24.2,
+   "phase": 157.2,
+   "illum": 0.96,
+   "minutes": 72,
+   "ut_mid": "1771-01-29T05:21Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-04-20",
+   "date_julian": "1771-04-09",
+   "lmt_start": "22:54",
+   "lmt_mid": "23:30",
+   "lmt_end": "00:04",
+   "az": 286.7,
+   "alt": 9.7,
+   "sun_alt": -24.4,
+   "phase": 73.0,
+   "illum": 0.35,
+   "minutes": 72,
+   "ut_mid": "1771-04-20T23:47Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-04-30",
+   "date_julian": "1770-04-19",
+   "lmt_start": "22:50",
+   "lmt_mid": "23:24",
+   "lmt_end": "23:56",
+   "az": 286.3,
+   "alt": 9.4,
+   "sun_alt": -21.0,
+   "phase": 71.4,
+   "illum": 0.34,
+   "minutes": 68,
+   "ut_mid": "1770-04-30T23:41Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-03-20",
+   "date_julian": "1771-03-09",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:52",
+   "lmt_end": "22:24",
+   "az": 286.3,
+   "alt": 9.39,
+   "sun_alt": -29.4,
+   "phase": 51.6,
+   "illum": 0.19,
+   "minutes": 66,
+   "ut_mid": "1771-03-20T22:09Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-29",
+   "date_julian": "1770-03-18",
+   "lmt_start": "20:05",
+   "lmt_mid": "20:37",
+   "lmt_end": "21:09",
+   "az": 286.2,
+   "alt": 9.25,
+   "sun_alt": -18.2,
+   "phase": 33.8,
+   "illum": 0.08,
+   "minutes": 66,
+   "ut_mid": "1770-03-29T20:55Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-12-01",
+   "date_julian": "1770-11-20",
+   "lmt_start": "04:10",
+   "lmt_mid": "04:42",
+   "lmt_end": "05:14",
+   "az": 286.0,
+   "alt": 9.33,
+   "sun_alt": -26.9,
+   "phase": 157.5,
+   "illum": 0.96,
+   "minutes": 66,
+   "ut_mid": "1770-12-01T04:59Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-03-25",
+   "date_julian": "1771-03-14",
+   "lmt_start": "01:02",
+   "lmt_mid": "01:34",
+   "lmt_end": "02:04",
+   "az": 286.2,
+   "alt": 9.32,
+   "sun_alt": -31.8,
+   "phase": 103.9,
+   "illum": 0.62,
+   "minutes": 64,
+   "ut_mid": "1771-03-25T01:51Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-01-25",
+   "date_julian": "1771-01-14",
+   "lmt_start": "00:38",
+   "lmt_mid": "01:07",
+   "lmt_end": "01:38",
+   "az": 285.9,
+   "alt": 9.16,
+   "sun_alt": -54.0,
+   "phase": 102.1,
+   "illum": 0.6,
+   "minutes": 62,
+   "ut_mid": "1771-01-25T01:25Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-04-04",
+   "date_julian": "1770-03-24",
+   "lmt_start": "00:58",
+   "lmt_mid": "01:26",
+   "lmt_end": "01:54",
+   "az": 285.2,
+   "alt": 9.08,
+   "sun_alt": -28.2,
+   "phase": 102.1,
+   "illum": 0.61,
+   "minutes": 58,
+   "ut_mid": "1770-04-04T01:43Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-04-16",
+   "date_julian": "1771-04-05",
+   "lmt_start": "19:44",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:14",
+   "az": 288.0,
+   "alt": 7.01,
+   "sun_alt": -8.2,
+   "phase": 20.8,
+   "illum": 0.03,
+   "minutes": 32,
+   "ut_mid": "1771-04-16T20:17Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-02-02",
+   "date_julian": "1770-01-22",
+   "lmt_start": "23:24",
+   "lmt_mid": "23:52",
+   "lmt_end": "00:18",
+   "az": 285.5,
+   "alt": 8.64,
+   "sun_alt": -52.9,
+   "phase": 83.5,
+   "illum": 0.44,
+   "minutes": 56,
+   "ut_mid": "1770-02-03T00:09Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-02-26",
+   "date_julian": "1771-02-15",
+   "lmt_start": "03:16",
+   "lmt_mid": "03:44",
+   "lmt_end": "04:10",
+   "az": 285.4,
+   "alt": 8.66,
+   "sun_alt": -28.4,
+   "phase": 136.7,
+   "illum": 0.86,
+   "minutes": 56,
+   "ut_mid": "1771-02-26T04:01Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-01-12",
+   "date_julian": "1770-01-01",
+   "lmt_start": "06:40",
+   "lmt_mid": "07:02",
+   "lmt_end": "07:24",
+   "az": 284.3,
+   "alt": 8.94,
+   "sun_alt": -9.0,
+   "phase": 188.2,
+   "illum": 0.99,
+   "minutes": 46,
+   "ut_mid": "1770-01-12T07:19Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-02-20",
+   "date_julian": "1771-02-09",
+   "lmt_start": "22:36",
+   "lmt_mid": "23:02",
+   "lmt_end": "23:26",
+   "az": 285.0,
+   "alt": 8.29,
+   "sun_alt": -44.8,
+   "phase": 70.1,
+   "illum": 0.33,
+   "minutes": 52,
+   "ut_mid": "1771-02-20T23:19Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-11-03",
+   "date_julian": "1770-10-23",
+   "lmt_start": "05:36",
+   "lmt_mid": "05:58",
+   "lmt_end": "06:20",
+   "az": 284.2,
+   "alt": 8.69,
+   "sun_alt": -9.4,
+   "phase": 178.5,
+   "illum": 1.0,
+   "minutes": 46,
+   "ut_mid": "1770-11-03T06:15Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-12-28",
+   "date_julian": "1770-12-17",
+   "lmt_start": "02:00",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:48",
+   "az": 284.6,
+   "alt": 8.3,
+   "sun_alt": -49.6,
+   "phase": 122.8,
+   "illum": 0.77,
+   "minutes": 50,
+   "ut_mid": "1770-12-28T02:41Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-08",
+   "date_julian": "1770-02-25",
+   "lmt_start": "03:08",
+   "lmt_mid": "03:32",
+   "lmt_end": "03:54",
+   "az": 284.7,
+   "alt": 8.21,
+   "sun_alt": -26.3,
+   "phase": 133.5,
+   "illum": 0.84,
+   "minutes": 48,
+   "ut_mid": "1770-03-08T03:49Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-01",
+   "date_julian": "1770-02-18",
+   "lmt_start": "21:26",
+   "lmt_mid": "21:48",
+   "lmt_end": "22:07",
+   "az": 284.5,
+   "alt": 7.75,
+   "sun_alt": -35.2,
+   "phase": 52.2,
+   "illum": 0.19,
+   "minutes": 44,
+   "ut_mid": "1770-03-01T22:05Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-01-02",
+   "date_julian": "1770-12-22",
+   "lmt_start": "06:56",
+   "lmt_mid": "07:12",
+   "lmt_end": "07:28",
+   "az": 283.0,
+   "alt": 10.37,
+   "sun_alt": -8.1,
+   "phase": 193.3,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1771-01-02T07:29Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-04-22",
+   "date_julian": "1771-04-11",
+   "lmt_start": "00:00",
+   "lmt_mid": "00:22",
+   "lmt_end": "00:44",
+   "az": 284.3,
+   "alt": 8.05,
+   "sun_alt": -24.1,
+   "phase": 86.6,
+   "illum": 0.47,
+   "minutes": 46,
+   "ut_mid": "1771-04-22T00:39Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-01-30",
+   "date_julian": "1771-01-19",
+   "lmt_start": "05:40",
+   "lmt_mid": "06:00",
+   "lmt_end": "06:18",
+   "az": 283.7,
+   "alt": 7.71,
+   "sun_alt": -15.6,
+   "phase": 172.0,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1771-01-30T06:17Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-03-19",
+   "date_julian": "1771-03-08",
+   "lmt_start": "20:37",
+   "lmt_mid": "20:58",
+   "lmt_end": "21:16",
+   "az": 283.9,
+   "alt": 7.67,
+   "sun_alt": -23.8,
+   "phase": 39.2,
+   "illum": 0.11,
+   "minutes": 40,
+   "ut_mid": "1771-03-19T21:15Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-01-06",
+   "date_julian": "1769-12-26",
+   "lmt_start": "00:44",
+   "lmt_mid": "01:00",
+   "lmt_end": "01:16",
+   "az": 283.2,
+   "alt": 7.3,
+   "sun_alt": -57.5,
+   "phase": 102.5,
+   "illum": 0.61,
+   "minutes": 34,
+   "ut_mid": "1770-01-06T01:17Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-11-30",
+   "date_julian": "1770-11-19",
+   "lmt_start": "03:28",
+   "lmt_mid": "03:44",
+   "lmt_end": "04:00",
+   "az": 283.2,
+   "alt": 7.22,
+   "sun_alt": -35.4,
+   "phase": 144.2,
+   "illum": 0.91,
+   "minutes": 34,
+   "ut_mid": "1770-11-30T04:01Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-03-26",
+   "date_julian": "1771-03-15",
+   "lmt_start": "02:08",
+   "lmt_mid": "02:26",
+   "lmt_end": "02:42",
+   "az": 283.4,
+   "alt": 7.45,
+   "sun_alt": -27.1,
+   "phase": 117.7,
+   "illum": 0.73,
+   "minutes": 36,
+   "ut_mid": "1771-03-26T02:43Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-02-09",
+   "date_julian": "1770-01-29",
+   "lmt_start": "05:26",
+   "lmt_mid": "05:42",
+   "lmt_end": "05:56",
+   "az": 283.3,
+   "alt": 7.14,
+   "sun_alt": -16.0,
+   "phase": 167.1,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1770-02-09T05:59Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-01-24",
+   "date_julian": "1771-01-13",
+   "lmt_start": "23:58",
+   "lmt_mid": "00:14",
+   "lmt_end": "00:28",
+   "az": 283.4,
+   "alt": 7.11,
+   "sun_alt": -55.9,
+   "phase": 89.6,
+   "illum": 0.5,
+   "minutes": 32,
+   "ut_mid": "1771-01-24T00:31Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-28",
+   "date_julian": "1770-03-17",
+   "lmt_start": "19:24",
+   "lmt_mid": "19:38",
+   "lmt_end": "19:52",
+   "az": 282.7,
+   "alt": 7.05,
+   "sun_alt": -10.4,
+   "phase": 20.3,
+   "illum": 0.03,
+   "minutes": 30,
+   "ut_mid": "1770-03-28T19:55Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-02-27",
+   "date_julian": "1771-02-16",
+   "lmt_start": "04:26",
+   "lmt_mid": "04:36",
+   "lmt_end": "04:46",
+   "az": 281.9,
+   "alt": 6.56,
+   "sun_alt": -20.7,
+   "phase": 151.2,
+   "illum": 0.94,
+   "minutes": 22,
+   "ut_mid": "1771-02-27T04:53Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-02-01",
+   "date_julian": "1770-01-21",
+   "lmt_start": "22:46",
+   "lmt_mid": "22:54",
+   "lmt_end": "23:02",
+   "az": 281.8,
+   "alt": 6.35,
+   "sun_alt": -50.2,
+   "phase": 70.5,
+   "illum": 0.33,
+   "minutes": 18,
+   "ut_mid": "1770-02-01T23:11Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-04-05",
+   "date_julian": "1770-03-25",
+   "lmt_start": "02:05",
+   "lmt_mid": "02:16",
+   "lmt_end": "02:26",
+   "az": 282.0,
+   "alt": 6.47,
+   "sun_alt": -24.0,
+   "phase": 115.7,
+   "illum": 0.72,
+   "minutes": 22,
+   "ut_mid": "1770-04-05T02:33Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-02-19",
+   "date_julian": "1771-02-08",
+   "lmt_start": "21:58",
+   "lmt_mid": "22:07",
+   "lmt_end": "22:18",
+   "az": 281.9,
+   "alt": 6.42,
+   "sun_alt": -40.6,
+   "phase": 58.0,
+   "illum": 0.24,
+   "minutes": 22,
+   "ut_mid": "1771-02-19T22:25Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-12-27",
+   "date_julian": "1770-12-16",
+   "lmt_start": "01:22",
+   "lmt_mid": "01:30",
+   "lmt_end": "01:36",
+   "az": 281.7,
+   "alt": 5.9,
+   "sun_alt": -55.6,
+   "phase": 110.1,
+   "illum": 0.67,
+   "minutes": 16,
+   "ut_mid": "1770-12-27T01:47Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-11-02",
+   "date_julian": "1770-10-22",
+   "lmt_start": "04:58",
+   "lmt_mid": "05:04",
+   "lmt_end": "05:10",
+   "az": 281.5,
+   "alt": 5.97,
+   "sun_alt": -17.2,
+   "phase": 165.4,
+   "illum": 0.98,
+   "minutes": 14,
+   "ut_mid": "1770-11-02T05:21Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-12-04",
+   "date_julian": "1770-11-23",
+   "lmt_start": "07:02",
+   "lmt_mid": "07:06",
+   "lmt_end": "07:10",
+   "az": 281.1,
+   "alt": 16.5,
+   "sun_alt": -6.5,
+   "phase": 199.3,
+   "illum": 0.97,
+   "minutes": 10,
+   "ut_mid": "1770-12-04T07:23Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-04-23",
+   "date_julian": "1771-04-12",
+   "lmt_start": "01:06",
+   "lmt_mid": "01:12",
+   "lmt_end": "01:16",
+   "az": 281.2,
+   "alt": 5.71,
+   "sun_alt": -22.1,
+   "phase": 100.3,
+   "illum": 0.59,
+   "minutes": 12,
+   "ut_mid": "1771-04-23T01:29Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-03-09",
+   "date_julian": "1770-02-26",
+   "lmt_start": "04:16",
+   "lmt_mid": "04:20",
+   "lmt_end": "04:24",
+   "az": 280.8,
+   "alt": 5.63,
+   "sun_alt": -19.4,
+   "phase": 147.4,
+   "illum": 0.92,
+   "minutes": 10,
+   "ut_mid": "1770-03-09T04:37Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1771-03-18",
+   "date_julian": "1771-03-07",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:08",
+   "az": 281.1,
+   "alt": 5.46,
+   "sun_alt": -17.3,
+   "phase": 27.1,
+   "illum": 0.05,
+   "minutes": 8,
+   "ut_mid": "1771-03-18T20:23Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-04-26",
+   "date_julian": "1770-04-15",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:04",
+   "lmt_end": "20:04",
+   "az": 294.7,
+   "alt": 5.24,
+   "sun_alt": -6.0,
+   "phase": 15.5,
+   "illum": 0.02,
+   "minutes": 2,
+   "ut_mid": "1770-04-26T20:21Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-02-28",
+   "date_julian": "1770-02-17",
+   "lmt_start": "20:48",
+   "lmt_mid": "20:50",
+   "lmt_end": "20:52",
+   "az": 280.5,
+   "alt": 5.37,
+   "sun_alt": -28.5,
+   "phase": 39.1,
+   "illum": 0.11,
+   "minutes": 6,
+   "ut_mid": "1770-02-28T21:07Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  },
+  {
+   "date": "1770-11-04",
+   "date_julian": "1770-10-24",
+   "lmt_start": "06:22",
+   "lmt_mid": "06:22",
+   "lmt_end": "06:22",
+   "az": 280.1,
+   "alt": 15.35,
+   "sun_alt": -6.1,
+   "phase": 191.6,
+   "illum": 0.99,
+   "minutes": 2,
+   "ut_mid": "1770-11-04T06:39Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Published 1 September 1776 (plate inscription as reported in search)"
+   ],
+   "clues_against": [
+    "Trees in full leaf"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 511,
+  "expected_by_chance": 162.43,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.67,
+ "confidence": "shortlist"
+}

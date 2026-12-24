@@ -1,0 +1,107 @@
+{
+ "id": "nansen-moonlight-phenomena-1893",
+ "artist": "Fridtjof Nansen",
+ "artist_dates": "1861-1930",
+ "museum": "Plate in Farthest North, 1897",
+ "page_url": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html#plate12",
+ "image": {
+  "local": "datos/img/casos/nansen-moonlight-phenomena-1893.jpg",
+  "page": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html#plate12",
+  "licence": "Public domain",
+  "credit": "Farthest North, volume II, 1897, via Project Gutenberg"
+ },
+ "title": "Moonlight Phenomena at the Beginning of the Polar Night",
+ "year_text": "November 1893",
+ "category": "shortlist",
+ "conf_cap": "shortlist",
+ "headline": "22 or 23 November 1893: the ring round the Moon gives the night",
+ "summary": "In the autumn of 1893 Nansen let the ice close round his ship, the Fram, and waited for it to carry him towards the Pole. The Sun set for the last time and he drew the Moon instead. This plate is dated only \"November 1893\". But the two bright spots on either side are mock moons, made by ice crystals in the air, and they always stand 22 degrees from the Moon. So the drawing has its own ruler. It says that the Moon was only about 3 degrees above the ice. With our usual margins, a round Moon was that low over the Fram on just two days of that month, 22 and 23 November. Before that it was not round yet. After that it stayed higher all day long. The 22nd fits best, and Nansen dated another plate with almost the same sky to that very day.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "why_phase": "Round disc",
+  "other_bodies": [
+   "stars"
+  ]
+ },
+ "site": {
+  "place": "On board the Fram, frozen into the ice of the Arctic Ocean",
+  "country": "Arctic Ocean",
+  "observer": {
+   "lat": 78.2,
+   "lon": 138.5,
+   "eye_m": 5
+  },
+  "certainty": "sure",
+  "how_identified": "Nansen's diary gives the position every few days: 77° 43' north, 138° 8' east on 7 November 1893, and a little further north by the end of the month.",
+  "sources": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/30197/pg30197-images.html",
+    "what_it_supports": "Position of the ship",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   708,
+   491
+  ],
+  "target": {
+   "x": 364,
+   "y": 247
+  },
+  "horizon_y": 288,
+  "altitude": 3.4,
+  "altitude_err": 4,
+  "how": "The mock moons are drawn 262 pixels from the Moon on average. They stand 22 degrees from it in nature. The Moon is 41 pixels above the horizon, so 3.4 degrees. The direction is not known and we do not use it."
+ },
+ "window": {
+  "start": "1893-11-01",
+  "end": "1893-11-30",
+  "why": "The caption says November 1893.",
+  "sources": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html",
+    "what_it_supports": "Caption",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Caption: \"Moonlight Phenomena at the Beginning of the Polar Night, November 1893\".",
+   "source": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html",
+   "independent": true
+  },
+  {
+   "text": "Another plate shows almost the same sky, with the Moon 3.6 degrees up by the same ruler. That one is dated 22 November 1893.",
+   "source": "https://www.gutenberg.org/cache/epub/30197/pg30197-images.html#plate08",
+   "independent": true
+  },
+  {
+   "text": "In his diary he writes that \"these last days\" the Moon had rings, mock moons and axes.",
+   "source": "https://www.gutenberg.org/cache/epub/30197/pg30197-images.html",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The height comes from a hand drawing. We decided on 4 degrees of error before computing, and our program never takes less than 6 for a height estimated like this. With 4 degrees the 23rd drops out.",
+  "On the 21st the Moon was already 90% lit. If he drew it rounder than it was, that night is possible too.",
+  "We used a copy of the printed plate, not the original sketch."
+ ],
+ "sources": [
+  {
+   "url": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html",
+   "what_it_supports": "Plate, caption, date and image",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/22%C2%B0_halo",
+   "what_it_supports": "Size of the ring",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude"
+}

@@ -5,7 +5,10 @@ def table():
     e=pd.read_parquet(R/"datos/etiquetas.parquet"); done=set()
     for g in ("casos/fichas/*.json","agentes/neon/*.in.json","casos/borradores/*.json","casos/noches/*.json"):
         for f in glob.glob(str(R/g)): done|=set(re.findall(r"\b(?:Q\d{4,}|(?:met|nga|cma|aic|saam|mia|rijks)\w+)\b",open(f).read()))
-    x=e[~e.id.isin(done)].copy(); c=["p","y0","y1","title","title_alt","artist","museum","place","artist_fame","inv"]
+    txt="\n".join(open(f).read() for g in ("casos/fichas/*.json","agentes/neon/*.in.json","casos/borradores/*.json","casos/noches/*.json","casos/investigacion/*.json","casos/efemerides.json","casos/aceptados*.py") for f in glob.glob(str(R/g)))
+    # any other id counts as done when it is quoted anywhere (Church sheets: also by accession number, 1917-4-1092)
+    seen=lambda i: i in txt or (i.startswith("sichndm_1917") and re.search(r"1917-4-0*"+re.sub(r"^sichndm_19174","",i)+r"\b",txt) is not None)
+    x=e[~e.id.isin(done)&~e.id.map(seen)].copy(); c=["p","y0","y1","title","title_alt","artist","museum","place","artist_fame","inv"]
     a=pd.concat([pd.read_parquet(R/f"datos/{f}.parquet")[c] for f in ("ampliacion","universo","catalogo")]).drop_duplicates("p").rename(columns={"p":"id","title":"t2","artist":"a2","place":"lugar"})
     x=x.merge(a,on="id",how="left"); x["y"]=x.date.astype(str); x["span"]=x.y1-x.y0
     N=lambda t:re.sub(r"[^a-z0-9]+"," ",unicodedata.normalize("NFKD",str(t or "")).encode("ascii","ignore").decode().lower()).strip()

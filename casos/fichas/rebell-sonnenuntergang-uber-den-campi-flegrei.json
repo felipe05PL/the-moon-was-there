@@ -1,0 +1,146 @@
+{
+ "id": "rebell-sonnenuntergang-uber-den-campi-flegrei",
+ "wikidata": null,
+ "title": "Sunset over the Phlegraean Fields towards Ischia",
+ "artist": "Joseph Rebell",
+ "year_text": "1819",
+ "museum": "Austrian Gallery Belvedere",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/pal/eu_b931_953d4abd7189_cho.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Austrian Gallery Belvedere, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Rebell shows the sun setting over the sea towards Procida and Ischia, seen from above the lagoon at Bacoli near Naples. The canvas is a studio composition of 1819, so the sunset may rest on studies made in earlier years.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Sun low behind broken cloud just right of Monte Epomeo, with a reflection column on the water."
+ },
+ "source_batch": "X6",
+ "site": {
+  "place": "Hillside at Bacoli above the Mare Morto (Lago Miseno), looking west-south-west to Procida and Ischia",
+  "observer": {
+   "lat": 40.7945,
+   "lon": 14.0815,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Lagoon, narrow bar, sea, then Procida at left, Epomeo in the middle and the Monte di Procida height at right; bearings match",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/22909371",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   400,
+   285
+  ],
+  "target": {
+   "x": 268,
+   "y": 143
+  },
+  "horizon_y": 167,
+  "azimuth": 252,
+  "azimuth_err": 7,
+  "how": "Fitted by hand from Terra Murata, Epomeo and Monte Grillo (implied focal length about 280 px); sun about 14 deg right of picture centre",
+  "altitude": 5,
+  "altitude_err": 3,
+  "landmarks": [
+   {
+    "name": "Procida, Terra Murata (left island high point)",
+    "x": 140,
+    "lat": 40.76084,
+    "lon": 14.03386,
+    "source": "https://www.openstreetmap.org/node/536508517"
+   },
+   {
+    "name": "Monte Epomeo (Ischia)",
+    "x": 233,
+    "y": 146,
+    "height": 789,
+    "lat": 40.73023,
+    "lon": 13.89448,
+    "source": "https://www.openstreetmap.org/node/26863248"
+   },
+   {
+    "name": "Monte Grillo, Monte di Procida (bluff at right)",
+    "x": 316,
+    "y": 139,
+    "height": 145,
+    "lat": 40.79221,
+    "lon": 14.05944,
+    "source": "https://www.openstreetmap.org/node/4212162785"
+   }
+  ]
+ },
+ "window": {
+  "start": "1812-01-01",
+  "end": "1819-12-31",
+  "why": "Rebell worked in Naples from about 1812/13 to 1815, then lived in Rome; Franz I ordered the Naples-region set after the 1819 Rome exhibition and the canvas is dated 1819",
+  "sources": [
+   {
+    "url": "https://www.deutsche-biographie.de/gnd123072263.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Full green foliage",
+   "source": null,
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Commissioned by Franz I in 1819",
+   "source": "https://www.deutsche-biographie.de/gnd123072263.html",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio painting; sun position may be composed",
+  "Identification of the left island point and the right bluff is my reading",
+  "No dated study or documented day found",
+  "Belvedere pages answered 403"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.deutsche-biographie.de/gnd123072263.html",
+   "what_it_supports": "Naples and Rome years, 1819 commission"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/26863248",
+   "what_it_supports": "Epomeo"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/4212162785",
+   "what_it_supports": "Monte Grillo"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/536508517",
+   "what_it_supports": "Terra Murata"
+  }
+ ],
+ "why_undatable": "We know where the Sun sets, over the sea beyond Bacoli, to 7 degrees. So it is October or early November, or February or March. But Rebell lived in Naples for years and finished the canvas in 1819.",
+ "artist_dates": "1787-1828",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

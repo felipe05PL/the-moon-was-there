@@ -1,0 +1,108 @@
+{
+ "id": "carus-schloss-milkel-in-moonlight",
+ "wikidata": null,
+ "title": "Schloss Milkel in Moonlight",
+ "artist": "Carl Gustav Carus",
+ "year_text": "ca. 1833-35",
+ "museum": "The Metropolitan Museum of Art",
+ "page_url": "https://www.metmuseum.org/art/collection/search/788905",
+ "image": {
+  "local": "datos/img/m/met788905.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "The Metropolitan Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Carus shows the manor house of Milkel in Lusatia with the Moon behind clouds beside its tower. Neither the side of the house nor a visit date could be established.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright disc among broken clouds, left of the round tower; looks full or nearly so.",
+  "phase": "full"
+ },
+ "source_batch": "X6",
+ "site": {
+  "place": "Garden of Schloss Milkel, taken here as the west side looking east",
+  "observer": {
+   "lat": 51.2998,
+   "lon": 14.46,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The Met text (seen in search results) says the house is seen from its rear garden; which side that is could not be confirmed",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/183027064",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   499,
+   624
+  ],
+  "target": {
+   "x": 231,
+   "y": 187
+  },
+  "horizon_y": null,
+  "azimuth": 75,
+  "azimuth_err": 45,
+  "how": "If seen from the western park, the north tower is at left and the Moon to its left is east to north-east. If the garden meant is on the east side the direction would be roughly opposite.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1833-01-01",
+  "end": "1835-12-31",
+  "why": "Museum's ca. 1833-35; no documented visit found",
+  "sources": [
+   {
+    "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/788905",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Leaves thinning on the shrubs, possibly autumn",
+   "source": null,
+   "supports": {
+    "months": [
+     9,
+     10,
+     11
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewing side is a guess; a 180 degree error is possible",
+  "No letter or diary found",
+  "Met web page answered 429; only its open API was read"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/788905",
+   "what_it_supports": "date range"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/183027064",
+   "what_it_supports": "building"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schloss_Milkel",
+   "what_it_supports": "towers and park"
+  }
+ ],
+ "why_undatable": "Carus was at Milkel more than once between 1833 and 1835, and we could not tell which side of the house this is.",
+ "artist_dates": "1789-1869",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

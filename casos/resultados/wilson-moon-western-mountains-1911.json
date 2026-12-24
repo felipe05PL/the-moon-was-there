@@ -1,0 +1,108 @@
+{
+ "id": "wilson-moon-western-mountains-1911",
+ "computed_at": "2026-12-24T20:19",
+ "constraint": {
+  "lat": -77.636,
+  "lon": 166.4,
+  "start": "1911-08-01",
+  "end": "1911-08-31",
+  "body": "moon",
+  "az": 270,
+  "az_tol": 30,
+  "alt": [
+   2,
+   18
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 3,
+ "n_after_clues": 2,
+ "lunations": [
+  [
+   "1911-08-10",
+   "1911-08-12"
+  ]
+ ],
+ "runs": [
+  [
+   "1911-08-10",
+   "1911-08-12",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1911-08-12",
+   "date_julian": "1911-07-30",
+   "lmt_start": "05:24",
+   "lmt_mid": "07:24",
+   "lmt_end": "09:24",
+   "az": 268.4,
+   "alt": 11.51,
+   "sun_alt": -10.4,
+   "phase": 200.1,
+   "illum": 0.97,
+   "minutes": 242,
+   "ut_mid": "1911-08-11T20:18Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Scott, 11 August 1911: \"The long-expected blizzard came in the night; it is still blowing hard with drift.\""
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-08-10",
+   "date_julian": "1911-07-28",
+   "lmt_start": "06:44",
+   "lmt_mid": "07:14",
+   "lmt_end": "07:44",
+   "az": 247.0,
+   "alt": 16.45,
+   "sun_alt": -11.5,
+   "phase": 176.8,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1911-08-09T20:08Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Scott, 11 August 1911: \"The long-expected blizzard came in the night; it is still blowing hard with drift.\""
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1911-08-11",
+   "date_julian": "1911-07-29",
+   "lmt_start": "06:14",
+   "lmt_mid": "07:24",
+   "lmt_end": "08:34",
+   "az": 256.6,
+   "alt": 14.11,
+   "sun_alt": -10.7,
+   "phase": 188.4,
+   "illum": 0.99,
+   "minutes": 142,
+   "ut_mid": "1911-08-10T20:18Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Scott, 11 August 1911: \"The long-expected blizzard came in the night; it is still blowing hard with drift.\""
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 6,
+  "expected_by_chance": 3.66,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.08,
+ "confidence": "shortlist"
+}
