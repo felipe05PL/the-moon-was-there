@@ -1,0 +1,87 @@
+{
+ "id": "gmelin-moon-ring-1742",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Carta_da_conflu%C3%AAncia_do_Vitim_e_do_Lena_e_diagrama_de_um_halo_lunar,_Leipzig,_1769,_vol._XIX,_19.jpg",
+ "image": {
+  "local": "datos/img/casos/gmelin-moon-ring-1742.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carta_da_conflu%C3%AAncia_do_Vitim_e_do_Lena_e_diagrama_de_um_halo_lunar,_Leipzig,_1769,_vol._XIX,_19.jpg",
+  "commons_file": "Carta da confluência do Vitim e do Lena e diagrama de um halo lunar, Leipzig, 1769, vol. XIX, 19.jpg",
+  "licence": "Public domain",
+  "credit": "Zentralbibliothek Zürich, via Wikimedia Commons"
+ },
+ "title": "False Moons at Verkhoturye, seen by Johann Georg Gmelin",
+ "artist": "Unknown engraver, after Johann Georg Gmelin",
+ "artist_dates": "1709-1755",
+ "year_text": "1769, of 1 December 1742",
+ "museum": "Zentralbibliothek Zürich",
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1742-12-12",
+ "headline": "1 December 1742 at five: the Moon also tells us which calendar he used",
+ "summary": "Johann Georg Gmelin was a naturalist who spent ten years crossing Siberia for the Russian Academy. On the way home he stopped at Verkhoturye, in the Urals. He wrote that on the first of December, at five in the evening, two false Moons stood on either side of the real one, and that the right one shone in the colours of the rainbow. A plate in a German travel collection draws it. He does not say which calendar he is using, and in 1742 there were eleven days between the Russian and the German one. The Moon settles it. If the date is Russian, the Moon was almost full, 10 degrees up in the north-east, just after dark. If it were German, there was only a thin crescent about to set, too weak to light up such a show.",
+ "sky": {
+  "body": "moon",
+  "phase": null,
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Verkhoturye, Urals, Russia",
+  "country": "Russia",
+  "observer": {
+   "lat": 58.86,
+   "lon": 60.8,
+   "eye_m": 10
+  },
+  "certainty": "sure",
+  "how_identified": "Named in Gmelin's book.",
+  "sources": [
+   {
+    "url": "https://archive.org/details/11449541bsb",
+    "what_it_supports": "Place, day and hour, volume IV, page 499",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "Which first of December?",
+ "clues": [
+  {
+   "text": "Gmelin: \"hier den 1sten des Christmonats des Abends\". At five there were two false Moons, one on each side of the real one, and the show lasted more than three quarters of an hour.",
+   "source": "https://archive.org/details/11449541bsb"
+  },
+  {
+   "text": "Russian calendar, 12 December 1742 in ours: Moon 99% lit, 10 degrees up at five and 17 degrees at six.",
+   "source": "Our computation"
+  },
+  {
+   "text": "German calendar, 1 December: Moon 16% lit, 2 degrees up at five and already set at six.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The plate was engraved 27 years later from the text. It is a diagram, with no horizon, so there is no height to measure.",
+  "The top half of the plate is a map of another place, the river Vitim."
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Carta_da_conflu%C3%AAncia_do_Vitim_e_do_Lena_e_diagrama_de_um_halo_lunar,_Leipzig,_1769,_vol._XIX,_19.jpg",
+   "what_it_supports": "Image, place and hour",
+   "seen": "page"
+  },
+  {
+   "url": "https://archive.org/details/11449541bsb",
+   "what_it_supports": "Gmelin's account",
+   "seen": "page"
+  }
+ ],
+ "real_sky": {
+  "ut": "1742-12-12T13:20Z",
+  "lat": 58.86,
+  "lon": 60.8,
+  "az": 62,
+  "alt": 16,
+  "fov": 60,
+  "ground": "land",
+  "caption": "The real sky over Verkhoturye on 12 December 1742 in our calendar, 1 December in the Russian one, shortly before half past five."
+ },
+ "researched_by": "Claude"
+}

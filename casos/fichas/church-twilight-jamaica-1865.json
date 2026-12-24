@@ -1,0 +1,84 @@
+{
+ "id": "church-twilight-jamaica-1865",
+ "artist": "Frederic Edwin Church",
+ "artist_dates": "1826–1900",
+ "museum": "Cooper Hewitt, Smithsonian Design Museum (1917-4-353-c)",
+ "page_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22947",
+ "image": {
+  "local": "datos/img/casos/church-twilight-jamaica-1865.jpg",
+  "page": "https://collection.cooperhewitt.org/view/objects/asitem/id/22947",
+  "licence": "CC0",
+  "credit": "Cooper Hewitt, Smithsonian Design Museum, gift of Louis P. Church, 1917-4-353-c"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "title": "Twilight, Jamaica",
+ "year_text": "4 July 1865",
+ "date": "1865-07-04",
+ "headline": "4 July 1865: right shape, right tilt, right side of the sky",
+ "summary": "Church painted this narrow strip of evening sky in oil in Jamaica, and wrote the day on it. The Moon is a tiny detail at the very top, a few millimetres wide, but he was careful with it. It is not quite round: a piece is missing at the lower left. Before computing anything we wrote down what we saw: about 85% lit, with the bright side towards the upper right. The real Moon at sunset that day was 84% lit, and its bright side pointed up and 30 degrees to the right. It stood high in the south-east, opposite the sunset, which is why the mountains and the clouds under it glow.",
+ "sky": {
+  "body": "moon",
+  "phase": "gibbous",
+  "light": "sunset",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Jamaica",
+  "country": "Jamaica",
+  "observer": {
+   "lat": 18.05,
+   "lon": -76.75
+  },
+  "certainty": "probable",
+  "how_identified": "Written on the sketch: Jamaica. We computed for the Blue Mountains near Kingston; anywhere on the island gives the same Moon.",
+  "sources": [
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22947",
+    "what_it_supports": "Inscription",
+    "seen": "open data"
+   }
+  ]
+ },
+ "clues_title": "What he painted and what was there",
+ "clues": [
+  {
+   "text": "Written at the lower left: \"Jamaica / July 4 - 65\".",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/22947"
+  },
+  {
+   "text": "Noted before computing: about 85% lit (75 to 95), bright side to the upper right, sunlit mountains below, so he was looking away from the sunset.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Real Moon at half past six in the evening: 84% lit, 41 degrees up in the south-east. Bright side 29 degrees to the right of straight up.",
+   "source": "Our computation"
+  },
+  {
+   "text": "On 1 July it was only 59% lit and tilted 69 degrees. On 7 July it was practically full. Shape and tilt together leave the 3rd, the 4th and the 5th.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The Moon is painted with a few strokes, so its tilt is good to about 20 degrees.",
+  "We do not know the exact spot in Jamaica."
+ ],
+ "real_sky": {
+  "ut": "1865-07-04T23:40Z",
+  "lat": 18.05,
+  "lon": -76.75,
+  "az": 139,
+  "alt": 17,
+  "fov": 18,
+  "ground": "land",
+  "caption": "The real sky over Jamaica on 4 July 1865 at half past six in the evening, looking south-east. We chose the frame to resemble the painting; its true width is not known."
+ },
+ "sources": [
+  {
+   "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22947",
+   "what_it_supports": "Museum record: title, date and inscription",
+   "seen": "open data"
+  }
+ ],
+ "researched_by": "Claude"
+}

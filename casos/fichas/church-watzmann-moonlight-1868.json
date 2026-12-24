@@ -1,0 +1,80 @@
+{
+ "id": "church-watzmann-moonlight-1868",
+ "artist": "Frederic Edwin Church",
+ "artist_dates": "1826–1900",
+ "museum": "Cooper Hewitt, Smithsonian Design Museum (1917-4-473-c)",
+ "page_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/23140",
+ "image": {
+  "local": "datos/img/casos/church-watzmann-moonlight-1868.jpg",
+  "page": "https://collection.cooperhewitt.org/view/objects/asitem/id/23140",
+  "licence": "CC0",
+  "credit": "Cooper Hewitt, Smithsonian Design Museum, gift of Louis P. Church, 1917-4-473-c"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "title": "Moonlight over the Watzmann, Bavaria",
+ "year_text": "27 July 1868",
+ "date": "1868-07-27",
+ "headline": "27 July 1868, about nine at night: the Moon stood right above the mountain",
+ "summary": "In the summer of 1868 Church was in Berchtesgaden, at the foot of the Watzmann, a mountain with two sharp peaks. One evening he drew it in pencil with a touch of white: the peaks are a shadow, and a hidden Moon lights up the clouds just above them. He wrote the place and the day, \"July 27 /68\". From Berchtesgaden the Watzmann is in the direction 215 degrees, in the south-west. That night at nine the Moon was in the direction 214 degrees, 23 degrees up, which is some 11 degrees over the summit. An hour earlier or later it was 15 degrees to one side.",
+ "sky": {
+  "body": "moon",
+  "phase": null,
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Berchtesgaden, Bavaria, Germany",
+  "country": "Germany",
+  "observer": {
+   "lat": 47.631,
+   "lon": 13.003
+  },
+  "certainty": "sure",
+  "how_identified": "Written on the drawing, and the two peaks of the Watzmann.",
+  "sources": [
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/23140",
+    "what_it_supports": "Inscription",
+    "seen": "open data"
+   }
+  ]
+ },
+ "clues_title": "What he drew and what was there",
+ "clues": [
+  {
+   "text": "Written at the lower left: \"July 27 /68 / Berchtesgaden\".",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/23140"
+  },
+  {
+   "text": "Direction from Berchtesgaden to the Watzmann: 215 degrees. Its summit is 11 or 12 degrees high.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Real Moon on 27 July 1868 at nine in the evening, local time: direction 214 degrees, 23 degrees up, 63% lit.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The Moon itself is behind the clouds, so there is no shape to check.",
+  "Every month there are several nights when the Moon crosses that spot. The written day is what fixes the date; the sky only confirms it."
+ ],
+ "real_sky": {
+  "ut": "1868-07-27T20:08Z",
+  "lat": 47.631,
+  "lon": 13.003,
+  "az": 214,
+  "alt": 16,
+  "fov": 60,
+  "ground": "land",
+  "caption": "The real sky over Berchtesgaden on 27 July 1868 at nine in the evening, local time, looking towards the Watzmann."
+ },
+ "sources": [
+  {
+   "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/23140",
+   "what_it_supports": "Museum record: title, date and inscription",
+   "seen": "open data"
+  }
+ ],
+ "researched_by": "Claude"
+}
