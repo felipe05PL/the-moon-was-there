@@ -1,0 +1,39 @@
+{
+ "id": "pether-walmer-castle-1852",
+ "computed_at": "2026-12-24T14:14",
+ "constraint": {
+  "lat": 51.1998,
+  "lon": 1.4038,
+  "start": "1852-04-01",
+  "end": "1852-11-05",
+  "body": "moon",
+  "az": 10,
+  "az_tol": 20,
+  "alt": [
+   3,
+   15
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 38,
+  "expected_by_chance": 13.82,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.6,
+ "confidence": "no_match"
+}

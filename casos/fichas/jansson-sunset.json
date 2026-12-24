@@ -1,0 +1,132 @@
+{
+ "id": "jansson-sunset",
+ "wikidata": "Q18599283",
+ "title": "Sunset",
+ "artist": "Eugène Jansson",
+ "year_text": "1895",
+ "museum": "Nationalmuseum, Stockholm (NM 3330)",
+ "page_url": "https://collection.nationalmuseum.se/en/collection/item/19281",
+ "image": {
+  "local": "datos/img/1280/83/Q18599283.jpg",
+  "commons_file": "Sunset (Eugène Jansson) - Nationalmuseum - 20383.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunset_(Eugène_Jansson)_-_Nationalmuseum_-_20383.tif",
+  "licence": "Public domain",
+  "credit": "Nationalmuseum, Stockholm (NM 3330), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "From the heights of Södermalm, Jansson looks west-north-west over Riddarfjärden as a veiled Sun sinks. The brewery below fixes the direction well.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small ringed disc very low in haze with a long glitter path on the water; Sun (title and golden reflection). A full Moon is unlikely but the palette is dusky."
+ },
+ "source_batch": "V03-diarios",
+ "site": {
+  "place": "Mariaberget, about Bastugatan 40, Södermalm",
+  "observer": {
+   "lat": 59.32006,
+   "lon": 18.05836,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "High view over Riddarfjärden with the Münchenbryggeriet brewery and Söder Mälarstrand below; Jansson lived/worked on Mariaberget",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Jansson",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   731
+  ],
+  "target": {
+   "x": 551.0,
+   "y": 208.0
+  },
+  "horizon_y": 222.0,
+  "azimuth": 304,
+  "azimuth_err": 8,
+  "how": "Brewery bears about 284° and the quay about 275° from the viewpoint; the Sun is 319 and 463 px to their right, about 20° and 28° with an assumed horizontal field near 75°.",
+  "altitude": 1.2,
+  "altitude_err": 1.5,
+  "landmarks_used": [
+   {
+    "name": "Münchenbryggeriet brewery (stepped brick building)",
+    "x": 232.0,
+    "lat": 59.32073,
+    "lon": 18.05378,
+    "source": "https://www.openstreetmap.org/way/17392811"
+   },
+   {
+    "name": "Vanishing point of Söder Mälarstrand quay running west",
+    "x": 88.0,
+    "lat": 59.32075,
+    "lon": 18.04575,
+    "source": "https://www.openstreetmap.org/way/79308356"
+   }
+  ]
+ },
+ "window": {
+  "start": "1895-05-01",
+  "end": "1895-09-15",
+  "why": "Dated 1895; dark green full foliage means the leafy season",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Jansson",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Full green foliage, open water, no ice",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Jansson later painted views memorised from outside his studio, so memory may play a part",
+   "source": "https://eclecticlight.co/2019/11/15/eugene-janssons-low-light-landscapes-2/",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Field of view assumed",
+  "Viewpoint within about 100 m",
+  "Brewery identification by shape and position",
+  "Possibly composed from memory"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Jansson",
+   "what_it_supports": "Jansson, Mariaberget/Bastugatan"
+  },
+  {
+   "url": "https://eclecticlight.co/2019/11/15/eugene-janssons-low-light-landscapes-2/",
+   "what_it_supports": "studio at Mariaberg, memorised views"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/17392811",
+   "what_it_supports": "brewery coordinates"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/79308356",
+   "what_it_supports": "quay coordinates"
+  }
+ ],
+ "why_undatable": "Jansson painted what he saw from his window over Riddarfjärden. The direction is only known to 8 degrees, and that lets in every sunset from May to August 1895.",
+ "artist_dates": "1862-1915",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

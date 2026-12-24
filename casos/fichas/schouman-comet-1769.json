@@ -1,0 +1,93 @@
+{
+ "id": "schouman-comet-1769",
+ "title": "The Comet Seen from the Amstel Locks, Amsterdam",
+ "original_title": "De Comeet of Staart Ster te zien van de Amstel Sluys te Amsterdam 1769",
+ "artist": "Aert Schouman",
+ "artist_dates": "1710-1792",
+ "year_text": "1769",
+ "museum": "Rijksmuseum, Amsterdam",
+ "inventory": "RP-P-1878-A-1567",
+ "wikidata": null,
+ "page_url": "https://www.rijksmuseum.nl/en/collection/RP-P-1878-A-1567",
+ "image": {
+  "local": "datos/img/casos/schouman-comet-1769.jpg",
+  "page": "https://www.rijksmuseum.nl/en/collection/RP-P-1878-A-1567",
+  "licence": "Public domain",
+  "credit": "Rijksmuseum, Amsterdam"
+ },
+ "category": "event",
+ "conf_fixed": "shortlist",
+ "date": "1769-09-01",
+ "headline": "29 August to 5 September 1769, after midnight",
+ "summary": "A crowd on the Amstel locks looks up at the great comet of 1769. The museum places the scene in August or September. The etching can say more, because just above the comet's head there is a tight knot of stars that looks like the Pleiades. The comet moved against the stars every night. It stood below the Pleiades, with its tail leaning up to the right, only in the eight nights from 29 August to 5 September. The closest match is 1 September, a little before one in the morning.",
+ "diagram": {
+  "file": "casos/diagramas/schouman-comet-1769.svg",
+  "caption": "The comet each night at about 1.50 am, Amsterdam local time, from 25 August to 7 September 1769. Large dots: nights that fit the etching. The Pleiades are drawn for the first, the best and the last night. Comet orbit from NASA's Jet Propulsion Laboratory."
+ },
+ "sky": {
+  "body": "comet",
+  "phase": "-",
+  "light": "night",
+  "other_bodies": [
+   "the Pleiades"
+  ]
+ },
+ "site": {
+  "place": "The Amstel locks, Amsterdam",
+  "country": "Netherlands",
+  "observer": {
+   "lat": 52.3625,
+   "lon": 4.902
+  },
+  "certainty": "sure",
+  "how_identified": "The caption names the spot. A few hundred metres do not change where a comet stands.",
+  "sources": [
+   {
+    "url": "https://www.rijksmuseum.nl/en/collection/RP-P-1878-A-1567",
+    "what_it_supports": "Title, artist, year",
+    "seen": "record"
+   }
+  ]
+ },
+ "clues_title": "How well it fits",
+ "clues": [
+  {
+   "text": "In the etching the star cluster is straight above the comet's head, about twice as high over the horizon. On 1 September at a quarter to one, the real Pleiades were straight above it and 2.2 times as high.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The tail is drawn leaning 47 degrees to the right. The real one leaned 61 degrees that night, and between 60 and 68 on all eight nights.",
+   "source": "Our computation"
+  },
+  {
+   "text": "New moon fell on 31 August, so the sky was dark. No Moon is drawn.",
+   "source": "Our computation"
+  }
+ ],
+ "already_dated": [],
+ "weak_points": [
+  "Everything rests on reading the knot of eight stars as the Pleiades. No caption says so. The other stars look scattered for decoration.",
+  "We did not check the compass direction of the view.",
+  "The museum attributes the etching to Schouman. We do not know whether he drew the sky on the spot."
+ ],
+ "sources": [
+  {
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-P-1878-A-1567",
+   "what_it_supports": "Title, artist, year, inventory number",
+   "seen": "record"
+  },
+  {
+   "url": "https://www.rijksmuseum.nl/en/collection/object/Komeet-boven-Amsterdam-1769--b5acb67736bea863e89d42dcba53cd97",
+   "what_it_supports": "Another impression, placed in August-September 1769",
+   "seen": "search result"
+  },
+  {
+   "url": "https://ssd.jpl.nasa.gov/horizons/",
+   "what_it_supports": "Positions of comet C/1769 P1",
+   "seen": "page"
+  }
+ ],
+ "notes_log": [
+  "2026-12-24: motor/schouman.py. Margins fixed in motor/cometa_campo.py before computing: direction 20 deg, height ratio 35 %, tail 20 deg."
+ ]
+}

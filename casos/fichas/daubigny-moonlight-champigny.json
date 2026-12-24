@@ -1,0 +1,93 @@
+{
+ "id": "daubigny-moonlight-champigny",
+ "wikidata": "Q116298637",
+ "title": "Moonlight, Champigny",
+ "artist": "Charles-François Daubigny",
+ "year_text": "1867",
+ "museum": "private collection Hendrik Willem Mesdag|The Mesdag Collection",
+ "page_url": "https://www.demesdagcollectie.nl/en/collection/hwm0087",
+ "image": {
+  "local": "datos/img/1280/37/Q116298637.jpg",
+  "commons_file": "Charles-François Daubigny (1817 - 1878) - Maanlicht, Champigny - hwm0087 - The Mesdag Collection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles-François_Daubigny_(1817_-_1878)_-_Maanlicht,_Champigny_-_hwm0087_-_The_Mesdag_Collection.jpg",
+  "licence": "Public domain",
+  "credit": "private collection Hendrik Willem Mesdag|The Mesdag Collection, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Daubigny shows a hazy Moon low over a flat plain, with two figures, and calls the place Champigny. No landmark tells which way he was looking.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small hazy pale-yellow disc low over a plain at night; misty sky; two figures. A veiled Sun is unlikely given the night tones.",
+  "phase": null
+ },
+ "source_batch": "U05-francia-norte",
+ "site": {
+  "place": "Plain at Champigny-sur-Marne (title); exact spot unknown",
+  "observer": {
+   "lat": 48.8138,
+   "lon": 2.5106,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; no identifiable fixed point",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Champigny-sur-Marne",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   588
+  ],
+  "target": {
+   "x": 432.0,
+   "y": 290.0
+  },
+  "horizon_y": 390.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 5,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1860-01-01",
+  "end": "1867-12-31",
+  "why": "Museum dates it 1867; nothing found placing Daubigny at Champigny on particular days. Start year is an assumption.",
+  "sources": [
+   {
+    "url": "https://www.demesdagcollectie.nl/en/collection/hwm0087",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Lot 198 'Champigny, Effet de lune' in a May 1878 sale",
+   "source": "https://www.demesdagcollectie.nl/en/collection/hwm0087",
+   "supports": {
+    "before": "1878-05-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Direction unknown",
+  "Disc partly veiled, phase not reliable",
+  "Which Champigny is assumed"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.demesdagcollectie.nl/en/collection/hwm0087",
+   "what_it_supports": "title, date 1867, 1878 sale"
+  }
+ ],
+ "why_undatable": "Two figures on an empty plain under a veiled Moon. Nothing gives a direction.",
+ "artist_dates": "1817-1878",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

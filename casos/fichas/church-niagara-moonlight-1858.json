@@ -1,0 +1,88 @@
+{
+ "id": "church-niagara-moonlight-1858",
+ "title": "Niagara Moonlight",
+ "artist": "Frederic Edwin Church",
+ "artist_dates": "1826–1900",
+ "year_text": "September 1858",
+ "museum": "Cooper Hewitt, Smithsonian Design Museum (1917-4-1062)",
+ "page_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22010",
+ "image": {
+  "local": "datos/img/church/sichndm_191741062.jpg",
+  "page": "https://collection.cooperhewitt.org/view/objects/asitem/id/22010",
+  "licence": "CC0",
+  "credit": "Cooper Hewitt, Smithsonian Design Museum, gift of Louis P. Church, 1917-4-1062"
+ },
+ "category": "site",
+ "summary": "A quick pencil sketch from below the Falls, inscribed “Niagara Moonlight, Sep /58”. The Moon is a plain circle. The month is Church's own, so the full Moon leaves a handful of nights.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk_or_night",
+  "phase": "full",
+  "why_phase": "Plain circle, noted before looking at title or date"
+ },
+ "site": {
+  "sources": [
+   {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "what_it_supports": "Shape of the real horizon"
+   },
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22010",
+    "what_it_supports": "Museum record: title, place and period"
+   }
+  ],
+  "place": "Below the Falls, Niagara",
+  "observer": {
+   "lat": 43.079,
+   "lon": -79.077,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Inscribed by the artist"
+ },
+ "view": {
+  "size": [
+   1000,
+   1650
+  ],
+  "target": {
+   "x": 444,
+   "y": 360
+  },
+  "altitude_range": [
+   5,
+   60
+  ],
+  "how": "Which way he looked is not clear from the sketch, so no direction is used"
+ },
+ "window": {
+  "start": "1858-09-01",
+  "end": "1858-09-30",
+  "why": "Inscribed by the artist: Sep /58",
+  "sources": [
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22010",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "“Niagara Moonlight, Sep /58” written by the artist",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/22010",
+   "supports": {
+    "after": "1858-08-31",
+    "before": "1858-10-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No direction: only the month and the round Moon are used",
+  "A plain circle is shorthand; the real Moon may have been a little short of full"
+ ],
+ "already_dated": null,
+ "sources": [],
+ "researched_by": "Claude Opus",
+ "source_batch": "church"
+}

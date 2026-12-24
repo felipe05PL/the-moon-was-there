@@ -1,0 +1,107 @@
+{
+ "id": "johansen-maneopgang-ved-tyresjo-i-sverige",
+ "wikidata": "Q20540228",
+ "title": "Moonrise at Tyresö in Sweden",
+ "artist": "Viggo Johansen",
+ "year_text": "1905",
+ "museum": "National Gallery of Denmark",
+ "page_url": "https://open.smk.dk/artwork/image/KMS1958",
+ "image": {
+  "local": "datos/img/1280/28/Q20540228.jpg",
+  "commons_file": "Viggo Johansen - Måneopgang ved Tyresjö i Sverige - 1905.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Viggo_Johansen_-_Måneopgang_ved_Tyresjö_i_Sverige_-_1905.jpg",
+  "licence": "Public domain",
+  "credit": "National Gallery of Denmark, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full-looking Moon rises over a lake at Tyresö, near Stockholm, in a summer evening of 1905. The exact shore and the dates of the painter's stay are not known to us.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Small bright full-looking disc over the far shore with a glitter path on the lake; black-and-white photograph, evening sky still light",
+  "phase": "full"
+ },
+ "source_batch": "U01-nordicos",
+ "site": {
+  "place": "A lake shore at Tyresö south-east of Stockholm (coordinate of Tyresö slott; exact spot unknown)",
+  "observer": {
+   "lat": 59.2354,
+   "lon": 18.3046,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Tyresö+slott&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1016
+  ],
+  "target": {
+   "x": 464.0,
+   "y": 214.0
+  },
+  "horizon_y": 365.0,
+  "azimuth": 130,
+  "azimuth_err": 50,
+  "how": "Assumption: the title says moonrise, so east to south; the far shore was not identified",
+  "altitude": 6.5,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1905-06-01",
+  "end": "1905-09-15",
+  "why": "Assumption: painted 1905, full foliage and reeds, cattle grazing out; no document with the dates of his Tyresö stay was found",
+  "sources": [
+   {
+    "url": "https://open.smk.dk/artwork/image/KMS1958",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dated 1905, motif named as Tyresö in Sweden",
+   "source": "https://open.smk.dk/artwork/image/KMS1958",
+   "independent": true
+  },
+  {
+   "text": "Trees in full leaf, reeds and grazing cattle",
+   "source": "https://open.smk.dk/artwork/image/KMS1958",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewpoint and direction not identified",
+  "Dates of the 1905 stay not documented here",
+  "The museum's own record could not be opened"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://open.smk.dk/artwork/image/KMS1958",
+   "what_it_supports": "Title, artist, year (seen in search results; page refused access)"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Tyresö+slott&format=json",
+   "what_it_supports": "Coordinates"
+  }
+ ],
+ "why_undatable": "The Moon rises over the water at Tyresö, near Stockholm. We found neither the shore nor the days he spent there, and 19 evenings of the summer of 1905 fit.",
+ "artist_dates": "1851-1935",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,150 @@
+{
+ "id": "constable-summer-evening-1811",
+ "wikidata": "Q119026129",
+ "title": "Summer Evening: View near East Bergholt",
+ "artist": "John Constable",
+ "year_text": "1811",
+ "museum": "Victoria and Albert Museum (585-1888)",
+ "page_url": "https://collections.vam.ac.uk/item/O125085",
+ "image": {
+  "local": "datos/img/1280/29/Q119026129.jpg",
+  "commons_file": "Constable - Summer Evening View near East Bergholt Showing Langham Church, Stratford Church and Stoke-by-Nayland Church, c.1806–1809, 585-1888.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Constable_-_Summer_Evening_View_near_East_Bergholt_Showing_Langham_Church,_Stratford_Church_and_Stoke-by-Nayland_Church,_c.1806–1809,_585-1888.jpg",
+  "licence": "Public domain",
+  "credit": "Victoria and Albert Museum (585-1888), via Wikimedia Commons"
+ },
+ "category": "shortlist",
+ "summary": "Constable painted this from a neighbour's garden, looking west over Dedham Vale. Two of the village church towers, Langham and Stratford St Mary, give us the direction. In the upper left there is a hairline Moon, thinner than any real Moon that stood in that part of the sky. In November 1811 he wrote to Maria Bicknell about the summer's work, and said that a small view of Mrs Roberts's lawn on a summer evening had been “quite a pet to me”. If that was this canvas, four evenings are left.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Very thin crescent high in the upper left of a greenish blue evening sky, checked on the V&A 2500 px image. Bright limb to the right, thickest in its lower part; horns point left and up-left.",
+  "phase": "crescent_waxing"
+ },
+ "source_batch": "V01-lunas-lugar",
+ "site": {
+  "place": "Grounds of West Lodge (the house now called Stour), East Bergholt, looking west",
+  "observer": {
+   "lat": 51.9705,
+   "lon": 1.0114,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "East Bergholt Society places the viewpoint in the West Lodge grounds; coordinates of the house from OpenStreetMap; the three church towers fit this view",
+  "sources": [
+   {
+    "url": "https://www.ebsoc.org.uk/?p=1191",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   512
+  ],
+  "target": {
+   "x": 56.0,
+   "y": 49.6
+  },
+  "horizon_y": 273.6,
+  "azimuth": 248,
+  "azimuth_err": 8,
+  "how": "Church bearings from the house are about 259, 276 and 284 degrees; extrapolating left to the crescent with a focal length of about 250-325 px gives 245-251",
+  "altitude": 21,
+  "altitude_err": 6,
+  "landmarks_used": [
+   {
+    "name": "Langham church tower (St Mary the Virgin)",
+    "x": 158.4,
+    "lat": 51.96454,
+    "lon": 0.96007,
+    "source": "https://www.openstreetmap.org/way/144459780"
+   },
+   {
+    "name": "Stratford St Mary church tower",
+    "x": 342.4,
+    "lat": 51.97201,
+    "lon": 0.98634,
+    "source": "https://www.openstreetmap.org/way/328327020"
+   },
+   {
+    "name": "Stoke-by-Nayland church tower (faint spike on the far horizon, least certain)",
+    "x": 401.6,
+    "lat": 51.98944,
+    "lon": 0.89138,
+    "source": "https://www.openstreetmap.org/way/168521993"
+   }
+  ]
+ },
+ "window": {
+  "start": "1811-05-01",
+  "end": "1812-11-05",
+  "why": "V&A dates it ca. 1811-1812. A letter of 12 November 1811, as reported by the East Bergholt Society, mentions a summer-evening view toward Mrs Roberts's lawn painted that summer, so summer 1811 is preferred; identifying the letter with this canvas is not certain. Exact days of the stays were not found",
+  "sources": [
+   {
+    "url": "https://collections.vam.ac.uk/item/O125085",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.ebsoc.org.uk/?p=1191",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf, green pasture, cattle lying out: late spring to early autumn",
+   "source": "https://collections.vam.ac.uk/item/O125085",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Letter to Maria Bicknell of 12 November 1811 speaks of the summer's work, including a view toward Mrs Roberts's lawn by summer evening",
+   "source": "https://www.ebsoc.org.uk/?p=1191",
+   "supports": {
+    "before": "1811-11-12"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The letter may describe another picture (a view of Mrs Roberts's lawn rather than the three churches)",
+  "The V&A allows 1811-1812; other catalogue dates run from 1806 to 1815",
+  "Church towers are only a few pixels wide; Stoke-by-Nayland is the least certain",
+  "The crescent lies well outside the towers, so the azimuth is an extrapolation",
+  "The painted crescent is a hairline. On the four evenings the real Moon was between 24 and 37 per cent lit.",
+  "We measured the towers again on the museum's large picture. Stoke-by-Nayland church cannot be told from the trees, so the direction rests on two towers. They put the Moon at 249 degrees and 18 high, inside the margins fixed before."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collections.vam.ac.uk/item/O125085",
+   "what_it_supports": "Title, date range, medium, gift"
+  },
+  {
+   "url": "https://www.ebsoc.org.uk/?p=1191",
+   "what_it_supports": "Viewpoint, 1811 date, letter"
+  },
+  {
+   "url": "https://www.ebsoc.org.uk/constable-painting/summers-evening-view-near-east-bergholt/",
+   "what_it_supports": "Viewpoint"
+  },
+  {
+   "url": "https://framemark.vam.ac.uk/collections/2006BD6359/full/full/0/default.jpg",
+   "what_it_supports": "Large image used to read the crescent and towers"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1776-1837",
+ "headline": "Four evenings of 1811, and 26 June fits best",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

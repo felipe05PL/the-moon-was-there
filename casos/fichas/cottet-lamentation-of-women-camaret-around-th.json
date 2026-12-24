@@ -1,0 +1,116 @@
+{
+ "id": "cottet-lamentation-of-women-camaret-around-th",
+ "wikidata": null,
+ "title": "Lamentation of the Women of Camaret around the Burnt Chapel of Rocamadour",
+ "artist": "Charles Cottet",
+ "year_text": "1911.0",
+ "museum": "Musee des beaux-arts, Quimper (137 x 178 cm, 1911); a smaller version is in Camaret town hall",
+ "page_url": "https://www.mbaq.fr/fr/nos-collections/la-bande-noire/charles-cottet-lamentation-des-femmes-de-camaret-autour-de-la-chapelle-brulee-de-rocamadour-388.html",
+ "image": {
+  "local": "datos/img/500/01/wa0002_8401.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Musee des beaux-arts, Quimper (137 x 178 cm, 1911); a smaller version is in Camaret town hall, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Cottet shows Breton women mourning around the burnt chapel at Camaret, a year after the fire of February 1910. The dim disc belongs to a memorial composition and is not a reliable sky observation.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk_or_night",
+  "why_phase": "Faint dim disc in a red-brown glowing sky left of centre, above the ruined chapel. A memorial composition; the glow may stand for the fire as much as for sunrise or sunset."
+ },
+ "source_batch": "U06-boudin-paris",
+ "site": {
+  "place": "South of the chapel of Rocamadour on the Sillon at Camaret, looking north",
+  "observer": {
+   "lat": 48.2801,
+   "lon": -4.5929,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Bell tower on the left and roofless nave running right; chapel long axis is about east-west on the map. Assumes the tower stands at the west end.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/53971130",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 109,
+   "y": 61
+  },
+  "horizon_y": 117,
+  "azimuth": 0,
+  "azimuth_err": 45,
+  "how": "Perpendicular to the chapel axis, assumed viewing side. A northern direction does not suit a dawn or evening Sun in February, which points to an invented sky.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1910-02-25",
+  "end": "1910-02-25",
+  "why": "Fire in the night of 24-25 February 1910; the picture shows its aftermath. Painted 1911, so the sky need not be that of the day.",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Chapelle_Notre-Dame-de-Rocamadour_de_Camaret-sur-Mer",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://artsandculture.google.com/story/la-bande-noire-musee-beaux-arts-quimper/WQXhR1EMPs8tKw?hl=fr",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Chapel fire, night of 24-25 February 1910",
+   "source": "https://fr.wikipedia.org/wiki/Chapelle_Notre-Dame-de-Rocamadour_de_Camaret-sur-Mer",
+   "supports": {
+    "after": "1910-02-24"
+   },
+   "independent": true
+  },
+  {
+   "text": "Museum text speaks of a reddened sky evoking both sunset and the fire",
+   "source": "https://artsandculture.google.com/story/la-bande-noire-musee-beaux-arts-quimper/WQXhR1EMPs8tKw?hl=fr",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Composed in 1911, after the event",
+  "Viewing side assumed",
+  "Disc barely visible; Sun and Moon both possible"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://fr.wikipedia.org/wiki/Chapelle_Notre-Dame-de-Rocamadour_de_Camaret-sur-Mer",
+   "what_it_supports": "fire date"
+  },
+  {
+   "url": "https://artsandculture.google.com/story/la-bande-noire-musee-beaux-arts-quimper/WQXhR1EMPs8tKw?hl=fr",
+   "what_it_supports": "1911, sky description"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/palissy/PM29005920",
+   "what_it_supports": "town hall version, gift of 1912"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/53971130",
+   "what_it_supports": "chapel position and axis"
+  }
+ ],
+ "why_undatable": "The chapel burned in February 1910 and Cottet composed this mourning scene a year later. The light in the sky is part of the grief.",
+ "artist_dates": "1863-1925",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

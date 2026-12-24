@@ -1,0 +1,1904 @@
+{
+ "id": "pether-greenwich-reach-moonlight",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 51.485,
+  "lon": 0.001,
+  "start": "1850-01-01",
+  "end": "1854-12-31",
+  "body": "moon",
+  "az": 294.2,
+  "az_tol": 20.063897926375127,
+  "alt": [
+   2.788101979185681,
+   23.81189802081432
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 294.2,
+  "alt": 13.3,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.0,
+  "scale_px_per_deg": 9.31,
+  "field_of_view_deg": 96.7,
+  "residuals_deg": [
+   0.0,
+   -0.0
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 83,
+ "n_after_clues": 83,
+ "lunations": [
+  [
+   "1850-01-26",
+   "1850-01-27",
+   "1850-01-28"
+  ],
+  [
+   "1850-02-25",
+   "1850-02-26"
+  ],
+  [
+   "1850-03-26"
+  ],
+  [
+   "1850-11-18",
+   "1850-11-19",
+   "1850-11-20",
+   "1850-11-21"
+  ],
+  [
+   "1850-12-17",
+   "1850-12-18",
+   "1850-12-19",
+   "1850-12-20"
+  ],
+  [
+   "1851-01-16",
+   "1851-01-17",
+   "1851-01-18"
+  ],
+  [
+   "1851-02-14",
+   "1851-02-15",
+   "1851-02-16"
+  ],
+  [
+   "1851-03-16"
+  ],
+  [
+   "1851-11-08",
+   "1851-11-09",
+   "1851-11-10"
+  ],
+  [
+   "1851-12-07",
+   "1851-12-08",
+   "1851-12-09",
+   "1851-12-10"
+  ],
+  [
+   "1852-01-05",
+   "1852-01-06",
+   "1852-01-07",
+   "1852-01-08"
+  ],
+  [
+   "1852-02-04",
+   "1852-02-05",
+   "1852-02-06"
+  ],
+  [
+   "1852-03-04",
+   "1852-03-05"
+  ],
+  [
+   "1852-10-27",
+   "1852-10-28"
+  ],
+  [
+   "1852-11-25",
+   "1852-11-26",
+   "1852-11-27",
+   "1852-11-28"
+  ],
+  [
+   "1852-12-24",
+   "1852-12-25",
+   "1852-12-26",
+   "1852-12-27",
+   "1852-12-28"
+  ],
+  [
+   "1853-01-23",
+   "1853-01-24",
+   "1853-01-25",
+   "1853-01-26"
+  ],
+  [
+   "1853-02-22",
+   "1853-02-23"
+  ],
+  [
+   "1853-03-23",
+   "1853-03-24"
+  ],
+  [
+   "1853-11-14",
+   "1853-11-15",
+   "1853-11-16",
+   "1853-11-17"
+  ],
+  [
+   "1853-12-13",
+   "1853-12-14",
+   "1853-12-15",
+   "1853-12-16",
+   "1853-12-17"
+  ],
+  [
+   "1854-01-12",
+   "1854-01-13",
+   "1854-01-14",
+   "1854-01-15",
+   "1854-01-16"
+  ],
+  [
+   "1854-02-11",
+   "1854-02-12",
+   "1854-02-13"
+  ],
+  [
+   "1854-03-13"
+  ],
+  [
+   "1854-04-11"
+  ],
+  [
+   "1854-11-04",
+   "1854-11-05",
+   "1854-11-06"
+  ],
+  [
+   "1854-12-02",
+   "1854-12-03",
+   "1854-12-04",
+   "1854-12-05",
+   "1854-12-06"
+  ]
+ ],
+ "runs": [
+  [
+   "1850-01-26",
+   "1850-01-28",
+   3
+  ],
+  [
+   "1850-02-25",
+   "1850-02-26",
+   2
+  ],
+  [
+   "1850-03-26",
+   "1850-03-26",
+   1
+  ],
+  [
+   "1850-11-18",
+   "1850-11-21",
+   4
+  ],
+  [
+   "1850-12-17",
+   "1850-12-20",
+   4
+  ],
+  [
+   "1851-01-16",
+   "1851-01-18",
+   3
+  ],
+  [
+   "1851-02-14",
+   "1851-02-16",
+   3
+  ],
+  [
+   "1851-03-16",
+   "1851-03-16",
+   1
+  ],
+  [
+   "1851-11-08",
+   "1851-11-10",
+   3
+  ],
+  [
+   "1851-12-07",
+   "1851-12-10",
+   4
+  ],
+  [
+   "1852-01-05",
+   "1852-01-08",
+   4
+  ],
+  [
+   "1852-02-04",
+   "1852-02-06",
+   3
+  ],
+  [
+   "1852-03-04",
+   "1852-03-05",
+   2
+  ],
+  [
+   "1852-10-27",
+   "1852-10-28",
+   2
+  ],
+  [
+   "1852-11-25",
+   "1852-11-28",
+   4
+  ],
+  [
+   "1852-12-24",
+   "1852-12-28",
+   5
+  ],
+  [
+   "1853-01-23",
+   "1853-01-26",
+   4
+  ],
+  [
+   "1853-02-22",
+   "1853-02-23",
+   2
+  ],
+  [
+   "1853-03-23",
+   "1853-03-24",
+   2
+  ],
+  [
+   "1853-11-14",
+   "1853-11-17",
+   4
+  ],
+  [
+   "1853-12-13",
+   "1853-12-17",
+   5
+  ],
+  [
+   "1854-01-12",
+   "1854-01-16",
+   5
+  ],
+  [
+   "1854-02-11",
+   "1854-02-13",
+   3
+  ],
+  [
+   "1854-03-13",
+   "1854-03-13",
+   1
+  ],
+  [
+   "1854-04-11",
+   "1854-04-11",
+   1
+  ],
+  [
+   "1854-11-04",
+   "1854-11-06",
+   3
+  ],
+  [
+   "1854-12-02",
+   "1854-12-06",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1854-01-13",
+   "date_julian": "1854-01-01",
+   "lmt_start": "04:44",
+   "lmt_mid": "06:02",
+   "lmt_end": "07:18",
+   "az": 294.8,
+   "alt": 12.4,
+   "sun_alt": -17.2,
+   "phase": 167.6,
+   "illum": 0.99,
+   "minutes": 156,
+   "ut_mid": "1854-01-13T06:01Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-12-16",
+   "date_julian": "1853-12-04",
+   "lmt_start": "05:56",
+   "lmt_mid": "06:36",
+   "lmt_end": "07:14",
+   "az": 287.7,
+   "alt": 17.8,
+   "sun_alt": -11.6,
+   "phase": 187.7,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1853-12-16T06:35Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-12-05",
+   "date_julian": "1854-11-23",
+   "lmt_start": "05:52",
+   "lmt_mid": "06:28",
+   "lmt_end": "07:04",
+   "az": 287.3,
+   "alt": 18.4,
+   "sun_alt": -11.2,
+   "phase": 187.9,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1854-12-05T06:27Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-01-14",
+   "date_julian": "1854-01-02",
+   "lmt_start": "05:30",
+   "lmt_mid": "06:24",
+   "lmt_end": "07:16",
+   "az": 289.4,
+   "alt": 15.9,
+   "sun_alt": -13.8,
+   "phase": 178.7,
+   "illum": 1.0,
+   "minutes": 108,
+   "ut_mid": "1854-01-14T06:23Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-01-12",
+   "date_julian": "1853-12-31",
+   "lmt_start": "03:50",
+   "lmt_mid": "05:08",
+   "lmt_end": "06:24",
+   "az": 293.8,
+   "alt": 12.43,
+   "sun_alt": -25.7,
+   "phase": 156.4,
+   "illum": 0.96,
+   "minutes": 156,
+   "ut_mid": "1854-01-12T05:07Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-12-27",
+   "date_julian": "1852-12-15",
+   "lmt_start": "05:58",
+   "lmt_mid": "06:40",
+   "lmt_end": "07:20",
+   "az": 285.9,
+   "alt": 17.57,
+   "sun_alt": -11.8,
+   "phase": 188.4,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1852-12-27T06:39Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-01-23",
+   "date_julian": "1853-01-11",
+   "lmt_start": "03:50",
+   "lmt_mid": "05:06",
+   "lmt_end": "06:20",
+   "az": 292.0,
+   "alt": 12.55,
+   "sun_alt": -24.9,
+   "phase": 156.0,
+   "illum": 0.96,
+   "minutes": 152,
+   "ut_mid": "1853-01-23T05:05Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-12-15",
+   "date_julian": "1853-12-03",
+   "lmt_start": "04:58",
+   "lmt_mid": "06:06",
+   "lmt_end": "07:14",
+   "az": 290.1,
+   "alt": 13.92,
+   "sun_alt": -15.9,
+   "phase": 176.6,
+   "illum": 1.0,
+   "minutes": 138,
+   "ut_mid": "1853-12-15T06:05Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-02-11",
+   "date_julian": "1854-01-30",
+   "lmt_start": "04:10",
+   "lmt_mid": "05:26",
+   "lmt_end": "06:40",
+   "az": 291.7,
+   "alt": 12.61,
+   "sun_alt": -18.0,
+   "phase": 158.4,
+   "illum": 0.96,
+   "minutes": 152,
+   "ut_mid": "1854-02-11T05:25Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-12-26",
+   "date_julian": "1852-12-14",
+   "lmt_start": "05:04",
+   "lmt_mid": "06:12",
+   "lmt_end": "07:20",
+   "az": 289.9,
+   "alt": 13.72,
+   "sun_alt": -15.9,
+   "phase": 176.7,
+   "illum": 1.0,
+   "minutes": 138,
+   "ut_mid": "1852-12-26T06:11Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-01-24",
+   "date_julian": "1853-01-12",
+   "lmt_start": "04:42",
+   "lmt_mid": "05:56",
+   "lmt_end": "07:08",
+   "az": 291.1,
+   "alt": 12.76,
+   "sun_alt": -16.9,
+   "phase": 168.1,
+   "illum": 0.99,
+   "minutes": 148,
+   "ut_mid": "1853-01-24T05:55Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-12-04",
+   "date_julian": "1854-11-22",
+   "lmt_start": "04:48",
+   "lmt_mid": "05:56",
+   "lmt_end": "07:02",
+   "az": 288.9,
+   "alt": 13.78,
+   "sun_alt": -15.8,
+   "phase": 176.4,
+   "illum": 1.0,
+   "minutes": 136,
+   "ut_mid": "1854-12-04T05:55Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-01-07",
+   "date_julian": "1851-12-26",
+   "lmt_start": "05:18",
+   "lmt_mid": "06:20",
+   "lmt_end": "07:20",
+   "az": 286.8,
+   "alt": 14.44,
+   "sun_alt": -14.8,
+   "phase": 180.1,
+   "illum": 1.0,
+   "minutes": 124,
+   "ut_mid": "1852-01-07T06:19Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-01-06",
+   "date_julian": "1851-12-25",
+   "lmt_start": "04:18",
+   "lmt_mid": "05:32",
+   "lmt_end": "06:46",
+   "az": 288.3,
+   "alt": 12.82,
+   "sun_alt": -22.2,
+   "phase": 167.0,
+   "illum": 0.99,
+   "minutes": 150,
+   "ut_mid": "1852-01-06T05:31Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-02-04",
+   "date_julian": "1852-01-23",
+   "lmt_start": "03:56",
+   "lmt_mid": "05:10",
+   "lmt_end": "06:24",
+   "az": 288.1,
+   "alt": 12.87,
+   "sun_alt": -22.3,
+   "phase": 159.0,
+   "illum": 0.97,
+   "minutes": 150,
+   "ut_mid": "1852-02-04T05:09Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-12-25",
+   "date_julian": "1852-12-13",
+   "lmt_start": "04:04",
+   "lmt_mid": "05:20",
+   "lmt_end": "06:34",
+   "az": 288.6,
+   "alt": 12.62,
+   "sun_alt": -23.8,
+   "phase": 165.0,
+   "illum": 0.98,
+   "minutes": 152,
+   "ut_mid": "1852-12-25T05:19Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-01-25",
+   "date_julian": "1853-01-13",
+   "lmt_start": "05:26",
+   "lmt_mid": "06:16",
+   "lmt_end": "07:06",
+   "az": 283.9,
+   "alt": 16.31,
+   "sun_alt": -13.7,
+   "phase": 180.3,
+   "illum": 1.0,
+   "minutes": 102,
+   "ut_mid": "1853-01-25T06:15Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-12-14",
+   "date_julian": "1853-12-02",
+   "lmt_start": "04:00",
+   "lmt_mid": "05:14",
+   "lmt_end": "06:26",
+   "az": 287.6,
+   "alt": 12.53,
+   "sun_alt": -23.7,
+   "phase": 165.5,
+   "illum": 0.98,
+   "minutes": 148,
+   "ut_mid": "1853-12-14T05:13Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-12-09",
+   "date_julian": "1851-11-27",
+   "lmt_start": "05:34",
+   "lmt_mid": "06:22",
+   "lmt_end": "07:08",
+   "az": 283.0,
+   "alt": 16.15,
+   "sun_alt": -12.7,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 96,
+   "ut_mid": "1851-12-09T06:21Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-02-12",
+   "date_julian": "1854-01-31",
+   "lmt_start": "04:48",
+   "lmt_mid": "05:44",
+   "lmt_end": "06:40",
+   "az": 284.4,
+   "alt": 15.07,
+   "sun_alt": -14.9,
+   "phase": 169.9,
+   "illum": 0.99,
+   "minutes": 114,
+   "ut_mid": "1854-02-12T05:43Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-01-16",
+   "date_julian": "1851-01-04",
+   "lmt_start": "03:50",
+   "lmt_mid": "05:00",
+   "lmt_end": "06:08",
+   "az": 286.8,
+   "alt": 12.2,
+   "sun_alt": -26.6,
+   "phase": 159.3,
+   "illum": 0.97,
+   "minutes": 140,
+   "ut_mid": "1851-01-16T04:59Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-01-17",
+   "date_julian": "1851-01-05",
+   "lmt_start": "04:52",
+   "lmt_mid": "06:02",
+   "lmt_end": "07:10",
+   "az": 286.7,
+   "alt": 12.15,
+   "sun_alt": -16.9,
+   "phase": 173.8,
+   "illum": 1.0,
+   "minutes": 140,
+   "ut_mid": "1851-01-17T06:01Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-01-05",
+   "date_julian": "1851-12-24",
+   "lmt_start": "03:26",
+   "lmt_mid": "04:34",
+   "lmt_end": "05:40",
+   "az": 286.8,
+   "alt": 11.93,
+   "sun_alt": -31.2,
+   "phase": 154.1,
+   "illum": 0.95,
+   "minutes": 136,
+   "ut_mid": "1852-01-05T04:33Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-11-27",
+   "date_julian": "1852-11-15",
+   "lmt_start": "05:24",
+   "lmt_mid": "06:10",
+   "lmt_end": "06:54",
+   "az": 282.8,
+   "alt": 15.2,
+   "sun_alt": -12.6,
+   "phase": 185.3,
+   "illum": 1.0,
+   "minutes": 92,
+   "ut_mid": "1852-11-27T06:09Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-02-22",
+   "date_julian": "1853-02-10",
+   "lmt_start": "04:10",
+   "lmt_mid": "05:16",
+   "lmt_end": "06:22",
+   "az": 286.1,
+   "alt": 12.44,
+   "sun_alt": -16.4,
+   "phase": 159.7,
+   "illum": 0.97,
+   "minutes": 134,
+   "ut_mid": "1853-02-22T05:15Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-12-19",
+   "date_julian": "1850-12-07",
+   "lmt_start": "05:12",
+   "lmt_mid": "06:14",
+   "lmt_end": "07:16",
+   "az": 285.5,
+   "alt": 12.73,
+   "sun_alt": -15.1,
+   "phase": 180.7,
+   "illum": 1.0,
+   "minutes": 126,
+   "ut_mid": "1850-12-19T06:13Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-01-15",
+   "date_julian": "1854-01-03",
+   "lmt_start": "06:12",
+   "lmt_mid": "06:44",
+   "lmt_end": "07:16",
+   "az": 282.8,
+   "alt": 18.85,
+   "sun_alt": -10.7,
+   "phase": 190.0,
+   "illum": 0.99,
+   "minutes": 66,
+   "ut_mid": "1854-01-15T06:43Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-02-14",
+   "date_julian": "1851-02-02",
+   "lmt_start": "03:58",
+   "lmt_mid": "04:52",
+   "lmt_end": "05:46",
+   "az": 288.1,
+   "alt": 10.25,
+   "sun_alt": -22.6,
+   "phase": 152.5,
+   "illum": 0.94,
+   "minutes": 110,
+   "ut_mid": "1851-02-14T04:51Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-02-05",
+   "date_julian": "1852-01-24",
+   "lmt_start": "05:00",
+   "lmt_mid": "05:56",
+   "lmt_end": "06:52",
+   "az": 284.5,
+   "alt": 13.27,
+   "sun_alt": -14.8,
+   "phase": 172.7,
+   "illum": 1.0,
+   "minutes": 114,
+   "ut_mid": "1852-02-05T05:55Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-12-24",
+   "date_julian": "1852-12-12",
+   "lmt_start": "03:24",
+   "lmt_mid": "04:26",
+   "lmt_end": "05:28",
+   "az": 285.9,
+   "alt": 11.34,
+   "sun_alt": -32.2,
+   "phase": 153.5,
+   "illum": 0.95,
+   "minutes": 126,
+   "ut_mid": "1852-12-24T04:25Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-12-03",
+   "date_julian": "1854-11-21",
+   "lmt_start": "04:00",
+   "lmt_mid": "05:04",
+   "lmt_end": "06:06",
+   "az": 286.0,
+   "alt": 11.3,
+   "sun_alt": -23.7,
+   "phase": 164.5,
+   "illum": 0.98,
+   "minutes": 128,
+   "ut_mid": "1854-12-03T05:03Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-01-26",
+   "date_julian": "1850-01-14",
+   "lmt_start": "03:36",
+   "lmt_mid": "04:40",
+   "lmt_end": "05:42",
+   "az": 285.8,
+   "alt": 11.39,
+   "sun_alt": -28.5,
+   "phase": 154.0,
+   "illum": 0.95,
+   "minutes": 128,
+   "ut_mid": "1850-01-26T04:39Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-11-16",
+   "date_julian": "1853-11-04",
+   "lmt_start": "05:26",
+   "lmt_mid": "06:02",
+   "lmt_end": "06:38",
+   "az": 280.9,
+   "alt": 14.94,
+   "sun_alt": -11.4,
+   "phase": 185.5,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1853-11-16T06:01Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-12-08",
+   "date_julian": "1851-11-26",
+   "lmt_start": "04:50",
+   "lmt_mid": "05:52",
+   "lmt_end": "06:52",
+   "az": 285.6,
+   "alt": 11.06,
+   "sun_alt": -17.0,
+   "phase": 175.2,
+   "illum": 1.0,
+   "minutes": 124,
+   "ut_mid": "1851-12-08T05:51Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-01-18",
+   "date_julian": "1851-01-06",
+   "lmt_start": "06:02",
+   "lmt_mid": "06:38",
+   "lmt_end": "07:14",
+   "az": 280.8,
+   "alt": 14.71,
+   "sun_alt": -11.3,
+   "phase": 188.2,
+   "illum": 0.99,
+   "minutes": 74,
+   "ut_mid": "1851-01-18T06:37Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-01-27",
+   "date_julian": "1850-01-15",
+   "lmt_start": "04:42",
+   "lmt_mid": "05:42",
+   "lmt_end": "06:40",
+   "az": 285.1,
+   "alt": 10.83,
+   "sun_alt": -18.7,
+   "phase": 168.7,
+   "illum": 0.99,
+   "minutes": 120,
+   "ut_mid": "1850-01-27T05:41Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-12-18",
+   "date_julian": "1850-12-06",
+   "lmt_start": "04:22",
+   "lmt_mid": "05:20",
+   "lmt_end": "06:16",
+   "az": 285.1,
+   "alt": 10.46,
+   "sun_alt": -23.2,
+   "phase": 166.7,
+   "illum": 0.99,
+   "minutes": 116,
+   "ut_mid": "1850-12-18T05:19Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-12-20",
+   "date_julian": "1850-12-08",
+   "lmt_start": "06:10",
+   "lmt_mid": "06:44",
+   "lmt_end": "07:18",
+   "az": 280.3,
+   "alt": 17.73,
+   "sun_alt": -10.8,
+   "phase": 194.6,
+   "illum": 0.98,
+   "minutes": 70,
+   "ut_mid": "1850-12-20T06:43Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-01-08",
+   "date_julian": "1851-12-27",
+   "lmt_start": "06:12",
+   "lmt_mid": "06:46",
+   "lmt_end": "07:20",
+   "az": 280.3,
+   "alt": 18.34,
+   "sun_alt": -10.9,
+   "phase": 193.3,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1852-01-08T06:45Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-12-13",
+   "date_julian": "1853-12-01",
+   "lmt_start": "03:28",
+   "lmt_mid": "04:24",
+   "lmt_end": "05:18",
+   "az": 284.6,
+   "alt": 10.41,
+   "sun_alt": -31.4,
+   "phase": 154.3,
+   "illum": 0.95,
+   "minutes": 112,
+   "ut_mid": "1853-12-13T04:23Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-02-15",
+   "date_julian": "1851-02-03",
+   "lmt_start": "04:46",
+   "lmt_mid": "05:40",
+   "lmt_end": "06:34",
+   "az": 284.1,
+   "alt": 10.38,
+   "sun_alt": -14.8,
+   "phase": 167.1,
+   "illum": 0.99,
+   "minutes": 110,
+   "ut_mid": "1851-02-15T05:39Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-11-26",
+   "date_julian": "1852-11-14",
+   "lmt_start": "04:50",
+   "lmt_mid": "05:42",
+   "lmt_end": "06:34",
+   "az": 284.1,
+   "alt": 10.03,
+   "sun_alt": -16.6,
+   "phase": 174.1,
+   "illum": 1.0,
+   "minutes": 106,
+   "ut_mid": "1852-11-26T05:41Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-11-20",
+   "date_julian": "1850-11-08",
+   "lmt_start": "05:46",
+   "lmt_mid": "06:16",
+   "lmt_end": "06:44",
+   "az": 279.9,
+   "alt": 12.73,
+   "sun_alt": -10.1,
+   "phase": 187.4,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1850-11-20T06:15Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-02-23",
+   "date_julian": "1853-02-11",
+   "lmt_start": "05:18",
+   "lmt_mid": "05:50",
+   "lmt_end": "06:20",
+   "az": 280.1,
+   "alt": 12.33,
+   "sun_alt": -10.8,
+   "phase": 172.7,
+   "illum": 1.0,
+   "minutes": 64,
+   "ut_mid": "1853-02-23T05:49Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-01-28",
+   "date_julian": "1850-01-16",
+   "lmt_start": "05:52",
+   "lmt_mid": "06:28",
+   "lmt_end": "07:04",
+   "az": 280.9,
+   "alt": 11.34,
+   "sun_alt": -11.4,
+   "phase": 183.3,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1850-01-28T06:27Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-12-07",
+   "date_julian": "1851-11-25",
+   "lmt_start": "04:12",
+   "lmt_mid": "04:58",
+   "lmt_end": "05:42",
+   "az": 282.8,
+   "alt": 9.12,
+   "sun_alt": -25.2,
+   "phase": 162.9,
+   "illum": 0.98,
+   "minutes": 92,
+   "ut_mid": "1851-12-07T04:57Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-11-28",
+   "date_julian": "1852-11-16",
+   "lmt_start": "06:14",
+   "lmt_mid": "06:36",
+   "lmt_end": "06:56",
+   "az": 280.3,
+   "alt": 20.33,
+   "sun_alt": -8.9,
+   "phase": 196.5,
+   "illum": 0.98,
+   "minutes": 44,
+   "ut_mid": "1852-11-28T06:35Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-11-05",
+   "date_julian": "1854-10-24",
+   "lmt_start": "05:30",
+   "lmt_mid": "05:56",
+   "lmt_end": "06:20",
+   "az": 279.3,
+   "alt": 12.86,
+   "sun_alt": -9.7,
+   "phase": 184.4,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1854-11-05T05:55Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-12-17",
+   "date_julian": "1850-12-05",
+   "lmt_start": "03:38",
+   "lmt_mid": "04:20",
+   "lmt_end": "05:02",
+   "az": 282.2,
+   "alt": 8.67,
+   "sun_alt": -32.5,
+   "phase": 153.1,
+   "illum": 0.95,
+   "minutes": 86,
+   "ut_mid": "1850-12-17T04:19Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-11-15",
+   "date_julian": "1853-11-03",
+   "lmt_start": "04:56",
+   "lmt_mid": "05:38",
+   "lmt_end": "06:20",
+   "az": 282.1,
+   "alt": 8.78,
+   "sun_alt": -14.9,
+   "phase": 174.4,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1853-11-15T05:37Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-02-25",
+   "date_julian": "1850-02-13",
+   "lmt_start": "04:38",
+   "lmt_mid": "05:18",
+   "lmt_end": "05:58",
+   "az": 281.7,
+   "alt": 8.7,
+   "sun_alt": -15.3,
+   "phase": 162.5,
+   "illum": 0.98,
+   "minutes": 82,
+   "ut_mid": "1850-02-25T05:17Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-03-13",
+   "date_julian": "1854-03-01",
+   "lmt_start": "04:42",
+   "lmt_mid": "05:12",
+   "lmt_end": "05:42",
+   "az": 280.0,
+   "alt": 10.15,
+   "sun_alt": -10.8,
+   "phase": 161.5,
+   "illum": 0.97,
+   "minutes": 62,
+   "ut_mid": "1854-03-13T05:11Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-12-02",
+   "date_julian": "1854-11-20",
+   "lmt_start": "03:30",
+   "lmt_mid": "04:10",
+   "lmt_end": "04:50",
+   "az": 281.7,
+   "alt": 8.62,
+   "sun_alt": -31.9,
+   "phase": 152.4,
+   "illum": 0.94,
+   "minutes": 82,
+   "ut_mid": "1854-12-02T04:09Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-03-05",
+   "date_julian": "1852-02-22",
+   "lmt_start": "04:56",
+   "lmt_mid": "05:28",
+   "lmt_end": "05:58",
+   "az": 280.0,
+   "alt": 9.84,
+   "sun_alt": -10.9,
+   "phase": 165.9,
+   "illum": 0.98,
+   "minutes": 64,
+   "ut_mid": "1852-03-05T05:27Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-02-13",
+   "date_julian": "1854-02-01",
+   "lmt_start": "05:50",
+   "lmt_mid": "06:14",
+   "lmt_end": "06:38",
+   "az": 278.6,
+   "alt": 14.88,
+   "sun_alt": -10.0,
+   "phase": 181.6,
+   "illum": 1.0,
+   "minutes": 50,
+   "ut_mid": "1854-02-13T06:13Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-12-28",
+   "date_julian": "1852-12-16",
+   "lmt_start": "06:48",
+   "lmt_mid": "07:04",
+   "lmt_end": "07:20",
+   "az": 280.0,
+   "alt": 21.23,
+   "sun_alt": -8.4,
+   "phase": 200.3,
+   "illum": 0.97,
+   "minutes": 34,
+   "ut_mid": "1852-12-28T07:03Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-03-23",
+   "date_julian": "1853-03-11",
+   "lmt_start": "04:20",
+   "lmt_mid": "04:50",
+   "lmt_end": "05:18",
+   "az": 282.5,
+   "alt": 7.35,
+   "sun_alt": -10.4,
+   "phase": 152.3,
+   "illum": 0.94,
+   "minutes": 60,
+   "ut_mid": "1853-03-23T04:49Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-12-17",
+   "date_julian": "1853-12-05",
+   "lmt_start": "06:48",
+   "lmt_mid": "07:02",
+   "lmt_end": "07:16",
+   "az": 283.6,
+   "alt": 21.53,
+   "sun_alt": -8.0,
+   "phase": 198.7,
+   "illum": 0.97,
+   "minutes": 30,
+   "ut_mid": "1853-12-17T07:01Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-11-09",
+   "date_julian": "1851-10-28",
+   "lmt_start": "05:40",
+   "lmt_mid": "06:04",
+   "lmt_end": "06:26",
+   "az": 278.9,
+   "alt": 9.29,
+   "sun_alt": -9.4,
+   "phase": 183.2,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1851-11-09T06:03Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-12-10",
+   "date_julian": "1851-11-28",
+   "lmt_start": "06:32",
+   "lmt_mid": "06:50",
+   "lmt_end": "07:08",
+   "az": 278.8,
+   "alt": 21.04,
+   "sun_alt": -8.8,
+   "phase": 200.1,
+   "illum": 0.97,
+   "minutes": 38,
+   "ut_mid": "1851-12-10T06:49Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-02-06",
+   "date_julian": "1852-01-25",
+   "lmt_start": "06:10",
+   "lmt_mid": "06:32",
+   "lmt_end": "06:52",
+   "az": 278.2,
+   "alt": 14.0,
+   "sun_alt": -9.1,
+   "phase": 186.6,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1852-02-06T06:31Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-11-19",
+   "date_julian": "1850-11-07",
+   "lmt_start": "05:06",
+   "lmt_mid": "05:40",
+   "lmt_end": "06:12",
+   "az": 280.8,
+   "alt": 7.47,
+   "sun_alt": -15.4,
+   "phase": 174.2,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1850-11-19T05:39Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-11-25",
+   "date_julian": "1852-11-13",
+   "lmt_start": "04:20",
+   "lmt_mid": "04:54",
+   "lmt_end": "05:26",
+   "az": 280.8,
+   "alt": 7.55,
+   "sun_alt": -23.8,
+   "phase": 162.8,
+   "illum": 0.98,
+   "minutes": 68,
+   "ut_mid": "1852-11-25T04:53Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-11-17",
+   "date_julian": "1853-11-05",
+   "lmt_start": "06:06",
+   "lmt_mid": "06:24",
+   "lmt_end": "06:40",
+   "az": 278.7,
+   "alt": 21.02,
+   "sun_alt": -8.3,
+   "phase": 196.5,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1853-11-17T06:23Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-01-26",
+   "date_julian": "1853-01-14",
+   "lmt_start": "06:28",
+   "lmt_mid": "06:48",
+   "lmt_end": "07:06",
+   "az": 277.9,
+   "alt": 17.16,
+   "sun_alt": -8.7,
+   "phase": 192.9,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1853-01-26T06:47Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-02-16",
+   "date_julian": "1851-02-04",
+   "lmt_start": "06:00",
+   "lmt_mid": "06:18",
+   "lmt_end": "06:34",
+   "az": 277.6,
+   "alt": 10.79,
+   "sun_alt": -8.6,
+   "phase": 181.7,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1851-02-16T06:17Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-03-16",
+   "date_julian": "1851-03-04",
+   "lmt_start": "04:46",
+   "lmt_mid": "05:12",
+   "lmt_end": "05:36",
+   "az": 279.2,
+   "alt": 6.89,
+   "sun_alt": -9.8,
+   "phase": 161.1,
+   "illum": 0.97,
+   "minutes": 52,
+   "ut_mid": "1851-03-16T05:11Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-03-04",
+   "date_julian": "1852-02-21",
+   "lmt_start": "05:18",
+   "lmt_mid": "05:30",
+   "lmt_end": "05:42",
+   "az": 293.4,
+   "alt": 4.45,
+   "sun_alt": -10.9,
+   "phase": 152.1,
+   "illum": 0.94,
+   "minutes": 26,
+   "ut_mid": "1852-03-04T05:29Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-11-04",
+   "date_julian": "1854-10-23",
+   "lmt_start": "05:02",
+   "lmt_mid": "05:26",
+   "lmt_end": "05:50",
+   "az": 279.0,
+   "alt": 6.29,
+   "sun_alt": -14.1,
+   "phase": 172.2,
+   "illum": 1.0,
+   "minutes": 50,
+   "ut_mid": "1854-11-04T05:25Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-02-26",
+   "date_julian": "1850-02-14",
+   "lmt_start": "05:48",
+   "lmt_mid": "06:02",
+   "lmt_end": "06:14",
+   "az": 276.9,
+   "alt": 7.64,
+   "sun_alt": -8.0,
+   "phase": 176.6,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1850-02-26T06:01Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-11-14",
+   "date_julian": "1853-11-02",
+   "lmt_start": "04:30",
+   "lmt_mid": "04:50",
+   "lmt_end": "05:10",
+   "az": 278.1,
+   "alt": 5.82,
+   "sun_alt": -22.1,
+   "phase": 162.9,
+   "illum": 0.98,
+   "minutes": 42,
+   "ut_mid": "1853-11-14T04:49Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-12-06",
+   "date_julian": "1854-11-24",
+   "lmt_start": "06:50",
+   "lmt_mid": "06:58",
+   "lmt_end": "07:04",
+   "az": 284.5,
+   "alt": 22.47,
+   "sun_alt": -7.1,
+   "phase": 199.3,
+   "illum": 0.97,
+   "minutes": 16,
+   "ut_mid": "1854-12-06T06:57Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-11-06",
+   "date_julian": "1854-10-25",
+   "lmt_start": "06:02",
+   "lmt_mid": "06:12",
+   "lmt_end": "06:22",
+   "az": 276.4,
+   "alt": 21.05,
+   "sun_alt": -7.5,
+   "phase": 196.3,
+   "illum": 0.98,
+   "minutes": 22,
+   "ut_mid": "1854-11-06T06:11Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-11-08",
+   "date_julian": "1851-10-27",
+   "lmt_start": "05:08",
+   "lmt_mid": "05:24",
+   "lmt_end": "05:40",
+   "az": 277.2,
+   "alt": 5.32,
+   "sun_alt": -15.3,
+   "phase": 171.5,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1851-11-08T05:23Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-10-28",
+   "date_julian": "1852-10-16",
+   "lmt_start": "05:48",
+   "lmt_mid": "05:58",
+   "lmt_end": "06:08",
+   "az": 276.1,
+   "alt": 7.54,
+   "sun_alt": -7.5,
+   "phase": 182.7,
+   "illum": 1.0,
+   "minutes": 22,
+   "ut_mid": "1852-10-28T05:57Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-01-16",
+   "date_julian": "1854-01-04",
+   "lmt_start": "06:58",
+   "lmt_mid": "07:08",
+   "lmt_end": "07:16",
+   "az": 276.3,
+   "alt": 20.29,
+   "sun_alt": -7.1,
+   "phase": 201.4,
+   "illum": 0.97,
+   "minutes": 20,
+   "ut_mid": "1854-01-16T07:07Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-11-18",
+   "date_julian": "1850-11-06",
+   "lmt_start": "04:30",
+   "lmt_mid": "04:46",
+   "lmt_end": "05:00",
+   "az": 277.5,
+   "alt": 4.78,
+   "sun_alt": -23.6,
+   "phase": 161.1,
+   "illum": 0.97,
+   "minutes": 32,
+   "ut_mid": "1850-11-18T04:45Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-03-26",
+   "date_julian": "1850-03-14",
+   "lmt_start": "04:36",
+   "lmt_mid": "04:50",
+   "lmt_end": "05:04",
+   "az": 276.7,
+   "alt": 4.84,
+   "sun_alt": -9.5,
+   "phase": 156.8,
+   "illum": 0.96,
+   "minutes": 30,
+   "ut_mid": "1850-03-26T04:49Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-11-10",
+   "date_julian": "1851-10-29",
+   "lmt_start": "06:14",
+   "lmt_mid": "06:22",
+   "lmt_end": "06:28",
+   "az": 275.8,
+   "alt": 16.44,
+   "sun_alt": -6.9,
+   "phase": 194.9,
+   "illum": 0.98,
+   "minutes": 16,
+   "ut_mid": "1851-11-10T06:21Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1850-11-21",
+   "date_julian": "1850-11-09",
+   "lmt_start": "06:32",
+   "lmt_mid": "06:38",
+   "lmt_end": "06:44",
+   "az": 275.3,
+   "alt": 19.78,
+   "sun_alt": -7.1,
+   "phase": 200.7,
+   "illum": 0.97,
+   "minutes": 14,
+   "ut_mid": "1850-11-21T06:37Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1852-10-27",
+   "date_julian": "1852-10-15",
+   "lmt_start": "05:22",
+   "lmt_mid": "05:24",
+   "lmt_end": "05:24",
+   "az": 274.5,
+   "alt": 2.92,
+   "sun_alt": -12.6,
+   "phase": 171.6,
+   "illum": 0.99,
+   "minutes": 4,
+   "ut_mid": "1852-10-27T05:23Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1853-03-24",
+   "date_julian": "1853-03-12",
+   "lmt_start": "05:16",
+   "lmt_mid": "05:16",
+   "lmt_end": "05:16",
+   "az": 274.4,
+   "alt": 7.0,
+   "sun_alt": -6.1,
+   "phase": 165.8,
+   "illum": 0.98,
+   "minutes": 2,
+   "ut_mid": "1853-03-24T05:15Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1854-04-11",
+   "date_julian": "1854-03-30",
+   "lmt_start": "04:34",
+   "lmt_mid": "04:34",
+   "lmt_end": "04:34",
+   "az": 274.4,
+   "alt": 3.99,
+   "sun_alt": -6.1,
+   "phase": 153.8,
+   "illum": 0.95,
+   "minutes": 2,
+   "ut_mid": "1854-04-11T04:33Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Exhibited 1854."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 293,
+  "expected_by_chance": 110.52,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 5.0,
+ "confidence": "undatable"
+}

@@ -1,0 +1,102 @@
+{
+ "id": "walden-ala-wai-moon-path",
+ "wikidata": "Q111164070",
+ "title": "Ala Wai, Moon Path",
+ "artist": "Lionel Walden",
+ "year_text": "1911",
+ "museum": "",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/1280/70/Q111164070.jpg",
+  "commons_file": "'Ala Wai, Moon Path' by Lionel Walden, 1911.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:'Ala_Wai,_Moon_Path'_by_Lionel_Walden,_1911.JPG",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A round Moon lays a trail on the surf off Waikiki, painted during Walden's first visit to Hawaii. With no coastline in view, the direction cannot be measured.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small round yellow-white Moon low over a breaking sea, with glitter below it, deep blue night sky.",
+  "phase": "full"
+ },
+ "source_batch": "U04-viajeros",
+ "site": {
+  "place": "Waikiki shore, Honolulu (from the title)",
+  "observer": {
+   "lat": 21.2794,
+   "lon": -157.8286,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; no coast or landmark in the picture",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/1402941274",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   600,
+   379
+  ],
+  "target": {
+   "x": 220.0,
+   "y": 57.0
+  },
+  "horizon_y": 117.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 5,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1911-01-01",
+  "end": "1912-04-30",
+  "why": "Picture carries the year 1911 in its title; Walden's first stay in Hawaii began in 1911 and he went back to France in April 1912",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lionel_Walden",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.askart.com/bio/Lionel_Walden/5152/Lionel_Walden",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Walden first came to Hawaii in 1911 and left for France in April 1912.",
+   "source": "https://www.askart.com/bio/Lionel_Walden/5152/Lionel_Walden",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No landmark, so no azimuth",
+  "Arrival month in 1911 not found",
+  "Moon may be placed for effect"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lionel_Walden",
+   "what_it_supports": "first visit 1911"
+  },
+  {
+   "url": "https://www.askart.com/bio/Lionel_Walden/5152/Lionel_Walden",
+   "what_it_supports": "arrival 1911 and return to France April 1912"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/1402941274",
+   "what_it_supports": "coordinates of Waikiki"
+  }
+ ],
+ "why_undatable": "Moon, waves and nothing else. Any full Moon of his Hawaiian stay will do.",
+ "artist_dates": "1861-1933",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

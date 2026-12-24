@@ -1,0 +1,1405 @@
+{
+ "id": "rorbye-citadel-moonlight-1839",
+ "computed_at": "2026-12-24T14:15",
+ "constraint": {
+  "lat": 55.6917,
+  "lon": 12.5968,
+  "start": "1839-01-01",
+  "end": "1839-08-29",
+  "body": "moon",
+  "az": 90,
+  "az_tol": 45,
+  "alt": [
+   3,
+   19
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 67,
+ "n_after_clues": 34,
+ "lunations": [
+  [
+   "1839-03-01",
+   "1839-03-02",
+   "1839-03-03",
+   "1839-03-04"
+  ],
+  [
+   "1839-03-28",
+   "1839-03-29",
+   "1839-03-30",
+   "1839-03-31",
+   "1839-04-01"
+  ],
+  [
+   "1839-04-28"
+  ],
+  [
+   "1839-05-07",
+   "1839-05-08"
+  ],
+  [
+   "1839-06-03",
+   "1839-06-04",
+   "1839-06-05",
+   "1839-06-06",
+   "1839-06-07",
+   "1839-06-08",
+   "1839-06-09"
+  ],
+  [
+   "1839-06-29",
+   "1839-06-30"
+  ],
+  [
+   "1839-08-01",
+   "1839-08-02",
+   "1839-08-03",
+   "1839-08-05",
+   "1839-08-06",
+   "1839-08-07",
+   "1839-08-08"
+  ],
+  [
+   "1839-08-24",
+   "1839-08-25",
+   "1839-08-26",
+   "1839-08-27",
+   "1839-08-28",
+   "1839-08-29"
+  ]
+ ],
+ "runs": [
+  [
+   "1839-03-01",
+   "1839-03-04",
+   4
+  ],
+  [
+   "1839-03-28",
+   "1839-04-01",
+   5
+  ],
+  [
+   "1839-04-28",
+   "1839-04-28",
+   1
+  ],
+  [
+   "1839-05-07",
+   "1839-05-08",
+   2
+  ],
+  [
+   "1839-06-03",
+   "1839-06-09",
+   7
+  ],
+  [
+   "1839-06-29",
+   "1839-06-30",
+   2
+  ],
+  [
+   "1839-08-01",
+   "1839-08-08",
+   7
+  ],
+  [
+   "1839-08-24",
+   "1839-08-29",
+   6
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1839-08-27",
+   "date_julian": "1839-08-15",
+   "lmt_start": "20:06",
+   "lmt_mid": "21:04",
+   "lmt_end": "22:02",
+   "az": 94.2,
+   "alt": 10.99,
+   "sun_alt": -14.0,
+   "phase": 219.4,
+   "illum": 0.89,
+   "minutes": 118,
+   "ut_mid": "1839-08-27T20:13Z",
+   "fit": 0.08,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-28",
+   "date_julian": "1839-08-16",
+   "lmt_start": "20:16",
+   "lmt_mid": "21:14",
+   "lmt_end": "22:12",
+   "az": 82.3,
+   "alt": 10.82,
+   "sun_alt": -15.4,
+   "phase": 233.0,
+   "illum": 0.8,
+   "minutes": 118,
+   "ut_mid": "1839-08-28T20:23Z",
+   "fit": 0.14,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-01",
+   "date_julian": "1839-07-20",
+   "lmt_start": "22:08",
+   "lmt_mid": "23:06",
+   "lmt_end": "00:04",
+   "az": 78.8,
+   "alt": 10.7,
+   "sun_alt": -14.6,
+   "phase": 263.6,
+   "illum": 0.56,
+   "minutes": 118,
+   "ut_mid": "1839-08-01T22:15Z",
+   "fit": 0.2,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-03-01",
+   "date_julian": "1839-02-17",
+   "lmt_start": "19:30",
+   "lmt_mid": "20:32",
+   "lmt_end": "21:34",
+   "az": 106.1,
+   "alt": 11.25,
+   "sun_alt": -24.9,
+   "phase": 196.2,
+   "illum": 0.98,
+   "minutes": 126,
+   "ut_mid": "1839-03-01T19:41Z",
+   "fit": 0.27,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-26",
+   "date_julian": "1839-08-14",
+   "lmt_start": "20:00",
+   "lmt_mid": "21:00",
+   "lmt_end": "22:00",
+   "az": 107.3,
+   "alt": 11.26,
+   "sun_alt": -13.3,
+   "phase": 205.9,
+   "illum": 0.95,
+   "minutes": 122,
+   "ut_mid": "1839-08-26T20:09Z",
+   "fit": 0.3,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-06-06",
+   "date_julian": "1839-05-25",
+   "lmt_start": "01:26",
+   "lmt_mid": "01:50",
+   "lmt_end": "02:12",
+   "az": 100.9,
+   "alt": 6.41,
+   "sun_alt": -7.6,
+   "phase": 283.7,
+   "illum": 0.38,
+   "minutes": 48,
+   "ut_mid": "1839-06-06T00:59Z",
+   "fit": 0.31,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-06-07",
+   "date_julian": "1839-05-26",
+   "lmt_start": "01:32",
+   "lmt_mid": "01:52",
+   "lmt_end": "02:12",
+   "az": 87.8,
+   "alt": 5.75,
+   "sun_alt": -7.4,
+   "phase": 297.0,
+   "illum": 0.27,
+   "minutes": 42,
+   "ut_mid": "1839-06-07T01:01Z",
+   "fit": 0.31,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-29",
+   "date_julian": "1839-08-17",
+   "lmt_start": "20:30",
+   "lmt_mid": "21:32",
+   "lmt_end": "22:32",
+   "az": 72.0,
+   "alt": 10.87,
+   "sun_alt": -17.4,
+   "phase": 246.7,
+   "illum": 0.7,
+   "minutes": 124,
+   "ut_mid": "1839-08-29T20:41Z",
+   "fit": 0.32,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-02",
+   "date_julian": "1839-07-21",
+   "lmt_start": "22:24",
+   "lmt_mid": "23:26",
+   "lmt_end": "00:26",
+   "az": 69.2,
+   "alt": 10.73,
+   "sun_alt": -15.5,
+   "phase": 277.0,
+   "illum": 0.44,
+   "minutes": 124,
+   "ut_mid": "1839-08-02T22:35Z",
+   "fit": 0.36,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-03-29",
+   "date_julian": "1839-03-17",
+   "lmt_start": "19:14",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:44",
+   "az": 118.9,
+   "alt": 14.1,
+   "sun_alt": -12.3,
+   "phase": 176.8,
+   "illum": 1.0,
+   "minutes": 92,
+   "ut_mid": "1839-03-29T19:09Z",
+   "fit": 0.42,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-03-02",
+   "date_julian": "1839-02-18",
+   "lmt_start": "20:46",
+   "lmt_mid": "21:56",
+   "lmt_end": "23:04",
+   "az": 118.8,
+   "alt": 11.76,
+   "sun_alt": -34.1,
+   "phase": 207.7,
+   "illum": 0.94,
+   "minutes": 140,
+   "ut_mid": "1839-03-02T21:05Z",
+   "fit": 0.47,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-03",
+   "date_julian": "1839-07-22",
+   "lmt_start": "22:46",
+   "lmt_mid": "23:54",
+   "lmt_end": "01:00",
+   "az": 61.4,
+   "alt": 10.56,
+   "sun_alt": -16.2,
+   "phase": 290.5,
+   "illum": 0.32,
+   "minutes": 136,
+   "ut_mid": "1839-08-03T23:03Z",
+   "fit": 0.5,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-06-08",
+   "date_julian": "1839-05-27",
+   "lmt_start": "01:42",
+   "lmt_mid": "01:56",
+   "lmt_end": "02:10",
+   "az": 74.9,
+   "alt": 4.91,
+   "sun_alt": -7.0,
+   "phase": 310.6,
+   "illum": 0.17,
+   "minutes": 30,
+   "ut_mid": "1839-06-08T01:05Z",
+   "fit": 0.53,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-25",
+   "date_julian": "1839-08-13",
+   "lmt_start": "20:00",
+   "lmt_mid": "21:02",
+   "lmt_end": "22:02",
+   "az": 121.7,
+   "alt": 11.62,
+   "sun_alt": -13.1,
+   "phase": 192.4,
+   "illum": 0.99,
+   "minutes": 124,
+   "ut_mid": "1839-08-25T20:11Z",
+   "fit": 0.53,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-06-05",
+   "date_julian": "1839-05-24",
+   "lmt_start": "01:20",
+   "lmt_mid": "01:48",
+   "lmt_end": "02:14",
+   "az": 113.7,
+   "alt": 6.68,
+   "sun_alt": -7.8,
+   "phase": 270.7,
+   "illum": 0.49,
+   "minutes": 56,
+   "ut_mid": "1839-06-05T00:57Z",
+   "fit": 0.54,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-07",
+   "date_julian": "1839-07-26",
+   "lmt_start": "01:36",
+   "lmt_mid": "02:30",
+   "lmt_end": "03:22",
+   "az": 55.4,
+   "alt": 8.99,
+   "sun_alt": -10.9,
+   "phase": 331.0,
+   "illum": 0.06,
+   "minutes": 108,
+   "ut_mid": "1839-08-07T01:39Z",
+   "fit": 0.56,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-05",
+   "date_julian": "1839-07-24",
+   "lmt_start": "23:34",
+   "lmt_mid": "00:40",
+   "lmt_end": "01:44",
+   "az": 57.3,
+   "alt": 10.99,
+   "sun_alt": -16.2,
+   "phase": 304.1,
+   "illum": 0.22,
+   "minutes": 132,
+   "ut_mid": "1839-08-04T23:49Z",
+   "fit": 0.57,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-06",
+   "date_julian": "1839-07-25",
+   "lmt_start": "00:38",
+   "lmt_mid": "01:42",
+   "lmt_end": "02:44",
+   "az": 57.0,
+   "alt": 11.52,
+   "sun_alt": -14.0,
+   "phase": 317.7,
+   "illum": 0.13,
+   "minutes": 128,
+   "ut_mid": "1839-08-06T00:51Z",
+   "fit": 0.59,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-03-30",
+   "date_julian": "1839-03-18",
+   "lmt_start": "19:48",
+   "lmt_mid": "20:44",
+   "lmt_end": "21:38",
+   "az": 122.8,
+   "alt": 9.64,
+   "sun_alt": -17.3,
+   "phase": 187.9,
+   "illum": 1.0,
+   "minutes": 112,
+   "ut_mid": "1839-03-30T19:53Z",
+   "fit": 0.6,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-03-03",
+   "date_julian": "1839-02-19",
+   "lmt_start": "22:02",
+   "lmt_mid": "22:50",
+   "lmt_end": "23:36",
+   "az": 124.8,
+   "alt": 8.45,
+   "sun_alt": -38.1,
+   "phase": 218.9,
+   "illum": 0.89,
+   "minutes": 96,
+   "ut_mid": "1839-03-03T21:59Z",
+   "fit": 0.66,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-06-04",
+   "date_julian": "1839-05-23",
+   "lmt_start": "01:16",
+   "lmt_mid": "01:46",
+   "lmt_end": "02:16",
+   "az": 126.3,
+   "alt": 6.65,
+   "sun_alt": -8.1,
+   "phase": 258.0,
+   "illum": 0.6,
+   "minutes": 62,
+   "ut_mid": "1839-06-04T00:55Z",
+   "fit": 0.74,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-24",
+   "date_julian": "1839-08-12",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:32",
+   "lmt_end": "21:00",
+   "az": 128.9,
+   "alt": 7.96,
+   "sun_alt": -9.6,
+   "phase": 178.9,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1839-08-24T19:41Z",
+   "fit": 0.74,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-08-08",
+   "date_julian": "1839-07-27",
+   "lmt_start": "02:56",
+   "lmt_mid": "03:10",
+   "lmt_end": "03:24",
+   "az": 53.7,
+   "alt": 4.57,
+   "sun_alt": -7.5,
+   "phase": 344.0,
+   "illum": 0.02,
+   "minutes": 30,
+   "ut_mid": "1839-08-08T02:19Z",
+   "fit": 0.75,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-06-09",
+   "date_julian": "1839-05-28",
+   "lmt_start": "01:56",
+   "lmt_mid": "02:04",
+   "lmt_end": "02:10",
+   "az": 62.6,
+   "alt": 4.03,
+   "sun_alt": -6.4,
+   "phase": 324.5,
+   "illum": 0.09,
+   "minutes": 16,
+   "ut_mid": "1839-06-09T01:13Z",
+   "fit": 0.78,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-03-31",
+   "date_julian": "1839-03-19",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:38",
+   "lmt_end": "22:08",
+   "az": 128.3,
+   "alt": 6.34,
+   "sun_alt": -22.6,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 62,
+   "ut_mid": "1839-03-31T20:47Z",
+   "fit": 0.79,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-06-30",
+   "date_julian": "1839-06-18",
+   "lmt_start": "23:24",
+   "lmt_mid": "23:52",
+   "lmt_end": "00:20",
+   "az": 128.7,
+   "alt": 6.17,
+   "sun_alt": -10.5,
+   "phase": 228.2,
+   "illum": 0.83,
+   "minutes": 58,
+   "ut_mid": "1839-06-30T23:01Z",
+   "fit": 0.8,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-03-04",
+   "date_julian": "1839-02-20",
+   "lmt_start": "23:24",
+   "lmt_mid": "23:46",
+   "lmt_end": "00:06",
+   "az": 130.4,
+   "alt": 5.4,
+   "sun_alt": -40.1,
+   "phase": 230.2,
+   "illum": 0.82,
+   "minutes": 44,
+   "ut_mid": "1839-03-04T22:55Z",
+   "fit": 0.85,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-03-28",
+   "date_julian": "1839-03-16",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:18",
+   "az": 114.7,
+   "alt": 18.59,
+   "sun_alt": -6.8,
+   "phase": 165.5,
+   "illum": 0.98,
+   "minutes": 8,
+   "ut_mid": "1839-03-28T18:25Z",
+   "fit": 0.89,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-05-07",
+   "date_julian": "1839-04-25",
+   "lmt_start": "03:02",
+   "lmt_mid": "03:08",
+   "lmt_end": "03:14",
+   "az": 129.6,
+   "alt": 3.83,
+   "sun_alt": -6.7,
+   "phase": 275.5,
+   "illum": 0.45,
+   "minutes": 14,
+   "ut_mid": "1839-05-07T02:17Z",
+   "fit": 0.89,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-04-28",
+   "date_julian": "1839-04-16",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:32",
+   "lmt_end": "20:42",
+   "az": 132.6,
+   "alt": 4.72,
+   "sun_alt": -7.4,
+   "phase": 180.1,
+   "illum": 1.0,
+   "minutes": 24,
+   "ut_mid": "1839-04-28T19:41Z",
+   "fit": 0.91,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-05-08",
+   "date_julian": "1839-04-26",
+   "lmt_start": "03:06",
+   "lmt_mid": "03:08",
+   "lmt_end": "03:10",
+   "az": 116.7,
+   "alt": 3.33,
+   "sun_alt": -6.4,
+   "phase": 288.3,
+   "illum": 0.34,
+   "minutes": 6,
+   "ut_mid": "1839-05-08T02:17Z",
+   "fit": 0.93,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-06-03",
+   "date_julian": "1839-05-22",
+   "lmt_start": "01:10",
+   "lmt_mid": "01:18",
+   "lmt_end": "01:26",
+   "az": 133.1,
+   "alt": 3.93,
+   "sun_alt": -9.7,
+   "phase": 245.3,
+   "illum": 0.71,
+   "minutes": 18,
+   "ut_mid": "1839-06-03T00:27Z",
+   "fit": 0.94,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-04-01",
+   "date_julian": "1839-03-20",
+   "lmt_start": "22:30",
+   "lmt_mid": "22:36",
+   "lmt_end": "22:42",
+   "az": 133.7,
+   "alt": 3.58,
+   "sun_alt": -26.6,
+   "phase": 210.5,
+   "illum": 0.93,
+   "minutes": 14,
+   "ut_mid": "1839-04-01T21:45Z",
+   "fit": 0.96,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-06-29",
+   "date_julian": "1839-06-17",
+   "lmt_start": "23:18",
+   "lmt_mid": "23:20",
+   "lmt_end": "23:20",
+   "az": 134.7,
+   "alt": 3.24,
+   "sun_alt": -9.9,
+   "phase": 215.5,
+   "illum": 0.91,
+   "minutes": 4,
+   "ut_mid": "1839-06-29T22:29Z",
+   "fit": 0.99,
+   "clues_for": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1839-07-31",
+   "date_julian": "1839-07-19",
+   "lmt_start": "21:58",
+   "lmt_mid": "22:56",
+   "lmt_end": "23:52",
+   "az": 90.3,
+   "alt": 11.09,
+   "sun_alt": -14.0,
+   "phase": 250.3,
+   "illum": 0.67,
+   "minutes": 116,
+   "ut_mid": "1839-07-31T22:05Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-04",
+   "date_julian": "1838-12-23",
+   "lmt_start": "21:34",
+   "lmt_mid": "22:34",
+   "lmt_end": "23:32",
+   "az": 92.4,
+   "alt": 11.11,
+   "sun_alt": -52.7,
+   "phase": 237.7,
+   "illum": 0.77,
+   "minutes": 120,
+   "ut_mid": "1839-01-04T21:43Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-31",
+   "date_julian": "1839-01-19",
+   "lmt_start": "19:12",
+   "lmt_mid": "20:12",
+   "lmt_end": "21:12",
+   "az": 87.7,
+   "alt": 10.83,
+   "sun_alt": -30.4,
+   "phase": 204.8,
+   "illum": 0.95,
+   "minutes": 122,
+   "ut_mid": "1839-01-31T19:21Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-05",
+   "date_julian": "1839-06-23",
+   "lmt_start": "23:50",
+   "lmt_mid": "00:48",
+   "lmt_end": "01:44",
+   "az": 87.2,
+   "alt": 11.1,
+   "sun_alt": -10.3,
+   "phase": 280.3,
+   "illum": 0.41,
+   "minutes": 116,
+   "ut_mid": "1839-07-04T23:57Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-02-28",
+   "date_julian": "1839-02-16",
+   "lmt_start": "18:14",
+   "lmt_mid": "19:14",
+   "lmt_end": "20:14",
+   "az": 94.8,
+   "alt": 11.13,
+   "sun_alt": -14.7,
+   "phase": 184.5,
+   "illum": 1.0,
+   "minutes": 122,
+   "ut_mid": "1839-02-28T18:23Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-03",
+   "date_julian": "1838-12-22",
+   "lmt_start": "20:14",
+   "lmt_mid": "21:16",
+   "lmt_end": "22:16",
+   "az": 81.9,
+   "alt": 10.9,
+   "sun_alt": -44.5,
+   "phase": 225.9,
+   "illum": 0.85,
+   "minutes": 124,
+   "ut_mid": "1839-01-03T20:25Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-02-01",
+   "date_julian": "1839-01-20",
+   "lmt_start": "20:30",
+   "lmt_mid": "21:32",
+   "lmt_end": "22:32",
+   "az": 99.1,
+   "alt": 11.26,
+   "sun_alt": -40.4,
+   "phase": 216.6,
+   "illum": 0.9,
+   "minutes": 124,
+   "ut_mid": "1839-02-01T20:41Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-04",
+   "date_julian": "1839-06-22",
+   "lmt_start": "23:42",
+   "lmt_mid": "00:40",
+   "lmt_end": "01:36",
+   "az": 99.2,
+   "alt": 11.24,
+   "sun_alt": -10.4,
+   "phase": 267.0,
+   "illum": 0.53,
+   "minutes": 116,
+   "ut_mid": "1839-07-03T23:49Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-30",
+   "date_julian": "1839-01-18",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:56",
+   "az": 77.7,
+   "alt": 10.75,
+   "sun_alt": -19.7,
+   "phase": 192.8,
+   "illum": 0.99,
+   "minutes": 126,
+   "ut_mid": "1839-01-30T18:03Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-30",
+   "date_julian": "1839-07-18",
+   "lmt_start": "21:50",
+   "lmt_mid": "22:48",
+   "lmt_end": "23:46",
+   "az": 102.3,
+   "alt": 11.02,
+   "sun_alt": -13.4,
+   "phase": 237.1,
+   "illum": 0.77,
+   "minutes": 118,
+   "ut_mid": "1839-07-30T21:57Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-05",
+   "date_julian": "1838-12-24",
+   "lmt_start": "22:48",
+   "lmt_mid": "23:50",
+   "lmt_end": "00:52",
+   "az": 103.2,
+   "alt": 11.09,
+   "sun_alt": -56.6,
+   "phase": 249.3,
+   "illum": 0.68,
+   "minutes": 126,
+   "ut_mid": "1839-01-05T22:59Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-06",
+   "date_julian": "1839-06-24",
+   "lmt_start": "00:02",
+   "lmt_mid": "01:02",
+   "lmt_end": "02:00",
+   "az": 76.4,
+   "alt": 10.97,
+   "sun_alt": -10.0,
+   "phase": 293.7,
+   "illum": 0.3,
+   "minutes": 120,
+   "ut_mid": "1839-07-06T00:11Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-02-27",
+   "date_julian": "1839-02-15",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:34",
+   "lmt_end": "18:56",
+   "az": 91.7,
+   "alt": 16.01,
+   "sun_alt": -9.3,
+   "phase": 173.0,
+   "illum": 1.0,
+   "minutes": 46,
+   "ut_mid": "1839-02-27T17:43Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-02",
+   "date_julian": "1838-12-21",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:58",
+   "lmt_end": "21:00",
+   "az": 72.6,
+   "alt": 10.87,
+   "sun_alt": -34.3,
+   "phase": 213.7,
+   "illum": 0.92,
+   "minutes": 128,
+   "ut_mid": "1839-01-02T19:07Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-02-02",
+   "date_julian": "1839-01-21",
+   "lmt_start": "21:46",
+   "lmt_mid": "22:50",
+   "lmt_end": "23:54",
+   "az": 110.5,
+   "alt": 11.3,
+   "sun_alt": -47.6,
+   "phase": 228.1,
+   "illum": 0.83,
+   "minutes": 130,
+   "ut_mid": "1839-02-02T21:59Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-29",
+   "date_julian": "1839-01-17",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:38",
+   "az": 72.8,
+   "alt": 13.32,
+   "sun_alt": -11.8,
+   "phase": 180.7,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1839-01-29T17:05Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-03",
+   "date_julian": "1839-06-21",
+   "lmt_start": "23:34",
+   "lmt_mid": "00:36",
+   "lmt_end": "01:38",
+   "az": 111.8,
+   "alt": 11.27,
+   "sun_alt": -10.4,
+   "phase": 254.0,
+   "illum": 0.64,
+   "minutes": 126,
+   "ut_mid": "1839-07-02T23:45Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-07",
+   "date_julian": "1839-06-25",
+   "lmt_start": "00:18",
+   "lmt_mid": "01:18",
+   "lmt_end": "02:18",
+   "az": 65.9,
+   "alt": 10.1,
+   "sun_alt": -9.5,
+   "phase": 307.3,
+   "illum": 0.2,
+   "minutes": 122,
+   "ut_mid": "1839-07-07T00:27Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-07",
+   "date_julian": "1838-12-26",
+   "lmt_start": "00:04",
+   "lmt_mid": "01:12",
+   "lmt_end": "02:18",
+   "az": 115.5,
+   "alt": 11.59,
+   "sun_alt": -54.4,
+   "phase": 260.7,
+   "illum": 0.58,
+   "minutes": 136,
+   "ut_mid": "1839-01-07T00:21Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-01",
+   "date_julian": "1838-12-20",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:42",
+   "az": 64.0,
+   "alt": 10.47,
+   "sun_alt": -22.8,
+   "phase": 201.2,
+   "illum": 0.97,
+   "minutes": 134,
+   "ut_mid": "1839-01-01T17:45Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-29",
+   "date_julian": "1839-07-17",
+   "lmt_start": "21:44",
+   "lmt_mid": "22:48",
+   "lmt_end": "23:52",
+   "az": 115.8,
+   "alt": 11.41,
+   "sun_alt": -13.2,
+   "phase": 224.0,
+   "illum": 0.86,
+   "minutes": 130,
+   "ut_mid": "1839-07-29T21:57Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-02-04",
+   "date_julian": "1839-01-23",
+   "lmt_start": "23:02",
+   "lmt_mid": "00:04",
+   "lmt_end": "01:06",
+   "az": 121.0,
+   "alt": 10.51,
+   "sun_alt": -50.5,
+   "phase": 239.5,
+   "illum": 0.75,
+   "minutes": 126,
+   "ut_mid": "1839-02-03T23:13Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-08",
+   "date_julian": "1839-06-26",
+   "lmt_start": "00:46",
+   "lmt_mid": "01:32",
+   "lmt_end": "02:18",
+   "az": 55.4,
+   "alt": 7.85,
+   "sun_alt": -8.9,
+   "phase": 321.0,
+   "illum": 0.11,
+   "minutes": 94,
+   "ut_mid": "1839-07-08T00:41Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-02",
+   "date_julian": "1839-06-20",
+   "lmt_start": "23:30",
+   "lmt_mid": "00:26",
+   "lmt_end": "01:20",
+   "az": 122.9,
+   "alt": 10.06,
+   "sun_alt": -10.5,
+   "phase": 241.1,
+   "illum": 0.74,
+   "minutes": 112,
+   "ut_mid": "1839-07-01T23:35Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-08",
+   "date_julian": "1838-12-27",
+   "lmt_start": "01:20",
+   "lmt_mid": "02:14",
+   "lmt_end": "03:06",
+   "az": 123.3,
+   "alt": 9.31,
+   "sun_alt": -48.9,
+   "phase": 271.9,
+   "illum": 0.48,
+   "minutes": 108,
+   "ut_mid": "1839-01-08T01:23Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-28",
+   "date_julian": "1839-07-16",
+   "lmt_start": "21:40",
+   "lmt_mid": "22:28",
+   "lmt_end": "23:14",
+   "az": 125.0,
+   "alt": 8.92,
+   "sun_alt": -11.9,
+   "phase": 210.8,
+   "illum": 0.93,
+   "minutes": 96,
+   "ut_mid": "1839-07-28T21:37Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-02-05",
+   "date_julian": "1839-01-24",
+   "lmt_start": "00:20",
+   "lmt_mid": "00:58",
+   "lmt_end": "01:34",
+   "az": 126.7,
+   "alt": 7.24,
+   "sun_alt": -49.3,
+   "phase": 250.7,
+   "illum": 0.67,
+   "minutes": 76,
+   "ut_mid": "1839-02-05T00:07Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-09",
+   "date_julian": "1838-12-28",
+   "lmt_start": "02:40",
+   "lmt_mid": "03:08",
+   "lmt_end": "03:36",
+   "az": 128.6,
+   "alt": 6.02,
+   "sun_alt": -42.5,
+   "phase": 283.2,
+   "illum": 0.39,
+   "minutes": 58,
+   "ut_mid": "1839-01-09T02:17Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-28",
+   "date_julian": "1839-01-16",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:24",
+   "az": 73.0,
+   "alt": 18.2,
+   "sun_alt": -6.9,
+   "phase": 168.5,
+   "illum": 0.99,
+   "minutes": 14,
+   "ut_mid": "1839-01-28T16:27Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-09",
+   "date_julian": "1839-06-27",
+   "lmt_start": "01:46",
+   "lmt_mid": "02:04",
+   "lmt_end": "02:20",
+   "az": 48.6,
+   "alt": 6.31,
+   "sun_alt": -7.2,
+   "phase": 334.7,
+   "illum": 0.05,
+   "minutes": 36,
+   "ut_mid": "1839-07-09T01:13Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-07-27",
+   "date_julian": "1839-07-15",
+   "lmt_start": "21:34",
+   "lmt_mid": "21:54",
+   "lmt_end": "22:12",
+   "az": 131.0,
+   "alt": 5.21,
+   "sun_alt": -9.4,
+   "phase": 197.6,
+   "illum": 0.98,
+   "minutes": 40,
+   "ut_mid": "1839-07-27T21:03Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-02-06",
+   "date_julian": "1839-01-25",
+   "lmt_start": "01:42",
+   "lmt_mid": "01:56",
+   "lmt_end": "02:08",
+   "az": 132.4,
+   "alt": 4.41,
+   "sun_alt": -45.4,
+   "phase": 262.0,
+   "illum": 0.57,
+   "minutes": 28,
+   "ut_mid": "1839-02-06T01:05Z",
+   "fit": 0.91,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  },
+  {
+   "date": "1839-01-10",
+   "date_julian": "1838-12-29",
+   "lmt_start": "04:04",
+   "lmt_mid": "04:08",
+   "lmt_end": "04:10",
+   "az": 134.3,
+   "alt": 3.37,
+   "sun_alt": -34.4,
+   "phase": 294.6,
+   "illum": 0.29,
+   "minutes": 8,
+   "ut_mid": "1839-01-10T03:17Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "His work list says he was ill in December, January and partly February before April 1839, and spent July at Tølløsegaard. This leaves roughly March to June and…"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 194,
+  "expected_by_chance": 68.63,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.66,
+ "confidence": "undatable"
+}

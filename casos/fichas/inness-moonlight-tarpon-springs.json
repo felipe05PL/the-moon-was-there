@@ -1,0 +1,115 @@
+{
+ "id": "inness-moonlight-tarpon-springs",
+ "wikidata": "Q20054704",
+ "title": "Moonlight, Tarpon Springs",
+ "artist": "George Inness",
+ "year_text": "1892",
+ "museum": "The Phillips Collection",
+ "page_url": "https://www.phillipscollection.org/collection/moonlight-tarpon-springs",
+ "image": {
+  "local": "datos/img/1280/04/Q20054704.jpg",
+  "commons_file": "George Inness - Moonlight, Tarpon Springs - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:George_Inness_-_Moonlight,_Tarpon_Springs_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "The Phillips Collection, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Inness shows a full Moon over a Florida clearing with pines, a woman and a small fire. The winter of the stay is known, but the spot and direction are not, so only a handful of full Moons could be suggested.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Small bright yellow-white disc among thin clouds in a still-blue evening sky: a full or nearly full Moon.",
+  "phase": "full"
+ },
+ "source_batch": "U03-america-costa",
+ "site": {
+  "place": "Tarpon Springs, Florida, near the Inness house",
+  "observer": {
+   "lat": 28.146,
+   "lon": -82.757,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title and documented winter residence; the exact clearing is not identified. assumption",
+  "sources": [
+   {
+    "url": "https://www.uutarpon.org/wp-content/uploads/2022/01/George-Inness-by-Jeffrey-Slade.pdf",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   851
+  ],
+  "target": {
+   "x": 981.0,
+   "y": 180.0
+  },
+  "horizon_y": 385.0,
+  "azimuth": 95,
+  "azimuth_err": 55,
+  "how": "assumption only: evening Moon with a lit fire and a blue sky suggests moonrise in the eastern half of the sky; no landmark",
+  "altitude": 9,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1892-01-01",
+  "end": "1892-12-31",
+  "why": "Signed and dated 1892; Inness wintered in Tarpon Springs, so early 1892 or December 1892",
+  "sources": [
+   {
+    "url": "https://www.phillipscollection.org/collection/moonlight-tarpon-springs",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.uutarpon.org/wp-content/uploads/2022/01/George-Inness-by-Jeffrey-Slade.pdf",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Inness's stays in Tarpon Springs were winter stays",
+   "source": "https://www.phillipscollection.org/collection/moonlight-tarpon-springs",
+   "supports": {
+    "months": [
+     1,
+     2,
+     3,
+     4,
+     12
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Signature 'G. Inness 1892' at lower right of the canvas",
+   "source": null,
+   "supports": {
+    "before": "1892-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Late Inness painted from memory in the studio",
+  "No landmark to fix direction",
+  "Altitude is rough"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.phillipscollection.org/collection/moonlight-tarpon-springs",
+   "what_it_supports": "date, winter residence"
+  },
+  {
+   "url": "https://www.uutarpon.org/wp-content/uploads/2022/01/George-Inness-by-Jeffrey-Slade.pdf",
+   "what_it_supports": "first winter in Tarpon Springs 1890, house on West Orange Street"
+  }
+ ],
+ "why_undatable": "Inness spent his winters in Tarpon Springs, Florida, and signed this in 1892. The clearing among the pines cannot be found again, so any full Moon of that season fits.",
+ "artist_dates": "1825-1894",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

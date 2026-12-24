@@ -1,0 +1,150 @@
+{
+ "id": "lane-boston-harbor-sunset",
+ "wikidata": null,
+ "title": "Harbor of Boston, with the City in the Distance",
+ "artist": "Fitz Henry Lane",
+ "year_text": "c. 1846–47",
+ "museum": "Cleveland Museum of Art",
+ "page_url": "https://www.clevelandart.org/art/2004.35",
+ "image": {
+  "local": "datos/img/1280/56/cma163456.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Cleveland Museum of Art, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Lane sat on Governor's Island, which now lies under the runways of Logan Airport, and looked west over Boston Harbor. The dome of the State House gives the exact direction, and the Sun is going down a few degrees to its left. That happens twice a year: in the first three weeks of April, and from about 20 August to 28 September. The canvas was bought in 1847.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small soft reddish-white disc low over the city in an orange glow: the setting Sun (museum calls it late afternoon, the Lane catalogue sunset)."
+ },
+ "source_batch": "U03-america-costa",
+ "site": {
+  "place": "Governor's Island, Boston Harbor",
+  "observer": {
+   "lat": 42.35194,
+   "lon": -71.01194,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Viewpoint given by Fitz Henry Lane Online; coordinates are those of Fort Winthrop on that island. The painter may really have composed it from the water just off it",
+  "sources": [
+   {
+    "url": "http://www.fitzhenrylaneonline.org/catalog/entry.php?id=88",
+    "what_it_supports": "View from Governor's Island, eight degrees north of west, with the State House"
+   },
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   987
+  ],
+  "target": {
+   "x": 561,
+   "y": 654
+  },
+  "horizon_y": 722,
+  "azimuth": 272,
+  "azimuth_err": 9,
+  "how": "Catalogue: view looks 8 degrees north of west to the State House (about 278-280 from Governor's Island); disc is 231 px (about 6-9 degrees) to the left of the dome in a 1600 px wide picture",
+  "altitude": 2.5,
+  "altitude_err": 1.5,
+  "landmarks": [
+   {
+    "name": "Massachusetts State House dome",
+    "x": 792,
+    "lat": 42.3588,
+    "lon": -71.0637,
+    "source": "http://www.fitzhenrylaneonline.org/catalog/entry.php?id=88"
+   },
+   {
+    "name": "Spire left of the dome (possibly Old South Meeting House)",
+    "x": 665,
+    "lat": 42.357,
+    "lon": -71.0584,
+    "source": null
+   },
+   {
+    "name": "Second spire (possibly Park Street Church)",
+    "x": 698,
+    "lat": 42.3568,
+    "lon": -71.0621,
+    "source": null
+   }
+  ]
+ },
+ "window": {
+  "start": "1845-01-01",
+  "end": "1847-12-31",
+  "why": "The museum dates it to about 1846-47. It was bought in 1847 and shown in Albany the same year. The first year is our assumption.",
+  "sources": [
+   {
+    "url": "https://www.clevelandart.org/art/2004.35",
+    "what_it_supports": "Date, first owner and exhibition of 1847"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Stretcher inscribed 'FH Lane 16 Tremont Temple', a Boston address",
+   "source": "http://www.fitzhenrylaneonline.org/catalog/entry.php?id=88",
+   "independent": true
+  },
+  {
+   "text": "Exhibited 1847 at Albany Gallery of Fine Arts, second exhibition, no. 136",
+   "source": "https://openaccess-api.clevelandart.org/api/artworks/163456",
+   "supports": {
+    "before": "1847-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Men in shirt sleeves in an open boat and calm water suggest the mild months (assumption)",
+   "source": null,
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "A studio composition; infrared shows the skyline drawn freehand",
+  "The Sun may have been placed for effect",
+  "Spire identifications are guesses",
+  "A Sun azimuth only fixes a part of the year, twice a year"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "http://www.fitzhenrylaneonline.org/catalog/entry.php?id=88",
+   "what_it_supports": "viewpoint, westward direction, State House, stretcher inscription, sunset"
+  },
+  {
+   "url": "https://openaccess-api.clevelandart.org/api/artworks/163456",
+   "what_it_supports": "date, provenance 1847, exhibition 1847, late afternoon"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fort_Winthrop",
+   "what_it_supports": "Governor's Island fort coordinates"
+  }
+ ],
+ "conf_cap": "approximate",
+ "artist_dates": "1804-1865",
+ "headline": "The first three weeks of April, or late August to late September, 1845 to 1847",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

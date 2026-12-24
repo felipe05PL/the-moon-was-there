@@ -1,0 +1,103 @@
+{
+ "id": "grimshaw-canny-glasgow",
+ "wikidata": "Q21712039",
+ "title": "Canny Glasgow",
+ "artist": "John Atkinson Grimshaw",
+ "year_text": "1887",
+ "museum": "Thyssen-Bornemisza Museum",
+ "page_url": "http://www.museothyssen.org/en/thyssen/ficha_obra/586",
+ "image": {
+  "local": "datos/img/1280/47/wa0006_14147.jpg",
+  "commons_file": "John Atkinson Grimshaw - Canny Glasgow.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Canny_Glasgow.jpg",
+  "licence": "Public domain",
+  "credit": "Thyssen-Bornemisza Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Grimshaw shows Glasgow's Clyde Street on a wet, foggy evening beside the Custom House. The place is real but no Moon can be clearly seen, so the sky gives nothing firm to date.",
+ "sky": {
+  "body": "unclear",
+  "light": "night",
+  "why_phase": "No disc. Only a faint greenish glow at the top edge (x about 300), which may be a veiled Moon, varnish or a photographic cast; the light in the street comes from lamps and shops."
+ },
+ "source_batch": "U08-grimshaw-pether",
+ "site": {
+  "place": "Clyde Street, Glasgow, by the Custom House",
+  "observer": {
+   "lat": 55.8563,
+   "lon": -4.2562,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Columned Custom House on the right, ships on the river to the left: looking west (downstream).",
+  "sources": [
+   {
+    "url": "https://canmore.org.uk/site/44269/glasgow-298-306-clyde-street-custom-house",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   867
+  ],
+  "target": {
+   "x": 300,
+   "y": 0
+  },
+  "horizon_y": 600,
+  "azimuth": 265,
+  "azimuth_err": 30,
+  "how": "View axis taken as about 285 deg (along Clyde Street, assumption); glow about 20 deg left of the vanishing point (assumed focal length 1100 px).",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1886-01-01",
+  "end": "1887-12-31",
+  "why": "Signed and dated 1887; winter 1886-87 sketching is an assumption.",
+  "sources": [
+   {
+    "url": "https://museothyssen.org/en/node/17381",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 1887.",
+   "source": "https://museothyssen.org/en/node/17381",
+   "supports": {
+    "before": "1887-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Wet cobbles and fog; no leaves or snow to fix the season.",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The glow may not be the Moon at all.",
+  "Street bearing not measured from a map."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://museothyssen.org/en/node/17381",
+   "what_it_supports": "Glasgow dockside, 1887"
+  },
+  {
+   "url": "https://canmore.org.uk/site/44269/glasgow-298-306-clyde-street-custom-house",
+   "what_it_supports": "Custom House, built 1840, on Clyde Street"
+  }
+ ],
+ "why_undatable": "A real street, the Broomielaw, and a sky with a glow and no Moon.",
+ "artist_dates": "1836-1893",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

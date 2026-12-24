@@ -1,0 +1,125 @@
+{
+ "id": "skanberg-venice-1881",
+ "wikidata": "Q55429687",
+ "title": "Moonrise, Venice",
+ "artist": "Carl Skånberg",
+ "year_text": "1881",
+ "museum": "National Museum of Art, Architecture and Design",
+ "page_url": "https://nasjonalmuseet.no/en/collection/object/NG.M.00344",
+ "image": {
+  "local": "datos/img/500/87/Q55429687.jpg",
+  "commons_file": "Carl Skånberg - Moonrise, Venice - NG.M.00344 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Skånberg_-_Moonrise,_Venice_-_NG.M.00344_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "licence": "Public domain",
+  "credit": "National Museum of Art, Architecture and Design, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A pale round Moon has just come up behind a sandbank of the Venetian lagoon, and the sky is still light. So the Sun is setting at our backs, and the Moon is full or a day away from it. Skånberg came to Venice in the spring of 1881, stayed all summer and left for Rome in the autumn. Each month gave him two or three evenings like this one.",
+ "sky": {
+  "body": "moon",
+  "light": "sunset",
+  "why_phase": "Large pale-yellow round disc just above the far shore, partly behind a sand mound, in a still light sky: a rising full or nearly full Moon.",
+  "phase": "full"
+ },
+ "source_batch": "V04-skagen-oeste",
+ "site": {
+  "place": "Unidentified shore of the Venice lagoon",
+  "observer": {
+   "lat": 45.42,
+   "lon": 12.37,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Museum gives the motif as Venice; spot not identified",
+  "sources": [
+   {
+    "url": "https://nasjonalmuseet.no/en/collection/object/NG.M.00344",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   226
+  ],
+  "target": {
+   "x": 302,
+   "y": 88
+  },
+  "horizon_y": 111,
+  "azimuth": 105,
+  "azimuth_err": 35,
+  "how": "A rising Moon lies in the eastern sector; no landmark identified (distant low town with a tall chimney or tower at right).",
+  "altitude": 2,
+  "altitude_err": 1.5
+ },
+ "window": {
+  "start": "1881-04-01",
+  "end": "1881-10-31",
+  "why": "Dated 1881. The Swedish biographical dictionary has him in Venice from spring to autumn of that year.",
+  "sources": [
+   {
+    "url": "https://sok.riksarkivet.se/sbl/Presentation.aspx?id=6045",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://nasjonalmuseet.no/en/collection/object/NG.M.00344",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "In Venice from spring through summer 1881.",
+   "source": "https://sok.riksarkivet.se/sbl/Presentation.aspx?id=6045",
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Green and flowering grass on the bank: warm season.",
+   "source": null,
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewpoint not identified",
+  "Direction rests only on the Moon being rising",
+  "Venice stay months approximate"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://nasjonalmuseet.no/en/collection/object/NG.M.00344",
+   "what_it_supports": "date 1881, motif Venice"
+  },
+  {
+   "url": "https://sok.riksarkivet.se/sbl/Presentation.aspx?id=6045",
+   "what_it_supports": "Venice spring-summer 1881"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1850-1883",
+ "headline": "Two or three evenings around a full Moon, from April to October 1881",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

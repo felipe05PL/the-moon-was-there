@@ -1,0 +1,107 @@
+{
+ "id": "bierstadt-farallon-islands-pacific-ocean-califor",
+ "wikidata": "Q20538019",
+ "title": "Farallon Islands, Pacific Ocean, California",
+ "artist": "Albert Bierstadt",
+ "year_text": "1872",
+ "museum": "The Nelson-Atkins Museum of Art",
+ "page_url": "https://art.nelson-atkins.org/objects/5217/farallon-islands-pacific-ocean-california",
+ "image": {
+  "local": "datos/img/500/19/Q20538019.jpg",
+  "commons_file": "Albert Bierstadt - Farallon Islands (1872).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Farallon_Islands_(1872).jpg",
+  "licence": "Public domain",
+  "credit": "The Nelson-Atkins Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Bierstadt shows a hazy Sun over the sea from the Farallon Islands, which he visited in spring 1872. The Sun returns to the same place every year and the view is composed in the studio, so no day can be fixed.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Veiled bright glow high in a hazy sky with a glitter path on the sea; daylight colours. No sharp disc (the glow is brightest about x=185-190). Read as the afternoon Sun, not the Moon."
+ },
+ "source_batch": "V04-skagen-oeste",
+ "site": {
+  "place": "Southeast Farallon Island (lighthouse hill at right)",
+  "observer": {
+   "lat": 37.698,
+   "lon": -123.002,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Lighthouse tower visible on the peak at right; exact rock shelf not identified",
+  "sources": [
+   {
+    "url": "https://www.wikipedia.com/wiki/Farallon_Island_Light",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   361
+  ],
+  "target": {
+   "x": 188,
+   "y": 35
+  },
+  "horizon_y": 120,
+  "azimuth": 260,
+  "azimuth_err": 60,
+  "how": "Assumption: afternoon Sun over the ocean. The distant rocks cannot be matched consistently with the lighthouse, so no landmark fit.",
+  "altitude": 12,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1872-04-01",
+  "end": "1872-05-31",
+  "why": "Bierstadt visited the Farallones in April 1872 according to Christie's (another essay speaks of a return in May); the canvas was painted afterwards in the studio.",
+  "sources": [
+   {
+    "url": "https://www.christies.com.cn/lot/lot-6465975",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://art.nelson-atkins.org/objects/5217/farallon-islands-pacific-ocean-california",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Visit to the islands in April 1872; birds crowding the rocks fit the spring breeding season.",
+   "source": "https://www.christies.com.cn/lot/lot-6465975",
+   "supports": {
+    "months": [
+     4,
+     5
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Sun only, and no sharp disc",
+  "Composite studio view",
+  "Viewpoint and direction not established"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://art.nelson-atkins.org/objects/5217/farallon-islands-pacific-ocean-california",
+   "what_it_supports": "title, date 1872"
+  },
+  {
+   "url": "https://www.christies.com.cn/lot/lot-6465975",
+   "what_it_supports": "April 1872 visit"
+  },
+  {
+   "url": "https://www.wikipedia.com/wiki/Farallon_Island_Light",
+   "what_it_supports": "lighthouse on the island summit"
+  }
+ ],
+ "why_undatable": "Bierstadt sailed to the Farallones in the spring of 1872. The Sun is a glow behind a veil, and the islands have been moved around.",
+ "artist_dates": "1830-1902",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

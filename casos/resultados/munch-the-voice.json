@@ -1,0 +1,672 @@
+{
+ "id": "munch-the-voice",
+ "computed_at": "2026-12-24T14:15",
+ "constraint": {
+  "lat": 59.34938,
+  "lon": 10.46948,
+  "start": "1893-05-01",
+  "end": "1893-11-30",
+  "body": "moon",
+  "az": 115,
+  "az_tol": 50,
+  "alt": [
+   0,
+   60
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 28,
+ "n_after_clues": 20,
+ "lunations": [
+  [
+   "1893-05-01",
+   "1893-05-02"
+  ],
+  [
+   "1893-05-30",
+   "1893-05-31",
+   "1893-06-02"
+  ],
+  [
+   "1893-06-29",
+   "1893-06-30"
+  ],
+  [
+   "1893-07-27",
+   "1893-07-28",
+   "1893-07-29",
+   "1893-07-30"
+  ],
+  [
+   "1893-08-25",
+   "1893-08-26",
+   "1893-08-27",
+   "1893-08-28"
+  ],
+  [
+   "1893-09-23",
+   "1893-09-24",
+   "1893-09-25",
+   "1893-09-26",
+   "1893-09-27"
+  ]
+ ],
+ "runs": [
+  [
+   "1893-05-01",
+   "1893-05-02",
+   2
+  ],
+  [
+   "1893-05-30",
+   "1893-06-02",
+   3
+  ],
+  [
+   "1893-06-29",
+   "1893-06-30",
+   2
+  ],
+  [
+   "1893-07-27",
+   "1893-07-30",
+   4
+  ],
+  [
+   "1893-08-25",
+   "1893-08-28",
+   4
+  ],
+  [
+   "1893-09-23",
+   "1893-09-27",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1893-09-27",
+   "date_julian": "1893-09-15",
+   "lmt_start": "18:30",
+   "lmt_mid": "21:26",
+   "lmt_end": "00:22",
+   "az": 109.5,
+   "alt": 25.11,
+   "sun_alt": -25.7,
+   "phase": 206.4,
+   "illum": 0.95,
+   "minutes": 354,
+   "ut_mid": "1893-09-27T20:44Z",
+   "fit": 0.04,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-09-26",
+   "date_julian": "1893-09-14",
+   "lmt_start": "18:34",
+   "lmt_mid": "21:16",
+   "lmt_end": "23:56",
+   "az": 122.0,
+   "alt": 23.74,
+   "sun_alt": -24.4,
+   "phase": 193.1,
+   "illum": 0.99,
+   "minutes": 324,
+   "ut_mid": "1893-09-26T20:34Z",
+   "fit": 0.18,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-09-25",
+   "date_julian": "1893-09-13",
+   "lmt_start": "18:36",
+   "lmt_mid": "20:50",
+   "lmt_end": "23:04",
+   "az": 130.0,
+   "alt": 19.68,
+   "sun_alt": -21.6,
+   "phase": 179.9,
+   "illum": 1.0,
+   "minutes": 270,
+   "ut_mid": "1893-09-25T20:08Z",
+   "fit": 0.33,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-08-28",
+   "date_julian": "1893-08-16",
+   "lmt_start": "20:04",
+   "lmt_mid": "22:14",
+   "lmt_end": "00:24",
+   "az": 132.2,
+   "alt": 16.35,
+   "sun_alt": -17.5,
+   "phase": 198.9,
+   "illum": 0.97,
+   "minutes": 262,
+   "ut_mid": "1893-08-28T21:32Z",
+   "fit": 0.41,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-09-24",
+   "date_julian": "1893-09-12",
+   "lmt_start": "18:40",
+   "lmt_mid": "20:28",
+   "lmt_end": "22:16",
+   "az": 138.2,
+   "alt": 15.68,
+   "sun_alt": -18.9,
+   "phase": 167.0,
+   "illum": 0.99,
+   "minutes": 218,
+   "ut_mid": "1893-09-24T19:46Z",
+   "fit": 0.47,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-08-27",
+   "date_julian": "1893-08-15",
+   "lmt_start": "20:08",
+   "lmt_mid": "21:52",
+   "lmt_end": "23:34",
+   "az": 140.0,
+   "alt": 12.52,
+   "sun_alt": -15.6,
+   "phase": 186.3,
+   "illum": 1.0,
+   "minutes": 208,
+   "ut_mid": "1893-08-27T21:10Z",
+   "fit": 0.55,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-09-23",
+   "date_julian": "1893-09-11",
+   "lmt_start": "18:42",
+   "lmt_mid": "20:04",
+   "lmt_end": "21:26",
+   "az": 145.4,
+   "alt": 11.58,
+   "sun_alt": -15.9,
+   "phase": 154.3,
+   "illum": 0.95,
+   "minutes": 166,
+   "ut_mid": "1893-09-23T19:22Z",
+   "fit": 0.61,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-07-30",
+   "date_julian": "1893-07-18",
+   "lmt_start": "21:38",
+   "lmt_mid": "23:16",
+   "lmt_end": "00:52",
+   "az": 142.5,
+   "alt": 9.44,
+   "sun_alt": -11.1,
+   "phase": 204.7,
+   "illum": 0.95,
+   "minutes": 196,
+   "ut_mid": "1893-07-30T22:34Z",
+   "fit": 0.64,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-08-26",
+   "date_julian": "1893-08-14",
+   "lmt_start": "20:10",
+   "lmt_mid": "21:28",
+   "lmt_end": "22:46",
+   "az": 146.9,
+   "alt": 8.8,
+   "sun_alt": -13.5,
+   "phase": 174.0,
+   "illum": 1.0,
+   "minutes": 158,
+   "ut_mid": "1893-08-26T20:46Z",
+   "fit": 0.68,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-07-29",
+   "date_julian": "1893-07-17",
+   "lmt_start": "21:42",
+   "lmt_mid": "22:52",
+   "lmt_end": "00:02",
+   "az": 149.1,
+   "alt": 6.23,
+   "sun_alt": -10.1,
+   "phase": 192.6,
+   "illum": 0.99,
+   "minutes": 142,
+   "ut_mid": "1893-07-29T22:10Z",
+   "fit": 0.76,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-05-01",
+   "date_julian": "1893-04-19",
+   "lmt_start": "21:10",
+   "lmt_mid": "22:22",
+   "lmt_end": "23:34",
+   "az": 148.8,
+   "alt": 5.14,
+   "sun_alt": -12.3,
+   "phase": 190.1,
+   "illum": 0.99,
+   "minutes": 146,
+   "ut_mid": "1893-05-01T21:40Z",
+   "fit": 0.78,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-08-25",
+   "date_julian": "1893-08-13",
+   "lmt_start": "20:14",
+   "lmt_mid": "21:04",
+   "lmt_end": "21:54",
+   "az": 153.6,
+   "alt": 5.67,
+   "sun_alt": -11.1,
+   "phase": 161.9,
+   "illum": 0.98,
+   "minutes": 102,
+   "ut_mid": "1893-08-25T20:22Z",
+   "fit": 0.8,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-07-28",
+   "date_julian": "1893-07-16",
+   "lmt_start": "21:44",
+   "lmt_mid": "22:28",
+   "lmt_end": "23:10",
+   "az": 155.6,
+   "alt": 3.76,
+   "sun_alt": -8.7,
+   "phase": 180.8,
+   "illum": 1.0,
+   "minutes": 88,
+   "ut_mid": "1893-07-28T21:46Z",
+   "fit": 0.86,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-05-02",
+   "date_julian": "1893-04-20",
+   "lmt_start": "22:40",
+   "lmt_mid": "23:30",
+   "lmt_end": "00:18",
+   "az": 154.5,
+   "alt": 2.84,
+   "sun_alt": -14.2,
+   "phase": 201.5,
+   "illum": 0.97,
+   "minutes": 100,
+   "ut_mid": "1893-05-02T22:48Z",
+   "fit": 0.88,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-06-30",
+   "date_julian": "1893-06-18",
+   "lmt_start": "23:08",
+   "lmt_mid": "23:46",
+   "lmt_end": "00:24",
+   "az": 156.8,
+   "alt": 1.99,
+   "sun_alt": -6.8,
+   "phase": 199.0,
+   "illum": 0.97,
+   "minutes": 78,
+   "ut_mid": "1893-06-30T23:04Z",
+   "fit": 0.91,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-05-30",
+   "date_julian": "1893-05-18",
+   "lmt_start": "22:28",
+   "lmt_mid": "22:46",
+   "lmt_end": "23:02",
+   "az": 161.5,
+   "alt": 2.43,
+   "sun_alt": -6.8,
+   "phase": 183.0,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1893-05-30T22:04Z",
+   "fit": 0.92,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-07-27",
+   "date_julian": "1893-07-15",
+   "lmt_start": "21:48",
+   "lmt_mid": "22:04",
+   "lmt_end": "22:18",
+   "az": 161.9,
+   "alt": 2.18,
+   "sun_alt": -7.1,
+   "phase": 169.1,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1893-07-27T21:22Z",
+   "fit": 0.93,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-06-29",
+   "date_julian": "1893-06-17",
+   "lmt_start": "23:06",
+   "lmt_mid": "23:18",
+   "lmt_end": "23:30",
+   "az": 162.2,
+   "alt": 1.13,
+   "sun_alt": -6.3,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1893-06-29T22:36Z",
+   "fit": 0.96,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-05-31",
+   "date_julian": "1893-05-19",
+   "lmt_start": "23:14",
+   "lmt_mid": "23:32",
+   "lmt_end": "23:50",
+   "az": 160.9,
+   "alt": 0.71,
+   "sun_alt": -7.8,
+   "phase": 194.3,
+   "illum": 0.98,
+   "minutes": 38,
+   "ut_mid": "1893-05-31T22:50Z",
+   "fit": 0.97,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-06-02",
+   "date_julian": "1893-05-21",
+   "lmt_start": "00:14",
+   "lmt_mid": "00:28",
+   "lmt_end": "00:42",
+   "az": 161.9,
+   "alt": 0.52,
+   "sun_alt": -7.6,
+   "phase": 205.7,
+   "illum": 0.95,
+   "minutes": 30,
+   "ut_mid": "1893-06-01T23:46Z",
+   "fit": 0.97,
+   "clues_for": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord.",
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1893-10-25",
+   "date_julian": "1893-10-13",
+   "lmt_start": "17:14",
+   "lmt_mid": "20:24",
+   "lmt_end": "23:32",
+   "az": 111.6,
+   "alt": 30.17,
+   "sun_alt": -29.9,
+   "phase": 187.0,
+   "illum": 1.0,
+   "minutes": 380,
+   "ut_mid": "1893-10-25T19:42Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord."
+   ]
+  },
+  {
+   "date": "1893-11-21",
+   "date_julian": "1893-11-09",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:50",
+   "lmt_end": "21:14",
+   "az": 139.6,
+   "alt": 37.83,
+   "sun_alt": -32.4,
+   "phase": 152.8,
+   "illum": 0.94,
+   "minutes": 170,
+   "ut_mid": "1893-11-21T19:08Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord."
+   ]
+  },
+  {
+   "date": "1893-11-22",
+   "date_julian": "1893-11-10",
+   "lmt_start": "16:18",
+   "lmt_mid": "19:16",
+   "lmt_end": "22:12",
+   "az": 113.3,
+   "alt": 34.25,
+   "sun_alt": -28.3,
+   "phase": 166.2,
+   "illum": 0.99,
+   "minutes": 356,
+   "ut_mid": "1893-11-22T18:34Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord."
+   ]
+  },
+  {
+   "date": "1893-10-24",
+   "date_julian": "1893-10-12",
+   "lmt_start": "17:16",
+   "lmt_mid": "19:56",
+   "lmt_end": "22:36",
+   "az": 120.8,
+   "alt": 27.19,
+   "sun_alt": -26.3,
+   "phase": 173.1,
+   "illum": 1.0,
+   "minutes": 322,
+   "ut_mid": "1893-10-24T19:14Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord."
+   ]
+  },
+  {
+   "date": "1893-10-26",
+   "date_julian": "1893-10-14",
+   "lmt_start": "17:52",
+   "lmt_mid": "21:12",
+   "lmt_end": "00:32",
+   "az": 106.2,
+   "alt": 33.95,
+   "sun_alt": -35.2,
+   "phase": 201.2,
+   "illum": 0.97,
+   "minutes": 402,
+   "ut_mid": "1893-10-26T20:30Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord."
+   ]
+  },
+  {
+   "date": "1893-11-23",
+   "date_julian": "1893-11-11",
+   "lmt_start": "16:38",
+   "lmt_mid": "19:58",
+   "lmt_end": "23:16",
+   "az": 105.9,
+   "alt": 36.39,
+   "sun_alt": -33.7,
+   "phase": 180.7,
+   "illum": 1.0,
+   "minutes": 400,
+   "ut_mid": "1893-11-23T19:16Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord."
+   ]
+  },
+  {
+   "date": "1893-10-23",
+   "date_julian": "1893-10-11",
+   "lmt_start": "17:18",
+   "lmt_mid": "19:30",
+   "lmt_end": "21:42",
+   "az": 129.5,
+   "alt": 23.32,
+   "sun_alt": -22.9,
+   "phase": 159.6,
+   "illum": 0.97,
+   "minutes": 266,
+   "ut_mid": "1893-10-23T18:48Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord."
+   ]
+  },
+  {
+   "date": "1893-11-24",
+   "date_julian": "1893-11-12",
+   "lmt_start": "17:52",
+   "lmt_mid": "21:08",
+   "lmt_end": "00:24",
+   "az": 104.7,
+   "alt": 39.7,
+   "sun_alt": -41.8,
+   "phase": 195.6,
+   "illum": 0.98,
+   "minutes": 394,
+   "ut_mid": "1893-11-24T20:26Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Exhibited in Berlin in late 1893 as part of 'Study for a Series: Love' (Frieze of Life)."
+   ],
+   "clues_against": [
+    "The woman wears a light white summer dress in a luminous Nordic summer night ('white night') setting in the Borre woods by the Oslofjord."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 37,
+  "expected_by_chance": 20.18,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.58,
+ "confidence": "undatable"
+}

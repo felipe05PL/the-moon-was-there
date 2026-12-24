@@ -1,0 +1,1090 @@
+{
+ "id": "kryer-moonlight-over-skagen-beach-wheel-trac",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 57.72,
+  "lon": 10.6,
+  "start": "1883-06-01",
+  "end": "1883-09-30",
+  "body": "moon",
+  "az": 130,
+  "az_tol": 45,
+  "alt": [
+   10,
+   34
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 51,
+ "n_after_clues": 51,
+ "lunations": [
+  [
+   "1883-06-19",
+   "1883-06-20",
+   "1883-06-22",
+   "1883-06-23",
+   "1883-06-24",
+   "1883-06-25",
+   "1883-06-26",
+   "1883-06-27",
+   "1883-06-28",
+   "1883-06-29"
+  ],
+  [
+   "1883-07-18",
+   "1883-07-19",
+   "1883-07-20",
+   "1883-07-21",
+   "1883-07-23",
+   "1883-07-24",
+   "1883-07-25",
+   "1883-07-26",
+   "1883-07-27",
+   "1883-07-28",
+   "1883-07-29"
+  ],
+  [
+   "1883-08-15",
+   "1883-08-16",
+   "1883-08-17",
+   "1883-08-18",
+   "1883-08-19",
+   "1883-08-20",
+   "1883-08-21",
+   "1883-08-22",
+   "1883-08-24",
+   "1883-08-25",
+   "1883-08-26",
+   "1883-08-27",
+   "1883-08-28",
+   "1883-08-29"
+  ],
+  [
+   "1883-09-12",
+   "1883-09-13",
+   "1883-09-14",
+   "1883-09-15",
+   "1883-09-16",
+   "1883-09-17",
+   "1883-09-18",
+   "1883-09-19",
+   "1883-09-20",
+   "1883-09-21",
+   "1883-09-23",
+   "1883-09-24",
+   "1883-09-25",
+   "1883-09-26",
+   "1883-09-27",
+   "1883-09-28"
+  ]
+ ],
+ "runs": [
+  [
+   "1883-06-19",
+   "1883-06-29",
+   10
+  ],
+  [
+   "1883-07-18",
+   "1883-07-29",
+   11
+  ],
+  [
+   "1883-08-15",
+   "1883-08-29",
+   14
+  ],
+  [
+   "1883-09-12",
+   "1883-09-28",
+   16
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1883-09-16",
+   "date_julian": "1883-09-04",
+   "lmt_start": "19:08",
+   "lmt_mid": "21:22",
+   "lmt_end": "23:34",
+   "az": 138.9,
+   "alt": 24.87,
+   "sun_alt": -22.0,
+   "phase": 179.4,
+   "illum": 1.0,
+   "minutes": 268,
+   "ut_mid": "1883-09-16T20:39Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-24",
+   "date_julian": "1883-07-12",
+   "lmt_start": "22:40",
+   "lmt_mid": "00:36",
+   "lmt_end": "02:30",
+   "az": 135.5,
+   "alt": 23.11,
+   "sun_alt": -11.5,
+   "phase": 230.1,
+   "illum": 0.82,
+   "minutes": 232,
+   "ut_mid": "1883-07-23T23:53Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-20",
+   "date_julian": "1883-08-08",
+   "lmt_start": "21:04",
+   "lmt_mid": "23:14",
+   "lmt_end": "01:24",
+   "az": 132.6,
+   "alt": 25.16,
+   "sun_alt": -18.7,
+   "phase": 212.5,
+   "illum": 0.92,
+   "minutes": 262,
+   "ut_mid": "1883-08-20T22:31Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-19",
+   "date_julian": "1883-08-07",
+   "lmt_start": "20:46",
+   "lmt_mid": "22:50",
+   "lmt_end": "00:54",
+   "az": 141.7,
+   "alt": 23.09,
+   "sun_alt": -17.5,
+   "phase": 198.7,
+   "illum": 0.97,
+   "minutes": 250,
+   "ut_mid": "1883-08-19T22:07Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-25",
+   "date_julian": "1883-07-13",
+   "lmt_start": "22:58",
+   "lmt_mid": "00:46",
+   "lmt_end": "02:34",
+   "az": 123.4,
+   "alt": 23.34,
+   "sun_alt": -11.5,
+   "phase": 243.5,
+   "illum": 0.72,
+   "minutes": 218,
+   "ut_mid": "1883-07-25T00:03Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-17",
+   "date_julian": "1883-09-05",
+   "lmt_start": "19:28",
+   "lmt_mid": "21:20",
+   "lmt_end": "23:12",
+   "az": 122.9,
+   "alt": 23.82,
+   "sun_alt": -22.2,
+   "phase": 193.4,
+   "illum": 0.99,
+   "minutes": 226,
+   "ut_mid": "1883-09-17T20:37Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-15",
+   "date_julian": "1883-09-03",
+   "lmt_start": "19:06",
+   "lmt_mid": "20:54",
+   "lmt_end": "22:40",
+   "az": 147.1,
+   "alt": 22.19,
+   "sun_alt": -18.9,
+   "phase": 165.3,
+   "illum": 0.98,
+   "minutes": 216,
+   "ut_mid": "1883-09-15T20:11Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-23",
+   "date_julian": "1883-07-11",
+   "lmt_start": "22:24",
+   "lmt_mid": "00:18",
+   "lmt_end": "02:10",
+   "az": 145.5,
+   "alt": 21.34,
+   "sun_alt": -11.5,
+   "phase": 216.7,
+   "illum": 0.9,
+   "minutes": 228,
+   "ut_mid": "1883-07-22T23:35Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-21",
+   "date_julian": "1883-08-09",
+   "lmt_start": "21:26",
+   "lmt_mid": "23:10",
+   "lmt_end": "00:54",
+   "az": 116.6,
+   "alt": 23.28,
+   "sun_alt": -18.9,
+   "phase": 226.1,
+   "illum": 0.85,
+   "minutes": 210,
+   "ut_mid": "1883-08-21T22:27Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-26",
+   "date_julian": "1883-06-14",
+   "lmt_start": "00:14",
+   "lmt_mid": "00:54",
+   "lmt_end": "01:34",
+   "az": 124.2,
+   "alt": 14.67,
+   "sun_alt": -7.6,
+   "phase": 246.4,
+   "illum": 0.7,
+   "minutes": 82,
+   "ut_mid": "1883-06-26T00:11Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-26",
+   "date_julian": "1883-07-14",
+   "lmt_start": "23:20",
+   "lmt_mid": "00:58",
+   "lmt_end": "02:36",
+   "az": 111.7,
+   "alt": 22.74,
+   "sun_alt": -11.4,
+   "phase": 256.8,
+   "illum": 0.61,
+   "minutes": 198,
+   "ut_mid": "1883-07-26T00:15Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-18",
+   "date_julian": "1883-08-06",
+   "lmt_start": "20:30",
+   "lmt_mid": "22:16",
+   "lmt_end": "00:00",
+   "az": 148.0,
+   "alt": 19.92,
+   "sun_alt": -15.3,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 212,
+   "ut_mid": "1883-08-18T21:33Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-18",
+   "date_julian": "1883-09-06",
+   "lmt_start": "19:54",
+   "lmt_mid": "21:34",
+   "lmt_end": "23:12",
+   "az": 110.8,
+   "alt": 23.07,
+   "sun_alt": -23.8,
+   "phase": 207.5,
+   "illum": 0.94,
+   "minutes": 200,
+   "ut_mid": "1883-09-18T20:51Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-25",
+   "date_julian": "1883-06-13",
+   "lmt_start": "00:00",
+   "lmt_mid": "00:48",
+   "lmt_end": "01:34",
+   "az": 136.2,
+   "alt": 14.94,
+   "sun_alt": -7.7,
+   "phase": 233.4,
+   "illum": 0.8,
+   "minutes": 96,
+   "ut_mid": "1883-06-25T00:05Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-27",
+   "date_julian": "1883-06-15",
+   "lmt_start": "00:30",
+   "lmt_mid": "01:02",
+   "lmt_end": "01:34",
+   "az": 112.6,
+   "alt": 14.05,
+   "sun_alt": -7.4,
+   "phase": 259.5,
+   "illum": 0.59,
+   "minutes": 66,
+   "ut_mid": "1883-06-27T00:19Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-27",
+   "date_julian": "1883-09-15",
+   "lmt_start": "03:02",
+   "lmt_mid": "04:06",
+   "lmt_end": "05:10",
+   "az": 100.2,
+   "alt": 18.28,
+   "sun_alt": -14.4,
+   "phase": 313.7,
+   "illum": 0.15,
+   "minutes": 130,
+   "ut_mid": "1883-09-27T03:23Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-22",
+   "date_julian": "1883-08-10",
+   "lmt_start": "21:52",
+   "lmt_mid": "23:28",
+   "lmt_end": "01:04",
+   "az": 106.0,
+   "alt": 22.63,
+   "sun_alt": -19.7,
+   "phase": 239.8,
+   "illum": 0.75,
+   "minutes": 194,
+   "ut_mid": "1883-08-22T22:45Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-14",
+   "date_julian": "1883-09-02",
+   "lmt_start": "19:08",
+   "lmt_mid": "20:28",
+   "lmt_end": "21:46",
+   "az": 155.2,
+   "alt": 19.5,
+   "sun_alt": -15.7,
+   "phase": 151.6,
+   "illum": 0.94,
+   "minutes": 160,
+   "ut_mid": "1883-09-14T19:45Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-21",
+   "date_julian": "1883-07-09",
+   "lmt_start": "22:08",
+   "lmt_mid": "23:44",
+   "lmt_end": "01:18",
+   "az": 151.2,
+   "alt": 18.2,
+   "sun_alt": -11.2,
+   "phase": 203.3,
+   "illum": 0.96,
+   "minutes": 192,
+   "ut_mid": "1883-07-21T23:01Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-27",
+   "date_julian": "1883-07-15",
+   "lmt_start": "23:56",
+   "lmt_mid": "01:18",
+   "lmt_end": "02:38",
+   "az": 102.1,
+   "alt": 22.05,
+   "sun_alt": -10.9,
+   "phase": 270.2,
+   "illum": 0.5,
+   "minutes": 164,
+   "ut_mid": "1883-07-27T00:35Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-19",
+   "date_julian": "1883-09-07",
+   "lmt_start": "20:40",
+   "lmt_mid": "22:06",
+   "lmt_end": "23:32",
+   "az": 103.0,
+   "alt": 23.42,
+   "sun_alt": -26.7,
+   "phase": 221.7,
+   "illum": 0.87,
+   "minutes": 174,
+   "ut_mid": "1883-09-19T21:23Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-26",
+   "date_julian": "1883-09-14",
+   "lmt_start": "02:14",
+   "lmt_mid": "03:40",
+   "lmt_end": "05:06",
+   "az": 103.0,
+   "alt": 23.85,
+   "sun_alt": -17.3,
+   "phase": 301.8,
+   "illum": 0.24,
+   "minutes": 174,
+   "ut_mid": "1883-09-26T02:57Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-17",
+   "date_julian": "1883-08-05",
+   "lmt_start": "20:32",
+   "lmt_mid": "21:50",
+   "lmt_end": "23:06",
+   "az": 155.8,
+   "alt": 17.42,
+   "sun_alt": -13.2,
+   "phase": 171.3,
+   "illum": 0.99,
+   "minutes": 156,
+   "ut_mid": "1883-08-17T21:07Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-24",
+   "date_julian": "1883-08-12",
+   "lmt_start": "22:52",
+   "lmt_mid": "00:12",
+   "lmt_end": "01:30",
+   "az": 101.4,
+   "alt": 24.25,
+   "sun_alt": -20.4,
+   "phase": 253.6,
+   "illum": 0.64,
+   "minutes": 160,
+   "ut_mid": "1883-08-23T23:29Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-24",
+   "date_julian": "1883-06-12",
+   "lmt_start": "23:46",
+   "lmt_mid": "00:40",
+   "lmt_end": "01:32",
+   "az": 147.6,
+   "alt": 14.56,
+   "sun_alt": -7.9,
+   "phase": 220.6,
+   "illum": 0.88,
+   "minutes": 108,
+   "ut_mid": "1883-06-23T23:57Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-28",
+   "date_julian": "1883-09-16",
+   "lmt_start": "04:12",
+   "lmt_mid": "04:42",
+   "lmt_end": "05:12",
+   "az": 100.2,
+   "alt": 13.85,
+   "sun_alt": -10.1,
+   "phase": 325.6,
+   "illum": 0.09,
+   "minutes": 62,
+   "ut_mid": "1883-09-28T03:59Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-28",
+   "date_julian": "1883-06-16",
+   "lmt_start": "00:50",
+   "lmt_mid": "01:14",
+   "lmt_end": "01:36",
+   "az": 101.7,
+   "alt": 13.3,
+   "sun_alt": -7.0,
+   "phase": 272.7,
+   "illum": 0.48,
+   "minutes": 48,
+   "ut_mid": "1883-06-28T00:31Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-28",
+   "date_julian": "1883-07-16",
+   "lmt_start": "01:00",
+   "lmt_mid": "01:52",
+   "lmt_end": "02:42",
+   "az": 95.7,
+   "alt": 22.11,
+   "sun_alt": -9.5,
+   "phase": 283.6,
+   "illum": 0.38,
+   "minutes": 104,
+   "ut_mid": "1883-07-28T01:09Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-25",
+   "date_julian": "1883-09-13",
+   "lmt_start": "01:32",
+   "lmt_mid": "02:44",
+   "lmt_end": "03:54",
+   "az": 100.2,
+   "alt": 25.41,
+   "sun_alt": -23.1,
+   "phase": 289.2,
+   "illum": 0.34,
+   "minutes": 144,
+   "ut_mid": "1883-09-25T02:01Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-13",
+   "date_julian": "1883-09-01",
+   "lmt_start": "19:12",
+   "lmt_mid": "20:02",
+   "lmt_end": "20:52",
+   "az": 162.6,
+   "alt": 16.95,
+   "sun_alt": -12.4,
+   "phase": 138.3,
+   "illum": 0.87,
+   "minutes": 102,
+   "ut_mid": "1883-09-13T19:19Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-20",
+   "date_julian": "1883-09-08",
+   "lmt_start": "21:46",
+   "lmt_mid": "22:58",
+   "lmt_end": "00:08",
+   "az": 99.9,
+   "alt": 25.25,
+   "sun_alt": -29.9,
+   "phase": 235.8,
+   "illum": 0.78,
+   "minutes": 144,
+   "ut_mid": "1883-09-20T22:15Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-20",
+   "date_julian": "1883-07-08",
+   "lmt_start": "21:54",
+   "lmt_mid": "23:10",
+   "lmt_end": "00:24",
+   "az": 156.6,
+   "alt": 15.44,
+   "sun_alt": -10.2,
+   "phase": 190.1,
+   "illum": 0.99,
+   "minutes": 152,
+   "ut_mid": "1883-07-20T22:27Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-25",
+   "date_julian": "1883-08-13",
+   "lmt_start": "23:56",
+   "lmt_mid": "01:02",
+   "lmt_end": "02:08",
+   "az": 98.5,
+   "alt": 25.62,
+   "sun_alt": -19.7,
+   "phase": 267.2,
+   "illum": 0.52,
+   "minutes": 134,
+   "ut_mid": "1883-08-25T00:19Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-24",
+   "date_julian": "1883-09-12",
+   "lmt_start": "00:44",
+   "lmt_mid": "01:46",
+   "lmt_end": "02:48",
+   "az": 98.1,
+   "alt": 26.29,
+   "sun_alt": -27.8,
+   "phase": 276.4,
+   "illum": 0.44,
+   "minutes": 126,
+   "ut_mid": "1883-09-24T01:03Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-21",
+   "date_julian": "1883-09-09",
+   "lmt_start": "22:50",
+   "lmt_mid": "23:52",
+   "lmt_end": "00:52",
+   "az": 97.8,
+   "alt": 26.27,
+   "sun_alt": -31.3,
+   "phase": 249.7,
+   "illum": 0.67,
+   "minutes": 124,
+   "ut_mid": "1883-09-21T23:09Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-23",
+   "date_julian": "1883-09-11",
+   "lmt_start": "23:50",
+   "lmt_mid": "00:48",
+   "lmt_end": "01:46",
+   "az": 97.2,
+   "alt": 26.56,
+   "sun_alt": -30.7,
+   "phase": 263.2,
+   "illum": 0.56,
+   "minutes": 118,
+   "ut_mid": "1883-09-23T00:05Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-26",
+   "date_julian": "1883-08-14",
+   "lmt_start": "00:58",
+   "lmt_mid": "01:56",
+   "lmt_end": "02:54",
+   "az": 97.1,
+   "alt": 26.45,
+   "sun_alt": -17.3,
+   "phase": 280.6,
+   "illum": 0.41,
+   "minutes": 118,
+   "ut_mid": "1883-08-26T01:13Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-27",
+   "date_julian": "1883-08-15",
+   "lmt_start": "01:54",
+   "lmt_mid": "02:52",
+   "lmt_end": "03:50",
+   "az": 96.9,
+   "alt": 26.56,
+   "sun_alt": -13.1,
+   "phase": 293.8,
+   "illum": 0.3,
+   "minutes": 118,
+   "ut_mid": "1883-08-27T02:09Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-16",
+   "date_julian": "1883-08-04",
+   "lmt_start": "20:34",
+   "lmt_mid": "21:24",
+   "lmt_end": "22:12",
+   "az": 163.1,
+   "alt": 15.19,
+   "sun_alt": -10.8,
+   "phase": 158.1,
+   "illum": 0.96,
+   "minutes": 100,
+   "ut_mid": "1883-08-16T20:41Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-28",
+   "date_julian": "1883-08-16",
+   "lmt_start": "02:46",
+   "lmt_mid": "03:24",
+   "lmt_end": "04:02",
+   "az": 92.8,
+   "alt": 22.79,
+   "sun_alt": -10.3,
+   "phase": 306.6,
+   "illum": 0.2,
+   "minutes": 78,
+   "ut_mid": "1883-08-28T02:41Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-23",
+   "date_julian": "1883-06-11",
+   "lmt_start": "23:32",
+   "lmt_mid": "00:32",
+   "lmt_end": "01:32",
+   "az": 158.6,
+   "alt": 13.88,
+   "sun_alt": -8.0,
+   "phase": 208.0,
+   "illum": 0.94,
+   "minutes": 122,
+   "ut_mid": "1883-06-22T23:49Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-19",
+   "date_julian": "1883-07-07",
+   "lmt_start": "21:52",
+   "lmt_mid": "22:42",
+   "lmt_end": "23:32",
+   "az": 163.1,
+   "alt": 13.54,
+   "sun_alt": -9.0,
+   "phase": 177.1,
+   "illum": 1.0,
+   "minutes": 102,
+   "ut_mid": "1883-07-19T21:59Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-12",
+   "date_julian": "1883-08-31",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:36",
+   "lmt_end": "19:58",
+   "az": 169.4,
+   "alt": 14.8,
+   "sun_alt": -8.9,
+   "phase": 125.4,
+   "illum": 0.79,
+   "minutes": 46,
+   "ut_mid": "1883-09-12T18:53Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-15",
+   "date_julian": "1883-08-03",
+   "lmt_start": "20:38",
+   "lmt_mid": "20:58",
+   "lmt_end": "21:18",
+   "az": 169.9,
+   "alt": 13.45,
+   "sun_alt": -8.2,
+   "phase": 145.2,
+   "illum": 0.91,
+   "minutes": 42,
+   "ut_mid": "1883-08-15T20:15Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-22",
+   "date_julian": "1883-06-10",
+   "lmt_start": "23:14",
+   "lmt_mid": "00:00",
+   "lmt_end": "00:46",
+   "az": 163.8,
+   "alt": 12.27,
+   "sun_alt": -8.2,
+   "phase": 195.4,
+   "illum": 0.98,
+   "minutes": 94,
+   "ut_mid": "1883-06-21T23:17Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-29",
+   "date_julian": "1883-07-17",
+   "lmt_start": "02:04",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:44",
+   "az": 89.3,
+   "alt": 20.83,
+   "sun_alt": -7.6,
+   "phase": 297.0,
+   "illum": 0.27,
+   "minutes": 42,
+   "ut_mid": "1883-07-29T01:41Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-29",
+   "date_julian": "1883-06-17",
+   "lmt_start": "01:12",
+   "lmt_mid": "01:26",
+   "lmt_end": "01:38",
+   "az": 90.9,
+   "alt": 11.86,
+   "sun_alt": -6.6,
+   "phase": 286.0,
+   "illum": 0.36,
+   "minutes": 28,
+   "ut_mid": "1883-06-29T00:43Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-18",
+   "date_julian": "1883-07-06",
+   "lmt_start": "21:54",
+   "lmt_mid": "22:16",
+   "lmt_end": "22:38",
+   "az": 169.8,
+   "alt": 12.31,
+   "sun_alt": -7.4,
+   "phase": 164.5,
+   "illum": 0.98,
+   "minutes": 46,
+   "ut_mid": "1883-07-18T21:33Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-29",
+   "date_julian": "1883-08-17",
+   "lmt_start": "03:34",
+   "lmt_mid": "03:50",
+   "lmt_end": "04:04",
+   "az": 88.6,
+   "alt": 17.66,
+   "sun_alt": -7.7,
+   "phase": 319.1,
+   "illum": 0.12,
+   "minutes": 32,
+   "ut_mid": "1883-08-29T03:07Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-20",
+   "date_julian": "1883-06-08",
+   "lmt_start": "22:48",
+   "lmt_mid": "23:22",
+   "lmt_end": "23:54",
+   "az": 167.4,
+   "alt": 11.28,
+   "sun_alt": -7.8,
+   "phase": 183.0,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1883-06-20T22:39Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-19",
+   "date_julian": "1883-06-07",
+   "lmt_start": "22:30",
+   "lmt_mid": "22:46",
+   "lmt_end": "23:02",
+   "az": 171.1,
+   "alt": 11.27,
+   "sun_alt": -6.7,
+   "phase": 170.9,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1883-06-19T22:03Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Summer 1883 at Skagen: sketches for Fishermen on the Beach were made then."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 69,
+  "expected_by_chance": 33.0,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.33,
+ "confidence": "undatable"
+}

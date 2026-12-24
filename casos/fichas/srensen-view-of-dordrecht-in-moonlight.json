@@ -1,0 +1,118 @@
+{
+ "id": "srensen-view-of-dordrecht-in-moonlight",
+ "wikidata": "Q136650591",
+ "title": "View of Dordrecht in Moonlight",
+ "artist": "C. F. Sørensen",
+ "year_text": "1862",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q136650591",
+ "image": {
+  "local": "datos/img/1280/91/Q136650591.jpg",
+  "commons_file": "Carl Frederik Sørensen - Parti fra Dortrecht, måneskin - 1862.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Frederik_Sørensen_-_Parti_fra_Dortrecht,_måneskin_-_1862.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full Moon hangs beside the great church tower of Dordrecht, seen across the river past the domed Groothoofd gate. The buildings are real, but the arrangement is probably adjusted in the studio.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Round white disc with halo, moderately low, just left of the Grote Kerk tower, thin clouds; night scene, so Moon.",
+  "phase": "full"
+ },
+ "source_batch": "U02-holanda",
+ "site": {
+  "place": "On the water just north of the Groothoofdspoort, Dordrecht, looking south-south-west",
+  "observer": {
+   "lat": 51.8208,
+   "lon": 4.671,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Relative positions of Groothoofdspoort dome (left) and Grote Kerk tower (right); the view is partly recomposed",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/276188106",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   862
+  ],
+  "target": {
+   "x": 716.0,
+   "y": 391.0
+  },
+  "horizon_y": 595.0,
+  "azimuth": 222,
+  "azimuth_err": 22,
+  "how": "Moon slightly left of the Grote Kerk tower, whose bearing from the assumed spot is about 225 deg; assumption",
+  "altitude": 7,
+  "altitude_err": 4,
+  "landmarks": [
+   {
+    "name": "Groothoofdspoort dome",
+    "x": 295.0,
+    "lat": 51.81959,
+    "lon": 4.67028,
+    "source": "https://www.openstreetmap.org/way/276188106"
+   },
+   {
+    "name": "Grote Kerk tower",
+    "x": 788.0,
+    "lat": 51.81417,
+    "lon": 4.66,
+    "source": "https://en.wikipedia.org/wiki/Grote_Kerk,_Dordrecht"
+   }
+  ]
+ },
+ "window": {
+  "start": "1850-01-01",
+  "end": "1862-12-31",
+  "why": "Painting dated 1862; no documented Dordrecht stay found. Start is an assumption (Sorensen travelled abroad almost every year).",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q136650591",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://loebdanishartcollection.com/artists-pdf/CARL_FREDERIK_SORENSEN.pdf",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Calm water, boats and people on the quay; no season indicator",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No document placing the artist in Dordrecht",
+  "Water in front of the church does not match the real street plan well, so direction is soft",
+  "Start of window is assumed"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Grote_Kerk,_Dordrecht",
+   "what_it_supports": "church coordinates"
+  },
+  {
+   "url": "https://loebdanishartcollection.com/artists-pdf/CARL_FREDERIK_SORENSEN.pdf",
+   "what_it_supports": "frequent travel abroad (per search result)"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/276188106",
+   "what_it_supports": "gate coordinates"
+  }
+ ],
+ "why_undatable": "The gate and the great church are Dordrecht, but the river between them has been rearranged. No document says when Sørensen was there, and more than 500 nights fit.",
+ "artist_dates": "1818-1879",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

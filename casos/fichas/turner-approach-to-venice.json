@@ -1,0 +1,89 @@
+{
+ "id": "turner-approach-to-venice",
+ "wikidata": null,
+ "title": "Approach to Venice",
+ "artist": "Joseph Mallord William Turner",
+ "year_text": "1844 (exhibited at the Royal Academy)",
+ "museum": "National Gallery of Art, Washington",
+ "page_url": "https://www.nga.gov/artworks/117-approach-venice",
+ "image": {
+  "local": "datos/img/m/nga117.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "National Gallery of Art, Washington, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Turner built this dreamlike view of Venice in London in 1844, apparently adding the Moon for effect. It is not a record of a particular sky.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Pale glowing disc low on the left with a reflection, in a hazy sunset-like light; Tate calls it a full Moon. A studio painting made in London years after the visit, with a generalised skyline, and Tate's 1840 watercolour of the same motif is not reported to have a Moon."
+ },
+ "source_batch": "V01-lunas-lugar",
+ "site": {
+  "place": null,
+  "certainty": "weak",
+  "how_identified": null,
+  "sources": []
+ },
+ "view": {
+  "size": [
+   500,
+   331
+  ],
+  "target": {
+   "x": 62,
+   "y": 168
+  },
+  "horizon_y": 188,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1840-08-20",
+  "end": "1840-09-03",
+  "why": "Turner's last stay in Venice, the only window if the Moon were a memory of it; this is not evidence that the oil records any evening",
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/tour-of-venice-austria-and-southern-germany-r1197096",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Related watercolour of 1840 (Tate D32153) shows boats and skyline; twin sails stand where the oil has the Moon",
+   "source": "https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-the-approach-to-venice-r1196454",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "A Moon seen in 1840 and remembered cannot be ruled out",
+  "Sources disagree or speculate on the direction of view"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-the-approach-to-venice-r1196454",
+   "what_it_supports": "Watercolour, full Moon in the oil, exhibition 1844"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/tour-of-venice-austria-and-southern-germany-r1197096",
+   "what_it_supports": "In Venice 20 August to 3 September 1840"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Approach_to_Venice",
+   "what_it_supports": "Royal Academy 1844, Byron lines"
+  }
+ ],
+ "why_undatable": "Turner painted it in London four years after his last trip, with verses about a rising Moon and a sinking Sun.",
+ "artist_dates": "1775-1851",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

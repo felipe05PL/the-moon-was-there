@@ -1,0 +1,84 @@
+{
+ "id": "american-point-judith-rhode-island",
+ "wikidata": null,
+ "title": "Point Judith, Rhode Island",
+ "artist": "Martin Johnson Heade",
+ "year_text": "1867–68",
+ "museum": "Cleveland Museum of Art",
+ "page_url": "https://www.clevelandart.org/art/1970.161",
+ "image": {
+  "local": "datos/img/1280/67/cma144967.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Cleveland Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Heade paints moonlight breaking through clouds over a quiet Rhode Island cove. Neither the spot nor the direction can be fixed, and no document narrows the night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Veiled whitish disc in broken night cloud with a glitter path on the sea: the Moon.",
+  "phase": null
+ },
+ "source_batch": "U03-america-costa",
+ "site": {
+  "place": "Shore of the Point Judith peninsula, Rhode Island (possibly Scarborough side looking south)",
+  "observer": {
+   "lat": 41.39,
+   "lon": -71.47,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; the cove with open sea at left and low land to the right could fit a view southward from the east shore. assumption",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1600,
+   890
+  ],
+  "target": {
+   "x": 910,
+   "y": 168
+  },
+  "horizon_y": 505,
+  "azimuth": 180,
+  "azimuth_err": 70,
+  "how": "assumption: a southward view along the peninsula, or westward from its western side; no identifiable landmark",
+  "altitude": 12,
+  "altitude_err": 6
+ },
+ "window": {
+  "start": "1858-01-01",
+  "end": "1868-12-31",
+  "why": "Museum date 1867-68; no dated sketch or visit was found, so the start is a generous assumption",
+  "sources": [
+   {
+    "url": "https://openaccess-api.clevelandart.org/api/artworks/144967",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "No landmark",
+  "No documented visit or sketch found",
+  "Composed studio nocturne",
+  "Moon phase not readable"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://openaccess-api.clevelandart.org/api/artworks/144967",
+   "what_it_supports": "date, description, signature"
+  },
+  {
+   "url": "https://www.clevelandart.org/art/1970.161",
+   "what_it_supports": "catalogue page"
+  }
+ ],
+ "why_undatable": "Waves, rocks and clouds. There is no lighthouse or headland to give the direction.",
+ "artist_dates": "1819-1904",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

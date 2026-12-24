@@ -1,0 +1,109 @@
+{
+ "id": "edelfelt-villa-at-haikko-in-the-moonlight",
+ "wikidata": "Q20782401",
+ "title": "Villa at Haikko in the Moonlight",
+ "artist": "Albert Edelfelt",
+ "year_text": "1880",
+ "museum": "Finnish National Gallery (A III 1966)",
+ "page_url": "https://edelfelt.sls.fi/konstverk/801/villan-pa-haiko-i-mansken/",
+ "image": {
+  "local": "datos/img/500/01/Q20782401.jpg",
+  "commons_file": "Albert Edelfelt - Villa at Haikko in the Moonlight - A III 1966 - Finnish National Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Villa_at_Haikko_in_the_Moonlight_-_A_III_1966_-_Finnish_National_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Finnish National Gallery (A III 1966), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A small oil sketch of the Moon over the bay below Edelfelt's family summer villa near Porvoo. His sister remembered it as painted in late summer 1880.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Pale, slightly blurred disc among drifting clouds at upper left, lighting the bay; windows lit, trees in full leaf.",
+  "phase": null
+ },
+ "source_batch": "V04-skagen-oeste",
+ "site": {
+  "place": "Shore below the Edelfelt summer villa at Haikko, Porvoo",
+  "observer": {
+   "lat": 60.348,
+   "lon": 25.622,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title and Hintze's description (villa at right, bay below at left); coordinates are approximate, from the street Edelfeltinpolku",
+  "sources": [
+   {
+    "url": "https://edelfelt.sls.fi/konstverk/801/villan-pa-haiko-i-mansken/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   386
+  ],
+  "target": {
+   "x": 42,
+   "y": 47
+  },
+  "horizon_y": 206,
+  "azimuth": 140,
+  "azimuth_err": 40,
+  "how": "The villa stands on the west side of the Haikko bay; with water on the left and land on the right the painter looks roughly south, and the Moon is at the left edge (south-east). Assumed geometry, no landmark.",
+  "altitude": 18,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1880-08-01",
+  "end": "1880-09-30",
+  "why": "Painted at Haikko in late summer 1880 according to Berta Edelfelt (reported by the SLS catalogue); he was still writing from Paris on 29 June.",
+  "sources": [
+   {
+    "url": "https://edelfelt.sls.fi/konstverk/801/villan-pa-haiko-i-mansken/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "'Målad på Haiko sensommaren 1880' (Berta Edelfelt's account).",
+   "source": "https://edelfelt.sls.fi/konstverk/801/villan-pa-haiko-i-mansken/",
+   "supports": {
+    "months": [
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Green grass and dense foliage.",
+   "source": null,
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewing direction inferred from the shore layout",
+  "No landmark",
+  "Late-summer date is a later family recollection"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://edelfelt.sls.fi/konstverk/801/villan-pa-haiko-i-mansken/",
+   "what_it_supports": "description, late summer 1880, size"
+  }
+ ],
+ "why_undatable": "Edelfelt painted the family's summer house at Haikko in the late summer of 1880, according to his sister. The Moon is a blur in the clouds, so we cannot tell its phase, and 17 nights fit.",
+ "artist_dates": "1854-1905",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

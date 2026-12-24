@@ -1,0 +1,649 @@
+{
+ "id": "gogh-olive-trees",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 43.7776,
+  "lon": 4.8347,
+  "start": "1889-11-01",
+  "end": "1889-11-30",
+  "body": "sun",
+  "az": 215,
+  "az_tol": 50,
+  "alt": [
+   0,
+   60
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 30,
+ "n_after_clues": 30,
+ "lunations": [
+  [
+   "1889-11-01",
+   "1889-11-02",
+   "1889-11-03",
+   "1889-11-04",
+   "1889-11-05",
+   "1889-11-06",
+   "1889-11-07",
+   "1889-11-08",
+   "1889-11-09",
+   "1889-11-10",
+   "1889-11-11",
+   "1889-11-12",
+   "1889-11-13",
+   "1889-11-14",
+   "1889-11-15",
+   "1889-11-16",
+   "1889-11-17",
+   "1889-11-18",
+   "1889-11-19",
+   "1889-11-20",
+   "1889-11-21",
+   "1889-11-22",
+   "1889-11-23",
+   "1889-11-24",
+   "1889-11-25",
+   "1889-11-26",
+   "1889-11-27",
+   "1889-11-28",
+   "1889-11-29",
+   "1889-11-30"
+  ]
+ ],
+ "runs": [
+  [
+   "1889-11-01",
+   "1889-11-30",
+   30
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1889-11-01",
+   "date_julian": "1889-10-20",
+   "lmt_start": "10:52",
+   "lmt_mid": "13:50",
+   "lmt_end": "16:48",
+   "az": 214.0,
+   "alt": 24.91,
+   "sun_alt": 24.9,
+   "phase": 105.6,
+   "illum": 0.63,
+   "minutes": 358,
+   "ut_mid": "1889-11-01T13:30Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-02",
+   "date_julian": "1889-10-21",
+   "lmt_start": "10:52",
+   "lmt_mid": "13:50",
+   "lmt_end": "16:46",
+   "az": 213.8,
+   "alt": 24.62,
+   "sun_alt": 24.6,
+   "phase": 118.3,
+   "illum": 0.74,
+   "minutes": 356,
+   "ut_mid": "1889-11-02T13:30Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-03",
+   "date_julian": "1889-10-22",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:48",
+   "lmt_end": "16:46",
+   "az": 213.2,
+   "alt": 24.53,
+   "sun_alt": 24.5,
+   "phase": 130.7,
+   "illum": 0.83,
+   "minutes": 358,
+   "ut_mid": "1889-11-03T13:28Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-04",
+   "date_julian": "1889-10-23",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:48",
+   "lmt_end": "16:44",
+   "az": 213.0,
+   "alt": 24.26,
+   "sun_alt": 24.3,
+   "phase": 143.1,
+   "illum": 0.9,
+   "minutes": 356,
+   "ut_mid": "1889-11-04T13:28Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-05",
+   "date_julian": "1889-10-24",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:46",
+   "lmt_end": "16:42",
+   "az": 212.4,
+   "alt": 24.18,
+   "sun_alt": 24.2,
+   "phase": 155.2,
+   "illum": 0.95,
+   "minutes": 354,
+   "ut_mid": "1889-11-05T13:26Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-06",
+   "date_julian": "1889-10-25",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:46",
+   "lmt_end": "16:42",
+   "az": 212.3,
+   "alt": 23.91,
+   "sun_alt": 23.9,
+   "phase": 167.1,
+   "illum": 0.99,
+   "minutes": 354,
+   "ut_mid": "1889-11-06T13:26Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-07",
+   "date_julian": "1889-10-26",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:46",
+   "lmt_end": "16:40",
+   "az": 212.1,
+   "alt": 23.64,
+   "sun_alt": 23.6,
+   "phase": 178.7,
+   "illum": 1.0,
+   "minutes": 352,
+   "ut_mid": "1889-11-07T13:26Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-08",
+   "date_julian": "1889-10-27",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:46",
+   "lmt_end": "16:40",
+   "az": 212.0,
+   "alt": 23.38,
+   "sun_alt": 23.4,
+   "phase": 190.2,
+   "illum": 0.99,
+   "minutes": 352,
+   "ut_mid": "1889-11-08T13:26Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-09",
+   "date_julian": "1889-10-28",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:44",
+   "lmt_end": "16:38",
+   "az": 211.4,
+   "alt": 23.32,
+   "sun_alt": 23.3,
+   "phase": 201.4,
+   "illum": 0.97,
+   "minutes": 350,
+   "ut_mid": "1889-11-09T13:24Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-10",
+   "date_julian": "1889-10-29",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:44",
+   "lmt_end": "16:36",
+   "az": 211.2,
+   "alt": 23.07,
+   "sun_alt": 23.1,
+   "phase": 212.4,
+   "illum": 0.92,
+   "minutes": 348,
+   "ut_mid": "1889-11-10T13:24Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-11",
+   "date_julian": "1889-10-30",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:44",
+   "lmt_end": "16:36",
+   "az": 211.1,
+   "alt": 22.83,
+   "sun_alt": 22.8,
+   "phase": 223.3,
+   "illum": 0.86,
+   "minutes": 348,
+   "ut_mid": "1889-11-11T13:24Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-12",
+   "date_julian": "1889-10-31",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:42",
+   "lmt_end": "16:34",
+   "az": 210.5,
+   "alt": 22.77,
+   "sun_alt": 22.8,
+   "phase": 234.1,
+   "illum": 0.79,
+   "minutes": 346,
+   "ut_mid": "1889-11-12T13:22Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-13",
+   "date_julian": "1889-11-01",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:42",
+   "lmt_end": "16:34",
+   "az": 210.3,
+   "alt": 22.54,
+   "sun_alt": 22.5,
+   "phase": 244.9,
+   "illum": 0.71,
+   "minutes": 346,
+   "ut_mid": "1889-11-13T13:22Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-14",
+   "date_julian": "1889-11-02",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:42",
+   "lmt_end": "16:32",
+   "az": 210.2,
+   "alt": 22.32,
+   "sun_alt": 22.3,
+   "phase": 255.7,
+   "illum": 0.62,
+   "minutes": 344,
+   "ut_mid": "1889-11-14T13:22Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-15",
+   "date_julian": "1889-11-03",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:42",
+   "lmt_end": "16:32",
+   "az": 210.0,
+   "alt": 22.1,
+   "sun_alt": 22.1,
+   "phase": 266.7,
+   "illum": 0.53,
+   "minutes": 344,
+   "ut_mid": "1889-11-15T13:22Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-16",
+   "date_julian": "1889-11-04",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:40",
+   "lmt_end": "16:30",
+   "az": 209.4,
+   "alt": 22.06,
+   "sun_alt": 22.1,
+   "phase": 277.8,
+   "illum": 0.43,
+   "minutes": 342,
+   "ut_mid": "1889-11-16T13:20Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-17",
+   "date_julian": "1889-11-05",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:40",
+   "lmt_end": "16:30",
+   "az": 209.3,
+   "alt": 21.85,
+   "sun_alt": 21.9,
+   "phase": 289.3,
+   "illum": 0.33,
+   "minutes": 342,
+   "ut_mid": "1889-11-17T13:20Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-18",
+   "date_julian": "1889-11-06",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:40",
+   "lmt_end": "16:30",
+   "az": 209.1,
+   "alt": 21.65,
+   "sun_alt": 21.7,
+   "phase": 301.2,
+   "illum": 0.24,
+   "minutes": 342,
+   "ut_mid": "1889-11-18T13:20Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-19",
+   "date_julian": "1889-11-07",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:40",
+   "lmt_end": "16:28",
+   "az": 209.0,
+   "alt": 21.46,
+   "sun_alt": 21.5,
+   "phase": 313.5,
+   "illum": 0.16,
+   "minutes": 340,
+   "ut_mid": "1889-11-19T13:20Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-20",
+   "date_julian": "1889-11-08",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:40",
+   "lmt_end": "16:28",
+   "az": 208.8,
+   "alt": 21.27,
+   "sun_alt": 21.3,
+   "phase": 326.2,
+   "illum": 0.08,
+   "minutes": 340,
+   "ut_mid": "1889-11-20T13:20Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-21",
+   "date_julian": "1889-11-09",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:38",
+   "lmt_end": "16:26",
+   "az": 208.2,
+   "alt": 21.26,
+   "sun_alt": 21.3,
+   "phase": 339.4,
+   "illum": 0.03,
+   "minutes": 338,
+   "ut_mid": "1889-11-21T13:18Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-22",
+   "date_julian": "1889-11-10",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:38",
+   "lmt_end": "16:26",
+   "az": 208.1,
+   "alt": 21.08,
+   "sun_alt": 21.1,
+   "phase": 352.9,
+   "illum": 0.0,
+   "minutes": 338,
+   "ut_mid": "1889-11-22T13:18Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-23",
+   "date_julian": "1889-11-11",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:38",
+   "lmt_end": "16:26",
+   "az": 207.9,
+   "alt": 20.91,
+   "sun_alt": 20.9,
+   "phase": 6.7,
+   "illum": 0.0,
+   "minutes": 338,
+   "ut_mid": "1889-11-23T13:18Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-24",
+   "date_julian": "1889-11-12",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:38",
+   "lmt_end": "16:24",
+   "az": 207.8,
+   "alt": 20.75,
+   "sun_alt": 20.7,
+   "phase": 20.6,
+   "illum": 0.03,
+   "minutes": 336,
+   "ut_mid": "1889-11-24T13:18Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-25",
+   "date_julian": "1889-11-13",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:38",
+   "lmt_end": "16:24",
+   "az": 207.6,
+   "alt": 20.59,
+   "sun_alt": 20.6,
+   "phase": 34.4,
+   "illum": 0.09,
+   "minutes": 336,
+   "ut_mid": "1889-11-25T13:18Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-26",
+   "date_julian": "1889-11-14",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:38",
+   "lmt_end": "16:24",
+   "az": 207.5,
+   "alt": 20.44,
+   "sun_alt": 20.4,
+   "phase": 48.2,
+   "illum": 0.17,
+   "minutes": 336,
+   "ut_mid": "1889-11-26T13:18Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-27",
+   "date_julian": "1889-11-15",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:38",
+   "lmt_end": "16:24",
+   "az": 207.3,
+   "alt": 20.3,
+   "sun_alt": 20.3,
+   "phase": 61.7,
+   "illum": 0.26,
+   "minutes": 336,
+   "ut_mid": "1889-11-27T13:18Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-28",
+   "date_julian": "1889-11-16",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:36",
+   "lmt_end": "16:22",
+   "az": 206.7,
+   "alt": 20.33,
+   "sun_alt": 20.3,
+   "phase": 74.9,
+   "illum": 0.37,
+   "minutes": 334,
+   "ut_mid": "1889-11-28T13:16Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-29",
+   "date_julian": "1889-11-17",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:36",
+   "lmt_end": "16:22",
+   "az": 206.6,
+   "alt": 20.2,
+   "sun_alt": 20.2,
+   "phase": 87.8,
+   "illum": 0.48,
+   "minutes": 334,
+   "ut_mid": "1889-11-29T13:16Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-11-30",
+   "date_julian": "1889-11-18",
+   "lmt_start": "10:50",
+   "lmt_mid": "13:36",
+   "lmt_end": "16:22",
+   "az": 206.4,
+   "alt": 20.07,
+   "sun_alt": 20.1,
+   "phase": 100.4,
+   "illum": 0.59,
+   "minutes": 334,
+   "ut_mid": "1889-11-30T13:16Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 31,
+  "expected_by_chance": 29.0,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.08,
+ "confidence": "undatable"
+}

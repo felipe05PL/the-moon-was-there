@@ -1,0 +1,92 @@
+{
+ "id": "gil-moon-light-effect-in-bayona",
+ "wikidata": "Q96654360",
+ "title": "Moonlight Effect in Bayona",
+ "artist": "Guillermo Gómez Gil",
+ "year_text": "1897",
+ "museum": "",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/1280/60/Q96654360.jpg",
+  "commons_file": "Guillermo Gómez Gil - Efecto de luna en Bayona (ca.1897).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Guillermo_Gómez_Gil_-_Efecto_de_luna_en_Bayona_(ca.1897).jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Moonlight on the sea beside old castle walls, said to be Baiona in Galicia. The view looks like a romantic studio arrangement, so it cannot be tied to a compass direction.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright disc almost hidden behind the edge of a cloud, silver glitter path on the water; night, lamps and a lighthouse lit. Moon, not Sun.",
+  "phase": null
+ },
+ "source_batch": "V05-soles",
+ "site": {
+  "place": "Shore at Baiona (Pontevedra), by the Monterreal fortress",
+  "observer": {
+   "lat": 42.123,
+   "lon": -8.845,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Only from the title and the walls with round sentry boxes; the layout (castle left, open water under the Moon, lit harbour and hills right) could not be matched to a real spot.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   784
+  ],
+  "target": {
+   "x": 540.0,
+   "y": 76.0
+  },
+  "horizon_y": 355.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1890-01-01",
+  "end": "1897-12-31",
+  "why": "Dated about 1897 by the file title; a different, larger moonlight by him inscribed 'Bayona de Vigo' entered the state collection in 1897.",
+  "sources": [
+   {
+    "url": "https://www.museodelprado.es/en/the-collection/art-work/a-moon-effect/2f8bf63c-f1c6-401e-8801-fc9512336aac",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "A separate 150 x 277 cm 'Moon effect' inscribed 'G. Gomez Gil / Bayona de Vigo' was bought from the painter in 1897 (Prado record, seen in search results only); it shows he worked on this motif then.",
+   "source": "https://www.museodelprado.es/en/the-collection/art-work/a-moon-effect/2f8bf63c-f1c6-401e-8801-fc9512336aac",
+   "supports": {
+    "before": "1897-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No reliable direction: from the town beach Monterreal on the left would mean looking north, where the Moon never is",
+  "Castle looks like a ruin, unlike the maintained fortress",
+  "Lighthouse and hills at right not identified",
+  "May be a composed scene"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.museodelprado.es/en/the-collection/art-work/a-moon-effect/2f8bf63c-f1c6-401e-8801-fc9512336aac",
+   "what_it_supports": "Other version, 1897, inscription Bayona de Vigo"
+  }
+ ],
+ "why_undatable": "A Moon in the clouds over a castle by the sea. The shore does not match the real Baiona.",
+ "artist_dates": "1862-1942",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

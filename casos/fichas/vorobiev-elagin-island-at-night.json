@@ -1,0 +1,91 @@
+{
+ "id": "vorobiev-elagin-island-at-night",
+ "wikidata": null,
+ "title": "Yelagin Island at Night",
+ "artist": "Maxim Vorobiev",
+ "year_text": "1820",
+ "museum": "State Russian Museum, inv. R-13117",
+ "page_url": "https://rusmuseumvrm.ru/data/collections/drawings/r_13117/index.php?lang=en",
+ "image": {
+  "local": "datos/img/500/99/wa0005_11899.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "State Russian Museum, inv. R-13117, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A summer moon over the water by Elagin Island in St Petersburg. The viewpoint and so the compass direction of the Moon could not be identified.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright disc in a blue gap between clouds, with a broad glitter on the water below it. Looks full or nearly full."
+ },
+ "source_batch": "U09-rusia",
+ "site": {
+  "place": "Bank of one of the Neva arms facing Elagin Island, St Petersburg",
+  "certainty": "weak",
+  "how_identified": "Title only; the buildings among the trees could not be matched to Elagin Palace or its pavilions",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 115,
+   "y": 82
+  },
+  "horizon_y": 165,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1817-01-01",
+  "end": "1823-12-31",
+  "why": "Museum dates the watercolour to the late 1810s or early 1820s (not 1820 exactly). Russian dates of this period are Julian (add 12 days in the 19th century for Gregorian).",
+  "sources": [
+   {
+    "url": "https://rusmuseumvrm.ru/data/collections/drawings/r_13117/index.php?lang=en",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewpoint unidentified, no direction",
+  "Palace was rebuilt 1818-1822, buildings not recognisable in the thumbnail",
+  "Squashed thumbnail; true size 20.3 x 30.2 cm"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://rusmuseumvrm.ru/data/collections/drawings/r_13117/index.php?lang=en",
+   "what_it_supports": "catalogue: date range, size, technique"
+  }
+ ],
+ "why_undatable": "A full Moon over the trees of Yelagin Island. We could not find the bank he stood on.",
+ "artist_dates": "1787-1855",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

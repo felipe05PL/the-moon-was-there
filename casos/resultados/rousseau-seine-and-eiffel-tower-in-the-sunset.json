@@ -1,0 +1,7135 @@
+{
+ "id": "rousseau-seine-and-eiffel-tower-in-the-sunset",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 48.8636,
+  "lon": 2.31,
+  "start": "1909-09-01",
+  "end": "1910-09-02",
+  "body": "sun",
+  "az": 252.8,
+  "az_tol": 21.503720608304036,
+  "alt": [
+   0.673758467529467,
+   52.526241532470536
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 252.8,
+  "alt": 26.6,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.0,
+  "scale_px_per_deg": 3.91,
+  "field_of_view_deg": 59.4,
+  "residuals_deg": [
+   -0.0,
+   -0.0
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 367,
+ "n_after_clues": 93,
+ "lunations": [
+  [
+   "1909-09-01",
+   "1909-09-02",
+   "1909-09-03",
+   "1909-09-04",
+   "1909-09-05",
+   "1909-09-06",
+   "1909-09-07",
+   "1909-09-08",
+   "1909-09-09",
+   "1909-09-10",
+   "1909-09-11",
+   "1909-09-12",
+   "1909-09-13",
+   "1909-09-14",
+   "1909-09-15",
+   "1909-09-16",
+   "1909-09-17",
+   "1909-09-18",
+   "1909-09-19",
+   "1909-09-20",
+   "1909-09-21",
+   "1909-09-22",
+   "1909-09-23",
+   "1909-09-24",
+   "1909-09-25",
+   "1909-09-26",
+   "1909-09-27",
+   "1909-09-28",
+   "1909-09-29",
+   "1909-09-30",
+   "1909-10-01",
+   "1909-10-02",
+   "1909-10-03",
+   "1909-10-04",
+   "1909-10-05",
+   "1909-10-06",
+   "1909-10-07",
+   "1909-10-08",
+   "1909-10-09",
+   "1909-10-10",
+   "1909-10-11",
+   "1909-10-12",
+   "1909-10-13",
+   "1909-10-14",
+   "1909-10-15",
+   "1909-10-16",
+   "1909-10-17",
+   "1909-10-18",
+   "1909-10-19",
+   "1909-10-20",
+   "1909-10-21",
+   "1909-10-22",
+   "1909-10-23",
+   "1909-10-24",
+   "1909-10-25",
+   "1909-10-26",
+   "1909-10-27",
+   "1909-10-28",
+   "1909-10-29",
+   "1909-10-30",
+   "1909-10-31",
+   "1909-11-01",
+   "1909-11-02",
+   "1909-11-03",
+   "1909-11-04",
+   "1909-11-05",
+   "1909-11-06",
+   "1909-11-07",
+   "1909-11-08",
+   "1909-11-09",
+   "1909-11-10",
+   "1909-11-11",
+   "1909-11-12",
+   "1909-11-13",
+   "1909-11-14",
+   "1909-11-15",
+   "1909-11-16",
+   "1909-11-17",
+   "1909-11-18",
+   "1909-11-19",
+   "1909-11-20",
+   "1909-11-21",
+   "1909-11-22",
+   "1909-11-23",
+   "1909-11-24",
+   "1909-11-25",
+   "1909-11-26",
+   "1909-11-27",
+   "1909-11-28",
+   "1909-11-29",
+   "1909-11-30"
+  ],
+  [
+   "1910-09-01",
+   "1910-09-02"
+  ]
+ ],
+ "runs": [
+  [
+   "1909-09-01",
+   "1909-11-30",
+   91
+  ],
+  [
+   "1910-09-01",
+   "1910-09-02",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1909-09-01",
+   "date_julian": "1909-08-19",
+   "lmt_start": "14:34",
+   "lmt_mid": "16:14",
+   "lmt_end": "17:52",
+   "az": 255.0,
+   "alt": 23.62,
+   "sun_alt": 23.6,
+   "phase": 200.7,
+   "illum": 0.97,
+   "minutes": 200,
+   "ut_mid": "1909-09-01T16:04Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-09-01",
+   "date_julian": "1910-08-19",
+   "lmt_start": "14:34",
+   "lmt_mid": "16:14",
+   "lmt_end": "17:52",
+   "az": 255.1,
+   "alt": 23.7,
+   "sun_alt": 23.7,
+   "phase": 334.7,
+   "illum": 0.05,
+   "minutes": 200,
+   "ut_mid": "1910-09-01T16:04Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-02",
+   "date_julian": "1909-08-20",
+   "lmt_start": "14:34",
+   "lmt_mid": "16:14",
+   "lmt_end": "17:54",
+   "az": 254.8,
+   "alt": 23.29,
+   "sun_alt": 23.3,
+   "phase": 214.8,
+   "illum": 0.91,
+   "minutes": 202,
+   "ut_mid": "1909-09-02T16:04Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-09-02",
+   "date_julian": "1910-08-20",
+   "lmt_start": "14:34",
+   "lmt_mid": "16:14",
+   "lmt_end": "17:54",
+   "az": 254.9,
+   "alt": 23.37,
+   "sun_alt": 23.4,
+   "phase": 347.0,
+   "illum": 0.01,
+   "minutes": 202,
+   "ut_mid": "1910-09-02T16:04Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-03",
+   "date_julian": "1909-08-21",
+   "lmt_start": "14:34",
+   "lmt_mid": "16:14",
+   "lmt_end": "17:54",
+   "az": 254.7,
+   "alt": 22.96,
+   "sun_alt": 23.0,
+   "phase": 228.7,
+   "illum": 0.83,
+   "minutes": 202,
+   "ut_mid": "1909-09-03T16:04Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-04",
+   "date_julian": "1909-08-22",
+   "lmt_start": "14:36",
+   "lmt_mid": "16:16",
+   "lmt_end": "17:56",
+   "az": 254.9,
+   "alt": 22.31,
+   "sun_alt": 22.3,
+   "phase": 242.2,
+   "illum": 0.73,
+   "minutes": 202,
+   "ut_mid": "1909-09-04T16:06Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-05",
+   "date_julian": "1909-08-23",
+   "lmt_start": "14:36",
+   "lmt_mid": "16:16",
+   "lmt_end": "17:56",
+   "az": 254.7,
+   "alt": 21.97,
+   "sun_alt": 22.0,
+   "phase": 255.4,
+   "illum": 0.63,
+   "minutes": 202,
+   "ut_mid": "1909-09-05T16:06Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-06",
+   "date_julian": "1909-08-24",
+   "lmt_start": "14:36",
+   "lmt_mid": "16:18",
+   "lmt_end": "17:58",
+   "az": 254.9,
+   "alt": 21.32,
+   "sun_alt": 21.3,
+   "phase": 268.1,
+   "illum": 0.52,
+   "minutes": 204,
+   "ut_mid": "1909-09-06T16:08Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-07",
+   "date_julian": "1909-08-25",
+   "lmt_start": "14:38",
+   "lmt_mid": "16:18",
+   "lmt_end": "17:58",
+   "az": 254.7,
+   "alt": 20.98,
+   "sun_alt": 21.0,
+   "phase": 280.5,
+   "illum": 0.41,
+   "minutes": 202,
+   "ut_mid": "1909-09-07T16:08Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-08",
+   "date_julian": "1909-08-26",
+   "lmt_start": "14:38",
+   "lmt_mid": "16:20",
+   "lmt_end": "18:00",
+   "az": 254.9,
+   "alt": 20.32,
+   "sun_alt": 20.3,
+   "phase": 292.5,
+   "illum": 0.31,
+   "minutes": 204,
+   "ut_mid": "1909-09-08T16:10Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-09",
+   "date_julian": "1909-08-27",
+   "lmt_start": "14:38",
+   "lmt_mid": "16:20",
+   "lmt_end": "18:00",
+   "az": 254.8,
+   "alt": 19.97,
+   "sun_alt": 20.0,
+   "phase": 304.3,
+   "illum": 0.22,
+   "minutes": 204,
+   "ut_mid": "1909-09-09T16:10Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-10",
+   "date_julian": "1909-08-28",
+   "lmt_start": "14:38",
+   "lmt_mid": "16:20",
+   "lmt_end": "18:02",
+   "az": 254.6,
+   "alt": 19.63,
+   "sun_alt": 19.6,
+   "phase": 315.8,
+   "illum": 0.14,
+   "minutes": 206,
+   "ut_mid": "1909-09-10T16:10Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-11",
+   "date_julian": "1909-08-29",
+   "lmt_start": "14:40",
+   "lmt_mid": "16:22",
+   "lmt_end": "18:02",
+   "az": 254.8,
+   "alt": 18.96,
+   "sun_alt": 19.0,
+   "phase": 327.2,
+   "illum": 0.08,
+   "minutes": 204,
+   "ut_mid": "1909-09-11T16:12Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-12",
+   "date_julian": "1909-08-30",
+   "lmt_start": "14:40",
+   "lmt_mid": "16:22",
+   "lmt_end": "18:04",
+   "az": 254.6,
+   "alt": 18.62,
+   "sun_alt": 18.6,
+   "phase": 338.4,
+   "illum": 0.04,
+   "minutes": 206,
+   "ut_mid": "1909-09-12T16:12Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-13",
+   "date_julian": "1909-08-31",
+   "lmt_start": "14:40",
+   "lmt_mid": "16:22",
+   "lmt_end": "18:04",
+   "az": 254.4,
+   "alt": 18.27,
+   "sun_alt": 18.3,
+   "phase": 349.5,
+   "illum": 0.01,
+   "minutes": 206,
+   "ut_mid": "1909-09-13T16:12Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-14",
+   "date_julian": "1909-09-01",
+   "lmt_start": "14:42",
+   "lmt_mid": "16:24",
+   "lmt_end": "18:06",
+   "az": 254.6,
+   "alt": 17.6,
+   "sun_alt": 17.6,
+   "phase": 0.5,
+   "illum": 0.0,
+   "minutes": 206,
+   "ut_mid": "1909-09-14T16:14Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-15",
+   "date_julian": "1909-09-02",
+   "lmt_start": "14:42",
+   "lmt_mid": "16:24",
+   "lmt_end": "18:06",
+   "az": 254.5,
+   "alt": 17.25,
+   "sun_alt": 17.2,
+   "phase": 11.4,
+   "illum": 0.01,
+   "minutes": 206,
+   "ut_mid": "1909-09-15T16:14Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-16",
+   "date_julian": "1909-09-03",
+   "lmt_start": "14:42",
+   "lmt_mid": "16:24",
+   "lmt_end": "18:04",
+   "az": 254.3,
+   "alt": 16.89,
+   "sun_alt": 16.9,
+   "phase": 22.3,
+   "illum": 0.04,
+   "minutes": 204,
+   "ut_mid": "1909-09-16T16:14Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-17",
+   "date_julian": "1909-09-04",
+   "lmt_start": "14:42",
+   "lmt_mid": "16:22",
+   "lmt_end": "18:02",
+   "az": 253.7,
+   "alt": 16.86,
+   "sun_alt": 16.9,
+   "phase": 33.1,
+   "illum": 0.08,
+   "minutes": 202,
+   "ut_mid": "1909-09-17T16:12Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-18",
+   "date_julian": "1909-09-05",
+   "lmt_start": "14:44",
+   "lmt_mid": "16:22",
+   "lmt_end": "18:00",
+   "az": 253.5,
+   "alt": 16.5,
+   "sun_alt": 16.5,
+   "phase": 44.0,
+   "illum": 0.14,
+   "minutes": 198,
+   "ut_mid": "1909-09-18T16:12Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-19",
+   "date_julian": "1909-09-06",
+   "lmt_start": "14:44",
+   "lmt_mid": "16:22",
+   "lmt_end": "17:58",
+   "az": 253.3,
+   "alt": 16.15,
+   "sun_alt": 16.1,
+   "phase": 54.9,
+   "illum": 0.21,
+   "minutes": 196,
+   "ut_mid": "1909-09-19T16:12Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-20",
+   "date_julian": "1909-09-07",
+   "lmt_start": "14:44",
+   "lmt_mid": "16:20",
+   "lmt_end": "17:56",
+   "az": 252.7,
+   "alt": 16.1,
+   "sun_alt": 16.1,
+   "phase": 66.0,
+   "illum": 0.3,
+   "minutes": 194,
+   "ut_mid": "1909-09-20T16:10Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-21",
+   "date_julian": "1909-09-08",
+   "lmt_start": "14:46",
+   "lmt_mid": "16:20",
+   "lmt_end": "17:54",
+   "az": 252.5,
+   "alt": 15.75,
+   "sun_alt": 15.7,
+   "phase": 77.3,
+   "illum": 0.39,
+   "minutes": 190,
+   "ut_mid": "1909-09-21T16:10Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-22",
+   "date_julian": "1909-09-09",
+   "lmt_start": "14:46",
+   "lmt_mid": "16:20",
+   "lmt_end": "17:52",
+   "az": 252.4,
+   "alt": 15.39,
+   "sun_alt": 15.4,
+   "phase": 88.9,
+   "illum": 0.49,
+   "minutes": 188,
+   "ut_mid": "1909-09-22T16:10Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-23",
+   "date_julian": "1909-09-10",
+   "lmt_start": "14:46",
+   "lmt_mid": "16:18",
+   "lmt_end": "17:50",
+   "az": 251.8,
+   "alt": 15.34,
+   "sun_alt": 15.3,
+   "phase": 100.8,
+   "illum": 0.59,
+   "minutes": 186,
+   "ut_mid": "1909-09-23T16:08Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-24",
+   "date_julian": "1909-09-11",
+   "lmt_start": "14:46",
+   "lmt_mid": "16:18",
+   "lmt_end": "17:48",
+   "az": 251.6,
+   "alt": 14.99,
+   "sun_alt": 15.0,
+   "phase": 113.2,
+   "illum": 0.7,
+   "minutes": 184,
+   "ut_mid": "1909-09-24T16:08Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-25",
+   "date_julian": "1909-09-12",
+   "lmt_start": "14:48",
+   "lmt_mid": "16:18",
+   "lmt_end": "17:46",
+   "az": 251.4,
+   "alt": 14.63,
+   "sun_alt": 14.6,
+   "phase": 126.1,
+   "illum": 0.79,
+   "minutes": 180,
+   "ut_mid": "1909-09-25T16:08Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-26",
+   "date_julian": "1909-09-13",
+   "lmt_start": "14:48",
+   "lmt_mid": "16:16",
+   "lmt_end": "17:44",
+   "az": 250.8,
+   "alt": 14.58,
+   "sun_alt": 14.6,
+   "phase": 139.5,
+   "illum": 0.88,
+   "minutes": 178,
+   "ut_mid": "1909-09-26T16:06Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-27",
+   "date_julian": "1909-09-14",
+   "lmt_start": "14:48",
+   "lmt_mid": "16:16",
+   "lmt_end": "17:42",
+   "az": 250.6,
+   "alt": 14.23,
+   "sun_alt": 14.2,
+   "phase": 153.3,
+   "illum": 0.95,
+   "minutes": 176,
+   "ut_mid": "1909-09-27T16:06Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-28",
+   "date_julian": "1909-09-15",
+   "lmt_start": "14:50",
+   "lmt_mid": "16:16",
+   "lmt_end": "17:40",
+   "az": 250.5,
+   "alt": 13.87,
+   "sun_alt": 13.9,
+   "phase": 167.5,
+   "illum": 0.99,
+   "minutes": 172,
+   "ut_mid": "1909-09-28T16:06Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-29",
+   "date_julian": "1909-09-16",
+   "lmt_start": "14:50",
+   "lmt_mid": "16:14",
+   "lmt_end": "17:38",
+   "az": 249.9,
+   "alt": 13.82,
+   "sun_alt": 13.8,
+   "phase": 181.8,
+   "illum": 1.0,
+   "minutes": 170,
+   "ut_mid": "1909-09-29T16:04Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-09-30",
+   "date_julian": "1909-09-17",
+   "lmt_start": "14:50",
+   "lmt_mid": "16:14",
+   "lmt_end": "17:36",
+   "az": 249.7,
+   "alt": 13.47,
+   "sun_alt": 13.5,
+   "phase": 196.1,
+   "illum": 0.98,
+   "minutes": 168,
+   "ut_mid": "1909-09-30T16:04Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-01",
+   "date_julian": "1909-09-18",
+   "lmt_start": "14:52",
+   "lmt_mid": "16:14",
+   "lmt_end": "17:34",
+   "az": 249.5,
+   "alt": 13.11,
+   "sun_alt": 13.1,
+   "phase": 210.2,
+   "illum": 0.93,
+   "minutes": 164,
+   "ut_mid": "1909-10-01T16:04Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-02",
+   "date_julian": "1909-09-19",
+   "lmt_start": "14:52",
+   "lmt_mid": "16:12",
+   "lmt_end": "17:30",
+   "az": 248.9,
+   "alt": 13.07,
+   "sun_alt": 13.1,
+   "phase": 224.0,
+   "illum": 0.86,
+   "minutes": 160,
+   "ut_mid": "1909-10-02T16:02Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-03",
+   "date_julian": "1909-09-20",
+   "lmt_start": "14:52",
+   "lmt_mid": "16:10",
+   "lmt_end": "17:28",
+   "az": 248.4,
+   "alt": 13.02,
+   "sun_alt": 13.0,
+   "phase": 237.3,
+   "illum": 0.77,
+   "minutes": 158,
+   "ut_mid": "1909-10-03T16:00Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-04",
+   "date_julian": "1909-09-21",
+   "lmt_start": "14:52",
+   "lmt_mid": "16:10",
+   "lmt_end": "17:26",
+   "az": 248.2,
+   "alt": 12.67,
+   "sun_alt": 12.7,
+   "phase": 250.2,
+   "illum": 0.67,
+   "minutes": 156,
+   "ut_mid": "1909-10-04T16:00Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-05",
+   "date_julian": "1909-09-22",
+   "lmt_start": "14:54",
+   "lmt_mid": "16:10",
+   "lmt_end": "17:24",
+   "az": 248.0,
+   "alt": 12.32,
+   "sun_alt": 12.3,
+   "phase": 262.6,
+   "illum": 0.56,
+   "minutes": 152,
+   "ut_mid": "1909-10-05T16:00Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-06",
+   "date_julian": "1909-09-23",
+   "lmt_start": "14:54",
+   "lmt_mid": "16:08",
+   "lmt_end": "17:22",
+   "az": 247.4,
+   "alt": 12.28,
+   "sun_alt": 12.3,
+   "phase": 274.6,
+   "illum": 0.46,
+   "minutes": 150,
+   "ut_mid": "1909-10-06T15:58Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-07",
+   "date_julian": "1909-09-24",
+   "lmt_start": "14:54",
+   "lmt_mid": "16:08",
+   "lmt_end": "17:20",
+   "az": 247.2,
+   "alt": 11.93,
+   "sun_alt": 11.9,
+   "phase": 286.3,
+   "illum": 0.36,
+   "minutes": 148,
+   "ut_mid": "1909-10-07T15:58Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-08",
+   "date_julian": "1909-09-25",
+   "lmt_start": "14:56",
+   "lmt_mid": "16:08",
+   "lmt_end": "17:18",
+   "az": 247.0,
+   "alt": 11.59,
+   "sun_alt": 11.6,
+   "phase": 297.7,
+   "illum": 0.27,
+   "minutes": 144,
+   "ut_mid": "1909-10-08T15:58Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-09",
+   "date_julian": "1909-09-26",
+   "lmt_start": "14:56",
+   "lmt_mid": "16:06",
+   "lmt_end": "17:16",
+   "az": 246.5,
+   "alt": 11.54,
+   "sun_alt": 11.5,
+   "phase": 308.9,
+   "illum": 0.19,
+   "minutes": 142,
+   "ut_mid": "1909-10-09T15:56Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-10",
+   "date_julian": "1909-09-27",
+   "lmt_start": "14:56",
+   "lmt_mid": "16:06",
+   "lmt_end": "17:14",
+   "az": 246.3,
+   "alt": 11.2,
+   "sun_alt": 11.2,
+   "phase": 319.9,
+   "illum": 0.12,
+   "minutes": 140,
+   "ut_mid": "1909-10-10T15:56Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-11",
+   "date_julian": "1909-09-28",
+   "lmt_start": "14:58",
+   "lmt_mid": "16:06",
+   "lmt_end": "17:12",
+   "az": 246.1,
+   "alt": 10.87,
+   "sun_alt": 10.9,
+   "phase": 330.9,
+   "illum": 0.06,
+   "minutes": 136,
+   "ut_mid": "1909-10-11T15:56Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-12",
+   "date_julian": "1909-09-29",
+   "lmt_start": "14:58",
+   "lmt_mid": "16:04",
+   "lmt_end": "17:10",
+   "az": 245.5,
+   "alt": 10.83,
+   "sun_alt": 10.8,
+   "phase": 341.8,
+   "illum": 0.03,
+   "minutes": 134,
+   "ut_mid": "1909-10-12T15:54Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-13",
+   "date_julian": "1909-09-30",
+   "lmt_start": "14:58",
+   "lmt_mid": "16:04",
+   "lmt_end": "17:08",
+   "az": 245.3,
+   "alt": 10.49,
+   "sun_alt": 10.5,
+   "phase": 352.6,
+   "illum": 0.0,
+   "minutes": 132,
+   "ut_mid": "1909-10-13T15:54Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-14",
+   "date_julian": "1909-10-01",
+   "lmt_start": "15:00",
+   "lmt_mid": "16:04",
+   "lmt_end": "17:06",
+   "az": 245.2,
+   "alt": 10.16,
+   "sun_alt": 10.2,
+   "phase": 3.5,
+   "illum": 0.0,
+   "minutes": 128,
+   "ut_mid": "1909-10-14T15:54Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-15",
+   "date_julian": "1909-10-02",
+   "lmt_start": "15:00",
+   "lmt_mid": "16:02",
+   "lmt_end": "17:04",
+   "az": 244.6,
+   "alt": 10.13,
+   "sun_alt": 10.1,
+   "phase": 14.3,
+   "illum": 0.02,
+   "minutes": 126,
+   "ut_mid": "1909-10-15T15:52Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-16",
+   "date_julian": "1909-10-03",
+   "lmt_start": "15:00",
+   "lmt_mid": "16:02",
+   "lmt_end": "17:02",
+   "az": 244.4,
+   "alt": 9.81,
+   "sun_alt": 9.8,
+   "phase": 25.3,
+   "illum": 0.05,
+   "minutes": 124,
+   "ut_mid": "1909-10-16T15:52Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-17",
+   "date_julian": "1909-10-04",
+   "lmt_start": "15:02",
+   "lmt_mid": "16:02",
+   "lmt_end": "17:00",
+   "az": 244.2,
+   "alt": 9.48,
+   "sun_alt": 9.5,
+   "phase": 36.3,
+   "illum": 0.1,
+   "minutes": 120,
+   "ut_mid": "1909-10-17T15:52Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-18",
+   "date_julian": "1909-10-05",
+   "lmt_start": "15:02",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:58",
+   "az": 243.6,
+   "alt": 9.46,
+   "sun_alt": 9.5,
+   "phase": 47.4,
+   "illum": 0.16,
+   "minutes": 118,
+   "ut_mid": "1909-10-18T15:50Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-19",
+   "date_julian": "1909-10-06",
+   "lmt_start": "15:02",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:56",
+   "az": 243.4,
+   "alt": 9.14,
+   "sun_alt": 9.1,
+   "phase": 58.8,
+   "illum": 0.24,
+   "minutes": 116,
+   "ut_mid": "1909-10-19T15:50Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-20",
+   "date_julian": "1909-10-07",
+   "lmt_start": "15:04",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:54",
+   "az": 243.3,
+   "alt": 8.83,
+   "sun_alt": 8.8,
+   "phase": 70.4,
+   "illum": 0.33,
+   "minutes": 112,
+   "ut_mid": "1909-10-20T15:50Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-21",
+   "date_julian": "1909-10-08",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:52",
+   "az": 242.7,
+   "alt": 8.81,
+   "sun_alt": 8.8,
+   "phase": 82.2,
+   "illum": 0.43,
+   "minutes": 110,
+   "ut_mid": "1909-10-21T15:48Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-22",
+   "date_julian": "1909-10-09",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:50",
+   "az": 242.5,
+   "alt": 8.51,
+   "sun_alt": 8.5,
+   "phase": 94.5,
+   "illum": 0.54,
+   "minutes": 106,
+   "ut_mid": "1909-10-22T15:48Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-23",
+   "date_julian": "1909-10-10",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:48",
+   "az": 242.3,
+   "alt": 8.2,
+   "sun_alt": 8.2,
+   "phase": 107.2,
+   "illum": 0.65,
+   "minutes": 104,
+   "ut_mid": "1909-10-23T15:48Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-24",
+   "date_julian": "1909-10-11",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:48",
+   "az": 242.1,
+   "alt": 7.91,
+   "sun_alt": 7.9,
+   "phase": 120.4,
+   "illum": 0.75,
+   "minutes": 104,
+   "ut_mid": "1909-10-24T15:48Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-25",
+   "date_julian": "1909-10-12",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:46",
+   "az": 241.9,
+   "alt": 7.61,
+   "sun_alt": 7.6,
+   "phase": 134.0,
+   "illum": 0.85,
+   "minutes": 100,
+   "ut_mid": "1909-10-25T15:48Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-26",
+   "date_julian": "1909-10-13",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:44",
+   "az": 241.4,
+   "alt": 7.61,
+   "sun_alt": 7.6,
+   "phase": 147.9,
+   "illum": 0.92,
+   "minutes": 98,
+   "ut_mid": "1909-10-26T15:46Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-27",
+   "date_julian": "1909-10-14",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:42",
+   "az": 241.2,
+   "alt": 7.32,
+   "sun_alt": 7.3,
+   "phase": 162.0,
+   "illum": 0.98,
+   "minutes": 96,
+   "ut_mid": "1909-10-27T15:46Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-28",
+   "date_julian": "1909-10-15",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:40",
+   "az": 241.0,
+   "alt": 7.04,
+   "sun_alt": 7.0,
+   "phase": 176.3,
+   "illum": 1.0,
+   "minutes": 92,
+   "ut_mid": "1909-10-28T15:46Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-29",
+   "date_julian": "1909-10-16",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:38",
+   "az": 240.4,
+   "alt": 7.05,
+   "sun_alt": 7.1,
+   "phase": 190.4,
+   "illum": 0.99,
+   "minutes": 90,
+   "ut_mid": "1909-10-29T15:44Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-30",
+   "date_julian": "1909-10-17",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:36",
+   "az": 240.2,
+   "alt": 6.78,
+   "sun_alt": 6.8,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 86,
+   "ut_mid": "1909-10-30T15:44Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-10-31",
+   "date_julian": "1909-10-18",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:34",
+   "az": 240.0,
+   "alt": 6.51,
+   "sun_alt": 6.5,
+   "phase": 217.7,
+   "illum": 0.9,
+   "minutes": 84,
+   "ut_mid": "1909-10-31T15:44Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-01",
+   "date_julian": "1909-10-19",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:32",
+   "az": 239.5,
+   "alt": 6.53,
+   "sun_alt": 6.5,
+   "phase": 230.7,
+   "illum": 0.82,
+   "minutes": 82,
+   "ut_mid": "1909-11-01T15:42Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-02",
+   "date_julian": "1909-10-20",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:32",
+   "az": 239.7,
+   "alt": 5.99,
+   "sun_alt": 6.0,
+   "phase": 243.3,
+   "illum": 0.72,
+   "minutes": 80,
+   "ut_mid": "1909-11-02T15:44Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-03",
+   "date_julian": "1909-10-21",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:30",
+   "az": 239.1,
+   "alt": 6.02,
+   "sun_alt": 6.0,
+   "phase": 255.4,
+   "illum": 0.63,
+   "minutes": 78,
+   "ut_mid": "1909-11-03T15:42Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-04",
+   "date_julian": "1909-10-22",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:28",
+   "az": 238.9,
+   "alt": 5.77,
+   "sun_alt": 5.8,
+   "phase": 267.2,
+   "illum": 0.52,
+   "minutes": 74,
+   "ut_mid": "1909-11-04T15:42Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-05",
+   "date_julian": "1909-10-23",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:26",
+   "az": 238.7,
+   "alt": 5.53,
+   "sun_alt": 5.5,
+   "phase": 278.6,
+   "illum": 0.43,
+   "minutes": 72,
+   "ut_mid": "1909-11-05T15:42Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-06",
+   "date_julian": "1909-10-24",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:24",
+   "az": 238.2,
+   "alt": 5.57,
+   "sun_alt": 5.6,
+   "phase": 289.7,
+   "illum": 0.33,
+   "minutes": 70,
+   "ut_mid": "1909-11-06T15:40Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-07",
+   "date_julian": "1909-10-25",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:24",
+   "az": 238.4,
+   "alt": 5.06,
+   "sun_alt": 5.1,
+   "phase": 300.7,
+   "illum": 0.24,
+   "minutes": 68,
+   "ut_mid": "1909-11-07T15:42Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-08",
+   "date_julian": "1909-10-26",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:22",
+   "az": 237.8,
+   "alt": 5.11,
+   "sun_alt": 5.1,
+   "phase": 311.6,
+   "illum": 0.17,
+   "minutes": 66,
+   "ut_mid": "1909-11-08T15:40Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-09",
+   "date_julian": "1909-10-27",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:20",
+   "az": 237.6,
+   "alt": 4.89,
+   "sun_alt": 4.9,
+   "phase": 322.4,
+   "illum": 0.1,
+   "minutes": 62,
+   "ut_mid": "1909-11-09T15:40Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-10",
+   "date_julian": "1909-10-28",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:18",
+   "az": 237.4,
+   "alt": 4.68,
+   "sun_alt": 4.7,
+   "phase": 333.3,
+   "illum": 0.05,
+   "minutes": 60,
+   "ut_mid": "1909-11-10T15:40Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-11",
+   "date_julian": "1909-10-29",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:18",
+   "az": 237.2,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 344.2,
+   "illum": 0.02,
+   "minutes": 58,
+   "ut_mid": "1909-11-11T15:40Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-12",
+   "date_julian": "1909-10-30",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:16",
+   "az": 237.1,
+   "alt": 4.27,
+   "sun_alt": 4.3,
+   "phase": 355.1,
+   "illum": 0.0,
+   "minutes": 56,
+   "ut_mid": "1909-11-12T15:40Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-13",
+   "date_julian": "1909-10-31",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:14",
+   "az": 236.5,
+   "alt": 4.34,
+   "sun_alt": 4.3,
+   "phase": 6.2,
+   "illum": 0.0,
+   "minutes": 54,
+   "ut_mid": "1909-11-13T15:38Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-14",
+   "date_julian": "1909-11-01",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:14",
+   "az": 236.7,
+   "alt": 3.89,
+   "sun_alt": 3.9,
+   "phase": 17.4,
+   "illum": 0.02,
+   "minutes": 52,
+   "ut_mid": "1909-11-14T15:40Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-15",
+   "date_julian": "1909-11-02",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:12",
+   "az": 236.1,
+   "alt": 3.97,
+   "sun_alt": 4.0,
+   "phase": 28.7,
+   "illum": 0.06,
+   "minutes": 50,
+   "ut_mid": "1909-11-15T15:38Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-16",
+   "date_julian": "1909-11-03",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:12",
+   "az": 236.3,
+   "alt": 3.53,
+   "sun_alt": 3.5,
+   "phase": 40.3,
+   "illum": 0.12,
+   "minutes": 48,
+   "ut_mid": "1909-11-16T15:40Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-17",
+   "date_julian": "1909-11-04",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:10",
+   "az": 235.8,
+   "alt": 3.62,
+   "sun_alt": 3.6,
+   "phase": 52.1,
+   "illum": 0.19,
+   "minutes": 46,
+   "ut_mid": "1909-11-17T15:38Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-18",
+   "date_julian": "1909-11-05",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:08",
+   "az": 235.6,
+   "alt": 3.46,
+   "sun_alt": 3.5,
+   "phase": 64.1,
+   "illum": 0.28,
+   "minutes": 42,
+   "ut_mid": "1909-11-18T15:38Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-19",
+   "date_julian": "1909-11-06",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:08",
+   "az": 235.4,
+   "alt": 3.3,
+   "sun_alt": 3.3,
+   "phase": 76.4,
+   "illum": 0.38,
+   "minutes": 42,
+   "ut_mid": "1909-11-19T15:38Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-20",
+   "date_julian": "1909-11-07",
+   "lmt_start": "15:28",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:06",
+   "az": 235.2,
+   "alt": 3.15,
+   "sun_alt": 3.1,
+   "phase": 89.0,
+   "illum": 0.49,
+   "minutes": 40,
+   "ut_mid": "1909-11-20T15:38Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-21",
+   "date_julian": "1909-11-08",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:06",
+   "az": 235.0,
+   "alt": 3.0,
+   "sun_alt": 3.0,
+   "phase": 102.0,
+   "illum": 0.6,
+   "minutes": 38,
+   "ut_mid": "1909-11-21T15:38Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-22",
+   "date_julian": "1909-11-09",
+   "lmt_start": "15:30",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:04",
+   "az": 234.9,
+   "alt": 2.87,
+   "sun_alt": 2.9,
+   "phase": 115.2,
+   "illum": 0.71,
+   "minutes": 36,
+   "ut_mid": "1909-11-22T15:38Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-23",
+   "date_julian": "1909-11-10",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:04",
+   "az": 234.7,
+   "alt": 2.74,
+   "sun_alt": 2.7,
+   "phase": 128.8,
+   "illum": 0.81,
+   "minutes": 34,
+   "ut_mid": "1909-11-23T15:38Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-24",
+   "date_julian": "1909-11-11",
+   "lmt_start": "15:32",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:02",
+   "az": 234.5,
+   "alt": 2.61,
+   "sun_alt": 2.6,
+   "phase": 142.5,
+   "illum": 0.9,
+   "minutes": 32,
+   "ut_mid": "1909-11-24T15:38Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-25",
+   "date_julian": "1909-11-12",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:02",
+   "az": 234.4,
+   "alt": 2.49,
+   "sun_alt": 2.5,
+   "phase": 156.4,
+   "illum": 0.96,
+   "minutes": 30,
+   "ut_mid": "1909-11-25T15:38Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-26",
+   "date_julian": "1909-11-13",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:00",
+   "az": 234.2,
+   "alt": 2.38,
+   "sun_alt": 2.4,
+   "phase": 170.2,
+   "illum": 0.99,
+   "minutes": 28,
+   "ut_mid": "1909-11-26T15:38Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-27",
+   "date_julian": "1909-11-14",
+   "lmt_start": "15:34",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:00",
+   "az": 234.0,
+   "alt": 2.28,
+   "sun_alt": 2.3,
+   "phase": 183.8,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1909-11-27T15:38Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-28",
+   "date_julian": "1909-11-15",
+   "lmt_start": "15:36",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:00",
+   "az": 233.8,
+   "alt": 2.18,
+   "sun_alt": 2.2,
+   "phase": 197.3,
+   "illum": 0.98,
+   "minutes": 26,
+   "ut_mid": "1909-11-28T15:38Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-29",
+   "date_julian": "1909-11-16",
+   "lmt_start": "15:36",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:58",
+   "az": 233.7,
+   "alt": 2.09,
+   "sun_alt": 2.1,
+   "phase": 210.3,
+   "illum": 0.93,
+   "minutes": 24,
+   "ut_mid": "1909-11-29T15:38Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1909-11-30",
+   "date_julian": "1909-11-17",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:58",
+   "az": 233.5,
+   "alt": 2.01,
+   "sun_alt": 2.0,
+   "phase": 223.0,
+   "illum": 0.87,
+   "minutes": 22,
+   "ut_mid": "1909-11-30T15:38Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Autumn-coloured trees"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1910-04-14",
+   "date_julian": "1910-04-01",
+   "lmt_start": "14:32",
+   "lmt_mid": "16:12",
+   "lmt_end": "17:50",
+   "az": 255.2,
+   "alt": 24.67,
+   "sun_alt": 24.7,
+   "phase": 65.9,
+   "illum": 0.3,
+   "minutes": 200,
+   "ut_mid": "1910-04-14T16:02Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-15",
+   "date_julian": "1910-04-02",
+   "lmt_start": "14:30",
+   "lmt_mid": "16:10",
+   "lmt_end": "17:48",
+   "az": 255.0,
+   "alt": 25.23,
+   "sun_alt": 25.2,
+   "phase": 78.6,
+   "illum": 0.4,
+   "minutes": 200,
+   "ut_mid": "1910-04-15T16:00Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-29",
+   "date_julian": "1910-08-16",
+   "lmt_start": "14:32",
+   "lmt_mid": "16:12",
+   "lmt_end": "17:50",
+   "az": 255.2,
+   "alt": 24.98,
+   "sun_alt": 25.0,
+   "phase": 296.8,
+   "illum": 0.27,
+   "minutes": 200,
+   "ut_mid": "1910-08-29T16:02Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-30",
+   "date_julian": "1910-08-17",
+   "lmt_start": "14:32",
+   "lmt_mid": "16:12",
+   "lmt_end": "17:50",
+   "az": 255.0,
+   "alt": 24.66,
+   "sun_alt": 24.7,
+   "phase": 309.6,
+   "illum": 0.18,
+   "minutes": 200,
+   "ut_mid": "1910-08-30T16:02Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-13",
+   "date_julian": "1910-03-31",
+   "lmt_start": "14:34",
+   "lmt_mid": "16:14",
+   "lmt_end": "17:52",
+   "az": 255.3,
+   "alt": 24.12,
+   "sun_alt": 24.1,
+   "phase": 52.7,
+   "illum": 0.2,
+   "minutes": 200,
+   "ut_mid": "1910-04-13T16:04Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-16",
+   "date_julian": "1910-04-03",
+   "lmt_start": "14:30",
+   "lmt_mid": "16:08",
+   "lmt_end": "17:46",
+   "az": 254.9,
+   "alt": 25.78,
+   "sun_alt": 25.8,
+   "phase": 91.0,
+   "illum": 0.51,
+   "minutes": 198,
+   "ut_mid": "1910-04-16T15:58Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-28",
+   "date_julian": "1910-08-15",
+   "lmt_start": "14:32",
+   "lmt_mid": "16:10",
+   "lmt_end": "17:48",
+   "az": 255.0,
+   "alt": 25.61,
+   "sun_alt": 25.6,
+   "phase": 283.8,
+   "illum": 0.38,
+   "minutes": 198,
+   "ut_mid": "1910-08-28T16:00Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-31",
+   "date_julian": "1910-08-18",
+   "lmt_start": "14:32",
+   "lmt_mid": "16:12",
+   "lmt_end": "17:52",
+   "az": 254.8,
+   "alt": 24.34,
+   "sun_alt": 24.3,
+   "phase": 322.2,
+   "illum": 0.1,
+   "minutes": 202,
+   "ut_mid": "1910-08-31T16:02Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-12",
+   "date_julian": "1910-03-30",
+   "lmt_start": "14:34",
+   "lmt_mid": "16:14",
+   "lmt_end": "17:52",
+   "az": 254.9,
+   "alt": 23.88,
+   "sun_alt": 23.9,
+   "phase": 39.1,
+   "illum": 0.11,
+   "minutes": 200,
+   "ut_mid": "1910-04-12T16:04Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-17",
+   "date_julian": "1910-04-04",
+   "lmt_start": "14:28",
+   "lmt_mid": "16:06",
+   "lmt_end": "17:44",
+   "az": 254.8,
+   "alt": 26.33,
+   "sun_alt": 26.3,
+   "phase": 103.0,
+   "illum": 0.61,
+   "minutes": 198,
+   "ut_mid": "1910-04-17T15:56Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-27",
+   "date_julian": "1910-08-14",
+   "lmt_start": "14:30",
+   "lmt_mid": "16:10",
+   "lmt_end": "17:48",
+   "az": 255.2,
+   "alt": 25.93,
+   "sun_alt": 25.9,
+   "phase": 270.8,
+   "illum": 0.49,
+   "minutes": 200,
+   "ut_mid": "1910-08-27T16:00Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-11",
+   "date_julian": "1910-03-29",
+   "lmt_start": "14:36",
+   "lmt_mid": "16:16",
+   "lmt_end": "17:54",
+   "az": 255.0,
+   "alt": 23.33,
+   "sun_alt": 23.3,
+   "phase": 25.2,
+   "illum": 0.05,
+   "minutes": 200,
+   "ut_mid": "1910-04-11T16:06Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-26",
+   "date_julian": "1910-08-13",
+   "lmt_start": "14:30",
+   "lmt_mid": "16:08",
+   "lmt_end": "17:46",
+   "az": 255.0,
+   "alt": 26.55,
+   "sun_alt": 26.6,
+   "phase": 257.6,
+   "illum": 0.61,
+   "minutes": 198,
+   "ut_mid": "1910-08-26T15:58Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-10",
+   "date_julian": "1910-03-28",
+   "lmt_start": "14:36",
+   "lmt_mid": "16:16",
+   "lmt_end": "17:56",
+   "az": 254.7,
+   "alt": 23.09,
+   "sun_alt": 23.1,
+   "phase": 11.1,
+   "illum": 0.01,
+   "minutes": 202,
+   "ut_mid": "1910-04-10T16:06Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-18",
+   "date_julian": "1910-04-05",
+   "lmt_start": "14:28",
+   "lmt_mid": "16:06",
+   "lmt_end": "17:44",
+   "az": 255.1,
+   "alt": 26.56,
+   "sun_alt": 26.6,
+   "phase": 114.7,
+   "illum": 0.71,
+   "minutes": 198,
+   "ut_mid": "1910-04-18T15:56Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-25",
+   "date_julian": "1910-08-12",
+   "lmt_start": "14:30",
+   "lmt_mid": "16:08",
+   "lmt_end": "17:46",
+   "az": 255.2,
+   "alt": 26.86,
+   "sun_alt": 26.9,
+   "phase": 244.4,
+   "illum": 0.72,
+   "minutes": 198,
+   "ut_mid": "1910-08-25T15:58Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-09",
+   "date_julian": "1910-03-27",
+   "lmt_start": "14:38",
+   "lmt_mid": "16:18",
+   "lmt_end": "17:58",
+   "az": 254.8,
+   "alt": 22.53,
+   "sun_alt": 22.5,
+   "phase": 356.9,
+   "illum": 0.0,
+   "minutes": 202,
+   "ut_mid": "1910-04-09T16:08Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-19",
+   "date_julian": "1910-04-06",
+   "lmt_start": "14:26",
+   "lmt_mid": "16:04",
+   "lmt_end": "17:42",
+   "az": 255.0,
+   "alt": 27.1,
+   "sun_alt": 27.1,
+   "phase": 126.1,
+   "illum": 0.79,
+   "minutes": 198,
+   "ut_mid": "1910-04-19T15:54Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-20",
+   "date_julian": "1910-04-07",
+   "lmt_start": "14:26",
+   "lmt_mid": "16:04",
+   "lmt_end": "17:40",
+   "az": 255.3,
+   "alt": 27.33,
+   "sun_alt": 27.3,
+   "phase": 137.3,
+   "illum": 0.87,
+   "minutes": 196,
+   "ut_mid": "1910-04-20T15:54Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-24",
+   "date_julian": "1910-08-11",
+   "lmt_start": "14:28",
+   "lmt_mid": "16:06",
+   "lmt_end": "17:44",
+   "az": 254.9,
+   "alt": 27.48,
+   "sun_alt": 27.5,
+   "phase": 231.0,
+   "illum": 0.81,
+   "minutes": 198,
+   "ut_mid": "1910-08-24T15:56Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-21",
+   "date_julian": "1910-04-08",
+   "lmt_start": "14:24",
+   "lmt_mid": "16:02",
+   "lmt_end": "17:40",
+   "az": 255.2,
+   "alt": 27.87,
+   "sun_alt": 27.9,
+   "phase": 148.4,
+   "illum": 0.93,
+   "minutes": 198,
+   "ut_mid": "1910-04-21T15:52Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-23",
+   "date_julian": "1910-08-10",
+   "lmt_start": "14:28",
+   "lmt_mid": "16:06",
+   "lmt_end": "17:44",
+   "az": 255.1,
+   "alt": 27.78,
+   "sun_alt": 27.8,
+   "phase": 217.7,
+   "illum": 0.9,
+   "minutes": 198,
+   "ut_mid": "1910-08-23T15:56Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-08",
+   "date_julian": "1910-03-26",
+   "lmt_start": "14:40",
+   "lmt_mid": "16:20",
+   "lmt_end": "18:00",
+   "az": 254.9,
+   "alt": 21.97,
+   "sun_alt": 22.0,
+   "phase": 342.7,
+   "illum": 0.02,
+   "minutes": 202,
+   "ut_mid": "1910-04-08T16:10Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-22",
+   "date_julian": "1910-04-09",
+   "lmt_start": "14:24",
+   "lmt_mid": "16:02",
+   "lmt_end": "17:38",
+   "az": 255.5,
+   "alt": 28.1,
+   "sun_alt": 28.1,
+   "phase": 159.4,
+   "illum": 0.97,
+   "minutes": 196,
+   "ut_mid": "1910-04-22T15:52Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-22",
+   "date_julian": "1910-08-09",
+   "lmt_start": "14:28",
+   "lmt_mid": "16:06",
+   "lmt_end": "17:42",
+   "az": 255.3,
+   "alt": 28.08,
+   "sun_alt": 28.1,
+   "phase": 204.4,
+   "illum": 0.96,
+   "minutes": 196,
+   "ut_mid": "1910-08-22T15:56Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-07",
+   "date_julian": "1910-03-25",
+   "lmt_start": "14:40",
+   "lmt_mid": "16:20",
+   "lmt_end": "18:00",
+   "az": 254.6,
+   "alt": 21.73,
+   "sun_alt": 21.7,
+   "phase": 328.8,
+   "illum": 0.07,
+   "minutes": 202,
+   "ut_mid": "1910-04-07T16:10Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-21",
+   "date_julian": "1910-08-08",
+   "lmt_start": "14:28",
+   "lmt_mid": "16:06",
+   "lmt_end": "17:42",
+   "az": 255.5,
+   "alt": 28.37,
+   "sun_alt": 28.4,
+   "phase": 191.2,
+   "illum": 0.99,
+   "minutes": 196,
+   "ut_mid": "1910-08-21T15:56Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-06",
+   "date_julian": "1910-03-24",
+   "lmt_start": "14:42",
+   "lmt_mid": "16:22",
+   "lmt_end": "18:02",
+   "az": 254.7,
+   "alt": 21.17,
+   "sun_alt": 21.2,
+   "phase": 315.3,
+   "illum": 0.14,
+   "minutes": 202,
+   "ut_mid": "1910-04-06T16:12Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-23",
+   "date_julian": "1910-04-10",
+   "lmt_start": "14:22",
+   "lmt_mid": "16:00",
+   "lmt_end": "17:36",
+   "az": 255.3,
+   "alt": 28.64,
+   "sun_alt": 28.6,
+   "phase": 170.3,
+   "illum": 0.99,
+   "minutes": 196,
+   "ut_mid": "1910-04-23T15:50Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-20",
+   "date_julian": "1910-08-07",
+   "lmt_start": "14:26",
+   "lmt_mid": "16:04",
+   "lmt_end": "17:40",
+   "az": 255.3,
+   "alt": 28.97,
+   "sun_alt": 29.0,
+   "phase": 178.2,
+   "illum": 1.0,
+   "minutes": 196,
+   "ut_mid": "1910-08-20T15:54Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-05",
+   "date_julian": "1910-03-23",
+   "lmt_start": "14:42",
+   "lmt_mid": "16:24",
+   "lmt_end": "18:04",
+   "az": 254.8,
+   "alt": 20.6,
+   "sun_alt": 20.6,
+   "phase": 302.3,
+   "illum": 0.23,
+   "minutes": 204,
+   "ut_mid": "1910-04-05T16:14Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-24",
+   "date_julian": "1910-04-11",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:58",
+   "lmt_end": "17:34",
+   "az": 255.2,
+   "alt": 29.18,
+   "sun_alt": 29.2,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 194,
+   "ut_mid": "1910-04-24T15:48Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-19",
+   "date_julian": "1910-08-06",
+   "lmt_start": "14:26",
+   "lmt_mid": "16:04",
+   "lmt_end": "17:40",
+   "az": 255.5,
+   "alt": 29.26,
+   "sun_alt": 29.3,
+   "phase": 165.6,
+   "illum": 0.98,
+   "minutes": 196,
+   "ut_mid": "1910-08-19T15:54Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-04",
+   "date_julian": "1910-03-22",
+   "lmt_start": "14:44",
+   "lmt_mid": "16:26",
+   "lmt_end": "18:06",
+   "az": 254.9,
+   "alt": 20.04,
+   "sun_alt": 20.0,
+   "phase": 289.7,
+   "illum": 0.33,
+   "minutes": 204,
+   "ut_mid": "1910-04-04T16:16Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-25",
+   "date_julian": "1910-04-12",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:58",
+   "lmt_end": "17:34",
+   "az": 255.5,
+   "alt": 29.4,
+   "sun_alt": 29.4,
+   "phase": 191.9,
+   "illum": 0.99,
+   "minutes": 196,
+   "ut_mid": "1910-04-25T15:48Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-03",
+   "date_julian": "1910-03-21",
+   "lmt_start": "14:46",
+   "lmt_mid": "16:28",
+   "lmt_end": "18:08",
+   "az": 255.0,
+   "alt": 19.48,
+   "sun_alt": 19.5,
+   "phase": 277.6,
+   "illum": 0.43,
+   "minutes": 204,
+   "ut_mid": "1910-04-03T16:18Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-26",
+   "date_julian": "1910-04-13",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:56",
+   "lmt_end": "17:32",
+   "az": 255.3,
+   "alt": 29.93,
+   "sun_alt": 29.9,
+   "phase": 202.8,
+   "illum": 0.96,
+   "minutes": 194,
+   "ut_mid": "1910-04-26T15:46Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-18",
+   "date_julian": "1910-08-05",
+   "lmt_start": "14:26",
+   "lmt_mid": "16:02",
+   "lmt_end": "17:38",
+   "az": 255.3,
+   "alt": 29.85,
+   "sun_alt": 29.9,
+   "phase": 153.2,
+   "illum": 0.95,
+   "minutes": 194,
+   "ut_mid": "1910-08-18T15:52Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-27",
+   "date_julian": "1910-04-14",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:54",
+   "lmt_end": "17:30",
+   "az": 255.2,
+   "alt": 30.47,
+   "sun_alt": 30.5,
+   "phase": 213.7,
+   "illum": 0.92,
+   "minutes": 194,
+   "ut_mid": "1910-04-27T15:44Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-17",
+   "date_julian": "1910-08-04",
+   "lmt_start": "14:24",
+   "lmt_mid": "16:02",
+   "lmt_end": "17:38",
+   "az": 255.5,
+   "alt": 30.13,
+   "sun_alt": 30.1,
+   "phase": 141.2,
+   "illum": 0.89,
+   "minutes": 196,
+   "ut_mid": "1910-08-17T15:52Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-02",
+   "date_julian": "1910-03-20",
+   "lmt_start": "14:46",
+   "lmt_mid": "16:28",
+   "lmt_end": "18:08",
+   "az": 254.7,
+   "alt": 19.23,
+   "sun_alt": 19.2,
+   "phase": 265.9,
+   "illum": 0.54,
+   "minutes": 204,
+   "ut_mid": "1910-04-02T16:18Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-28",
+   "date_julian": "1910-04-15",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:54",
+   "lmt_end": "17:30",
+   "az": 255.5,
+   "alt": 30.68,
+   "sun_alt": 30.7,
+   "phase": 224.7,
+   "illum": 0.86,
+   "minutes": 194,
+   "ut_mid": "1910-04-28T15:44Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-16",
+   "date_julian": "1910-08-03",
+   "lmt_start": "14:24",
+   "lmt_mid": "16:00",
+   "lmt_end": "17:36",
+   "az": 255.2,
+   "alt": 30.72,
+   "sun_alt": 30.7,
+   "phase": 129.6,
+   "illum": 0.82,
+   "minutes": 194,
+   "ut_mid": "1910-08-16T15:50Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-01",
+   "date_julian": "1910-03-19",
+   "lmt_start": "14:48",
+   "lmt_mid": "16:30",
+   "lmt_end": "18:10",
+   "az": 254.7,
+   "alt": 18.67,
+   "sun_alt": 18.7,
+   "phase": 254.6,
+   "illum": 0.63,
+   "minutes": 204,
+   "ut_mid": "1910-04-01T16:20Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-29",
+   "date_julian": "1910-04-16",
+   "lmt_start": "14:16",
+   "lmt_mid": "15:52",
+   "lmt_end": "17:28",
+   "az": 255.3,
+   "alt": 31.21,
+   "sun_alt": 31.2,
+   "phase": 235.9,
+   "illum": 0.78,
+   "minutes": 194,
+   "ut_mid": "1910-04-29T15:42Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-15",
+   "date_julian": "1910-08-02",
+   "lmt_start": "14:24",
+   "lmt_mid": "16:00",
+   "lmt_end": "17:36",
+   "az": 255.4,
+   "alt": 30.99,
+   "sun_alt": 31.0,
+   "phase": 118.3,
+   "illum": 0.74,
+   "minutes": 194,
+   "ut_mid": "1910-08-15T15:50Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-31",
+   "date_julian": "1910-03-18",
+   "lmt_start": "14:48",
+   "lmt_mid": "16:30",
+   "lmt_end": "18:12",
+   "az": 254.4,
+   "alt": 18.42,
+   "sun_alt": 18.4,
+   "phase": 243.5,
+   "illum": 0.72,
+   "minutes": 206,
+   "ut_mid": "1910-03-31T16:20Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-04-30",
+   "date_julian": "1910-04-17",
+   "lmt_start": "14:16",
+   "lmt_mid": "15:52",
+   "lmt_end": "17:26",
+   "az": 255.6,
+   "alt": 31.42,
+   "sun_alt": 31.4,
+   "phase": 247.3,
+   "illum": 0.69,
+   "minutes": 192,
+   "ut_mid": "1910-04-30T15:42Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-14",
+   "date_julian": "1910-08-01",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:58",
+   "lmt_end": "17:34",
+   "az": 255.2,
+   "alt": 31.57,
+   "sun_alt": 31.6,
+   "phase": 107.2,
+   "illum": 0.65,
+   "minutes": 194,
+   "ut_mid": "1910-08-14T15:48Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-30",
+   "date_julian": "1910-03-17",
+   "lmt_start": "14:50",
+   "lmt_mid": "16:32",
+   "lmt_end": "18:14",
+   "az": 254.5,
+   "alt": 17.85,
+   "sun_alt": 17.8,
+   "phase": 232.5,
+   "illum": 0.8,
+   "minutes": 206,
+   "ut_mid": "1910-03-30T16:22Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-01",
+   "date_julian": "1910-04-18",
+   "lmt_start": "14:14",
+   "lmt_mid": "15:50",
+   "lmt_end": "17:26",
+   "az": 255.4,
+   "alt": 31.95,
+   "sun_alt": 31.9,
+   "phase": 259.0,
+   "illum": 0.6,
+   "minutes": 194,
+   "ut_mid": "1910-05-01T15:40Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-13",
+   "date_julian": "1910-07-31",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:58",
+   "lmt_end": "17:34",
+   "az": 255.4,
+   "alt": 31.82,
+   "sun_alt": 31.8,
+   "phase": 96.2,
+   "illum": 0.55,
+   "minutes": 194,
+   "ut_mid": "1910-08-13T15:48Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-29",
+   "date_julian": "1910-03-16",
+   "lmt_start": "14:52",
+   "lmt_mid": "16:34",
+   "lmt_end": "18:16",
+   "az": 254.6,
+   "alt": 17.28,
+   "sun_alt": 17.3,
+   "phase": 221.7,
+   "illum": 0.87,
+   "minutes": 206,
+   "ut_mid": "1910-03-29T16:24Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-02",
+   "date_julian": "1910-04-19",
+   "lmt_start": "14:14",
+   "lmt_mid": "15:50",
+   "lmt_end": "17:24",
+   "az": 255.7,
+   "alt": 32.16,
+   "sun_alt": 32.2,
+   "phase": 271.1,
+   "illum": 0.49,
+   "minutes": 192,
+   "ut_mid": "1910-05-02T15:40Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-12",
+   "date_julian": "1910-07-30",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:58",
+   "lmt_end": "17:32",
+   "az": 255.6,
+   "alt": 32.08,
+   "sun_alt": 32.1,
+   "phase": 85.4,
+   "illum": 0.46,
+   "minutes": 192,
+   "ut_mid": "1910-08-12T15:48Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-28",
+   "date_julian": "1910-03-15",
+   "lmt_start": "14:52",
+   "lmt_mid": "16:34",
+   "lmt_end": "18:16",
+   "az": 254.3,
+   "alt": 17.03,
+   "sun_alt": 17.0,
+   "phase": 210.9,
+   "illum": 0.93,
+   "minutes": 206,
+   "ut_mid": "1910-03-28T16:24Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-03",
+   "date_julian": "1910-04-20",
+   "lmt_start": "14:12",
+   "lmt_mid": "15:48",
+   "lmt_end": "17:22",
+   "az": 255.5,
+   "alt": 32.68,
+   "sun_alt": 32.7,
+   "phase": 283.6,
+   "illum": 0.38,
+   "minutes": 192,
+   "ut_mid": "1910-05-03T15:38Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-11",
+   "date_julian": "1910-07-29",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:58",
+   "lmt_end": "17:32",
+   "az": 255.8,
+   "alt": 32.32,
+   "sun_alt": 32.3,
+   "phase": 74.5,
+   "illum": 0.37,
+   "minutes": 192,
+   "ut_mid": "1910-08-11T15:48Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-04",
+   "date_julian": "1910-04-21",
+   "lmt_start": "14:12",
+   "lmt_mid": "15:48",
+   "lmt_end": "17:22",
+   "az": 255.8,
+   "alt": 32.88,
+   "sun_alt": 32.9,
+   "phase": 296.5,
+   "illum": 0.28,
+   "minutes": 192,
+   "ut_mid": "1910-05-04T15:38Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-05",
+   "date_julian": "1910-04-22",
+   "lmt_start": "14:10",
+   "lmt_mid": "15:46",
+   "lmt_end": "17:20",
+   "az": 255.6,
+   "alt": 33.4,
+   "sun_alt": 33.4,
+   "phase": 309.8,
+   "illum": 0.18,
+   "minutes": 192,
+   "ut_mid": "1910-05-05T15:36Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-09",
+   "date_julian": "1910-07-27",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:56",
+   "lmt_end": "17:30",
+   "az": 255.8,
+   "alt": 33.12,
+   "sun_alt": 33.1,
+   "phase": 52.4,
+   "illum": 0.19,
+   "minutes": 192,
+   "ut_mid": "1910-08-09T15:46Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-10",
+   "date_julian": "1910-07-28",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:56",
+   "lmt_end": "17:30",
+   "az": 255.6,
+   "alt": 32.88,
+   "sun_alt": 32.9,
+   "phase": 63.5,
+   "illum": 0.28,
+   "minutes": 192,
+   "ut_mid": "1910-08-10T15:46Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-27",
+   "date_julian": "1910-03-14",
+   "lmt_start": "14:54",
+   "lmt_mid": "16:34",
+   "lmt_end": "18:14",
+   "az": 253.9,
+   "alt": 16.78,
+   "sun_alt": 16.8,
+   "phase": 200.1,
+   "illum": 0.97,
+   "minutes": 202,
+   "ut_mid": "1910-03-27T16:24Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-06",
+   "date_julian": "1910-04-23",
+   "lmt_start": "14:10",
+   "lmt_mid": "15:44",
+   "lmt_end": "17:18",
+   "az": 255.4,
+   "alt": 33.92,
+   "sun_alt": 33.9,
+   "phase": 323.5,
+   "illum": 0.1,
+   "minutes": 190,
+   "ut_mid": "1910-05-06T15:34Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-08",
+   "date_julian": "1910-07-26",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:54",
+   "lmt_end": "17:28",
+   "az": 255.5,
+   "alt": 33.67,
+   "sun_alt": 33.7,
+   "phase": 40.9,
+   "illum": 0.12,
+   "minutes": 190,
+   "ut_mid": "1910-08-08T15:44Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-26",
+   "date_julian": "1910-03-13",
+   "lmt_start": "14:56",
+   "lmt_mid": "16:36",
+   "lmt_end": "18:14",
+   "az": 254.0,
+   "alt": 16.21,
+   "sun_alt": 16.2,
+   "phase": 189.2,
+   "illum": 0.99,
+   "minutes": 200,
+   "ut_mid": "1910-03-26T16:26Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-07",
+   "date_julian": "1910-04-24",
+   "lmt_start": "14:10",
+   "lmt_mid": "15:44",
+   "lmt_end": "17:18",
+   "az": 255.7,
+   "alt": 34.12,
+   "sun_alt": 34.1,
+   "phase": 337.5,
+   "illum": 0.04,
+   "minutes": 190,
+   "ut_mid": "1910-05-07T15:34Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-07",
+   "date_julian": "1910-07-25",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:54",
+   "lmt_end": "17:28",
+   "az": 255.7,
+   "alt": 33.9,
+   "sun_alt": 33.9,
+   "phase": 29.2,
+   "illum": 0.06,
+   "minutes": 192,
+   "ut_mid": "1910-08-07T15:44Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-25",
+   "date_julian": "1910-03-12",
+   "lmt_start": "14:56",
+   "lmt_mid": "16:34",
+   "lmt_end": "18:12",
+   "az": 253.3,
+   "alt": 16.27,
+   "sun_alt": 16.3,
+   "phase": 178.2,
+   "illum": 1.0,
+   "minutes": 198,
+   "ut_mid": "1910-03-25T16:24Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-08",
+   "date_julian": "1910-04-25",
+   "lmt_start": "14:08",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:16",
+   "az": 255.5,
+   "alt": 34.63,
+   "sun_alt": 34.6,
+   "phase": 351.7,
+   "illum": 0.01,
+   "minutes": 190,
+   "ut_mid": "1910-05-08T15:32Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-06",
+   "date_julian": "1910-07-24",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:52",
+   "lmt_end": "17:26",
+   "az": 255.5,
+   "alt": 34.44,
+   "sun_alt": 34.4,
+   "phase": 17.1,
+   "illum": 0.02,
+   "minutes": 190,
+   "ut_mid": "1910-08-06T15:42Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-24",
+   "date_julian": "1910-03-11",
+   "lmt_start": "14:58",
+   "lmt_mid": "16:34",
+   "lmt_end": "18:10",
+   "az": 253.0,
+   "alt": 16.01,
+   "sun_alt": 16.0,
+   "phase": 167.1,
+   "illum": 0.99,
+   "minutes": 194,
+   "ut_mid": "1910-03-24T16:24Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-09",
+   "date_julian": "1910-04-26",
+   "lmt_start": "14:08",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:16",
+   "az": 255.7,
+   "alt": 34.82,
+   "sun_alt": 34.8,
+   "phase": 5.9,
+   "illum": 0.0,
+   "minutes": 190,
+   "ut_mid": "1910-05-09T15:32Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-05",
+   "date_julian": "1910-07-23",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:52",
+   "lmt_end": "17:26",
+   "az": 255.7,
+   "alt": 34.66,
+   "sun_alt": 34.7,
+   "phase": 4.8,
+   "illum": 0.0,
+   "minutes": 190,
+   "ut_mid": "1910-08-05T15:42Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-23",
+   "date_julian": "1910-03-10",
+   "lmt_start": "14:58",
+   "lmt_mid": "16:34",
+   "lmt_end": "18:08",
+   "az": 252.7,
+   "alt": 15.75,
+   "sun_alt": 15.8,
+   "phase": 155.8,
+   "illum": 0.96,
+   "minutes": 192,
+   "ut_mid": "1910-03-23T16:24Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-10",
+   "date_julian": "1910-04-27",
+   "lmt_start": "14:06",
+   "lmt_mid": "15:40",
+   "lmt_end": "17:14",
+   "az": 255.5,
+   "alt": 35.33,
+   "sun_alt": 35.3,
+   "phase": 19.9,
+   "illum": 0.03,
+   "minutes": 190,
+   "ut_mid": "1910-05-10T15:30Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-04",
+   "date_julian": "1910-07-22",
+   "lmt_start": "14:16",
+   "lmt_mid": "15:50",
+   "lmt_end": "17:24",
+   "az": 255.5,
+   "alt": 35.19,
+   "sun_alt": 35.2,
+   "phase": 352.1,
+   "illum": 0.0,
+   "minutes": 190,
+   "ut_mid": "1910-08-04T15:40Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-22",
+   "date_julian": "1910-03-09",
+   "lmt_start": "15:00",
+   "lmt_mid": "16:34",
+   "lmt_end": "18:08",
+   "az": 252.3,
+   "alt": 15.49,
+   "sun_alt": 15.5,
+   "phase": 144.4,
+   "illum": 0.91,
+   "minutes": 190,
+   "ut_mid": "1910-03-22T16:24Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-11",
+   "date_julian": "1910-04-28",
+   "lmt_start": "14:06",
+   "lmt_mid": "15:40",
+   "lmt_end": "17:14",
+   "az": 255.7,
+   "alt": 35.52,
+   "sun_alt": 35.5,
+   "phase": 33.7,
+   "illum": 0.08,
+   "minutes": 190,
+   "ut_mid": "1910-05-11T15:30Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-02",
+   "date_julian": "1910-07-20",
+   "lmt_start": "14:16",
+   "lmt_mid": "15:50",
+   "lmt_end": "17:22",
+   "az": 255.8,
+   "alt": 35.6,
+   "sun_alt": 35.6,
+   "phase": 326.1,
+   "illum": 0.08,
+   "minutes": 188,
+   "ut_mid": "1910-08-02T15:40Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-03",
+   "date_julian": "1910-07-21",
+   "lmt_start": "14:16",
+   "lmt_mid": "15:50",
+   "lmt_end": "17:24",
+   "az": 255.7,
+   "alt": 35.4,
+   "sun_alt": 35.4,
+   "phase": 339.2,
+   "illum": 0.03,
+   "minutes": 190,
+   "ut_mid": "1910-08-03T15:40Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-12",
+   "date_julian": "1910-04-29",
+   "lmt_start": "14:06",
+   "lmt_mid": "15:40",
+   "lmt_end": "17:12",
+   "az": 255.9,
+   "alt": 35.7,
+   "sun_alt": 35.7,
+   "phase": 47.1,
+   "illum": 0.16,
+   "minutes": 188,
+   "ut_mid": "1910-05-12T15:30Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-13",
+   "date_julian": "1910-04-30",
+   "lmt_start": "14:04",
+   "lmt_mid": "15:38",
+   "lmt_end": "17:12",
+   "az": 255.7,
+   "alt": 36.21,
+   "sun_alt": 36.2,
+   "phase": 60.1,
+   "illum": 0.25,
+   "minutes": 190,
+   "ut_mid": "1910-05-13T15:28Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-08-01",
+   "date_julian": "1910-07-19",
+   "lmt_start": "14:14",
+   "lmt_mid": "15:48",
+   "lmt_end": "17:22",
+   "az": 255.6,
+   "alt": 36.11,
+   "sun_alt": 36.1,
+   "phase": 313.0,
+   "illum": 0.16,
+   "minutes": 190,
+   "ut_mid": "1910-08-01T15:38Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-21",
+   "date_julian": "1910-03-08",
+   "lmt_start": "15:02",
+   "lmt_mid": "16:34",
+   "lmt_end": "18:06",
+   "az": 252.0,
+   "alt": 15.24,
+   "sun_alt": 15.2,
+   "phase": 132.8,
+   "illum": 0.84,
+   "minutes": 186,
+   "ut_mid": "1910-03-21T16:24Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-14",
+   "date_julian": "1910-05-01",
+   "lmt_start": "14:04",
+   "lmt_mid": "15:38",
+   "lmt_end": "17:10",
+   "az": 255.9,
+   "alt": 36.39,
+   "sun_alt": 36.4,
+   "phase": 72.6,
+   "illum": 0.35,
+   "minutes": 188,
+   "ut_mid": "1910-05-14T15:28Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-30",
+   "date_julian": "1910-07-17",
+   "lmt_start": "14:14",
+   "lmt_mid": "15:48",
+   "lmt_end": "17:20",
+   "az": 256.0,
+   "alt": 36.49,
+   "sun_alt": 36.5,
+   "phase": 286.5,
+   "illum": 0.36,
+   "minutes": 188,
+   "ut_mid": "1910-07-30T15:38Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-31",
+   "date_julian": "1910-07-18",
+   "lmt_start": "14:14",
+   "lmt_mid": "15:48",
+   "lmt_end": "17:20",
+   "az": 255.8,
+   "alt": 36.3,
+   "sun_alt": 36.3,
+   "phase": 299.7,
+   "illum": 0.25,
+   "minutes": 188,
+   "ut_mid": "1910-07-31T15:38Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-20",
+   "date_julian": "1910-03-07",
+   "lmt_start": "15:02",
+   "lmt_mid": "16:34",
+   "lmt_end": "18:04",
+   "az": 251.7,
+   "alt": 14.97,
+   "sun_alt": 15.0,
+   "phase": 121.0,
+   "illum": 0.76,
+   "minutes": 184,
+   "ut_mid": "1910-03-20T16:24Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-15",
+   "date_julian": "1910-05-02",
+   "lmt_start": "14:04",
+   "lmt_mid": "15:38",
+   "lmt_end": "17:10",
+   "az": 256.1,
+   "alt": 36.56,
+   "sun_alt": 36.6,
+   "phase": 84.7,
+   "illum": 0.45,
+   "minutes": 188,
+   "ut_mid": "1910-05-15T15:28Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-16",
+   "date_julian": "1910-05-03",
+   "lmt_start": "14:02",
+   "lmt_mid": "15:36",
+   "lmt_end": "17:08",
+   "az": 255.9,
+   "alt": 37.06,
+   "sun_alt": 37.1,
+   "phase": 96.4,
+   "illum": 0.56,
+   "minutes": 188,
+   "ut_mid": "1910-05-16T15:26Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-29",
+   "date_julian": "1910-07-16",
+   "lmt_start": "14:12",
+   "lmt_mid": "15:46",
+   "lmt_end": "17:20",
+   "az": 255.8,
+   "alt": 36.99,
+   "sun_alt": 37.0,
+   "phase": 273.3,
+   "illum": 0.47,
+   "minutes": 190,
+   "ut_mid": "1910-07-29T15:36Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-19",
+   "date_julian": "1910-03-06",
+   "lmt_start": "15:04",
+   "lmt_mid": "16:34",
+   "lmt_end": "18:02",
+   "az": 251.4,
+   "alt": 14.71,
+   "sun_alt": 14.7,
+   "phase": 109.0,
+   "illum": 0.66,
+   "minutes": 180,
+   "ut_mid": "1910-03-19T16:24Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-17",
+   "date_julian": "1910-05-04",
+   "lmt_start": "14:02",
+   "lmt_mid": "15:36",
+   "lmt_end": "17:08",
+   "az": 256.1,
+   "alt": 37.23,
+   "sun_alt": 37.2,
+   "phase": 107.9,
+   "illum": 0.65,
+   "minutes": 188,
+   "ut_mid": "1910-05-17T15:26Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-27",
+   "date_julian": "1910-07-14",
+   "lmt_start": "14:12",
+   "lmt_mid": "15:46",
+   "lmt_end": "17:18",
+   "az": 256.1,
+   "alt": 37.33,
+   "sun_alt": 37.3,
+   "phase": 247.1,
+   "illum": 0.69,
+   "minutes": 188,
+   "ut_mid": "1910-07-27T15:36Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-28",
+   "date_julian": "1910-07-15",
+   "lmt_start": "14:12",
+   "lmt_mid": "15:46",
+   "lmt_end": "17:18",
+   "az": 255.9,
+   "alt": 37.16,
+   "sun_alt": 37.2,
+   "phase": 260.2,
+   "illum": 0.59,
+   "minutes": 188,
+   "ut_mid": "1910-07-28T15:36Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-18",
+   "date_julian": "1910-05-05",
+   "lmt_start": "14:02",
+   "lmt_mid": "15:34",
+   "lmt_end": "17:06",
+   "az": 255.8,
+   "alt": 37.72,
+   "sun_alt": 37.7,
+   "phase": 119.0,
+   "illum": 0.74,
+   "minutes": 186,
+   "ut_mid": "1910-05-18T15:24Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-26",
+   "date_julian": "1910-07-13",
+   "lmt_start": "14:12",
+   "lmt_mid": "15:44",
+   "lmt_end": "17:16",
+   "az": 255.9,
+   "alt": 37.81,
+   "sun_alt": 37.8,
+   "phase": 234.0,
+   "illum": 0.79,
+   "minutes": 186,
+   "ut_mid": "1910-07-26T15:34Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-18",
+   "date_julian": "1910-03-05",
+   "lmt_start": "15:04",
+   "lmt_mid": "16:32",
+   "lmt_end": "18:00",
+   "az": 250.7,
+   "alt": 14.76,
+   "sun_alt": 14.8,
+   "phase": 96.7,
+   "illum": 0.56,
+   "minutes": 178,
+   "ut_mid": "1910-03-18T16:22Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-19",
+   "date_julian": "1910-05-06",
+   "lmt_start": "14:00",
+   "lmt_mid": "15:34",
+   "lmt_end": "17:06",
+   "az": 256.0,
+   "alt": 37.89,
+   "sun_alt": 37.9,
+   "phase": 130.0,
+   "illum": 0.82,
+   "minutes": 188,
+   "ut_mid": "1910-05-19T15:24Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-25",
+   "date_julian": "1910-07-12",
+   "lmt_start": "14:10",
+   "lmt_mid": "15:44",
+   "lmt_end": "17:16",
+   "az": 256.1,
+   "alt": 37.97,
+   "sun_alt": 38.0,
+   "phase": 221.1,
+   "illum": 0.88,
+   "minutes": 188,
+   "ut_mid": "1910-07-25T15:34Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-17",
+   "date_julian": "1910-03-04",
+   "lmt_start": "15:06",
+   "lmt_mid": "16:34",
+   "lmt_end": "18:00",
+   "az": 250.8,
+   "alt": 14.19,
+   "sun_alt": 14.2,
+   "phase": 84.1,
+   "illum": 0.45,
+   "minutes": 176,
+   "ut_mid": "1910-03-17T16:24Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-20",
+   "date_julian": "1910-05-07",
+   "lmt_start": "14:00",
+   "lmt_mid": "15:32",
+   "lmt_end": "17:04",
+   "az": 255.7,
+   "alt": 38.37,
+   "sun_alt": 38.4,
+   "phase": 140.9,
+   "illum": 0.89,
+   "minutes": 186,
+   "ut_mid": "1910-05-20T15:22Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-21",
+   "date_julian": "1910-05-08",
+   "lmt_start": "14:00",
+   "lmt_mid": "15:32",
+   "lmt_end": "17:04",
+   "az": 255.9,
+   "alt": 38.53,
+   "sun_alt": 38.5,
+   "phase": 151.8,
+   "illum": 0.94,
+   "minutes": 186,
+   "ut_mid": "1910-05-21T15:22Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-24",
+   "date_julian": "1910-07-11",
+   "lmt_start": "14:10",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:14",
+   "az": 255.8,
+   "alt": 38.44,
+   "sun_alt": 38.4,
+   "phase": 208.4,
+   "illum": 0.94,
+   "minutes": 186,
+   "ut_mid": "1910-07-24T15:32Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-16",
+   "date_julian": "1910-03-03",
+   "lmt_start": "15:08",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:58",
+   "az": 250.5,
+   "alt": 13.92,
+   "sun_alt": 13.9,
+   "phase": 71.1,
+   "illum": 0.34,
+   "minutes": 172,
+   "ut_mid": "1910-03-16T16:24Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-22",
+   "date_julian": "1910-05-09",
+   "lmt_start": "14:00",
+   "lmt_mid": "15:32",
+   "lmt_end": "17:04",
+   "az": 256.1,
+   "alt": 38.69,
+   "sun_alt": 38.7,
+   "phase": 162.6,
+   "illum": 0.98,
+   "minutes": 186,
+   "ut_mid": "1910-05-22T15:22Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-23",
+   "date_julian": "1910-07-10",
+   "lmt_start": "14:10",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:14",
+   "az": 256.0,
+   "alt": 38.58,
+   "sun_alt": 38.6,
+   "phase": 195.8,
+   "illum": 0.98,
+   "minutes": 186,
+   "ut_mid": "1910-07-23T15:32Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-15",
+   "date_julian": "1910-03-02",
+   "lmt_start": "15:08",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:56",
+   "az": 249.7,
+   "alt": 13.97,
+   "sun_alt": 14.0,
+   "phase": 57.9,
+   "illum": 0.23,
+   "minutes": 170,
+   "ut_mid": "1910-03-15T16:22Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-23",
+   "date_julian": "1910-05-10",
+   "lmt_start": "14:00",
+   "lmt_mid": "15:32",
+   "lmt_end": "17:02",
+   "az": 256.2,
+   "alt": 38.84,
+   "sun_alt": 38.8,
+   "phase": 173.5,
+   "illum": 1.0,
+   "minutes": 184,
+   "ut_mid": "1910-05-23T15:22Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-24",
+   "date_julian": "1910-05-11",
+   "lmt_start": "14:02",
+   "lmt_mid": "15:32",
+   "lmt_end": "17:02",
+   "az": 256.4,
+   "alt": 39.0,
+   "sun_alt": 39.0,
+   "phase": 184.5,
+   "illum": 1.0,
+   "minutes": 182,
+   "ut_mid": "1910-05-24T15:22Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-21",
+   "date_julian": "1910-07-08",
+   "lmt_start": "14:10",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:12",
+   "az": 256.4,
+   "alt": 38.86,
+   "sun_alt": 38.9,
+   "phase": 171.5,
+   "illum": 0.99,
+   "minutes": 184,
+   "ut_mid": "1910-07-21T15:32Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-22",
+   "date_julian": "1910-07-09",
+   "lmt_start": "14:10",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:12",
+   "az": 256.2,
+   "alt": 38.72,
+   "sun_alt": 38.7,
+   "phase": 183.5,
+   "illum": 1.0,
+   "minutes": 184,
+   "ut_mid": "1910-07-22T15:32Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-14",
+   "date_julian": "1910-03-01",
+   "lmt_start": "15:10",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:54",
+   "az": 249.4,
+   "alt": 13.7,
+   "sun_alt": 13.7,
+   "phase": 44.3,
+   "illum": 0.14,
+   "minutes": 166,
+   "ut_mid": "1910-03-14T16:22Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-25",
+   "date_julian": "1910-05-12",
+   "lmt_start": "14:02",
+   "lmt_mid": "15:32",
+   "lmt_end": "17:02",
+   "az": 256.5,
+   "alt": 39.15,
+   "sun_alt": 39.1,
+   "phase": 195.5,
+   "illum": 0.98,
+   "minutes": 182,
+   "ut_mid": "1910-05-25T15:22Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-18",
+   "date_julian": "1910-07-05",
+   "lmt_start": "14:14",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:10",
+   "az": 256.9,
+   "alt": 39.22,
+   "sun_alt": 39.2,
+   "phase": 137.0,
+   "illum": 0.87,
+   "minutes": 178,
+   "ut_mid": "1910-07-18T15:32Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-19",
+   "date_julian": "1910-07-06",
+   "lmt_start": "14:12",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:10",
+   "az": 256.7,
+   "alt": 39.1,
+   "sun_alt": 39.1,
+   "phase": 148.2,
+   "illum": 0.92,
+   "minutes": 180,
+   "ut_mid": "1910-07-19T15:32Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-20",
+   "date_julian": "1910-07-07",
+   "lmt_start": "14:12",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:12",
+   "az": 256.5,
+   "alt": 38.98,
+   "sun_alt": 39.0,
+   "phase": 159.7,
+   "illum": 0.97,
+   "minutes": 182,
+   "ut_mid": "1910-07-20T15:32Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-13",
+   "date_julian": "1910-02-28",
+   "lmt_start": "15:12",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:54",
+   "az": 249.5,
+   "alt": 13.13,
+   "sun_alt": 13.1,
+   "phase": 30.4,
+   "illum": 0.07,
+   "minutes": 164,
+   "ut_mid": "1910-03-13T16:24Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-26",
+   "date_julian": "1910-05-13",
+   "lmt_start": "14:04",
+   "lmt_mid": "15:32",
+   "lmt_end": "17:00",
+   "az": 256.6,
+   "alt": 39.29,
+   "sun_alt": 39.3,
+   "phase": 206.8,
+   "illum": 0.95,
+   "minutes": 178,
+   "ut_mid": "1910-05-26T15:22Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-27",
+   "date_julian": "1910-05-14",
+   "lmt_start": "14:06",
+   "lmt_mid": "15:34",
+   "lmt_end": "17:00",
+   "az": 257.2,
+   "alt": 39.11,
+   "sun_alt": 39.1,
+   "phase": 218.2,
+   "illum": 0.89,
+   "minutes": 176,
+   "ut_mid": "1910-05-27T15:24Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-16",
+   "date_julian": "1910-07-03",
+   "lmt_start": "14:16",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:08",
+   "az": 257.2,
+   "alt": 39.43,
+   "sun_alt": 39.4,
+   "phase": 115.0,
+   "illum": 0.71,
+   "minutes": 174,
+   "ut_mid": "1910-07-16T15:32Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-17",
+   "date_julian": "1910-07-04",
+   "lmt_start": "14:14",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:08",
+   "az": 257.1,
+   "alt": 39.33,
+   "sun_alt": 39.3,
+   "phase": 125.9,
+   "illum": 0.79,
+   "minutes": 176,
+   "ut_mid": "1910-07-17T15:32Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-28",
+   "date_julian": "1910-05-15",
+   "lmt_start": "14:06",
+   "lmt_mid": "15:34",
+   "lmt_end": "17:00",
+   "az": 257.3,
+   "alt": 39.25,
+   "sun_alt": 39.3,
+   "phase": 229.8,
+   "illum": 0.82,
+   "minutes": 176,
+   "ut_mid": "1910-05-28T15:24Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-29",
+   "date_julian": "1910-05-16",
+   "lmt_start": "14:08",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:58",
+   "az": 257.5,
+   "alt": 39.39,
+   "sun_alt": 39.4,
+   "phase": 241.7,
+   "illum": 0.74,
+   "minutes": 172,
+   "ut_mid": "1910-05-29T15:24Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-15",
+   "date_julian": "1910-07-02",
+   "lmt_start": "14:16",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:06",
+   "az": 257.4,
+   "alt": 39.53,
+   "sun_alt": 39.5,
+   "phase": 104.1,
+   "illum": 0.62,
+   "minutes": 172,
+   "ut_mid": "1910-07-15T15:32Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-12",
+   "date_julian": "1910-02-27",
+   "lmt_start": "15:12",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:52",
+   "az": 248.8,
+   "alt": 13.17,
+   "sun_alt": 13.2,
+   "phase": 16.4,
+   "illum": 0.02,
+   "minutes": 162,
+   "ut_mid": "1910-03-12T16:22Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-30",
+   "date_julian": "1910-05-17",
+   "lmt_start": "14:08",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:58",
+   "az": 257.6,
+   "alt": 39.52,
+   "sun_alt": 39.5,
+   "phase": 253.8,
+   "illum": 0.64,
+   "minutes": 172,
+   "ut_mid": "1910-05-30T15:24Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-05-31",
+   "date_julian": "1910-05-18",
+   "lmt_start": "14:10",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:58",
+   "az": 257.7,
+   "alt": 39.65,
+   "sun_alt": 39.7,
+   "phase": 266.3,
+   "illum": 0.53,
+   "minutes": 170,
+   "ut_mid": "1910-05-31T15:24Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-14",
+   "date_julian": "1910-07-01",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:06",
+   "az": 257.5,
+   "alt": 39.62,
+   "sun_alt": 39.6,
+   "phase": 93.3,
+   "illum": 0.53,
+   "minutes": 170,
+   "ut_mid": "1910-07-14T15:32Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-11",
+   "date_julian": "1910-02-26",
+   "lmt_start": "15:14",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:50",
+   "az": 248.5,
+   "alt": 12.9,
+   "sun_alt": 12.9,
+   "phase": 2.4,
+   "illum": 0.0,
+   "minutes": 158,
+   "ut_mid": "1910-03-11T16:22Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-01",
+   "date_julian": "1910-05-19",
+   "lmt_start": "14:10",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:58",
+   "az": 257.8,
+   "alt": 39.78,
+   "sun_alt": 39.8,
+   "phase": 279.1,
+   "illum": 0.42,
+   "minutes": 170,
+   "ut_mid": "1910-06-01T15:24Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-02",
+   "date_julian": "1910-05-20",
+   "lmt_start": "14:12",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:56",
+   "az": 257.9,
+   "alt": 39.9,
+   "sun_alt": 39.9,
+   "phase": 292.2,
+   "illum": 0.31,
+   "minutes": 166,
+   "ut_mid": "1910-06-02T15:24Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-10",
+   "date_julian": "1910-06-27",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:04",
+   "az": 258.2,
+   "alt": 39.93,
+   "sun_alt": 39.9,
+   "phase": 47.8,
+   "illum": 0.16,
+   "minutes": 166,
+   "ut_mid": "1910-07-10T15:32Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-11",
+   "date_julian": "1910-06-28",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:04",
+   "az": 258.0,
+   "alt": 39.86,
+   "sun_alt": 39.9,
+   "phase": 59.6,
+   "illum": 0.25,
+   "minutes": 166,
+   "ut_mid": "1910-07-11T15:32Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-12",
+   "date_julian": "1910-06-29",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:04",
+   "az": 257.9,
+   "alt": 39.79,
+   "sun_alt": 39.8,
+   "phase": 71.1,
+   "illum": 0.34,
+   "minutes": 168,
+   "ut_mid": "1910-07-12T15:32Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-13",
+   "date_julian": "1910-06-30",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:06",
+   "az": 257.7,
+   "alt": 39.71,
+   "sun_alt": 39.7,
+   "phase": 82.3,
+   "illum": 0.43,
+   "minutes": 170,
+   "ut_mid": "1910-07-13T15:32Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-10",
+   "date_julian": "1910-02-25",
+   "lmt_start": "15:14",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:48",
+   "az": 248.2,
+   "alt": 12.63,
+   "sun_alt": 12.6,
+   "phase": 348.6,
+   "illum": 0.01,
+   "minutes": 156,
+   "ut_mid": "1910-03-10T16:22Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-03",
+   "date_julian": "1910-05-21",
+   "lmt_start": "14:12",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:56",
+   "az": 257.9,
+   "alt": 40.02,
+   "sun_alt": 40.0,
+   "phase": 305.7,
+   "illum": 0.21,
+   "minutes": 166,
+   "ut_mid": "1910-06-03T15:24Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-04",
+   "date_julian": "1910-05-22",
+   "lmt_start": "14:14",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:56",
+   "az": 258.5,
+   "alt": 39.81,
+   "sun_alt": 39.8,
+   "phase": 319.4,
+   "illum": 0.12,
+   "minutes": 164,
+   "ut_mid": "1910-06-04T15:26Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-05",
+   "date_julian": "1910-05-23",
+   "lmt_start": "14:14",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:56",
+   "az": 258.5,
+   "alt": 39.92,
+   "sun_alt": 39.9,
+   "phase": 333.3,
+   "illum": 0.05,
+   "minutes": 164,
+   "ut_mid": "1910-06-05T15:26Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-07",
+   "date_julian": "1910-06-24",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:02",
+   "az": 258.6,
+   "alt": 40.1,
+   "sun_alt": 40.1,
+   "phase": 10.0,
+   "illum": 0.01,
+   "minutes": 162,
+   "ut_mid": "1910-07-07T15:32Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-08",
+   "date_julian": "1910-06-25",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:02",
+   "az": 258.4,
+   "alt": 40.05,
+   "sun_alt": 40.0,
+   "phase": 23.0,
+   "illum": 0.04,
+   "minutes": 162,
+   "ut_mid": "1910-07-08T15:32Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-09",
+   "date_julian": "1910-06-26",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:02",
+   "az": 258.3,
+   "alt": 39.99,
+   "sun_alt": 40.0,
+   "phase": 35.6,
+   "illum": 0.09,
+   "minutes": 164,
+   "ut_mid": "1910-07-09T15:32Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-09",
+   "date_julian": "1910-02-24",
+   "lmt_start": "15:16",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:48",
+   "az": 247.9,
+   "alt": 12.36,
+   "sun_alt": 12.4,
+   "phase": 335.1,
+   "illum": 0.05,
+   "minutes": 154,
+   "ut_mid": "1910-03-09T16:22Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-06",
+   "date_julian": "1910-05-24",
+   "lmt_start": "14:14",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:56",
+   "az": 258.6,
+   "alt": 40.03,
+   "sun_alt": 40.0,
+   "phase": 347.3,
+   "illum": 0.01,
+   "minutes": 164,
+   "ut_mid": "1910-06-06T15:26Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-07",
+   "date_julian": "1910-05-25",
+   "lmt_start": "14:16",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:54",
+   "az": 258.6,
+   "alt": 40.13,
+   "sun_alt": 40.1,
+   "phase": 1.3,
+   "illum": 0.0,
+   "minutes": 160,
+   "ut_mid": "1910-06-07T15:26Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-08",
+   "date_julian": "1910-05-26",
+   "lmt_start": "14:16",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:54",
+   "az": 258.7,
+   "alt": 40.23,
+   "sun_alt": 40.2,
+   "phase": 15.0,
+   "illum": 0.02,
+   "minutes": 160,
+   "ut_mid": "1910-06-08T15:26Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-09",
+   "date_julian": "1910-05-27",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:54",
+   "az": 258.7,
+   "alt": 40.32,
+   "sun_alt": 40.3,
+   "phase": 28.4,
+   "illum": 0.06,
+   "minutes": 158,
+   "ut_mid": "1910-06-09T15:26Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-10",
+   "date_julian": "1910-05-28",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:54",
+   "az": 258.8,
+   "alt": 40.41,
+   "sun_alt": 40.4,
+   "phase": 41.5,
+   "illum": 0.13,
+   "minutes": 158,
+   "ut_mid": "1910-06-10T15:26Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-06",
+   "date_julian": "1910-06-23",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:00",
+   "az": 258.7,
+   "alt": 40.14,
+   "sun_alt": 40.1,
+   "phase": 356.8,
+   "illum": 0.0,
+   "minutes": 160,
+   "ut_mid": "1910-07-06T15:32Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-08",
+   "date_julian": "1910-02-23",
+   "lmt_start": "15:18",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:46",
+   "az": 247.6,
+   "alt": 12.09,
+   "sun_alt": 12.1,
+   "phase": 321.9,
+   "illum": 0.11,
+   "minutes": 150,
+   "ut_mid": "1910-03-08T16:22Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-11",
+   "date_julian": "1910-05-29",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:54",
+   "az": 258.8,
+   "alt": 40.5,
+   "sun_alt": 40.5,
+   "phase": 54.1,
+   "illum": 0.21,
+   "minutes": 158,
+   "ut_mid": "1910-06-11T15:26Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-12",
+   "date_julian": "1910-05-30",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:54",
+   "az": 259.2,
+   "alt": 40.26,
+   "sun_alt": 40.3,
+   "phase": 66.3,
+   "illum": 0.3,
+   "minutes": 156,
+   "ut_mid": "1910-06-12T15:28Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-13",
+   "date_julian": "1910-05-31",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:54",
+   "az": 259.3,
+   "alt": 40.34,
+   "sun_alt": 40.3,
+   "phase": 78.1,
+   "illum": 0.4,
+   "minutes": 156,
+   "ut_mid": "1910-06-13T15:28Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-30",
+   "date_julian": "1910-06-17",
+   "lmt_start": "14:24",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:58",
+   "az": 259.4,
+   "alt": 40.29,
+   "sun_alt": 40.3,
+   "phase": 275.9,
+   "illum": 0.45,
+   "minutes": 156,
+   "ut_mid": "1910-06-30T15:32Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-01",
+   "date_julian": "1910-06-18",
+   "lmt_start": "14:24",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:58",
+   "az": 259.3,
+   "alt": 40.28,
+   "sun_alt": 40.3,
+   "phase": 289.2,
+   "illum": 0.34,
+   "minutes": 156,
+   "ut_mid": "1910-07-01T15:32Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-02",
+   "date_julian": "1910-06-19",
+   "lmt_start": "14:24",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:58",
+   "az": 259.2,
+   "alt": 40.26,
+   "sun_alt": 40.3,
+   "phase": 302.6,
+   "illum": 0.23,
+   "minutes": 156,
+   "ut_mid": "1910-07-02T15:32Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-03",
+   "date_julian": "1910-06-20",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:00",
+   "az": 259.1,
+   "alt": 40.24,
+   "sun_alt": 40.2,
+   "phase": 316.1,
+   "illum": 0.14,
+   "minutes": 160,
+   "ut_mid": "1910-07-03T15:32Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-04",
+   "date_julian": "1910-06-21",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:00",
+   "az": 258.9,
+   "alt": 40.21,
+   "sun_alt": 40.2,
+   "phase": 329.7,
+   "illum": 0.07,
+   "minutes": 160,
+   "ut_mid": "1910-07-04T15:32Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-07-05",
+   "date_julian": "1910-06-22",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:42",
+   "lmt_end": "17:00",
+   "az": 258.8,
+   "alt": 40.18,
+   "sun_alt": 40.2,
+   "phase": 343.3,
+   "illum": 0.02,
+   "minutes": 160,
+   "ut_mid": "1910-07-05T15:32Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-14",
+   "date_julian": "1910-06-01",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:54",
+   "az": 259.3,
+   "alt": 40.41,
+   "sun_alt": 40.4,
+   "phase": 89.6,
+   "illum": 0.5,
+   "minutes": 156,
+   "ut_mid": "1910-06-14T15:28Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-15",
+   "date_julian": "1910-06-02",
+   "lmt_start": "14:20",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:54",
+   "az": 259.3,
+   "alt": 40.48,
+   "sun_alt": 40.5,
+   "phase": 100.8,
+   "illum": 0.59,
+   "minutes": 156,
+   "ut_mid": "1910-06-15T15:28Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-16",
+   "date_julian": "1910-06-03",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:54",
+   "az": 259.3,
+   "alt": 40.55,
+   "sun_alt": 40.5,
+   "phase": 111.8,
+   "illum": 0.69,
+   "minutes": 154,
+   "ut_mid": "1910-06-16T15:28Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-17",
+   "date_julian": "1910-06-04",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:54",
+   "az": 259.2,
+   "alt": 40.61,
+   "sun_alt": 40.6,
+   "phase": 122.7,
+   "illum": 0.77,
+   "minutes": 154,
+   "ut_mid": "1910-06-17T15:28Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-18",
+   "date_julian": "1910-06-05",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:54",
+   "az": 259.2,
+   "alt": 40.66,
+   "sun_alt": 40.7,
+   "phase": 133.5,
+   "illum": 0.84,
+   "minutes": 154,
+   "ut_mid": "1910-06-18T15:28Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-19",
+   "date_julian": "1910-06-06",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:54",
+   "az": 259.2,
+   "alt": 40.71,
+   "sun_alt": 40.7,
+   "phase": 144.4,
+   "illum": 0.91,
+   "minutes": 154,
+   "ut_mid": "1910-06-19T15:28Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-20",
+   "date_julian": "1910-06-07",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:54",
+   "az": 259.2,
+   "alt": 40.76,
+   "sun_alt": 40.8,
+   "phase": 155.4,
+   "illum": 0.95,
+   "minutes": 154,
+   "ut_mid": "1910-06-20T15:28Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-21",
+   "date_julian": "1910-06-08",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:54",
+   "az": 259.1,
+   "alt": 40.8,
+   "sun_alt": 40.8,
+   "phase": 166.5,
+   "illum": 0.99,
+   "minutes": 154,
+   "ut_mid": "1910-06-21T15:28Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-22",
+   "date_julian": "1910-06-09",
+   "lmt_start": "14:22",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:54",
+   "az": 259.1,
+   "alt": 40.83,
+   "sun_alt": 40.8,
+   "phase": 177.8,
+   "illum": 1.0,
+   "minutes": 154,
+   "ut_mid": "1910-06-22T15:28Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-23",
+   "date_julian": "1910-06-10",
+   "lmt_start": "14:24",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:56",
+   "az": 259.5,
+   "alt": 40.54,
+   "sun_alt": 40.5,
+   "phase": 189.3,
+   "illum": 0.99,
+   "minutes": 154,
+   "ut_mid": "1910-06-23T15:30Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-24",
+   "date_julian": "1910-06-11",
+   "lmt_start": "14:24",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:56",
+   "az": 259.4,
+   "alt": 40.57,
+   "sun_alt": 40.6,
+   "phase": 201.0,
+   "illum": 0.97,
+   "minutes": 154,
+   "ut_mid": "1910-06-24T15:30Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-25",
+   "date_julian": "1910-06-12",
+   "lmt_start": "14:24",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:56",
+   "az": 259.3,
+   "alt": 40.59,
+   "sun_alt": 40.6,
+   "phase": 212.9,
+   "illum": 0.92,
+   "minutes": 154,
+   "ut_mid": "1910-06-25T15:30Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-26",
+   "date_julian": "1910-06-13",
+   "lmt_start": "14:24",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:56",
+   "az": 259.3,
+   "alt": 40.6,
+   "sun_alt": 40.6,
+   "phase": 225.1,
+   "illum": 0.85,
+   "minutes": 154,
+   "ut_mid": "1910-06-26T15:30Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-27",
+   "date_julian": "1910-06-14",
+   "lmt_start": "14:24",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:56",
+   "az": 259.2,
+   "alt": 40.61,
+   "sun_alt": 40.6,
+   "phase": 237.5,
+   "illum": 0.77,
+   "minutes": 154,
+   "ut_mid": "1910-06-27T15:30Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-28",
+   "date_julian": "1910-06-15",
+   "lmt_start": "14:24",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:56",
+   "az": 259.1,
+   "alt": 40.62,
+   "sun_alt": 40.6,
+   "phase": 250.1,
+   "illum": 0.67,
+   "minutes": 154,
+   "ut_mid": "1910-06-28T15:30Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-06-29",
+   "date_julian": "1910-06-16",
+   "lmt_start": "14:24",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:58",
+   "az": 259.5,
+   "alt": 40.29,
+   "sun_alt": 40.3,
+   "phase": 262.9,
+   "illum": 0.56,
+   "minutes": 156,
+   "ut_mid": "1910-06-29T15:32Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-07",
+   "date_julian": "1910-02-22",
+   "lmt_start": "15:18",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:44",
+   "az": 247.3,
+   "alt": 11.82,
+   "sun_alt": 11.8,
+   "phase": 309.3,
+   "illum": 0.18,
+   "minutes": 148,
+   "ut_mid": "1910-03-07T16:22Z",
+   "fit": 0.46,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-06",
+   "date_julian": "1910-02-21",
+   "lmt_start": "15:20",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:42",
+   "az": 247.1,
+   "alt": 11.55,
+   "sun_alt": 11.6,
+   "phase": 297.1,
+   "illum": 0.27,
+   "minutes": 144,
+   "ut_mid": "1910-03-06T16:22Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-05",
+   "date_julian": "1910-02-20",
+   "lmt_start": "15:20",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:40",
+   "az": 246.4,
+   "alt": 11.58,
+   "sun_alt": 11.6,
+   "phase": 285.3,
+   "illum": 0.37,
+   "minutes": 142,
+   "ut_mid": "1910-03-05T16:20Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-04",
+   "date_julian": "1910-02-19",
+   "lmt_start": "15:22",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:40",
+   "az": 246.5,
+   "alt": 11.01,
+   "sun_alt": 11.0,
+   "phase": 274.0,
+   "illum": 0.47,
+   "minutes": 140,
+   "ut_mid": "1910-03-04T16:22Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-03",
+   "date_julian": "1910-02-18",
+   "lmt_start": "15:22",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:38",
+   "az": 245.8,
+   "alt": 11.04,
+   "sun_alt": 11.0,
+   "phase": 262.9,
+   "illum": 0.56,
+   "minutes": 138,
+   "ut_mid": "1910-03-03T16:20Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-02",
+   "date_julian": "1910-02-17",
+   "lmt_start": "15:24",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:36",
+   "az": 245.5,
+   "alt": 10.77,
+   "sun_alt": 10.8,
+   "phase": 251.9,
+   "illum": 0.65,
+   "minutes": 134,
+   "ut_mid": "1910-03-02T16:20Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-03-01",
+   "date_julian": "1910-02-16",
+   "lmt_start": "15:26",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:34",
+   "az": 245.3,
+   "alt": 10.5,
+   "sun_alt": 10.5,
+   "phase": 241.1,
+   "illum": 0.74,
+   "minutes": 130,
+   "ut_mid": "1910-03-01T16:20Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-28",
+   "date_julian": "1910-02-15",
+   "lmt_start": "15:26",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:32",
+   "az": 245.0,
+   "alt": 10.22,
+   "sun_alt": 10.2,
+   "phase": 230.3,
+   "illum": 0.82,
+   "minutes": 128,
+   "ut_mid": "1910-02-28T16:20Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-27",
+   "date_julian": "1910-02-14",
+   "lmt_start": "15:28",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:32",
+   "az": 244.7,
+   "alt": 9.95,
+   "sun_alt": 10.0,
+   "phase": 219.5,
+   "illum": 0.89,
+   "minutes": 126,
+   "ut_mid": "1910-02-27T16:20Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-26",
+   "date_julian": "1910-02-13",
+   "lmt_start": "15:28",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:30",
+   "az": 244.5,
+   "alt": 9.68,
+   "sun_alt": 9.7,
+   "phase": 208.5,
+   "illum": 0.94,
+   "minutes": 124,
+   "ut_mid": "1910-02-26T16:20Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-25",
+   "date_julian": "1910-02-12",
+   "lmt_start": "15:30",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:28",
+   "az": 244.2,
+   "alt": 9.41,
+   "sun_alt": 9.4,
+   "phase": 197.4,
+   "illum": 0.98,
+   "minutes": 120,
+   "ut_mid": "1910-02-25T16:20Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-24",
+   "date_julian": "1910-02-11",
+   "lmt_start": "15:30",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:26",
+   "az": 243.5,
+   "alt": 9.43,
+   "sun_alt": 9.4,
+   "phase": 186.1,
+   "illum": 1.0,
+   "minutes": 118,
+   "ut_mid": "1910-02-24T16:18Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-23",
+   "date_julian": "1910-02-10",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:24",
+   "az": 243.3,
+   "alt": 9.16,
+   "sun_alt": 9.2,
+   "phase": 174.6,
+   "illum": 1.0,
+   "minutes": 114,
+   "ut_mid": "1910-02-23T16:18Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-22",
+   "date_julian": "1910-02-09",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:24",
+   "az": 243.0,
+   "alt": 8.89,
+   "sun_alt": 8.9,
+   "phase": 162.9,
+   "illum": 0.98,
+   "minutes": 114,
+   "ut_mid": "1910-02-22T16:18Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-21",
+   "date_julian": "1910-02-08",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:22",
+   "az": 242.8,
+   "alt": 8.62,
+   "sun_alt": 8.6,
+   "phase": 151.0,
+   "illum": 0.94,
+   "minutes": 110,
+   "ut_mid": "1910-02-21T16:18Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-20",
+   "date_julian": "1910-02-07",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:20",
+   "az": 242.6,
+   "alt": 8.35,
+   "sun_alt": 8.4,
+   "phase": 138.9,
+   "illum": 0.88,
+   "minutes": 108,
+   "ut_mid": "1910-02-20T16:18Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-19",
+   "date_julian": "1910-02-06",
+   "lmt_start": "15:36",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:18",
+   "az": 242.3,
+   "alt": 8.08,
+   "sun_alt": 8.1,
+   "phase": 126.7,
+   "illum": 0.8,
+   "minutes": 104,
+   "ut_mid": "1910-02-19T16:18Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-18",
+   "date_julian": "1910-02-05",
+   "lmt_start": "15:36",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:16",
+   "az": 241.7,
+   "alt": 8.1,
+   "sun_alt": 8.1,
+   "phase": 114.2,
+   "illum": 0.71,
+   "minutes": 102,
+   "ut_mid": "1910-02-18T16:16Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-17",
+   "date_julian": "1910-02-04",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:14",
+   "az": 241.5,
+   "alt": 7.83,
+   "sun_alt": 7.8,
+   "phase": 101.6,
+   "illum": 0.6,
+   "minutes": 98,
+   "ut_mid": "1910-02-17T16:16Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-16",
+   "date_julian": "1910-02-03",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:14",
+   "az": 241.3,
+   "alt": 7.57,
+   "sun_alt": 7.6,
+   "phase": 88.8,
+   "illum": 0.49,
+   "minutes": 98,
+   "ut_mid": "1910-02-16T16:16Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-15",
+   "date_julian": "1910-02-02",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:12",
+   "az": 241.0,
+   "alt": 7.3,
+   "sun_alt": 7.3,
+   "phase": 75.7,
+   "illum": 0.38,
+   "minutes": 94,
+   "ut_mid": "1910-02-15T16:16Z",
+   "fit": 0.68,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-14",
+   "date_julian": "1910-02-01",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:10",
+   "az": 240.8,
+   "alt": 7.03,
+   "sun_alt": 7.0,
+   "phase": 62.5,
+   "illum": 0.27,
+   "minutes": 92,
+   "ut_mid": "1910-02-14T16:16Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-13",
+   "date_julian": "1910-01-31",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:08",
+   "az": 240.6,
+   "alt": 6.77,
+   "sun_alt": 6.8,
+   "phase": 49.0,
+   "illum": 0.17,
+   "minutes": 88,
+   "ut_mid": "1910-02-13T16:16Z",
+   "fit": 0.7,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-11",
+   "date_julian": "1910-01-29",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:24",
+   "lmt_end": "17:04",
+   "az": 239.8,
+   "alt": 6.52,
+   "sun_alt": 6.5,
+   "phase": 21.8,
+   "illum": 0.04,
+   "minutes": 82,
+   "ut_mid": "1910-02-11T16:14Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-12",
+   "date_julian": "1910-01-30",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:24",
+   "lmt_end": "17:06",
+   "az": 240.0,
+   "alt": 6.79,
+   "sun_alt": 6.8,
+   "phase": 35.4,
+   "illum": 0.09,
+   "minutes": 86,
+   "ut_mid": "1910-02-12T16:14Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-10",
+   "date_julian": "1910-01-28",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:24",
+   "lmt_end": "17:04",
+   "az": 239.7,
+   "alt": 6.26,
+   "sun_alt": 6.3,
+   "phase": 8.3,
+   "illum": 0.01,
+   "minutes": 82,
+   "ut_mid": "1910-02-10T16:14Z",
+   "fit": 0.72,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-09",
+   "date_julian": "1910-01-27",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:24",
+   "lmt_end": "17:02",
+   "az": 239.5,
+   "alt": 6.0,
+   "sun_alt": 6.0,
+   "phase": 355.1,
+   "illum": 0.0,
+   "minutes": 80,
+   "ut_mid": "1910-02-09T16:14Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-08",
+   "date_julian": "1910-01-26",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:24",
+   "lmt_end": "17:00",
+   "az": 239.3,
+   "alt": 5.75,
+   "sun_alt": 5.7,
+   "phase": 342.1,
+   "illum": 0.02,
+   "minutes": 76,
+   "ut_mid": "1910-02-08T16:14Z",
+   "fit": 0.74,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-07",
+   "date_julian": "1910-01-25",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:58",
+   "az": 238.7,
+   "alt": 5.77,
+   "sun_alt": 5.8,
+   "phase": 329.5,
+   "illum": 0.07,
+   "minutes": 74,
+   "ut_mid": "1910-02-07T16:12Z",
+   "fit": 0.75,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-06",
+   "date_julian": "1910-01-24",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:56",
+   "az": 238.6,
+   "alt": 5.51,
+   "sun_alt": 5.5,
+   "phase": 317.4,
+   "illum": 0.13,
+   "minutes": 72,
+   "ut_mid": "1910-02-06T16:12Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-05",
+   "date_julian": "1910-01-23",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:54",
+   "az": 238.4,
+   "alt": 5.26,
+   "sun_alt": 5.3,
+   "phase": 305.6,
+   "illum": 0.21,
+   "minutes": 68,
+   "ut_mid": "1910-02-05T16:12Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-04",
+   "date_julian": "1910-01-22",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:54",
+   "az": 238.2,
+   "alt": 5.01,
+   "sun_alt": 5.0,
+   "phase": 294.2,
+   "illum": 0.3,
+   "minutes": 68,
+   "ut_mid": "1910-02-04T16:12Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-03",
+   "date_julian": "1910-01-21",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:52",
+   "az": 238.1,
+   "alt": 4.76,
+   "sun_alt": 4.8,
+   "phase": 283.1,
+   "illum": 0.39,
+   "minutes": 64,
+   "ut_mid": "1910-02-03T16:12Z",
+   "fit": 0.79,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-02",
+   "date_julian": "1910-01-20",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:50",
+   "az": 237.5,
+   "alt": 4.79,
+   "sun_alt": 4.8,
+   "phase": 272.1,
+   "illum": 0.48,
+   "minutes": 62,
+   "ut_mid": "1910-02-02T16:10Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-31",
+   "date_julian": "1910-01-18",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:46",
+   "az": 236.9,
+   "alt": 4.57,
+   "sun_alt": 4.6,
+   "phase": 250.5,
+   "illum": 0.67,
+   "minutes": 58,
+   "ut_mid": "1910-01-31T16:08Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-02-01",
+   "date_julian": "1910-01-19",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:48",
+   "az": 237.4,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 261.3,
+   "illum": 0.58,
+   "minutes": 60,
+   "ut_mid": "1910-02-01T16:10Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-30",
+   "date_julian": "1910-01-17",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:44",
+   "az": 236.7,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 239.6,
+   "illum": 0.75,
+   "minutes": 54,
+   "ut_mid": "1910-01-30T16:08Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-29",
+   "date_julian": "1910-01-16",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:44",
+   "az": 236.6,
+   "alt": 4.1,
+   "sun_alt": 4.1,
+   "phase": 228.6,
+   "illum": 0.83,
+   "minutes": 54,
+   "ut_mid": "1910-01-29T16:08Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-28",
+   "date_julian": "1910-01-15",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:42",
+   "az": 236.5,
+   "alt": 3.86,
+   "sun_alt": 3.9,
+   "phase": 217.4,
+   "illum": 0.9,
+   "minutes": 52,
+   "ut_mid": "1910-01-28T16:08Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-26",
+   "date_julian": "1910-01-13",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:38",
+   "az": 235.9,
+   "alt": 3.67,
+   "sun_alt": 3.7,
+   "phase": 194.2,
+   "illum": 0.98,
+   "minutes": 46,
+   "ut_mid": "1910-01-26T16:06Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-27",
+   "date_julian": "1910-01-14",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:40",
+   "az": 236.4,
+   "alt": 3.63,
+   "sun_alt": 3.6,
+   "phase": 205.9,
+   "illum": 0.95,
+   "minutes": 48,
+   "ut_mid": "1910-01-27T16:08Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-25",
+   "date_julian": "1910-01-12",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:36",
+   "az": 235.8,
+   "alt": 3.45,
+   "sun_alt": 3.4,
+   "phase": 182.2,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1910-01-25T16:06Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-23",
+   "date_julian": "1910-01-10",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:34",
+   "az": 235.2,
+   "alt": 3.27,
+   "sun_alt": 3.3,
+   "phase": 157.4,
+   "illum": 0.96,
+   "minutes": 42,
+   "ut_mid": "1910-01-23T16:04Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-24",
+   "date_julian": "1910-01-11",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:36",
+   "az": 235.7,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 169.9,
+   "illum": 0.99,
+   "minutes": 44,
+   "ut_mid": "1910-01-24T16:06Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-22",
+   "date_julian": "1910-01-09",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:32",
+   "az": 235.2,
+   "alt": 3.06,
+   "sun_alt": 3.1,
+   "phase": 144.8,
+   "illum": 0.91,
+   "minutes": 38,
+   "ut_mid": "1910-01-22T16:04Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-20",
+   "date_julian": "1910-01-07",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:28",
+   "az": 234.6,
+   "alt": 2.9,
+   "sun_alt": 2.9,
+   "phase": 119.1,
+   "illum": 0.74,
+   "minutes": 34,
+   "ut_mid": "1910-01-20T16:02Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-21",
+   "date_julian": "1910-01-08",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:30",
+   "az": 235.1,
+   "alt": 2.85,
+   "sun_alt": 2.8,
+   "phase": 132.0,
+   "illum": 0.83,
+   "minutes": 36,
+   "ut_mid": "1910-01-21T16:04Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-18",
+   "date_julian": "1910-01-05",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:26",
+   "az": 234.5,
+   "alt": 2.49,
+   "sun_alt": 2.5,
+   "phase": 93.1,
+   "illum": 0.53,
+   "minutes": 32,
+   "ut_mid": "1910-01-18T16:02Z",
+   "fit": 0.9,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-19",
+   "date_julian": "1910-01-06",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:28",
+   "az": 234.6,
+   "alt": 2.69,
+   "sun_alt": 2.7,
+   "phase": 106.2,
+   "illum": 0.64,
+   "minutes": 34,
+   "ut_mid": "1910-01-19T16:02Z",
+   "fit": 0.9,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-17",
+   "date_julian": "1910-01-04",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:24",
+   "az": 234.1,
+   "alt": 2.55,
+   "sun_alt": 2.6,
+   "phase": 80.0,
+   "illum": 0.41,
+   "minutes": 30,
+   "ut_mid": "1910-01-17T16:00Z",
+   "fit": 0.91,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-15",
+   "date_julian": "1910-01-02",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:22",
+   "az": 234.0,
+   "alt": 2.18,
+   "sun_alt": 2.2,
+   "phase": 53.7,
+   "illum": 0.2,
+   "minutes": 26,
+   "ut_mid": "1910-01-15T16:00Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-16",
+   "date_julian": "1910-01-03",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:22",
+   "az": 234.0,
+   "alt": 2.36,
+   "sun_alt": 2.4,
+   "phase": 66.8,
+   "illum": 0.3,
+   "minutes": 28,
+   "ut_mid": "1910-01-16T16:00Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-12",
+   "date_julian": "1909-12-30",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:18",
+   "az": 233.5,
+   "alt": 1.89,
+   "sun_alt": 1.9,
+   "phase": 14.7,
+   "illum": 0.02,
+   "minutes": 22,
+   "ut_mid": "1910-01-12T15:58Z",
+   "fit": 0.93,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-13",
+   "date_julian": "1909-12-31",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:18",
+   "az": 233.6,
+   "alt": 2.06,
+   "sun_alt": 2.1,
+   "phase": 27.5,
+   "illum": 0.06,
+   "minutes": 22,
+   "ut_mid": "1910-01-13T15:58Z",
+   "fit": 0.93,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-14",
+   "date_julian": "1910-01-01",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:20",
+   "az": 234.0,
+   "alt": 1.99,
+   "sun_alt": 2.0,
+   "phase": 40.6,
+   "illum": 0.12,
+   "minutes": 24,
+   "ut_mid": "1910-01-14T16:00Z",
+   "fit": 0.93,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-01",
+   "date_julian": "1909-11-18",
+   "lmt_start": "15:38",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:58",
+   "az": 233.4,
+   "alt": 1.93,
+   "sun_alt": 1.9,
+   "phase": 235.2,
+   "illum": 0.79,
+   "minutes": 22,
+   "ut_mid": "1909-12-01T15:38Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-02",
+   "date_julian": "1909-11-19",
+   "lmt_start": "15:40",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:56",
+   "az": 233.2,
+   "alt": 1.86,
+   "sun_alt": 1.9,
+   "phase": 247.0,
+   "illum": 0.7,
+   "minutes": 18,
+   "ut_mid": "1909-12-02T15:38Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-11",
+   "date_julian": "1909-12-29",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:16",
+   "az": 233.5,
+   "alt": 1.73,
+   "sun_alt": 1.7,
+   "phase": 2.1,
+   "illum": 0.0,
+   "minutes": 20,
+   "ut_mid": "1910-01-11T15:58Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-03",
+   "date_julian": "1909-11-20",
+   "lmt_start": "15:40",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:56",
+   "az": 233.0,
+   "alt": 1.8,
+   "sun_alt": 1.8,
+   "phase": 258.5,
+   "illum": 0.6,
+   "minutes": 18,
+   "ut_mid": "1909-12-03T15:38Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-04",
+   "date_julian": "1909-11-21",
+   "lmt_start": "15:40",
+   "lmt_mid": "15:48",
+   "lmt_end": "15:56",
+   "az": 232.9,
+   "alt": 1.74,
+   "sun_alt": 1.7,
+   "phase": 269.7,
+   "illum": 0.5,
+   "minutes": 18,
+   "ut_mid": "1909-12-04T15:38Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-05",
+   "date_julian": "1909-11-22",
+   "lmt_start": "15:42",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:56",
+   "az": 233.1,
+   "alt": 1.45,
+   "sun_alt": 1.4,
+   "phase": 280.8,
+   "illum": 0.41,
+   "minutes": 16,
+   "ut_mid": "1909-12-05T15:40Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-08",
+   "date_julian": "1909-12-26",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:12",
+   "az": 233.1,
+   "alt": 1.49,
+   "sun_alt": 1.5,
+   "phase": 326.2,
+   "illum": 0.08,
+   "minutes": 16,
+   "ut_mid": "1910-01-08T15:56Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-09",
+   "date_julian": "1909-12-27",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:14",
+   "az": 233.1,
+   "alt": 1.65,
+   "sun_alt": 1.6,
+   "phase": 337.9,
+   "illum": 0.04,
+   "minutes": 18,
+   "ut_mid": "1910-01-09T15:56Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-10",
+   "date_julian": "1909-12-28",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:14",
+   "az": 233.1,
+   "alt": 1.8,
+   "sun_alt": 1.8,
+   "phase": 349.8,
+   "illum": 0.01,
+   "minutes": 18,
+   "ut_mid": "1910-01-10T15:56Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-06",
+   "date_julian": "1909-11-23",
+   "lmt_start": "15:42",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:56",
+   "az": 233.0,
+   "alt": 1.4,
+   "sun_alt": 1.4,
+   "phase": 291.6,
+   "illum": 0.32,
+   "minutes": 16,
+   "ut_mid": "1909-12-06T15:40Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-07",
+   "date_julian": "1909-11-24",
+   "lmt_start": "15:44",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:54",
+   "az": 232.8,
+   "alt": 1.37,
+   "sun_alt": 1.4,
+   "phase": 302.4,
+   "illum": 0.23,
+   "minutes": 12,
+   "ut_mid": "1909-12-07T15:40Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-04",
+   "date_julian": "1909-12-22",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:08",
+   "az": 232.4,
+   "alt": 1.41,
+   "sun_alt": 1.4,
+   "phase": 281.9,
+   "illum": 0.4,
+   "minutes": 14,
+   "ut_mid": "1910-01-04T15:52Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-06",
+   "date_julian": "1909-12-24",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:10",
+   "az": 232.8,
+   "alt": 1.44,
+   "sun_alt": 1.4,
+   "phase": 303.7,
+   "illum": 0.22,
+   "minutes": 14,
+   "ut_mid": "1910-01-06T15:54Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-07",
+   "date_julian": "1909-12-25",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:10",
+   "az": 232.8,
+   "alt": 1.59,
+   "sun_alt": 1.6,
+   "phase": 314.8,
+   "illum": 0.15,
+   "minutes": 14,
+   "ut_mid": "1910-01-07T15:54Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-08",
+   "date_julian": "1909-11-25",
+   "lmt_start": "15:44",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:54",
+   "az": 232.7,
+   "alt": 1.34,
+   "sun_alt": 1.3,
+   "phase": 313.3,
+   "illum": 0.16,
+   "minutes": 12,
+   "ut_mid": "1909-12-08T15:40Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-09",
+   "date_julian": "1909-11-26",
+   "lmt_start": "15:44",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:54",
+   "az": 232.5,
+   "alt": 1.31,
+   "sun_alt": 1.3,
+   "phase": 324.2,
+   "illum": 0.09,
+   "minutes": 12,
+   "ut_mid": "1909-12-09T15:40Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-10",
+   "date_julian": "1909-11-27",
+   "lmt_start": "15:46",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:54",
+   "az": 232.4,
+   "alt": 1.3,
+   "sun_alt": 1.3,
+   "phase": 335.2,
+   "illum": 0.05,
+   "minutes": 10,
+   "ut_mid": "1909-12-10T15:40Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-11",
+   "date_julian": "1909-11-28",
+   "lmt_start": "15:46",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:54",
+   "az": 232.3,
+   "alt": 1.28,
+   "sun_alt": 1.3,
+   "phase": 346.5,
+   "illum": 0.01,
+   "minutes": 10,
+   "ut_mid": "1909-12-11T15:40Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-31",
+   "date_julian": "1909-12-18",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:04",
+   "az": 232.2,
+   "alt": 1.16,
+   "sun_alt": 1.2,
+   "phase": 237.9,
+   "illum": 0.77,
+   "minutes": 10,
+   "ut_mid": "1909-12-31T15:50Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-02",
+   "date_julian": "1909-12-20",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:06",
+   "az": 232.5,
+   "alt": 1.16,
+   "sun_alt": 1.2,
+   "phase": 260.2,
+   "illum": 0.58,
+   "minutes": 12,
+   "ut_mid": "1910-01-02T15:52Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-03",
+   "date_julian": "1909-12-21",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:06",
+   "az": 232.5,
+   "alt": 1.28,
+   "sun_alt": 1.3,
+   "phase": 271.1,
+   "illum": 0.49,
+   "minutes": 12,
+   "ut_mid": "1910-01-03T15:52Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-05",
+   "date_julian": "1909-12-23",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:08",
+   "az": 232.8,
+   "alt": 1.31,
+   "sun_alt": 1.3,
+   "phase": 292.8,
+   "illum": 0.31,
+   "minutes": 12,
+   "ut_mid": "1910-01-05T15:54Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-12",
+   "date_julian": "1909-11-29",
+   "lmt_start": "15:46",
+   "lmt_mid": "15:50",
+   "lmt_end": "15:54",
+   "az": 232.1,
+   "alt": 1.28,
+   "sun_alt": 1.3,
+   "phase": 357.9,
+   "illum": 0.0,
+   "minutes": 10,
+   "ut_mid": "1909-12-12T15:40Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-13",
+   "date_julian": "1909-11-30",
+   "lmt_start": "15:48",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:54",
+   "az": 232.4,
+   "alt": 1.05,
+   "sun_alt": 1.0,
+   "phase": 9.6,
+   "illum": 0.01,
+   "minutes": 8,
+   "ut_mid": "1909-12-13T15:42Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-14",
+   "date_julian": "1909-12-01",
+   "lmt_start": "15:48",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:54",
+   "az": 232.2,
+   "alt": 1.06,
+   "sun_alt": 1.1,
+   "phase": 21.5,
+   "illum": 0.03,
+   "minutes": 8,
+   "ut_mid": "1909-12-14T15:42Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-15",
+   "date_julian": "1909-12-02",
+   "lmt_start": "15:48",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:54",
+   "az": 232.1,
+   "alt": 1.07,
+   "sun_alt": 1.1,
+   "phase": 33.7,
+   "illum": 0.08,
+   "minutes": 8,
+   "ut_mid": "1909-12-15T15:42Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-16",
+   "date_julian": "1909-12-03",
+   "lmt_start": "15:50",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:54",
+   "az": 232.0,
+   "alt": 1.09,
+   "sun_alt": 1.1,
+   "phase": 46.0,
+   "illum": 0.15,
+   "minutes": 6,
+   "ut_mid": "1909-12-16T15:42Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-17",
+   "date_julian": "1909-12-04",
+   "lmt_start": "15:50",
+   "lmt_mid": "15:52",
+   "lmt_end": "15:54",
+   "az": 231.9,
+   "alt": 1.11,
+   "sun_alt": 1.1,
+   "phase": 58.6,
+   "illum": 0.24,
+   "minutes": 6,
+   "ut_mid": "1909-12-17T15:42Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-18",
+   "date_julian": "1909-12-05",
+   "lmt_start": "15:50",
+   "lmt_mid": "15:54",
+   "lmt_end": "15:56",
+   "az": 232.1,
+   "alt": 0.92,
+   "sun_alt": 0.9,
+   "phase": 71.3,
+   "illum": 0.34,
+   "minutes": 8,
+   "ut_mid": "1909-12-18T15:44Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-19",
+   "date_julian": "1909-12-06",
+   "lmt_start": "15:52",
+   "lmt_mid": "15:54",
+   "lmt_end": "15:56",
+   "az": 232.0,
+   "alt": 0.95,
+   "sun_alt": 1.0,
+   "phase": 84.3,
+   "illum": 0.45,
+   "minutes": 6,
+   "ut_mid": "1909-12-19T15:44Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-22",
+   "date_julian": "1909-12-09",
+   "lmt_start": "15:52",
+   "lmt_mid": "15:54",
+   "lmt_end": "15:56",
+   "az": 231.7,
+   "alt": 1.1,
+   "sun_alt": 1.1,
+   "phase": 123.9,
+   "illum": 0.78,
+   "minutes": 6,
+   "ut_mid": "1909-12-22T15:44Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-23",
+   "date_julian": "1909-12-10",
+   "lmt_start": "15:54",
+   "lmt_mid": "15:56",
+   "lmt_end": "15:58",
+   "az": 232.0,
+   "alt": 0.94,
+   "sun_alt": 0.9,
+   "phase": 137.2,
+   "illum": 0.87,
+   "minutes": 6,
+   "ut_mid": "1909-12-23T15:46Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-25",
+   "date_julian": "1909-12-12",
+   "lmt_start": "15:54",
+   "lmt_mid": "15:56",
+   "lmt_end": "15:58",
+   "az": 231.9,
+   "alt": 1.07,
+   "sun_alt": 1.1,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 6,
+   "ut_mid": "1909-12-25T15:46Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-26",
+   "date_julian": "1909-12-13",
+   "lmt_start": "15:54",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:00",
+   "az": 232.2,
+   "alt": 0.92,
+   "sun_alt": 0.9,
+   "phase": 176.9,
+   "illum": 1.0,
+   "minutes": 8,
+   "ut_mid": "1909-12-26T15:48Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-27",
+   "date_julian": "1909-12-14",
+   "lmt_start": "15:54",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:00",
+   "az": 232.1,
+   "alt": 1.01,
+   "sun_alt": 1.0,
+   "phase": 189.8,
+   "illum": 0.99,
+   "minutes": 8,
+   "ut_mid": "1909-12-27T15:48Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-28",
+   "date_julian": "1909-12-15",
+   "lmt_start": "15:56",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:00",
+   "az": 232.0,
+   "alt": 1.1,
+   "sun_alt": 1.1,
+   "phase": 202.3,
+   "illum": 0.96,
+   "minutes": 6,
+   "ut_mid": "1909-12-28T15:48Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-29",
+   "date_julian": "1909-12-16",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:02",
+   "az": 232.3,
+   "alt": 0.96,
+   "sun_alt": 1.0,
+   "phase": 214.5,
+   "illum": 0.91,
+   "minutes": 8,
+   "ut_mid": "1909-12-29T15:50Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-30",
+   "date_julian": "1909-12-17",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:02",
+   "az": 232.3,
+   "alt": 1.06,
+   "sun_alt": 1.1,
+   "phase": 226.4,
+   "illum": 0.84,
+   "minutes": 8,
+   "ut_mid": "1909-12-30T15:50Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1910-01-01",
+   "date_julian": "1909-12-19",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:04",
+   "az": 232.2,
+   "alt": 1.28,
+   "sun_alt": 1.3,
+   "phase": 249.2,
+   "illum": 0.68,
+   "minutes": 10,
+   "ut_mid": "1910-01-01T15:50Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-20",
+   "date_julian": "1909-12-07",
+   "lmt_start": "15:52",
+   "lmt_mid": "15:54",
+   "lmt_end": "15:56",
+   "az": 231.9,
+   "alt": 1.0,
+   "sun_alt": 1.0,
+   "phase": 97.4,
+   "illum": 0.56,
+   "minutes": 6,
+   "ut_mid": "1909-12-20T15:44Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-21",
+   "date_julian": "1909-12-08",
+   "lmt_start": "15:52",
+   "lmt_mid": "15:54",
+   "lmt_end": "15:56",
+   "az": 231.8,
+   "alt": 1.05,
+   "sun_alt": 1.0,
+   "phase": 110.6,
+   "illum": 0.68,
+   "minutes": 6,
+   "ut_mid": "1909-12-21T15:44Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  },
+  {
+   "date": "1909-12-24",
+   "date_julian": "1909-12-11",
+   "lmt_start": "15:54",
+   "lmt_mid": "15:56",
+   "lmt_end": "15:58",
+   "az": 231.9,
+   "alt": 1.0,
+   "sun_alt": 1.0,
+   "phase": 150.6,
+   "illum": 0.94,
+   "minutes": 6,
+   "ut_mid": "1909-12-24T15:46Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Autumn-coloured trees"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 368,
+  "expected_by_chance": 254.59,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "undatable"
+}

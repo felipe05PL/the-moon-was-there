@@ -1,0 +1,142 @@
+{
+ "id": "pether-view-of-windsor-castle-looking-at-the",
+ "wikidata": "Q52132970",
+ "title": "Windsor Castle by Moonlight",
+ "artist": "Henry Pether",
+ "year_text": "1846",
+ "museum": "National Trust",
+ "page_url": "https://www.nationaltrustcollections.org.uk/object/515612",
+ "image": {
+  "local": "datos/img/1280/70/Q52132970.jpg",
+  "commons_file": "Henry Pether (1800-1880) - View of Windsor Castle Looking at the Lower Ward by Moonlight - 515612 - National Trust.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_-_View_of_Windsor_Castle_Looking_at_the_Lower_Ward_by_Moonlight_-_515612_-_National_Trust.jpg",
+  "licence": "Public domain",
+  "credit": "National Trust, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Windsor Castle is seen across the Thames from the Eton bank, with a full Moon over Windsor Bridge. The viewpoint is real, but the painting's exact year is not documented.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full round disc, low-middle sky above the far river and Windsor Bridge, reflected in the water.",
+  "phase": "full"
+ },
+ "source_batch": "U08-grimshaw-pether",
+ "site": {
+  "place": "Thames towpath at the Brocas, Eton, upstream of Windsor Bridge, looking east-south-east",
+  "observer": {
+   "lat": 51.4863,
+   "lon": -0.6135,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Windsor Bridge at left, Round Tower, St George's Chapel west end and Curfew Tower (before its 1863 cone roof) to the right.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1200,
+   788
+  ],
+  "target": {
+   "x": 428.0,
+   "y": 384.0
+  },
+  "horizon_y": 520.0,
+  "azimuth": 101,
+  "azimuth_err": 10,
+  "how": "Landmark fits give the Moon at 98 deg (three points, f=1065 px) to 106 deg (four points, poorly constrained).",
+  "altitude": 7,
+  "altitude_err": 3,
+  "landmarks_used": [
+   {
+    "name": "Windsor Bridge",
+    "x": 405.0,
+    "lat": 51.48591,
+    "lon": -0.60832,
+    "source": "https://www.openstreetmap.org/way/581315075"
+   },
+   {
+    "name": "Round Tower",
+    "x": 752.0,
+    "lat": 51.48363,
+    "lon": -0.6044,
+    "source": null
+   },
+   {
+    "name": "St George's Chapel west gable",
+    "x": 938.0,
+    "lat": 51.48365,
+    "lon": -0.60679,
+    "source": "https://www.openstreetmap.org/way/1162821758"
+   },
+   {
+    "name": "Curfew Tower",
+    "x": 1022.0,
+    "lat": 51.48366,
+    "lon": -0.60821,
+    "source": "https://www.openstreetmap.org/way/131228046"
+   }
+  ]
+ },
+ "window": {
+  "start": "1832-01-01",
+  "end": "1862-12-31",
+  "why": "Round Tower already raised (Wyatville, 1820s-about 1830) and Curfew Tower not yet given Salvin's conical roof (1863). The input date 1846 was not confirmed by any source.",
+  "sources": [
+   {
+    "url": "https://victorianweb.org/victorian/art/illustration/delamotte/69.html",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Windsor_Castle",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Curfew Tower shown before the 1863 restoration.",
+   "source": "https://victorianweb.org/victorian/art/illustration/delamotte/69.html",
+   "supports": {
+    "before": "1862-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Trees in leaf: late spring to early autumn.",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Wide date window.",
+  "The 1846 date (Wikidata) is unverified.",
+  "Round Tower coordinates are an unsourced estimate (assumption).",
+  "Pether's Moon is formulaic."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nationaltrustcollections.org.uk/object/515612",
+   "what_it_supports": "collection record 515612 (seen in search; page gave not-found on fetch)"
+  },
+  {
+   "url": "https://victorianweb.org/victorian/art/illustration/delamotte/69.html",
+   "what_it_supports": "Curfew Tower roof 1863, seen in search"
+  }
+ ],
+ "why_undatable": "The castle is where it should be and the Moon is rising beside it. But the year is unknown, and over thirty years it does that hundreds of times.",
+ "artist_dates": "1800-1880",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

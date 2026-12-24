@@ -1,0 +1,97 @@
+{
+ "id": "church-belalp-moonrise-1868",
+ "title": "Moonlight over the Alps",
+ "artist": "Frederic Edwin Church",
+ "artist_dates": "1826–1900",
+ "year_text": "1868",
+ "museum": "Cooper Hewitt, Smithsonian Design Museum (1917-4-670-c)",
+ "page_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/23436",
+ "image": {
+  "local": "datos/img/church/sichndm_19174670c.jpg",
+  "page": "https://collection.cooperhewitt.org/view/objects/asitem/id/23436",
+  "licence": "CC0",
+  "credit": "Cooper Hewitt, Smithsonian Design Museum, gift of Louis P. Church, 1917-4-670-c"
+ },
+ "category": "site",
+ "summary": "The museum only says “June to September 1868, the Alps”. The mountains say where: this is the view from Belalp in Switzerland, across the Rhône valley, and every summit falls where the terrain puts it. The museum also owns a pencil sketch of the same view, with the Moon beside the same peak, on which Church wrote “Bel Alp, Sep 1st 68”.",
+ "sky": {
+  "body": "moon",
+  "light": "sunset",
+  "phase": "full",
+  "why_phase": "Round disc, noted before looking at title or date; the summits still have warm light on them"
+ },
+ "site": {
+  "sources": [
+   {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "what_it_supports": "Shape of the real horizon"
+   },
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/23436",
+    "what_it_supports": "Museum record: title, place and period"
+   }
+  ],
+  "place": "Belalp, above the Aletsch glacier, Switzerland, looking south-east over the Rhône valley",
+  "observer": {
+   "lat": 46.3745,
+   "lon": 7.9735,
+   "eye_m": 3
+  },
+  "certainty": "sure",
+  "how_identified": "Seven summits of the oil sketch fall on the computed horizon of Belalp (117, 123, 127, 136, 143–151 and 157 degrees)"
+ },
+ "view": {
+  "size": [
+   1000,
+   710
+  ],
+  "target": {
+   "x": 174,
+   "y": 156
+  },
+  "azimuth": 110,
+  "azimuth_err": 4,
+  "altitude": 4.7,
+  "altitude_err": 2,
+  "spot_checked": true,
+  "how": "The Moon stands seven degrees to the left of the first summit; scale of 16 pixels per degree from the seven summits"
+ },
+ "window": {
+  "start": "1868-06-01",
+  "end": "1868-09-30",
+  "why": "The museum's own range for the oil sketch",
+  "sources": [
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/23436",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Pencil sketch of the same view with the Moon beside the same summit, inscribed “Moon, rich gold color, Bel Alp, Sep 1st 68”",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/22799",
+   "supports": {
+    "after": "1868-08-31",
+    "before": "1868-09-02"
+   },
+   "independent": true
+  },
+  {
+   "text": "His other dated sketches put him at Belalp from 28 August to 3 September 1868",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/22799",
+   "supports": {
+    "after": "1868-08-27",
+    "before": "1868-09-04"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The oil may have been painted later from the pencil sketch: the date is that of the sky"
+ ],
+ "already_dated": null,
+ "sources": [],
+ "researched_by": "Claude Opus",
+ "source_batch": "church"
+}

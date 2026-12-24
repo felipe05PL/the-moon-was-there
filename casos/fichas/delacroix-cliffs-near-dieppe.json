@@ -1,0 +1,99 @@
+{
+ "id": "delacroix-cliffs-near-dieppe",
+ "wikidata": null,
+ "title": "Cliffs near Dieppe",
+ "artist": "Eugène Delacroix",
+ "year_text": "1855",
+ "museum": "Musee Marmottan Monet, Paris",
+ "page_url": "https://www.thehistoryofart.org/eugene-delacroix/cliffs-near-dieppe/",
+ "image": {
+  "local": "datos/img/500/30/wa0002_2930.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Musee Marmottan Monet, Paris, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Delacroix's watercolour shows the Sun touching the sea beyond the cliffs west of Dieppe. His journal gives three stays in the 1852-55 range when he could have seen it.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small orange disc just above the sea horizon under red cloud bands, just right of the far headland; bay curving on the left."
+ },
+ "source_batch": "U05-francia-norte",
+ "site": {
+  "place": "Shore west of Dieppe (towards Pourville) looking west; could be Dieppe beach",
+  "observer": {
+   "lat": 49.919,
+   "lon": 1.033,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Coast on the left and open sea ahead-right means a westward view from the Dieppe shore; far headland taken as Cap d'Ailly (assumption)",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Pourville-sur-Mer",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 121.2,
+   "y": 108.2
+  },
+  "horizon_y": 114.0,
+  "azimuth": 272,
+  "azimuth_err": 12,
+  "how": "Bearing to Cap d'Ailly (about 262 deg from Dieppe beach, 268 from Pourville) plus about 5 deg for the Sun right of the tip (field of view assumed)",
+  "altitude": 1,
+  "altitude_err": 1
+ },
+ "window": {
+  "start": "1852-09-06",
+  "end": "1855-10-14",
+  "why": "Documented Dieppe stays in the museum's 1852-55 range: 6-14 Sep 1852, 17 Aug-26 Sep 1854, about 3-14 Oct 1855.",
+  "sources": [
+   {
+    "url": "https://www.thehistoryofart.org/eugene-delacroix/cliffs-near-dieppe/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.gutenberg.org/cache/epub/54421/pg54421-images.html",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.gutenberg.org/ebooks/54600",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "Headland identification and viewpoint are assumptions",
+  "Watercolour may be done from memory (he notes a study from memory in 1852)",
+  "Pixels are in the squashed 256x256 batch image; on the 1024x658 reproduction: sun 485,278; headland tip 402,293; horizon 293"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.thehistoryofart.org/eugene-delacroix/cliffs-near-dieppe/",
+   "what_it_supports": "date 1852-55, Marmottan, 20 x 30.7 cm"
+  },
+  {
+   "url": "https://www.gutenberg.org/cache/epub/54421/pg54421-images.html",
+   "what_it_supports": "1852 and 1854 stays"
+  },
+  {
+   "url": "https://www.gutenberg.org/ebooks/54600",
+   "what_it_supports": "1855 stay"
+  }
+ ],
+ "why_undatable": "Delacroix's journal gives his stays at Dieppe: 6 to 14 September 1852, 17 August to 26 September 1854, and the first days of October 1855. The Sun sets in the west beside a headland, as it does there in September. The headland and the exact beach are our guess, so the sky cannot choose between the three stays.",
+ "artist_dates": "1798-1863",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

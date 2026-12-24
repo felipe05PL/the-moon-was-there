@@ -1,0 +1,95 @@
+{
+ "id": "baker-new-york-harbor-with-brooklyn-bridge",
+ "wikidata": null,
+ "title": "New York Harbor with Brooklyn Bridge",
+ "artist": "G. Baker",
+ "year_text": "after 1869",
+ "museum": "The Metropolitan Museum of Art",
+ "page_url": "https://www.metmuseum.org/art/collection/search/10087",
+ "image": {
+  "local": "datos/img/1280/87/met10087.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "The Metropolitan Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A low red Sun hangs over crowded New York wharves with the Brooklyn Bridge at the left. The bridge is painted too loosely to say which way the painter looked.",
+ "sky": {
+  "body": "sun",
+  "light": "dusk",
+  "why_phase": "Orange-red disc with clear edge, low in haze under a lit cloud bank, with a glitter path: the Sun. The painting gives no sure sign whether it rises or sets; street and bridge lamps are lit."
+ },
+ "source_batch": "U03-america-costa",
+ "site": {
+  "place": "On the East River or upper New York harbor near the Brooklyn Bridge",
+  "observer": {
+   "lat": 40.705,
+   "lon": -73.992,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Only one bridge tower and the deck are recognisable; the viewpoint could not be fixed. assumption",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1600,
+   944
+  ],
+  "target": {
+   "x": 841,
+   "y": 397
+  },
+  "horizon_y": 565,
+  "azimuth": 250,
+  "azimuth_err": 70,
+  "how": "assumption: a sunset view across the river or harbor; the bridge as painted does not fix which side the painter was on",
+  "altitude": 6,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1883-05-24",
+  "end": "1900-12-31",
+  "why": "The bridge deck is complete and lit (bridge opened 24 May 1883); artist recorded as active about 1870-1900",
+  "sources": [
+   {
+    "url": "https://wikipedia.com/wiki/Brooklyn_Bridge",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/10087",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Completed bridge deck with a row of lamps: after the opening",
+   "source": "https://wikipedia.com/wiki/Brooklyn_Bridge",
+   "supports": {
+    "after": "1883-05-24"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Only one tower visible; topography unreliable",
+  "Direction is a guess",
+  "Almost nothing is known about G. Baker",
+  "The museum date 'after 1869' is looser than the bridge itself allows"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/10087",
+   "what_it_supports": "artist, date, title"
+  },
+  {
+   "url": "https://wikipedia.com/wiki/Brooklyn_Bridge",
+   "what_it_supports": "opening date, coordinates, tower height"
+  }
+ ],
+ "why_undatable": "Only one tower of the bridge shows in the haze. That does not give a direction.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

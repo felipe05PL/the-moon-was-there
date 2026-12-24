@@ -1,0 +1,91 @@
+{
+ "id": "church-porcupine-islands-moonrise",
+ "title": "Moon Rising over the Porcupine Islands, Bar Harbor, Maine",
+ "artist": "Frederic Edwin Church",
+ "artist_dates": "1826–1900",
+ "year_text": "probably 1860",
+ "museum": "Cooper Hewitt, Smithsonian Design Museum (1917-4-1355)",
+ "page_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22428",
+ "image": {
+  "local": "datos/img/church/sichndm_191741355.jpg",
+  "page": "https://collection.cooperhewitt.org/view/objects/asitem/id/22428",
+  "licence": "CC0",
+  "credit": "Cooper Hewitt, Smithsonian Design Museum, gift of Louis P. Church, 1917-4-1355"
+ },
+ "category": "shortlist",
+ "summary": "A full Moon over Bald Porcupine Island, with the Schoodic peninsula behind. Church stood on the shore at Bar Harbor. The way the island covers the far hills gives the direction.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk_or_night",
+  "phase": "full",
+  "why_phase": "Round disc, noted before looking at title or date; blue evening light on the water"
+ },
+ "site": {
+  "sources": [
+   {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "what_it_supports": "Shape of the real horizon"
+   },
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22428",
+    "what_it_supports": "Museum record: title, place and period"
+   }
+  ],
+  "place": "Shore of Bar Harbor, Mount Desert Island, Maine, looking east-south-east",
+  "observer": {
+   "lat": 44.395,
+   "lon": -68.2215,
+   "eye_m": 5
+  },
+  "certainty": "sure",
+  "how_identified": "The museum names the island and the town; the outline of the island and the hills behind it fits the terrain from the shore north-west of the town"
+ },
+ "view": {
+  "size": [
+   1100,
+   520
+  ],
+  "target": {
+   "x": 531,
+   "y": 126
+  },
+  "azimuth": 108.5,
+  "azimuth_err": 4,
+  "altitude": 5,
+  "altitude_err": 2.5,
+  "spot_checked": true,
+  "how": "Fitted outline of the island and of Schoodic Head. The six best spots along the shore give 108 to 110 degrees"
+ },
+ "window": {
+  "start": "1860-06-01",
+  "end": "1860-10-31",
+  "why": "The museum says “probably 1860”; his dated sketches from the island that year are all from September",
+  "sources": [
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22428",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "All his dated sketches from Mount Desert Island in 1860 are from September",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/22428",
+   "supports": {
+    "months": [
+     9
+    ]
+   },
+   "independent": true,
+   "strength": "weak"
+  }
+ ],
+ "weak_points": [
+  "The year is the museum's guess. He was on the island in other summers too"
+ ],
+ "already_dated": null,
+ "sources": [],
+ "researched_by": "Claude Opus",
+ "source_batch": "church",
+ "conf_cap": "shortlist"
+}

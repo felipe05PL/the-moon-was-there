@@ -1,0 +1,124 @@
+{
+ "id": "rousseau-seine-and-eiffel-tower-in-the-sunset",
+ "wikidata": null,
+ "title": "Seine and Eiffel Tower in the Sunset",
+ "artist": "Henri Rousseau",
+ "year_text": "1910",
+ "museum": "Private collection (weak source)",
+ "page_url": "https://www.thehistoryofart.org/henri-rousseau/seine-and-eiffel-tower-in-the-sunset",
+ "image": {
+  "local": "datos/img/500/32/wa0002_8032.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Private collection (weak source), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Rousseau sets an orange Sun between the Eiffel Tower and the old Trocadero above the Seine. The picture is a composed, simplified view, so the Sun's position is not dependable.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Flat orange-yellow disc between the Eiffel Tower and the Trocadero, sunset colours behind. Sun by title; in a blue upper sky a Moon cannot be wholly excluded."
+ },
+ "source_batch": "U06-boudin-paris",
+ "site": {
+  "place": "Right or left bank of the Seine upstream of the Eiffel Tower, near the Pont des Invalides or Alma, looking downstream",
+  "observer": {
+   "lat": 48.8636,
+   "lon": 2.31,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Tower on the left and domed Trocadero with its towers on the right, seen beyond an arched stone bridge. Which bridge is not settled.",
+  "sources": [
+   {
+    "url": "https://photon.komoot.io/api/?q=Pont+d%27Iena",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 135,
+   "y": 67
+  },
+  "horizon_y": null,
+  "azimuth": 255,
+  "azimuth_err": 20,
+  "how": "Interpolated between the bearing to the tower (about 247) and to the Trocadero (about 267) from the assumed spot; composition is naive and may not respect angles",
+  "altitude": 9,
+  "altitude_err": 8,
+  "landmarks": [
+   {
+    "name": "Eiffel Tower (top)",
+    "x": 94,
+    "lat": 48.85826,
+    "lon": 2.294501,
+    "source": "https://www.openstreetmap.org/way/5013364"
+   },
+   {
+    "name": "Old Trocadero palace dome (site of Palais de Chaillot)",
+    "x": 188,
+    "lat": 48.8626,
+    "lon": 2.2885,
+    "source": "https://www.openstreetmap.org/relation/6826569"
+   }
+  ]
+ },
+ "window": {
+  "start": "1909-09-01",
+  "end": "1910-09-02",
+  "why": "Dated 1910 by secondary sources; Rousseau died 2 September 1910; autumn foliage may come from the previous autumn (assumption)",
+  "sources": [
+   {
+    "url": "https://www.thehistoryofart.org/henri-rousseau/seine-and-eiffel-tower-in-the-sunset",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Henri_Rousseau",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Autumn-coloured trees",
+   "source": "https://www.thehistoryofart.org/henri-rousseau/seine-and-eiffel-tower-in-the-sunset",
+   "supports": {
+    "months": [
+     9,
+     10,
+     11
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Naive studio composition",
+  "Bridge and viewpoint uncertain",
+  "1910 date from commercial sites only"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.thehistoryofart.org/henri-rousseau/seine-and-eiffel-tower-in-the-sunset",
+   "what_it_supports": "title and 1910 date (also describes a different Pola Museum version)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Henri_Rousseau",
+   "what_it_supports": "death 2 September 1910"
+  },
+  {
+   "url": "https://photon.komoot.io/api/?q=Pont+d%27Iena",
+   "what_it_supports": "map positions"
+  }
+ ],
+ "why_undatable": "Rousseau put together the bridge, the tower and an orange Sun at home. It is a Paris that cannot be seen from anywhere.",
+ "artist_dates": "1844-1910",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

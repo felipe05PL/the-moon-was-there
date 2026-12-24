@@ -1,0 +1,94 @@
+{
+ "id": "cropsey-autumn-sunset-at-greenwood-lake-new-yo",
+ "wikidata": "Q139527155",
+ "title": "Autumn Sunset at Greenwood Lake, New York",
+ "artist": "Jasper Francis Cropsey",
+ "year_text": "1876",
+ "museum": "Kalamazoo Institute of Arts",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/1280/55/Q139527155.jpg",
+  "commons_file": "Autumn Sunset at Greenwood Lake, New York,.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Autumn_Sunset_at_Greenwood_Lake,_New_York,.jpg",
+  "licence": "Public domain",
+  "credit": "Kalamazoo Institute of Arts, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "An autumn evening over Greenwood Lake by Cropsey. The picture is too small and the viewpoint too vague to measure the Sun's direction.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small bright low Sun in a hazy gold sky over a lake; image only 192 px wide."
+ },
+ "source_batch": "V03-diarios",
+ "site": {
+  "place": "Greenwood Lake, New York/New Jersey (lake as a whole, viewpoint unknown)",
+  "observer": {
+   "lat": 41.186,
+   "lon": -74.322,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; coordinates from Nominatim",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/relation/222292",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   192,
+   114
+  ],
+  "target": {
+   "x": 100.0,
+   "y": 27.0
+  },
+  "horizon_y": 55.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1876-09-01",
+  "end": "1876-11-15",
+  "why": "Dated 1876 and titled Autumn Sunset",
+  "sources": []
+ },
+ "clues": [
+  {
+   "text": "Autumn colours and title",
+   "source": null,
+   "supports": {
+    "months": [
+     9,
+     10,
+     11
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Tiny image",
+  "No museum record found",
+  "Likely a studio composition"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.openstreetmap.org/relation/222292",
+   "what_it_supports": "lake coordinates"
+  }
+ ],
+ "why_undatable": "Cropsey painted Greenwood Lake for forty years. The only picture we found is too small to look for landmarks.",
+ "artist_dates": "1823-1900",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

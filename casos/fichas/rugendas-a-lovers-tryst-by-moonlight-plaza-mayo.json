@@ -1,0 +1,105 @@
+{
+ "id": "rugendas-a-lovers-tryst-by-moonlight-plaza-mayo",
+ "wikidata": "Q123935722",
+ "title": "A Lovers' Tryst by Moonlight, Plaza Mayor, Lima",
+ "artist": "Johann Moritz Rugendas",
+ "year_text": "1844 (signed 'Lima 1844')",
+ "museum": "",
+ "page_url": "https://www.art.salon/artwork/johann-moritz-rugendas_a-lovers-tryst-by-moonlight-plaza-mayor-lima_AID43656",
+ "image": {
+  "local": "datos/img/1280/22/Q123935722.jpg",
+  "commons_file": "A lovers' tryst by moonlight, Plaza Mayor, Lima.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:A_lovers'_tryst_by_moonlight,_Plaza_Mayor,_Lima.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A night-time courting scene by the fountain in Lima's main square, with a full Moon over the cathedral side. It is a composed genre picture, so it points to no particular night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright oval disc, pale cream, among thin clouds, beside a lantern-topped dome, seen past the fountain.",
+  "phase": "full"
+ },
+ "source_batch": "V01-lunas-lugar",
+ "site": {
+  "place": "Plaza Mayor of Lima, just west of the central fountain, looking south-east to the cathedral",
+  "observer": {
+   "lat": -12.046,
+   "lon": -77.0307,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title and the bronze fountain; church fronts and a lantern dome behind it fit the cathedral side of the square",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/769709201",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1573
+  ],
+  "target": {
+   "x": 194.6,
+   "y": 120.4
+  },
+  "horizon_y": 1204.1,
+  "azimuth": 112,
+  "azimuth_err": 25,
+  "how": "The cathedral is at about 130 degrees from the fountain; the Moon is left of its front, near a dome taken to be the Sagrario's (identification assumed)",
+  "altitude": 17,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1842-12-01",
+  "end": "1844-12-31",
+  "why": "Rugendas arrived in Peru in late 1842 and the canvas is signed Lima 1844; no particular evening is documented",
+  "sources": [
+   {
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-668.html",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.art.salon/artwork/johann-moritz-rugendas_a-lovers-tryst-by-moonlight-plaza-mayor-lima_AID43656",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed, inscribed and dated 'Mauro Rugendas / Lima 1844' (as transcribed from the 2017 sale)",
+   "source": "https://www.art.salon/artwork/johann-moritz-rugendas_a-lovers-tryst-by-moonlight-plaza-mayor-lima_AID43656",
+   "supports": {
+    "before": "1844-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Genre scene composed in the studio",
+  "Full moons recur monthly over two years",
+  "Stay dates known only roughly"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.art.salon/artwork/johann-moritz-rugendas_a-lovers-tryst-by-moonlight-plaza-mayor-lima_AID43656",
+   "what_it_supports": "Inscription, size, sale"
+  },
+  {
+   "url": "https://www.memoriachilena.gob.cl/602/w3-article-668.html",
+   "what_it_supports": "Departure for Peru (search result)"
+  },
+  {
+   "url": "https://artsandculture.google.com/asset/study-for-lima’s-main-square/kAHxHbqppKf7ug",
+   "what_it_supports": "In Peru from 1842, plaza study about 1843 (search result)"
+  }
+ ],
+ "why_undatable": "The fountain of the Plaza Mayor is real, and the lovers and their Moon belong to a story. Forty-two nights of his stay in Lima fit.",
+ "artist_dates": "1802-1858",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

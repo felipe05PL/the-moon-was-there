@@ -1,0 +1,3577 @@
+{
+ "id": "munch-canal-at-sunset",
+ "computed_at": "2026-12-24T14:15",
+ "constraint": {
+  "lat": 54.17619,
+  "lon": 12.08831,
+  "start": "1908-05-01",
+  "end": "1908-10-15",
+  "body": "sun",
+  "az": 290,
+  "az_tol": 40,
+  "alt": [
+   -0.5,
+   10.0
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 168,
+ "n_after_clues": 153,
+ "lunations": [
+  [
+   "1908-05-01",
+   "1908-05-02",
+   "1908-05-03",
+   "1908-05-04",
+   "1908-05-05",
+   "1908-05-06",
+   "1908-05-07",
+   "1908-05-08",
+   "1908-05-09",
+   "1908-05-10",
+   "1908-05-11",
+   "1908-05-12",
+   "1908-05-13",
+   "1908-05-14",
+   "1908-05-15",
+   "1908-05-16",
+   "1908-05-17",
+   "1908-05-18",
+   "1908-05-19",
+   "1908-05-20",
+   "1908-05-21",
+   "1908-05-22",
+   "1908-05-23",
+   "1908-05-24",
+   "1908-05-25",
+   "1908-05-26",
+   "1908-05-27",
+   "1908-05-28",
+   "1908-05-29",
+   "1908-05-30",
+   "1908-05-31",
+   "1908-06-01",
+   "1908-06-02",
+   "1908-06-03",
+   "1908-06-04",
+   "1908-06-05",
+   "1908-06-06",
+   "1908-06-07",
+   "1908-06-08",
+   "1908-06-09",
+   "1908-06-10",
+   "1908-06-11",
+   "1908-06-12",
+   "1908-06-13",
+   "1908-06-14",
+   "1908-06-15",
+   "1908-06-16",
+   "1908-06-17",
+   "1908-06-18",
+   "1908-06-19",
+   "1908-06-20",
+   "1908-06-21",
+   "1908-06-22",
+   "1908-06-23",
+   "1908-06-24",
+   "1908-06-25",
+   "1908-06-26",
+   "1908-06-27",
+   "1908-06-28",
+   "1908-06-29",
+   "1908-06-30",
+   "1908-07-01",
+   "1908-07-02",
+   "1908-07-03",
+   "1908-07-04",
+   "1908-07-05",
+   "1908-07-06",
+   "1908-07-07",
+   "1908-07-08",
+   "1908-07-09",
+   "1908-07-10",
+   "1908-07-11",
+   "1908-07-12",
+   "1908-07-13",
+   "1908-07-14",
+   "1908-07-15",
+   "1908-07-16",
+   "1908-07-17",
+   "1908-07-18",
+   "1908-07-19",
+   "1908-07-20",
+   "1908-07-21",
+   "1908-07-22",
+   "1908-07-23",
+   "1908-07-24",
+   "1908-07-25",
+   "1908-07-26",
+   "1908-07-27",
+   "1908-07-28",
+   "1908-07-29",
+   "1908-07-30",
+   "1908-07-31",
+   "1908-08-01",
+   "1908-08-02",
+   "1908-08-03",
+   "1908-08-04",
+   "1908-08-05",
+   "1908-08-06",
+   "1908-08-07",
+   "1908-08-08",
+   "1908-08-09",
+   "1908-08-10",
+   "1908-08-11",
+   "1908-08-12",
+   "1908-08-13",
+   "1908-08-14",
+   "1908-08-15",
+   "1908-08-16",
+   "1908-08-17",
+   "1908-08-18",
+   "1908-08-19",
+   "1908-08-20",
+   "1908-08-21",
+   "1908-08-22",
+   "1908-08-23",
+   "1908-08-24",
+   "1908-08-25",
+   "1908-08-26",
+   "1908-08-27",
+   "1908-08-28",
+   "1908-08-29",
+   "1908-08-30",
+   "1908-08-31",
+   "1908-09-01",
+   "1908-09-02",
+   "1908-09-03",
+   "1908-09-04",
+   "1908-09-05",
+   "1908-09-06",
+   "1908-09-07",
+   "1908-09-08",
+   "1908-09-09",
+   "1908-09-10",
+   "1908-09-11",
+   "1908-09-12",
+   "1908-09-13",
+   "1908-09-14",
+   "1908-09-15",
+   "1908-09-16",
+   "1908-09-17",
+   "1908-09-18",
+   "1908-09-19",
+   "1908-09-20",
+   "1908-09-21",
+   "1908-09-22",
+   "1908-09-23",
+   "1908-09-24",
+   "1908-09-25",
+   "1908-09-26",
+   "1908-09-27",
+   "1908-09-28",
+   "1908-09-29",
+   "1908-09-30"
+  ]
+ ],
+ "runs": [
+  [
+   "1908-05-01",
+   "1908-09-30",
+   153
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1908-05-02",
+   "date_julian": "1908-04-19",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:34",
+   "az": 290.8,
+   "alt": 4.29,
+   "sun_alt": 4.3,
+   "phase": 25.9,
+   "illum": 0.05,
+   "minutes": 80,
+   "ut_mid": "1908-05-02T18:07Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-10",
+   "date_julian": "1908-07-28",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:44",
+   "az": 290.9,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 159.4,
+   "illum": 0.97,
+   "minutes": 82,
+   "ut_mid": "1908-08-10T18:15Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-11",
+   "date_julian": "1908-07-29",
+   "lmt_start": "18:22",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:42",
+   "az": 290.3,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 173.6,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1908-08-11T18:13Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-01",
+   "date_julian": "1908-04-18",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:32",
+   "az": 290.3,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 13.8,
+   "illum": 0.01,
+   "minutes": 80,
+   "ut_mid": "1908-05-01T18:05Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-03",
+   "date_julian": "1908-04-20",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:36",
+   "az": 291.4,
+   "alt": 4.25,
+   "sun_alt": 4.2,
+   "phase": 37.7,
+   "illum": 0.1,
+   "minutes": 80,
+   "ut_mid": "1908-05-03T18:09Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-09",
+   "date_julian": "1908-07-27",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:46",
+   "az": 291.4,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 145.6,
+   "illum": 0.91,
+   "minutes": 82,
+   "ut_mid": "1908-08-09T18:17Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-12",
+   "date_julian": "1908-07-30",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:40",
+   "az": 289.8,
+   "alt": 4.45,
+   "sun_alt": 4.4,
+   "phase": 187.9,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1908-08-12T18:11Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-04",
+   "date_julian": "1908-04-21",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:38",
+   "az": 291.6,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 49.1,
+   "illum": 0.17,
+   "minutes": 82,
+   "ut_mid": "1908-05-04T18:09Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-08",
+   "date_julian": "1908-07-26",
+   "lmt_start": "18:28",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 291.9,
+   "alt": 4.4,
+   "sun_alt": 4.4,
+   "phase": 132.1,
+   "illum": 0.84,
+   "minutes": 82,
+   "ut_mid": "1908-08-08T18:19Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-13",
+   "date_julian": "1908-07-31",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:38",
+   "az": 289.7,
+   "alt": 4.18,
+   "sun_alt": 4.2,
+   "phase": 202.2,
+   "illum": 0.96,
+   "minutes": 80,
+   "ut_mid": "1908-08-13T18:11Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-05",
+   "date_julian": "1908-04-22",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:40",
+   "az": 292.2,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 60.3,
+   "illum": 0.25,
+   "minutes": 82,
+   "ut_mid": "1908-05-05T18:11Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-07",
+   "date_julian": "1908-07-25",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:50",
+   "az": 292.5,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 119.1,
+   "illum": 0.74,
+   "minutes": 82,
+   "ut_mid": "1908-08-07T18:21Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-14",
+   "date_julian": "1908-08-01",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:36",
+   "az": 289.1,
+   "alt": 4.18,
+   "sun_alt": 4.2,
+   "phase": 216.2,
+   "illum": 0.9,
+   "minutes": 80,
+   "ut_mid": "1908-08-14T18:09Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-06",
+   "date_julian": "1908-04-23",
+   "lmt_start": "18:22",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:42",
+   "az": 292.8,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 71.3,
+   "illum": 0.34,
+   "minutes": 82,
+   "ut_mid": "1908-05-06T18:13Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-06",
+   "date_julian": "1908-07-24",
+   "lmt_start": "18:32",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:52",
+   "az": 293.0,
+   "alt": 4.36,
+   "sun_alt": 4.4,
+   "phase": 106.5,
+   "illum": 0.64,
+   "minutes": 82,
+   "ut_mid": "1908-08-06T18:23Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-07",
+   "date_julian": "1908-04-24",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:44",
+   "az": 293.3,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 82.2,
+   "illum": 0.43,
+   "minutes": 82,
+   "ut_mid": "1908-05-07T18:15Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-15",
+   "date_julian": "1908-08-02",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:32",
+   "az": 288.2,
+   "alt": 4.45,
+   "sun_alt": 4.4,
+   "phase": 229.9,
+   "illum": 0.82,
+   "minutes": 78,
+   "ut_mid": "1908-08-15T18:05Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-16",
+   "date_julian": "1908-08-03",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:30",
+   "az": 287.6,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 243.2,
+   "illum": 0.73,
+   "minutes": 78,
+   "ut_mid": "1908-08-16T18:03Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-08",
+   "date_julian": "1908-04-25",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:46",
+   "az": 293.9,
+   "alt": 4.28,
+   "sun_alt": 4.3,
+   "phase": 93.1,
+   "illum": 0.53,
+   "minutes": 84,
+   "ut_mid": "1908-05-08T18:17Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-04",
+   "date_julian": "1908-07-22",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:56",
+   "az": 294.1,
+   "alt": 4.3,
+   "sun_alt": 4.3,
+   "phase": 82.6,
+   "illum": 0.44,
+   "minutes": 84,
+   "ut_mid": "1908-08-04T18:27Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-05",
+   "date_julian": "1908-07-23",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:14",
+   "lmt_end": "19:54",
+   "az": 293.5,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 94.3,
+   "illum": 0.54,
+   "minutes": 82,
+   "ut_mid": "1908-08-05T18:25Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-17",
+   "date_julian": "1908-08-04",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:28",
+   "az": 287.1,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 256.0,
+   "illum": 0.62,
+   "minutes": 78,
+   "ut_mid": "1908-08-17T18:01Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-09",
+   "date_julian": "1908-04-26",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 294.5,
+   "alt": 4.23,
+   "sun_alt": 4.2,
+   "phase": 104.1,
+   "illum": 0.62,
+   "minutes": 84,
+   "ut_mid": "1908-05-09T18:19Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-03",
+   "date_julian": "1908-07-21",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:58",
+   "az": 294.6,
+   "alt": 4.26,
+   "sun_alt": 4.3,
+   "phase": 71.1,
+   "illum": 0.34,
+   "minutes": 84,
+   "ut_mid": "1908-08-03T18:29Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-10",
+   "date_julian": "1908-04-27",
+   "lmt_start": "18:28",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:50",
+   "az": 295.0,
+   "alt": 4.18,
+   "sun_alt": 4.2,
+   "phase": 115.2,
+   "illum": 0.71,
+   "minutes": 84,
+   "ut_mid": "1908-05-10T18:21Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-18",
+   "date_julian": "1908-08-05",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:26",
+   "az": 286.6,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 268.3,
+   "illum": 0.52,
+   "minutes": 78,
+   "ut_mid": "1908-08-18T17:59Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-11",
+   "date_julian": "1908-04-28",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:50",
+   "az": 295.2,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 126.5,
+   "illum": 0.8,
+   "minutes": 82,
+   "ut_mid": "1908-05-11T18:21Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-01",
+   "date_julian": "1908-07-19",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:22",
+   "lmt_end": "20:02",
+   "az": 295.6,
+   "alt": 4.18,
+   "sun_alt": 4.2,
+   "phase": 48.8,
+   "illum": 0.17,
+   "minutes": 84,
+   "ut_mid": "1908-08-01T18:33Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-02",
+   "date_julian": "1908-07-20",
+   "lmt_start": "18:38",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:00",
+   "az": 295.1,
+   "alt": 4.22,
+   "sun_alt": 4.2,
+   "phase": 59.8,
+   "illum": 0.25,
+   "minutes": 84,
+   "ut_mid": "1908-08-02T18:31Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-19",
+   "date_julian": "1908-08-06",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:24",
+   "az": 286.0,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 280.2,
+   "illum": 0.41,
+   "minutes": 78,
+   "ut_mid": "1908-08-19T17:57Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-12",
+   "date_julian": "1908-04-29",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:52",
+   "az": 295.7,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 138.0,
+   "illum": 0.87,
+   "minutes": 84,
+   "ut_mid": "1908-05-12T18:23Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-31",
+   "date_julian": "1908-07-18",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:24",
+   "lmt_end": "20:04",
+   "az": 296.2,
+   "alt": 4.13,
+   "sun_alt": 4.1,
+   "phase": 37.8,
+   "illum": 0.1,
+   "minutes": 84,
+   "ut_mid": "1908-07-31T18:35Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-20",
+   "date_julian": "1908-08-07",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:22",
+   "az": 285.5,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 291.7,
+   "illum": 0.31,
+   "minutes": 78,
+   "ut_mid": "1908-08-20T17:55Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-13",
+   "date_julian": "1908-04-30",
+   "lmt_start": "18:32",
+   "lmt_mid": "19:14",
+   "lmt_end": "19:54",
+   "az": 296.2,
+   "alt": 4.27,
+   "sun_alt": 4.3,
+   "phase": 149.9,
+   "illum": 0.93,
+   "minutes": 84,
+   "ut_mid": "1908-05-13T18:25Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-30",
+   "date_julian": "1908-07-17",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:24",
+   "lmt_end": "20:04",
+   "az": 296.3,
+   "alt": 4.34,
+   "sun_alt": 4.3,
+   "phase": 26.9,
+   "illum": 0.05,
+   "minutes": 84,
+   "ut_mid": "1908-07-30T18:35Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-14",
+   "date_julian": "1908-05-01",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:56",
+   "az": 296.8,
+   "alt": 4.21,
+   "sun_alt": 4.2,
+   "phase": 162.1,
+   "illum": 0.98,
+   "minutes": 84,
+   "ut_mid": "1908-05-14T18:27Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-15",
+   "date_julian": "1908-05-02",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:58",
+   "az": 296.9,
+   "alt": 4.4,
+   "sun_alt": 4.4,
+   "phase": 174.7,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1908-05-15T18:27Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-29",
+   "date_julian": "1908-07-16",
+   "lmt_start": "18:44",
+   "lmt_mid": "19:26",
+   "lmt_end": "20:06",
+   "az": 296.8,
+   "alt": 4.28,
+   "sun_alt": 4.3,
+   "phase": 16.0,
+   "illum": 0.02,
+   "minutes": 84,
+   "ut_mid": "1908-07-29T18:37Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-21",
+   "date_julian": "1908-08-08",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:20",
+   "az": 284.9,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 303.0,
+   "illum": 0.23,
+   "minutes": 78,
+   "ut_mid": "1908-08-21T17:53Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-22",
+   "date_julian": "1908-08-09",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:18",
+   "az": 284.4,
+   "alt": 4.34,
+   "sun_alt": 4.3,
+   "phase": 314.1,
+   "illum": 0.15,
+   "minutes": 78,
+   "ut_mid": "1908-08-22T17:51Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-28",
+   "date_julian": "1908-07-15",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:28",
+   "lmt_end": "20:08",
+   "az": 297.3,
+   "alt": 4.22,
+   "sun_alt": 4.2,
+   "phase": 5.2,
+   "illum": 0.0,
+   "minutes": 84,
+   "ut_mid": "1908-07-28T18:39Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-23",
+   "date_julian": "1908-08-10",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:14",
+   "az": 283.4,
+   "alt": 4.59,
+   "sun_alt": 4.6,
+   "phase": 325.0,
+   "illum": 0.09,
+   "minutes": 78,
+   "ut_mid": "1908-08-23T17:47Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-16",
+   "date_julian": "1908-05-03",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:18",
+   "lmt_end": "20:00",
+   "az": 297.4,
+   "alt": 4.34,
+   "sun_alt": 4.3,
+   "phase": 187.5,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1908-05-16T18:29Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-17",
+   "date_julian": "1908-05-04",
+   "lmt_start": "18:38",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:02",
+   "az": 298.0,
+   "alt": 4.28,
+   "sun_alt": 4.3,
+   "phase": 200.5,
+   "illum": 0.97,
+   "minutes": 86,
+   "ut_mid": "1908-05-17T18:31Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-27",
+   "date_julian": "1908-07-14",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:28",
+   "lmt_end": "20:10",
+   "az": 297.4,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 354.3,
+   "illum": 0.0,
+   "minutes": 86,
+   "ut_mid": "1908-07-27T18:39Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-18",
+   "date_julian": "1908-05-05",
+   "lmt_start": "18:38",
+   "lmt_mid": "19:22",
+   "lmt_end": "20:04",
+   "az": 298.5,
+   "alt": 4.21,
+   "sun_alt": 4.2,
+   "phase": 213.7,
+   "illum": 0.92,
+   "minutes": 88,
+   "ut_mid": "1908-05-18T18:33Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-25",
+   "date_julian": "1908-07-12",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:14",
+   "az": 298.5,
+   "alt": 4.27,
+   "sun_alt": 4.3,
+   "phase": 332.2,
+   "illum": 0.06,
+   "minutes": 86,
+   "ut_mid": "1908-07-25T18:43Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-26",
+   "date_julian": "1908-07-13",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:12",
+   "az": 298.0,
+   "alt": 4.34,
+   "sun_alt": 4.3,
+   "phase": 343.3,
+   "illum": 0.02,
+   "minutes": 86,
+   "ut_mid": "1908-07-26T18:41Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-24",
+   "date_julian": "1908-08-11",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:12",
+   "az": 282.9,
+   "alt": 4.56,
+   "sun_alt": 4.6,
+   "phase": 335.9,
+   "illum": 0.04,
+   "minutes": 78,
+   "ut_mid": "1908-08-24T17:45Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-19",
+   "date_julian": "1908-05-06",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:22",
+   "lmt_end": "20:04",
+   "az": 298.6,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 227.0,
+   "illum": 0.84,
+   "minutes": 86,
+   "ut_mid": "1908-05-19T18:33Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-25",
+   "date_julian": "1908-08-12",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:10",
+   "az": 282.3,
+   "alt": 4.53,
+   "sun_alt": 4.5,
+   "phase": 346.8,
+   "illum": 0.01,
+   "minutes": 78,
+   "ut_mid": "1908-08-25T17:43Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-20",
+   "date_julian": "1908-05-07",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:24",
+   "lmt_end": "20:06",
+   "az": 299.1,
+   "alt": 4.32,
+   "sun_alt": 4.3,
+   "phase": 240.3,
+   "illum": 0.75,
+   "minutes": 86,
+   "ut_mid": "1908-05-20T18:35Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-23",
+   "date_julian": "1908-07-10",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:16",
+   "az": 299.1,
+   "alt": 4.35,
+   "sun_alt": 4.4,
+   "phase": 309.5,
+   "illum": 0.18,
+   "minutes": 86,
+   "ut_mid": "1908-07-23T18:45Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-24",
+   "date_julian": "1908-07-11",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:16",
+   "az": 299.0,
+   "alt": 4.19,
+   "sun_alt": 4.2,
+   "phase": 320.9,
+   "illum": 0.11,
+   "minutes": 88,
+   "ut_mid": "1908-07-24T18:45Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-21",
+   "date_julian": "1908-05-08",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:26",
+   "lmt_end": "20:08",
+   "az": 299.6,
+   "alt": 4.25,
+   "sun_alt": 4.2,
+   "phase": 253.6,
+   "illum": 0.64,
+   "minutes": 88,
+   "ut_mid": "1908-05-21T18:37Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-22",
+   "date_julian": "1908-05-09",
+   "lmt_start": "18:44",
+   "lmt_mid": "19:28",
+   "lmt_end": "20:10",
+   "az": 300.1,
+   "alt": 4.17,
+   "sun_alt": 4.2,
+   "phase": 266.9,
+   "illum": 0.53,
+   "minutes": 88,
+   "ut_mid": "1908-05-22T18:39Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-21",
+   "date_julian": "1908-07-08",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:20",
+   "az": 300.1,
+   "alt": 4.18,
+   "sun_alt": 4.2,
+   "phase": 285.9,
+   "illum": 0.36,
+   "minutes": 88,
+   "ut_mid": "1908-07-21T18:49Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-22",
+   "date_julian": "1908-07-09",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:18",
+   "az": 299.6,
+   "alt": 4.27,
+   "sun_alt": 4.3,
+   "phase": 297.8,
+   "illum": 0.27,
+   "minutes": 88,
+   "ut_mid": "1908-07-22T18:47Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-26",
+   "date_julian": "1908-08-13",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:08",
+   "az": 281.8,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 357.6,
+   "illum": 0.0,
+   "minutes": 78,
+   "ut_mid": "1908-08-26T17:41Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-23",
+   "date_julian": "1908-05-10",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:12",
+   "az": 300.5,
+   "alt": 4.1,
+   "sun_alt": 4.1,
+   "phase": 280.1,
+   "illum": 0.41,
+   "minutes": 88,
+   "ut_mid": "1908-05-23T18:41Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-20",
+   "date_julian": "1908-07-07",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:20",
+   "az": 300.3,
+   "alt": 4.32,
+   "sun_alt": 4.3,
+   "phase": 273.6,
+   "illum": 0.47,
+   "minutes": 86,
+   "ut_mid": "1908-07-20T18:49Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-27",
+   "date_julian": "1908-08-14",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:28",
+   "lmt_end": "19:06",
+   "az": 281.2,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 8.5,
+   "illum": 0.01,
+   "minutes": 78,
+   "ut_mid": "1908-08-27T17:39Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-24",
+   "date_julian": "1908-05-11",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:12",
+   "az": 300.6,
+   "alt": 4.26,
+   "sun_alt": 4.3,
+   "phase": 293.2,
+   "illum": 0.3,
+   "minutes": 88,
+   "ut_mid": "1908-05-24T18:41Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-18",
+   "date_julian": "1908-07-05",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:42",
+   "lmt_end": "20:24",
+   "az": 301.3,
+   "alt": 4.12,
+   "sun_alt": 4.1,
+   "phase": 247.8,
+   "illum": 0.69,
+   "minutes": 88,
+   "ut_mid": "1908-07-18T18:53Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-19",
+   "date_julian": "1908-07-06",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:22",
+   "az": 300.8,
+   "alt": 4.22,
+   "sun_alt": 4.2,
+   "phase": 260.9,
+   "illum": 0.58,
+   "minutes": 88,
+   "ut_mid": "1908-07-19T18:51Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-28",
+   "date_julian": "1908-08-15",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:26",
+   "lmt_end": "19:02",
+   "az": 280.7,
+   "alt": 4.42,
+   "sun_alt": 4.4,
+   "phase": 19.4,
+   "illum": 0.03,
+   "minutes": 76,
+   "ut_mid": "1908-08-28T17:37Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-25",
+   "date_julian": "1908-05-12",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:14",
+   "az": 301.1,
+   "alt": 4.18,
+   "sun_alt": 4.2,
+   "phase": 306.1,
+   "illum": 0.21,
+   "minutes": 88,
+   "ut_mid": "1908-05-25T18:43Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-26",
+   "date_julian": "1908-05-13",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:16",
+   "az": 301.2,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 318.8,
+   "illum": 0.12,
+   "minutes": 90,
+   "ut_mid": "1908-05-26T18:43Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-27",
+   "date_julian": "1908-05-14",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:18",
+   "az": 301.6,
+   "alt": 4.24,
+   "sun_alt": 4.2,
+   "phase": 331.4,
+   "illum": 0.06,
+   "minutes": 90,
+   "ut_mid": "1908-05-27T18:45Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-28",
+   "date_julian": "1908-05-15",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:18",
+   "az": 302.1,
+   "alt": 4.15,
+   "sun_alt": 4.2,
+   "phase": 343.7,
+   "illum": 0.02,
+   "minutes": 88,
+   "ut_mid": "1908-05-28T18:47Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-15",
+   "date_julian": "1908-07-02",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:28",
+   "az": 302.0,
+   "alt": 4.26,
+   "sun_alt": 4.3,
+   "phase": 206.5,
+   "illum": 0.95,
+   "minutes": 90,
+   "ut_mid": "1908-07-15T18:55Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-16",
+   "date_julian": "1908-07-03",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:26",
+   "az": 301.9,
+   "alt": 4.13,
+   "sun_alt": 4.1,
+   "phase": 220.5,
+   "illum": 0.88,
+   "minutes": 88,
+   "ut_mid": "1908-07-16T18:55Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-17",
+   "date_julian": "1908-07-04",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:42",
+   "lmt_end": "20:24",
+   "az": 301.4,
+   "alt": 4.25,
+   "sun_alt": 4.3,
+   "phase": 234.3,
+   "illum": 0.79,
+   "minutes": 88,
+   "ut_mid": "1908-07-17T18:53Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-29",
+   "date_julian": "1908-08-16",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:24",
+   "lmt_end": "19:00",
+   "az": 280.1,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 30.5,
+   "illum": 0.07,
+   "minutes": 76,
+   "ut_mid": "1908-08-29T17:35Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-29",
+   "date_julian": "1908-05-16",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:20",
+   "az": 302.2,
+   "alt": 4.3,
+   "sun_alt": 4.3,
+   "phase": 355.8,
+   "illum": 0.0,
+   "minutes": 90,
+   "ut_mid": "1908-05-29T18:47Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-14",
+   "date_julian": "1908-07-01",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:28",
+   "az": 302.1,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 192.4,
+   "illum": 0.99,
+   "minutes": 90,
+   "ut_mid": "1908-07-14T18:55Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-30",
+   "date_julian": "1908-08-17",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:58",
+   "az": 279.6,
+   "alt": 4.34,
+   "sun_alt": 4.3,
+   "phase": 41.6,
+   "illum": 0.13,
+   "minutes": 76,
+   "ut_mid": "1908-08-30T17:33Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-30",
+   "date_julian": "1908-05-17",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:22",
+   "az": 302.6,
+   "alt": 4.2,
+   "sun_alt": 4.2,
+   "phase": 7.6,
+   "illum": 0.0,
+   "minutes": 90,
+   "ut_mid": "1908-05-30T18:49Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-31",
+   "date_julian": "1908-05-18",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:22",
+   "az": 302.7,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 19.2,
+   "illum": 0.03,
+   "minutes": 90,
+   "ut_mid": "1908-05-31T18:49Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-12",
+   "date_julian": "1908-06-29",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:30",
+   "az": 302.7,
+   "alt": 4.34,
+   "sun_alt": 4.3,
+   "phase": 164.5,
+   "illum": 0.98,
+   "minutes": 90,
+   "ut_mid": "1908-07-12T18:57Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-13",
+   "date_julian": "1908-06-30",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:30",
+   "az": 302.6,
+   "alt": 4.24,
+   "sun_alt": 4.2,
+   "phase": 178.3,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1908-07-13T18:57Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-31",
+   "date_julian": "1908-08-18",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:56",
+   "az": 279.0,
+   "alt": 4.29,
+   "sun_alt": 4.3,
+   "phase": 53.0,
+   "illum": 0.2,
+   "minutes": 76,
+   "ut_mid": "1908-08-31T17:31Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-01",
+   "date_julian": "1908-05-19",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:24",
+   "az": 303.1,
+   "alt": 4.22,
+   "sun_alt": 4.2,
+   "phase": 30.5,
+   "illum": 0.07,
+   "minutes": 90,
+   "ut_mid": "1908-06-01T18:51Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-02",
+   "date_julian": "1908-05-20",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:24",
+   "az": 303.1,
+   "alt": 4.35,
+   "sun_alt": 4.4,
+   "phase": 41.7,
+   "illum": 0.13,
+   "minutes": 90,
+   "ut_mid": "1908-06-02T18:51Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-10",
+   "date_julian": "1908-06-27",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:32",
+   "az": 303.3,
+   "alt": 4.29,
+   "sun_alt": 4.3,
+   "phase": 137.8,
+   "illum": 0.87,
+   "minutes": 90,
+   "ut_mid": "1908-07-10T18:59Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-11",
+   "date_julian": "1908-06-28",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:32",
+   "az": 303.2,
+   "alt": 4.2,
+   "sun_alt": 4.2,
+   "phase": 150.9,
+   "illum": 0.94,
+   "minutes": 90,
+   "ut_mid": "1908-07-11T18:59Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-01",
+   "date_julian": "1908-08-19",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:54",
+   "az": 278.1,
+   "alt": 4.53,
+   "sun_alt": 4.5,
+   "phase": 64.4,
+   "illum": 0.28,
+   "minutes": 78,
+   "ut_mid": "1908-09-01T17:27Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-03",
+   "date_julian": "1908-05-21",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:42",
+   "lmt_end": "20:26",
+   "az": 303.6,
+   "alt": 4.24,
+   "sun_alt": 4.2,
+   "phase": 52.7,
+   "illum": 0.2,
+   "minutes": 90,
+   "ut_mid": "1908-06-03T18:53Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-04",
+   "date_julian": "1908-05-22",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:28",
+   "az": 304.0,
+   "alt": 4.12,
+   "sun_alt": 4.1,
+   "phase": 63.6,
+   "illum": 0.28,
+   "minutes": 92,
+   "ut_mid": "1908-06-04T18:55Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-05",
+   "date_julian": "1908-05-23",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:28",
+   "az": 304.0,
+   "alt": 4.23,
+   "sun_alt": 4.2,
+   "phase": 74.5,
+   "illum": 0.37,
+   "minutes": 92,
+   "ut_mid": "1908-06-05T18:55Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-08",
+   "date_julian": "1908-06-25",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:34",
+   "az": 303.8,
+   "alt": 4.22,
+   "sun_alt": 4.2,
+   "phase": 112.8,
+   "illum": 0.69,
+   "minutes": 92,
+   "ut_mid": "1908-07-08T19:01Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-09",
+   "date_julian": "1908-06-26",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:34",
+   "az": 303.8,
+   "alt": 4.14,
+   "sun_alt": 4.1,
+   "phase": 125.1,
+   "illum": 0.79,
+   "minutes": 92,
+   "ut_mid": "1908-07-09T19:01Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-02",
+   "date_julian": "1908-08-20",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:50",
+   "az": 277.5,
+   "alt": 4.48,
+   "sun_alt": 4.5,
+   "phase": 76.2,
+   "illum": 0.38,
+   "minutes": 76,
+   "ut_mid": "1908-09-02T17:25Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-06",
+   "date_julian": "1908-05-24",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:30",
+   "az": 304.4,
+   "alt": 4.11,
+   "sun_alt": 4.1,
+   "phase": 85.4,
+   "illum": 0.46,
+   "minutes": 92,
+   "ut_mid": "1908-06-06T18:57Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-07",
+   "date_julian": "1908-05-25",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:30",
+   "az": 304.4,
+   "alt": 4.21,
+   "sun_alt": 4.2,
+   "phase": 96.5,
+   "illum": 0.56,
+   "minutes": 92,
+   "ut_mid": "1908-06-07T18:57Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-08",
+   "date_julian": "1908-05-26",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:32",
+   "az": 304.8,
+   "alt": 4.07,
+   "sun_alt": 4.1,
+   "phase": 107.8,
+   "illum": 0.65,
+   "minutes": 92,
+   "ut_mid": "1908-06-08T18:59Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-05",
+   "date_julian": "1908-06-22",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:36",
+   "az": 304.5,
+   "alt": 4.19,
+   "sun_alt": 4.2,
+   "phase": 78.1,
+   "illum": 0.4,
+   "minutes": 92,
+   "ut_mid": "1908-07-05T19:03Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-06",
+   "date_julian": "1908-06-23",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:36",
+   "az": 304.4,
+   "alt": 4.12,
+   "sun_alt": 4.1,
+   "phase": 89.4,
+   "illum": 0.49,
+   "minutes": 92,
+   "ut_mid": "1908-07-06T19:03Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-07",
+   "date_julian": "1908-06-24",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:34",
+   "az": 303.9,
+   "alt": 4.29,
+   "sun_alt": 4.3,
+   "phase": 100.9,
+   "illum": 0.59,
+   "minutes": 90,
+   "ut_mid": "1908-07-07T19:01Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-09",
+   "date_julian": "1908-05-27",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:32",
+   "az": 304.9,
+   "alt": 4.17,
+   "sun_alt": 4.2,
+   "phase": 119.4,
+   "illum": 0.75,
+   "minutes": 92,
+   "ut_mid": "1908-06-09T18:59Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-10",
+   "date_julian": "1908-05-28",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:34",
+   "az": 304.9,
+   "alt": 4.26,
+   "sun_alt": 4.3,
+   "phase": 131.4,
+   "illum": 0.83,
+   "minutes": 94,
+   "ut_mid": "1908-06-10T18:59Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-11",
+   "date_julian": "1908-05-29",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:34",
+   "az": 305.2,
+   "alt": 4.11,
+   "sun_alt": 4.1,
+   "phase": 143.7,
+   "illum": 0.9,
+   "minutes": 92,
+   "ut_mid": "1908-06-11T19:01Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-01",
+   "date_julian": "1908-06-18",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:38",
+   "az": 305.2,
+   "alt": 4.14,
+   "sun_alt": 4.1,
+   "phase": 34.3,
+   "illum": 0.09,
+   "minutes": 92,
+   "ut_mid": "1908-07-01T19:05Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-02",
+   "date_julian": "1908-06-19",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:38",
+   "az": 305.1,
+   "alt": 4.1,
+   "sun_alt": 4.1,
+   "phase": 45.2,
+   "illum": 0.15,
+   "minutes": 92,
+   "ut_mid": "1908-07-02T19:05Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-03",
+   "date_julian": "1908-06-20",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:38",
+   "az": 305.1,
+   "alt": 4.06,
+   "sun_alt": 4.1,
+   "phase": 56.1,
+   "illum": 0.22,
+   "minutes": 92,
+   "ut_mid": "1908-07-03T19:05Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-04",
+   "date_julian": "1908-06-21",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:36",
+   "az": 304.6,
+   "alt": 4.24,
+   "sun_alt": 4.2,
+   "phase": 67.0,
+   "illum": 0.3,
+   "minutes": 92,
+   "ut_mid": "1908-07-04T19:03Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-03",
+   "date_julian": "1908-08-21",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:48",
+   "az": 277.0,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 88.2,
+   "illum": 0.48,
+   "minutes": 76,
+   "ut_mid": "1908-09-03T17:23Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-12",
+   "date_julian": "1908-05-30",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:34",
+   "az": 305.2,
+   "alt": 4.18,
+   "sun_alt": 4.2,
+   "phase": 156.4,
+   "illum": 0.96,
+   "minutes": 92,
+   "ut_mid": "1908-06-12T19:01Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-13",
+   "date_julian": "1908-05-31",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:36",
+   "az": 305.2,
+   "alt": 4.26,
+   "sun_alt": 4.3,
+   "phase": 169.5,
+   "illum": 0.99,
+   "minutes": 94,
+   "ut_mid": "1908-06-13T19:01Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-14",
+   "date_julian": "1908-06-01",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:36",
+   "az": 305.6,
+   "alt": 4.09,
+   "sun_alt": 4.1,
+   "phase": 182.9,
+   "illum": 1.0,
+   "minutes": 92,
+   "ut_mid": "1908-06-14T19:03Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-15",
+   "date_julian": "1908-06-02",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:36",
+   "az": 305.6,
+   "alt": 4.15,
+   "sun_alt": 4.2,
+   "phase": 196.5,
+   "illum": 0.98,
+   "minutes": 92,
+   "ut_mid": "1908-06-15T19:03Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-16",
+   "date_julian": "1908-06-03",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:38",
+   "az": 305.6,
+   "alt": 4.21,
+   "sun_alt": 4.2,
+   "phase": 210.2,
+   "illum": 0.93,
+   "minutes": 94,
+   "ut_mid": "1908-06-16T19:03Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-23",
+   "date_julian": "1908-06-10",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:40",
+   "az": 305.7,
+   "alt": 4.22,
+   "sun_alt": 4.2,
+   "phase": 302.5,
+   "illum": 0.23,
+   "minutes": 94,
+   "ut_mid": "1908-06-23T19:05Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-28",
+   "date_julian": "1908-06-15",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:40",
+   "az": 305.4,
+   "alt": 4.21,
+   "sun_alt": 4.2,
+   "phase": 1.2,
+   "illum": 0.0,
+   "minutes": 94,
+   "ut_mid": "1908-06-28T19:05Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-29",
+   "date_julian": "1908-06-16",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:38",
+   "az": 305.4,
+   "alt": 4.19,
+   "sun_alt": 4.2,
+   "phase": 12.4,
+   "illum": 0.01,
+   "minutes": 92,
+   "ut_mid": "1908-06-29T19:05Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-30",
+   "date_julian": "1908-06-17",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:38",
+   "az": 305.3,
+   "alt": 4.17,
+   "sun_alt": 4.2,
+   "phase": 23.4,
+   "illum": 0.04,
+   "minutes": 92,
+   "ut_mid": "1908-06-30T19:05Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-04",
+   "date_julian": "1908-08-22",
+   "lmt_start": "17:32",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:46",
+   "az": 276.4,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 100.7,
+   "illum": 0.59,
+   "minutes": 76,
+   "ut_mid": "1908-09-04T17:21Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-17",
+   "date_julian": "1908-06-04",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:38",
+   "az": 305.5,
+   "alt": 4.26,
+   "sun_alt": 4.3,
+   "phase": 224.0,
+   "illum": 0.86,
+   "minutes": 94,
+   "ut_mid": "1908-06-17T19:03Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-18",
+   "date_julian": "1908-06-05",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:38",
+   "az": 305.5,
+   "alt": 4.31,
+   "sun_alt": 4.3,
+   "phase": 237.6,
+   "illum": 0.77,
+   "minutes": 94,
+   "ut_mid": "1908-06-18T19:03Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-19",
+   "date_julian": "1908-06-06",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:38",
+   "az": 305.9,
+   "alt": 4.11,
+   "sun_alt": 4.1,
+   "phase": 251.1,
+   "illum": 0.66,
+   "minutes": 92,
+   "ut_mid": "1908-06-19T19:05Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-20",
+   "date_julian": "1908-06-07",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:38",
+   "az": 305.8,
+   "alt": 4.15,
+   "sun_alt": 4.1,
+   "phase": 264.4,
+   "illum": 0.55,
+   "minutes": 92,
+   "ut_mid": "1908-06-20T19:05Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-21",
+   "date_julian": "1908-06-08",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:40",
+   "az": 305.8,
+   "alt": 4.18,
+   "sun_alt": 4.2,
+   "phase": 277.4,
+   "illum": 0.44,
+   "minutes": 94,
+   "ut_mid": "1908-06-21T19:05Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-22",
+   "date_julian": "1908-06-09",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:40",
+   "az": 305.8,
+   "alt": 4.2,
+   "sun_alt": 4.2,
+   "phase": 290.1,
+   "illum": 0.33,
+   "minutes": 94,
+   "ut_mid": "1908-06-22T19:05Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-24",
+   "date_julian": "1908-06-11",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:40",
+   "az": 305.7,
+   "alt": 4.23,
+   "sun_alt": 4.2,
+   "phase": 314.7,
+   "illum": 0.15,
+   "minutes": 94,
+   "ut_mid": "1908-06-24T19:05Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-25",
+   "date_julian": "1908-06-12",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:40",
+   "az": 305.6,
+   "alt": 4.23,
+   "sun_alt": 4.2,
+   "phase": 326.7,
+   "illum": 0.08,
+   "minutes": 94,
+   "ut_mid": "1908-06-25T19:05Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-26",
+   "date_julian": "1908-06-13",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:40",
+   "az": 305.5,
+   "alt": 4.23,
+   "sun_alt": 4.2,
+   "phase": 338.4,
+   "illum": 0.04,
+   "minutes": 94,
+   "ut_mid": "1908-06-26T19:05Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-27",
+   "date_julian": "1908-06-14",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:40",
+   "az": 305.5,
+   "alt": 4.22,
+   "sun_alt": 4.2,
+   "phase": 349.9,
+   "illum": 0.01,
+   "minutes": 94,
+   "ut_mid": "1908-06-27T19:05Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-05",
+   "date_julian": "1908-08-23",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:44",
+   "az": 275.9,
+   "alt": 4.32,
+   "sun_alt": 4.3,
+   "phase": 113.5,
+   "illum": 0.7,
+   "minutes": 76,
+   "ut_mid": "1908-09-05T17:19Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-06",
+   "date_julian": "1908-08-24",
+   "lmt_start": "17:28",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:42",
+   "az": 275.3,
+   "alt": 4.26,
+   "sun_alt": 4.3,
+   "phase": 126.7,
+   "illum": 0.8,
+   "minutes": 76,
+   "ut_mid": "1908-09-06T17:17Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-07",
+   "date_julian": "1908-08-25",
+   "lmt_start": "17:24",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:38",
+   "az": 274.4,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 140.3,
+   "illum": 0.88,
+   "minutes": 76,
+   "ut_mid": "1908-09-07T17:13Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-08",
+   "date_julian": "1908-08-26",
+   "lmt_start": "17:22",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:36",
+   "az": 273.8,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 154.3,
+   "illum": 0.95,
+   "minutes": 76,
+   "ut_mid": "1908-09-08T17:11Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-09",
+   "date_julian": "1908-08-27",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:34",
+   "az": 273.3,
+   "alt": 4.37,
+   "sun_alt": 4.4,
+   "phase": 168.6,
+   "illum": 0.99,
+   "minutes": 76,
+   "ut_mid": "1908-09-09T17:09Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-10",
+   "date_julian": "1908-08-28",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:32",
+   "az": 272.7,
+   "alt": 4.3,
+   "sun_alt": 4.3,
+   "phase": 182.8,
+   "illum": 1.0,
+   "minutes": 76,
+   "ut_mid": "1908-09-10T17:07Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-11",
+   "date_julian": "1908-08-29",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:28",
+   "az": 271.7,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 196.9,
+   "illum": 0.98,
+   "minutes": 76,
+   "ut_mid": "1908-09-11T17:03Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-12",
+   "date_julian": "1908-08-30",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:26",
+   "az": 271.2,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 210.8,
+   "illum": 0.93,
+   "minutes": 76,
+   "ut_mid": "1908-09-12T17:01Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-13",
+   "date_julian": "1908-08-31",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:24",
+   "az": 270.6,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 224.2,
+   "illum": 0.86,
+   "minutes": 76,
+   "ut_mid": "1908-09-13T16:59Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-14",
+   "date_julian": "1908-09-01",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:22",
+   "az": 270.1,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 237.1,
+   "illum": 0.77,
+   "minutes": 76,
+   "ut_mid": "1908-09-14T16:57Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-15",
+   "date_julian": "1908-09-02",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:18",
+   "az": 269.1,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 249.5,
+   "illum": 0.68,
+   "minutes": 74,
+   "ut_mid": "1908-09-15T16:53Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-16",
+   "date_julian": "1908-09-03",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:16",
+   "az": 268.5,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 261.4,
+   "illum": 0.57,
+   "minutes": 76,
+   "ut_mid": "1908-09-16T16:51Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-17",
+   "date_julian": "1908-09-04",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:14",
+   "az": 268.0,
+   "alt": 4.4,
+   "sun_alt": 4.4,
+   "phase": 273.0,
+   "illum": 0.47,
+   "minutes": 76,
+   "ut_mid": "1908-09-17T16:49Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-18",
+   "date_julian": "1908-09-05",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:12",
+   "az": 267.4,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 284.2,
+   "illum": 0.38,
+   "minutes": 76,
+   "ut_mid": "1908-09-18T16:47Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-19",
+   "date_julian": "1908-09-06",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:32",
+   "lmt_end": "18:08",
+   "az": 266.4,
+   "alt": 4.55,
+   "sun_alt": 4.5,
+   "phase": 295.3,
+   "illum": 0.29,
+   "minutes": 76,
+   "ut_mid": "1908-09-19T16:43Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-20",
+   "date_julian": "1908-09-07",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:06",
+   "az": 265.9,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 306.2,
+   "illum": 0.2,
+   "minutes": 76,
+   "ut_mid": "1908-09-20T16:41Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-21",
+   "date_julian": "1908-09-08",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:28",
+   "lmt_end": "18:04",
+   "az": 265.3,
+   "alt": 4.4,
+   "sun_alt": 4.4,
+   "phase": 317.0,
+   "illum": 0.13,
+   "minutes": 76,
+   "ut_mid": "1908-09-21T16:39Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-22",
+   "date_julian": "1908-09-09",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:26",
+   "lmt_end": "18:02",
+   "az": 264.8,
+   "alt": 4.33,
+   "sun_alt": 4.3,
+   "phase": 327.8,
+   "illum": 0.08,
+   "minutes": 76,
+   "ut_mid": "1908-09-22T16:37Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-23",
+   "date_julian": "1908-09-10",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:58",
+   "az": 263.8,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 338.7,
+   "illum": 0.03,
+   "minutes": 76,
+   "ut_mid": "1908-09-23T16:33Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-24",
+   "date_julian": "1908-09-11",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:56",
+   "az": 263.2,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 349.6,
+   "illum": 0.01,
+   "minutes": 76,
+   "ut_mid": "1908-09-24T16:31Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-25",
+   "date_julian": "1908-09-12",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:54",
+   "az": 262.6,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 0.7,
+   "illum": 0.0,
+   "minutes": 76,
+   "ut_mid": "1908-09-25T16:29Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-26",
+   "date_julian": "1908-09-13",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:52",
+   "az": 261.7,
+   "alt": 4.6,
+   "sun_alt": 4.6,
+   "phase": 11.9,
+   "illum": 0.01,
+   "minutes": 78,
+   "ut_mid": "1908-09-26T16:25Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-27",
+   "date_julian": "1908-09-14",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:12",
+   "lmt_end": "17:48",
+   "az": 261.1,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 23.2,
+   "illum": 0.04,
+   "minutes": 76,
+   "ut_mid": "1908-09-27T16:23Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-28",
+   "date_julian": "1908-09-15",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:46",
+   "az": 260.5,
+   "alt": 4.45,
+   "sun_alt": 4.4,
+   "phase": 34.7,
+   "illum": 0.09,
+   "minutes": 76,
+   "ut_mid": "1908-09-28T16:21Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-29",
+   "date_julian": "1908-09-16",
+   "lmt_start": "16:28",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:44",
+   "az": 259.6,
+   "alt": 4.65,
+   "sun_alt": 4.7,
+   "phase": 46.3,
+   "illum": 0.15,
+   "minutes": 78,
+   "ut_mid": "1908-09-29T16:17Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-30",
+   "date_julian": "1908-09-17",
+   "lmt_start": "16:26",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:42",
+   "az": 259.0,
+   "alt": 4.58,
+   "sun_alt": 4.6,
+   "phase": 58.2,
+   "illum": 0.24,
+   "minutes": 78,
+   "ut_mid": "1908-09-30T16:15Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn.",
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-10-01",
+   "date_julian": "1908-09-18",
+   "lmt_start": "16:24",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:38",
+   "az": 258.4,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 70.3,
+   "illum": 0.33,
+   "minutes": 76,
+   "ut_mid": "1908-10-01T16:13Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-02",
+   "date_julian": "1908-09-19",
+   "lmt_start": "16:24",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:36",
+   "az": 257.9,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 82.6,
+   "illum": 0.44,
+   "minutes": 74,
+   "ut_mid": "1908-10-02T16:11Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-03",
+   "date_julian": "1908-09-20",
+   "lmt_start": "16:24",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:34",
+   "az": 257.7,
+   "alt": 4.08,
+   "sun_alt": 4.1,
+   "phase": 95.3,
+   "illum": 0.55,
+   "minutes": 72,
+   "ut_mid": "1908-10-03T16:11Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-04",
+   "date_julian": "1908-09-21",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:32",
+   "az": 257.1,
+   "alt": 4.01,
+   "sun_alt": 4.0,
+   "phase": 108.3,
+   "illum": 0.66,
+   "minutes": 70,
+   "ut_mid": "1908-10-04T16:09Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-05",
+   "date_julian": "1908-09-22",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:28",
+   "az": 257.0,
+   "alt": 3.66,
+   "sun_alt": 3.7,
+   "phase": 121.7,
+   "illum": 0.76,
+   "minutes": 64,
+   "ut_mid": "1908-10-05T16:09Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-06",
+   "date_julian": "1908-09-23",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:26",
+   "az": 256.4,
+   "alt": 3.59,
+   "sun_alt": 3.6,
+   "phase": 135.3,
+   "illum": 0.86,
+   "minutes": 62,
+   "ut_mid": "1908-10-06T16:07Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-07",
+   "date_julian": "1908-09-24",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:24",
+   "az": 256.2,
+   "alt": 3.25,
+   "sun_alt": 3.2,
+   "phase": 149.2,
+   "illum": 0.93,
+   "minutes": 60,
+   "ut_mid": "1908-10-07T16:07Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-08",
+   "date_julian": "1908-09-25",
+   "lmt_start": "16:28",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:22",
+   "az": 256.1,
+   "alt": 2.91,
+   "sun_alt": 2.9,
+   "phase": 163.2,
+   "illum": 0.98,
+   "minutes": 56,
+   "ut_mid": "1908-10-08T16:07Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-09",
+   "date_julian": "1908-09-26",
+   "lmt_start": "16:28",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:20",
+   "az": 255.5,
+   "alt": 2.85,
+   "sun_alt": 2.8,
+   "phase": 177.1,
+   "illum": 1.0,
+   "minutes": 54,
+   "ut_mid": "1908-10-09T16:05Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-10",
+   "date_julian": "1908-09-27",
+   "lmt_start": "16:28",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:16",
+   "az": 254.9,
+   "alt": 2.78,
+   "sun_alt": 2.8,
+   "phase": 190.8,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1908-10-10T16:03Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-11",
+   "date_julian": "1908-09-28",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:14",
+   "az": 254.8,
+   "alt": 2.46,
+   "sun_alt": 2.5,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 46,
+   "ut_mid": "1908-10-11T16:03Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-12",
+   "date_julian": "1908-09-29",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:12",
+   "az": 254.6,
+   "alt": 2.13,
+   "sun_alt": 2.1,
+   "phase": 217.2,
+   "illum": 0.9,
+   "minutes": 44,
+   "ut_mid": "1908-10-12T16:03Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-13",
+   "date_julian": "1908-09-30",
+   "lmt_start": "16:32",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:10",
+   "az": 254.5,
+   "alt": 1.82,
+   "sun_alt": 1.8,
+   "phase": 229.7,
+   "illum": 0.82,
+   "minutes": 40,
+   "ut_mid": "1908-10-13T16:03Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-14",
+   "date_julian": "1908-10-01",
+   "lmt_start": "16:32",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:08",
+   "az": 253.9,
+   "alt": 1.76,
+   "sun_alt": 1.8,
+   "phase": 241.7,
+   "illum": 0.74,
+   "minutes": 38,
+   "ut_mid": "1908-10-14T16:01Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  },
+  {
+   "date": "1908-10-15",
+   "date_julian": "1908-10-02",
+   "lmt_start": "16:32",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:04",
+   "az": 253.3,
+   "alt": 1.71,
+   "sun_alt": 1.7,
+   "phase": 253.3,
+   "illum": 0.64,
+   "minutes": 34,
+   "ut_mid": "1908-10-15T15:59Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Munch left Warnemünde in late September/October 1908 to enter Dr. Daniel Jacobson's clinic in Copenhagen."
+   ],
+   "clues_against": [
+    "Full lush green leaves on foreground trees and bushes, plus a sailing boat on the canal, indicate late spring, summer, or early autumn."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 169,
+  "expected_by_chance": 104.89,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.46,
+ "confidence": "undatable"
+}

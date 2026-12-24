@@ -1,0 +1,115 @@
+{
+ "id": "hyde-moonlight-on-the-viga-canal",
+ "wikidata": null,
+ "title": "Moonlight on the Viga Canal",
+ "artist": "Helen Hyde",
+ "year_text": "1912",
+ "museum": "Smithsonian American Art Museum",
+ "page_url": "https://americanart.si.edu/artwork/moonlight-viga-canal-33028",
+ "image": {
+  "local": "datos/img/1280/73/saam19921373.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Smithsonian American Art Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Helen Hyde's woodcut shows people walking along the Viga Canal under a round Moon, from sketches made in Mexico. It was made into a print later, so the Moon may be a design choice.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Large round pale-yellow disc behind the tree at upper right, repeated in the water; sky blue above, mauve near the ground, as at dusk.",
+  "phase": "full"
+ },
+ "source_batch": "U04-viajeros",
+ "site": {
+  "place": "Bank of the Viga Canal, Mexico City (Santa Anita area)",
+  "observer": {
+   "lat": 19.4037,
+   "lon": -99.1215,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title; no identifiable point on the canal",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/5383897872",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   1376
+  ],
+  "target": {
+   "x": 1097,
+   "y": 158
+  },
+  "horizon_y": 650,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1911-03-01",
+  "end": "1912-07-15",
+  "why": "Hyde arrived in Mexico in March 1911; the thesis says the trip ended in July but also calls it 1911-12 and just over a year long. The Viga is listed with the Mexico City part, early in the trip",
+  "sources": [
+   {
+    "url": "https://d1rbsgppyrdqq4.cloudfront.net/s3fs-public/c7/162736/McMurtrey_asu_0010E_16597.pdf",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Arrived March 1911; first based in Mexico City and San Angel, then Oaxaca and Jalapa.",
+   "source": "https://d1rbsgppyrdqq4.cloudfront.net/s3fs-public/c7/162736/McMurtrey_asu_0010E_16597.pdf",
+   "supports": {
+    "months": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Print copyrighted 1912, cut in Japan after August 1912.",
+   "source": "https://d1rbsgppyrdqq4.cloudfront.net/s3fs-public/c7/162736/McMurtrey_asu_0010E_16597.pdf",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Print composed afterwards in Japan",
+  "Direction across the canal unknown",
+  "Moon size and height are decorative"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://americanart.si.edu/artwork/moonlight-viga-canal-33028",
+   "what_it_supports": "1912 woodcut"
+  },
+  {
+   "url": "https://d1rbsgppyrdqq4.cloudfront.net/s3fs-public/c7/162736/McMurtrey_asu_0010E_16597.pdf",
+   "what_it_supports": "travel dates and places"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/5383897872",
+   "what_it_supports": "coordinates of Santa Anita"
+  }
+ ],
+ "why_undatable": "Helen Hyde visited Mexico in 1911 and 1912. The Moon sits behind the trees of a canal that no longer looks like this.",
+ "artist_dates": "1868-1919",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

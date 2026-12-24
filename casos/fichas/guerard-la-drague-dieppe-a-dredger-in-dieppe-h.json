@@ -1,0 +1,91 @@
+{
+ "id": "guerard-la-drague-dieppe-a-dredger-in-dieppe-h",
+ "wikidata": null,
+ "title": "A Dredger in Dieppe Harbor by Moonlight",
+ "artist": "Henri-Charles Guérard",
+ "year_text": "c. 1885",
+ "museum": "National Gallery of Art, Washington",
+ "page_url": "https://www.nga.gov/collection/art-object-page.157131.html",
+ "image": {
+  "local": "datos/img/1280/31/nga157131.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "National Gallery of Art, Washington, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A dredger lies in Dieppe harbour under a round Moon. The quay and cranes cannot be tied to a map, so the direction is unknown.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full-looking disc cut by the top edge of the plate, strong reflection on harbour water, cranes and ships.",
+  "phase": "full"
+ },
+ "source_batch": "U05-francia-norte",
+ "site": {
+  "place": "Dieppe harbour basin (inscribed Dieppe); exact quay not identified",
+  "observer": {
+   "lat": 49.9246,
+   "lon": 1.0791,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Inscriptions; cranes and masts but no church or cliff recognisable",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Dieppe",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   1030
+  ],
+  "target": {
+   "x": 1255,
+   "y": 68
+  },
+  "horizon_y": 400,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 11,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1880-01-01",
+  "end": "1889-12-31",
+  "why": "c.1885; no document found for Guerard's stays.",
+  "sources": [
+   {
+    "url": "https://www.nga.gov/collection/art-object-page.157131.html",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.clevelandart.org/art/2009.553",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "Direction unknown",
+  "Moon placed at the frame edge may be a compositional choice"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nga.gov/collection/art-object-page.157131.html",
+   "what_it_supports": "title, date"
+  },
+  {
+   "url": "https://www.clevelandart.org/art/2009.553",
+   "what_it_supports": "same print as Effect of Moon at Dieppe, c.1885"
+  }
+ ],
+ "why_undatable": "Cranes and a quay in Dieppe harbour, with the Moon above. The basin was not identified, and an etching may be reversed.",
+ "artist_dates": "1846-1897",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "grimshaw-southwark-bridge-1884",
+ "computed_at": "2026-12-24T14:14",
+ "constraint": {
+  "lat": 51.5075,
+  "lon": -0.0931,
+  "start": "1883-01-01",
+  "end": "1884-12-31",
+  "body": "moon",
+  "az": 314.7,
+  "az_tol": 8.06225774829855,
+  "alt": [
+   10.58452405257735,
+   16.41547594742265
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 314.7,
+  "alt": 13.5,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.23,
+  "scale_px_per_deg": 21.83,
+  "field_of_view_deg": 54.2,
+  "residuals_deg": [
+   0.14,
+   0.2,
+   0.02,
+   -0.38
+  ],
+  "n_landmarks": 4
+ },
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 117,
+  "expected_by_chance": 22.89,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 2.0,
+ "confidence": "no_match"
+}

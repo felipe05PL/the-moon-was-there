@@ -1,0 +1,89 @@
+{
+ "id": "locke-western-shore-by-moonlight",
+ "wikidata": "Q119145805",
+ "title": "Western Shore by Moonlight",
+ "artist": "Henry Edward Locke",
+ "year_text": "1892",
+ "museum": "Southampton City Museums",
+ "page_url": "https://www.wikidata.org/wiki/Q119145805",
+ "image": {
+  "local": "datos/img/1280/05/Q119145805.jpg",
+  "commons_file": "Henry Edward Locke (1862-1925) - Western Shore by Moonlight - M11639 - Southampton City Museums.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Edward_Locke_(1862-1925)_-_Western_Shore_by_Moonlight_-_M11639_-_Southampton_City_Museums.jpg",
+  "licence": "Public domain",
+  "credit": "Southampton City Museums, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Locke shows a full Moon low over Southampton's Western Shore, with the town wall and a church spire. The place is recognisable, but nothing ties the Moon to a particular night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full round disc with a little cloud across its lower edge, low over the water to the right of the town.",
+  "phase": "full"
+ },
+ "source_batch": "U07-britanicos",
+ "site": {
+  "place": "Western Shore, Southampton, north-west of the old town walls (old shoreline)",
+  "observer": {
+   "lat": 50.905,
+   "lon": -1.4105,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "View south-south-east along the shore to the arcaded town wall and a tall spire taken to be St Michael's; position is an estimate.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1200,
+   997
+  ],
+  "target": {
+   "x": 1041.0,
+   "y": 474.0
+  },
+  "horizon_y": 662.0,
+  "azimuth": 170,
+  "azimuth_err": 18,
+  "how": "Bearing to St Michael's (about 148-151) plus the Moon's offset of about 450 px right of it, field of view assumed 45-75 degrees. Only one landmark.",
+  "altitude": 9,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1890-01-01",
+  "end": "1892-12-31",
+  "why": "Signed-and-dated type picture of 1892; Locke painted this shore repeatedly from about 1890 (assumption for the start).",
+  "sources": [
+   {
+    "url": "https://artuk.org/discover/artists/locke-henry-edward-18621925",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Catalogue year 1892; other Locke 'Western Shore' views of 1890, 1891 and 1893 exist.",
+   "source": "https://artuk.org/discover/artists/locke-henry-edward-18621925",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Single landmark and unknown field of view",
+  "Second small spire not identified",
+  "Recurring subject, likely worked up in the studio"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://artuk.org/discover/artists/locke-henry-edward-18621925",
+   "what_it_supports": "artist's works and years"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q119145805",
+   "what_it_supports": "date and collection"
+  }
+ ],
+ "why_undatable": "The old shore of Southampton, now far inland. Only one spire could be named, and not for certain.",
+ "artist_dates": "1862-1925",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

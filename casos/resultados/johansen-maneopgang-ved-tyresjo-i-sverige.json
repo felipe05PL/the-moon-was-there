@@ -1,0 +1,450 @@
+{
+ "id": "johansen-maneopgang-ved-tyresjo-i-sverige",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 59.2354,
+  "lon": 18.3046,
+  "start": "1905-06-01",
+  "end": "1905-09-15",
+  "body": "moon",
+  "az": 130,
+  "az_tol": 50,
+  "alt": [
+   0.5,
+   12.5
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 19,
+ "n_after_clues": 19,
+ "lunations": [
+  [
+   "1905-06-15",
+   "1905-06-16",
+   "1905-06-17",
+   "1905-06-18"
+  ],
+  [
+   "1905-07-14",
+   "1905-07-15",
+   "1905-07-16",
+   "1905-07-17",
+   "1905-07-18"
+  ],
+  [
+   "1905-08-12",
+   "1905-08-13",
+   "1905-08-14",
+   "1905-08-15",
+   "1905-08-16"
+  ],
+  [
+   "1905-09-11",
+   "1905-09-12",
+   "1905-09-13",
+   "1905-09-14",
+   "1905-09-15"
+  ]
+ ],
+ "runs": [
+  [
+   "1905-06-15",
+   "1905-06-18",
+   4
+  ],
+  [
+   "1905-07-14",
+   "1905-07-18",
+   5
+  ],
+  [
+   "1905-08-12",
+   "1905-08-16",
+   5
+  ],
+  [
+   "1905-09-11",
+   "1905-09-15",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1905-09-11",
+   "date_julian": "1905-08-29",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:24",
+   "lmt_end": "20:12",
+   "az": 133.9,
+   "alt": 8.12,
+   "sun_alt": -6.3,
+   "phase": 157.5,
+   "illum": 0.96,
+   "minutes": 100,
+   "ut_mid": "1905-09-11T18:10Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-07-18",
+   "date_julian": "1905-07-05",
+   "lmt_start": "21:36",
+   "lmt_mid": "22:44",
+   "lmt_end": "23:52",
+   "az": 133.4,
+   "alt": 7.09,
+   "sun_alt": -7.4,
+   "phase": 207.1,
+   "illum": 0.95,
+   "minutes": 138,
+   "ut_mid": "1905-07-18T21:30Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-08-15",
+   "date_julian": "1905-08-02",
+   "lmt_start": "20:02",
+   "lmt_mid": "21:02",
+   "lmt_end": "22:00",
+   "az": 127.7,
+   "alt": 6.7,
+   "sun_alt": -7.3,
+   "phase": 187.9,
+   "illum": 1.0,
+   "minutes": 120,
+   "ut_mid": "1905-08-15T19:48Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-08-14",
+   "date_julian": "1905-08-01",
+   "lmt_start": "19:54",
+   "lmt_mid": "21:00",
+   "lmt_end": "22:04",
+   "az": 139.0,
+   "alt": 7.98,
+   "sun_alt": -6.8,
+   "phase": 176.2,
+   "illum": 1.0,
+   "minutes": 132,
+   "ut_mid": "1905-08-14T19:46Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-09-12",
+   "date_julian": "1905-08-30",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:20",
+   "lmt_end": "20:08",
+   "az": 121.6,
+   "alt": 6.3,
+   "sun_alt": -6.2,
+   "phase": 168.8,
+   "illum": 0.99,
+   "minutes": 100,
+   "ut_mid": "1905-09-12T18:06Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-07-17",
+   "date_julian": "1905-07-04",
+   "lmt_start": "21:10",
+   "lmt_mid": "22:32",
+   "lmt_end": "23:54",
+   "az": 142.7,
+   "alt": 7.62,
+   "sun_alt": -6.7,
+   "phase": 195.1,
+   "illum": 0.98,
+   "minutes": 166,
+   "ut_mid": "1905-07-17T21:18Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-08-16",
+   "date_julian": "1905-08-03",
+   "lmt_start": "20:22",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:56",
+   "az": 118.0,
+   "alt": 5.97,
+   "sun_alt": -8.4,
+   "phase": 199.3,
+   "illum": 0.97,
+   "minutes": 96,
+   "ut_mid": "1905-08-16T19:56Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-08-13",
+   "date_julian": "1905-07-31",
+   "lmt_start": "19:56",
+   "lmt_mid": "21:04",
+   "lmt_end": "22:10",
+   "az": 151.9,
+   "alt": 9.47,
+   "sun_alt": -6.9,
+   "phase": 164.4,
+   "illum": 0.98,
+   "minutes": 136,
+   "ut_mid": "1905-08-13T19:50Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-07-16",
+   "date_julian": "1905-07-03",
+   "lmt_start": "20:58",
+   "lmt_mid": "22:38",
+   "lmt_end": "00:18",
+   "az": 156.3,
+   "alt": 9.36,
+   "sun_alt": -6.8,
+   "phase": 183.0,
+   "illum": 1.0,
+   "minutes": 202,
+   "ut_mid": "1905-07-16T21:24Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-06-18",
+   "date_julian": "1905-06-05",
+   "lmt_start": "22:00",
+   "lmt_mid": "23:48",
+   "lmt_end": "01:36",
+   "az": 154.7,
+   "alt": 8.3,
+   "sun_alt": -6.7,
+   "phase": 201.9,
+   "illum": 0.96,
+   "minutes": 218,
+   "ut_mid": "1905-06-18T22:34Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-09-13",
+   "date_julian": "1905-08-31",
+   "lmt_start": "18:44",
+   "lmt_mid": "19:26",
+   "lmt_end": "20:06",
+   "az": 111.6,
+   "alt": 5.36,
+   "sun_alt": -7.3,
+   "phase": 180.0,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1905-09-13T18:12Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-06-17",
+   "date_julian": "1905-06-04",
+   "lmt_start": "21:16",
+   "lmt_mid": "22:58",
+   "lmt_end": "00:40",
+   "az": 156.2,
+   "alt": 8.19,
+   "sun_alt": -5.8,
+   "phase": 188.7,
+   "illum": 0.99,
+   "minutes": 206,
+   "ut_mid": "1905-06-17T21:44Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-06-16",
+   "date_julian": "1905-06-03",
+   "lmt_start": "21:14",
+   "lmt_mid": "22:30",
+   "lmt_end": "23:44",
+   "az": 162.8,
+   "alt": 10.22,
+   "sun_alt": -4.7,
+   "phase": 175.3,
+   "illum": 1.0,
+   "minutes": 152,
+   "ut_mid": "1905-06-16T21:16Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-07-15",
+   "date_julian": "1905-07-02",
+   "lmt_start": "21:00",
+   "lmt_mid": "22:12",
+   "lmt_end": "23:24",
+   "az": 163.0,
+   "alt": 9.57,
+   "sun_alt": -5.3,
+   "phase": 170.3,
+   "illum": 0.99,
+   "minutes": 146,
+   "ut_mid": "1905-07-15T20:58Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-09-14",
+   "date_julian": "1905-09-01",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:02",
+   "az": 101.8,
+   "alt": 4.37,
+   "sun_alt": -8.4,
+   "phase": 191.1,
+   "illum": 0.99,
+   "minutes": 64,
+   "ut_mid": "1905-09-14T18:18Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-08-12",
+   "date_julian": "1905-07-30",
+   "lmt_start": "20:24",
+   "lmt_mid": "21:18",
+   "lmt_end": "22:10",
+   "az": 167.4,
+   "alt": 10.76,
+   "sun_alt": -7.8,
+   "phase": 152.5,
+   "illum": 0.94,
+   "minutes": 108,
+   "ut_mid": "1905-08-12T20:04Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-07-14",
+   "date_julian": "1905-07-01",
+   "lmt_start": "21:02",
+   "lmt_mid": "21:46",
+   "lmt_end": "22:28",
+   "az": 169.9,
+   "alt": 10.53,
+   "sun_alt": -3.5,
+   "phase": 157.4,
+   "illum": 0.96,
+   "minutes": 88,
+   "ut_mid": "1905-07-14T20:32Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-09-15",
+   "date_julian": "1905-09-02",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:36",
+   "lmt_end": "19:58",
+   "az": 91.8,
+   "alt": 3.05,
+   "sun_alt": -9.3,
+   "phase": 202.1,
+   "illum": 0.96,
+   "minutes": 46,
+   "ut_mid": "1905-09-15T18:22Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1905-06-15",
+   "date_julian": "1905-06-02",
+   "lmt_start": "21:14",
+   "lmt_mid": "21:28",
+   "lmt_end": "21:40",
+   "az": 161.4,
+   "alt": 12.08,
+   "sun_alt": -1.1,
+   "phase": 161.3,
+   "illum": 0.97,
+   "minutes": 28,
+   "ut_mid": "1905-06-15T20:14Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Trees in full leaf, reeds and grazing cattle"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 19,
+  "expected_by_chance": 12.55,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.29,
+ "confidence": "undatable"
+}

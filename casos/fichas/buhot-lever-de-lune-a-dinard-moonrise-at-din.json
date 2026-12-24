@@ -1,0 +1,113 @@
+{
+ "id": "buhot-lever-de-lune-a-dinard-moonrise-at-din",
+ "wikidata": null,
+ "title": "Moonrise at Dinard",
+ "artist": "Félix Buhot",
+ "year_text": "1891",
+ "museum": "National Gallery of Art, Washington",
+ "page_url": "https://www.nga.gov/artworks/213015-lever-de-lune-dinard-moonrise-dinard",
+ "image": {
+  "local": "datos/img/1280/15/nga213015.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "National Gallery of Art, Washington, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Buhot's print shows the Moon rising over the water at Dinard above bare winter trees. The place is named but the exact viewpoint was not found.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Soft hazy disc low behind cloud above the far shore, reflection on calm water; title says moonrise. Trees are bare.",
+  "phase": null
+ },
+ "source_batch": "U05-francia-norte",
+ "site": {
+  "place": "Heights at Dinard looking across the water (Rance estuary); exact viewpoint unknown",
+  "observer": {
+   "lat": 48.632,
+   "lon": -2.058,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title and inscription 'Dinard 1891'; wide water with far shore fits a view east",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Dinard",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   1261
+  ],
+  "target": {
+   "x": 690,
+   "y": 475
+  },
+  "horizon_y": 570,
+  "azimuth": 85,
+  "azimuth_err": 35,
+  "how": "Moonrise over water seen from Dinard implies an eastern view; far-shore towers not identified",
+  "altitude": 5,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1889-11-01",
+  "end": "1891-12-31",
+  "why": "Inscribed Dinard 1891; bare trees. Buhot was settled at Dinard from 1889.",
+  "sources": [
+   {
+    "url": "https://www.nga.gov/artworks/213015-lever-de-lune-dinard-moonrise-dinard",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.valognes.fr/decouvrir-valognes/ville-dart-dhistoire/personnages-illustres/felix-buhot/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Inscribed 'Dinard 1891' on the plate",
+   "source": "https://www.nga.gov/artworks/213015-lever-de-lune-dinard-moonrise-dinard",
+   "independent": true
+  },
+  {
+   "text": "Leafless trees",
+   "source": null,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Far-shore towers not identified, so no landmark fit",
+  "Print may be mirrored or composed from drawings",
+  "Phase unknown"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nga.gov/artworks/213015-lever-de-lune-dinard-moonrise-dinard",
+   "what_it_supports": "title, date, technique (search result; page refused the fetch)"
+  },
+  {
+   "url": "https://www.valognes.fr/decouvrir-valognes/ville-dart-dhistoire/personnages-illustres/felix-buhot/",
+   "what_it_supports": "Buhot at Dinard from 1889"
+  }
+ ],
+ "why_undatable": "The Moon rises over the water east of Dinard. The headland was not identified, and 62 evenings fit.",
+ "artist_dates": "1847-1898",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

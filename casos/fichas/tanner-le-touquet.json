@@ -1,0 +1,92 @@
+{
+ "id": "tanner-le-touquet",
+ "wikidata": null,
+ "title": "Le Touquet",
+ "artist": "Henry Ossawa Tanner",
+ "year_text": "1910",
+ "museum": "Des Moines Art Center",
+ "page_url": "https://emuseum.desmoinesartcenter.org/objects/38752/le-touquet",
+ "image": {
+  "local": "datos/img/500/48/wa0002_10948.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Des Moines Art Center, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Tanner paints a high bright Moon over the dunes near Le Touquet, around 1910. No landmark shows which way he faced.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "White glowing disc high in a veiled night sky at upper left; dunes, pines, a figure, water on the left horizon. Seen on the 1230x972 reproduction.",
+  "phase": null
+ },
+ "source_batch": "U05-francia-norte",
+ "site": {
+  "place": "Dunes near Trepied / Le Touquet; exact spot unknown",
+  "observer": {
+   "lat": 50.5004,
+   "lon": 1.6267,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title; Tanner stayed at Trepied; no fixed point",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Tr%C3%A9pied+Cucq",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 59,
+   "y": 20
+  },
+  "horizon_y": 171,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 26,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1909-06-01",
+  "end": "1911-12-31",
+  "why": "Des Moines dates it c.1910; no dated document for the stay found. Range is an assumption.",
+  "sources": [
+   {
+    "url": "https://emuseum.desmoinesartcenter.org/objects/38752/le-touquet",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikiart.org/en/henry-ossawa-tanner/le-touquet-1910",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "Direction unknown: water could be the sea or the Canche estuary",
+  "Moon veiled, phase unreadable",
+  "Summer season not proven"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/henry-ossawa-tanner/le-touquet-1910",
+   "what_it_supports": "image, date 1910"
+  },
+  {
+   "url": "https://emuseum.desmoinesartcenter.org/objects/38752/le-touquet",
+   "what_it_supports": "Des Moines Art Center, c.1910 (seen in search results; page shows a bot check)"
+  }
+ ],
+ "why_undatable": "A tree, two figures and a bright Moon among clouds. Nothing gives a direction.",
+ "artist_dates": "1859-1937",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

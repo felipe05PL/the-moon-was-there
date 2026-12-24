@@ -1,0 +1,53 @@
+{
+ "id": "grimshaw-park-row-1882",
+ "computed_at": "2026-12-24T14:14",
+ "constraint": {
+  "lat": 53.79725,
+  "lon": -1.5473,
+  "start": "1882-01-01",
+  "end": "1882-12-31",
+  "body": "moon",
+  "az": 1.9,
+  "az_tol": 4.001249804748511,
+  "alt": [
+   11.472716293376475,
+   26.527283706623525
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 1.9,
+  "alt": 19.0,
+  "az_err": 1.4,
+  "alt_err": 1.0,
+  "fit_rms_deg": 0.84,
+  "scale_px_per_deg": 35.82,
+  "field_of_view_deg": 34.6,
+  "residuals_deg": [
+   1.15,
+   -0.1,
+   -0.88
+  ],
+  "n_landmarks": 3
+ },
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 61,
+  "expected_by_chance": 16.32,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "no_match"
+}

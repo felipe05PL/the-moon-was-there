@@ -1,0 +1,131 @@
+{
+ "id": "church-belalp-moonrise-1868",
+ "computed_at": "2026-12-24T14:38",
+ "constraint": {
+  "lat": 46.3745,
+  "lon": 7.9735,
+  "start": "1868-06-01",
+  "end": "1868-09-30",
+  "body": "moon",
+  "az": 110,
+  "az_tol": 4,
+  "alt": [
+   -0.5,
+   10.7
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -4,
+   4
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 4,
+ "n_after_clues": 2,
+ "lunations": [
+  [
+   "1868-08-31",
+   "1868-09-01"
+  ]
+ ],
+ "runs": [
+  [
+   "1868-08-31",
+   "1868-09-01",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1868-09-01",
+   "date_julian": "1868-08-20",
+   "lmt_start": "18:34",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:00",
+   "az": 108.7,
+   "alt": 2.53,
+   "sun_alt": -1.8,
+   "phase": 175.6,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1868-09-01T18:16Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Pencil sketch of the same view with the Moon beside the same summit, inscribed “Moon, rich gold color, Bel Alp, Sep 1st 68”",
+    "His other dated sketches put him at Belalp from 28 August to 3 September 1868"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1868-08-31",
+   "date_julian": "1868-08-19",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:20",
+   "az": 113.3,
+   "alt": 2.39,
+   "sun_alt": 3.2,
+   "phase": 164.5,
+   "illum": 0.98,
+   "minutes": 8,
+   "ut_mid": "1868-08-31T17:46Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Pencil sketch of the same view with the Moon beside the same summit, inscribed “Moon, rich gold color, Bel Alp, Sep 1st 68”",
+    "His other dated sketches put him at Belalp from 28 August to 3 September 1868"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1868-09-29",
+   "date_julian": "1868-09-17",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:04",
+   "az": 109.9,
+   "alt": 6.56,
+   "sun_alt": -0.3,
+   "phase": 156.4,
+   "illum": 0.96,
+   "minutes": 42,
+   "ut_mid": "1868-09-29T17:12Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Pencil sketch of the same view with the Moon beside the same summit, inscribed “Moon, rich gold color, Bel Alp, Sep 1st 68”",
+    "His other dated sketches put him at Belalp from 28 August to 3 September 1868"
+   ]
+  },
+  {
+   "date": "1868-08-03",
+   "date_julian": "1868-07-22",
+   "lmt_start": "19:24",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:32",
+   "az": 113.3,
+   "alt": 0.17,
+   "sun_alt": -0.3,
+   "phase": 183.2,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1868-08-03T18:56Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Pencil sketch of the same view with the Moon beside the same summit, inscribed “Moon, rich gold color, Bel Alp, Sep 1st 68”",
+    "His other dated sketches put him at Belalp from 28 August to 3 September 1868"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 15,
+  "expected_by_chance": 4.26,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.33,
+ "confidence": "probable"
+}

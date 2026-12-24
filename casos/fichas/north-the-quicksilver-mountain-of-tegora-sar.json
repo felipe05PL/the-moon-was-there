@@ -1,0 +1,111 @@
+{
+ "id": "north-the-quicksilver-mountain-of-tegora-sar",
+ "wikidata": "Q119121931",
+ "title": "The Quicksilver Mountain of Tegora, Sarawak, Borneo, by Moonlight",
+ "artist": "Marianne North",
+ "year_text": "1876",
+ "museum": "Marianne North Gallery, Kew (MN584)",
+ "page_url": "https://archive.org/stream/recollectionsofh01nortuoft/recollectionsofh01nortuoft_djvu.txt",
+ "image": {
+  "local": "datos/img/500/31/Q119121931.jpg",
+  "commons_file": "Marianne North (1830-1890) - The Quicksilver Mountain of Tegora, Sarawak, Borneo, by Moonlight - MN584 - Marianne North Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marianne_North_(1830-1890)_-_The_Quicksilver_Mountain_of_Tegora,_Sarawak,_Borneo,_by_Moonlight_-_MN584_-_Marianne_North_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Marianne North Gallery, Kew (MN584), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Marianne North painted the mercury mountain of Tegora above the mist during her 1876 visit to Sarawak and wrote that it was lovely there under the full Moon. Only a full Moon of early 1876 fits, but her exact weeks are not known.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Faint pale round disc in a light yellow-grey sky over low mist. Could be evening dusk or early morning; a veiled Sun is unlikely given the title.",
+  "phase": "full"
+ },
+ "source_batch": "V04-skagen-oeste",
+ "site": {
+  "place": "Mine manager's bungalow at Tegora (Tegoro), opposite the quicksilver mountain, near Bau, Sarawak",
+  "observer": {
+   "lat": 1.291,
+   "lon": 110.141,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "North describes the bungalow facing the isolated mountain across a ravine; coordinates placed a few hundred metres from the OpenStreetMap peak 'Tegora' (1.2932, 110.1443), side unknown",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Tegora+Sarawak&limit=3",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   349
+  ],
+  "target": {
+   "x": 440,
+   "y": 41
+  },
+  "horizon_y": 130,
+  "azimuth": 90,
+  "azimuth_err": 75,
+  "how": "Side of the mountain on which the bungalow stood is unknown. East assumed for an evening full Moon; a morning setting Moon in the west cannot be excluded.",
+  "altitude": 12,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1876-02-01",
+  "end": "1876-06-30",
+  "why": "Landed at Singapore after 19 January 1876, about six weeks in Sarawak, then Java (where a companion was on his spring holiday). Exact months not found.",
+  "sources": [
+   {
+    "url": "https://archive.org/stream/recollectionsofh01nortuoft/recollectionsofh01nortuoft_djvu.txt",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://gutenberg.org/cache/epub/76658/pg76658-images.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "'It was lovely in the full moon, too, with the clouds wreathing themselves in and out' (North on Tegoro).",
+   "source": "https://archive.org/stream/recollectionsofh01nortuoft/recollectionsofh01nortuoft_djvu.txt",
+   "supports": {
+    "after": "1876-01-19",
+    "before": "1876-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Stayed with the Ranee about six weeks.",
+   "source": "https://gutenberg.org/cache/epub/76658/pg76658-images.html",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Months in Sarawak not documented",
+  "Direction practically unknown",
+  "Moon may be added from memory"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://archive.org/stream/recollectionsofh01nortuoft/recollectionsofh01nortuoft_djvu.txt",
+   "what_it_supports": "Tegoro stay, bungalow, full moon"
+  },
+  {
+   "url": "https://gutenberg.org/cache/epub/76658/pg76658-images.html",
+   "what_it_supports": "about six weeks in Sarawak"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?format=json&q=Tegora+Sarawak&limit=3",
+   "what_it_supports": "Tegora peak coordinates"
+  }
+ ],
+ "why_undatable": "Marianne North looked at this mountain from the mine manager's house at Tegora, in Borneo, early in 1876. We do not know on which side the house stood, so the Moon may be rising or setting.",
+ "artist_dates": "1830-1890",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

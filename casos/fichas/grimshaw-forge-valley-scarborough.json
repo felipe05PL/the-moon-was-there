@@ -1,0 +1,98 @@
+{
+ "id": "grimshaw-forge-valley-scarborough",
+ "wikidata": null,
+ "title": "Forge Valley, Scarborough",
+ "artist": "John Atkinson Grimshaw",
+ "year_text": "None",
+ "museum": "",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/500/33/wa0005_4633.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A lane through Forge Valley near Scarborough with the Moon behind the branches. It is one of several versions and has no landmark that gives a direction.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Bright disc upper left seen through bare branches, in a sky still warm from evening; disc seems round."
+ },
+ "source_batch": "U08-grimshaw-pether",
+ "site": {
+  "place": "Forge Valley, near Scarborough",
+  "certainty": "weak",
+  "how_identified": "Title only; lane with no identifiable fixed point.",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2005/victorian-edwardian-art-l05133/lot.5.html",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 45,
+   "y": 38
+  },
+  "horizon_y": null,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": null,
+  "end": null,
+  "why": "Grimshaw painted several versions of this view (dated examples 1875, 1878); this one is undated.",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2005/victorian-edwardian-art-l05133/lot.5.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Bare branches with russet foliage: late autumn, as painted.",
+   "source": null,
+   "supports": {
+    "months": [
+     10,
+     11,
+     12
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Repeated composition with several versions.",
+   "source": "https://www.sothebys.com/en/auctions/ecatalogue/2005/victorian-edwardian-art-l05133/lot.5.html",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No coordinates or direction.",
+  "Squashed 256 px image."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2005/victorian-edwardian-art-l05133/lot.5.html",
+   "what_it_supports": "multiple versions of Forge Valley"
+  }
+ ],
+ "why_undatable": "A wood, a road and a Moon. The valley winds, so the road does not tell us the direction.",
+ "artist_dates": "1836-1893",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

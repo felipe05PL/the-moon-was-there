@@ -1,0 +1,140 @@
+{
+ "id": "baker-warwick-castle-1858",
+ "wikidata": "Q119082949",
+ "title": "Sunset, View of Warwick Castle",
+ "artist": "Thomas Baker",
+ "year_text": "July 1858",
+ "museum": "Leamington Spa Art Gallery and Museum",
+ "page_url": "https://www.wikidata.org/wiki/Q119082949",
+ "image": {
+  "local": "datos/img/1280/49/Q119082949.jpg",
+  "commons_file": "Thomas Baker (1809-1864) - Sunset, View of Warwick Castle - LEAMG , A673.1979 - Royal Pump Rooms.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Baker_(1809-1864)_-_Sunset,_View_of_Warwick_Castle_-_LEAMG_,_A673.1979_-_Royal_Pump_Rooms.jpg",
+  "licence": "Public domain",
+  "credit": "Royal Pump Rooms, via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "Baker numbered his pictures in a diary. This looks like number 628: 'Avon, near Warwick. Sunset effect', July 1858. The two towers of the castle and the pinnacles of St Mary's church are all in place, and they put the Sun in the south-west, at about 237 degrees, still 10 degrees high. In July the Sun is never there at that height. It sets 70 degrees further to the right, behind the bushes. A Sun like this one belongs between late September and late March. In January Baker had painted the same view under a grey sky, so he probably added the sunset in the studio.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small pale low disc in pink and yellow evening cloud, with its reflection in the river; title says sunset."
+ },
+ "source_batch": "U07-britanicos",
+ "site": {
+  "place": "Bank of the River Avon north-east of Warwick Castle (Emscote side)",
+  "observer": {
+   "lat": 52.284,
+   "lon": -1.5756,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Resection from Caesar's Tower, Guy's Tower and St Mary's tower pixels; tower identification partly assumed.",
+  "sources": [
+   {
+    "url": "https://thomasbakerofleamington.com/1858",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   517
+  ],
+  "target": {
+   "x": 416.0,
+   "y": 208.0
+  },
+  "horizon_y": 345.0,
+  "azimuth": 222,
+  "azimuth_err": 15,
+  "how": "Fit of the three towers: view looks south-west, Sun slightly right of the castle. This is where the painted disc lies, but it conflicts with a July sunset, so it is probably not observed.",
+  "altitude": 10,
+  "altitude_err": 5,
+  "landmarks": [
+   {
+    "name": "Warwick Castle, Caesar's Tower (assumption: left tower)",
+    "x": 292.0,
+    "lat": 52.2793,
+    "lon": -1.5846,
+    "source": null
+   },
+   {
+    "name": "Warwick Castle, Guy's Tower",
+    "x": 380.0,
+    "lat": 52.28009,
+    "lon": -1.58509,
+    "source": "https://www.openstreetmap.org/way/110460270"
+   },
+   {
+    "name": "St Mary's Church tower, Warwick",
+    "x": 675.0,
+    "lat": 52.28226,
+    "lon": -1.58808,
+    "source": "https://www.openstreetmap.org/relation/2375335"
+   }
+  ]
+ },
+ "window": {
+  "start": "1858-01-01",
+  "end": "1858-07-31",
+  "why": "Baker's work list, as published online, enters No. 628 'Avon, near Warwick. Sunset effect', 14 x 10 in, under July 1858, with a Leamington Spa museum photo credit. The month is when the picture was painted, not a proven observation.",
+  "sources": [
+   {
+    "url": "https://thomasbakerofleamington.com/1858",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Diary No. 628, 'Sunset effect', canvas, July 1858; matched to this picture by image and museum photo credit (the match is our reading of the page layout).",
+   "source": "https://thomasbakerofleamington.com/1858",
+   "supports": {
+    "months": [
+     7
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "No. 602 (January 1858), 'Warwick, from the bank of the Avon', shows the same composition under a cloudy sky: Baker repeated the view in the studio.",
+   "source": "https://thomasbakerofleamington.com/1858",
+   "independent": true
+  },
+  {
+   "text": "Trees in full leaf, cattle out: warm season.",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The match with number 628 rests on the title, the size and the museum. The canvas itself carries no number that we know of.",
+  "The painter's exact spot is not known. We tried every place where the three towers line up as painted, and the Sun always falls between 220 and 258 degrees."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.thomasbakerofleamington.com/1858",
+   "what_it_supports": "Baker's list for 1858, numbers 602 and 628"
+  },
+  {
+   "url": "https://www.openstreetmap.org/",
+   "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+  }
+ ],
+ "headline": "A July picture with a Sun from the other half of the year",
+ "artist_dates": "1809-1864",
+ "real_sky": {
+  "ut": "1858-07-15T19:06Z",
+  "lat": 52.285,
+  "lon": -1.572,
+  "az": 250,
+  "alt": 10,
+  "fov": 100,
+  "ground": "land",
+  "caption": "The real sky on 15 July 1858 with the Sun at the painted height. The view is wider than the picture, and the Sun is still far to the right of the castle."
+ },
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

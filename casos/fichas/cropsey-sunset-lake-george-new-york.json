@@ -1,0 +1,93 @@
+{
+ "id": "cropsey-sunset-lake-george-new-york",
+ "wikidata": "Q108695275",
+ "title": "Sunset, Lake George, New York",
+ "artist": "Jasper Francis Cropsey",
+ "year_text": "1867",
+ "museum": "New-York Historical Society (S-126)",
+ "page_url": "https://emuseum.nyhistory.org/objects/21221/sunset-lake-george-new-york",
+ "image": {
+  "local": "datos/img/1280/75/Q108695275.jpg",
+  "commons_file": "Sunset Lake George Cropsey S 126.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunset_Lake_George_Cropsey_S_126.jpeg",
+  "licence": "Public domain",
+  "credit": "New-York Historical Society (S-126), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A golden autumn sunset on Lake George, painted as an idealised panorama. Neither the spot nor the Sun's direction can be fixed.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Low yellow Sun behind haze, reflected in the lake, mountain at right."
+ },
+ "source_batch": "V03-diarios",
+ "site": {
+  "place": "Lake George, New York; viewpoint not identified",
+  "certainty": "weak",
+  "how_identified": "Title only",
+  "sources": [
+   {
+    "url": "https://emuseum.nyhistory.org/objects/21221/sunset-lake-george-new-york",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   750,
+   406
+  ],
+  "target": {
+   "x": 386.0,
+   "y": 213.0
+  },
+  "horizon_y": 255.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1867-01-01",
+  "end": "1867-12-31",
+  "why": "Dated 1867; the view may rest on sketches from earlier visits",
+  "sources": [
+   {
+    "url": "https://emuseum.nyhistory.org/objects/21221/sunset-lake-george-new-york",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Autumn foliage",
+   "source": null,
+   "supports": {
+    "months": [
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Catalogue page refused access (403)",
+  "Mountain not identified",
+  "Studio composition (assumption)"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://emuseum.nyhistory.org/objects/21221/sunset-lake-george-new-york",
+   "what_it_supports": "museum record link, title and year from search"
+  }
+ ],
+ "why_undatable": "An idealised Lake George: the mountain does not match one on the map.",
+ "artist_dates": "1823-1900",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

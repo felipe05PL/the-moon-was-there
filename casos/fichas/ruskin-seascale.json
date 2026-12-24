@@ -1,0 +1,101 @@
+{
+ "id": "ruskin-seascale",
+ "wikidata": null,
+ "title": "Seascale",
+ "artist": "John Ruskin",
+ "year_text": "1889.0",
+ "museum": "",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/500/18/wa0006_4118.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "One of Ruskin's very last watercolours, made by the sea at Seascale in 1889. It shows an evening sky but no measurable Sun.",
+ "sky": {
+  "body": "unclear",
+  "light": "sunset",
+  "why_phase": "Sunset-coloured clouds, but the Sun itself does not appear. The brownish dot at upper left looks like a stain (foxing), not a disc."
+ },
+ "source_batch": "V03-diarios",
+ "site": {
+  "place": "Seascale shore, Cumberland",
+  "observer": {
+   "lat": 54.3963,
+   "lon": -3.4852,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title and account of a sunset seen from the coast at Seascale; exact spot unknown",
+  "sources": [
+   {
+    "url": "https://masterart.com/en/artworks/25345/john-ruskin-sunrise",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": null,
+  "horizon_y": 157,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1889-06-01",
+  "end": "1889-08-31",
+  "why": "Ruskin was at Seascale in summer 1889 and was back at Brantwood in August, when he fell ill",
+  "sources": [
+   {
+    "url": "https://www.lancaster.ac.uk/fass/ruskin/eSoV/texts/vol35/vol35pxxxiii.html",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.lancaster.ac.uk/fass/ruskin/eSoV/texts/vol35/vol35pxxxix.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Sea on the left and beach at bottom right suggest a view northwards to north-west along the coast (inference, image squashed)",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No Sun or Moon to date",
+  "Image is a squashed thumbnail",
+  "Diary text for Seascale not found online"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.lancaster.ac.uk/fass/ruskin/eSoV/texts/vol35/vol35pxxxiii.html",
+   "what_it_supports": "summer 1889 stay at Seascale"
+  },
+  {
+   "url": "https://masterart.com/en/artworks/25345/john-ruskin-sunrise",
+   "what_it_supports": "late sunset watercolour at Seascale, 1889"
+  },
+  {
+   "url": "https://www.lancaster.ac.uk/fass/ruskin/eSoV/texts/vol35/vol35pxxxix.html",
+   "what_it_supports": "return to Brantwood August 1889 and illness"
+  }
+ ],
+ "why_undatable": "Ruskin was at Seascale in the summer of 1889, close to the end of his working life. The sheet shows the glow and no Sun.",
+ "artist_dates": "1819-1900",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

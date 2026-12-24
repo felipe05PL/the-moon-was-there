@@ -1,0 +1,110 @@
+{
+ "id": "lees-skaters-duddingston-loch-by-moonlight",
+ "wikidata": "Q119082745",
+ "title": "Skaters, Duddingston Loch by Moonlight",
+ "artist": "Charles Lees",
+ "year_text": "1857",
+ "museum": "The Fleming Collection (FWAF/RF327)",
+ "page_url": "https://flemingcollection.com/collection/search-the-collection/skaters-duddingston-loch-by-moonlight-1857-509",
+ "image": {
+  "local": "datos/img/1280/45/Q119082745.jpg",
+  "commons_file": "Charles Lees (1800-1880) - Skaters, Duddingston Loch by Moonlight - FWAF-RF327 - The Fleming Collection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_Lees_(1800-1880)_-_Skaters,_Duddingston_Loch_by_Moonlight_-_FWAF-RF327_-_The_Fleming_Collection.jpg",
+  "licence": "Public domain",
+  "credit": "The Fleming Collection (FWAF/RF327), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Edinburgh skaters on a frozen loch under a full Moon, composed in the studio. The position of the Moon may well be chosen for effect, so it is a weak case.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Sharp small round disc with a halo of thin cloud, a few stars, reflection on the ice. A castle-like silhouette stands on a snowy hill to its left.",
+  "phase": "full"
+ },
+ "source_batch": "V01-lunas-lugar",
+ "site": {
+  "place": "North shore of Duddingston Loch near the church, looking south",
+  "observer": {
+   "lat": 55.9405,
+   "lon": -3.1492,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The silhouette on the hill is taken to be Craigmillar Castle, which lies south of the loch; assumed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Duddingston_Kirk",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   793
+  ],
+  "target": {
+   "x": 928.8,
+   "y": 276.3
+  },
+  "horizon_y": 480.6,
+  "azimuth": 175,
+  "azimuth_err": 30,
+  "how": "Castle bearing about 163 degrees from the north shore; the Moon is about 95 px to its right",
+  "altitude": 10,
+  "altitude_err": 6
+ },
+ "window": {
+  "start": "1853-12-01",
+  "end": "1857-02-28",
+  "why": "Dated 1857 and shown at the Royal Scottish Academy that year; a canvas of this kind could draw on the winters since his 1854 skating picture. No dated evening is documented",
+  "sources": [
+   {
+    "url": "https://flemingcollection.com/collection/search-the-collection/skaters-duddingston-loch-by-moonlight-1857-509",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Frozen loch, snow, bare trees: mid-winter frost",
+   "source": "https://flemingcollection.com/collection/search-the-collection/skaters-duddingston-loch-by-moonlight-1857-509",
+   "supports": {
+    "months": [
+     12,
+     1,
+     2
+    ],
+    "before": "1857-02-28"
+   },
+   "independent": true
+  },
+  {
+   "text": "Exhibited RSA 1857, no. 111",
+   "source": "https://flemingcollection.com/collection/search-the-collection/skaters-duddingston-loch-by-moonlight-1857-509",
+   "supports": {
+    "before": "1857-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Identification of the castle is assumed",
+  "A low full Moon due south does not sit well with midwinter at this latitude (general knowledge, to be checked by the program)",
+  "No newspaper record of the frost evenings was found"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://flemingcollection.com/collection/search-the-collection/skaters-duddingston-loch-by-moonlight-1857-509",
+   "what_it_supports": "Date, place, Skating Club, exhibition (seen in search result)"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/61161239",
+   "what_it_supports": "Craigmillar Castle coordinates"
+  }
+ ],
+ "why_undatable": "The skaters were composed in the studio. A full Moon as low as this one in the south belongs to June, and there is ice on the loch.",
+ "artist_dates": "1800-1880",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

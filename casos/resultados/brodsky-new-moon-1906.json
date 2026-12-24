@@ -1,0 +1,35 @@
+{
+ "id": "brodsky-new-moon-1906",
+ "computed_at": "2026-12-24T14:15",
+ "constraint": {
+  "lat": 57.73,
+  "lon": 34.47,
+  "start": "1906-01-01",
+  "end": "1906-12-31",
+  "body": "moon",
+  "az": 270,
+  "az_tol": 70,
+  "alt": [
+   0.5,
+   9
+  ],
+  "phase": 42,
+  "phase_tol": 34,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null
+ },
+ "measurement": null,
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "candidates": [],
+ "chance": {
+  "expected_by_chance": 4.67,
+  "basis": "a random angle for the pair"
+ },
+ "years_searched": 1.0,
+ "confidence": "no_match"
+}

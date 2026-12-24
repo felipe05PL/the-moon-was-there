@@ -1,0 +1,110 @@
+{
+ "id": "nash-sunrise-inverness-copse",
+ "wikidata": "Q82568801",
+ "title": "Sunrise, Inverness Copse",
+ "artist": "Paul Nash",
+ "year_text": "1918",
+ "museum": "Imperial War Museum London",
+ "page_url": "https://en.wikipedia.org/wiki/Sunrise,_Inverness_Copse",
+ "image": {
+  "local": "datos/img/1280/01/Q82568801.jpg",
+  "commons_file": "Nash, Paul - Sunrise, Inverness Copse - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Nash,_Paul_-_Sunrise,_Inverness_Copse_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Imperial War Museum London, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A war artist's shattered wood near Ypres under a pale rising Sun. The Sun is more a bitter symbol than a measured observation.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Flat white disc with rays among brown clouds; reads like a Moon but the title says sunrise. Symbolic drawing."
+ },
+ "source_batch": "V03-diarios",
+ "site": {
+  "place": "Inverness Copse, beside the Menin Road east of Ypres",
+  "observer": {
+   "lat": 50.846,
+   "lon": 2.956,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Place from the title; coordinates are an approximation from the description, not from a map source",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.com/wiki/Gheluvelt_Plateau_actions,_July%E2%80%93August_1917",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   911
+  ],
+  "target": {
+   "x": 727.0,
+   "y": 113.0
+  },
+  "horizon_y": 345.0,
+  "azimuth": 90,
+  "azimuth_err": 45,
+  "how": "Only from the title: a sunrise is in the eastern half of the sky. No landmark.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1917-11-01",
+  "end": "1917-12-07",
+  "why": "Nash was back in the Ypres Salient in November 1917; letters from France dated 5 to 27 November. End date assumed.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sunrise,_Inverness_Copse",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.tate.org.uk/art/archive/tga-8313-1/nash-correspondence?page=9",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees are shell-stripped, so no season from leaves",
+   "source": null,
+   "independent": true
+  },
+  {
+   "text": "Drawn up into the finished work in 1918 in England, from a sketch of 1917",
+   "source": "https://en.wikipedia.org/wiki/Sunrise,_Inverness_Copse",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio development in 1918",
+  "Sun height and position are compositional",
+  "No landmarks",
+  "Copse coordinates approximate"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Sunrise,_Inverness_Copse",
+   "what_it_supports": "sketch 1917 at Inverness Copse, developed 1918"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/archive/tga-8313-1/nash-correspondence?page=9",
+   "what_it_supports": "dated letters from France, November 1917"
+  },
+  {
+   "url": "https://en.wikipedia.com/wiki/Gheluvelt_Plateau_actions,_July%E2%80%93August_1917",
+   "what_it_supports": "location of the copse on the Gheluvelt Plateau"
+  }
+ ],
+ "why_undatable": "Nash drew this wood on the Ypres front in November 1917. The Sun over the broken trees is a symbol: he used it again in We Are Making a New World.",
+ "artist_dates": "1889-1946",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

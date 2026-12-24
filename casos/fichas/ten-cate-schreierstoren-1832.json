@@ -1,0 +1,115 @@
+{
+ "id": "ten-cate-schreierstoren-1832",
+ "wikidata": "Q17738869",
+ "title": "The Schreierstoren in Amsterdam by Moonlight",
+ "artist": "Hendrik Gerrit ten Cate",
+ "year_text": "1832",
+ "museum": "Amsterdam Museum|Rijksmuseum|collection Adriaan van der Hoop",
+ "page_url": "https://www.wikidata.org/wiki/Q17738869",
+ "image": {
+  "local": "datos/img/1280/69/Q17738869.jpg",
+  "commons_file": "Hendrik Gerrit ten Cate - De Schreierstoren te Amsterdam bij maanlicht - SA 690 - Amsterdam Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hendrik_Gerrit_ten_Cate_-_De_Schreierstoren_te_Amsterdam_bij_maanlicht_-_SA_690_-_Amsterdam_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "Amsterdam Museum|Rijksmuseum|collection Adriaan van der Hoop, via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "The canal is the Geldersekade, and the round tower at its mouth is the Schreierstoren, which still stands. The canal runs almost due north, so the low Moon on the right is somewhere to the north-east, about 38 degrees from north. At that height, in the five years up to 1832, no bright Moon in Amsterdam came closer to north than 67 degrees. Even in the best years of that half-century it stayed beyond 50. Ten Cate put it there to light the masts.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright disc low at the right, half hidden by the house front, among lit clouds.",
+  "phase": null
+ },
+ "source_batch": "U02-holanda",
+ "site": {
+  "place": "Geldersekade, Amsterdam, south of the Schreierstoren, looking north-north-east towards the IJ",
+  "observer": {
+   "lat": 52.3752,
+   "lon": 4.902,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Schreierstoren on the left of the canal mouth, bridge, ship masts on the IJ behind",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/57859248",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   812,
+   996
+  ],
+  "target": {
+   "x": 685.0,
+   "y": 535.0
+  },
+  "horizon_y": 690.0,
+  "azimuth": 38,
+  "azimuth_err": 22,
+  "how": "Geldersekade runs about 17 deg; tower about 8 deg left of picture centre and Moon about 19 deg right of it (assumed horizontal field about 53 deg)",
+  "altitude": 10,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1828-01-01",
+  "end": "1832-12-31",
+  "why": "Dated 1832; the artist was born and died in Amsterdam so he could see the spot any time before. Start is an assumption.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q17738869",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Tree on the left in full leaf",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Only one landmark",
+  "Moon shape not readable (cut by the house)",
+  "Painters of this school often added the Moon in the studio",
+  "A low Moon this far north only happens in some years and months, which is a useful test of realism"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q17738869",
+   "what_it_supports": "date and collection"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/57859248",
+   "what_it_supports": "tower coordinates"
+  }
+ ],
+ "headline": "A Moon too far north for any year",
+ "artist_dates": "1803-1856",
+ "real_sky": {
+  "ut": "1832-10-15T21:59Z",
+  "lat": 52.3752,
+  "lon": 4.902,
+  "az": 24,
+  "alt": 9,
+  "fov": 60,
+  "ground": "city",
+  "caption": "The real sky on 15 October 1832, looking along the canal as he did. The Moon is as far north as it could be that year at that height, and it is still well outside the picture, to the right."
+ },
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

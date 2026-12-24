@@ -1,0 +1,832 @@
+{
+ "id": "holland-the-port-of-genoa-moonlight",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 44.4,
+  "lon": 8.915,
+  "start": "1851-01-01",
+  "end": "1851-12-31",
+  "body": "moon",
+  "az": 85,
+  "az_tol": 40,
+  "alt": [
+   8,
+   22
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 36,
+ "n_after_clues": 36,
+ "lunations": [
+  [
+   "1851-01-16",
+   "1851-01-17",
+   "1851-01-18"
+  ],
+  [
+   "1851-02-15",
+   "1851-02-16",
+   "1851-02-17"
+  ],
+  [
+   "1851-03-16",
+   "1851-03-17",
+   "1851-03-18"
+  ],
+  [
+   "1851-04-15",
+   "1851-04-16",
+   "1851-04-17"
+  ],
+  [
+   "1851-05-14",
+   "1851-05-15"
+  ],
+  [
+   "1851-08-12",
+   "1851-08-13"
+  ],
+  [
+   "1851-09-08",
+   "1851-09-09",
+   "1851-09-10",
+   "1851-09-11",
+   "1851-09-12"
+  ],
+  [
+   "1851-10-07",
+   "1851-10-08",
+   "1851-10-09",
+   "1851-10-10",
+   "1851-10-11"
+  ],
+  [
+   "1851-11-06",
+   "1851-11-07",
+   "1851-11-08",
+   "1851-11-09",
+   "1851-11-10"
+  ],
+  [
+   "1851-12-06",
+   "1851-12-07",
+   "1851-12-08",
+   "1851-12-09",
+   "1851-12-10"
+  ]
+ ],
+ "runs": [
+  [
+   "1851-01-16",
+   "1851-01-18",
+   3
+  ],
+  [
+   "1851-02-15",
+   "1851-02-17",
+   3
+  ],
+  [
+   "1851-03-16",
+   "1851-03-18",
+   3
+  ],
+  [
+   "1851-04-15",
+   "1851-04-17",
+   3
+  ],
+  [
+   "1851-05-14",
+   "1851-05-15",
+   2
+  ],
+  [
+   "1851-08-12",
+   "1851-08-13",
+   2
+  ],
+  [
+   "1851-09-08",
+   "1851-09-12",
+   5
+  ],
+  [
+   "1851-10-07",
+   "1851-10-11",
+   5
+  ],
+  [
+   "1851-11-06",
+   "1851-11-10",
+   5
+  ],
+  [
+   "1851-12-06",
+   "1851-12-10",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1851-11-09",
+   "date_julian": "1851-10-28",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:34",
+   "az": 83.9,
+   "alt": 14.96,
+   "sun_alt": -23.6,
+   "phase": 189.1,
+   "illum": 0.99,
+   "minutes": 82,
+   "ut_mid": "1851-11-09T18:18Z",
+   "fit": 0.03,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-02-15",
+   "date_julian": "1851-02-03",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:02",
+   "az": 84.9,
+   "alt": 16.78,
+   "sun_alt": -11.4,
+   "phase": 174.3,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1851-02-15T17:56Z",
+   "fit": 0.04,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-01-18",
+   "date_julian": "1851-01-06",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:16",
+   "az": 80.8,
+   "alt": 14.9,
+   "sun_alt": -28.8,
+   "phase": 195.4,
+   "illum": 0.98,
+   "minutes": 82,
+   "ut_mid": "1851-01-18T19:00Z",
+   "fit": 0.09,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-02-16",
+   "date_julian": "1851-02-04",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:18",
+   "az": 89.3,
+   "alt": 15.02,
+   "sun_alt": -23.0,
+   "phase": 189.2,
+   "illum": 0.99,
+   "minutes": 82,
+   "ut_mid": "1851-02-16T19:02Z",
+   "fit": 0.09,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-12-07",
+   "date_julian": "1851-11-25",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:08",
+   "az": 81.9,
+   "alt": 16.03,
+   "sun_alt": -12.1,
+   "phase": 168.8,
+   "illum": 0.99,
+   "minutes": 72,
+   "ut_mid": "1851-12-07T16:58Z",
+   "fit": 0.09,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-11-08",
+   "date_julian": "1851-10-27",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:24",
+   "lmt_end": "19:02",
+   "az": 89.6,
+   "alt": 15.11,
+   "sun_alt": -18.1,
+   "phase": 177.4,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1851-11-08T17:48Z",
+   "fit": 0.1,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-12-06",
+   "date_julian": "1851-11-24",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:32",
+   "az": 89.7,
+   "alt": 18.87,
+   "sun_alt": -9.0,
+   "phase": 156.9,
+   "illum": 0.96,
+   "minutes": 36,
+   "ut_mid": "1851-12-06T16:40Z",
+   "fit": 0.1,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-11-10",
+   "date_julian": "1851-10-29",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:10",
+   "az": 79.2,
+   "alt": 14.93,
+   "sun_alt": -30.3,
+   "phase": 201.0,
+   "illum": 0.97,
+   "minutes": 82,
+   "ut_mid": "1851-11-10T18:54Z",
+   "fit": 0.13,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-01-17",
+   "date_julian": "1851-01-05",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:24",
+   "lmt_end": "19:06",
+   "az": 77.4,
+   "alt": 14.87,
+   "sun_alt": -16.2,
+   "phase": 180.6,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1851-01-17T17:48Z",
+   "fit": 0.17,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-10-11",
+   "date_julian": "1851-09-29",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:32",
+   "az": 93.6,
+   "alt": 15.17,
+   "sun_alt": -26.9,
+   "phase": 197.0,
+   "illum": 0.98,
+   "minutes": 80,
+   "ut_mid": "1851-10-11T19:18Z",
+   "fit": 0.18,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-12-08",
+   "date_julian": "1851-11-26",
+   "lmt_start": "17:28",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:48",
+   "az": 76.9,
+   "alt": 14.93,
+   "sun_alt": -17.9,
+   "phase": 181.0,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1851-12-08T17:32Z",
+   "fit": 0.18,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-01-16",
+   "date_julian": "1851-01-04",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:42",
+   "lmt_end": "17:58",
+   "az": 79.9,
+   "alt": 18.96,
+   "sun_alt": -9.1,
+   "phase": 166.3,
+   "illum": 0.99,
+   "minutes": 36,
+   "ut_mid": "1851-01-16T17:06Z",
+   "fit": 0.19,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-11-07",
+   "date_julian": "1851-10-26",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:36",
+   "az": 95.9,
+   "alt": 15.25,
+   "sun_alt": -13.2,
+   "phase": 165.8,
+   "illum": 0.98,
+   "minutes": 80,
+   "ut_mid": "1851-11-07T17:22Z",
+   "fit": 0.23,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-12-09",
+   "date_julian": "1851-11-27",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:36",
+   "az": 74.6,
+   "alt": 15.02,
+   "sun_alt": -26.4,
+   "phase": 193.7,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1851-12-09T18:20Z",
+   "fit": 0.23,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-12-10",
+   "date_julian": "1851-11-28",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:32",
+   "az": 73.9,
+   "alt": 14.9,
+   "sun_alt": -36.1,
+   "phase": 206.5,
+   "illum": 0.95,
+   "minutes": 86,
+   "ut_mid": "1851-12-10T19:14Z",
+   "fit": 0.24,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-02-17",
+   "date_julian": "1851-02-05",
+   "lmt_start": "20:14",
+   "lmt_mid": "20:56",
+   "lmt_end": "21:36",
+   "az": 96.9,
+   "alt": 15.17,
+   "sun_alt": -36.4,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 84,
+   "ut_mid": "1851-02-17T20:20Z",
+   "fit": 0.25,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-10-10",
+   "date_julian": "1851-09-28",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:08",
+   "az": 100.2,
+   "alt": 15.29,
+   "sun_alt": -22.4,
+   "phase": 185.7,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1851-10-10T18:54Z",
+   "fit": 0.32,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-03-17",
+   "date_julian": "1851-03-05",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:24",
+   "az": 100.8,
+   "alt": 15.32,
+   "sun_alt": -17.3,
+   "phase": 183.4,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1851-03-17T19:08Z",
+   "fit": 0.33,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-11-06",
+   "date_julian": "1851-10-25",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:14",
+   "az": 104.7,
+   "alt": 17.24,
+   "sun_alt": -10.9,
+   "phase": 154.6,
+   "illum": 0.95,
+   "minutes": 58,
+   "ut_mid": "1851-11-06T17:10Z",
+   "fit": 0.37,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-03-16",
+   "date_julian": "1851-03-04",
+   "lmt_start": "18:40",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:04",
+   "az": 97.4,
+   "alt": 19.66,
+   "sun_alt": -8.3,
+   "phase": 168.8,
+   "illum": 0.99,
+   "minutes": 26,
+   "ut_mid": "1851-03-16T18:16Z",
+   "fit": 0.38,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-09-12",
+   "date_julian": "1851-08-31",
+   "lmt_start": "20:20",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:42",
+   "az": 104.8,
+   "alt": 15.22,
+   "sun_alt": -27.3,
+   "phase": 204.9,
+   "illum": 0.95,
+   "minutes": 84,
+   "ut_mid": "1851-09-12T20:26Z",
+   "fit": 0.41,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-10-09",
+   "date_julian": "1851-09-27",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 107.1,
+   "alt": 15.36,
+   "sun_alt": -18.2,
+   "phase": 174.5,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1851-10-09T18:32Z",
+   "fit": 0.46,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-03-18",
+   "date_julian": "1851-03-06",
+   "lmt_start": "20:18",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:44",
+   "az": 109.2,
+   "alt": 15.28,
+   "sun_alt": -29.7,
+   "phase": 198.2,
+   "illum": 0.98,
+   "minutes": 88,
+   "ut_mid": "1851-03-18T20:26Z",
+   "fit": 0.5,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-09-11",
+   "date_julian": "1851-08-30",
+   "lmt_start": "19:58",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:22",
+   "az": 111.5,
+   "alt": 15.14,
+   "sun_alt": -23.7,
+   "phase": 193.8,
+   "illum": 0.99,
+   "minutes": 86,
+   "ut_mid": "1851-09-11T20:04Z",
+   "fit": 0.55,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-04-15",
+   "date_julian": "1851-04-03",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:58",
+   "lmt_end": "20:36",
+   "az": 114.6,
+   "alt": 16.24,
+   "sun_alt": -12.6,
+   "phase": 178.2,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1851-04-15T19:22Z",
+   "fit": 0.59,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-10-08",
+   "date_julian": "1851-09-26",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:28",
+   "az": 113.9,
+   "alt": 15.19,
+   "sun_alt": -14.0,
+   "phase": 163.4,
+   "illum": 0.98,
+   "minutes": 86,
+   "ut_mid": "1851-10-08T18:10Z",
+   "fit": 0.6,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-09-10",
+   "date_julian": "1851-08-29",
+   "lmt_start": "19:36",
+   "lmt_mid": "20:14",
+   "lmt_end": "20:52",
+   "az": 117.4,
+   "alt": 14.34,
+   "sun_alt": -19.4,
+   "phase": 182.7,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1851-09-10T19:38Z",
+   "fit": 0.69,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-04-16",
+   "date_julian": "1851-04-04",
+   "lmt_start": "20:24",
+   "lmt_mid": "20:56",
+   "lmt_end": "21:26",
+   "az": 119.1,
+   "alt": 13.13,
+   "sun_alt": -21.0,
+   "phase": 192.2,
+   "illum": 0.99,
+   "minutes": 64,
+   "ut_mid": "1851-04-16T20:20Z",
+   "fit": 0.75,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-08-13",
+   "date_julian": "1851-08-01",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:36",
+   "lmt_end": "22:02",
+   "az": 119.8,
+   "alt": 12.63,
+   "sun_alt": -21.4,
+   "phase": 201.5,
+   "illum": 0.97,
+   "minutes": 56,
+   "ut_mid": "1851-08-13T21:00Z",
+   "fit": 0.78,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-10-07",
+   "date_julian": "1851-09-25",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:46",
+   "az": 120.9,
+   "alt": 15.27,
+   "sun_alt": -10.1,
+   "phase": 152.4,
+   "illum": 0.94,
+   "minutes": 44,
+   "ut_mid": "1851-10-07T17:50Z",
+   "fit": 0.79,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-09-09",
+   "date_julian": "1851-08-28",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:34",
+   "lmt_end": "19:56",
+   "az": 120.6,
+   "alt": 11.61,
+   "sun_alt": -12.5,
+   "phase": 171.5,
+   "illum": 0.99,
+   "minutes": 46,
+   "ut_mid": "1851-09-09T18:58Z",
+   "fit": 0.82,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-04-17",
+   "date_julian": "1851-04-05",
+   "lmt_start": "21:38",
+   "lmt_mid": "21:52",
+   "lmt_end": "22:04",
+   "az": 122.5,
+   "alt": 10.15,
+   "sun_alt": -27.5,
+   "phase": 205.9,
+   "illum": 0.95,
+   "minutes": 28,
+   "ut_mid": "1851-04-17T21:16Z",
+   "fit": 0.9,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-08-12",
+   "date_julian": "1851-07-31",
+   "lmt_start": "20:42",
+   "lmt_mid": "20:54",
+   "lmt_end": "21:06",
+   "az": 122.5,
+   "alt": 9.98,
+   "sun_alt": -15.9,
+   "phase": 190.3,
+   "illum": 0.99,
+   "minutes": 26,
+   "ut_mid": "1851-08-12T20:18Z",
+   "fit": 0.9,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-05-15",
+   "date_julian": "1851-05-03",
+   "lmt_start": "20:28",
+   "lmt_mid": "20:34",
+   "lmt_end": "20:38",
+   "az": 124.2,
+   "alt": 8.89,
+   "sun_alt": -11.2,
+   "phase": 186.4,
+   "illum": 1.0,
+   "minutes": 12,
+   "ut_mid": "1851-05-15T19:58Z",
+   "fit": 0.96,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-09-08",
+   "date_julian": "1851-08-27",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:00",
+   "az": 124.7,
+   "alt": 10.29,
+   "sun_alt": -6.4,
+   "phase": 160.4,
+   "illum": 0.97,
+   "minutes": 4,
+   "ut_mid": "1851-09-08T18:24Z",
+   "fit": 0.98,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1851-05-14",
+   "date_julian": "1851-05-02",
+   "lmt_start": "19:58",
+   "lmt_mid": "19:58",
+   "lmt_end": "19:58",
+   "az": 125.0,
+   "alt": 14.39,
+   "sun_alt": -6.3,
+   "phase": 173.1,
+   "illum": 1.0,
+   "minutes": 2,
+   "ut_mid": "1851-05-14T19:22Z",
+   "fit": 1.0,
+   "clues_for": [
+    "First visit to Genoa in 1851."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 58,
+  "expected_by_chance": 29.98,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "undatable"
+}

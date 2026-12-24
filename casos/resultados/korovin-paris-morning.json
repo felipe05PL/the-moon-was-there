@@ -1,0 +1,7142 @@
+{
+ "id": "korovin-paris-morning",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 48.871,
+  "lon": 2.333,
+  "start": "1906-01-01",
+  "end": "1906-12-31",
+  "body": "sun",
+  "az": 100,
+  "az_tol": 45,
+  "alt": [
+   0,
+   60
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 365,
+ "n_after_clues": 151,
+ "lunations": [
+  [
+   "1906-01-01",
+   "1906-01-02",
+   "1906-01-03",
+   "1906-01-04",
+   "1906-01-05",
+   "1906-01-06",
+   "1906-01-07",
+   "1906-01-08",
+   "1906-01-09",
+   "1906-01-10",
+   "1906-01-11",
+   "1906-01-12",
+   "1906-01-13",
+   "1906-01-14",
+   "1906-01-15",
+   "1906-01-16",
+   "1906-01-17",
+   "1906-01-18",
+   "1906-01-19",
+   "1906-01-20",
+   "1906-01-21",
+   "1906-01-22",
+   "1906-01-23",
+   "1906-01-24",
+   "1906-01-25",
+   "1906-01-26",
+   "1906-01-27",
+   "1906-01-28",
+   "1906-01-29",
+   "1906-01-30",
+   "1906-01-31",
+   "1906-02-01",
+   "1906-02-02",
+   "1906-02-03",
+   "1906-02-04",
+   "1906-02-05",
+   "1906-02-06",
+   "1906-02-07",
+   "1906-02-08",
+   "1906-02-09",
+   "1906-02-10",
+   "1906-02-11",
+   "1906-02-12",
+   "1906-02-13",
+   "1906-02-14",
+   "1906-02-15",
+   "1906-02-16",
+   "1906-02-17",
+   "1906-02-18",
+   "1906-02-19",
+   "1906-02-20",
+   "1906-02-21",
+   "1906-02-22",
+   "1906-02-23",
+   "1906-02-24",
+   "1906-02-25",
+   "1906-02-26",
+   "1906-02-27",
+   "1906-02-28",
+   "1906-03-01",
+   "1906-03-02",
+   "1906-03-03",
+   "1906-03-04",
+   "1906-03-05",
+   "1906-03-06",
+   "1906-03-07",
+   "1906-03-08",
+   "1906-03-09",
+   "1906-03-10",
+   "1906-03-11",
+   "1906-03-12",
+   "1906-03-13",
+   "1906-03-14",
+   "1906-03-15",
+   "1906-03-16",
+   "1906-03-17",
+   "1906-03-18",
+   "1906-03-19",
+   "1906-03-20",
+   "1906-03-21",
+   "1906-03-22",
+   "1906-03-23",
+   "1906-03-24",
+   "1906-03-25",
+   "1906-03-26",
+   "1906-03-27",
+   "1906-03-28",
+   "1906-03-29",
+   "1906-03-30",
+   "1906-03-31"
+  ],
+  [
+   "1906-11-01",
+   "1906-11-02",
+   "1906-11-03",
+   "1906-11-04",
+   "1906-11-05",
+   "1906-11-06",
+   "1906-11-07",
+   "1906-11-08",
+   "1906-11-09",
+   "1906-11-10",
+   "1906-11-11",
+   "1906-11-12",
+   "1906-11-13",
+   "1906-11-14",
+   "1906-11-15",
+   "1906-11-16",
+   "1906-11-17",
+   "1906-11-18",
+   "1906-11-19",
+   "1906-11-20",
+   "1906-11-21",
+   "1906-11-22",
+   "1906-11-23",
+   "1906-11-24",
+   "1906-11-25",
+   "1906-11-26",
+   "1906-11-27",
+   "1906-11-28",
+   "1906-11-29",
+   "1906-11-30",
+   "1906-12-01",
+   "1906-12-02",
+   "1906-12-03",
+   "1906-12-04",
+   "1906-12-05",
+   "1906-12-06",
+   "1906-12-07",
+   "1906-12-08",
+   "1906-12-09",
+   "1906-12-10",
+   "1906-12-11",
+   "1906-12-12",
+   "1906-12-13",
+   "1906-12-14",
+   "1906-12-15",
+   "1906-12-16",
+   "1906-12-17",
+   "1906-12-18",
+   "1906-12-19",
+   "1906-12-20",
+   "1906-12-21",
+   "1906-12-22",
+   "1906-12-23",
+   "1906-12-24",
+   "1906-12-25",
+   "1906-12-26",
+   "1906-12-27",
+   "1906-12-28",
+   "1906-12-29",
+   "1906-12-30",
+   "1906-12-31"
+  ]
+ ],
+ "runs": [
+  [
+   "1906-01-01",
+   "1906-03-31",
+   90
+  ],
+  [
+   "1906-11-01",
+   "1906-12-31",
+   61
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1906-03-31",
+   "date_julian": "1906-03-18",
+   "lmt_start": "05:44",
+   "lmt_mid": "08:02",
+   "lmt_end": "10:18",
+   "az": 110.5,
+   "alt": 21.9,
+   "sun_alt": 21.9,
+   "phase": 69.6,
+   "illum": 0.33,
+   "minutes": 276,
+   "ut_mid": "1906-03-31T07:52Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-30",
+   "date_julian": "1906-03-17",
+   "lmt_start": "05:46",
+   "lmt_mid": "08:02",
+   "lmt_end": "10:18",
+   "az": 110.7,
+   "alt": 21.55,
+   "sun_alt": 21.5,
+   "phase": 58.7,
+   "illum": 0.24,
+   "minutes": 274,
+   "ut_mid": "1906-03-30T07:52Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-28",
+   "date_julian": "1906-03-15",
+   "lmt_start": "05:50",
+   "lmt_mid": "08:04",
+   "lmt_end": "10:18",
+   "az": 111.5,
+   "alt": 21.15,
+   "sun_alt": 21.1,
+   "phase": 36.9,
+   "illum": 0.1,
+   "minutes": 270,
+   "ut_mid": "1906-03-28T07:54Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-29",
+   "date_julian": "1906-03-16",
+   "lmt_start": "05:48",
+   "lmt_mid": "08:04",
+   "lmt_end": "10:18",
+   "az": 111.3,
+   "alt": 21.5,
+   "sun_alt": 21.5,
+   "phase": 47.8,
+   "illum": 0.16,
+   "minutes": 272,
+   "ut_mid": "1906-03-29T07:54Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-26",
+   "date_julian": "1906-03-13",
+   "lmt_start": "05:56",
+   "lmt_mid": "08:06",
+   "lmt_end": "10:16",
+   "az": 112.3,
+   "alt": 20.74,
+   "sun_alt": 20.7,
+   "phase": 15.0,
+   "illum": 0.02,
+   "minutes": 262,
+   "ut_mid": "1906-03-26T07:56Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-27",
+   "date_julian": "1906-03-14",
+   "lmt_start": "05:52",
+   "lmt_mid": "08:06",
+   "lmt_end": "10:18",
+   "az": 112.1,
+   "alt": 21.1,
+   "sun_alt": 21.1,
+   "phase": 26.0,
+   "illum": 0.05,
+   "minutes": 268,
+   "ut_mid": "1906-03-27T07:56Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-25",
+   "date_julian": "1906-03-12",
+   "lmt_start": "05:58",
+   "lmt_mid": "08:08",
+   "lmt_end": "10:16",
+   "az": 112.9,
+   "alt": 20.69,
+   "sun_alt": 20.7,
+   "phase": 3.8,
+   "illum": 0.0,
+   "minutes": 260,
+   "ut_mid": "1906-03-25T07:58Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-23",
+   "date_julian": "1906-03-10",
+   "lmt_start": "06:02",
+   "lmt_mid": "08:10",
+   "lmt_end": "10:16",
+   "az": 113.7,
+   "alt": 20.27,
+   "sun_alt": 20.3,
+   "phase": 341.0,
+   "illum": 0.03,
+   "minutes": 256,
+   "ut_mid": "1906-03-23T08:00Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-24",
+   "date_julian": "1906-03-11",
+   "lmt_start": "06:00",
+   "lmt_mid": "08:08",
+   "lmt_end": "10:16",
+   "az": 113.1,
+   "alt": 20.33,
+   "sun_alt": 20.3,
+   "phase": 352.5,
+   "illum": 0.0,
+   "minutes": 258,
+   "ut_mid": "1906-03-24T07:58Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-21",
+   "date_julian": "1906-03-08",
+   "lmt_start": "06:06",
+   "lmt_mid": "08:12",
+   "lmt_end": "10:16",
+   "az": 114.5,
+   "alt": 19.85,
+   "sun_alt": 19.9,
+   "phase": 317.6,
+   "illum": 0.13,
+   "minutes": 252,
+   "ut_mid": "1906-03-21T08:02Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-22",
+   "date_julian": "1906-03-09",
+   "lmt_start": "06:04",
+   "lmt_mid": "08:10",
+   "lmt_end": "10:16",
+   "az": 113.9,
+   "alt": 19.91,
+   "sun_alt": 19.9,
+   "phase": 329.4,
+   "illum": 0.07,
+   "minutes": 254,
+   "ut_mid": "1906-03-22T08:00Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-20",
+   "date_julian": "1906-03-07",
+   "lmt_start": "06:08",
+   "lmt_mid": "08:12",
+   "lmt_end": "10:14",
+   "az": 114.7,
+   "alt": 19.49,
+   "sun_alt": 19.5,
+   "phase": 305.6,
+   "illum": 0.21,
+   "minutes": 248,
+   "ut_mid": "1906-03-20T08:02Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-18",
+   "date_julian": "1906-03-05",
+   "lmt_start": "06:12",
+   "lmt_mid": "08:14",
+   "lmt_end": "10:14",
+   "az": 115.5,
+   "alt": 19.07,
+   "sun_alt": 19.1,
+   "phase": 280.7,
+   "illum": 0.41,
+   "minutes": 244,
+   "ut_mid": "1906-03-18T08:04Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-19",
+   "date_julian": "1906-03-06",
+   "lmt_start": "06:10",
+   "lmt_mid": "08:12",
+   "lmt_end": "10:14",
+   "az": 114.9,
+   "alt": 19.13,
+   "sun_alt": 19.1,
+   "phase": 293.3,
+   "illum": 0.3,
+   "minutes": 246,
+   "ut_mid": "1906-03-19T08:02Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-16",
+   "date_julian": "1906-03-03",
+   "lmt_start": "06:16",
+   "lmt_mid": "08:16",
+   "lmt_end": "10:14",
+   "az": 116.3,
+   "alt": 18.64,
+   "sun_alt": 18.6,
+   "phase": 254.8,
+   "illum": 0.63,
+   "minutes": 240,
+   "ut_mid": "1906-03-16T08:06Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-17",
+   "date_julian": "1906-03-04",
+   "lmt_start": "06:14",
+   "lmt_mid": "08:14",
+   "lmt_end": "10:14",
+   "az": 115.7,
+   "alt": 18.71,
+   "sun_alt": 18.7,
+   "phase": 267.9,
+   "illum": 0.52,
+   "minutes": 242,
+   "ut_mid": "1906-03-17T08:04Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-15",
+   "date_julian": "1906-03-02",
+   "lmt_start": "06:18",
+   "lmt_mid": "08:16",
+   "lmt_end": "10:14",
+   "az": 116.5,
+   "alt": 18.28,
+   "sun_alt": 18.3,
+   "phase": 241.4,
+   "illum": 0.74,
+   "minutes": 238,
+   "ut_mid": "1906-03-15T08:06Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-13",
+   "date_julian": "1906-02-28",
+   "lmt_start": "06:22",
+   "lmt_mid": "08:18",
+   "lmt_end": "10:12",
+   "az": 117.3,
+   "alt": 17.86,
+   "sun_alt": 17.9,
+   "phase": 214.1,
+   "illum": 0.91,
+   "minutes": 232,
+   "ut_mid": "1906-03-13T08:08Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-14",
+   "date_julian": "1906-03-01",
+   "lmt_start": "06:20",
+   "lmt_mid": "08:16",
+   "lmt_end": "10:12",
+   "az": 116.7,
+   "alt": 17.92,
+   "sun_alt": 17.9,
+   "phase": 227.8,
+   "illum": 0.84,
+   "minutes": 234,
+   "ut_mid": "1906-03-14T08:06Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-11",
+   "date_julian": "1906-02-26",
+   "lmt_start": "06:26",
+   "lmt_mid": "08:20",
+   "lmt_end": "10:12",
+   "az": 118.1,
+   "alt": 17.44,
+   "sun_alt": 17.4,
+   "phase": 186.7,
+   "illum": 1.0,
+   "minutes": 228,
+   "ut_mid": "1906-03-11T08:10Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-12",
+   "date_julian": "1906-02-27",
+   "lmt_start": "06:24",
+   "lmt_mid": "08:18",
+   "lmt_end": "10:12",
+   "az": 117.4,
+   "alt": 17.5,
+   "sun_alt": 17.5,
+   "phase": 200.3,
+   "illum": 0.97,
+   "minutes": 230,
+   "ut_mid": "1906-03-12T08:08Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-10",
+   "date_julian": "1906-02-25",
+   "lmt_start": "06:28",
+   "lmt_mid": "08:20",
+   "lmt_end": "10:12",
+   "az": 118.2,
+   "alt": 17.08,
+   "sun_alt": 17.1,
+   "phase": 173.3,
+   "illum": 1.0,
+   "minutes": 226,
+   "ut_mid": "1906-03-10T08:10Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-08",
+   "date_julian": "1906-02-23",
+   "lmt_start": "06:32",
+   "lmt_mid": "08:22",
+   "lmt_end": "10:10",
+   "az": 119.0,
+   "alt": 16.66,
+   "sun_alt": 16.7,
+   "phase": 147.5,
+   "illum": 0.92,
+   "minutes": 220,
+   "ut_mid": "1906-03-08T08:12Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-09",
+   "date_julian": "1906-02-24",
+   "lmt_start": "06:30",
+   "lmt_mid": "08:20",
+   "lmt_end": "10:10",
+   "az": 118.4,
+   "alt": 16.73,
+   "sun_alt": 16.7,
+   "phase": 160.2,
+   "illum": 0.97,
+   "minutes": 222,
+   "ut_mid": "1906-03-09T08:10Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-06",
+   "date_julian": "1906-02-21",
+   "lmt_start": "06:36",
+   "lmt_mid": "08:24",
+   "lmt_end": "10:10",
+   "az": 119.8,
+   "alt": 16.25,
+   "sun_alt": 16.3,
+   "phase": 123.3,
+   "illum": 0.77,
+   "minutes": 216,
+   "ut_mid": "1906-03-06T08:14Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-07",
+   "date_julian": "1906-02-22",
+   "lmt_start": "06:34",
+   "lmt_mid": "08:22",
+   "lmt_end": "10:10",
+   "az": 119.2,
+   "alt": 16.31,
+   "sun_alt": 16.3,
+   "phase": 135.2,
+   "illum": 0.85,
+   "minutes": 218,
+   "ut_mid": "1906-03-07T08:12Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-05",
+   "date_julian": "1906-02-20",
+   "lmt_start": "06:38",
+   "lmt_mid": "08:24",
+   "lmt_end": "10:10",
+   "az": 120.0,
+   "alt": 15.9,
+   "sun_alt": 15.9,
+   "phase": 111.8,
+   "illum": 0.69,
+   "minutes": 214,
+   "ut_mid": "1906-03-05T08:14Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-03",
+   "date_julian": "1906-02-18",
+   "lmt_start": "06:42",
+   "lmt_mid": "08:26",
+   "lmt_end": "10:08",
+   "az": 120.8,
+   "alt": 15.5,
+   "sun_alt": 15.5,
+   "phase": 89.5,
+   "illum": 0.5,
+   "minutes": 208,
+   "ut_mid": "1906-03-03T08:16Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-04",
+   "date_julian": "1906-02-19",
+   "lmt_start": "06:40",
+   "lmt_mid": "08:24",
+   "lmt_end": "10:08",
+   "az": 120.2,
+   "alt": 15.56,
+   "sun_alt": 15.6,
+   "phase": 100.5,
+   "illum": 0.59,
+   "minutes": 210,
+   "ut_mid": "1906-03-04T08:14Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-02",
+   "date_julian": "1906-02-17",
+   "lmt_start": "06:44",
+   "lmt_mid": "08:26",
+   "lmt_end": "10:08",
+   "az": 121.0,
+   "alt": 15.16,
+   "sun_alt": 15.2,
+   "phase": 78.5,
+   "illum": 0.4,
+   "minutes": 206,
+   "ut_mid": "1906-03-02T08:16Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-01",
+   "date_julian": "1906-02-16",
+   "lmt_start": "06:46",
+   "lmt_mid": "08:28",
+   "lmt_end": "10:08",
+   "az": 121.6,
+   "alt": 15.1,
+   "sun_alt": 15.1,
+   "phase": 67.7,
+   "illum": 0.31,
+   "minutes": 204,
+   "ut_mid": "1906-03-01T08:18Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-28",
+   "date_julian": "1906-02-15",
+   "lmt_start": "06:48",
+   "lmt_mid": "08:28",
+   "lmt_end": "10:08",
+   "az": 121.7,
+   "alt": 14.76,
+   "sun_alt": 14.8,
+   "phase": 56.8,
+   "illum": 0.23,
+   "minutes": 202,
+   "ut_mid": "1906-02-28T08:18Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-26",
+   "date_julian": "1906-02-13",
+   "lmt_start": "06:52",
+   "lmt_mid": "08:30",
+   "lmt_end": "10:06",
+   "az": 122.5,
+   "alt": 14.38,
+   "sun_alt": 14.4,
+   "phase": 34.7,
+   "illum": 0.09,
+   "minutes": 196,
+   "ut_mid": "1906-02-26T08:20Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-27",
+   "date_julian": "1906-02-14",
+   "lmt_start": "06:50",
+   "lmt_mid": "08:28",
+   "lmt_end": "10:06",
+   "az": 121.9,
+   "alt": 14.43,
+   "sun_alt": 14.4,
+   "phase": 45.8,
+   "illum": 0.15,
+   "minutes": 198,
+   "ut_mid": "1906-02-27T08:18Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-25",
+   "date_julian": "1906-02-12",
+   "lmt_start": "06:54",
+   "lmt_mid": "08:30",
+   "lmt_end": "10:06",
+   "az": 122.7,
+   "alt": 14.05,
+   "sun_alt": 14.1,
+   "phase": 23.4,
+   "illum": 0.04,
+   "minutes": 194,
+   "ut_mid": "1906-02-25T08:20Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-23",
+   "date_julian": "1906-02-10",
+   "lmt_start": "06:58",
+   "lmt_mid": "08:32",
+   "lmt_end": "10:04",
+   "az": 123.5,
+   "alt": 13.68,
+   "sun_alt": 13.7,
+   "phase": 0.2,
+   "illum": 0.0,
+   "minutes": 188,
+   "ut_mid": "1906-02-23T08:22Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-24",
+   "date_julian": "1906-02-11",
+   "lmt_start": "06:56",
+   "lmt_mid": "08:32",
+   "lmt_end": "10:06",
+   "az": 123.3,
+   "alt": 14.0,
+   "sun_alt": 14.0,
+   "phase": 11.9,
+   "illum": 0.01,
+   "minutes": 192,
+   "ut_mid": "1906-02-24T08:22Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-22",
+   "date_julian": "1906-02-09",
+   "lmt_start": "07:00",
+   "lmt_mid": "08:32",
+   "lmt_end": "10:04",
+   "az": 123.7,
+   "alt": 13.36,
+   "sun_alt": 13.4,
+   "phase": 348.2,
+   "illum": 0.01,
+   "minutes": 186,
+   "ut_mid": "1906-02-22T08:22Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-21",
+   "date_julian": "1906-02-08",
+   "lmt_start": "07:02",
+   "lmt_mid": "08:34",
+   "lmt_end": "10:04",
+   "az": 124.3,
+   "alt": 13.32,
+   "sun_alt": 13.3,
+   "phase": 336.1,
+   "illum": 0.04,
+   "minutes": 184,
+   "ut_mid": "1906-02-21T08:24Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-20",
+   "date_julian": "1906-02-07",
+   "lmt_start": "07:04",
+   "lmt_mid": "08:34",
+   "lmt_end": "10:04",
+   "az": 124.5,
+   "alt": 13.01,
+   "sun_alt": 13.0,
+   "phase": 323.7,
+   "illum": 0.1,
+   "minutes": 182,
+   "ut_mid": "1906-02-20T08:24Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-18",
+   "date_julian": "1906-02-05",
+   "lmt_start": "07:08",
+   "lmt_mid": "08:36",
+   "lmt_end": "10:02",
+   "az": 125.2,
+   "alt": 12.66,
+   "sun_alt": 12.7,
+   "phase": 298.3,
+   "illum": 0.26,
+   "minutes": 176,
+   "ut_mid": "1906-02-18T08:26Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-19",
+   "date_julian": "1906-02-06",
+   "lmt_start": "07:06",
+   "lmt_mid": "08:34",
+   "lmt_end": "10:02",
+   "az": 124.6,
+   "alt": 12.7,
+   "sun_alt": 12.7,
+   "phase": 311.0,
+   "illum": 0.17,
+   "minutes": 178,
+   "ut_mid": "1906-02-19T08:24Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-17",
+   "date_julian": "1906-02-04",
+   "lmt_start": "07:10",
+   "lmt_mid": "08:36",
+   "lmt_end": "10:02",
+   "az": 125.4,
+   "alt": 12.37,
+   "sun_alt": 12.4,
+   "phase": 285.3,
+   "illum": 0.37,
+   "minutes": 174,
+   "ut_mid": "1906-02-17T08:26Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-15",
+   "date_julian": "1906-02-02",
+   "lmt_start": "07:12",
+   "lmt_mid": "08:36",
+   "lmt_end": "10:00",
+   "az": 125.8,
+   "alt": 11.78,
+   "sun_alt": 11.8,
+   "phase": 259.0,
+   "illum": 0.6,
+   "minutes": 170,
+   "ut_mid": "1906-02-15T08:26Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-16",
+   "date_julian": "1906-02-03",
+   "lmt_start": "07:12",
+   "lmt_mid": "08:38",
+   "lmt_end": "10:02",
+   "az": 126.0,
+   "alt": 12.34,
+   "sun_alt": 12.3,
+   "phase": 272.2,
+   "illum": 0.48,
+   "minutes": 172,
+   "ut_mid": "1906-02-16T08:28Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-14",
+   "date_julian": "1906-02-01",
+   "lmt_start": "07:14",
+   "lmt_mid": "08:38",
+   "lmt_end": "10:00",
+   "az": 126.4,
+   "alt": 11.76,
+   "sun_alt": 11.8,
+   "phase": 245.8,
+   "illum": 0.71,
+   "minutes": 168,
+   "ut_mid": "1906-02-14T08:28Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-12",
+   "date_julian": "1906-01-30",
+   "lmt_start": "07:18",
+   "lmt_mid": "08:38",
+   "lmt_end": "09:58",
+   "az": 126.8,
+   "alt": 11.19,
+   "sun_alt": 11.2,
+   "phase": 219.3,
+   "illum": 0.89,
+   "minutes": 162,
+   "ut_mid": "1906-02-12T08:28Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-13",
+   "date_julian": "1906-01-31",
+   "lmt_start": "07:16",
+   "lmt_mid": "08:38",
+   "lmt_end": "10:00",
+   "az": 126.6,
+   "alt": 11.47,
+   "sun_alt": 11.5,
+   "phase": 232.5,
+   "illum": 0.8,
+   "minutes": 166,
+   "ut_mid": "1906-02-13T08:28Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-11",
+   "date_julian": "1906-01-29",
+   "lmt_start": "07:20",
+   "lmt_mid": "08:40",
+   "lmt_end": "09:58",
+   "az": 127.3,
+   "alt": 11.18,
+   "sun_alt": 11.2,
+   "phase": 206.1,
+   "illum": 0.95,
+   "minutes": 160,
+   "ut_mid": "1906-02-11T08:30Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-01",
+   "date_julian": "1906-10-19",
+   "lmt_start": "06:48",
+   "lmt_mid": "08:08",
+   "lmt_end": "09:28",
+   "az": 127.0,
+   "alt": 11.09,
+   "sun_alt": 11.1,
+   "phase": 181.5,
+   "illum": 1.0,
+   "minutes": 162,
+   "ut_mid": "1906-11-01T07:58Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-02",
+   "date_julian": "1906-10-20",
+   "lmt_start": "06:50",
+   "lmt_mid": "08:10",
+   "lmt_end": "09:28",
+   "az": 127.6,
+   "alt": 11.09,
+   "sun_alt": 11.1,
+   "phase": 192.6,
+   "illum": 0.99,
+   "minutes": 160,
+   "ut_mid": "1906-11-02T08:00Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-09",
+   "date_julian": "1906-01-27",
+   "lmt_start": "07:22",
+   "lmt_mid": "08:40",
+   "lmt_end": "09:58",
+   "az": 127.7,
+   "alt": 10.65,
+   "sun_alt": 10.6,
+   "phase": 180.4,
+   "illum": 1.0,
+   "minutes": 158,
+   "ut_mid": "1906-02-09T08:30Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-10",
+   "date_julian": "1906-01-28",
+   "lmt_start": "07:22",
+   "lmt_mid": "08:40",
+   "lmt_end": "09:58",
+   "az": 127.5,
+   "alt": 10.91,
+   "sun_alt": 10.9,
+   "phase": 193.1,
+   "illum": 0.99,
+   "minutes": 158,
+   "ut_mid": "1906-02-10T08:30Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-03",
+   "date_julian": "1906-10-21",
+   "lmt_start": "06:52",
+   "lmt_mid": "08:10",
+   "lmt_end": "09:26",
+   "az": 127.8,
+   "alt": 10.82,
+   "sun_alt": 10.8,
+   "phase": 203.5,
+   "illum": 0.96,
+   "minutes": 156,
+   "ut_mid": "1906-11-03T08:00Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-08",
+   "date_julian": "1906-01-26",
+   "lmt_start": "07:24",
+   "lmt_mid": "08:40",
+   "lmt_end": "09:56",
+   "az": 127.9,
+   "alt": 10.39,
+   "sun_alt": 10.4,
+   "phase": 167.9,
+   "illum": 0.99,
+   "minutes": 154,
+   "ut_mid": "1906-02-08T08:30Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-04",
+   "date_julian": "1906-10-22",
+   "lmt_start": "06:52",
+   "lmt_mid": "08:10",
+   "lmt_end": "09:26",
+   "az": 128.0,
+   "alt": 10.56,
+   "sun_alt": 10.6,
+   "phase": 214.4,
+   "illum": 0.91,
+   "minutes": 156,
+   "ut_mid": "1906-11-04T08:00Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-05",
+   "date_julian": "1906-10-23",
+   "lmt_start": "06:54",
+   "lmt_mid": "08:10",
+   "lmt_end": "09:26",
+   "az": 128.1,
+   "alt": 10.3,
+   "sun_alt": 10.3,
+   "phase": 225.2,
+   "illum": 0.85,
+   "minutes": 154,
+   "ut_mid": "1906-11-05T08:00Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-06",
+   "date_julian": "1906-01-24",
+   "lmt_start": "07:28",
+   "lmt_mid": "08:42",
+   "lmt_end": "09:56",
+   "az": 128.7,
+   "alt": 10.14,
+   "sun_alt": 10.1,
+   "phase": 143.9,
+   "illum": 0.9,
+   "minutes": 150,
+   "ut_mid": "1906-02-06T08:32Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-07",
+   "date_julian": "1906-01-25",
+   "lmt_start": "07:26",
+   "lmt_mid": "08:42",
+   "lmt_end": "09:56",
+   "az": 128.5,
+   "alt": 10.39,
+   "sun_alt": 10.4,
+   "phase": 155.8,
+   "illum": 0.96,
+   "minutes": 152,
+   "ut_mid": "1906-02-07T08:32Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-06",
+   "date_julian": "1906-10-24",
+   "lmt_start": "06:56",
+   "lmt_mid": "08:12",
+   "lmt_end": "09:26",
+   "az": 128.7,
+   "alt": 10.3,
+   "sun_alt": 10.3,
+   "phase": 236.0,
+   "illum": 0.78,
+   "minutes": 152,
+   "ut_mid": "1906-11-06T08:02Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-04",
+   "date_julian": "1906-01-22",
+   "lmt_start": "07:30",
+   "lmt_mid": "08:42",
+   "lmt_end": "09:54",
+   "az": 129.0,
+   "alt": 9.66,
+   "sun_alt": 9.7,
+   "phase": 121.1,
+   "illum": 0.76,
+   "minutes": 146,
+   "ut_mid": "1906-02-04T08:32Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-05",
+   "date_julian": "1906-01-23",
+   "lmt_start": "07:28",
+   "lmt_mid": "08:42",
+   "lmt_end": "09:54",
+   "az": 128.8,
+   "alt": 9.9,
+   "sun_alt": 9.9,
+   "phase": 132.4,
+   "illum": 0.84,
+   "minutes": 148,
+   "ut_mid": "1906-02-05T08:32Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-07",
+   "date_julian": "1906-10-25",
+   "lmt_start": "06:58",
+   "lmt_mid": "08:12",
+   "lmt_end": "09:24",
+   "az": 128.9,
+   "alt": 10.04,
+   "sun_alt": 10.0,
+   "phase": 246.9,
+   "illum": 0.7,
+   "minutes": 148,
+   "ut_mid": "1906-11-07T08:02Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-08",
+   "date_julian": "1906-10-26",
+   "lmt_start": "07:00",
+   "lmt_mid": "08:12",
+   "lmt_end": "09:24",
+   "az": 129.0,
+   "alt": 9.78,
+   "sun_alt": 9.8,
+   "phase": 257.9,
+   "illum": 0.6,
+   "minutes": 146,
+   "ut_mid": "1906-11-08T08:02Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-03",
+   "date_julian": "1906-01-21",
+   "lmt_start": "07:32",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:54",
+   "az": 129.6,
+   "alt": 9.68,
+   "sun_alt": 9.7,
+   "phase": 110.0,
+   "illum": 0.67,
+   "minutes": 144,
+   "ut_mid": "1906-02-03T08:34Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-09",
+   "date_julian": "1906-10-27",
+   "lmt_start": "07:00",
+   "lmt_mid": "08:12",
+   "lmt_end": "09:24",
+   "az": 129.2,
+   "alt": 9.53,
+   "sun_alt": 9.5,
+   "phase": 269.2,
+   "illum": 0.51,
+   "minutes": 146,
+   "ut_mid": "1906-11-09T08:02Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-10",
+   "date_julian": "1906-10-28",
+   "lmt_start": "07:02",
+   "lmt_mid": "08:14",
+   "lmt_end": "09:24",
+   "az": 129.7,
+   "alt": 9.53,
+   "sun_alt": 9.5,
+   "phase": 280.8,
+   "illum": 0.41,
+   "minutes": 144,
+   "ut_mid": "1906-11-10T08:04Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-01",
+   "date_julian": "1906-01-19",
+   "lmt_start": "07:34",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:52",
+   "az": 130.0,
+   "alt": 9.23,
+   "sun_alt": 9.2,
+   "phase": 88.2,
+   "illum": 0.48,
+   "minutes": 140,
+   "ut_mid": "1906-02-01T08:34Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-02",
+   "date_julian": "1906-01-20",
+   "lmt_start": "07:34",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:52",
+   "az": 129.8,
+   "alt": 9.46,
+   "sun_alt": 9.5,
+   "phase": 99.1,
+   "illum": 0.58,
+   "minutes": 140,
+   "ut_mid": "1906-02-02T08:34Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-11",
+   "date_julian": "1906-10-29",
+   "lmt_start": "07:04",
+   "lmt_mid": "08:14",
+   "lmt_end": "09:22",
+   "az": 129.8,
+   "alt": 9.28,
+   "sun_alt": 9.3,
+   "phase": 292.8,
+   "illum": 0.31,
+   "minutes": 140,
+   "ut_mid": "1906-11-11T08:04Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-12",
+   "date_julian": "1906-10-30",
+   "lmt_start": "07:06",
+   "lmt_mid": "08:14",
+   "lmt_end": "09:22",
+   "az": 130.0,
+   "alt": 9.03,
+   "sun_alt": 9.0,
+   "phase": 305.2,
+   "illum": 0.21,
+   "minutes": 138,
+   "ut_mid": "1906-11-12T08:04Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-30",
+   "date_julian": "1906-01-17",
+   "lmt_start": "07:38",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:50",
+   "az": 130.3,
+   "alt": 8.81,
+   "sun_alt": 8.8,
+   "phase": 66.4,
+   "illum": 0.3,
+   "minutes": 134,
+   "ut_mid": "1906-01-30T08:34Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-31",
+   "date_julian": "1906-01-18",
+   "lmt_start": "07:36",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:52",
+   "az": 130.2,
+   "alt": 9.02,
+   "sun_alt": 9.0,
+   "phase": 77.4,
+   "illum": 0.39,
+   "minutes": 138,
+   "ut_mid": "1906-01-31T08:34Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-13",
+   "date_julian": "1906-10-31",
+   "lmt_start": "07:08",
+   "lmt_mid": "08:16",
+   "lmt_end": "09:22",
+   "az": 130.5,
+   "alt": 9.03,
+   "sun_alt": 9.0,
+   "phase": 318.2,
+   "illum": 0.13,
+   "minutes": 136,
+   "ut_mid": "1906-11-13T08:06Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-28",
+   "date_julian": "1906-01-15",
+   "lmt_start": "07:40",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:50",
+   "az": 131.1,
+   "alt": 8.66,
+   "sun_alt": 8.7,
+   "phase": 43.9,
+   "illum": 0.14,
+   "minutes": 132,
+   "ut_mid": "1906-01-28T08:36Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-29",
+   "date_julian": "1906-01-16",
+   "lmt_start": "07:38",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:50",
+   "az": 130.5,
+   "alt": 8.61,
+   "sun_alt": 8.6,
+   "phase": 55.3,
+   "illum": 0.22,
+   "minutes": 134,
+   "ut_mid": "1906-01-29T08:34Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-14",
+   "date_julian": "1906-11-01",
+   "lmt_start": "07:08",
+   "lmt_mid": "08:16",
+   "lmt_end": "09:22",
+   "az": 130.6,
+   "alt": 8.79,
+   "sun_alt": 8.8,
+   "phase": 331.7,
+   "illum": 0.06,
+   "minutes": 136,
+   "ut_mid": "1906-11-14T08:06Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-15",
+   "date_julian": "1906-11-02",
+   "lmt_start": "07:10",
+   "lmt_mid": "08:16",
+   "lmt_end": "09:22",
+   "az": 130.7,
+   "alt": 8.55,
+   "sun_alt": 8.6,
+   "phase": 345.6,
+   "illum": 0.02,
+   "minutes": 134,
+   "ut_mid": "1906-11-15T08:06Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-27",
+   "date_julian": "1906-01-14",
+   "lmt_start": "07:40",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:48",
+   "az": 130.9,
+   "alt": 8.22,
+   "sun_alt": 8.2,
+   "phase": 32.3,
+   "illum": 0.08,
+   "minutes": 130,
+   "ut_mid": "1906-01-27T08:34Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-16",
+   "date_julian": "1906-11-03",
+   "lmt_start": "07:12",
+   "lmt_mid": "08:18",
+   "lmt_end": "09:22",
+   "az": 131.2,
+   "alt": 8.56,
+   "sun_alt": 8.6,
+   "phase": 359.7,
+   "illum": 0.0,
+   "minutes": 132,
+   "ut_mid": "1906-11-16T08:08Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-17",
+   "date_julian": "1906-11-04",
+   "lmt_start": "07:14",
+   "lmt_mid": "08:18",
+   "lmt_end": "09:20",
+   "az": 131.3,
+   "alt": 8.32,
+   "sun_alt": 8.3,
+   "phase": 14.0,
+   "illum": 0.01,
+   "minutes": 128,
+   "ut_mid": "1906-11-17T08:08Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-24",
+   "date_julian": "1906-01-11",
+   "lmt_start": "07:44",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:46",
+   "az": 131.8,
+   "alt": 7.93,
+   "sun_alt": 7.9,
+   "phase": 355.5,
+   "illum": 0.0,
+   "minutes": 124,
+   "ut_mid": "1906-01-24T08:36Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-25",
+   "date_julian": "1906-01-12",
+   "lmt_start": "07:44",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:48",
+   "az": 131.6,
+   "alt": 8.1,
+   "sun_alt": 8.1,
+   "phase": 8.1,
+   "illum": 0.0,
+   "minutes": 126,
+   "ut_mid": "1906-01-25T08:36Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-26",
+   "date_julian": "1906-01-13",
+   "lmt_start": "07:42",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:48",
+   "az": 131.5,
+   "alt": 8.28,
+   "sun_alt": 8.3,
+   "phase": 20.4,
+   "illum": 0.03,
+   "minutes": 128,
+   "ut_mid": "1906-01-26T08:36Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-18",
+   "date_julian": "1906-11-05",
+   "lmt_start": "07:16",
+   "lmt_mid": "08:18",
+   "lmt_end": "09:20",
+   "az": 131.4,
+   "alt": 8.09,
+   "sun_alt": 8.1,
+   "phase": 28.1,
+   "illum": 0.06,
+   "minutes": 126,
+   "ut_mid": "1906-11-18T08:08Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-19",
+   "date_julian": "1906-11-06",
+   "lmt_start": "07:16",
+   "lmt_mid": "08:18",
+   "lmt_end": "09:20",
+   "az": 131.5,
+   "alt": 7.87,
+   "sun_alt": 7.9,
+   "phase": 42.1,
+   "illum": 0.13,
+   "minutes": 126,
+   "ut_mid": "1906-11-19T08:08Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-22",
+   "date_julian": "1906-01-09",
+   "lmt_start": "07:46",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:46",
+   "az": 132.2,
+   "alt": 7.6,
+   "sun_alt": 7.6,
+   "phase": 329.5,
+   "illum": 0.07,
+   "minutes": 122,
+   "ut_mid": "1906-01-22T08:36Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-23",
+   "date_julian": "1906-01-10",
+   "lmt_start": "07:46",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:46",
+   "az": 132.0,
+   "alt": 7.76,
+   "sun_alt": 7.8,
+   "phase": 342.6,
+   "illum": 0.02,
+   "minutes": 122,
+   "ut_mid": "1906-01-23T08:36Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-20",
+   "date_julian": "1906-11-07",
+   "lmt_start": "07:18",
+   "lmt_mid": "08:20",
+   "lmt_end": "09:20",
+   "az": 132.0,
+   "alt": 7.88,
+   "sun_alt": 7.9,
+   "phase": 55.6,
+   "illum": 0.22,
+   "minutes": 124,
+   "ut_mid": "1906-11-20T08:10Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-21",
+   "date_julian": "1906-11-08",
+   "lmt_start": "07:20",
+   "lmt_mid": "08:20",
+   "lmt_end": "09:20",
+   "az": 132.1,
+   "alt": 7.66,
+   "sun_alt": 7.7,
+   "phase": 68.8,
+   "illum": 0.32,
+   "minutes": 122,
+   "ut_mid": "1906-11-21T08:10Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-20",
+   "date_julian": "1906-01-07",
+   "lmt_start": "07:48",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:44",
+   "az": 132.5,
+   "alt": 7.3,
+   "sun_alt": 7.3,
+   "phase": 303.0,
+   "illum": 0.23,
+   "minutes": 118,
+   "ut_mid": "1906-01-20T08:36Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-21",
+   "date_julian": "1906-01-08",
+   "lmt_start": "07:48",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:44",
+   "az": 132.3,
+   "alt": 7.45,
+   "sun_alt": 7.4,
+   "phase": 316.3,
+   "illum": 0.14,
+   "minutes": 118,
+   "ut_mid": "1906-01-21T08:36Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-22",
+   "date_julian": "1906-11-09",
+   "lmt_start": "07:22",
+   "lmt_mid": "08:22",
+   "lmt_end": "09:20",
+   "az": 132.5,
+   "alt": 7.68,
+   "sun_alt": 7.7,
+   "phase": 81.5,
+   "illum": 0.43,
+   "minutes": 120,
+   "ut_mid": "1906-11-22T08:12Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-23",
+   "date_julian": "1906-11-10",
+   "lmt_start": "07:22",
+   "lmt_mid": "08:22",
+   "lmt_end": "09:20",
+   "az": 132.6,
+   "alt": 7.47,
+   "sun_alt": 7.5,
+   "phase": 93.8,
+   "illum": 0.53,
+   "minutes": 120,
+   "ut_mid": "1906-11-23T08:12Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-24",
+   "date_julian": "1906-11-11",
+   "lmt_start": "07:24",
+   "lmt_mid": "08:22",
+   "lmt_end": "09:20",
+   "az": 132.6,
+   "alt": 7.26,
+   "sun_alt": 7.3,
+   "phase": 105.8,
+   "illum": 0.64,
+   "minutes": 118,
+   "ut_mid": "1906-11-24T08:12Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-17",
+   "date_julian": "1906-01-04",
+   "lmt_start": "07:50",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:42",
+   "az": 133.0,
+   "alt": 6.91,
+   "sun_alt": 6.9,
+   "phase": 263.3,
+   "illum": 0.56,
+   "minutes": 114,
+   "ut_mid": "1906-01-17T08:36Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-18",
+   "date_julian": "1906-01-05",
+   "lmt_start": "07:50",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:42",
+   "az": 132.8,
+   "alt": 7.03,
+   "sun_alt": 7.0,
+   "phase": 276.5,
+   "illum": 0.44,
+   "minutes": 114,
+   "ut_mid": "1906-01-18T08:36Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-19",
+   "date_julian": "1906-01-06",
+   "lmt_start": "07:48",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:44",
+   "az": 132.7,
+   "alt": 7.16,
+   "sun_alt": 7.2,
+   "phase": 289.7,
+   "illum": 0.33,
+   "minutes": 118,
+   "ut_mid": "1906-01-19T08:36Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-25",
+   "date_julian": "1906-11-12",
+   "lmt_start": "07:26",
+   "lmt_mid": "08:24",
+   "lmt_end": "09:20",
+   "az": 133.1,
+   "alt": 7.29,
+   "sun_alt": 7.3,
+   "phase": 117.5,
+   "illum": 0.73,
+   "minutes": 116,
+   "ut_mid": "1906-11-25T08:14Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-26",
+   "date_julian": "1906-11-13",
+   "lmt_start": "07:28",
+   "lmt_mid": "08:24",
+   "lmt_end": "09:20",
+   "az": 133.1,
+   "alt": 7.09,
+   "sun_alt": 7.1,
+   "phase": 129.0,
+   "illum": 0.81,
+   "minutes": 114,
+   "ut_mid": "1906-11-26T08:14Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-15",
+   "date_julian": "1906-01-02",
+   "lmt_start": "07:52",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:40",
+   "az": 133.3,
+   "alt": 6.67,
+   "sun_alt": 6.7,
+   "phase": 237.5,
+   "illum": 0.77,
+   "minutes": 110,
+   "ut_mid": "1906-01-15T08:36Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-16",
+   "date_julian": "1906-01-03",
+   "lmt_start": "07:52",
+   "lmt_mid": "08:48",
+   "lmt_end": "09:42",
+   "az": 133.6,
+   "alt": 7.02,
+   "sun_alt": 7.0,
+   "phase": 250.4,
+   "illum": 0.67,
+   "minutes": 112,
+   "ut_mid": "1906-01-16T08:38Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-27",
+   "date_julian": "1906-11-14",
+   "lmt_start": "07:28",
+   "lmt_mid": "08:24",
+   "lmt_end": "09:20",
+   "az": 133.2,
+   "alt": 6.89,
+   "sun_alt": 6.9,
+   "phase": 140.2,
+   "illum": 0.88,
+   "minutes": 114,
+   "ut_mid": "1906-11-27T08:14Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-28",
+   "date_julian": "1906-11-15",
+   "lmt_start": "07:30",
+   "lmt_mid": "08:26",
+   "lmt_end": "09:20",
+   "az": 133.6,
+   "alt": 6.93,
+   "sun_alt": 6.9,
+   "phase": 151.3,
+   "illum": 0.94,
+   "minutes": 112,
+   "ut_mid": "1906-11-28T08:16Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-11",
+   "date_julian": "1905-12-29",
+   "lmt_start": "07:54",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:38",
+   "az": 134.0,
+   "alt": 6.29,
+   "sun_alt": 6.3,
+   "phase": 188.0,
+   "illum": 1.0,
+   "minutes": 106,
+   "ut_mid": "1906-01-11T08:36Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-12",
+   "date_julian": "1905-12-30",
+   "lmt_start": "07:54",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:38",
+   "az": 133.8,
+   "alt": 6.38,
+   "sun_alt": 6.4,
+   "phase": 200.1,
+   "illum": 0.97,
+   "minutes": 106,
+   "ut_mid": "1906-01-12T08:36Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-13",
+   "date_julian": "1905-12-31",
+   "lmt_start": "07:54",
+   "lmt_mid": "08:48",
+   "lmt_end": "09:40",
+   "az": 134.1,
+   "alt": 6.7,
+   "sun_alt": 6.7,
+   "phase": 212.4,
+   "illum": 0.92,
+   "minutes": 108,
+   "ut_mid": "1906-01-13T08:38Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-14",
+   "date_julian": "1906-01-01",
+   "lmt_start": "07:52",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:40",
+   "az": 133.5,
+   "alt": 6.57,
+   "sun_alt": 6.6,
+   "phase": 224.9,
+   "illum": 0.85,
+   "minutes": 110,
+   "ut_mid": "1906-01-14T08:36Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-29",
+   "date_julian": "1906-11-16",
+   "lmt_start": "07:32",
+   "lmt_mid": "08:26",
+   "lmt_end": "09:20",
+   "az": 133.6,
+   "alt": 6.74,
+   "sun_alt": 6.7,
+   "phase": 162.4,
+   "illum": 0.98,
+   "minutes": 110,
+   "ut_mid": "1906-11-29T08:16Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-30",
+   "date_julian": "1906-11-17",
+   "lmt_start": "07:32",
+   "lmt_mid": "08:26",
+   "lmt_end": "09:20",
+   "az": 133.7,
+   "alt": 6.55,
+   "sun_alt": 6.6,
+   "phase": 173.3,
+   "illum": 1.0,
+   "minutes": 110,
+   "ut_mid": "1906-11-30T08:16Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-01",
+   "date_julian": "1906-11-18",
+   "lmt_start": "07:34",
+   "lmt_mid": "08:28",
+   "lmt_end": "09:20",
+   "az": 134.1,
+   "alt": 6.6,
+   "sun_alt": 6.6,
+   "phase": 184.2,
+   "illum": 1.0,
+   "minutes": 108,
+   "ut_mid": "1906-12-01T08:18Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-08",
+   "date_julian": "1905-12-26",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:36",
+   "az": 134.5,
+   "alt": 6.08,
+   "sun_alt": 6.1,
+   "phase": 153.0,
+   "illum": 0.95,
+   "minutes": 102,
+   "ut_mid": "1906-01-08T08:36Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-09",
+   "date_julian": "1905-12-27",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:36",
+   "az": 134.3,
+   "alt": 6.15,
+   "sun_alt": 6.1,
+   "phase": 164.4,
+   "illum": 0.98,
+   "minutes": 102,
+   "ut_mid": "1906-01-09T08:36Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-10",
+   "date_julian": "1905-12-28",
+   "lmt_start": "07:54",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:38",
+   "az": 134.1,
+   "alt": 6.22,
+   "sun_alt": 6.2,
+   "phase": 176.1,
+   "illum": 1.0,
+   "minutes": 106,
+   "ut_mid": "1906-01-10T08:36Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-02",
+   "date_julian": "1906-11-19",
+   "lmt_start": "07:36",
+   "lmt_mid": "08:28",
+   "lmt_end": "09:20",
+   "az": 134.1,
+   "alt": 6.43,
+   "sun_alt": 6.4,
+   "phase": 195.0,
+   "illum": 0.98,
+   "minutes": 106,
+   "ut_mid": "1906-12-02T08:18Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-03",
+   "date_julian": "1906-11-20",
+   "lmt_start": "07:36",
+   "lmt_mid": "08:28",
+   "lmt_end": "09:20",
+   "az": 134.1,
+   "alt": 6.26,
+   "sun_alt": 6.3,
+   "phase": 205.8,
+   "illum": 0.95,
+   "minutes": 106,
+   "ut_mid": "1906-12-03T08:18Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-04",
+   "date_julian": "1906-11-21",
+   "lmt_start": "07:38",
+   "lmt_mid": "08:30",
+   "lmt_end": "09:20",
+   "az": 134.5,
+   "alt": 6.32,
+   "sun_alt": 6.3,
+   "phase": 216.6,
+   "illum": 0.9,
+   "minutes": 104,
+   "ut_mid": "1906-12-04T08:20Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-05",
+   "date_julian": "1906-11-22",
+   "lmt_start": "07:40",
+   "lmt_mid": "08:30",
+   "lmt_end": "09:20",
+   "az": 134.5,
+   "alt": 6.16,
+   "sun_alt": 6.2,
+   "phase": 227.6,
+   "illum": 0.84,
+   "minutes": 102,
+   "ut_mid": "1906-12-05T08:20Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-06",
+   "date_julian": "1906-11-23",
+   "lmt_start": "07:40",
+   "lmt_mid": "08:30",
+   "lmt_end": "09:20",
+   "az": 134.4,
+   "alt": 6.0,
+   "sun_alt": 6.0,
+   "phase": 238.6,
+   "illum": 0.76,
+   "minutes": 102,
+   "ut_mid": "1906-12-06T08:20Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-05",
+   "date_julian": "1905-12-23",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:34",
+   "az": 134.9,
+   "alt": 5.93,
+   "sun_alt": 5.9,
+   "phase": 119.7,
+   "illum": 0.75,
+   "minutes": 100,
+   "ut_mid": "1906-01-05T08:36Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-06",
+   "date_julian": "1905-12-24",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:34",
+   "az": 134.8,
+   "alt": 5.98,
+   "sun_alt": 6.0,
+   "phase": 130.7,
+   "illum": 0.83,
+   "minutes": 100,
+   "ut_mid": "1906-01-06T08:36Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-07",
+   "date_julian": "1905-12-25",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:36",
+   "az": 134.6,
+   "alt": 6.03,
+   "sun_alt": 6.0,
+   "phase": 141.7,
+   "illum": 0.89,
+   "minutes": 102,
+   "ut_mid": "1906-01-07T08:36Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-07",
+   "date_julian": "1906-11-24",
+   "lmt_start": "07:42",
+   "lmt_mid": "08:32",
+   "lmt_end": "09:20",
+   "az": 134.8,
+   "alt": 6.08,
+   "sun_alt": 6.1,
+   "phase": 249.9,
+   "illum": 0.67,
+   "minutes": 100,
+   "ut_mid": "1906-12-07T08:22Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-08",
+   "date_julian": "1906-11-25",
+   "lmt_start": "07:42",
+   "lmt_mid": "08:32",
+   "lmt_end": "09:20",
+   "az": 134.8,
+   "alt": 5.93,
+   "sun_alt": 5.9,
+   "phase": 261.4,
+   "illum": 0.57,
+   "minutes": 100,
+   "ut_mid": "1906-12-08T08:22Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-09",
+   "date_julian": "1906-11-26",
+   "lmt_start": "07:44",
+   "lmt_mid": "08:32",
+   "lmt_end": "09:20",
+   "az": 134.8,
+   "alt": 5.79,
+   "sun_alt": 5.8,
+   "phase": 273.3,
+   "illum": 0.47,
+   "minutes": 98,
+   "ut_mid": "1906-12-09T08:22Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-01",
+   "date_julian": "1905-12-19",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:32",
+   "az": 135.1,
+   "alt": 5.61,
+   "sun_alt": 5.6,
+   "phase": 76.1,
+   "illum": 0.38,
+   "minutes": 98,
+   "ut_mid": "1906-01-01T08:34Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-02",
+   "date_julian": "1905-12-20",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:32",
+   "az": 134.9,
+   "alt": 5.62,
+   "sun_alt": 5.6,
+   "phase": 87.1,
+   "illum": 0.47,
+   "minutes": 98,
+   "ut_mid": "1906-01-02T08:34Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-03",
+   "date_julian": "1905-12-21",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:32",
+   "az": 134.8,
+   "alt": 5.64,
+   "sun_alt": 5.6,
+   "phase": 98.0,
+   "illum": 0.57,
+   "minutes": 98,
+   "ut_mid": "1906-01-03T08:34Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-01-04",
+   "date_julian": "1905-12-22",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:46",
+   "lmt_end": "09:34",
+   "az": 135.0,
+   "alt": 5.9,
+   "sun_alt": 5.9,
+   "phase": 108.9,
+   "illum": 0.66,
+   "minutes": 100,
+   "ut_mid": "1906-01-04T08:36Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-10",
+   "date_julian": "1906-11-27",
+   "lmt_start": "07:44",
+   "lmt_mid": "08:32",
+   "lmt_end": "09:20",
+   "az": 134.7,
+   "alt": 5.66,
+   "sun_alt": 5.7,
+   "phase": 285.6,
+   "illum": 0.37,
+   "minutes": 98,
+   "ut_mid": "1906-12-10T08:22Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-11",
+   "date_julian": "1906-11-28",
+   "lmt_start": "07:46",
+   "lmt_mid": "08:34",
+   "lmt_end": "09:22",
+   "az": 135.1,
+   "alt": 5.76,
+   "sun_alt": 5.8,
+   "phase": 298.5,
+   "illum": 0.26,
+   "minutes": 98,
+   "ut_mid": "1906-12-11T08:24Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-12",
+   "date_julian": "1906-11-29",
+   "lmt_start": "07:46",
+   "lmt_mid": "08:34",
+   "lmt_end": "09:22",
+   "az": 135.0,
+   "alt": 5.63,
+   "sun_alt": 5.6,
+   "phase": 311.7,
+   "illum": 0.17,
+   "minutes": 98,
+   "ut_mid": "1906-12-12T08:24Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-13",
+   "date_julian": "1906-11-30",
+   "lmt_start": "07:48",
+   "lmt_mid": "08:36",
+   "lmt_end": "09:22",
+   "az": 135.4,
+   "alt": 5.74,
+   "sun_alt": 5.7,
+   "phase": 325.5,
+   "illum": 0.09,
+   "minutes": 96,
+   "ut_mid": "1906-12-13T08:26Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-14",
+   "date_julian": "1906-12-01",
+   "lmt_start": "07:48",
+   "lmt_mid": "08:36",
+   "lmt_end": "09:22",
+   "az": 135.3,
+   "alt": 5.63,
+   "sun_alt": 5.6,
+   "phase": 339.5,
+   "illum": 0.03,
+   "minutes": 96,
+   "ut_mid": "1906-12-14T08:26Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-15",
+   "date_julian": "1906-12-02",
+   "lmt_start": "07:50",
+   "lmt_mid": "08:36",
+   "lmt_end": "09:22",
+   "az": 135.2,
+   "alt": 5.52,
+   "sun_alt": 5.5,
+   "phase": 353.8,
+   "illum": 0.0,
+   "minutes": 94,
+   "ut_mid": "1906-12-15T08:26Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-16",
+   "date_julian": "1906-12-03",
+   "lmt_start": "07:50",
+   "lmt_mid": "08:36",
+   "lmt_end": "09:22",
+   "az": 135.2,
+   "alt": 5.42,
+   "sun_alt": 5.4,
+   "phase": 8.0,
+   "illum": 0.0,
+   "minutes": 94,
+   "ut_mid": "1906-12-16T08:26Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-18",
+   "date_julian": "1906-12-05",
+   "lmt_start": "07:52",
+   "lmt_mid": "08:38",
+   "lmt_end": "09:24",
+   "az": 135.4,
+   "alt": 5.47,
+   "sun_alt": 5.5,
+   "phase": 36.0,
+   "illum": 0.1,
+   "minutes": 94,
+   "ut_mid": "1906-12-18T08:28Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-27",
+   "date_julian": "1906-12-14",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:42",
+   "lmt_end": "09:28",
+   "az": 135.3,
+   "alt": 5.42,
+   "sun_alt": 5.4,
+   "phase": 142.9,
+   "illum": 0.9,
+   "minutes": 94,
+   "ut_mid": "1906-12-27T08:32Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-30",
+   "date_julian": "1906-12-17",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:30",
+   "az": 135.4,
+   "alt": 5.6,
+   "sun_alt": 5.6,
+   "phase": 175.4,
+   "illum": 1.0,
+   "minutes": 96,
+   "ut_mid": "1906-12-30T08:34Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-31",
+   "date_julian": "1906-12-18",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:30",
+   "az": 135.2,
+   "alt": 5.6,
+   "sun_alt": 5.6,
+   "phase": 186.3,
+   "illum": 1.0,
+   "minutes": 96,
+   "ut_mid": "1906-12-31T08:34Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-17",
+   "date_julian": "1906-12-04",
+   "lmt_start": "07:50",
+   "lmt_mid": "08:38",
+   "lmt_end": "09:24",
+   "az": 135.5,
+   "alt": 5.55,
+   "sun_alt": 5.6,
+   "phase": 22.2,
+   "illum": 0.04,
+   "minutes": 96,
+   "ut_mid": "1906-12-17T08:28Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-19",
+   "date_julian": "1906-12-06",
+   "lmt_start": "07:52",
+   "lmt_mid": "08:38",
+   "lmt_end": "09:24",
+   "az": 135.3,
+   "alt": 5.39,
+   "sun_alt": 5.4,
+   "phase": 49.3,
+   "illum": 0.17,
+   "minutes": 94,
+   "ut_mid": "1906-12-19T08:28Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-20",
+   "date_julian": "1906-12-07",
+   "lmt_start": "07:52",
+   "lmt_mid": "08:38",
+   "lmt_end": "09:24",
+   "az": 135.3,
+   "alt": 5.31,
+   "sun_alt": 5.3,
+   "phase": 62.3,
+   "illum": 0.27,
+   "minutes": 94,
+   "ut_mid": "1906-12-20T08:28Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-21",
+   "date_julian": "1906-12-08",
+   "lmt_start": "07:54",
+   "lmt_mid": "08:40",
+   "lmt_end": "09:24",
+   "az": 135.6,
+   "alt": 5.47,
+   "sun_alt": 5.5,
+   "phase": 74.7,
+   "illum": 0.37,
+   "minutes": 92,
+   "ut_mid": "1906-12-21T08:30Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-22",
+   "date_julian": "1906-12-09",
+   "lmt_start": "07:54",
+   "lmt_mid": "08:40",
+   "lmt_end": "09:26",
+   "az": 135.5,
+   "alt": 5.4,
+   "sun_alt": 5.4,
+   "phase": 86.8,
+   "illum": 0.47,
+   "minutes": 94,
+   "ut_mid": "1906-12-22T08:30Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-23",
+   "date_julian": "1906-12-10",
+   "lmt_start": "07:54",
+   "lmt_mid": "08:40",
+   "lmt_end": "09:26",
+   "az": 135.4,
+   "alt": 5.35,
+   "sun_alt": 5.3,
+   "phase": 98.5,
+   "illum": 0.57,
+   "minutes": 94,
+   "ut_mid": "1906-12-23T08:30Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-24",
+   "date_julian": "1906-12-11",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:42",
+   "lmt_end": "09:26",
+   "az": 135.7,
+   "alt": 5.53,
+   "sun_alt": 5.5,
+   "phase": 109.9,
+   "illum": 0.67,
+   "minutes": 92,
+   "ut_mid": "1906-12-24T08:32Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-25",
+   "date_julian": "1906-12-12",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:42",
+   "lmt_end": "09:26",
+   "az": 135.6,
+   "alt": 5.48,
+   "sun_alt": 5.5,
+   "phase": 121.0,
+   "illum": 0.76,
+   "minutes": 92,
+   "ut_mid": "1906-12-25T08:32Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-26",
+   "date_julian": "1906-12-13",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:42",
+   "lmt_end": "09:28",
+   "az": 135.4,
+   "alt": 5.45,
+   "sun_alt": 5.4,
+   "phase": 132.0,
+   "illum": 0.83,
+   "minutes": 94,
+   "ut_mid": "1906-12-26T08:32Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-28",
+   "date_julian": "1906-12-15",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:42",
+   "lmt_end": "09:28",
+   "az": 135.2,
+   "alt": 5.4,
+   "sun_alt": 5.4,
+   "phase": 153.7,
+   "illum": 0.95,
+   "minutes": 94,
+   "ut_mid": "1906-12-28T08:32Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-12-29",
+   "date_julian": "1906-12-16",
+   "lmt_start": "07:56",
+   "lmt_mid": "08:44",
+   "lmt_end": "09:30",
+   "az": 135.5,
+   "alt": 5.61,
+   "sun_alt": 5.6,
+   "phase": 164.6,
+   "illum": 0.98,
+   "minutes": 96,
+   "ut_mid": "1906-12-29T08:34Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-05",
+   "date_julian": "1906-04-22",
+   "lmt_start": "04:38",
+   "lmt_mid": "07:36",
+   "lmt_end": "10:32",
+   "az": 98.0,
+   "alt": 28.28,
+   "sun_alt": 28.3,
+   "phase": 134.1,
+   "illum": 0.85,
+   "minutes": 356,
+   "ut_mid": "1906-05-05T07:26Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-06",
+   "date_julian": "1906-04-23",
+   "lmt_start": "04:36",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:32",
+   "az": 97.4,
+   "alt": 28.18,
+   "sun_alt": 28.2,
+   "phase": 147.6,
+   "illum": 0.92,
+   "minutes": 358,
+   "ut_mid": "1906-05-06T07:24Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-04",
+   "date_julian": "1906-04-21",
+   "lmt_start": "04:38",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:30",
+   "az": 97.8,
+   "alt": 27.72,
+   "sun_alt": 27.7,
+   "phase": 120.9,
+   "illum": 0.76,
+   "minutes": 354,
+   "ut_mid": "1906-05-04T07:24Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-07",
+   "date_julian": "1906-04-24",
+   "lmt_start": "04:34",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:32",
+   "az": 97.2,
+   "alt": 28.4,
+   "sun_alt": 28.4,
+   "phase": 161.7,
+   "illum": 0.97,
+   "minutes": 360,
+   "ut_mid": "1906-05-07T07:24Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-08",
+   "date_julian": "1906-07-26",
+   "lmt_start": "04:44",
+   "lmt_mid": "07:42",
+   "lmt_end": "10:40",
+   "az": 97.1,
+   "alt": 28.08,
+   "sun_alt": 28.1,
+   "phase": 227.0,
+   "illum": 0.84,
+   "minutes": 358,
+   "ut_mid": "1906-08-08T07:32Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-09",
+   "date_julian": "1906-07-27",
+   "lmt_start": "04:46",
+   "lmt_mid": "07:44",
+   "lmt_end": "10:40",
+   "az": 97.8,
+   "alt": 28.22,
+   "sun_alt": 28.2,
+   "phase": 238.7,
+   "illum": 0.76,
+   "minutes": 356,
+   "ut_mid": "1906-08-09T07:34Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-10",
+   "date_julian": "1906-07-28",
+   "lmt_start": "04:46",
+   "lmt_mid": "07:44",
+   "lmt_end": "10:40",
+   "az": 98.0,
+   "alt": 28.03,
+   "sun_alt": 28.0,
+   "phase": 250.0,
+   "illum": 0.67,
+   "minutes": 356,
+   "ut_mid": "1906-08-10T07:34Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-02",
+   "date_julian": "1906-04-19",
+   "lmt_start": "04:42",
+   "lmt_mid": "07:36",
+   "lmt_end": "10:30",
+   "az": 98.6,
+   "alt": 27.57,
+   "sun_alt": 27.6,
+   "phase": 96.1,
+   "illum": 0.55,
+   "minutes": 350,
+   "ut_mid": "1906-05-02T07:26Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-03",
+   "date_julian": "1906-04-20",
+   "lmt_start": "04:40",
+   "lmt_mid": "07:36",
+   "lmt_end": "10:30",
+   "az": 98.4,
+   "alt": 27.81,
+   "sun_alt": 27.8,
+   "phase": 108.3,
+   "illum": 0.66,
+   "minutes": 352,
+   "ut_mid": "1906-05-03T07:26Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-08",
+   "date_julian": "1906-04-25",
+   "lmt_start": "04:32",
+   "lmt_mid": "07:32",
+   "lmt_end": "10:32",
+   "az": 96.6,
+   "alt": 28.29,
+   "sun_alt": 28.3,
+   "phase": 175.9,
+   "illum": 1.0,
+   "minutes": 362,
+   "ut_mid": "1906-05-08T07:22Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-06",
+   "date_julian": "1906-07-24",
+   "lmt_start": "04:42",
+   "lmt_mid": "07:42",
+   "lmt_end": "10:42",
+   "az": 96.7,
+   "alt": 28.45,
+   "sun_alt": 28.5,
+   "phase": 202.7,
+   "illum": 0.96,
+   "minutes": 362,
+   "ut_mid": "1906-08-06T07:32Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-07",
+   "date_julian": "1906-07-25",
+   "lmt_start": "04:42",
+   "lmt_mid": "07:42",
+   "lmt_end": "10:42",
+   "az": 96.9,
+   "alt": 28.27,
+   "sun_alt": 28.3,
+   "phase": 215.0,
+   "illum": 0.91,
+   "minutes": 362,
+   "ut_mid": "1906-08-07T07:32Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-11",
+   "date_julian": "1906-07-29",
+   "lmt_start": "04:48",
+   "lmt_mid": "07:44",
+   "lmt_end": "10:38",
+   "az": 98.3,
+   "alt": 27.84,
+   "sun_alt": 27.8,
+   "phase": 261.2,
+   "illum": 0.58,
+   "minutes": 352,
+   "ut_mid": "1906-08-11T07:34Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-12",
+   "date_julian": "1906-07-30",
+   "lmt_start": "04:50",
+   "lmt_mid": "07:44",
+   "lmt_end": "10:38",
+   "az": 98.5,
+   "alt": 27.65,
+   "sun_alt": 27.7,
+   "phase": 272.2,
+   "illum": 0.48,
+   "minutes": 350,
+   "ut_mid": "1906-08-12T07:34Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-30",
+   "date_julian": "1906-04-17",
+   "lmt_start": "04:46",
+   "lmt_mid": "07:38",
+   "lmt_end": "10:30",
+   "az": 99.4,
+   "alt": 27.4,
+   "sun_alt": 27.4,
+   "phase": 72.9,
+   "illum": 0.35,
+   "minutes": 346,
+   "ut_mid": "1906-04-30T07:28Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-01",
+   "date_julian": "1906-04-18",
+   "lmt_start": "04:44",
+   "lmt_mid": "07:38",
+   "lmt_end": "10:30",
+   "az": 99.2,
+   "alt": 27.65,
+   "sun_alt": 27.7,
+   "phase": 84.3,
+   "illum": 0.45,
+   "minutes": 348,
+   "ut_mid": "1906-05-01T07:28Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-09",
+   "date_julian": "1906-04-26",
+   "lmt_start": "04:30",
+   "lmt_mid": "07:32",
+   "lmt_end": "10:34",
+   "az": 96.4,
+   "alt": 28.5,
+   "sun_alt": 28.5,
+   "phase": 190.3,
+   "illum": 0.99,
+   "minutes": 366,
+   "ut_mid": "1906-05-09T07:22Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-10",
+   "date_julian": "1906-04-27",
+   "lmt_start": "04:30",
+   "lmt_mid": "07:32",
+   "lmt_end": "10:34",
+   "az": 96.2,
+   "alt": 28.7,
+   "sun_alt": 28.7,
+   "phase": 204.6,
+   "illum": 0.95,
+   "minutes": 366,
+   "ut_mid": "1906-05-10T07:22Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-04",
+   "date_julian": "1906-07-22",
+   "lmt_start": "04:38",
+   "lmt_mid": "07:42",
+   "lmt_end": "10:44",
+   "az": 96.2,
+   "alt": 28.81,
+   "sun_alt": 28.8,
+   "phase": 177.0,
+   "illum": 1.0,
+   "minutes": 368,
+   "ut_mid": "1906-08-04T07:32Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-05",
+   "date_julian": "1906-07-23",
+   "lmt_start": "04:40",
+   "lmt_mid": "07:42",
+   "lmt_end": "10:42",
+   "az": 96.4,
+   "alt": 28.63,
+   "sun_alt": 28.6,
+   "phase": 190.0,
+   "illum": 0.99,
+   "minutes": 364,
+   "ut_mid": "1906-08-05T07:32Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-13",
+   "date_julian": "1906-07-31",
+   "lmt_start": "04:50",
+   "lmt_mid": "07:44",
+   "lmt_end": "10:38",
+   "az": 98.8,
+   "alt": 27.46,
+   "sun_alt": 27.5,
+   "phase": 283.1,
+   "illum": 0.39,
+   "minutes": 350,
+   "ut_mid": "1906-08-13T07:34Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-14",
+   "date_julian": "1906-08-01",
+   "lmt_start": "04:52",
+   "lmt_mid": "07:44",
+   "lmt_end": "10:36",
+   "az": 99.0,
+   "alt": 27.26,
+   "sun_alt": 27.3,
+   "phase": 294.0,
+   "illum": 0.3,
+   "minutes": 346,
+   "ut_mid": "1906-08-14T07:34Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-29",
+   "date_julian": "1906-04-16",
+   "lmt_start": "04:48",
+   "lmt_mid": "07:38",
+   "lmt_end": "10:28",
+   "az": 99.6,
+   "alt": 27.15,
+   "sun_alt": 27.1,
+   "phase": 61.7,
+   "illum": 0.26,
+   "minutes": 342,
+   "ut_mid": "1906-04-29T07:28Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-11",
+   "date_julian": "1906-04-28",
+   "lmt_start": "04:28",
+   "lmt_mid": "07:32",
+   "lmt_end": "10:34",
+   "az": 96.0,
+   "alt": 28.9,
+   "sun_alt": 28.9,
+   "phase": 218.6,
+   "illum": 0.89,
+   "minutes": 368,
+   "ut_mid": "1906-05-11T07:22Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-12",
+   "date_julian": "1906-04-29",
+   "lmt_start": "04:26",
+   "lmt_mid": "07:30",
+   "lmt_end": "10:34",
+   "az": 95.4,
+   "alt": 28.77,
+   "sun_alt": 28.8,
+   "phase": 232.2,
+   "illum": 0.81,
+   "minutes": 370,
+   "ut_mid": "1906-05-12T07:20Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-13",
+   "date_julian": "1906-04-30",
+   "lmt_start": "04:26",
+   "lmt_mid": "07:30",
+   "lmt_end": "10:34",
+   "az": 95.2,
+   "alt": 28.96,
+   "sun_alt": 29.0,
+   "phase": 245.3,
+   "illum": 0.71,
+   "minutes": 370,
+   "ut_mid": "1906-05-13T07:20Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-02",
+   "date_julian": "1906-07-20",
+   "lmt_start": "04:36",
+   "lmt_mid": "07:40",
+   "lmt_end": "10:44",
+   "az": 95.4,
+   "alt": 28.83,
+   "sun_alt": 28.8,
+   "phase": 150.3,
+   "illum": 0.93,
+   "minutes": 370,
+   "ut_mid": "1906-08-02T07:30Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-03",
+   "date_julian": "1906-07-21",
+   "lmt_start": "04:36",
+   "lmt_mid": "07:40",
+   "lmt_end": "10:44",
+   "az": 95.6,
+   "alt": 28.66,
+   "sun_alt": 28.7,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 370,
+   "ut_mid": "1906-08-03T07:30Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-15",
+   "date_julian": "1906-08-02",
+   "lmt_start": "04:54",
+   "lmt_mid": "07:46",
+   "lmt_end": "10:36",
+   "az": 99.7,
+   "alt": 27.39,
+   "sun_alt": 27.4,
+   "phase": 305.1,
+   "illum": 0.21,
+   "minutes": 344,
+   "ut_mid": "1906-08-15T07:36Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-28",
+   "date_julian": "1906-04-15",
+   "lmt_start": "04:50",
+   "lmt_mid": "07:40",
+   "lmt_end": "10:28",
+   "az": 100.2,
+   "alt": 27.21,
+   "sun_alt": 27.2,
+   "phase": 50.6,
+   "illum": 0.18,
+   "minutes": 340,
+   "ut_mid": "1906-04-28T07:30Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-14",
+   "date_julian": "1906-05-01",
+   "lmt_start": "04:24",
+   "lmt_mid": "07:30",
+   "lmt_end": "10:36",
+   "az": 95.0,
+   "alt": 29.14,
+   "sun_alt": 29.1,
+   "phase": 257.9,
+   "illum": 0.6,
+   "minutes": 374,
+   "ut_mid": "1906-05-14T07:20Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-15",
+   "date_julian": "1906-05-02",
+   "lmt_start": "04:22",
+   "lmt_mid": "07:30",
+   "lmt_end": "10:36",
+   "az": 94.8,
+   "alt": 29.31,
+   "sun_alt": 29.3,
+   "phase": 270.2,
+   "illum": 0.5,
+   "minutes": 376,
+   "ut_mid": "1906-05-15T07:20Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-30",
+   "date_julian": "1906-07-17",
+   "lmt_start": "04:32",
+   "lmt_mid": "07:40",
+   "lmt_end": "10:46",
+   "az": 94.8,
+   "alt": 29.34,
+   "sun_alt": 29.3,
+   "phase": 109.7,
+   "illum": 0.67,
+   "minutes": 376,
+   "ut_mid": "1906-07-30T07:30Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-31",
+   "date_julian": "1906-07-18",
+   "lmt_start": "04:34",
+   "lmt_mid": "07:40",
+   "lmt_end": "10:46",
+   "az": 95.0,
+   "alt": 29.17,
+   "sun_alt": 29.2,
+   "phase": 123.2,
+   "illum": 0.77,
+   "minutes": 374,
+   "ut_mid": "1906-07-31T07:30Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-01",
+   "date_julian": "1906-07-19",
+   "lmt_start": "04:34",
+   "lmt_mid": "07:40",
+   "lmt_end": "10:44",
+   "az": 95.2,
+   "alt": 29.0,
+   "sun_alt": 29.0,
+   "phase": 136.8,
+   "illum": 0.86,
+   "minutes": 372,
+   "ut_mid": "1906-08-01T07:30Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-16",
+   "date_julian": "1906-08-03",
+   "lmt_start": "04:54",
+   "lmt_mid": "07:46",
+   "lmt_end": "10:36",
+   "az": 100.0,
+   "alt": 27.18,
+   "sun_alt": 27.2,
+   "phase": 316.2,
+   "illum": 0.14,
+   "minutes": 344,
+   "ut_mid": "1906-08-16T07:36Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-17",
+   "date_julian": "1906-08-04",
+   "lmt_start": "04:56",
+   "lmt_mid": "07:46",
+   "lmt_end": "10:34",
+   "az": 100.3,
+   "alt": 26.98,
+   "sun_alt": 27.0,
+   "phase": 327.5,
+   "illum": 0.08,
+   "minutes": 340,
+   "ut_mid": "1906-08-17T07:36Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-26",
+   "date_julian": "1906-04-13",
+   "lmt_start": "04:52",
+   "lmt_mid": "07:40",
+   "lmt_end": "10:28",
+   "az": 100.7,
+   "alt": 26.68,
+   "sun_alt": 26.7,
+   "phase": 28.8,
+   "illum": 0.06,
+   "minutes": 338,
+   "ut_mid": "1906-04-26T07:30Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-27",
+   "date_julian": "1906-04-14",
+   "lmt_start": "04:52",
+   "lmt_mid": "07:40",
+   "lmt_end": "10:28",
+   "az": 100.5,
+   "alt": 26.95,
+   "sun_alt": 26.9,
+   "phase": 39.7,
+   "illum": 0.12,
+   "minutes": 338,
+   "ut_mid": "1906-04-27T07:30Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-16",
+   "date_julian": "1906-05-03",
+   "lmt_start": "04:20",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:36",
+   "az": 94.3,
+   "alt": 29.16,
+   "sun_alt": 29.2,
+   "phase": 282.0,
+   "illum": 0.4,
+   "minutes": 378,
+   "ut_mid": "1906-05-16T07:18Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-17",
+   "date_julian": "1906-05-04",
+   "lmt_start": "04:20",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:36",
+   "az": 94.1,
+   "alt": 29.32,
+   "sun_alt": 29.3,
+   "phase": 293.5,
+   "illum": 0.3,
+   "minutes": 378,
+   "ut_mid": "1906-05-17T07:18Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-29",
+   "date_julian": "1906-07-16",
+   "lmt_start": "04:30",
+   "lmt_mid": "07:38",
+   "lmt_end": "10:46",
+   "az": 94.2,
+   "alt": 29.18,
+   "sun_alt": 29.2,
+   "phase": 96.4,
+   "illum": 0.56,
+   "minutes": 378,
+   "ut_mid": "1906-07-29T07:28Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-18",
+   "date_julian": "1906-08-05",
+   "lmt_start": "04:58",
+   "lmt_mid": "07:46",
+   "lmt_end": "10:34",
+   "az": 100.5,
+   "alt": 26.78,
+   "sun_alt": 26.8,
+   "phase": 339.1,
+   "illum": 0.03,
+   "minutes": 338,
+   "ut_mid": "1906-08-18T07:36Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-19",
+   "date_julian": "1906-08-06",
+   "lmt_start": "05:00",
+   "lmt_mid": "07:48",
+   "lmt_end": "10:34",
+   "az": 101.2,
+   "alt": 26.89,
+   "sun_alt": 26.9,
+   "phase": 351.0,
+   "illum": 0.01,
+   "minutes": 336,
+   "ut_mid": "1906-08-19T07:38Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-25",
+   "date_julian": "1906-04-12",
+   "lmt_start": "04:54",
+   "lmt_mid": "07:42",
+   "lmt_end": "10:28",
+   "az": 101.3,
+   "alt": 26.73,
+   "sun_alt": 26.7,
+   "phase": 18.0,
+   "illum": 0.02,
+   "minutes": 336,
+   "ut_mid": "1906-04-25T07:32Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-18",
+   "date_julian": "1906-05-05",
+   "lmt_start": "04:18",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:36",
+   "az": 93.9,
+   "alt": 29.48,
+   "sun_alt": 29.5,
+   "phase": 304.8,
+   "illum": 0.21,
+   "minutes": 380,
+   "ut_mid": "1906-05-18T07:18Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-27",
+   "date_julian": "1906-07-14",
+   "lmt_start": "04:28",
+   "lmt_mid": "07:38",
+   "lmt_end": "10:48",
+   "az": 93.8,
+   "alt": 29.5,
+   "sun_alt": 29.5,
+   "phase": 70.2,
+   "illum": 0.33,
+   "minutes": 382,
+   "ut_mid": "1906-07-27T07:28Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-28",
+   "date_julian": "1906-07-15",
+   "lmt_start": "04:30",
+   "lmt_mid": "07:38",
+   "lmt_end": "10:46",
+   "az": 94.0,
+   "alt": 29.34,
+   "sun_alt": 29.3,
+   "phase": 83.2,
+   "illum": 0.44,
+   "minutes": 378,
+   "ut_mid": "1906-07-28T07:28Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-20",
+   "date_julian": "1906-08-07",
+   "lmt_start": "05:00",
+   "lmt_mid": "07:46",
+   "lmt_end": "10:32",
+   "az": 101.1,
+   "alt": 26.36,
+   "sun_alt": 26.4,
+   "phase": 3.1,
+   "illum": 0.0,
+   "minutes": 334,
+   "ut_mid": "1906-08-20T07:36Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-23",
+   "date_julian": "1906-04-10",
+   "lmt_start": "04:58",
+   "lmt_mid": "07:42",
+   "lmt_end": "10:26",
+   "az": 101.7,
+   "alt": 26.17,
+   "sun_alt": 26.2,
+   "phase": 356.1,
+   "illum": 0.0,
+   "minutes": 330,
+   "ut_mid": "1906-04-23T07:32Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-24",
+   "date_julian": "1906-04-11",
+   "lmt_start": "04:56",
+   "lmt_mid": "07:42",
+   "lmt_end": "10:26",
+   "az": 101.5,
+   "alt": 26.45,
+   "sun_alt": 26.5,
+   "phase": 7.0,
+   "illum": 0.0,
+   "minutes": 332,
+   "ut_mid": "1906-04-24T07:32Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-19",
+   "date_julian": "1906-05-06",
+   "lmt_start": "04:18",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:38",
+   "az": 93.7,
+   "alt": 29.64,
+   "sun_alt": 29.6,
+   "phase": 315.9,
+   "illum": 0.14,
+   "minutes": 382,
+   "ut_mid": "1906-05-19T07:18Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-20",
+   "date_julian": "1906-05-07",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:38",
+   "az": 93.5,
+   "alt": 29.78,
+   "sun_alt": 29.8,
+   "phase": 326.9,
+   "illum": 0.08,
+   "minutes": 384,
+   "ut_mid": "1906-05-20T07:18Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-21",
+   "date_julian": "1906-05-08",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:38",
+   "az": 93.0,
+   "alt": 29.6,
+   "sun_alt": 29.6,
+   "phase": 337.9,
+   "illum": 0.04,
+   "minutes": 386,
+   "ut_mid": "1906-05-21T07:16Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-25",
+   "date_julian": "1906-07-12",
+   "lmt_start": "04:26",
+   "lmt_mid": "07:38",
+   "lmt_end": "10:48",
+   "az": 93.5,
+   "alt": 29.82,
+   "sun_alt": 29.8,
+   "phase": 45.0,
+   "illum": 0.15,
+   "minutes": 384,
+   "ut_mid": "1906-07-25T07:28Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-26",
+   "date_julian": "1906-07-13",
+   "lmt_start": "04:26",
+   "lmt_mid": "07:38",
+   "lmt_end": "10:48",
+   "az": 93.6,
+   "alt": 29.66,
+   "sun_alt": 29.7,
+   "phase": 57.5,
+   "illum": 0.23,
+   "minutes": 384,
+   "ut_mid": "1906-07-26T07:28Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-21",
+   "date_julian": "1906-08-08",
+   "lmt_start": "05:02",
+   "lmt_mid": "07:48",
+   "lmt_end": "10:32",
+   "az": 101.8,
+   "alt": 26.48,
+   "sun_alt": 26.5,
+   "phase": 15.6,
+   "illum": 0.02,
+   "minutes": 332,
+   "ut_mid": "1906-08-21T07:38Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-22",
+   "date_julian": "1906-08-09",
+   "lmt_start": "05:04",
+   "lmt_mid": "07:48",
+   "lmt_end": "10:30",
+   "az": 102.1,
+   "alt": 26.27,
+   "sun_alt": 26.3,
+   "phase": 28.3,
+   "illum": 0.06,
+   "minutes": 328,
+   "ut_mid": "1906-08-22T07:38Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-21",
+   "date_julian": "1906-04-08",
+   "lmt_start": "05:02",
+   "lmt_mid": "07:44",
+   "lmt_end": "10:26",
+   "az": 102.5,
+   "alt": 25.92,
+   "sun_alt": 25.9,
+   "phase": 333.9,
+   "illum": 0.05,
+   "minutes": 326,
+   "ut_mid": "1906-04-21T07:34Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-22",
+   "date_julian": "1906-04-09",
+   "lmt_start": "05:00",
+   "lmt_mid": "07:44",
+   "lmt_end": "10:26",
+   "az": 102.3,
+   "alt": 26.21,
+   "sun_alt": 26.2,
+   "phase": 345.1,
+   "illum": 0.02,
+   "minutes": 328,
+   "ut_mid": "1906-04-22T07:34Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-22",
+   "date_julian": "1906-05-09",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:38",
+   "az": 92.8,
+   "alt": 29.73,
+   "sun_alt": 29.7,
+   "phase": 348.8,
+   "illum": 0.01,
+   "minutes": 386,
+   "ut_mid": "1906-05-22T07:16Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-23",
+   "date_julian": "1906-05-10",
+   "lmt_start": "04:12",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:40",
+   "az": 92.6,
+   "alt": 29.87,
+   "sun_alt": 29.9,
+   "phase": 359.7,
+   "illum": 0.0,
+   "minutes": 390,
+   "ut_mid": "1906-05-23T07:16Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-22",
+   "date_julian": "1906-07-09",
+   "lmt_start": "04:22",
+   "lmt_mid": "07:36",
+   "lmt_end": "10:48",
+   "az": 92.6,
+   "alt": 29.94,
+   "sun_alt": 29.9,
+   "phase": 8.9,
+   "illum": 0.01,
+   "minutes": 388,
+   "ut_mid": "1906-07-22T07:26Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-23",
+   "date_julian": "1906-07-10",
+   "lmt_start": "04:22",
+   "lmt_mid": "07:36",
+   "lmt_end": "10:48",
+   "az": 92.8,
+   "alt": 29.79,
+   "sun_alt": 29.8,
+   "phase": 20.7,
+   "illum": 0.03,
+   "minutes": 388,
+   "ut_mid": "1906-07-23T07:26Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-24",
+   "date_julian": "1906-07-11",
+   "lmt_start": "04:24",
+   "lmt_mid": "07:36",
+   "lmt_end": "10:48",
+   "az": 92.9,
+   "alt": 29.64,
+   "sun_alt": 29.6,
+   "phase": 32.8,
+   "illum": 0.08,
+   "minutes": 386,
+   "ut_mid": "1906-07-24T07:26Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-23",
+   "date_julian": "1906-08-10",
+   "lmt_start": "05:04",
+   "lmt_mid": "07:48",
+   "lmt_end": "10:30",
+   "az": 102.4,
+   "alt": 26.05,
+   "sun_alt": 26.1,
+   "phase": 41.1,
+   "illum": 0.12,
+   "minutes": 328,
+   "ut_mid": "1906-08-23T07:38Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-20",
+   "date_julian": "1906-04-07",
+   "lmt_start": "05:04",
+   "lmt_mid": "07:46",
+   "lmt_end": "10:26",
+   "az": 103.1,
+   "alt": 25.94,
+   "sun_alt": 25.9,
+   "phase": 322.7,
+   "illum": 0.1,
+   "minutes": 324,
+   "ut_mid": "1906-04-20T07:36Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-24",
+   "date_julian": "1906-05-11",
+   "lmt_start": "04:12",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:40",
+   "az": 92.4,
+   "alt": 29.99,
+   "sun_alt": 30.0,
+   "phase": 10.6,
+   "illum": 0.01,
+   "minutes": 390,
+   "ut_mid": "1906-05-24T07:16Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-25",
+   "date_julian": "1906-05-12",
+   "lmt_start": "04:10",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:40",
+   "az": 92.3,
+   "alt": 30.11,
+   "sun_alt": 30.1,
+   "phase": 21.5,
+   "illum": 0.03,
+   "minutes": 392,
+   "ut_mid": "1906-05-25T07:16Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-19",
+   "date_julian": "1906-07-06",
+   "lmt_start": "04:18",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:50",
+   "az": 91.8,
+   "alt": 30.04,
+   "sun_alt": 30.0,
+   "phase": 334.7,
+   "illum": 0.05,
+   "minutes": 394,
+   "ut_mid": "1906-07-19T07:24Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-20",
+   "date_julian": "1906-07-07",
+   "lmt_start": "04:20",
+   "lmt_mid": "07:36",
+   "lmt_end": "10:50",
+   "az": 92.3,
+   "alt": 30.23,
+   "sun_alt": 30.2,
+   "phase": 345.9,
+   "illum": 0.01,
+   "minutes": 392,
+   "ut_mid": "1906-07-20T07:26Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-21",
+   "date_julian": "1906-07-08",
+   "lmt_start": "04:20",
+   "lmt_mid": "07:36",
+   "lmt_end": "10:50",
+   "az": 92.5,
+   "alt": 30.08,
+   "sun_alt": 30.1,
+   "phase": 357.3,
+   "illum": 0.0,
+   "minutes": 392,
+   "ut_mid": "1906-07-21T07:26Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-24",
+   "date_julian": "1906-08-11",
+   "lmt_start": "05:06",
+   "lmt_mid": "07:48",
+   "lmt_end": "10:30",
+   "az": 102.7,
+   "alt": 25.84,
+   "sun_alt": 25.8,
+   "phase": 54.2,
+   "illum": 0.21,
+   "minutes": 326,
+   "ut_mid": "1906-08-24T07:38Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-25",
+   "date_julian": "1906-08-12",
+   "lmt_start": "05:08",
+   "lmt_mid": "07:48",
+   "lmt_end": "10:28",
+   "az": 103.0,
+   "alt": 25.62,
+   "sun_alt": 25.6,
+   "phase": 67.3,
+   "illum": 0.31,
+   "minutes": 322,
+   "ut_mid": "1906-08-25T07:38Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-19",
+   "date_julian": "1906-04-06",
+   "lmt_start": "05:06",
+   "lmt_mid": "07:46",
+   "lmt_end": "10:26",
+   "az": 103.3,
+   "alt": 25.64,
+   "sun_alt": 25.6,
+   "phase": 311.3,
+   "illum": 0.17,
+   "minutes": 322,
+   "ut_mid": "1906-04-19T07:36Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-26",
+   "date_julian": "1906-05-13",
+   "lmt_start": "04:10",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:40",
+   "az": 92.1,
+   "alt": 30.22,
+   "sun_alt": 30.2,
+   "phase": 32.6,
+   "illum": 0.08,
+   "minutes": 392,
+   "ut_mid": "1906-05-26T07:16Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-27",
+   "date_julian": "1906-05-14",
+   "lmt_start": "04:08",
+   "lmt_mid": "07:24",
+   "lmt_end": "10:40",
+   "az": 91.6,
+   "alt": 30.0,
+   "sun_alt": 30.0,
+   "phase": 43.7,
+   "illum": 0.14,
+   "minutes": 394,
+   "ut_mid": "1906-05-27T07:14Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-28",
+   "date_julian": "1906-05-15",
+   "lmt_start": "04:08",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:42",
+   "az": 91.8,
+   "alt": 30.43,
+   "sun_alt": 30.4,
+   "phase": 55.0,
+   "illum": 0.21,
+   "minutes": 396,
+   "ut_mid": "1906-05-28T07:16Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-16",
+   "date_julian": "1906-07-03",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:50",
+   "az": 91.5,
+   "alt": 30.44,
+   "sun_alt": 30.4,
+   "phase": 301.7,
+   "illum": 0.24,
+   "minutes": 396,
+   "ut_mid": "1906-07-16T07:24Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-17",
+   "date_julian": "1906-07-04",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:50",
+   "az": 91.6,
+   "alt": 30.31,
+   "sun_alt": 30.3,
+   "phase": 312.6,
+   "illum": 0.16,
+   "minutes": 396,
+   "ut_mid": "1906-07-17T07:24Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-18",
+   "date_julian": "1906-07-05",
+   "lmt_start": "04:18",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:50",
+   "az": 91.7,
+   "alt": 30.17,
+   "sun_alt": 30.2,
+   "phase": 323.6,
+   "illum": 0.1,
+   "minutes": 394,
+   "ut_mid": "1906-07-18T07:24Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-26",
+   "date_julian": "1906-08-13",
+   "lmt_start": "05:10",
+   "lmt_mid": "07:50",
+   "lmt_end": "10:28",
+   "az": 103.7,
+   "alt": 25.72,
+   "sun_alt": 25.7,
+   "phase": 80.6,
+   "illum": 0.42,
+   "minutes": 320,
+   "ut_mid": "1906-08-26T07:40Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-17",
+   "date_julian": "1906-04-04",
+   "lmt_start": "05:10",
+   "lmt_mid": "07:48",
+   "lmt_end": "10:24",
+   "az": 104.2,
+   "alt": 25.36,
+   "sun_alt": 25.4,
+   "phase": 287.9,
+   "illum": 0.35,
+   "minutes": 316,
+   "ut_mid": "1906-04-17T07:38Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-18",
+   "date_julian": "1906-04-05",
+   "lmt_start": "05:08",
+   "lmt_mid": "07:46",
+   "lmt_end": "10:24",
+   "az": 103.5,
+   "alt": 25.34,
+   "sun_alt": 25.3,
+   "phase": 299.7,
+   "illum": 0.25,
+   "minutes": 318,
+   "ut_mid": "1906-04-18T07:36Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-29",
+   "date_julian": "1906-05-16",
+   "lmt_start": "04:06",
+   "lmt_mid": "07:24",
+   "lmt_end": "10:42",
+   "az": 91.2,
+   "alt": 30.2,
+   "sun_alt": 30.2,
+   "phase": 66.5,
+   "illum": 0.3,
+   "minutes": 398,
+   "ut_mid": "1906-05-29T07:14Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-30",
+   "date_julian": "1906-05-17",
+   "lmt_start": "04:06",
+   "lmt_mid": "07:24",
+   "lmt_end": "10:42",
+   "az": 91.1,
+   "alt": 30.29,
+   "sun_alt": 30.3,
+   "phase": 78.3,
+   "illum": 0.4,
+   "minutes": 398,
+   "ut_mid": "1906-05-30T07:14Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-05-31",
+   "date_julian": "1906-05-18",
+   "lmt_start": "04:06",
+   "lmt_mid": "07:24",
+   "lmt_end": "10:42",
+   "az": 90.9,
+   "alt": 30.37,
+   "sun_alt": 30.4,
+   "phase": 90.4,
+   "illum": 0.5,
+   "minutes": 398,
+   "ut_mid": "1906-05-31T07:14Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-01",
+   "date_julian": "1906-05-19",
+   "lmt_start": "04:06",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:44",
+   "az": 91.2,
+   "alt": 30.78,
+   "sun_alt": 30.8,
+   "phase": 103.0,
+   "illum": 0.61,
+   "minutes": 400,
+   "ut_mid": "1906-06-01T07:16Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-14",
+   "date_julian": "1906-07-01",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:32",
+   "lmt_end": "10:50",
+   "az": 90.9,
+   "alt": 30.36,
+   "sun_alt": 30.4,
+   "phase": 279.8,
+   "illum": 0.41,
+   "minutes": 398,
+   "ut_mid": "1906-07-14T07:22Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-15",
+   "date_julian": "1906-07-02",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:32",
+   "lmt_end": "10:50",
+   "az": 91.0,
+   "alt": 30.24,
+   "sun_alt": 30.2,
+   "phase": 290.8,
+   "illum": 0.32,
+   "minutes": 398,
+   "ut_mid": "1906-07-15T07:22Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-27",
+   "date_julian": "1906-08-14",
+   "lmt_start": "05:10",
+   "lmt_mid": "07:48",
+   "lmt_end": "10:26",
+   "az": 103.6,
+   "alt": 25.19,
+   "sun_alt": 25.2,
+   "phase": 93.8,
+   "illum": 0.53,
+   "minutes": 318,
+   "ut_mid": "1906-08-27T07:38Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-16",
+   "date_julian": "1906-04-03",
+   "lmt_start": "05:12",
+   "lmt_mid": "07:48",
+   "lmt_end": "10:24",
+   "az": 104.4,
+   "alt": 25.05,
+   "sun_alt": 25.0,
+   "phase": 275.7,
+   "illum": 0.45,
+   "minutes": 314,
+   "ut_mid": "1906-04-16T07:38Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-02",
+   "date_julian": "1906-05-20",
+   "lmt_start": "04:08",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:44",
+   "az": 91.0,
+   "alt": 30.85,
+   "sun_alt": 30.9,
+   "phase": 116.0,
+   "illum": 0.72,
+   "minutes": 398,
+   "ut_mid": "1906-06-02T07:16Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-03",
+   "date_julian": "1906-05-21",
+   "lmt_start": "04:08",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:44",
+   "az": 90.9,
+   "alt": 30.92,
+   "sun_alt": 30.9,
+   "phase": 129.4,
+   "illum": 0.82,
+   "minutes": 398,
+   "ut_mid": "1906-06-03T07:16Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-04",
+   "date_julian": "1906-05-22",
+   "lmt_start": "04:08",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:44",
+   "az": 90.8,
+   "alt": 30.98,
+   "sun_alt": 31.0,
+   "phase": 143.3,
+   "illum": 0.9,
+   "minutes": 398,
+   "ut_mid": "1906-06-04T07:16Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-05",
+   "date_julian": "1906-05-23",
+   "lmt_start": "04:08",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:44",
+   "az": 90.6,
+   "alt": 31.04,
+   "sun_alt": 31.0,
+   "phase": 157.4,
+   "illum": 0.96,
+   "minutes": 398,
+   "ut_mid": "1906-06-05T07:16Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-06",
+   "date_julian": "1906-05-24",
+   "lmt_start": "04:10",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:44",
+   "az": 90.9,
+   "alt": 31.42,
+   "sun_alt": 31.4,
+   "phase": 171.7,
+   "illum": 0.99,
+   "minutes": 396,
+   "ut_mid": "1906-06-06T07:18Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-09",
+   "date_julian": "1906-06-26",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:52",
+   "az": 90.9,
+   "alt": 31.26,
+   "sun_alt": 31.3,
+   "phase": 221.3,
+   "illum": 0.88,
+   "minutes": 398,
+   "ut_mid": "1906-07-09T07:24Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-10",
+   "date_julian": "1906-06-27",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:52",
+   "az": 90.9,
+   "alt": 31.15,
+   "sun_alt": 31.2,
+   "phase": 233.7,
+   "illum": 0.8,
+   "minutes": 398,
+   "ut_mid": "1906-07-10T07:24Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-11",
+   "date_julian": "1906-06-28",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:52",
+   "az": 91.0,
+   "alt": 31.04,
+   "sun_alt": 31.0,
+   "phase": 245.7,
+   "illum": 0.71,
+   "minutes": 398,
+   "ut_mid": "1906-07-11T07:24Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-12",
+   "date_julian": "1906-06-29",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:52",
+   "az": 91.1,
+   "alt": 30.93,
+   "sun_alt": 30.9,
+   "phase": 257.3,
+   "illum": 0.61,
+   "minutes": 400,
+   "ut_mid": "1906-07-12T07:24Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-13",
+   "date_julian": "1906-06-30",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:32",
+   "lmt_end": "10:50",
+   "az": 90.8,
+   "alt": 30.48,
+   "sun_alt": 30.5,
+   "phase": 268.7,
+   "illum": 0.51,
+   "minutes": 398,
+   "ut_mid": "1906-07-13T07:22Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-28",
+   "date_julian": "1906-08-15",
+   "lmt_start": "05:12",
+   "lmt_mid": "07:50",
+   "lmt_end": "10:26",
+   "az": 104.3,
+   "alt": 25.28,
+   "sun_alt": 25.3,
+   "phase": 107.1,
+   "illum": 0.65,
+   "minutes": 316,
+   "ut_mid": "1906-08-28T07:40Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-29",
+   "date_julian": "1906-08-16",
+   "lmt_start": "05:14",
+   "lmt_mid": "07:50",
+   "lmt_end": "10:24",
+   "az": 104.7,
+   "alt": 25.06,
+   "sun_alt": 25.1,
+   "phase": 120.3,
+   "illum": 0.75,
+   "minutes": 312,
+   "ut_mid": "1906-08-29T07:40Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-14",
+   "date_julian": "1906-04-01",
+   "lmt_start": "05:16",
+   "lmt_mid": "07:50",
+   "lmt_end": "10:24",
+   "az": 105.2,
+   "alt": 24.74,
+   "sun_alt": 24.7,
+   "phase": 250.3,
+   "illum": 0.67,
+   "minutes": 310,
+   "ut_mid": "1906-04-14T07:40Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-15",
+   "date_julian": "1906-04-02",
+   "lmt_start": "05:14",
+   "lmt_mid": "07:50",
+   "lmt_end": "10:24",
+   "az": 105.0,
+   "alt": 25.05,
+   "sun_alt": 25.1,
+   "phase": 263.2,
+   "illum": 0.56,
+   "minutes": 312,
+   "ut_mid": "1906-04-15T07:40Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-07",
+   "date_julian": "1906-05-25",
+   "lmt_start": "04:10",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:44",
+   "az": 90.8,
+   "alt": 31.47,
+   "sun_alt": 31.5,
+   "phase": 186.0,
+   "illum": 1.0,
+   "minutes": 396,
+   "ut_mid": "1906-06-07T07:18Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-08",
+   "date_julian": "1906-05-26",
+   "lmt_start": "04:10",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:42",
+   "az": 90.3,
+   "alt": 31.18,
+   "sun_alt": 31.2,
+   "phase": 200.0,
+   "illum": 0.97,
+   "minutes": 394,
+   "ut_mid": "1906-06-08T07:16Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-09",
+   "date_julian": "1906-05-27",
+   "lmt_start": "04:10",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:42",
+   "az": 90.2,
+   "alt": 31.21,
+   "sun_alt": 31.2,
+   "phase": 213.7,
+   "illum": 0.92,
+   "minutes": 394,
+   "ut_mid": "1906-06-09T07:16Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-10",
+   "date_julian": "1906-05-28",
+   "lmt_start": "04:12",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:42",
+   "az": 90.4,
+   "alt": 31.57,
+   "sun_alt": 31.6,
+   "phase": 227.0,
+   "illum": 0.84,
+   "minutes": 392,
+   "ut_mid": "1906-06-10T07:18Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-05",
+   "date_julian": "1906-06-22",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:32",
+   "lmt_end": "10:48",
+   "az": 90.3,
+   "alt": 31.32,
+   "sun_alt": 31.3,
+   "phase": 167.8,
+   "illum": 0.99,
+   "minutes": 394,
+   "ut_mid": "1906-07-05T07:22Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-06",
+   "date_julian": "1906-06-23",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:32",
+   "lmt_end": "10:48",
+   "az": 90.3,
+   "alt": 31.23,
+   "sun_alt": 31.2,
+   "phase": 181.7,
+   "illum": 1.0,
+   "minutes": 394,
+   "ut_mid": "1906-07-06T07:22Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-07",
+   "date_julian": "1906-06-24",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:50",
+   "az": 90.7,
+   "alt": 31.46,
+   "sun_alt": 31.5,
+   "phase": 195.3,
+   "illum": 0.98,
+   "minutes": 396,
+   "ut_mid": "1906-07-07T07:24Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-08",
+   "date_julian": "1906-06-25",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:34",
+   "lmt_end": "10:50",
+   "az": 90.8,
+   "alt": 31.36,
+   "sun_alt": 31.4,
+   "phase": 208.5,
+   "illum": 0.94,
+   "minutes": 396,
+   "ut_mid": "1906-07-08T07:24Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-30",
+   "date_julian": "1906-08-17",
+   "lmt_start": "05:14",
+   "lmt_mid": "07:50",
+   "lmt_end": "10:24",
+   "az": 105.0,
+   "alt": 24.84,
+   "sun_alt": 24.8,
+   "phase": 133.4,
+   "illum": 0.84,
+   "minutes": 312,
+   "ut_mid": "1906-08-30T07:40Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-13",
+   "date_julian": "1906-03-31",
+   "lmt_start": "05:18",
+   "lmt_mid": "07:50",
+   "lmt_end": "10:22",
+   "az": 105.4,
+   "alt": 24.42,
+   "sun_alt": 24.4,
+   "phase": 236.9,
+   "illum": 0.77,
+   "minutes": 306,
+   "ut_mid": "1906-04-13T07:40Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-11",
+   "date_julian": "1906-05-29",
+   "lmt_start": "04:12",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:40",
+   "az": 89.9,
+   "alt": 31.26,
+   "sun_alt": 31.3,
+   "phase": 239.8,
+   "illum": 0.75,
+   "minutes": 390,
+   "ut_mid": "1906-06-11T07:16Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-12",
+   "date_julian": "1906-05-30",
+   "lmt_start": "04:12",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:40",
+   "az": 89.8,
+   "alt": 31.28,
+   "sun_alt": 31.3,
+   "phase": 252.1,
+   "illum": 0.65,
+   "minutes": 390,
+   "ut_mid": "1906-06-12T07:16Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-13",
+   "date_julian": "1906-05-31",
+   "lmt_start": "04:12",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:40",
+   "az": 89.7,
+   "alt": 31.29,
+   "sun_alt": 31.3,
+   "phase": 264.0,
+   "illum": 0.55,
+   "minutes": 390,
+   "ut_mid": "1906-06-13T07:16Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-14",
+   "date_julian": "1906-06-01",
+   "lmt_start": "04:12",
+   "lmt_mid": "07:26",
+   "lmt_end": "10:40",
+   "az": 89.7,
+   "alt": 31.3,
+   "sun_alt": 31.3,
+   "phase": 275.6,
+   "illum": 0.45,
+   "minutes": 390,
+   "ut_mid": "1906-06-14T07:16Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-15",
+   "date_julian": "1906-06-02",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 90.0,
+   "alt": 31.63,
+   "sun_alt": 31.6,
+   "phase": 286.9,
+   "illum": 0.35,
+   "minutes": 388,
+   "ut_mid": "1906-06-15T07:18Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-16",
+   "date_julian": "1906-06-03",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 89.9,
+   "alt": 31.63,
+   "sun_alt": 31.6,
+   "phase": 298.0,
+   "illum": 0.27,
+   "minutes": 388,
+   "ut_mid": "1906-06-16T07:18Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-17",
+   "date_julian": "1906-06-04",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 89.8,
+   "alt": 31.62,
+   "sun_alt": 31.6,
+   "phase": 309.0,
+   "illum": 0.19,
+   "minutes": 388,
+   "ut_mid": "1906-06-17T07:18Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-18",
+   "date_julian": "1906-06-05",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 89.7,
+   "alt": 31.6,
+   "sun_alt": 31.6,
+   "phase": 319.9,
+   "illum": 0.12,
+   "minutes": 388,
+   "ut_mid": "1906-06-18T07:18Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-19",
+   "date_julian": "1906-06-06",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 89.7,
+   "alt": 31.59,
+   "sun_alt": 31.6,
+   "phase": 330.8,
+   "illum": 0.06,
+   "minutes": 388,
+   "ut_mid": "1906-06-19T07:18Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-20",
+   "date_julian": "1906-06-07",
+   "lmt_start": "04:14",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 89.6,
+   "alt": 31.56,
+   "sun_alt": 31.6,
+   "phase": 341.7,
+   "illum": 0.03,
+   "minutes": 388,
+   "ut_mid": "1906-06-20T07:18Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-26",
+   "date_julian": "1906-06-13",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 89.4,
+   "alt": 31.32,
+   "sun_alt": 31.3,
+   "phase": 49.5,
+   "illum": 0.18,
+   "minutes": 386,
+   "ut_mid": "1906-06-26T07:18Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-27",
+   "date_julian": "1906-06-14",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:30",
+   "lmt_end": "10:42",
+   "az": 89.8,
+   "alt": 31.59,
+   "sun_alt": 31.6,
+   "phase": 61.5,
+   "illum": 0.26,
+   "minutes": 388,
+   "ut_mid": "1906-06-27T07:20Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-28",
+   "date_julian": "1906-06-15",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:30",
+   "lmt_end": "10:42",
+   "az": 89.8,
+   "alt": 31.53,
+   "sun_alt": 31.5,
+   "phase": 73.7,
+   "illum": 0.36,
+   "minutes": 388,
+   "ut_mid": "1906-06-28T07:20Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-29",
+   "date_julian": "1906-06-16",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:30",
+   "lmt_end": "10:42",
+   "az": 89.8,
+   "alt": 31.47,
+   "sun_alt": 31.5,
+   "phase": 86.3,
+   "illum": 0.47,
+   "minutes": 388,
+   "ut_mid": "1906-06-29T07:20Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-30",
+   "date_julian": "1906-06-17",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:30",
+   "lmt_end": "10:44",
+   "az": 89.8,
+   "alt": 31.4,
+   "sun_alt": 31.4,
+   "phase": 99.2,
+   "illum": 0.58,
+   "minutes": 390,
+   "ut_mid": "1906-06-30T07:20Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-01",
+   "date_julian": "1906-06-18",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:30",
+   "lmt_end": "10:44",
+   "az": 89.8,
+   "alt": 31.33,
+   "sun_alt": 31.3,
+   "phase": 112.4,
+   "illum": 0.69,
+   "minutes": 390,
+   "ut_mid": "1906-07-01T07:20Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-02",
+   "date_julian": "1906-06-19",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:30",
+   "lmt_end": "10:44",
+   "az": 89.8,
+   "alt": 31.25,
+   "sun_alt": 31.2,
+   "phase": 126.0,
+   "illum": 0.79,
+   "minutes": 390,
+   "ut_mid": "1906-07-02T07:20Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-03",
+   "date_julian": "1906-06-20",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:32",
+   "lmt_end": "10:46",
+   "az": 90.2,
+   "alt": 31.5,
+   "sun_alt": 31.5,
+   "phase": 139.9,
+   "illum": 0.88,
+   "minutes": 392,
+   "ut_mid": "1906-07-03T07:22Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-07-04",
+   "date_julian": "1906-06-21",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:32",
+   "lmt_end": "10:46",
+   "az": 90.2,
+   "alt": 31.41,
+   "sun_alt": 31.4,
+   "phase": 153.8,
+   "illum": 0.95,
+   "minutes": 392,
+   "ut_mid": "1906-07-04T07:22Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-08-31",
+   "date_julian": "1906-08-18",
+   "lmt_start": "05:16",
+   "lmt_mid": "07:50",
+   "lmt_end": "10:22",
+   "az": 105.3,
+   "alt": 24.61,
+   "sun_alt": 24.6,
+   "phase": 146.3,
+   "illum": 0.92,
+   "minutes": 308,
+   "ut_mid": "1906-08-31T07:40Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-12",
+   "date_julian": "1906-03-30",
+   "lmt_start": "05:20",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:22",
+   "az": 106.0,
+   "alt": 24.41,
+   "sun_alt": 24.4,
+   "phase": 223.2,
+   "illum": 0.86,
+   "minutes": 304,
+   "ut_mid": "1906-04-12T07:42Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-21",
+   "date_julian": "1906-06-08",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 89.6,
+   "alt": 31.53,
+   "sun_alt": 31.5,
+   "phase": 352.7,
+   "illum": 0.0,
+   "minutes": 386,
+   "ut_mid": "1906-06-21T07:18Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-22",
+   "date_julian": "1906-06-09",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 89.5,
+   "alt": 31.5,
+   "sun_alt": 31.5,
+   "phase": 3.8,
+   "illum": 0.0,
+   "minutes": 386,
+   "ut_mid": "1906-06-22T07:18Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-23",
+   "date_julian": "1906-06-10",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 89.5,
+   "alt": 31.46,
+   "sun_alt": 31.5,
+   "phase": 15.0,
+   "illum": 0.02,
+   "minutes": 386,
+   "ut_mid": "1906-06-23T07:18Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-24",
+   "date_julian": "1906-06-11",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 89.5,
+   "alt": 31.42,
+   "sun_alt": 31.4,
+   "phase": 26.3,
+   "illum": 0.05,
+   "minutes": 386,
+   "ut_mid": "1906-06-24T07:18Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-06-25",
+   "date_julian": "1906-06-12",
+   "lmt_start": "04:16",
+   "lmt_mid": "07:28",
+   "lmt_end": "10:40",
+   "az": 89.4,
+   "alt": 31.37,
+   "sun_alt": 31.4,
+   "phase": 37.8,
+   "illum": 0.11,
+   "minutes": 386,
+   "ut_mid": "1906-06-25T07:18Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-01",
+   "date_julian": "1906-08-19",
+   "lmt_start": "05:18",
+   "lmt_mid": "07:50",
+   "lmt_end": "10:22",
+   "az": 105.6,
+   "alt": 24.39,
+   "sun_alt": 24.4,
+   "phase": 159.2,
+   "illum": 0.97,
+   "minutes": 306,
+   "ut_mid": "1906-09-01T07:40Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-02",
+   "date_julian": "1906-08-20",
+   "lmt_start": "05:20",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:22",
+   "az": 106.3,
+   "alt": 24.47,
+   "sun_alt": 24.5,
+   "phase": 171.8,
+   "illum": 0.99,
+   "minutes": 304,
+   "ut_mid": "1906-09-02T07:42Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-11",
+   "date_julian": "1906-03-29",
+   "lmt_start": "05:22",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:22",
+   "az": 106.2,
+   "alt": 24.09,
+   "sun_alt": 24.1,
+   "phase": 209.2,
+   "illum": 0.94,
+   "minutes": 302,
+   "ut_mid": "1906-04-11T07:42Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-03",
+   "date_julian": "1906-08-21",
+   "lmt_start": "05:20",
+   "lmt_mid": "07:50",
+   "lmt_end": "10:20",
+   "az": 106.2,
+   "alt": 23.93,
+   "sun_alt": 23.9,
+   "phase": 184.1,
+   "illum": 1.0,
+   "minutes": 302,
+   "ut_mid": "1906-09-03T07:40Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-09",
+   "date_julian": "1906-03-27",
+   "lmt_start": "05:26",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:22",
+   "az": 107.0,
+   "alt": 23.74,
+   "sun_alt": 23.7,
+   "phase": 180.9,
+   "illum": 1.0,
+   "minutes": 298,
+   "ut_mid": "1906-04-09T07:44Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-10",
+   "date_julian": "1906-03-28",
+   "lmt_start": "05:24",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:22",
+   "az": 106.8,
+   "alt": 24.07,
+   "sun_alt": 24.1,
+   "phase": 195.1,
+   "illum": 0.98,
+   "minutes": 300,
+   "ut_mid": "1906-04-10T07:44Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-04",
+   "date_julian": "1906-08-22",
+   "lmt_start": "05:22",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:20",
+   "az": 107.0,
+   "alt": 24.01,
+   "sun_alt": 24.0,
+   "phase": 196.3,
+   "illum": 0.98,
+   "minutes": 300,
+   "ut_mid": "1906-09-04T07:42Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-08",
+   "date_julian": "1906-03-26",
+   "lmt_start": "05:28",
+   "lmt_mid": "07:56",
+   "lmt_end": "10:22",
+   "az": 107.6,
+   "alt": 23.72,
+   "sun_alt": 23.7,
+   "phase": 167.0,
+   "illum": 0.99,
+   "minutes": 296,
+   "ut_mid": "1906-04-08T07:46Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-05",
+   "date_julian": "1906-08-23",
+   "lmt_start": "05:24",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:18",
+   "az": 107.3,
+   "alt": 23.78,
+   "sun_alt": 23.8,
+   "phase": 208.1,
+   "illum": 0.94,
+   "minutes": 296,
+   "ut_mid": "1906-09-05T07:42Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-06",
+   "date_julian": "1906-08-24",
+   "lmt_start": "05:24",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:18",
+   "az": 107.6,
+   "alt": 23.54,
+   "sun_alt": 23.5,
+   "phase": 219.7,
+   "illum": 0.88,
+   "minutes": 296,
+   "ut_mid": "1906-09-06T07:42Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-07",
+   "date_julian": "1906-03-25",
+   "lmt_start": "05:30",
+   "lmt_mid": "07:56",
+   "lmt_end": "10:20",
+   "az": 107.8,
+   "alt": 23.38,
+   "sun_alt": 23.4,
+   "phase": 153.3,
+   "illum": 0.95,
+   "minutes": 292,
+   "ut_mid": "1906-04-07T07:46Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-07",
+   "date_julian": "1906-08-25",
+   "lmt_start": "05:26",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:16",
+   "az": 108.0,
+   "alt": 23.31,
+   "sun_alt": 23.3,
+   "phase": 231.0,
+   "illum": 0.81,
+   "minutes": 292,
+   "ut_mid": "1906-09-07T07:42Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-05",
+   "date_julian": "1906-03-23",
+   "lmt_start": "05:34",
+   "lmt_mid": "07:58",
+   "lmt_end": "10:20",
+   "az": 108.6,
+   "alt": 23.02,
+   "sun_alt": 23.0,
+   "phase": 127.4,
+   "illum": 0.8,
+   "minutes": 288,
+   "ut_mid": "1906-04-05T07:48Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-06",
+   "date_julian": "1906-03-24",
+   "lmt_start": "05:32",
+   "lmt_mid": "07:56",
+   "lmt_end": "10:20",
+   "az": 108.0,
+   "alt": 23.05,
+   "sun_alt": 23.0,
+   "phase": 140.1,
+   "illum": 0.88,
+   "minutes": 290,
+   "ut_mid": "1906-04-06T07:46Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-08",
+   "date_julian": "1906-08-26",
+   "lmt_start": "05:28",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:16",
+   "az": 108.3,
+   "alt": 23.07,
+   "sun_alt": 23.1,
+   "phase": 242.1,
+   "illum": 0.73,
+   "minutes": 290,
+   "ut_mid": "1906-09-08T07:42Z",
+   "fit": 0.21,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-04",
+   "date_julian": "1906-03-22",
+   "lmt_start": "05:36",
+   "lmt_mid": "07:58",
+   "lmt_end": "10:20",
+   "az": 108.8,
+   "alt": 22.67,
+   "sun_alt": 22.7,
+   "phase": 115.1,
+   "illum": 0.71,
+   "minutes": 286,
+   "ut_mid": "1906-04-04T07:48Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-09",
+   "date_julian": "1906-08-27",
+   "lmt_start": "05:28",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:14",
+   "az": 108.6,
+   "alt": 22.83,
+   "sun_alt": 22.8,
+   "phase": 253.1,
+   "illum": 0.65,
+   "minutes": 288,
+   "ut_mid": "1906-09-09T07:42Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-03",
+   "date_julian": "1906-03-21",
+   "lmt_start": "05:38",
+   "lmt_mid": "08:00",
+   "lmt_end": "10:20",
+   "az": 109.5,
+   "alt": 22.64,
+   "sun_alt": 22.6,
+   "phase": 103.3,
+   "illum": 0.61,
+   "minutes": 284,
+   "ut_mid": "1906-04-03T07:50Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-10",
+   "date_julian": "1906-08-28",
+   "lmt_start": "05:30",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:14",
+   "az": 108.9,
+   "alt": 22.59,
+   "sun_alt": 22.6,
+   "phase": 264.0,
+   "illum": 0.55,
+   "minutes": 286,
+   "ut_mid": "1906-09-10T07:42Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-11",
+   "date_julian": "1906-08-29",
+   "lmt_start": "05:32",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:12",
+   "az": 109.3,
+   "alt": 22.35,
+   "sun_alt": 22.3,
+   "phase": 274.9,
+   "illum": 0.46,
+   "minutes": 282,
+   "ut_mid": "1906-09-11T07:42Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-02",
+   "date_julian": "1906-03-20",
+   "lmt_start": "05:40",
+   "lmt_mid": "08:00",
+   "lmt_end": "10:20",
+   "az": 109.7,
+   "alt": 22.29,
+   "sun_alt": 22.3,
+   "phase": 91.8,
+   "illum": 0.52,
+   "minutes": 282,
+   "ut_mid": "1906-04-02T07:50Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-12",
+   "date_julian": "1906-08-30",
+   "lmt_start": "05:34",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:12",
+   "az": 110.0,
+   "alt": 22.41,
+   "sun_alt": 22.4,
+   "phase": 285.9,
+   "illum": 0.36,
+   "minutes": 280,
+   "ut_mid": "1906-09-12T07:44Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-04-01",
+   "date_julian": "1906-03-19",
+   "lmt_start": "05:42",
+   "lmt_mid": "08:00",
+   "lmt_end": "10:18",
+   "az": 109.9,
+   "alt": 21.94,
+   "sun_alt": 21.9,
+   "phase": 80.6,
+   "illum": 0.42,
+   "minutes": 278,
+   "ut_mid": "1906-04-01T07:50Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-13",
+   "date_julian": "1906-08-31",
+   "lmt_start": "05:34",
+   "lmt_mid": "07:52",
+   "lmt_end": "10:10",
+   "az": 109.9,
+   "alt": 21.86,
+   "sun_alt": 21.9,
+   "phase": 297.0,
+   "illum": 0.27,
+   "minutes": 278,
+   "ut_mid": "1906-09-13T07:42Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-14",
+   "date_julian": "1906-09-01",
+   "lmt_start": "05:36",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:10",
+   "az": 110.7,
+   "alt": 21.92,
+   "sun_alt": 21.9,
+   "phase": 308.4,
+   "illum": 0.19,
+   "minutes": 276,
+   "ut_mid": "1906-09-14T07:44Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-15",
+   "date_julian": "1906-09-02",
+   "lmt_start": "05:38",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:08",
+   "az": 111.0,
+   "alt": 21.67,
+   "sun_alt": 21.7,
+   "phase": 320.1,
+   "illum": 0.12,
+   "minutes": 272,
+   "ut_mid": "1906-09-15T07:44Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-16",
+   "date_julian": "1906-09-03",
+   "lmt_start": "05:38",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:08",
+   "az": 111.3,
+   "alt": 21.42,
+   "sun_alt": 21.4,
+   "phase": 332.2,
+   "illum": 0.06,
+   "minutes": 272,
+   "ut_mid": "1906-09-16T07:44Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-17",
+   "date_julian": "1906-09-04",
+   "lmt_start": "05:40",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:06",
+   "az": 111.7,
+   "alt": 21.17,
+   "sun_alt": 21.2,
+   "phase": 344.6,
+   "illum": 0.02,
+   "minutes": 268,
+   "ut_mid": "1906-09-17T07:44Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-18",
+   "date_julian": "1906-09-05",
+   "lmt_start": "05:42",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:06",
+   "az": 112.0,
+   "alt": 20.92,
+   "sun_alt": 20.9,
+   "phase": 357.4,
+   "illum": 0.0,
+   "minutes": 266,
+   "ut_mid": "1906-09-18T07:44Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-19",
+   "date_julian": "1906-09-06",
+   "lmt_start": "05:44",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:04",
+   "az": 112.3,
+   "alt": 20.67,
+   "sun_alt": 20.7,
+   "phase": 10.5,
+   "illum": 0.01,
+   "minutes": 262,
+   "ut_mid": "1906-09-19T07:44Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-20",
+   "date_julian": "1906-09-07",
+   "lmt_start": "05:44",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:04",
+   "az": 112.6,
+   "alt": 20.41,
+   "sun_alt": 20.4,
+   "phase": 23.8,
+   "illum": 0.04,
+   "minutes": 262,
+   "ut_mid": "1906-09-20T07:44Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-21",
+   "date_julian": "1906-09-08",
+   "lmt_start": "05:46",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:02",
+   "az": 113.0,
+   "alt": 20.16,
+   "sun_alt": 20.2,
+   "phase": 37.3,
+   "illum": 0.1,
+   "minutes": 258,
+   "ut_mid": "1906-09-21T07:44Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-22",
+   "date_julian": "1906-09-09",
+   "lmt_start": "05:48",
+   "lmt_mid": "07:56",
+   "lmt_end": "10:02",
+   "az": 113.7,
+   "alt": 20.2,
+   "sun_alt": 20.2,
+   "phase": 50.9,
+   "illum": 0.18,
+   "minutes": 256,
+   "ut_mid": "1906-09-22T07:46Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-23",
+   "date_julian": "1906-09-10",
+   "lmt_start": "05:48",
+   "lmt_mid": "07:54",
+   "lmt_end": "10:00",
+   "az": 113.6,
+   "alt": 19.64,
+   "sun_alt": 19.6,
+   "phase": 64.3,
+   "illum": 0.28,
+   "minutes": 254,
+   "ut_mid": "1906-09-23T07:44Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-24",
+   "date_julian": "1906-09-11",
+   "lmt_start": "05:50",
+   "lmt_mid": "07:56",
+   "lmt_end": "10:00",
+   "az": 114.4,
+   "alt": 19.69,
+   "sun_alt": 19.7,
+   "phase": 77.7,
+   "illum": 0.39,
+   "minutes": 252,
+   "ut_mid": "1906-09-24T07:46Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-25",
+   "date_julian": "1906-09-12",
+   "lmt_start": "05:52",
+   "lmt_mid": "07:56",
+   "lmt_end": "09:58",
+   "az": 114.7,
+   "alt": 19.42,
+   "sun_alt": 19.4,
+   "phase": 90.9,
+   "illum": 0.51,
+   "minutes": 248,
+   "ut_mid": "1906-09-25T07:46Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-26",
+   "date_julian": "1906-09-13",
+   "lmt_start": "05:54",
+   "lmt_mid": "07:56",
+   "lmt_end": "09:58",
+   "az": 115.0,
+   "alt": 19.16,
+   "sun_alt": 19.2,
+   "phase": 103.8,
+   "illum": 0.62,
+   "minutes": 246,
+   "ut_mid": "1906-09-26T07:46Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-27",
+   "date_julian": "1906-09-14",
+   "lmt_start": "05:54",
+   "lmt_mid": "07:56",
+   "lmt_end": "09:56",
+   "az": 115.3,
+   "alt": 18.9,
+   "sun_alt": 18.9,
+   "phase": 116.6,
+   "illum": 0.72,
+   "minutes": 244,
+   "ut_mid": "1906-09-27T07:46Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-28",
+   "date_julian": "1906-09-15",
+   "lmt_start": "05:56",
+   "lmt_mid": "07:56",
+   "lmt_end": "09:56",
+   "az": 115.6,
+   "alt": 18.64,
+   "sun_alt": 18.6,
+   "phase": 129.2,
+   "illum": 0.82,
+   "minutes": 242,
+   "ut_mid": "1906-09-28T07:46Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-29",
+   "date_julian": "1906-09-16",
+   "lmt_start": "05:58",
+   "lmt_mid": "07:56",
+   "lmt_end": "09:54",
+   "az": 116.0,
+   "alt": 18.38,
+   "sun_alt": 18.4,
+   "phase": 141.6,
+   "illum": 0.89,
+   "minutes": 238,
+   "ut_mid": "1906-09-29T07:46Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-09-30",
+   "date_julian": "1906-09-17",
+   "lmt_start": "06:00",
+   "lmt_mid": "07:58",
+   "lmt_end": "09:54",
+   "az": 116.7,
+   "alt": 18.4,
+   "sun_alt": 18.4,
+   "phase": 153.8,
+   "illum": 0.95,
+   "minutes": 236,
+   "ut_mid": "1906-09-30T07:48Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-01",
+   "date_julian": "1906-09-18",
+   "lmt_start": "06:00",
+   "lmt_mid": "07:56",
+   "lmt_end": "09:52",
+   "az": 116.6,
+   "alt": 17.85,
+   "sun_alt": 17.8,
+   "phase": 165.7,
+   "illum": 0.98,
+   "minutes": 234,
+   "ut_mid": "1906-10-01T07:46Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-02",
+   "date_julian": "1906-09-19",
+   "lmt_start": "06:02",
+   "lmt_mid": "07:58",
+   "lmt_end": "09:52",
+   "az": 117.3,
+   "alt": 17.87,
+   "sun_alt": 17.9,
+   "phase": 177.6,
+   "illum": 1.0,
+   "minutes": 232,
+   "ut_mid": "1906-10-02T07:48Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-03",
+   "date_julian": "1906-09-20",
+   "lmt_start": "06:04",
+   "lmt_mid": "07:58",
+   "lmt_end": "09:52",
+   "az": 117.6,
+   "alt": 17.6,
+   "sun_alt": 17.6,
+   "phase": 189.2,
+   "illum": 0.99,
+   "minutes": 230,
+   "ut_mid": "1906-10-03T07:48Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-04",
+   "date_julian": "1906-09-21",
+   "lmt_start": "06:04",
+   "lmt_mid": "07:58",
+   "lmt_end": "09:50",
+   "az": 117.9,
+   "alt": 17.34,
+   "sun_alt": 17.3,
+   "phase": 200.6,
+   "illum": 0.97,
+   "minutes": 228,
+   "ut_mid": "1906-10-04T07:48Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-05",
+   "date_julian": "1906-09-22",
+   "lmt_start": "06:06",
+   "lmt_mid": "07:58",
+   "lmt_end": "09:50",
+   "az": 118.2,
+   "alt": 17.07,
+   "sun_alt": 17.1,
+   "phase": 211.8,
+   "illum": 0.92,
+   "minutes": 226,
+   "ut_mid": "1906-10-05T07:48Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-06",
+   "date_julian": "1906-09-23",
+   "lmt_start": "06:08",
+   "lmt_mid": "07:58",
+   "lmt_end": "09:48",
+   "az": 118.5,
+   "alt": 16.8,
+   "sun_alt": 16.8,
+   "phase": 222.9,
+   "illum": 0.87,
+   "minutes": 222,
+   "ut_mid": "1906-10-06T07:48Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-07",
+   "date_julian": "1906-09-24",
+   "lmt_start": "06:10",
+   "lmt_mid": "08:00",
+   "lmt_end": "09:48",
+   "az": 119.2,
+   "alt": 16.81,
+   "sun_alt": 16.8,
+   "phase": 233.8,
+   "illum": 0.8,
+   "minutes": 220,
+   "ut_mid": "1906-10-07T07:50Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-08",
+   "date_julian": "1906-09-25",
+   "lmt_start": "06:10",
+   "lmt_mid": "07:58",
+   "lmt_end": "09:46",
+   "az": 119.1,
+   "alt": 16.26,
+   "sun_alt": 16.3,
+   "phase": 244.6,
+   "illum": 0.71,
+   "minutes": 218,
+   "ut_mid": "1906-10-08T07:48Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-09",
+   "date_julian": "1906-09-26",
+   "lmt_start": "06:12",
+   "lmt_mid": "08:00",
+   "lmt_end": "09:46",
+   "az": 119.8,
+   "alt": 16.27,
+   "sun_alt": 16.3,
+   "phase": 255.5,
+   "illum": 0.63,
+   "minutes": 216,
+   "ut_mid": "1906-10-09T07:50Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-10",
+   "date_julian": "1906-09-27",
+   "lmt_start": "06:14",
+   "lmt_mid": "08:00",
+   "lmt_end": "09:44",
+   "az": 120.1,
+   "alt": 16.0,
+   "sun_alt": 16.0,
+   "phase": 266.4,
+   "illum": 0.53,
+   "minutes": 212,
+   "ut_mid": "1906-10-10T07:50Z",
+   "fit": 0.46,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-11",
+   "date_julian": "1906-09-28",
+   "lmt_start": "06:16",
+   "lmt_mid": "08:00",
+   "lmt_end": "09:44",
+   "az": 120.4,
+   "alt": 15.73,
+   "sun_alt": 15.7,
+   "phase": 277.5,
+   "illum": 0.43,
+   "minutes": 210,
+   "ut_mid": "1906-10-11T07:50Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-12",
+   "date_julian": "1906-09-29",
+   "lmt_start": "06:16",
+   "lmt_mid": "08:00",
+   "lmt_end": "09:42",
+   "az": 120.7,
+   "alt": 15.45,
+   "sun_alt": 15.5,
+   "phase": 288.8,
+   "illum": 0.34,
+   "minutes": 208,
+   "ut_mid": "1906-10-12T07:50Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-13",
+   "date_julian": "1906-09-30",
+   "lmt_start": "06:18",
+   "lmt_mid": "08:00",
+   "lmt_end": "09:42",
+   "az": 120.9,
+   "alt": 15.18,
+   "sun_alt": 15.2,
+   "phase": 300.5,
+   "illum": 0.25,
+   "minutes": 206,
+   "ut_mid": "1906-10-13T07:50Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-14",
+   "date_julian": "1906-10-01",
+   "lmt_start": "06:20",
+   "lmt_mid": "08:02",
+   "lmt_end": "09:42",
+   "az": 121.6,
+   "alt": 15.19,
+   "sun_alt": 15.2,
+   "phase": 312.6,
+   "illum": 0.16,
+   "minutes": 204,
+   "ut_mid": "1906-10-14T07:52Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-15",
+   "date_julian": "1906-10-02",
+   "lmt_start": "06:22",
+   "lmt_mid": "08:02",
+   "lmt_end": "09:40",
+   "az": 121.9,
+   "alt": 14.91,
+   "sun_alt": 14.9,
+   "phase": 325.1,
+   "illum": 0.09,
+   "minutes": 200,
+   "ut_mid": "1906-10-15T07:52Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-16",
+   "date_julian": "1906-10-03",
+   "lmt_start": "06:22",
+   "lmt_mid": "08:02",
+   "lmt_end": "09:40",
+   "az": 122.2,
+   "alt": 14.64,
+   "sun_alt": 14.6,
+   "phase": 338.1,
+   "illum": 0.04,
+   "minutes": 200,
+   "ut_mid": "1906-10-16T07:52Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-17",
+   "date_julian": "1906-10-04",
+   "lmt_start": "06:24",
+   "lmt_mid": "08:02",
+   "lmt_end": "09:38",
+   "az": 122.4,
+   "alt": 14.36,
+   "sun_alt": 14.4,
+   "phase": 351.5,
+   "illum": 0.01,
+   "minutes": 196,
+   "ut_mid": "1906-10-17T07:52Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-18",
+   "date_julian": "1906-10-05",
+   "lmt_start": "06:26",
+   "lmt_mid": "08:02",
+   "lmt_end": "09:38",
+   "az": 122.7,
+   "alt": 14.09,
+   "sun_alt": 14.1,
+   "phase": 5.3,
+   "illum": 0.0,
+   "minutes": 194,
+   "ut_mid": "1906-10-18T07:52Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-19",
+   "date_julian": "1906-10-06",
+   "lmt_start": "06:28",
+   "lmt_mid": "08:02",
+   "lmt_end": "09:36",
+   "az": 122.9,
+   "alt": 13.81,
+   "sun_alt": 13.8,
+   "phase": 19.2,
+   "illum": 0.03,
+   "minutes": 190,
+   "ut_mid": "1906-10-19T07:52Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-20",
+   "date_julian": "1906-10-07",
+   "lmt_start": "06:30",
+   "lmt_mid": "08:04",
+   "lmt_end": "09:36",
+   "az": 123.6,
+   "alt": 13.81,
+   "sun_alt": 13.8,
+   "phase": 33.2,
+   "illum": 0.08,
+   "minutes": 188,
+   "ut_mid": "1906-10-20T07:54Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-21",
+   "date_julian": "1906-10-08",
+   "lmt_start": "06:30",
+   "lmt_mid": "08:04",
+   "lmt_end": "09:36",
+   "az": 123.8,
+   "alt": 13.54,
+   "sun_alt": 13.5,
+   "phase": 47.0,
+   "illum": 0.16,
+   "minutes": 188,
+   "ut_mid": "1906-10-21T07:54Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-22",
+   "date_julian": "1906-10-09",
+   "lmt_start": "06:32",
+   "lmt_mid": "08:04",
+   "lmt_end": "09:34",
+   "az": 124.1,
+   "alt": 13.26,
+   "sun_alt": 13.3,
+   "phase": 60.6,
+   "illum": 0.25,
+   "minutes": 184,
+   "ut_mid": "1906-10-22T07:54Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-23",
+   "date_julian": "1906-10-10",
+   "lmt_start": "06:34",
+   "lmt_mid": "08:04",
+   "lmt_end": "09:34",
+   "az": 124.3,
+   "alt": 12.99,
+   "sun_alt": 13.0,
+   "phase": 73.9,
+   "illum": 0.36,
+   "minutes": 182,
+   "ut_mid": "1906-10-23T07:54Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-24",
+   "date_julian": "1906-10-11",
+   "lmt_start": "06:36",
+   "lmt_mid": "08:06",
+   "lmt_end": "09:34",
+   "az": 125.0,
+   "alt": 12.99,
+   "sun_alt": 13.0,
+   "phase": 86.9,
+   "illum": 0.47,
+   "minutes": 180,
+   "ut_mid": "1906-10-24T07:56Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-25",
+   "date_julian": "1906-10-12",
+   "lmt_start": "06:38",
+   "lmt_mid": "08:06",
+   "lmt_end": "09:32",
+   "az": 125.2,
+   "alt": 12.71,
+   "sun_alt": 12.7,
+   "phase": 99.5,
+   "illum": 0.58,
+   "minutes": 176,
+   "ut_mid": "1906-10-25T07:56Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-26",
+   "date_julian": "1906-10-13",
+   "lmt_start": "06:38",
+   "lmt_mid": "08:06",
+   "lmt_end": "09:32",
+   "az": 125.4,
+   "alt": 12.44,
+   "sun_alt": 12.4,
+   "phase": 111.8,
+   "illum": 0.69,
+   "minutes": 176,
+   "ut_mid": "1906-10-26T07:56Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-27",
+   "date_julian": "1906-10-14",
+   "lmt_start": "06:40",
+   "lmt_mid": "08:06",
+   "lmt_end": "09:32",
+   "az": 125.6,
+   "alt": 12.17,
+   "sun_alt": 12.2,
+   "phase": 123.9,
+   "illum": 0.78,
+   "minutes": 174,
+   "ut_mid": "1906-10-27T07:56Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-28",
+   "date_julian": "1906-10-15",
+   "lmt_start": "06:42",
+   "lmt_mid": "08:06",
+   "lmt_end": "09:30",
+   "az": 125.8,
+   "alt": 11.9,
+   "sun_alt": 11.9,
+   "phase": 135.8,
+   "illum": 0.86,
+   "minutes": 170,
+   "ut_mid": "1906-10-28T07:56Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-29",
+   "date_julian": "1906-10-16",
+   "lmt_start": "06:44",
+   "lmt_mid": "08:08",
+   "lmt_end": "09:30",
+   "az": 126.4,
+   "alt": 11.89,
+   "sun_alt": 11.9,
+   "phase": 147.5,
+   "illum": 0.92,
+   "minutes": 168,
+   "ut_mid": "1906-10-29T07:58Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-30",
+   "date_julian": "1906-10-17",
+   "lmt_start": "06:44",
+   "lmt_mid": "08:08",
+   "lmt_end": "09:30",
+   "az": 126.6,
+   "alt": 11.63,
+   "sun_alt": 11.6,
+   "phase": 159.0,
+   "illum": 0.97,
+   "minutes": 168,
+   "ut_mid": "1906-10-30T07:58Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  },
+  {
+   "date": "1906-10-31",
+   "date_julian": "1906-10-18",
+   "lmt_start": "06:46",
+   "lmt_mid": "08:08",
+   "lmt_end": "09:28",
+   "az": 126.8,
+   "alt": 11.36,
+   "sun_alt": 11.4,
+   "phase": 170.3,
+   "illum": 0.99,
+   "minutes": 164,
+   "ut_mid": "1906-10-31T07:58Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 366,
+  "expected_by_chance": 287.82,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "undatable"
+}

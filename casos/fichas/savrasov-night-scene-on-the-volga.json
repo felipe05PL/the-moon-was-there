@@ -1,0 +1,110 @@
+{
+ "id": "savrasov-night-scene-on-the-volga",
+ "wikidata": null,
+ "title": "Night Scene on the Volga",
+ "artist": "Alexei Savrasov",
+ "year_text": "1871",
+ "museum": "The Metropolitan Museum of Art",
+ "page_url": "https://www.metmuseum.org/art/collection/search/437631",
+ "image": {
+  "local": "datos/img/1280/31/met437631.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "The Metropolitan Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Barges ride at anchor on the Volga by a church town under a heavy, glowing night sky. Neither the town nor the source of the light can be identified.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk",
+  "why_phase": "Warm glow behind a dark cloud low over the wooded high bank; no disc visible. The title says night, so it may be the hidden Moon, but it could equally be the afterglow of the Sun."
+ },
+ "source_batch": "V05-soles",
+ "site": {
+  "place": "A town with a church on the bank of the Volga (not identified)",
+  "certainty": "weak",
+  "how_identified": "Spire and dome at left and a high bank; not matched to any town.",
+  "sources": [
+   {
+    "url": "https://www.metmuseum.org/art/collection/search/437631",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   980
+  ],
+  "target": {
+   "x": 540,
+   "y": 420
+  },
+  "horizon_y": 540,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1870-12-01",
+  "end": "1871-12-31",
+  "why": "Dated 1871; Savrasov was on the upper Volga around 1870-71. No document places him at this spot.",
+  "sources": [
+   {
+    "url": "https://www.metmuseum.org/art/collection/search/437631",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://azbyka.ru/art/grachi-prileteli/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Open water, no ice or snow, boats afloat: navigation season (reading of the picture; Julian/Gregorian not relevant without a date).",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "He travelled to the Volga and Kostroma region in early spring 1871.",
+   "source": "https://azbyka.ru/art/grachi-prileteli/",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No disc",
+  "Town unidentified",
+  "Studio nocturne"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/437631",
+   "what_it_supports": "Met record: date 1871 (seen in search results)"
+  },
+  {
+   "url": "https://azbyka.ru/art/grachi-prileteli/",
+   "what_it_supports": "1871 Volga trip"
+  }
+ ],
+ "why_undatable": "The Moon is behind the clouds and we could not name the town.",
+ "artist_dates": "1830-1897",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

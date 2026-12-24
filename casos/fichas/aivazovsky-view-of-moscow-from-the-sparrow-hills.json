@@ -1,0 +1,118 @@
+{
+ "id": "aivazovsky-view-of-moscow-from-the-sparrow-hills",
+ "wikidata": "Q105540847",
+ "title": "View of Moscow from the Sparrow Hills",
+ "artist": "Ivan Aivazovsky",
+ "year_text": "1851",
+ "museum": "",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/1280/69/wa0005_4469.jpg",
+  "commons_file": "Ivan Constantinovich Aivazovsky - View of Moscow from the Sparrow Hills.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Ivan_Constantinovich_Aivazovsky_-_View_of_Moscow_from_the_Sparrow_Hills.JPG",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Moscow glowing at evening seen from the Sparrow Hills, with a faint pale mark high on the right. The mark is too indistinct to be safely called the Moon or a planet.",
+ "sky": {
+  "body": "unclear",
+  "light": "sunset",
+  "why_phase": "Tiny faint whitish smudge at upper right in a clear evening sky; it has no crescent shape or sharp point and may be a wisp of cloud, a faint daytime Moon or a blemish of the reproduction. The warm low light comes from behind left (western Sun)."
+ },
+ "source_batch": "U09-rusia",
+ "site": {
+  "place": "Sparrow Hills above the Moskva river bend",
+  "observer": {
+   "lat": 55.7093,
+   "lon": 37.5423,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title; Novodevichy convent left, city and river bend ahead",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   683
+  ],
+  "target": {
+   "x": 1145,
+   "y": 185
+  },
+  "horizon_y": 495,
+  "azimuth": 56,
+  "azimuth_err": 10,
+  "how": "Fit of the two landmarks from the assumed spot (focal length about 1500 px) extended to the smudge",
+  "altitude": 11.5,
+  "altitude_err": 3,
+  "landmarks": [
+   {
+    "name": "Novodevichy convent bell tower",
+    "x": 328,
+    "lat": 55.725972,
+    "lon": 37.556583,
+    "source": "https://ru.wikipedia.org/wiki/%D0%9D%D0%BE%D0%B2%D0%BE%D0%B4%D0%B5%D0%B2%D0%B8%D1%87%D0%B8%D0%B9_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C"
+   },
+   {
+    "name": "Large dome in city centre, taken as Cathedral of Christ the Saviour",
+    "x": 848,
+    "lat": 55.744592,
+    "lon": 37.605614,
+    "source": "https://ru.wikipedia.org/wiki/%D0%A5%D1%80%D0%B0%D0%BC_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B0_%D0%A1%D0%BF%D0%B0%D1%81%D0%B8%D1%82%D0%B5%D0%BB%D1%8F"
+   }
+  ]
+ },
+ "window": {
+  "start": "1848-01-01",
+  "end": "1851-12-31",
+  "why": "Aivazovsky showed in Moscow in 1848 and 1851; canvas dated 1851. Green season, so a March 1851 exhibition visit does not fit the view. Russian dates of this period are Julian (add 12 days in the 19th century for Gregorian).",
+  "sources": [
+   {
+    "url": "https://cyclowiki.org/wiki/%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%83_%D1%81_%D0%92%D0%BE%D1%80%D0%BE%D0%B1%D1%8C%D1%91%D0%B2%D1%8B%D1%85_%D0%B3%D0%BE%D1%80_(%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE)",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://collectiononline.kreml.ru/en/entity/OBJECT/8723",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Green grass and foliage, warm evening",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "before": "1851-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Sky object may not exist",
+  "Studio painter working from memory",
+  "The Russian Museum 1848 view (40 x 51 cm) is a different, oval composition; no museum record found for this one"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://cyclowiki.org/wiki/%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D1%83_%D1%81_%D0%92%D0%BE%D1%80%D0%BE%D0%B1%D1%8C%D1%91%D0%B2%D1%8B%D1%85_%D0%B3%D0%BE%D1%80_(%D0%BA%D0%B0%D1%80%D1%82%D0%B8%D0%BD%D0%B0_%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE)",
+   "what_it_supports": "Moscow exhibitions 1848 and 1851; the 1848 version"
+  },
+  {
+   "url": "https://collectiononline.kreml.ru/en/entity/OBJECT/8723",
+   "what_it_supports": "another Moscow panorama dated 1851"
+  }
+ ],
+ "why_undatable": "The spot in the sky may be an evening star or a mark on the canvas.",
+ "artist_dates": "1817-1900",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,98 @@
+{
+ "id": "buhot-convoi-funebre-au-boulevard-de-clichy",
+ "wikidata": null,
+ "title": "Funeral Procession on the Boulevard de Clichy",
+ "artist": "Félix Buhot",
+ "year_text": "1887",
+ "museum": "National Gallery of Art, Washington",
+ "page_url": "https://www.nga.gov/collection/art-object-page.4439.html",
+ "image": {
+  "local": "datos/img/1280/39/nga4439.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "National Gallery of Art, Washington, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Buhot's funeral procession on the boulevard de Clichy is a composed, poetic print. Its Moon is an ornament and cannot be dated.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk",
+  "why_phase": "Decorative cloud-wrapped orb crossed by silhouettes, part of a composed print with painted margins and verses."
+ },
+ "source_batch": "U05-francia-norte",
+ "site": {
+  "place": "Boulevard de Clichy, Paris, towards Place Clichy (shop sign)",
+  "observer": {
+   "lat": 48.8837,
+   "lon": 2.333,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Sign 'A la Place Clichy'",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Boulevard+de+Clichy",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   1208
+  ],
+  "target": {
+   "x": 410,
+   "y": 265
+  },
+  "horizon_y": null,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1873-01-01",
+  "end": "1887-12-31",
+  "why": "Signed 1887; Buhot lived on the boulevard for years. Not tied to any real funeral: the verse speaks of a dead undertaker's man.",
+  "sources": [
+   {
+    "url": "https://www.nga.gov/collection/art-object-page.4439.html",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://collections.artsmia.org/art/54187",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Verse about Parisian skies and a dead croquemort",
+   "source": "https://collections.artsmia.org/art/54187",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The orb may be meant as a veiled Sun"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nga.gov/collection/art-object-page.4439.html",
+   "what_it_supports": "print record"
+  },
+  {
+   "url": "https://collections.artsmia.org/art/54187",
+   "what_it_supports": "verse and subject"
+  }
+ ],
+ "why_undatable": "The ring in the sky has a black centre and belongs to the ornament, like the birds in the margin. It is not a Moon to be dated.",
+ "artist_dates": "1847-1898",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

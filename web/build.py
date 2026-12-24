@@ -51,7 +51,7 @@ def img(im, alt, sizes, up="", first=False, cap=1200, extra=""):
     """AVIF at the width the screen needs, JPEG for old browsers. Only the first picture of a page is loaded at once."""
     ss = ", ".join(f'{up}img/{im["id"]}-{x}.avif {x}w' for x in im["ws"] if x <= cap or x == im["ws"][0]); load = 'fetchpriority="high"' if first else 'loading="lazy" decoding="async"'
     return f'<picture><source type="image/avif" srcset="{ss}" sizes="{sizes}"><img src="{up}img/{im["id"]}.jpg" width="{im["w"]}" height="{im["h"]}" {load} alt="{E(alt)}"{extra}></picture>'
-OPEN = ("commons.wikimedia.org", "metmuseum.org", "nga.gov", "clevelandart.org", "artic.edu", "rijksmuseum.nl", "si.edu", "smk.dk", "artsmia.org")
+OPEN = ("commons.wikimedia.org", "metmuseum.org", "nga.gov", "clevelandart.org", "artic.edu", "rijksmuseum.nl", "si.edu", "collection.cooperhewitt.org", "wellcomecollection.org", "smk.dk", "artsmia.org")
 def open_image(c):
     """Only Commons or open-access museum files are ever published. Anything else stays a working copy."""
     i = c.get("image") or {}; u = " ".join(str(i.get(k) or "") for k in ("page", "url", "commons_file")); return bool(i.get("commons_file")) or any(d in u for d in OPEN)
@@ -96,6 +96,7 @@ def licence(t):
     """Closed list: anything else stops the build, so nothing is published under the wrong terms."""
     t = (t or "").lower()
     if "by-sa 4.0" in t: return '<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license">CC BY-SA 4.0</a>'
+    if "by-sa 3.0" in t: return '<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener license">CC BY-SA 3.0</a>'
     if "by 4.0" in t: return '<a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener license">CC BY 4.0</a>'
     if "by 3.0" in t: return '<a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener license">CC BY 3.0</a>'
     if "cc0" in t: return "CC0"

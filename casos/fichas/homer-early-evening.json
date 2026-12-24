@@ -1,0 +1,85 @@
+{
+ "id": "homer-early-evening",
+ "wikidata": "Q136674391",
+ "title": "Early Evening",
+ "artist": "Winslow Homer",
+ "year_text": "1881",
+ "museum": "National Museum of Asian Art, Freer Collection",
+ "page_url": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1908.14a-b",
+ "image": {
+  "local": "datos/img/500/91/Q136674391.jpg",
+  "commons_file": "Winslow Homer - Early Evening (1881).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_Early_Evening_(1881).jpg",
+  "licence": "Public domain",
+  "credit": "National Museum of Asian Art, Freer Collection, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Homer started this scene on the English coast in 1881 and remade it in Maine 26 years later. The slim crescent is part of a composed picture, not a record of one evening.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Very thin crescent, lit on the right, in a pale evening sky between clouds. The canvas was begun in 1881, shown in another form in 1893 and cut down and recomposed in the studio in 1907, so the crescent cannot be tied to any observed evening."
+ },
+ "source_batch": "V04-skagen-oeste",
+ "site": {
+  "place": null,
+  "certainty": "weak",
+  "how_identified": null,
+  "sources": []
+ },
+ "view": {
+  "size": [
+   500,
+   423
+  ],
+  "target": {
+   "x": 212,
+   "y": 24
+  },
+  "horizon_y": null,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1881-01-01",
+  "end": "1907-12-31",
+  "why": "Begun at Cullercoats in 1881, finished at Prouts Neck in 1907.",
+  "sources": [
+   {
+    "url": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1908.14a-b",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Exhibited in 1893 as 'Sailors Take Warning (Sunset)' with three figures; reworked 1907.",
+   "source": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1908.14a-b",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Unknown whether the moon dates from 1881 or 1907",
+  "No viewpoint"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_F1908.14a-b",
+   "what_it_supports": "1881, reworked 1907, 1893 title"
+  },
+  {
+   "url": "https://www.metmuseum.org/ja/essays/winslow-homer-1836-1910",
+   "what_it_supports": "Homer at Cullercoats 1881-1882"
+  }
+ ],
+ "why_undatable": "Homer began it in England in 1881 and repainted it a quarter of a century later. The strip of Moon in the clouds may belong to either moment.",
+ "artist_dates": "1836-1910",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,551 @@
+{
+ "id": "korovin-harbour-at-sevastopol",
+ "computed_at": "2026-12-24T14:15",
+ "constraint": {
+  "lat": 44.61722,
+  "lon": 33.52583,
+  "start": "1916-01-01",
+  "end": "1917-01-13",
+  "body": "moon",
+  "az": 82.0,
+  "az_tol": 15.0,
+  "alt": [
+   4.0,
+   16.0
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 23,
+ "n_after_clues": 23,
+ "lunations": [
+  [
+   "1916-01-19",
+   "1916-01-20",
+   "1916-01-21",
+   "1916-01-22"
+  ],
+  [
+   "1916-02-18",
+   "1916-02-19",
+   "1916-02-20"
+  ],
+  [
+   "1916-09-12",
+   "1916-09-13"
+  ],
+  [
+   "1916-10-10",
+   "1916-10-11",
+   "1916-10-12"
+  ],
+  [
+   "1916-11-09",
+   "1916-11-10",
+   "1916-11-11"
+  ],
+  [
+   "1916-12-08",
+   "1916-12-09",
+   "1916-12-10",
+   "1916-12-11"
+  ],
+  [
+   "1917-01-07",
+   "1917-01-08",
+   "1917-01-09",
+   "1917-01-10"
+  ]
+ ],
+ "runs": [
+  [
+   "1916-01-19",
+   "1916-01-22",
+   4
+  ],
+  [
+   "1916-02-18",
+   "1916-02-20",
+   3
+  ],
+  [
+   "1916-09-12",
+   "1916-09-13",
+   2
+  ],
+  [
+   "1916-10-10",
+   "1916-10-12",
+   3
+  ],
+  [
+   "1916-11-09",
+   "1916-11-11",
+   3
+  ],
+  [
+   "1916-12-08",
+   "1916-12-11",
+   4
+  ],
+  [
+   "1917-01-07",
+   "1917-01-10",
+   4
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1916-10-11",
+   "date_julian": "1916-09-28",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:38",
+   "az": 83.8,
+   "alt": 12.26,
+   "sun_alt": -9.9,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1916-10-11T16:03Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-01-10",
+   "date_julian": "1916-12-28",
+   "lmt_start": "19:24",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:34",
+   "az": 81.4,
+   "alt": 10.13,
+   "sun_alt": -34.6,
+   "phase": 206.1,
+   "illum": 0.95,
+   "minutes": 72,
+   "ut_mid": "1917-01-10T17:45Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-02-18",
+   "date_julian": "1916-02-05",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:40",
+   "az": 86.5,
+   "alt": 13.2,
+   "sun_alt": -9.5,
+   "phase": 175.1,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1916-02-18T16:09Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-01-21",
+   "date_julian": "1916-01-08",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:46",
+   "az": 78.8,
+   "alt": 10.16,
+   "sun_alt": -24.1,
+   "phase": 195.0,
+   "illum": 0.98,
+   "minutes": 72,
+   "ut_mid": "1916-01-21T16:57Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-09-13",
+   "date_julian": "1916-08-31",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:12",
+   "az": 85.6,
+   "alt": 9.92,
+   "sun_alt": -14.5,
+   "phase": 204.8,
+   "illum": 0.95,
+   "minutes": 70,
+   "ut_mid": "1916-09-13T17:23Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-01-22",
+   "date_julian": "1916-01-09",
+   "lmt_start": "19:40",
+   "lmt_mid": "20:16",
+   "lmt_end": "20:50",
+   "az": 86.0,
+   "alt": 10.04,
+   "sun_alt": -35.4,
+   "phase": 206.8,
+   "illum": 0.95,
+   "minutes": 72,
+   "ut_mid": "1916-01-22T18:01Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-01-09",
+   "date_julian": "1916-12-27",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:34",
+   "az": 75.2,
+   "alt": 9.97,
+   "sun_alt": -23.7,
+   "phase": 194.9,
+   "illum": 0.98,
+   "minutes": 74,
+   "ut_mid": "1917-01-09T16:43Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-10-12",
+   "date_julian": "1916-09-29",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:10",
+   "az": 75.0,
+   "alt": 10.14,
+   "sun_alt": -13.5,
+   "phase": 197.5,
+   "illum": 0.98,
+   "minutes": 72,
+   "ut_mid": "1916-10-12T16:21Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-02-19",
+   "date_julian": "1916-02-06",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:42",
+   "az": 91.0,
+   "alt": 9.77,
+   "sun_alt": -17.5,
+   "phase": 187.0,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1916-02-19T16:55Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-01-20",
+   "date_julian": "1916-01-07",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:42",
+   "az": 72.9,
+   "alt": 10.45,
+   "sun_alt": -13.4,
+   "phase": 183.4,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1916-01-20T15:55Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-11-09",
+   "date_julian": "1916-10-27",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:28",
+   "lmt_end": "17:42",
+   "az": 75.0,
+   "alt": 13.49,
+   "sun_alt": -8.4,
+   "phase": 177.5,
+   "illum": 1.0,
+   "minutes": 30,
+   "ut_mid": "1916-11-09T15:13Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-01-08",
+   "date_julian": "1916-12-26",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:34",
+   "az": 71.6,
+   "alt": 11.36,
+   "sun_alt": -14.8,
+   "phase": 183.7,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1917-01-08T15:51Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-09-12",
+   "date_julian": "1916-08-30",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:28",
+   "az": 93.6,
+   "alt": 9.3,
+   "sun_alt": -9.4,
+   "phase": 191.4,
+   "illum": 0.99,
+   "minutes": 38,
+   "ut_mid": "1916-09-12T16:55Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-12-11",
+   "date_julian": "1916-11-28",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:42",
+   "az": 70.2,
+   "alt": 12.47,
+   "sun_alt": -31.0,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 42,
+   "ut_mid": "1916-12-11T17:07Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-01-19",
+   "date_julian": "1916-01-06",
+   "lmt_start": "17:26",
+   "lmt_mid": "17:34",
+   "lmt_end": "17:42",
+   "az": 72.1,
+   "alt": 14.67,
+   "sun_alt": -7.5,
+   "phase": 172.2,
+   "illum": 1.0,
+   "minutes": 18,
+   "ut_mid": "1916-01-19T15:19Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-11-10",
+   "date_julian": "1916-10-28",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:22",
+   "az": 70.2,
+   "alt": 12.91,
+   "sun_alt": -14.9,
+   "phase": 189.7,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1916-11-10T15:49Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-10-10",
+   "date_julian": "1916-09-27",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:12",
+   "az": 94.3,
+   "alt": 14.76,
+   "sun_alt": -7.5,
+   "phase": 171.9,
+   "illum": 0.99,
+   "minutes": 16,
+   "ut_mid": "1916-10-10T15:51Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-01-07",
+   "date_julian": "1916-12-25",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:34",
+   "az": 70.7,
+   "alt": 14.12,
+   "sun_alt": -7.8,
+   "phase": 172.5,
+   "illum": 1.0,
+   "minutes": 22,
+   "ut_mid": "1917-01-07T15:09Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-11-11",
+   "date_julian": "1916-10-29",
+   "lmt_start": "18:46",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:08",
+   "az": 69.1,
+   "alt": 14.25,
+   "sun_alt": -24.7,
+   "phase": 201.8,
+   "illum": 0.96,
+   "minutes": 24,
+   "ut_mid": "1916-11-11T16:43Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-12-10",
+   "date_julian": "1916-11-27",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:34",
+   "lmt_end": "18:46",
+   "az": 69.2,
+   "alt": 14.03,
+   "sun_alt": -22.5,
+   "phase": 192.9,
+   "illum": 0.99,
+   "minutes": 26,
+   "ut_mid": "1916-12-10T16:19Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-12-09",
+   "date_julian": "1916-11-26",
+   "lmt_start": "17:32",
+   "lmt_mid": "17:42",
+   "lmt_end": "17:52",
+   "az": 68.7,
+   "alt": 14.39,
+   "sun_alt": -13.5,
+   "phase": 181.3,
+   "illum": 1.0,
+   "minutes": 22,
+   "ut_mid": "1916-12-09T15:27Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-02-20",
+   "date_julian": "1916-02-07",
+   "lmt_start": "19:44",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:02",
+   "az": 95.4,
+   "alt": 5.76,
+   "sun_alt": -25.1,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 20,
+   "ut_mid": "1916-02-20T17:39Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1916-12-08",
+   "date_julian": "1916-11-25",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:02",
+   "az": 71.0,
+   "alt": 15.56,
+   "sun_alt": -6.5,
+   "phase": 169.6,
+   "illum": 0.99,
+   "minutes": 6,
+   "ut_mid": "1916-12-08T14:45Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Signed and dated '1916' in the lower left corner; Korovin spent time in Sevastopol in 1916 during WWI (also painting 'Sevastopol in Winter', 1916)."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 64,
+  "expected_by_chance": 15.03,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.03,
+ "confidence": "undatable"
+}

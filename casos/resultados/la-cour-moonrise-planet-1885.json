@@ -1,0 +1,81 @@
+{
+ "id": "la-cour-moonrise-planet-1885",
+ "computed_at": "2026-12-24T14:15",
+ "constraint": {
+  "lat": 56.07,
+  "lon": 10.27,
+  "start": "1880-01-01",
+  "end": "1889-12-31",
+  "body": "moon",
+  "az": 100,
+  "az_tol": 50,
+  "alt": [
+   0.5,
+   8.5
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null
+ },
+ "measurement": null,
+ "n_sky_only": 2,
+ "n_after_clues": 0,
+ "lunations": [],
+ "candidates": [
+  {
+   "date": "1885-02-28",
+   "lmt_start": "17:31",
+   "lmt_mid": "17:31",
+   "lmt_end": "17:31",
+   "az": 83,
+   "alt": 3.4,
+   "phase": 174,
+   "illum": 0.9972609476841366,
+   "ut_mid": "1885-02-28T16:49:55.200000",
+   "fit": 0.44,
+   "planet": "Jupiter",
+   "separation": 6.8,
+   "angle": 95,
+   "magnitude": -2.5,
+   "clues_for": [
+    "Catalogued as 1885 on Wikidata/Commons; the auction house does not confirm the last digit.",
+    "Jupiter, magnitude -2.5, 6.8 degrees away at an angle of 95 degrees"
+   ],
+   "clues_against": [
+    "Dated by the painter 31 August: the sky seen should be at or near the end of August."
+   ]
+  },
+  {
+   "date": "1886-03-19",
+   "lmt_start": "18:11",
+   "lmt_mid": "18:11",
+   "lmt_end": "18:11",
+   "az": 93,
+   "alt": 5.6,
+   "phase": 174,
+   "illum": 0.9972609476841366,
+   "ut_mid": "1886-03-19T17:29:55.200000",
+   "fit": 0.94,
+   "planet": "Mars",
+   "separation": 13.1,
+   "angle": 73,
+   "magnitude": -1.1,
+   "clues_for": [
+    "Mars, magnitude -1.1, 13.1 degrees away at an angle of 73 degrees"
+   ],
+   "clues_against": [
+    "Dated by the painter 31 August: the sky seen should be at or near the end of August."
+   ]
+  }
+ ],
+ "chance": {
+  "expected_by_chance": 3.38,
+  "basis": "a random angle for the pair"
+ },
+ "years_searched": 10.0,
+ "confidence": "no_match"
+}

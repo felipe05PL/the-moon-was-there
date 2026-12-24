@@ -1,0 +1,104 @@
+{
+ "id": "grimshaw-whitby-docks",
+ "wikidata": "Q125475380",
+ "title": "Whitby Docks",
+ "artist": "John Atkinson Grimshaw",
+ "year_text": "1876",
+ "museum": "",
+ "page_url": "https://artvee.com/dl/whitby-docks/",
+ "image": {
+  "local": "datos/img/1280/83/wa0002_14383.jpg",
+  "commons_file": "Grimshaw John Atkinson Whitby Docks.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grimshaw_John_Atkinson_Whitby_Docks.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A moonlit view of Whitby's harbour with its old bridge and lit shop windows. The Moon is hidden in cloud, so no useful direction or night can be drawn from it.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "No disc: the Moon is behind a broken cloud sheet; brightest sky top centre-left, light on the water below the bridge and on the foreshore.",
+  "phase": null
+ },
+ "source_batch": "U08-grimshaw-pether",
+ "site": {
+  "place": "Whitby inner harbour, north of the old bridge, looking south up the Esk",
+  "observer": {
+   "lat": 54.488,
+   "lon": -0.613,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Arched bridge with a central opening, lit shop fronts on the right (west) quay, wooded hill behind; no abbey or church in view. Identification from the title and layout only.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Whitby_Swing_Bridge",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1000,
+   468
+  ],
+  "target": null,
+  "horizon_y": 250,
+  "azimuth": 180,
+  "azimuth_err": 35,
+  "how": "Looking upstream from below the bridge; the sky glow is roughly ahead. Moon itself not visible.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1867-01-01",
+  "end": "1876-12-31",
+  "why": "Signed and dated 1876; the start (Grimshaw's Whitby subjects from the late 1860s) is an assumption.",
+  "sources": [
+   {
+    "url": "https://www.christies.com.cn/lot/lot-6122932",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 1876.",
+   "source": null,
+   "supports": {
+    "before": "1876-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "The 1835 swing bridge stood until replaced in 1909.",
+   "source": "https://en.wikipedia.org/wiki/Whitby_Swing_Bridge",
+   "supports": {
+    "before": "1909-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Disc not visible.",
+  "Viewpoint not verified against old photographs or maps."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Whitby_Swing_Bridge",
+   "what_it_supports": "history of the Whitby bridge"
+  },
+  {
+   "url": "https://artvee.com/dl/whitby-docks/",
+   "what_it_supports": "image and title"
+  }
+ ],
+ "why_undatable": "The Moon is behind the clouds. We only know that it was somewhere in the south.",
+ "artist_dates": "1836-1893",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

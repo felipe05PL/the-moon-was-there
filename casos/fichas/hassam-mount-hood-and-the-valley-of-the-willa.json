@@ -1,0 +1,116 @@
+{
+ "id": "hassam-mount-hood-and-the-valley-of-the-willa",
+ "wikidata": null,
+ "title": "Mount Hood and the Valley of the Willamette",
+ "artist": "Childe Hassam",
+ "year_text": "None",
+ "museum": "",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/500/13/wa0001_10713.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Hassam looks down on a smoky Portland under a pale low Sun, probably in the autumn of 1908. The only picture at hand is too small and squashed to measure.",
+ "sky": {
+  "body": "sun",
+  "light": "dusk_or_night",
+  "why_phase": "Pale orange disc low in a milky sky over a smoky town; judged from a 256 px square thumbnail, Mount Hood itself not discernible."
+ },
+ "source_batch": "U04-viajeros",
+ "site": {
+  "place": "Hills above Portland, Oregon",
+  "observer": {
+   "lat": 45.5202,
+   "lon": -122.6742,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Town with smoking chimneys seen from a wooded height; title names the Willamette valley and Mount Hood",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/relation/186579",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 205,
+   "y": 72
+  },
+  "horizon_y": 96,
+  "azimuth": 100,
+  "azimuth_err": 40,
+  "how": "Assumes the view is toward Mount Hood (east-south-east of Portland); the peak is not identified in the thumbnail",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1908-09-01",
+  "end": "1908-12-15",
+  "why": "Listed as 1908 (dealer-type source); autumn foliage; Hassam was in Oregon in 1908 and back in Portland in late October",
+  "sources": [
+   {
+    "url": "https://www.1st-art-gallery.com/Childe-Hassam/Mount-Hood-And-The-Valley-Of-The-Willamette.html",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://portlandartmuseum.org/blog/daily-art-moment-childe-hassam-2/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Orange and yellow trees in the foreground suggest autumn.",
+   "source": null,
+   "supports": {
+    "months": [
+     9,
+     10,
+     11
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Hassam also worked in Oregon in 1904, so that year stays possible if the 1908 listing is wrong.",
+   "source": "https://www.1st-art-gallery.com/Childe-Hassam/Mount-Hood-And-The-Valley-Of-The-Willamette.html",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Thumbnail squashed to a square; no better image was downloaded",
+  "Year rests on a reproduction seller's listing",
+  "Sunrise or sunset not established"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.1st-art-gallery.com/Childe-Hassam/Mount-Hood-And-The-Valley-Of-The-Willamette.html",
+   "what_it_supports": "title and year 1908"
+  },
+  {
+   "url": "https://portlandartmuseum.org/blog/daily-art-moment-childe-hassam-2/",
+   "what_it_supports": "Hassam in Oregon"
+  },
+  {
+   "url": "https://www.openstreetmap.org/relation/186579",
+   "what_it_supports": "coordinates of Portland"
+  }
+ ],
+ "why_undatable": "A pale spot in the morning haze, and no mountain we could place in the picture.",
+ "artist_dates": "1859-1935",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

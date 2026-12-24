@@ -1,0 +1,119 @@
+{
+ "id": "burr-new-moon-and-evening-star-phoenix",
+ "wikidata": null,
+ "title": "New Moon and Evening Star, Phoenix",
+ "artist": "George Elbert Burr",
+ "year_text": "after 1923",
+ "museum": "Smithsonian American Art Museum",
+ "page_url": "https://americanart.si.edu/artwork/new-moon-and-evening-star-phoenix-3257",
+ "image": {
+  "local": "datos/img/1280/33/saam1983833.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Smithsonian American Art Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Burr's etching puts a thin Moon beside a bright evening star over the desert near Phoenix, some time after he moved there in 1924. It could record a real close pairing, but the print does not say which.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Crescent with bright limb toward lower right (about 27 degrees below horizontal) and one bright point above and slightly left. Measured: Moon centre (822,387), radius 45 px; star (779,271); separation 124 px = 1.39 drawn Moon diameters, position angle about 20 degrees left of straight up. Moon size is probably exaggerated, so degrees are unreliable.",
+  "phase": "crescent_waxing"
+ },
+ "source_batch": "U04-viajeros",
+ "site": {
+  "place": "Desert near Phoenix, Arizona",
+  "observer": {
+   "lat": 33.4484,
+   "lon": -112.0741,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "SAAM title names Phoenix; mountains not identified",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/relation/111257",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1272,
+   1600
+  ],
+  "target": {
+   "x": 822,
+   "y": 387
+  },
+  "horizon_y": 1240,
+  "azimuth": 270,
+  "azimuth_err": 45,
+  "how": "Evening star and young crescent with the lit side down to the right imply the western sky",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1924-01-01",
+  "end": "1932-12-31",
+  "why": "Burr settled in Phoenix in 1924; SAAM says after 1923, NGA dates its impression c. 1932",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/George_Elbert_Burr",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://americanart.si.edu/artwork/new-moon-and-evening-star-phoenix-3257",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.nga.gov/artworks/146847-new-moon-and-evening-star",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Inscribed 'trial proof - final'; title on the sheet names the evening star.",
+   "source": "https://americanart.si.edu/artwork/new-moon-and-evening-star-phoenix-3257",
+   "independent": true
+  },
+  {
+   "text": "NGA dates its impression about 1932 (David Cook Galleries gives about 1925).",
+   "source": "https://www.nga.gov/artworks/146847-new-moon-and-evening-star",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Star could be Venus or Jupiter",
+  "Drawn separation is not a calibrated angle",
+  "May be a composed image",
+  "Lower mountains and azimuth not identified"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://americanart.si.edu/artwork/new-moon-and-evening-star-phoenix-3257",
+   "what_it_supports": "after 1923, Phoenix"
+  },
+  {
+   "url": "https://www.nga.gov/artworks/146847-new-moon-and-evening-star",
+   "what_it_supports": "c. 1932"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/George_Elbert_Burr",
+   "what_it_supports": "Phoenix from 1924"
+  },
+  {
+   "url": "https://www.openstreetmap.org/relation/111257",
+   "what_it_supports": "coordinates of Phoenix"
+  }
+ ],
+ "why_undatable": "A thin Moon with the evening star just above it, over the desert near Phoenix. The title is right about the sky, but Burr drew the Moon too large, so the gap between the two cannot be measured. He printed it at some point between 1924 and 1932, and hundreds of evenings fit.",
+ "artist_dates": "1859-1939",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

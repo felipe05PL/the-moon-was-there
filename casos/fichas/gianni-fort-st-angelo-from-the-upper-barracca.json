@@ -1,0 +1,109 @@
+{
+ "id": "gianni-fort-st-angelo-from-the-upper-barracca",
+ "wikidata": "Q119141959",
+ "title": "Fort St Angelo from the Upper Barracca, Moonlight",
+ "artist": "Girolamo Gianni",
+ "year_text": "1887 (signed)",
+ "museum": "Museum of the Order of St John (LDOSJ1900)",
+ "page_url": "https://www.wikidata.org/wiki/Q119141959",
+ "image": {
+  "local": "datos/img/1280/59/Q119141959.jpg",
+  "commons_file": "Girolamo Gianni (1837-1895) - Fort St Angelo from the Upper Barracca (Moonlight) - LDOSJ1900 - Museum of the Order of St John.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Girolamo_Gianni_(1837-1895)_-_Fort_St_Angelo_from_the_Upper_Barracca_(Moonlight)_-_LDOSJ1900_-_Museum_of_the_Order_of_St_John.jpg",
+  "licence": "Public domain",
+  "credit": "Museum of the Order of St John (LDOSJ1900), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full Moon over Malta's Grand Harbour seen from a famous arcade. The spot is certain, but this was a souvenir view and nothing ties it to one evening.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Round pale disc in a light evening sky, broad glitter on the harbour. Signed and dated with the year only. Companion panel 1901 shows Fort St Elmo from the same arch. Not the same canvas as the existing case gianni-view-of-the-grand-harbour-moonlight.",
+  "phase": "full"
+ },
+ "source_batch": "V01-lunas-lugar",
+ "site": {
+  "place": "Arcade of the Upper Barrakka Gardens, Valletta, looking south-east over the Grand Harbour",
+  "observer": {
+   "lat": 35.89496,
+   "lon": 14.51201,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Title, the arch and Fort St Angelo across the water",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/561351027",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   946,
+   1200
+  ],
+  "target": {
+   "x": 630.0,
+   "y": 270.7
+  },
+  "horizon_y": 596.2,
+  "azimuth": 139,
+  "azimuth_err": 10,
+  "how": "Bearing of Fort St Angelo from the gardens is about 121 degrees; the Moon is about 200 px to its right, with a horizontal field of about 50-55 degrees",
+  "altitude": 19,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1867-01-01",
+  "end": "1887-12-31",
+  "why": "Gianni settled in Malta in the later 1860s and left about 1887-88; the panel is signed 1887 but repeats a popular view",
+  "sources": [
+   {
+    "url": "https://www.christies.com.cn/en/lot/lot-1487176",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://collectionsonline.museumstjohn.org.uk/object-1901",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signature 'G. Gianni 1887', no day or month",
+   "source": "https://www.wikidata.org/wiki/Q119141959",
+   "supports": {
+    "before": "1887-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Souvenir composition repeated by the painter",
+  "Phase repeats monthly over many years",
+  "Museum web record for this panel was not found (only its companion, 1901)"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collectionsonline.museumstjohn.org.uk/object-1901",
+   "what_it_supports": "Companion panel, 1887, bought in Malta"
+  },
+  {
+   "url": "https://www.christies.com.cn/en/lot/lot-1487176",
+   "what_it_supports": "Gianni's years in Malta (from the existing case file)"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/561351027",
+   "what_it_supports": "Observer coordinates"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fort_St._Angelo",
+   "what_it_supports": "Fort coordinates"
+  }
+ ],
+ "why_undatable": "Gianni sold this view of Valletta to travellers year after year. The arch and the fort are exact, but the Moon goes with the souvenir.",
+ "artist_dates": "1837-1895",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

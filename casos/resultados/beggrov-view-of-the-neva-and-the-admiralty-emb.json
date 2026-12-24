@@ -1,0 +1,1797 @@
+{
+ "id": "beggrov-view-of-the-neva-and-the-admiralty-emb",
+ "computed_at": "2026-12-24T14:15",
+ "constraint": {
+  "lat": 59.9446,
+  "lon": 30.3085,
+  "start": "1874-05-01",
+  "end": "1882-12-31",
+  "body": "moon",
+  "az": 197.0,
+  "az_tol": 8.411896337925242,
+  "alt": [
+   11.134577287646778,
+   20.06542271235322
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 197.0,
+  "alt": 15.6,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.13,
+  "scale_px_per_deg": 26.25,
+  "field_of_view_deg": 46.1,
+  "residuals_deg": [
+   0.19,
+   -0.09,
+   -0.09
+  ],
+  "n_landmarks": 3
+ },
+ "n_sky_only": 75,
+ "n_after_clues": 20,
+ "lunations": [
+  [
+   "1879-05-04"
+  ],
+  [
+   "1879-08-03",
+   "1879-08-04"
+  ],
+  [
+   "1879-08-29",
+   "1879-08-31"
+  ],
+  [
+   "1880-07-23"
+  ],
+  [
+   "1880-08-18",
+   "1880-08-20"
+  ],
+  [
+   "1880-09-17"
+  ],
+  [
+   "1881-05-11",
+   "1881-05-12"
+  ],
+  [
+   "1881-08-09",
+   "1881-08-10"
+  ],
+  [
+   "1881-09-06"
+  ],
+  [
+   "1882-05-01",
+   "1882-05-03"
+  ],
+  [
+   "1882-05-30"
+  ],
+  [
+   "1882-07-30",
+   "1882-07-31"
+  ],
+  [
+   "1882-08-28"
+  ]
+ ],
+ "runs": [
+  [
+   "1879-05-04",
+   "1879-05-04",
+   1
+  ],
+  [
+   "1879-08-03",
+   "1879-08-04",
+   2
+  ],
+  [
+   "1879-08-29",
+   "1879-08-31",
+   2
+  ],
+  [
+   "1880-07-23",
+   "1880-07-23",
+   1
+  ],
+  [
+   "1880-08-18",
+   "1880-08-20",
+   2
+  ],
+  [
+   "1880-09-17",
+   "1880-09-17",
+   1
+  ],
+  [
+   "1881-05-11",
+   "1881-05-12",
+   2
+  ],
+  [
+   "1881-08-09",
+   "1881-08-10",
+   2
+  ],
+  [
+   "1881-09-06",
+   "1881-09-06",
+   1
+  ],
+  [
+   "1882-05-01",
+   "1882-05-03",
+   2
+  ],
+  [
+   "1882-05-30",
+   "1882-05-30",
+   1
+  ],
+  [
+   "1882-07-30",
+   "1882-07-31",
+   2
+  ],
+  [
+   "1882-08-28",
+   "1882-08-28",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1882-05-01",
+   "date_julian": "1882-04-19",
+   "lmt_start": "23:22",
+   "lmt_mid": "23:56",
+   "lmt_end": "00:28",
+   "az": 197.4,
+   "alt": 15.58,
+   "sun_alt": -14.3,
+   "phase": 163.2,
+   "illum": 0.98,
+   "minutes": 68,
+   "ut_mid": "1882-05-01T21:54Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-07-31",
+   "date_julian": "1882-07-19",
+   "lmt_start": "00:56",
+   "lmt_mid": "01:30",
+   "lmt_end": "02:04",
+   "az": 197.2,
+   "alt": 15.69,
+   "sun_alt": -9.3,
+   "phase": 185.5,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1882-07-30T23:28Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-08-03",
+   "date_julian": "1879-07-22",
+   "lmt_start": "01:12",
+   "lmt_mid": "01:46",
+   "lmt_end": "02:18",
+   "az": 197.3,
+   "alt": 14.76,
+   "sun_alt": -9.2,
+   "phase": 188.6,
+   "illum": 0.99,
+   "minutes": 68,
+   "ut_mid": "1879-08-02T23:44Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-05-11",
+   "date_julian": "1881-04-29",
+   "lmt_start": "22:40",
+   "lmt_mid": "23:14",
+   "lmt_end": "23:48",
+   "az": 197.1,
+   "alt": 14.43,
+   "sun_alt": -10.9,
+   "phase": 153.5,
+   "illum": 0.95,
+   "minutes": 70,
+   "ut_mid": "1881-05-11T21:12Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-08-10",
+   "date_julian": "1881-07-29",
+   "lmt_start": "00:38",
+   "lmt_mid": "01:12",
+   "lmt_end": "01:44",
+   "az": 197.4,
+   "alt": 16.88,
+   "sun_alt": -12.7,
+   "phase": 181.2,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1881-08-09T23:10Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-05-04",
+   "date_julian": "1879-04-22",
+   "lmt_start": "23:08",
+   "lmt_mid": "23:42",
+   "lmt_end": "00:16",
+   "az": 197.1,
+   "alt": 13.68,
+   "sun_alt": -13.4,
+   "phase": 160.6,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1879-05-04T21:40Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-07-23",
+   "date_julian": "1880-07-11",
+   "lmt_start": "01:40",
+   "lmt_mid": "01:50",
+   "lmt_end": "02:00",
+   "az": 191.5,
+   "alt": 15.68,
+   "sun_alt": -6.6,
+   "phase": 195.4,
+   "illum": 0.98,
+   "minutes": 22,
+   "ut_mid": "1880-07-22T23:48Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-08-20",
+   "date_julian": "1880-08-08",
+   "lmt_start": "00:16",
+   "lmt_mid": "00:50",
+   "lmt_end": "01:22",
+   "az": 197.2,
+   "alt": 17.9,
+   "sun_alt": -16.5,
+   "phase": 176.4,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1880-08-19T22:48Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-08-31",
+   "date_julian": "1879-08-19",
+   "lmt_start": "23:50",
+   "lmt_mid": "00:24",
+   "lmt_end": "00:56",
+   "az": 197.3,
+   "alt": 18.01,
+   "sun_alt": -20.5,
+   "phase": 169.7,
+   "illum": 0.99,
+   "minutes": 68,
+   "ut_mid": "1879-08-30T22:22Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-08-28",
+   "date_julian": "1882-08-16",
+   "lmt_start": "23:34",
+   "lmt_mid": "00:08",
+   "lmt_end": "00:40",
+   "az": 197.3,
+   "alt": 18.04,
+   "sun_alt": -19.7,
+   "phase": 166.2,
+   "illum": 0.99,
+   "minutes": 68,
+   "ut_mid": "1882-08-27T22:06Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-08-29",
+   "date_julian": "1879-08-17",
+   "lmt_start": "23:04",
+   "lmt_mid": "23:40",
+   "lmt_end": "00:14",
+   "az": 197.3,
+   "alt": 12.68,
+   "sun_alt": -20.2,
+   "phase": 157.2,
+   "illum": 0.96,
+   "minutes": 72,
+   "ut_mid": "1879-08-29T21:38Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-08-18",
+   "date_julian": "1880-08-06",
+   "lmt_start": "23:24",
+   "lmt_mid": "23:58",
+   "lmt_end": "00:32",
+   "az": 196.7,
+   "alt": 12.54,
+   "sun_alt": -16.7,
+   "phase": 162.4,
+   "illum": 0.98,
+   "minutes": 70,
+   "ut_mid": "1880-08-18T21:56Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-05-03",
+   "date_julian": "1882-04-21",
+   "lmt_start": "00:10",
+   "lmt_mid": "00:38",
+   "lmt_end": "01:04",
+   "az": 195.5,
+   "alt": 12.25,
+   "sun_alt": -13.5,
+   "phase": 175.2,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1882-05-02T22:36Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-08-09",
+   "date_julian": "1881-07-28",
+   "lmt_start": "23:40",
+   "lmt_mid": "00:08",
+   "lmt_end": "00:36",
+   "az": 195.2,
+   "alt": 12.12,
+   "sun_alt": -13.6,
+   "phase": 166.3,
+   "illum": 0.99,
+   "minutes": 58,
+   "ut_mid": "1881-08-08T22:06Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-09-06",
+   "date_julian": "1881-08-25",
+   "lmt_start": "23:34",
+   "lmt_mid": "23:58",
+   "lmt_end": "00:20",
+   "az": 199.7,
+   "alt": 19.32,
+   "sun_alt": -23.4,
+   "phase": 162.0,
+   "illum": 0.98,
+   "minutes": 48,
+   "ut_mid": "1881-09-06T21:56Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-07-30",
+   "date_julian": "1882-07-18",
+   "lmt_start": "00:00",
+   "lmt_mid": "00:24",
+   "lmt_end": "00:46",
+   "az": 194.5,
+   "alt": 11.86,
+   "sun_alt": -10.8,
+   "phase": 170.9,
+   "illum": 0.99,
+   "minutes": 48,
+   "ut_mid": "1882-07-29T22:22Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-09-17",
+   "date_julian": "1880-09-05",
+   "lmt_start": "23:58",
+   "lmt_mid": "00:00",
+   "lmt_end": "00:00",
+   "az": 205.2,
+   "alt": 19.93,
+   "sun_alt": -27.4,
+   "phase": 157.8,
+   "illum": 0.96,
+   "minutes": 4,
+   "ut_mid": "1880-09-16T21:58Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-05-12",
+   "date_julian": "1881-04-30",
+   "lmt_start": "23:34",
+   "lmt_mid": "23:36",
+   "lmt_end": "23:38",
+   "az": 189.4,
+   "alt": 11.22,
+   "sun_alt": -11.0,
+   "phase": 166.4,
+   "illum": 0.99,
+   "minutes": 6,
+   "ut_mid": "1881-05-12T21:34Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1882-05-30",
+   "date_julian": "1882-05-18",
+   "lmt_start": "22:52",
+   "lmt_mid": "22:54",
+   "lmt_end": "22:56",
+   "az": 189.4,
+   "alt": 11.19,
+   "sun_alt": -6.6,
+   "phase": 155.7,
+   "illum": 0.96,
+   "minutes": 6,
+   "ut_mid": "1882-05-30T20:52Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1879-08-04",
+   "date_julian": "1879-07-23",
+   "lmt_start": "02:38",
+   "lmt_mid": "02:38",
+   "lmt_end": "02:38",
+   "az": 199.6,
+   "alt": 20.06,
+   "sun_alt": -6.1,
+   "phase": 201.3,
+   "illum": 0.97,
+   "minutes": 2,
+   "ut_mid": "1879-08-04T00:36Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1875-05-17",
+   "date_julian": "1875-05-05",
+   "lmt_start": "22:42",
+   "lmt_mid": "23:16",
+   "lmt_end": "23:48",
+   "az": 197.4,
+   "alt": 15.58,
+   "sun_alt": -9.7,
+   "phase": 153.0,
+   "illum": 0.95,
+   "minutes": 68,
+   "ut_mid": "1875-05-17T21:14Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1880-04-24",
+   "date_julian": "1880-04-12",
+   "lmt_start": "23:30",
+   "lmt_mid": "00:04",
+   "lmt_end": "00:38",
+   "az": 197.3,
+   "alt": 15.54,
+   "sun_alt": -16.6,
+   "phase": 165.7,
+   "illum": 0.98,
+   "minutes": 70,
+   "ut_mid": "1880-04-23T22:02Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1874-05-01",
+   "date_julian": "1874-04-19",
+   "lmt_start": "00:00",
+   "lmt_mid": "00:34",
+   "lmt_end": "01:06",
+   "az": 197.4,
+   "alt": 15.98,
+   "sun_alt": -14.2,
+   "phase": 171.9,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1874-04-30T22:32Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1881-03-18",
+   "date_julian": "1881-03-06",
+   "lmt_start": "02:08",
+   "lmt_mid": "02:42",
+   "lmt_end": "03:16",
+   "az": 197.1,
+   "alt": 15.11,
+   "sun_alt": -23.5,
+   "phase": 205.1,
+   "illum": 0.95,
+   "minutes": 70,
+   "ut_mid": "1881-03-18T00:40Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1875-08-18",
+   "date_julian": "1875-08-06",
+   "lmt_start": "01:26",
+   "lmt_mid": "02:00",
+   "lmt_end": "02:32",
+   "az": 197.4,
+   "alt": 16.04,
+   "sun_alt": -12.5,
+   "phase": 191.5,
+   "illum": 0.99,
+   "minutes": 68,
+   "ut_mid": "1875-08-17T23:58Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1878-04-17",
+   "date_julian": "1878-04-05",
+   "lmt_start": "00:10",
+   "lmt_mid": "00:44",
+   "lmt_end": "01:18",
+   "az": 197.0,
+   "alt": 14.96,
+   "sun_alt": -18.6,
+   "phase": 175.8,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1878-04-16T22:42Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1876-09-03",
+   "date_julian": "1876-08-22",
+   "lmt_start": "23:54",
+   "lmt_mid": "00:28",
+   "lmt_end": "01:02",
+   "az": 197.0,
+   "alt": 14.77,
+   "sun_alt": -21.8,
+   "phase": 169.1,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1876-09-02T22:26Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1879-04-07",
+   "date_julian": "1879-03-26",
+   "lmt_start": "00:30",
+   "lmt_mid": "01:04",
+   "lmt_end": "01:36",
+   "az": 197.5,
+   "alt": 16.61,
+   "sun_alt": -21.9,
+   "phase": 180.4,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1879-04-06T23:02Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1874-08-28",
+   "date_julian": "1874-08-16",
+   "lmt_start": "01:02",
+   "lmt_mid": "01:36",
+   "lmt_end": "02:08",
+   "az": 197.3,
+   "alt": 16.66,
+   "sun_alt": -17.1,
+   "phase": 185.8,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1874-08-27T23:34Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1876-08-07",
+   "date_julian": "1876-07-26",
+   "lmt_start": "01:56",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:50",
+   "az": 195.7,
+   "alt": 16.91,
+   "sun_alt": -8.1,
+   "phase": 199.5,
+   "illum": 0.97,
+   "minutes": 56,
+   "ut_mid": "1876-08-07T00:22Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1877-08-24",
+   "date_julian": "1877-08-12",
+   "lmt_start": "00:36",
+   "lmt_mid": "01:10",
+   "lmt_end": "01:42",
+   "az": 197.4,
+   "alt": 16.72,
+   "sun_alt": -17.1,
+   "phase": 180.0,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1877-08-23T23:08Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1882-04-05",
+   "date_julian": "1882-03-24",
+   "lmt_start": "01:26",
+   "lmt_mid": "02:00",
+   "lmt_end": "02:34",
+   "az": 197.0,
+   "alt": 14.25,
+   "sun_alt": -19.7,
+   "phase": 194.3,
+   "illum": 0.98,
+   "minutes": 70,
+   "ut_mid": "1882-04-04T23:58Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1881-04-14",
+   "date_julian": "1881-04-02",
+   "lmt_start": "00:00",
+   "lmt_mid": "00:34",
+   "lmt_end": "01:06",
+   "az": 197.2,
+   "alt": 17.03,
+   "sun_alt": -19.9,
+   "phase": 173.1,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1881-04-13T22:32Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1876-05-06",
+   "date_julian": "1876-04-24",
+   "lmt_start": "23:20",
+   "lmt_mid": "23:54",
+   "lmt_end": "00:28",
+   "az": 197.2,
+   "alt": 14.14,
+   "sun_alt": -12.7,
+   "phase": 162.8,
+   "illum": 0.98,
+   "minutes": 70,
+   "ut_mid": "1876-05-06T21:52Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1878-09-09",
+   "date_julian": "1878-08-28",
+   "lmt_start": "23:16",
+   "lmt_mid": "23:50",
+   "lmt_end": "00:22",
+   "az": 197.3,
+   "alt": 16.98,
+   "sun_alt": -24.4,
+   "phase": 160.8,
+   "illum": 0.97,
+   "minutes": 68,
+   "ut_mid": "1878-09-09T21:48Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1877-04-27",
+   "date_julian": "1877-04-15",
+   "lmt_start": "23:48",
+   "lmt_mid": "00:24",
+   "lmt_end": "00:58",
+   "az": 197.4,
+   "alt": 13.91,
+   "sun_alt": -15.5,
+   "phase": 170.3,
+   "illum": 0.99,
+   "minutes": 72,
+   "ut_mid": "1877-04-26T22:22Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1875-04-21",
+   "date_julian": "1875-04-09",
+   "lmt_start": "00:42",
+   "lmt_mid": "01:16",
+   "lmt_end": "01:50",
+   "az": 196.9,
+   "alt": 13.94,
+   "sun_alt": -16.2,
+   "phase": 183.1,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1875-04-20T23:14Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1877-03-30",
+   "date_julian": "1877-03-18",
+   "lmt_start": "01:08",
+   "lmt_mid": "01:42",
+   "lmt_end": "02:16",
+   "az": 197.1,
+   "alt": 17.37,
+   "sun_alt": -23.0,
+   "phase": 189.9,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1877-03-29T23:40Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1875-03-24",
+   "date_julian": "1875-03-12",
+   "lmt_start": "02:02",
+   "lmt_mid": "02:36",
+   "lmt_end": "03:08",
+   "az": 197.3,
+   "alt": 17.41,
+   "sun_alt": -21.9,
+   "phase": 202.6,
+   "illum": 0.96,
+   "minutes": 68,
+   "ut_mid": "1875-03-24T00:34Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1878-08-13",
+   "date_julian": "1878-08-01",
+   "lmt_start": "00:36",
+   "lmt_mid": "01:10",
+   "lmt_end": "01:44",
+   "az": 197.0,
+   "alt": 13.54,
+   "sun_alt": -13.5,
+   "phase": 179.5,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1878-08-12T23:08Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1875-09-13",
+   "date_julian": "1875-09-01",
+   "lmt_start": "23:18",
+   "lmt_mid": "23:52",
+   "lmt_end": "00:26",
+   "az": 197.1,
+   "alt": 13.41,
+   "sun_alt": -25.9,
+   "phase": 159.4,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1875-09-13T21:50Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1876-04-09",
+   "date_julian": "1876-03-28",
+   "lmt_start": "00:38",
+   "lmt_mid": "01:12",
+   "lmt_end": "01:44",
+   "az": 197.4,
+   "alt": 17.84,
+   "sun_alt": -20.5,
+   "phase": 181.7,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1876-04-08T23:10Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1878-03-20",
+   "date_julian": "1878-03-08",
+   "lmt_start": "01:32",
+   "lmt_mid": "02:06",
+   "lmt_end": "02:38",
+   "az": 197.2,
+   "alt": 18.06,
+   "sun_alt": -25.6,
+   "phase": 196.0,
+   "illum": 0.98,
+   "minutes": 68,
+   "ut_mid": "1878-03-20T00:04Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1882-04-04",
+   "date_julian": "1882-03-23",
+   "lmt_start": "00:40",
+   "lmt_mid": "01:14",
+   "lmt_end": "01:46",
+   "az": 197.5,
+   "alt": 18.15,
+   "sun_alt": -22.5,
+   "phase": 182.5,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1882-04-03T23:12Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1877-07-27",
+   "date_julian": "1877-07-15",
+   "lmt_start": "01:56",
+   "lmt_mid": "02:06",
+   "lmt_end": "02:14",
+   "az": 191.1,
+   "alt": 13.89,
+   "sun_alt": -6.5,
+   "phase": 198.5,
+   "illum": 0.97,
+   "minutes": 20,
+   "ut_mid": "1877-07-27T00:04Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1880-03-28",
+   "date_julian": "1880-03-16",
+   "lmt_start": "01:46",
+   "lmt_mid": "02:20",
+   "lmt_end": "02:54",
+   "az": 197.1,
+   "alt": 12.86,
+   "sun_alt": -21.2,
+   "phase": 199.6,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1880-03-28T00:18Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1880-03-27",
+   "date_julian": "1880-03-15",
+   "lmt_start": "00:50",
+   "lmt_mid": "01:24",
+   "lmt_end": "01:56",
+   "az": 197.3,
+   "alt": 18.48,
+   "sun_alt": -25.1,
+   "phase": 185.6,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1880-03-26T23:22Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1874-05-28",
+   "date_julian": "1874-05-16",
+   "lmt_start": "22:40",
+   "lmt_mid": "23:14",
+   "lmt_end": "23:46",
+   "az": 197.0,
+   "alt": 12.69,
+   "sun_alt": -7.4,
+   "phase": 152.9,
+   "illum": 0.95,
+   "minutes": 68,
+   "ut_mid": "1874-05-28T21:12Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1878-08-14",
+   "date_julian": "1878-08-02",
+   "lmt_start": "01:18",
+   "lmt_mid": "01:50",
+   "lmt_end": "02:22",
+   "az": 197.2,
+   "alt": 18.83,
+   "sun_alt": -12.0,
+   "phase": 191.0,
+   "illum": 0.99,
+   "minutes": 66,
+   "ut_mid": "1878-08-13T23:48Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1881-04-15",
+   "date_julian": "1881-04-03",
+   "lmt_start": "00:52",
+   "lmt_mid": "01:24",
+   "lmt_end": "01:54",
+   "az": 196.4,
+   "alt": 12.54,
+   "sun_alt": -17.8,
+   "phase": 186.1,
+   "illum": 1.0,
+   "minutes": 64,
+   "ut_mid": "1881-04-14T23:22Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1876-04-10",
+   "date_julian": "1876-03-29",
+   "lmt_start": "01:24",
+   "lmt_mid": "01:52",
+   "lmt_end": "02:20",
+   "az": 195.5,
+   "alt": 12.38,
+   "sun_alt": -18.1,
+   "phase": 193.8,
+   "illum": 0.99,
+   "minutes": 58,
+   "ut_mid": "1876-04-09T23:50Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1875-04-20",
+   "date_julian": "1875-04-08",
+   "lmt_start": "00:16",
+   "lmt_mid": "00:40",
+   "lmt_end": "01:04",
+   "az": 199.0,
+   "alt": 19.12,
+   "sun_alt": -17.8,
+   "phase": 171.9,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1875-04-19T22:38Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1878-05-14",
+   "date_julian": "1878-05-02",
+   "lmt_start": "22:52",
+   "lmt_mid": "23:16",
+   "lmt_end": "23:38",
+   "az": 194.6,
+   "alt": 12.07,
+   "sun_alt": -10.3,
+   "phase": 156.6,
+   "illum": 0.96,
+   "minutes": 48,
+   "ut_mid": "1878-05-14T21:14Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1879-03-10",
+   "date_julian": "1879-02-26",
+   "lmt_start": "02:18",
+   "lmt_mid": "02:38",
+   "lmt_end": "02:56",
+   "az": 200.8,
+   "alt": 19.17,
+   "sun_alt": -27.2,
+   "phase": 200.7,
+   "illum": 0.97,
+   "minutes": 40,
+   "ut_mid": "1879-03-10T00:36Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1875-09-15",
+   "date_julian": "1875-09-03",
+   "lmt_start": "00:24",
+   "lmt_mid": "00:46",
+   "lmt_end": "01:08",
+   "az": 199.8,
+   "alt": 19.36,
+   "sun_alt": -25.5,
+   "phase": 172.5,
+   "illum": 1.0,
+   "minutes": 46,
+   "ut_mid": "1875-09-14T22:44Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1877-08-23",
+   "date_julian": "1877-08-11",
+   "lmt_start": "23:56",
+   "lmt_mid": "00:20",
+   "lmt_end": "00:42",
+   "az": 194.6,
+   "alt": 11.92,
+   "sun_alt": -17.9,
+   "phase": 168.8,
+   "illum": 0.99,
+   "minutes": 48,
+   "ut_mid": "1877-08-22T22:18Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1881-03-17",
+   "date_julian": "1881-03-05",
+   "lmt_start": "01:52",
+   "lmt_mid": "02:08",
+   "lmt_end": "02:24",
+   "az": 201.3,
+   "alt": 19.3,
+   "sun_alt": -26.6,
+   "phase": 192.7,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1881-03-17T00:06Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1874-09-25",
+   "date_julian": "1874-09-13",
+   "lmt_start": "00:10",
+   "lmt_mid": "00:26",
+   "lmt_end": "00:42",
+   "az": 201.2,
+   "alt": 19.45,
+   "sun_alt": -29.9,
+   "phase": 166.1,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1874-09-24T22:24Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1876-08-06",
+   "date_julian": "1876-07-25",
+   "lmt_start": "01:16",
+   "lmt_mid": "01:36",
+   "lmt_end": "01:56",
+   "az": 193.7,
+   "alt": 11.76,
+   "sun_alt": -10.6,
+   "phase": 187.9,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1876-08-05T23:34Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1877-03-31",
+   "date_julian": "1877-03-19",
+   "lmt_start": "02:00",
+   "lmt_mid": "02:18",
+   "lmt_end": "02:36",
+   "az": 192.9,
+   "alt": 11.81,
+   "sun_alt": -20.3,
+   "phase": 203.2,
+   "illum": 0.96,
+   "minutes": 38,
+   "ut_mid": "1877-03-31T00:16Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1877-04-25",
+   "date_julian": "1877-04-13",
+   "lmt_start": "23:40",
+   "lmt_mid": "23:52",
+   "lmt_end": "00:02",
+   "az": 202.6,
+   "alt": 19.41,
+   "sun_alt": -16.1,
+   "phase": 157.1,
+   "illum": 0.96,
+   "minutes": 24,
+   "ut_mid": "1877-04-25T21:50Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1874-05-02",
+   "date_julian": "1874-04-20",
+   "lmt_start": "00:44",
+   "lmt_mid": "00:58",
+   "lmt_end": "01:12",
+   "az": 192.2,
+   "alt": 11.62,
+   "sun_alt": -13.2,
+   "phase": 183.1,
+   "illum": 1.0,
+   "minutes": 30,
+   "ut_mid": "1874-05-01T22:56Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1874-09-23",
+   "date_julian": "1874-09-11",
+   "lmt_start": "23:52",
+   "lmt_mid": "23:54",
+   "lmt_end": "23:56",
+   "az": 204.6,
+   "alt": 12.03,
+   "sun_alt": -29.9,
+   "phase": 152.0,
+   "illum": 0.94,
+   "minutes": 6,
+   "ut_mid": "1874-09-23T21:52Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1877-09-21",
+   "date_julian": "1877-09-09",
+   "lmt_start": "23:58",
+   "lmt_mid": "00:08",
+   "lmt_end": "00:18",
+   "az": 202.8,
+   "alt": 19.59,
+   "sun_alt": -28.8,
+   "phase": 161.0,
+   "illum": 0.97,
+   "minutes": 22,
+   "ut_mid": "1877-09-20T22:06Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1882-04-06",
+   "date_julian": "1882-03-25",
+   "lmt_start": "02:16",
+   "lmt_mid": "02:30",
+   "lmt_end": "02:42",
+   "az": 192.3,
+   "alt": 11.54,
+   "sun_alt": -17.1,
+   "phase": 206.0,
+   "illum": 0.95,
+   "minutes": 28,
+   "ut_mid": "1882-04-06T00:28Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1874-07-31",
+   "date_julian": "1874-07-19",
+   "lmt_start": "02:22",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:26",
+   "az": 189.2,
+   "alt": 13.91,
+   "sun_alt": -6.2,
+   "phase": 204.1,
+   "illum": 0.96,
+   "minutes": 6,
+   "ut_mid": "1874-07-31T00:22Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1876-09-04",
+   "date_julian": "1876-08-23",
+   "lmt_start": "01:24",
+   "lmt_mid": "01:32",
+   "lmt_end": "01:40",
+   "az": 203.4,
+   "alt": 19.66,
+   "sun_alt": -19.9,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 18,
+   "ut_mid": "1876-09-03T23:30Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1879-04-08",
+   "date_julian": "1879-03-27",
+   "lmt_start": "01:28",
+   "lmt_mid": "01:38",
+   "lmt_end": "01:46",
+   "az": 191.3,
+   "alt": 11.41,
+   "sun_alt": -19.9,
+   "phase": 195.1,
+   "illum": 0.98,
+   "minutes": 20,
+   "ut_mid": "1879-04-07T23:36Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1875-05-18",
+   "date_julian": "1875-05-06",
+   "lmt_start": "23:24",
+   "lmt_mid": "23:34",
+   "lmt_end": "23:42",
+   "az": 191.0,
+   "alt": 11.37,
+   "sun_alt": -9.7,
+   "phase": 164.0,
+   "illum": 0.98,
+   "minutes": 20,
+   "ut_mid": "1875-05-18T21:32Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1882-03-07",
+   "date_julian": "1882-02-23",
+   "lmt_start": "02:52",
+   "lmt_mid": "02:56",
+   "lmt_end": "03:00",
+   "az": 203.9,
+   "alt": 19.82,
+   "sun_alt": -26.7,
+   "phase": 202.1,
+   "illum": 0.96,
+   "minutes": 10,
+   "ut_mid": "1882-03-07T00:54Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1880-04-25",
+   "date_julian": "1880-04-13",
+   "lmt_start": "00:26",
+   "lmt_mid": "00:32",
+   "lmt_end": "00:36",
+   "az": 190.1,
+   "alt": 11.27,
+   "sun_alt": -16.0,
+   "phase": 179.8,
+   "illum": 1.0,
+   "minutes": 12,
+   "ut_mid": "1880-04-24T22:30Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1874-08-27",
+   "date_julian": "1874-08-15",
+   "lmt_start": "00:10",
+   "lmt_mid": "00:14",
+   "lmt_end": "00:16",
+   "az": 189.6,
+   "alt": 11.19,
+   "sun_alt": -19.3,
+   "phase": 171.3,
+   "illum": 0.99,
+   "minutes": 8,
+   "ut_mid": "1874-08-26T22:12Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1876-03-12",
+   "date_julian": "1876-02-29",
+   "lmt_start": "03:02",
+   "lmt_mid": "03:04",
+   "lmt_end": "03:04",
+   "az": 205.4,
+   "alt": 19.88,
+   "sun_alt": -23.8,
+   "phase": 202.0,
+   "illum": 0.96,
+   "minutes": 4,
+   "ut_mid": "1876-03-12T01:02Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  },
+  {
+   "date": "1880-04-22",
+   "date_julian": "1880-04-10",
+   "lmt_start": "23:40",
+   "lmt_mid": "23:40",
+   "lmt_end": "23:40",
+   "az": 205.2,
+   "alt": 19.93,
+   "sun_alt": -16.9,
+   "phase": 152.0,
+   "illum": 0.94,
+   "minutes": 2,
+   "ut_mid": "1880-04-22T21:38Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ],
+   "clues_against": [
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ]
+  },
+  {
+   "date": "1875-08-17",
+   "date_julian": "1875-08-05",
+   "lmt_start": "00:40",
+   "lmt_mid": "00:40",
+   "lmt_end": "00:40",
+   "az": 188.9,
+   "alt": 11.14,
+   "sun_alt": -15.5,
+   "phase": 178.5,
+   "illum": 1.0,
+   "minutes": 2,
+   "ut_mid": "1875-08-16T22:38Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Signed lower left 'А. К. Беггрова 1882' and catalogued by the State Russian Museum (inv. Ж-2859) as 'not later than 1882', disproving the 1914 Wikidata date…",
+    "Ice-free Bolshaya Neva with multiple open rowboats and the seasonal floating wooden Palace Pontoon Bridge (in place 1856–1912 during ice-free months) indicate…"
+   ],
+   "clues_against": [
+    "Beggrov lived largely in France during 1880–1881 after serving on the frigate Svetlana in 1879, painting St. Petersburg Neva views notably in 1879, 1881, and…"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 380,
+  "expected_by_chance": 78.93,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 8.67,
+ "confidence": "shortlist"
+}

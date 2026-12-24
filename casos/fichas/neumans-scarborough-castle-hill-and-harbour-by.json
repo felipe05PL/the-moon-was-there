@@ -1,0 +1,83 @@
+{
+ "id": "neumans-scarborough-castle-hill-and-harbour-by",
+ "wikidata": "Q119121762",
+ "title": "Scarborough Castle, Hill and Harbour by Moonlight",
+ "artist": "Alphonse Neumans",
+ "year_text": "1876",
+ "museum": "Scarborough Art Gallery",
+ "page_url": "https://www.wikidata.org/wiki/Q119121762",
+ "image": {
+  "local": "datos/img/1280/62/Q119121762.jpg",
+  "commons_file": "Alphonse Neumans (1852-1893) - Scarborough, Castle Hill and Harbour by Moonlight - 1989.6 - Scarborough Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alphonse_Neumans_(1852-1893)_-_Scarborough,_Castle_Hill_and_Harbour_by_Moonlight_-_1989.6_-_Scarborough_Art_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Scarborough Art Gallery, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Neumans looks across Scarborough's South Bay to the castle and lighthouse under a moonlit sky. The viewpoint is good, but the Moon is hidden, so it cannot fix a night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "The Moon itself is not shown: it is behind the lit clouds at the top or above the frame; bright glitter on the sea right of the lighthouse. Title says moonlight.",
+  "phase": null
+ },
+ "source_batch": "U07-britanicos",
+ "site": {
+  "place": "South Bay sands, Scarborough",
+  "observer": {
+   "lat": 54.28,
+   "lon": -0.3965,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Fit of the castle keep and harbour lighthouse positions.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1200,
+   649
+  ],
+  "target": null,
+  "horizon_y": 443.0,
+  "azimuth": 78,
+  "azimuth_err": 18,
+  "how": "Frame centre about 54 degrees from the two landmarks (field of view about 65); brightest sky and water about 23 degrees further right.",
+  "altitude": 28,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1868-01-01",
+  "end": "1876-12-31",
+  "why": "Neumans is said to have moved to Scarborough about 1868 (Art Fund, search summary) and the picture is dated 1876.",
+  "sources": [
+   {
+    "url": "https://www.artfund.org/our-purpose/art-funded-by-you/scarborough-castle-hill-and-harbour-by-moonlight",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q119121762",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "No visible disc or phase",
+  "Studio moonlight effect likely",
+  "Window is broad"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q119121762",
+   "what_it_supports": "date, size"
+  },
+  {
+   "url": "https://www.artfund.org/our-purpose/art-funded-by-you/scarborough-castle-hill-and-harbour-by-moonlight",
+   "what_it_supports": "artist in Scarborough"
+  }
+ ],
+ "why_undatable": "The castle hill and the lighthouse of Scarborough give the direction, but the Moon is hidden behind the clouds, so there is no phase to work with.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

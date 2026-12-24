@@ -1,0 +1,96 @@
+{
+ "id": "mller-agrigento-in-moonlight",
+ "wikidata": "Q135422282",
+ "title": "Agrigento in Moonlight",
+ "artist": "Carl Budtz-Møller",
+ "year_text": "1928",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q135422282",
+ "image": {
+  "local": "datos/img/1280/82/Q135422282.jpg",
+  "commons_file": "Carl Budtz Møller - Girgenti, månelys - 1928.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Budtz_Møller_-_Girgenti,_månelys_-_1928.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A hazy Moon hangs over the lamp-lit houses of Agrigento. The spot and viewing direction could not be identified.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Yellow disc with halo, high above the town, windows lit; a cloud bank below.",
+  "phase": null
+ },
+ "source_batch": "U10-italia-otros",
+ "site": {
+  "place": "Agrigento (Girgenti) hill town, looking over roofs to distant ridges",
+  "observer": {
+   "lat": 37.311,
+   "lon": 13.585,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; the exact street was not found. No temple, tower or coast is identifiable.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   942,
+   683
+  ],
+  "target": {
+   "x": 322.0,
+   "y": 92.0
+  },
+  "horizon_y": 295.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 11,
+  "altitude_err": 6
+ },
+ "window": {
+  "start": "1927-01-01",
+  "end": "1928-12-31",
+  "why": "Picture dated 1928; one dealer listing gives 1927 for the subject. No travel diary found.",
+  "sources": [
+   {
+    "url": "https://download.osmand.net/wiki/Category:Paintings_by_Carl_Budtz_M%C3%B8ller",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Green vegetation with blue flowers suggests spring (guess).",
+   "source": null,
+   "supports": {
+    "months": [
+     3,
+     4,
+     5
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No temples visible, contrary to expectation",
+  "No direction",
+  "No documented travel dates"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://download.osmand.net/wiki/Category:Paintings_by_Carl_Budtz_M%C3%B8ller",
+   "what_it_supports": "works dated 1928 from Girgenti"
+  },
+  {
+   "url": "https://bravefineart.com/blogs/artist-directory/budtz-moller-carl-1882-1953",
+   "what_it_supports": "repeated trips to Italy"
+  }
+ ],
+ "why_undatable": "We could not find the slope or the houses, so there is no direction.",
+ "artist_dates": "1882-1953",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

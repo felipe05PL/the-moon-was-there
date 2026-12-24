@@ -1,0 +1,109 @@
+{
+ "id": "boudin-moonlight-on-the-marshes-the-toques",
+ "wikidata": null,
+ "title": "Moonlight on the Marshes, the Touques",
+ "artist": "Eugène Boudin",
+ "year_text": "c.1890",
+ "museum": "Private collection",
+ "page_url": "https://www.christies.com.cn/lot/lot-4983838",
+ "image": {
+  "local": "datos/img/500/50/wa0004_2650.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Private collection, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The Moon shines through broken cloud over the flooded Touques marshes. Boudin's viewpoint cannot be fixed, so the direction of the Moon is unknown.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small round white disc high in a blue night sky among bright broken clouds.",
+  "phase": "full"
+ },
+ "source_batch": "U06-boudin-paris",
+ "site": {
+  "place": "Marshes of the Touques near Deauville and Trouville, exact spot not identified",
+  "observer": {
+   "lat": 49.355,
+   "lon": 0.095,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only",
+  "sources": [
+   {
+    "url": "https://www.christies.com.cn/lot/lot-4983838",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 103,
+   "y": 60
+  },
+  "horizon_y": 182,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 25,
+  "altitude_err": 12
+ },
+ "window": {
+  "start": "1888-01-01",
+  "end": "1895-12-31",
+  "why": "Christie's dates the matching canvas (Clair de lune sur les marecages, La Touques, 37.5 x 50.2 cm) to c.1888-1895",
+  "sources": [
+   {
+    "url": "https://www.christies.com.cn/lot/lot-4983838",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikiart.org/en/eugene-boudin/moonlight-on-the-marshes-the-toques",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Green marsh and leafy trees",
+   "source": "https://www.wikiart.org/en/eugene-boudin/moonlight-on-the-marshes-the-toques",
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No identifiable landmark; a mast and distant hills are not enough",
+  "Match with the Christie's lot rests on title and proportions (assumption)",
+  "Window of eight years"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.christies.com.cn/lot/lot-4983838",
+   "what_it_supports": "title, date range, size"
+  },
+  {
+   "url": "https://www.wikiart.org/en/eugene-boudin/moonlight-on-the-marshes-the-toques",
+   "what_it_supports": "title, c.1890, private collection"
+  }
+ ],
+ "why_undatable": "The Moon is behind the clouds, and one mast is not enough to know which way he faced.",
+ "artist_dates": "1824-1898",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

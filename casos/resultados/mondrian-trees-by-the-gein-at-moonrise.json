@@ -1,0 +1,1834 @@
+{
+ "id": "mondrian-trees-by-the-gein-at-moonrise",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 52.285,
+  "lon": 5.004,
+  "start": "1906-01-01",
+  "end": "1908-12-31",
+  "body": "moon",
+  "az": 125,
+  "az_tol": 45,
+  "alt": [
+   -0.5,
+   10
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 84,
+ "n_after_clues": 63,
+ "lunations": [
+  [
+   "1906-05-08",
+   "1906-05-09"
+  ],
+  [
+   "1906-06-06",
+   "1906-06-07"
+  ],
+  [
+   "1906-07-05",
+   "1906-07-06",
+   "1906-07-07"
+  ],
+  [
+   "1906-08-02",
+   "1906-08-03",
+   "1906-08-04",
+   "1906-08-05"
+  ],
+  [
+   "1906-08-31",
+   "1906-09-01",
+   "1906-09-02",
+   "1906-09-03",
+   "1906-09-04"
+  ],
+  [
+   "1906-09-30",
+   "1906-10-01",
+   "1906-10-02",
+   "1906-10-03"
+  ],
+  [
+   "1906-10-30",
+   "1906-10-31"
+  ],
+  [
+   "1907-05-27",
+   "1907-05-28"
+  ],
+  [
+   "1907-06-24",
+   "1907-06-25",
+   "1907-06-26"
+  ],
+  [
+   "1907-07-23",
+   "1907-07-24",
+   "1907-07-25",
+   "1907-07-26"
+  ],
+  [
+   "1907-08-21",
+   "1907-08-22",
+   "1907-08-23",
+   "1907-08-24"
+  ],
+  [
+   "1907-09-20",
+   "1907-09-21",
+   "1907-09-22",
+   "1907-09-23"
+  ],
+  [
+   "1907-10-19",
+   "1907-10-20",
+   "1907-10-21"
+  ],
+  [
+   "1908-05-15",
+   "1908-05-16",
+   "1908-05-17"
+  ],
+  [
+   "1908-06-13",
+   "1908-06-14",
+   "1908-06-15"
+  ],
+  [
+   "1908-07-12",
+   "1908-07-13",
+   "1908-07-14",
+   "1908-07-15"
+  ],
+  [
+   "1908-08-10",
+   "1908-08-11",
+   "1908-08-12",
+   "1908-08-13"
+  ],
+  [
+   "1908-09-08",
+   "1908-09-09",
+   "1908-09-10",
+   "1908-09-11"
+  ],
+  [
+   "1908-10-08",
+   "1908-10-09",
+   "1908-10-10"
+  ]
+ ],
+ "runs": [
+  [
+   "1906-05-08",
+   "1906-05-09",
+   2
+  ],
+  [
+   "1906-06-06",
+   "1906-06-07",
+   2
+  ],
+  [
+   "1906-07-05",
+   "1906-07-07",
+   3
+  ],
+  [
+   "1906-08-02",
+   "1906-08-05",
+   4
+  ],
+  [
+   "1906-08-31",
+   "1906-09-04",
+   5
+  ],
+  [
+   "1906-09-30",
+   "1906-10-03",
+   4
+  ],
+  [
+   "1906-10-30",
+   "1906-10-31",
+   2
+  ],
+  [
+   "1907-05-27",
+   "1907-05-28",
+   2
+  ],
+  [
+   "1907-06-24",
+   "1907-06-26",
+   3
+  ],
+  [
+   "1907-07-23",
+   "1907-07-26",
+   4
+  ],
+  [
+   "1907-08-21",
+   "1907-08-24",
+   4
+  ],
+  [
+   "1907-09-20",
+   "1907-09-23",
+   4
+  ],
+  [
+   "1907-10-19",
+   "1907-10-21",
+   3
+  ],
+  [
+   "1908-05-15",
+   "1908-05-17",
+   3
+  ],
+  [
+   "1908-06-13",
+   "1908-06-15",
+   3
+  ],
+  [
+   "1908-07-12",
+   "1908-07-15",
+   4
+  ],
+  [
+   "1908-08-10",
+   "1908-08-13",
+   4
+  ],
+  [
+   "1908-09-08",
+   "1908-09-11",
+   4
+  ],
+  [
+   "1908-10-08",
+   "1908-10-10",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1907-07-26",
+   "date_julian": "1907-07-13",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:30",
+   "lmt_end": "21:52",
+   "az": 120.0,
+   "alt": 2.16,
+   "sun_alt": -9.9,
+   "phase": 203.7,
+   "illum": 0.96,
+   "minutes": 46,
+   "ut_mid": "1907-07-26T21:09Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-12",
+   "date_julian": "1908-07-30",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:06",
+   "az": 122.0,
+   "alt": 2.91,
+   "sun_alt": -9.0,
+   "phase": 189.2,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1908-08-12T20:19Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-04",
+   "date_julian": "1906-07-22",
+   "lmt_start": "19:52",
+   "lmt_mid": "20:38",
+   "lmt_end": "21:22",
+   "az": 126.9,
+   "alt": 5.06,
+   "sun_alt": -6.5,
+   "phase": 184.0,
+   "illum": 1.0,
+   "minutes": 92,
+   "ut_mid": "1906-08-04T20:17Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-01",
+   "date_julian": "1906-08-19",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:20",
+   "lmt_end": "19:48",
+   "az": 125.9,
+   "alt": 6.55,
+   "sun_alt": -4.6,
+   "phase": 165.1,
+   "illum": 0.98,
+   "minutes": 60,
+   "ut_mid": "1906-09-01T18:59Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-08-22",
+   "date_julian": "1907-08-09",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:34",
+   "az": 129.3,
+   "alt": 5.51,
+   "sun_alt": -6.0,
+   "phase": 170.4,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1907-08-22T19:33Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-07",
+   "date_julian": "1906-06-24",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:58",
+   "lmt_end": "22:34",
+   "az": 127.8,
+   "alt": 3.97,
+   "sun_alt": -9.6,
+   "phase": 203.2,
+   "illum": 0.96,
+   "minutes": 76,
+   "ut_mid": "1906-07-07T21:37Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-06",
+   "date_julian": "1906-05-24",
+   "lmt_start": "20:14",
+   "lmt_mid": "20:44",
+   "lmt_end": "21:14",
+   "az": 134.0,
+   "alt": 6.95,
+   "sun_alt": -3.3,
+   "phase": 179.5,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1906-06-06T20:23Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-05-27",
+   "date_julian": "1907-05-14",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:46",
+   "lmt_end": "21:30",
+   "az": 131.0,
+   "alt": 5.45,
+   "sun_alt": -5.0,
+   "phase": 183.6,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1907-05-27T20:25Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-16",
+   "date_julian": "1908-05-03",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:56",
+   "lmt_end": "21:38",
+   "az": 129.1,
+   "alt": 4.28,
+   "sun_alt": -8.0,
+   "phase": 188.6,
+   "illum": 0.99,
+   "minutes": 88,
+   "ut_mid": "1908-05-16T20:35Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-08",
+   "date_julian": "1908-08-26",
+   "lmt_start": "18:32",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:42",
+   "az": 132.6,
+   "alt": 6.39,
+   "sun_alt": -5.5,
+   "phase": 155.3,
+   "illum": 0.95,
+   "minutes": 72,
+   "ut_mid": "1908-09-08T18:47Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-09",
+   "date_julian": "1908-08-27",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:14",
+   "lmt_end": "19:50",
+   "az": 119.7,
+   "alt": 4.23,
+   "sun_alt": -6.7,
+   "phase": 169.6,
+   "illum": 0.99,
+   "minutes": 76,
+   "ut_mid": "1908-09-09T18:53Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-08",
+   "date_julian": "1906-04-25",
+   "lmt_start": "19:34",
+   "lmt_mid": "20:12",
+   "lmt_end": "20:50",
+   "az": 121.1,
+   "alt": 5.46,
+   "sun_alt": -4.8,
+   "phase": 183.4,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1906-05-08T19:51Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-05",
+   "date_julian": "1906-07-23",
+   "lmt_start": "20:24",
+   "lmt_mid": "20:56",
+   "lmt_end": "21:26",
+   "az": 118.1,
+   "alt": 3.53,
+   "sun_alt": -8.8,
+   "phase": 197.0,
+   "illum": 0.98,
+   "minutes": 64,
+   "ut_mid": "1906-08-05T20:35Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-08-23",
+   "date_julian": "1907-08-10",
+   "lmt_start": "19:34",
+   "lmt_mid": "20:06",
+   "lmt_end": "20:38",
+   "az": 118.2,
+   "alt": 3.48,
+   "sun_alt": -7.9,
+   "phase": 184.3,
+   "illum": 1.0,
+   "minutes": 66,
+   "ut_mid": "1907-08-23T19:45Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-03",
+   "date_julian": "1906-07-21",
+   "lmt_start": "19:48",
+   "lmt_mid": "20:18",
+   "lmt_end": "20:48",
+   "az": 135.5,
+   "alt": 6.96,
+   "sun_alt": -3.9,
+   "phase": 170.7,
+   "illum": 0.99,
+   "minutes": 62,
+   "ut_mid": "1906-08-03T19:57Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-07-25",
+   "date_julian": "1907-07-12",
+   "lmt_start": "20:32",
+   "lmt_mid": "21:14",
+   "lmt_end": "21:56",
+   "az": 130.3,
+   "alt": 4.23,
+   "sun_alt": -8.2,
+   "phase": 189.6,
+   "illum": 0.99,
+   "minutes": 86,
+   "ut_mid": "1907-07-25T20:53Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-06",
+   "date_julian": "1906-06-23",
+   "lmt_start": "20:32",
+   "lmt_mid": "21:24",
+   "lmt_end": "22:14",
+   "az": 133.6,
+   "alt": 5.06,
+   "sun_alt": -6.6,
+   "phase": 189.5,
+   "illum": 0.99,
+   "minutes": 104,
+   "ut_mid": "1906-07-06T21:03Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-07",
+   "date_julian": "1906-05-25",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:40",
+   "lmt_end": "22:30",
+   "az": 133.6,
+   "alt": 4.81,
+   "sun_alt": -8.5,
+   "phase": 194.2,
+   "illum": 0.98,
+   "minutes": 102,
+   "ut_mid": "1906-06-07T21:19Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-11",
+   "date_julian": "1908-07-29",
+   "lmt_start": "19:38",
+   "lmt_mid": "20:24",
+   "lmt_end": "21:08",
+   "az": 132.8,
+   "alt": 4.48,
+   "sun_alt": -6.8,
+   "phase": 174.7,
+   "illum": 1.0,
+   "minutes": 92,
+   "ut_mid": "1908-08-11T20:03Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-02",
+   "date_julian": "1906-08-20",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:10",
+   "az": 116.0,
+   "alt": 4.77,
+   "sun_alt": -6.7,
+   "phase": 177.7,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1906-09-02T19:11Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-09-20",
+   "date_julian": "1907-09-07",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:20",
+   "az": 116.4,
+   "alt": 5.2,
+   "sun_alt": -6.0,
+   "phase": 165.0,
+   "illum": 0.98,
+   "minutes": 76,
+   "ut_mid": "1907-09-20T18:23Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-05",
+   "date_julian": "1906-06-22",
+   "lmt_start": "20:22",
+   "lmt_mid": "20:52",
+   "lmt_end": "21:20",
+   "az": 139.8,
+   "alt": 7.49,
+   "sun_alt": -3.4,
+   "phase": 175.4,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1906-07-05T20:31Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-05-28",
+   "date_julian": "1907-05-15",
+   "lmt_start": "21:12",
+   "lmt_mid": "21:40",
+   "lmt_end": "22:06",
+   "az": 130.8,
+   "alt": 2.43,
+   "sun_alt": -9.9,
+   "phase": 198.3,
+   "illum": 0.97,
+   "minutes": 56,
+   "ut_mid": "1907-05-28T21:19Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-07-24",
+   "date_julian": "1907-07-11",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:32",
+   "az": 138.7,
+   "alt": 6.0,
+   "sun_alt": -5.3,
+   "phase": 175.3,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1907-07-24T20:27Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-15",
+   "date_julian": "1908-05-02",
+   "lmt_start": "19:46",
+   "lmt_mid": "20:04",
+   "lmt_end": "20:22",
+   "az": 127.2,
+   "alt": 7.94,
+   "sun_alt": -2.2,
+   "phase": 175.3,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1908-05-15T19:43Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-14",
+   "date_julian": "1908-07-01",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:44",
+   "lmt_end": "22:20",
+   "az": 133.9,
+   "alt": 3.37,
+   "sun_alt": -9.3,
+   "phase": 193.8,
+   "illum": 0.99,
+   "minutes": 74,
+   "ut_mid": "1908-07-14T21:23Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-06-25",
+   "date_julian": "1907-06-12",
+   "lmt_start": "20:24",
+   "lmt_mid": "21:08",
+   "lmt_end": "21:52",
+   "az": 140.2,
+   "alt": 6.29,
+   "sun_alt": -4.7,
+   "phase": 179.6,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1907-06-25T20:47Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-06-26",
+   "date_julian": "1907-06-13",
+   "lmt_start": "21:06",
+   "lmt_mid": "21:56",
+   "lmt_end": "22:46",
+   "az": 136.9,
+   "alt": 4.58,
+   "sun_alt": -8.9,
+   "phase": 194.3,
+   "illum": 0.98,
+   "minutes": 102,
+   "ut_mid": "1907-06-26T21:35Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-08-21",
+   "date_julian": "1907-08-08",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:04",
+   "az": 140.1,
+   "alt": 7.7,
+   "sun_alt": -3.7,
+   "phase": 156.4,
+   "illum": 0.96,
+   "minutes": 52,
+   "ut_mid": "1907-08-21T19:19Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-30",
+   "date_julian": "1906-09-17",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:36",
+   "az": 113.7,
+   "alt": 6.29,
+   "sun_alt": -4.5,
+   "phase": 158.8,
+   "illum": 0.97,
+   "minutes": 56,
+   "ut_mid": "1906-09-30T17:49Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-14",
+   "date_julian": "1908-06-01",
+   "lmt_start": "20:26",
+   "lmt_mid": "21:26",
+   "lmt_end": "22:24",
+   "az": 140.8,
+   "alt": 5.35,
+   "sun_alt": -6.7,
+   "phase": 184.0,
+   "illum": 1.0,
+   "minutes": 120,
+   "ut_mid": "1908-06-14T21:05Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-10",
+   "date_julian": "1908-07-28",
+   "lmt_start": "19:34",
+   "lmt_mid": "20:12",
+   "lmt_end": "20:50",
+   "az": 144.3,
+   "alt": 6.97,
+   "sun_alt": -5.0,
+   "phase": 160.4,
+   "illum": 0.97,
+   "minutes": 78,
+   "ut_mid": "1908-08-10T19:51Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-13",
+   "date_julian": "1908-06-30",
+   "lmt_start": "20:18",
+   "lmt_mid": "21:18",
+   "lmt_end": "22:18",
+   "az": 142.2,
+   "alt": 5.34,
+   "sun_alt": -6.8,
+   "phase": 179.5,
+   "illum": 1.0,
+   "minutes": 122,
+   "ut_mid": "1908-07-13T20:57Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-10",
+   "date_julian": "1908-08-28",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:48",
+   "az": 107.6,
+   "alt": 2.7,
+   "sun_alt": -8.5,
+   "phase": 184.0,
+   "illum": 1.0,
+   "minutes": 50,
+   "ut_mid": "1908-09-10T19:03Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-09",
+   "date_julian": "1906-04-26",
+   "lmt_start": "20:46",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:18",
+   "az": 121.2,
+   "alt": 1.34,
+   "sun_alt": -10.3,
+   "phase": 198.3,
+   "illum": 0.97,
+   "minutes": 34,
+   "ut_mid": "1906-05-09T20:41Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-15",
+   "date_julian": "1908-06-02",
+   "lmt_start": "21:34",
+   "lmt_mid": "22:08",
+   "lmt_end": "22:42",
+   "az": 137.2,
+   "alt": 2.75,
+   "sun_alt": -9.9,
+   "phase": 198.1,
+   "illum": 0.98,
+   "minutes": 70,
+   "ut_mid": "1908-06-15T21:47Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-03",
+   "date_julian": "1906-08-21",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:42",
+   "lmt_end": "20:08",
+   "az": 106.1,
+   "alt": 2.95,
+   "sun_alt": -8.4,
+   "phase": 190.1,
+   "illum": 0.99,
+   "minutes": 54,
+   "ut_mid": "1906-09-03T19:21Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-08-24",
+   "date_julian": "1907-08-11",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:18",
+   "lmt_end": "20:34",
+   "az": 107.3,
+   "alt": 1.82,
+   "sun_alt": -9.8,
+   "phase": 198.0,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1907-08-24T19:57Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-09-21",
+   "date_julian": "1907-09-08",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:20",
+   "az": 104.9,
+   "alt": 3.32,
+   "sun_alt": -7.6,
+   "phase": 178.3,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1907-09-21T18:31Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-10-08",
+   "date_julian": "1908-09-25",
+   "lmt_start": "17:22",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:36",
+   "az": 105.5,
+   "alt": 4.73,
+   "sun_alt": -6.0,
+   "phase": 164.1,
+   "illum": 0.98,
+   "minutes": 76,
+   "ut_mid": "1908-10-08T17:39Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-12",
+   "date_julian": "1908-06-29",
+   "lmt_start": "20:16",
+   "lmt_mid": "20:46",
+   "lmt_end": "21:16",
+   "az": 148.7,
+   "alt": 7.85,
+   "sun_alt": -3.4,
+   "phase": 165.3,
+   "illum": 0.98,
+   "minutes": 62,
+   "ut_mid": "1908-07-12T20:25Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-08-13",
+   "date_julian": "1908-07-31",
+   "lmt_start": "20:38",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:02",
+   "az": 110.0,
+   "alt": 1.08,
+   "sun_alt": -10.5,
+   "phase": 203.5,
+   "illum": 0.96,
+   "minutes": 26,
+   "ut_mid": "1908-08-13T20:29Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-31",
+   "date_julian": "1906-08-18",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:20",
+   "az": 135.5,
+   "alt": 8.4,
+   "sun_alt": -2.2,
+   "phase": 152.3,
+   "illum": 0.94,
+   "minutes": 30,
+   "ut_mid": "1906-08-31T18:45Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-01",
+   "date_julian": "1906-09-18",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:56",
+   "az": 104.0,
+   "alt": 4.75,
+   "sun_alt": -6.4,
+   "phase": 170.8,
+   "illum": 0.99,
+   "minutes": 76,
+   "ut_mid": "1906-10-01T17:59Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-06-13",
+   "date_julian": "1908-05-31",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:38",
+   "lmt_end": "20:54",
+   "az": 142.2,
+   "alt": 8.58,
+   "sun_alt": -2.0,
+   "phase": 170.2,
+   "illum": 0.99,
+   "minutes": 36,
+   "ut_mid": "1908-06-13T20:17Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-10-19",
+   "date_julian": "1907-10-06",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:02",
+   "az": 102.7,
+   "alt": 5.33,
+   "sun_alt": -4.8,
+   "phase": 159.0,
+   "illum": 0.97,
+   "minutes": 66,
+   "ut_mid": "1907-10-19T17:09Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-07-23",
+   "date_julian": "1907-07-10",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:22",
+   "lmt_end": "20:38",
+   "az": 146.8,
+   "alt": 8.74,
+   "sun_alt": -2.1,
+   "phase": 160.8,
+   "illum": 0.97,
+   "minutes": 34,
+   "ut_mid": "1907-07-23T20:01Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-02",
+   "date_julian": "1906-09-19",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:54",
+   "az": 94.5,
+   "alt": 3.25,
+   "sun_alt": -8.3,
+   "phase": 182.6,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1906-10-02T18:09Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-04",
+   "date_julian": "1906-08-22",
+   "lmt_start": "19:38",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:04",
+   "az": 96.4,
+   "alt": 1.32,
+   "sun_alt": -10.2,
+   "phase": 202.1,
+   "illum": 0.96,
+   "minutes": 28,
+   "ut_mid": "1906-09-04T19:31Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-10-09",
+   "date_julian": "1908-09-26",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:36",
+   "az": 93.7,
+   "alt": 3.48,
+   "sun_alt": -7.9,
+   "phase": 178.1,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1908-10-09T17:49Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-09-11",
+   "date_julian": "1908-08-29",
+   "lmt_start": "19:22",
+   "lmt_mid": "19:34",
+   "lmt_end": "19:44",
+   "az": 95.6,
+   "alt": 1.33,
+   "sun_alt": -10.3,
+   "phase": 198.2,
+   "illum": 0.98,
+   "minutes": 24,
+   "ut_mid": "1908-09-11T19:13Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-09-22",
+   "date_julian": "1907-09-09",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:18",
+   "az": 94.1,
+   "alt": 1.82,
+   "sun_alt": -9.4,
+   "phase": 191.5,
+   "illum": 0.99,
+   "minutes": 34,
+   "ut_mid": "1907-09-22T18:41Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-10-20",
+   "date_julian": "1907-10-07",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:14",
+   "az": 92.6,
+   "alt": 4.24,
+   "sun_alt": -6.9,
+   "phase": 171.7,
+   "illum": 0.99,
+   "minutes": 68,
+   "ut_mid": "1907-10-20T17:21Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-30",
+   "date_julian": "1906-10-17",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:08",
+   "lmt_end": "17:40",
+   "az": 92.2,
+   "alt": 5.04,
+   "sun_alt": -4.8,
+   "phase": 163.1,
+   "illum": 0.98,
+   "minutes": 66,
+   "ut_mid": "1906-10-30T16:47Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-02",
+   "date_julian": "1906-07-20",
+   "lmt_start": "19:50",
+   "lmt_mid": "19:56",
+   "lmt_end": "20:02",
+   "az": 143.8,
+   "alt": 9.35,
+   "sun_alt": -0.8,
+   "phase": 157.1,
+   "illum": 0.96,
+   "minutes": 14,
+   "ut_mid": "1906-08-02T19:35Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-31",
+   "date_julian": "1906-10-18",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:28",
+   "lmt_end": "17:52",
+   "az": 85.1,
+   "alt": 4.92,
+   "sun_alt": -8.1,
+   "phase": 174.6,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1906-10-31T17:07Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-05-17",
+   "date_julian": "1908-05-04",
+   "lmt_start": "21:32",
+   "lmt_mid": "21:36",
+   "lmt_end": "21:40",
+   "az": 127.5,
+   "alt": 0.06,
+   "sun_alt": -11.5,
+   "phase": 202.0,
+   "illum": 0.96,
+   "minutes": 10,
+   "ut_mid": "1908-05-17T21:15Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-03",
+   "date_julian": "1906-09-20",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:50",
+   "az": 84.9,
+   "alt": 1.46,
+   "sun_alt": -9.9,
+   "phase": 194.2,
+   "illum": 0.98,
+   "minutes": 28,
+   "ut_mid": "1906-10-03T18:17Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-10-21",
+   "date_julian": "1907-10-08",
+   "lmt_start": "17:40",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:12",
+   "az": 83.1,
+   "alt": 3.32,
+   "sun_alt": -9.4,
+   "phase": 184.3,
+   "illum": 1.0,
+   "minutes": 34,
+   "ut_mid": "1907-10-21T17:35Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-09-23",
+   "date_julian": "1907-09-10",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:16",
+   "az": 83.7,
+   "alt": 0.43,
+   "sun_alt": -11.3,
+   "phase": 204.2,
+   "illum": 0.96,
+   "minutes": 12,
+   "ut_mid": "1907-09-23T18:51Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-10-10",
+   "date_julian": "1908-09-27",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:34",
+   "az": 82.5,
+   "alt": 2.39,
+   "sun_alt": -10.1,
+   "phase": 192.0,
+   "illum": 0.99,
+   "minutes": 26,
+   "ut_mid": "1908-10-10T18:01Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-06-24",
+   "date_julian": "1907-06-11",
+   "lmt_start": "20:24",
+   "lmt_mid": "20:26",
+   "lmt_end": "20:26",
+   "az": 143.9,
+   "alt": 9.87,
+   "sun_alt": -0.3,
+   "phase": 165.0,
+   "illum": 0.98,
+   "minutes": 4,
+   "ut_mid": "1907-06-24T20:05Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-07-15",
+   "date_julian": "1908-07-02",
+   "lmt_start": "21:46",
+   "lmt_mid": "21:46",
+   "lmt_end": "21:46",
+   "az": 120.7,
+   "alt": -0.26,
+   "sun_alt": -9.6,
+   "phase": 208.0,
+   "illum": 0.94,
+   "minutes": 2,
+   "ut_mid": "1908-07-15T21:25Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Trees in leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1907-04-28",
+   "date_julian": "1907-04-15",
+   "lmt_start": "19:34",
+   "lmt_mid": "20:12",
+   "lmt_end": "20:50",
+   "az": 116.6,
+   "alt": 4.12,
+   "sun_alt": -7.3,
+   "phase": 187.8,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1907-04-28T19:51Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1908-04-17",
+   "date_julian": "1908-04-04",
+   "lmt_start": "19:56",
+   "lmt_mid": "20:12",
+   "lmt_end": "20:26",
+   "az": 111.4,
+   "alt": 1.57,
+   "sun_alt": -10.0,
+   "phase": 193.7,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1908-04-17T19:51Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1908-04-16",
+   "date_julian": "1908-04-03",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:58",
+   "az": 109.1,
+   "alt": 5.87,
+   "sun_alt": -4.3,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1908-04-16T19:07Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1906-04-09",
+   "date_julian": "1906-03-27",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:08",
+   "az": 105.6,
+   "alt": 3.61,
+   "sun_alt": -7.7,
+   "phase": 187.7,
+   "illum": 1.0,
+   "minutes": 64,
+   "ut_mid": "1906-04-09T19:17Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1907-03-30",
+   "date_julian": "1907-03-17",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:34",
+   "lmt_end": "19:48",
+   "az": 99.2,
+   "alt": 1.65,
+   "sun_alt": -10.0,
+   "phase": 192.7,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1907-03-30T19:13Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1907-03-29",
+   "date_julian": "1907-03-16",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:14",
+   "az": 97.1,
+   "alt": 6.38,
+   "sun_alt": -3.7,
+   "phase": 179.3,
+   "illum": 1.0,
+   "minutes": 50,
+   "ut_mid": "1907-03-29T18:29Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1906-04-08",
+   "date_julian": "1906-03-26",
+   "lmt_start": "18:44",
+   "lmt_mid": "18:52",
+   "lmt_end": "18:58",
+   "az": 104.3,
+   "alt": 8.96,
+   "sun_alt": -1.3,
+   "phase": 173.2,
+   "illum": 1.0,
+   "minutes": 16,
+   "ut_mid": "1906-04-08T18:31Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1907-04-27",
+   "date_julian": "1907-04-14",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:32",
+   "az": 114.9,
+   "alt": 8.9,
+   "sun_alt": -1.2,
+   "phase": 173.8,
+   "illum": 1.0,
+   "minutes": 18,
+   "ut_mid": "1907-04-27T19:03Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1908-03-18",
+   "date_julian": "1908-03-05",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:26",
+   "az": 91.2,
+   "alt": 3.27,
+   "sun_alt": -7.7,
+   "phase": 187.7,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1908-03-18T18:37Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1908-11-06",
+   "date_julian": "1908-10-24",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:16",
+   "az": 92.0,
+   "alt": 6.11,
+   "sun_alt": -4.1,
+   "phase": 158.2,
+   "illum": 0.96,
+   "minutes": 56,
+   "ut_mid": "1908-11-06T16:29Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1907-11-17",
+   "date_julian": "1907-11-04",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:26",
+   "lmt_end": "16:44",
+   "az": 91.1,
+   "alt": 7.04,
+   "sun_alt": -2.8,
+   "phase": 152.3,
+   "illum": 0.94,
+   "minutes": 40,
+   "ut_mid": "1907-11-17T16:05Z",
+   "fit": 0.72,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1906-03-10",
+   "date_julian": "1906-02-25",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:46",
+   "az": 87.8,
+   "alt": 6.24,
+   "sun_alt": -4.2,
+   "phase": 178.7,
+   "illum": 1.0,
+   "minutes": 54,
+   "ut_mid": "1906-03-10T17:59Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1906-03-11",
+   "date_julian": "1906-02-26",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:12",
+   "az": 88.7,
+   "alt": 0.99,
+   "sun_alt": -10.4,
+   "phase": 192.6,
+   "illum": 0.99,
+   "minutes": 22,
+   "ut_mid": "1906-03-11T18:41Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1908-03-17",
+   "date_julian": "1908-03-04",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:34",
+   "az": 89.2,
+   "alt": 7.8,
+   "sun_alt": -2.2,
+   "phase": 176.0,
+   "illum": 1.0,
+   "minutes": 30,
+   "ut_mid": "1908-03-17T17:59Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1907-02-28",
+   "date_julian": "1907-02-15",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:36",
+   "lmt_end": "18:52",
+   "az": 83.5,
+   "alt": 5.76,
+   "sun_alt": -9.4,
+   "phase": 186.0,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1907-02-28T18:15Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1906-11-28",
+   "date_julian": "1906-11-15",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:30",
+   "az": 83.8,
+   "alt": 7.29,
+   "sun_alt": -2.5,
+   "phase": 154.8,
+   "illum": 0.95,
+   "minutes": 40,
+   "ut_mid": "1906-11-28T15:51Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1907-11-18",
+   "date_julian": "1907-11-05",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:06",
+   "az": 83.5,
+   "alt": 7.18,
+   "sun_alt": -6.1,
+   "phase": 164.5,
+   "illum": 0.98,
+   "minutes": 38,
+   "ut_mid": "1907-11-18T16:27Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1908-11-07",
+   "date_julian": "1908-10-25",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:36",
+   "az": 84.1,
+   "alt": 7.26,
+   "sun_alt": -8.4,
+   "phase": 171.8,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1908-11-07T16:57Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1907-02-27",
+   "date_julian": "1907-02-14",
+   "lmt_start": "17:44",
+   "lmt_mid": "17:50",
+   "lmt_end": "17:54",
+   "az": 81.3,
+   "alt": 9.25,
+   "sun_alt": -2.7,
+   "phase": 173.6,
+   "illum": 1.0,
+   "minutes": 12,
+   "ut_mid": "1907-02-27T17:29Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1906-11-29",
+   "date_julian": "1906-11-16",
+   "lmt_start": "16:48",
+   "lmt_mid": "16:52",
+   "lmt_end": "16:54",
+   "az": 80.8,
+   "alt": 9.54,
+   "sun_alt": -8.1,
+   "phase": 166.1,
+   "illum": 0.99,
+   "minutes": 8,
+   "ut_mid": "1906-11-29T16:31Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  },
+  {
+   "date": "1908-02-17",
+   "date_julian": "1908-02-04",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:32",
+   "lmt_end": "18:32",
+   "az": 80.3,
+   "alt": 9.97,
+   "sun_alt": -11.8,
+   "phase": 184.2,
+   "illum": 1.0,
+   "minutes": 2,
+   "ut_mid": "1908-02-17T18:11Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Trees in leaf"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 155,
+  "expected_by_chance": 67.73,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 3.0,
+ "confidence": "undatable"
+}

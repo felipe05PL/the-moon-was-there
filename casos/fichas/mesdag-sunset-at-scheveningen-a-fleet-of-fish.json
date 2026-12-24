@@ -1,0 +1,92 @@
+{
+ "id": "mesdag-sunset-at-scheveningen-a-fleet-of-fish",
+ "wikidata": null,
+ "title": "Sunset at Scheveningen: A Fleet of Fishing Vessels at Anchor",
+ "artist": "Hendrik Willem Mesdag",
+ "year_text": "1894",
+ "museum": "National Gallery of Art, Washington",
+ "page_url": "https://www.nga.gov/collection/art-object-page.158587.html",
+ "image": {
+  "local": "datos/img/1280/87/nga158587.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "National Gallery of Art, Washington, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Fishing boats lie at anchor off Scheveningen as the Sun goes down over the North Sea. Mesdag repeated this scene many times and nothing in it fixes a particular evening.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Sun sinking behind cloud bars over a calm sea, partly covered disc, glitter path straight below; anchored fishing boats."
+ },
+ "source_batch": "V05-soles",
+ "site": {
+  "place": "Scheveningen beach",
+  "observer": {
+   "lat": 52.11,
+   "lon": 4.27,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title; open sea only, no fixed landmark.",
+  "sources": [
+   {
+    "url": "https://www.nga.gov/collection/art-object-page.158587.html",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   1192
+  ],
+  "target": {
+   "x": 795,
+   "y": 690
+  },
+  "horizon_y": 890,
+  "azimuth": 290,
+  "azimuth_err": 40,
+  "how": "Only that the coast faces about north-west and the Sun sets over the sea; no landmark, so this is not a measurement.",
+  "altitude": 7,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1870-01-01",
+  "end": "1894-12-31",
+  "why": "Signed 1894; Mesdag painted this motif for decades from his base in The Hague.",
+  "sources": [
+   {
+    "url": "https://www.nga.gov/collection/art-object-page.158587.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed 'HW Mesdag 1894'; probably shown at Goupil Gallery, London, 1895, no. 4 (National Gallery of Art record, seen in search results).",
+   "source": "https://www.nga.gov/collection/art-object-page.158587.html",
+   "supports": {
+    "before": "1895-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No landmark",
+  "Repeated studio motif",
+  "Direction only bounded by the coast"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nga.gov/collection/art-object-page.158587.html",
+   "what_it_supports": "Date, inscription, probable 1895 exhibition"
+  }
+ ],
+ "why_undatable": "Mesdag saw this sea every day. There are boats and no landmark, so any sunset of the year will do.",
+ "artist_dates": "1831-1915",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

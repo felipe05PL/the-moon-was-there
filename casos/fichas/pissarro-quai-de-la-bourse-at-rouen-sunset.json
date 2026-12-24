@@ -1,0 +1,120 @@
+{
+ "id": "pissarro-quai-de-la-bourse-at-rouen-sunset",
+ "wikidata": "Q95691933",
+ "title": "Quai de la Bourse at Rouen, Sunset",
+ "artist": "Camille Pissarro",
+ "year_text": "1896",
+ "museum": "Yamazaki Mazak Museum of Art",
+ "page_url": "https://www.wikidata.org/wiki/Q95691933",
+ "image": {
+  "local": "datos/img/1280/33/Q95691933.jpg",
+  "commons_file": "Pissarro - Pissarro and Durand-Ruel Snollaerts, 1146.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Pissarro_-_Pissarro_and_Durand-Ruel_Snollaerts,_1146.png",
+  "licence": "Public domain",
+  "credit": "Yamazaki Mazak Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Pissarro's hazy evening Sun over the steamers and smoke of the port of Rouen in 1896. The far bank is too vague to fix the direction, so the sky gives little.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Diffuse pale yellow Sun high in the upper left of a pink and yellow cloudy sky; no sharp limb. Evening by the title."
+ },
+ "source_batch": "V02-pissarro-vangogh",
+ "site": {
+  "place": "Hotel window over the Quai de la Bourse, right bank of the Seine, Rouen",
+  "observer": {
+   "lat": 49.4389,
+   "lon": 1.0894,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title names the quay; which of the two 1896 hotel windows is not established.",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Quai_de_la_Bourse",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   695,
+   573
+  ],
+  "target": {
+   "x": 85.0,
+   "y": 68.0
+  },
+  "horizon_y": 270.0,
+  "azimuth": 220,
+  "azimuth_err": 40,
+  "how": "No landmark identified on the far bank. The view crosses the Seine from the right bank (southwards, obliquely towards the west); the Sun is well left of centre. Geometry of the river only.",
+  "altitude": 15,
+  "altitude_err": 6
+ },
+ "window": {
+  "start": "1896-01-20",
+  "end": "1896-11-30",
+  "why": "Both 1896 Rouen stays: Hotel de Paris (January to spring) and a second hotel (September to November). One blog places this canvas (PV 946) in the first stay.",
+  "sources": [
+   {
+    "url": "https://prufrocksdilemma.wordpress.com/2026/09/09/pissarros-1896-and-1898-rouen-campaigns/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Pont_Boieldieu_in_Rouen,_Rainy_Weather",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Letter to Lucien, 26 Feb 1896: he had begun at least a dozen pictures, with effects of setting sun among them and quays with boats.",
+   "source": "https://prufrocksdilemma.wordpress.com/2026/09/09/pissarros-1896-and-1898-rouen-campaigns/",
+   "supports": {
+    "months": [
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "The canvas is listed as Pissarro 946, Quai de la Bourse a Rouen, soleil couchant, 1896, in the discussion of the first 1896 stay.",
+   "source": "https://prufrocksdilemma.wordpress.com/2026/09/09/pissarros-1896-and-1898-rouen-campaigns/",
+   "supports": {
+    "months": [
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No identified landmark.",
+  "Spring or autumn stay not proven; masted ships could point to a window downstream of the Pont Boieldieu, which would not fit the Hotel de Paris.",
+  "Small reproduction (695 px)."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q95691933",
+   "what_it_supports": "Date 1896, collection, catalogue numbers 946 and 1146"
+  },
+  {
+   "url": "https://prufrocksdilemma.wordpress.com/2026/09/09/pissarros-1896-and-1898-rouen-campaigns/",
+   "what_it_supports": "Letter of 26 Feb 1896, catalogue number 946, first stay"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Pont_Boieldieu_in_Rouen,_Rainy_Weather",
+   "what_it_supports": "Two 1896 stays and hotels"
+  }
+ ],
+ "why_undatable": "Pissarro stayed in Rouen twice in 1896. The mist hides whatever could tell us which stay it was.",
+ "artist_dates": "1830-1903",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

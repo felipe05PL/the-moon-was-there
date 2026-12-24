@@ -1,0 +1,69 @@
+{
+ "id": "constable-trees-on-hampstead-heath",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 51.563,
+  "lon": -0.172,
+  "start": "1821-10-09",
+  "end": "1821-10-09",
+  "body": "sun",
+  "az": 120,
+  "az_tol": 45,
+  "alt": [
+   9,
+   27
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 1,
+ "n_after_clues": 1,
+ "lunations": [
+  [
+   "1821-10-09"
+  ]
+ ],
+ "runs": [
+  [
+   "1821-10-09",
+   "1821-10-09",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1821-10-09",
+   "date_julian": "1821-09-27",
+   "lmt_start": "07:20",
+   "lmt_mid": "08:34",
+   "lmt_end": "09:48",
+   "az": 128.2,
+   "alt": 19.09,
+   "sun_alt": 19.1,
+   "phase": 152.1,
+   "illum": 0.94,
+   "minutes": 150,
+   "ut_mid": "1821-10-09T08:34Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Museum date 9 October 1821; alternative title 'Disig morgen' (hazy morning)."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 2,
+  "expected_by_chance": 1.11,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.0,
+ "confidence": "undatable"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "aivazovsky-lisbon-sunrise",
+ "wikidata": null,
+ "title": "Lisbon. Sunrise",
+ "artist": "Ivan Aivazovsky",
+ "year_text": "1860",
+ "museum": "",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/500/23/wa0004_12123.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A romantic sunrise by Lisbon's Belem tower, painted in 1860, about seventeen years after Aivazovsky's reported visit to Portugal. It is a studio composition and records no particular morning.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Low hazy Sun over the Tagus to the right of the Belem tower."
+ },
+ "source_batch": "U09-rusia",
+ "site": {
+  "place": "Tagus just west of Belem tower, looking upstream",
+  "observer": {
+   "lat": 38.69,
+   "lon": -9.222,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Tower on the left on the north bank",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 216,
+   "y": 144
+  },
+  "horizon_y": 199,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": null,
+  "end": null,
+  "why": null,
+  "sources": []
+ },
+ "clues": [],
+ "weak_points": [
+  "A visit around 1843 is reported, so the place is remembered, not invented from nothing",
+  "Single landmark"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ivan_Aivazovsky",
+   "what_it_supports": "visit to Portugal in 1843"
+  },
+  {
+   "url": "https://www.artchive.com/artwork/lisbon-sunrise-ivan-aivazovsky-1860/",
+   "what_it_supports": "date 1860"
+  }
+ ],
+ "why_undatable": "He had seen Lisbon some seventeen years before.",
+ "artist_dates": "1817-1900",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

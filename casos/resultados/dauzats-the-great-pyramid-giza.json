@@ -1,0 +1,597 @@
+{
+ "id": "dauzats-the-great-pyramid-giza",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 29.9801,
+  "lon": 31.1352,
+  "start": "1830-04-22",
+  "end": "1830-09-30",
+  "body": "moon",
+  "az": 220,
+  "az_tol": 60,
+  "alt": [
+   15,
+   45
+  ],
+  "phase": 318,
+  "phase_tol": 34,
+  "sun_alt": [
+   0,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 26,
+ "n_after_clues": 26,
+ "lunations": [
+  [
+   "1830-05-17",
+   "1830-05-18",
+   "1830-05-19",
+   "1830-05-20",
+   "1830-05-21"
+  ],
+  [
+   "1830-06-15",
+   "1830-06-16",
+   "1830-06-17",
+   "1830-06-18",
+   "1830-06-19"
+  ],
+  [
+   "1830-07-14",
+   "1830-07-15",
+   "1830-07-16",
+   "1830-07-17",
+   "1830-07-18"
+  ],
+  [
+   "1830-08-12",
+   "1830-08-13",
+   "1830-08-14",
+   "1830-08-15",
+   "1830-08-16",
+   "1830-08-17"
+  ],
+  [
+   "1830-09-11",
+   "1830-09-12",
+   "1830-09-13",
+   "1830-09-14",
+   "1830-09-15"
+  ]
+ ],
+ "runs": [
+  [
+   "1830-05-17",
+   "1830-05-21",
+   5
+  ],
+  [
+   "1830-06-15",
+   "1830-06-19",
+   5
+  ],
+  [
+   "1830-07-14",
+   "1830-07-18",
+   5
+  ],
+  [
+   "1830-08-12",
+   "1830-08-17",
+   6
+  ],
+  [
+   "1830-09-11",
+   "1830-09-15",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1830-05-17",
+   "date_julian": "1830-05-05",
+   "lmt_start": "09:28",
+   "lmt_mid": "10:52",
+   "lmt_end": "12:14",
+   "az": 241.8,
+   "alt": 30.91,
+   "sun_alt": 71.9,
+   "phase": 291.9,
+   "illum": 0.31,
+   "minutes": 168,
+   "ut_mid": "1830-05-17T08:47Z",
+   "fit": 0.3,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-05-18",
+   "date_julian": "1830-05-06",
+   "lmt_start": "10:44",
+   "lmt_mid": "12:02",
+   "lmt_end": "13:18",
+   "az": 249.2,
+   "alt": 30.54,
+   "sun_alt": 79.4,
+   "phase": 305.9,
+   "illum": 0.21,
+   "minutes": 156,
+   "ut_mid": "1830-05-18T09:57Z",
+   "fit": 0.4,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-06-15",
+   "date_julian": "1830-06-03",
+   "lmt_start": "09:42",
+   "lmt_mid": "10:58",
+   "lmt_end": "12:12",
+   "az": 253.5,
+   "alt": 30.21,
+   "sun_alt": 74.7,
+   "phase": 288.7,
+   "illum": 0.34,
+   "minutes": 152,
+   "ut_mid": "1830-06-15T08:53Z",
+   "fit": 0.46,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-05-19",
+   "date_julian": "1830-05-07",
+   "lmt_start": "11:56",
+   "lmt_mid": "13:10",
+   "lmt_end": "14:24",
+   "az": 256.1,
+   "alt": 30.47,
+   "sun_alt": 70.4,
+   "phase": 320.3,
+   "illum": 0.12,
+   "minutes": 150,
+   "ut_mid": "1830-05-19T11:05Z",
+   "fit": 0.51,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-06-16",
+   "date_julian": "1830-06-04",
+   "lmt_start": "10:50",
+   "lmt_mid": "12:04",
+   "lmt_end": "13:16",
+   "az": 260.0,
+   "alt": 30.03,
+   "sun_alt": 83.3,
+   "phase": 302.7,
+   "illum": 0.23,
+   "minutes": 148,
+   "ut_mid": "1830-06-16T09:59Z",
+   "fit": 0.56,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-05-20",
+   "date_julian": "1830-05-08",
+   "lmt_start": "13:06",
+   "lmt_mid": "14:18",
+   "lmt_end": "15:30",
+   "az": 262.5,
+   "alt": 30.31,
+   "sun_alt": 56.5,
+   "phase": 334.9,
+   "illum": 0.05,
+   "minutes": 146,
+   "ut_mid": "1830-05-20T12:13Z",
+   "fit": 0.6,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-09-15",
+   "date_julian": "1830-09-03",
+   "lmt_start": "13:36",
+   "lmt_mid": "14:48",
+   "lmt_end": "15:58",
+   "az": 262.9,
+   "alt": 29.89,
+   "sun_alt": 41.1,
+   "phase": 342.3,
+   "illum": 0.02,
+   "minutes": 144,
+   "ut_mid": "1830-09-15T12:43Z",
+   "fit": 0.61,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-07-14",
+   "date_julian": "1830-07-02",
+   "lmt_start": "09:48",
+   "lmt_mid": "11:00",
+   "lmt_end": "12:10",
+   "az": 263.7,
+   "alt": 29.88,
+   "sun_alt": 73.2,
+   "phase": 286.1,
+   "illum": 0.36,
+   "minutes": 144,
+   "ut_mid": "1830-07-14T08:55Z",
+   "fit": 0.62,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-06-17",
+   "date_julian": "1830-06-05",
+   "lmt_start": "11:58",
+   "lmt_mid": "13:10",
+   "lmt_end": "14:20",
+   "az": 265.8,
+   "alt": 29.77,
+   "sun_alt": 73.1,
+   "phase": 317.0,
+   "illum": 0.13,
+   "minutes": 144,
+   "ut_mid": "1830-06-17T11:05Z",
+   "fit": 0.65,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-09-14",
+   "date_julian": "1830-09-02",
+   "lmt_start": "12:58",
+   "lmt_mid": "14:08",
+   "lmt_end": "15:18",
+   "az": 267.3,
+   "alt": 30.0,
+   "sun_alt": 49.0,
+   "phase": 330.4,
+   "illum": 0.07,
+   "minutes": 142,
+   "ut_mid": "1830-09-14T12:03Z",
+   "fit": 0.68,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-05-21",
+   "date_julian": "1830-05-09",
+   "lmt_start": "14:14",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:38",
+   "az": 268.0,
+   "alt": 30.01,
+   "sun_alt": 41.9,
+   "phase": 349.6,
+   "illum": 0.01,
+   "minutes": 146,
+   "ut_mid": "1830-05-21T13:21Z",
+   "fit": 0.69,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-07-15",
+   "date_julian": "1830-07-03",
+   "lmt_start": "10:50",
+   "lmt_mid": "12:02",
+   "lmt_end": "13:14",
+   "az": 268.5,
+   "alt": 30.02,
+   "sun_alt": 81.6,
+   "phase": 300.0,
+   "illum": 0.25,
+   "minutes": 146,
+   "ut_mid": "1830-07-15T09:57Z",
+   "fit": 0.7,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-06-18",
+   "date_julian": "1830-06-06",
+   "lmt_start": "13:02",
+   "lmt_mid": "14:14",
+   "lmt_end": "15:24",
+   "az": 270.3,
+   "alt": 29.82,
+   "sun_alt": 59.6,
+   "phase": 331.3,
+   "illum": 0.06,
+   "minutes": 144,
+   "ut_mid": "1830-06-18T12:09Z",
+   "fit": 0.72,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-08-17",
+   "date_julian": "1830-08-05",
+   "lmt_start": "14:18",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:38",
+   "az": 269.8,
+   "alt": 29.86,
+   "sun_alt": 40.3,
+   "phase": 348.8,
+   "illum": 0.01,
+   "minutes": 142,
+   "ut_mid": "1830-08-17T13:23Z",
+   "fit": 0.72,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-09-13",
+   "date_julian": "1830-09-01",
+   "lmt_start": "12:14",
+   "lmt_mid": "13:26",
+   "lmt_end": "14:36",
+   "az": 271.0,
+   "alt": 29.71,
+   "sun_alt": 56.4,
+   "phase": 318.3,
+   "illum": 0.13,
+   "minutes": 144,
+   "ut_mid": "1830-09-13T11:21Z",
+   "fit": 0.74,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-07-16",
+   "date_julian": "1830-07-04",
+   "lmt_start": "11:54",
+   "lmt_mid": "13:04",
+   "lmt_end": "14:12",
+   "az": 272.1,
+   "alt": 29.99,
+   "sun_alt": 74.3,
+   "phase": 313.9,
+   "illum": 0.15,
+   "minutes": 140,
+   "ut_mid": "1830-07-16T10:59Z",
+   "fit": 0.76,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-08-16",
+   "date_julian": "1830-08-04",
+   "lmt_start": "13:30",
+   "lmt_mid": "14:38",
+   "lmt_end": "15:46",
+   "az": 272.4,
+   "alt": 30.53,
+   "sun_alt": 51.1,
+   "phase": 336.3,
+   "illum": 0.04,
+   "minutes": 138,
+   "ut_mid": "1830-08-16T12:33Z",
+   "fit": 0.77,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-06-19",
+   "date_julian": "1830-06-07",
+   "lmt_start": "14:06",
+   "lmt_mid": "15:12",
+   "lmt_end": "16:16",
+   "az": 272.8,
+   "alt": 30.9,
+   "sun_alt": 47.1,
+   "phase": 345.4,
+   "illum": 0.02,
+   "minutes": 132,
+   "ut_mid": "1830-06-19T13:07Z",
+   "fit": 0.78,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-08-13",
+   "date_julian": "1830-08-01",
+   "lmt_start": "10:46",
+   "lmt_mid": "11:50",
+   "lmt_end": "12:54",
+   "az": 272.8,
+   "alt": 31.49,
+   "sun_alt": 74.5,
+   "phase": 297.0,
+   "illum": 0.27,
+   "minutes": 130,
+   "ut_mid": "1830-08-13T09:45Z",
+   "fit": 0.78,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-09-12",
+   "date_julian": "1830-08-31",
+   "lmt_start": "11:28",
+   "lmt_mid": "12:32",
+   "lmt_end": "13:36",
+   "az": 272.8,
+   "alt": 31.1,
+   "sun_alt": 63.0,
+   "phase": 305.8,
+   "illum": 0.21,
+   "minutes": 130,
+   "ut_mid": "1830-09-12T10:27Z",
+   "fit": 0.78,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-07-17",
+   "date_julian": "1830-07-05",
+   "lmt_start": "12:54",
+   "lmt_mid": "13:56",
+   "lmt_end": "14:56",
+   "az": 273.4,
+   "alt": 31.75,
+   "sun_alt": 63.7,
+   "phase": 327.6,
+   "illum": 0.08,
+   "minutes": 124,
+   "ut_mid": "1830-07-17T11:51Z",
+   "fit": 0.79,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-08-14",
+   "date_julian": "1830-08-02",
+   "lmt_start": "11:44",
+   "lmt_mid": "12:44",
+   "lmt_end": "13:42",
+   "az": 273.6,
+   "alt": 32.26,
+   "sun_alt": 72.0,
+   "phase": 310.3,
+   "illum": 0.18,
+   "minutes": 120,
+   "ut_mid": "1830-08-14T10:39Z",
+   "fit": 0.8,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-08-15",
+   "date_julian": "1830-08-03",
+   "lmt_start": "12:40",
+   "lmt_mid": "13:40",
+   "lmt_end": "14:40",
+   "az": 273.4,
+   "alt": 32.0,
+   "sun_alt": 62.9,
+   "phase": 323.4,
+   "illum": 0.1,
+   "minutes": 122,
+   "ut_mid": "1830-08-15T11:35Z",
+   "fit": 0.8,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-09-11",
+   "date_julian": "1830-08-30",
+   "lmt_start": "10:36",
+   "lmt_mid": "11:36",
+   "lmt_end": "12:34",
+   "az": 273.6,
+   "alt": 32.03,
+   "sun_alt": 64.3,
+   "phase": 293.1,
+   "illum": 0.3,
+   "minutes": 120,
+   "ut_mid": "1830-09-11T09:31Z",
+   "fit": 0.8,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-07-18",
+   "date_julian": "1830-07-06",
+   "lmt_start": "13:52",
+   "lmt_mid": "14:50",
+   "lmt_end": "15:48",
+   "az": 273.6,
+   "alt": 32.61,
+   "sun_alt": 52.1,
+   "phase": 341.1,
+   "illum": 0.03,
+   "minutes": 118,
+   "ut_mid": "1830-07-18T12:45Z",
+   "fit": 0.81,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1830-08-12",
+   "date_julian": "1830-07-31",
+   "lmt_start": "11:52",
+   "lmt_mid": "12:00",
+   "lmt_end": "12:08",
+   "az": 278.2,
+   "alt": 16.96,
+   "sun_alt": 75.1,
+   "phase": 284.1,
+   "illum": 0.38,
+   "minutes": 18,
+   "ut_mid": "1830-08-12T09:55Z",
+   "fit": 0.95,
+   "clues_for": [
+    "The museum says the picture was painted soon after his return to Paris, so the Moon may be from memory or a study"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 32,
+  "expected_by_chance": 21.54,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.44,
+ "confidence": "undatable"
+}

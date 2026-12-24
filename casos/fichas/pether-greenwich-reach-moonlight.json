@@ -1,0 +1,108 @@
+{
+ "id": "pether-greenwich-reach-moonlight",
+ "wikidata": "Q28563859",
+ "title": "Greenwich Reach, Moonlight",
+ "artist": "Henry Pether",
+ "year_text": "1854",
+ "museum": "Tate",
+ "page_url": "http://www.tate.org.uk/art/artworks/pether-greenwich-reach-moonlight-t00493",
+ "image": {
+  "local": "datos/img/1280/59/Q28563859.jpg",
+  "commons_file": "Henry Pether (1800-1880) - Greenwich Reach, Moonlight - T00493 - Tate.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_-_Greenwich_Reach,_Moonlight_-_T00493_-_Tate.jpg",
+  "licence": "Public domain",
+  "credit": "Tate, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full Moon hangs low over a busy stretch of the Thames near Greenwich. The viewpoint cannot be pinned down firmly, so the direction is very uncertain.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full yellow disc, low among lit clouds, with reflection.",
+  "phase": "full"
+ },
+ "source_batch": "U08-grimshaw-pether",
+ "site": {
+  "place": "South bank of Greenwich Reach, east of the Hospital, looking west-north-west up river",
+  "observer": {
+   "lat": 51.485,
+   "lon": 0.001,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title; two small domes in the dark at left (read as Greenwich Hospital) and a distant dome under the Moon (read as St Paul's).",
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/artworks/pether-greenwich-reach-moonlight-t00493",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   791
+  ],
+  "target": {
+   "x": 833.0,
+   "y": 417.0
+  },
+  "horizon_y": 555.0,
+  "azimuth": 292,
+  "azimuth_err": 30,
+  "how": "Moon stands almost over the distant dome; St Paul's bears about 295 deg from the assumed spot. The layout of the banks does not fit a map well.",
+  "altitude": 9,
+  "altitude_err": 5,
+  "landmarks": [
+   {
+    "name": "Greenwich Hospital twin domes (tentative)",
+    "x": 360.0,
+    "lat": 51.4829,
+    "lon": -0.0067,
+    "source": "https://www.openstreetmap.org/way/35535194"
+   },
+   {
+    "name": "Distant dome, read as St Paul's (tentative)",
+    "x": 842.0,
+    "lat": 51.51379,
+    "lon": -0.09845,
+    "source": "https://www.openstreetmap.org/way/369161987"
+   }
+  ]
+ },
+ "window": {
+  "start": "1850-01-01",
+  "end": "1854-12-31",
+  "why": "Exhibited 1854; start is an assumption.",
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/artworks/pether-greenwich-reach-moonlight-t00493",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Exhibited 1854.",
+   "source": "https://www.tate.org.uk/art/artworks/pether-greenwich-reach-moonlight-t00493",
+   "supports": {
+    "before": "1854-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Dome identifications are tentative.",
+  "Near bank appears on the right, hard to reconcile with a south-bank viewpoint."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.tate.org.uk/art/artworks/pether-greenwich-reach-moonlight-t00493",
+   "what_it_supports": "title, exhibited 1854"
+  }
+ ],
+ "why_undatable": "The domes on the horizon are too faint to be sure of them, and the direction is off by up to 30 degrees.",
+ "artist_dates": "1800-1880",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

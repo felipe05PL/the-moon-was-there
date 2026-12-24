@@ -1,0 +1,102 @@
+{
+ "id": "helsby-full-moon-limache-chile",
+ "wikidata": "Q20489434",
+ "title": "Full Moon, Limache, Chile",
+ "artist": "Alfredo Helsby",
+ "year_text": "1895",
+ "museum": "Smithsonian American Art Museum",
+ "page_url": "https://americanart.si.edu/collections/search/artwork/?id=10251",
+ "image": {
+  "local": "datos/img/1280/34/Q20489434.jpg",
+  "commons_file": "Alfredo Helsby - Full Moon, Limache, Chile - 1915.6.3 - Smithsonian American Art Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfredo_Helsby_-_Full_Moon,_Limache,_Chile_-_1915.6.3_-_Smithsonian_American_Art_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "Smithsonian American Art Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Helsby painted a veiled Moon over a quiet stream at Limache. Nothing fixes the direction, and the date is only approximate.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small round disc veiled by thin clouds with iridescent corona, over a stream with willows and poplars.",
+  "phase": null
+ },
+ "source_batch": "U10-italia-otros",
+ "site": {
+  "place": "Limache, Chile (town named in the title)",
+  "observer": {
+   "lat": -33.0,
+   "lon": -71.27,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; no identifiable mountain or building.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   979,
+   1500
+  ],
+  "target": {
+   "x": 362.0,
+   "y": 378.0
+  },
+  "horizon_y": 880.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 18,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1885-01-01",
+  "end": "1914-12-31",
+  "why": "Museum gives no date (Wikidata circa 1895); given to the museum in 1915 by the Chilean Embassy.",
+  "sources": [
+   {
+    "url": "https://americanart.si.edu/collections/search/artwork/?id=10251",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q20489434",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Poplars look bare: possibly southern winter or early spring (guess).",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No landmarks, no direction",
+  "La Campana cannot be recognised in the picture",
+  "Date 1895 not supported by the museum record"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://americanart.si.edu/collections/search/artwork/?id=10251",
+   "what_it_supports": "title, undated, gift of Chilean Embassy"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Alfredo_Helsby",
+   "what_it_supports": "chronology"
+  }
+ ],
+ "why_undatable": "A Moon between willows, with no mountain to look for on the map.",
+ "artist_dates": "1862-1933",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

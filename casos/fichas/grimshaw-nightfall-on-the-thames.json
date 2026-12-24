@@ -1,0 +1,88 @@
+{
+ "id": "grimshaw-nightfall-on-the-thames",
+ "wikidata": null,
+ "title": "Nightfall on the Thames",
+ "artist": "John Atkinson Grimshaw",
+ "year_text": "1880",
+ "museum": "",
+ "page_url": "https://www.wikiart.org/en/john-atkinson-grimshaw/nightfall-on-the-thames-1880",
+ "image": {
+  "local": "datos/img/500/36/wa0006_14736.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Ships crowd the Thames under a high Moon, with the dome of St Paul's beyond. The view is plausible but composed in the studio, so the Moon's direction is only a rough guide.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small round disc high in a yellow-green haze, strong reflection on the water; a hazy sun cannot be fully excluded.",
+  "phase": null
+ },
+ "source_batch": "U08-grimshaw-pether",
+ "site": {
+  "place": "Thames in the Pool of London, below London Bridge, looking upstream (west)",
+  "observer": {
+   "lat": 51.506,
+   "lon": -0.079,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "St Paul's dome seen over shipping; position assumed, studio composition.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 118,
+   "y": 77
+  },
+  "horizon_y": 160,
+  "azimuth": 282,
+  "azimuth_err": 25,
+  "how": "St Paul's bears roughly 287 deg from the assumed spot; Moon is about 23 px (about 5 deg, assumed field of view 55 deg) left of the dome after allowing for the squashed thumbnail.",
+  "altitude": 12,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1878-01-01",
+  "end": "1880-12-31",
+  "why": "Painting dated 1880; start is an assumption about his first London river views.",
+  "sources": [
+   {
+    "url": "https://www.wikiart.org/en/john-atkinson-grimshaw/nightfall-on-the-thames-1880",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dated 1880; recorded as Leeds Art Gallery, 40.2 x 63.1 cm, oil on board.",
+   "source": "https://www.wikiart.org/en/john-atkinson-grimshaw/nightfall-on-the-thames-1880",
+   "supports": {
+    "before": "1880-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "One landmark only; observer position assumed.",
+  "London Bridge, which would normally block this view from downstream, is not shown.",
+  "Squashed 256 px image."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/john-atkinson-grimshaw/nightfall-on-the-thames-1880",
+   "what_it_supports": "date, owner, size"
+  }
+ ],
+ "why_undatable": "Grimshaw painted this river in his studio from photographs and memory. The Moon follows the composition.",
+ "artist_dates": "1836-1893",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

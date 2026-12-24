@@ -1,0 +1,700 @@
+{
+ "id": "roberts-the-castle-of-alcala-de-guadaira",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 37.3365,
+  "lon": -5.8455,
+  "start": "1833-05-01",
+  "end": "1833-05-31",
+  "body": "sun",
+  "az": 270,
+  "az_tol": 25,
+  "alt": [
+   -0.5,
+   11
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 31,
+ "n_after_clues": 31,
+ "lunations": [
+  [
+   "1833-05-01",
+   "1833-05-02",
+   "1833-05-03",
+   "1833-05-04",
+   "1833-05-05",
+   "1833-05-06",
+   "1833-05-07",
+   "1833-05-08",
+   "1833-05-09",
+   "1833-05-10",
+   "1833-05-11",
+   "1833-05-12",
+   "1833-05-13",
+   "1833-05-14",
+   "1833-05-15",
+   "1833-05-16",
+   "1833-05-17",
+   "1833-05-18",
+   "1833-05-19",
+   "1833-05-20",
+   "1833-05-21",
+   "1833-05-22",
+   "1833-05-23",
+   "1833-05-24",
+   "1833-05-25",
+   "1833-05-26",
+   "1833-05-27",
+   "1833-05-28",
+   "1833-05-29",
+   "1833-05-30",
+   "1833-05-31"
+  ]
+ ],
+ "runs": [
+  [
+   "1833-05-01",
+   "1833-05-31",
+   31
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1833-05-01",
+   "date_julian": "1833-04-19",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:50",
+   "az": 285.5,
+   "alt": 4.85,
+   "sun_alt": 4.8,
+   "phase": 150.5,
+   "illum": 0.94,
+   "minutes": 64,
+   "ut_mid": "1833-05-01T18:43Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-02",
+   "date_julian": "1833-04-20",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:50",
+   "az": 285.8,
+   "alt": 5.0,
+   "sun_alt": 5.0,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 62,
+   "ut_mid": "1833-05-02T18:43Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-03",
+   "date_julian": "1833-04-21",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:52",
+   "az": 286.3,
+   "alt": 4.78,
+   "sun_alt": 4.8,
+   "phase": 176.8,
+   "illum": 1.0,
+   "minutes": 64,
+   "ut_mid": "1833-05-03T18:45Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-04",
+   "date_julian": "1833-04-22",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:52",
+   "az": 286.6,
+   "alt": 4.93,
+   "sun_alt": 4.9,
+   "phase": 189.5,
+   "illum": 0.99,
+   "minutes": 62,
+   "ut_mid": "1833-05-04T18:45Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-05",
+   "date_julian": "1833-04-23",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:54",
+   "az": 287.1,
+   "alt": 4.72,
+   "sun_alt": 4.7,
+   "phase": 202.0,
+   "illum": 0.96,
+   "minutes": 64,
+   "ut_mid": "1833-05-05T18:47Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-06",
+   "date_julian": "1833-04-24",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:54",
+   "az": 287.4,
+   "alt": 4.87,
+   "sun_alt": 4.9,
+   "phase": 214.0,
+   "illum": 0.91,
+   "minutes": 64,
+   "ut_mid": "1833-05-06T18:47Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-07",
+   "date_julian": "1833-04-25",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:56",
+   "az": 287.9,
+   "alt": 4.65,
+   "sun_alt": 4.7,
+   "phase": 225.7,
+   "illum": 0.85,
+   "minutes": 64,
+   "ut_mid": "1833-05-07T18:49Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-08",
+   "date_julian": "1833-04-26",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:56",
+   "az": 288.1,
+   "alt": 4.8,
+   "sun_alt": 4.8,
+   "phase": 237.1,
+   "illum": 0.77,
+   "minutes": 64,
+   "ut_mid": "1833-05-08T18:49Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-09",
+   "date_julian": "1833-04-27",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:56",
+   "az": 288.3,
+   "alt": 4.95,
+   "sun_alt": 4.9,
+   "phase": 248.2,
+   "illum": 0.69,
+   "minutes": 64,
+   "ut_mid": "1833-05-09T18:49Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-10",
+   "date_julian": "1833-04-28",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:58",
+   "az": 288.8,
+   "alt": 4.73,
+   "sun_alt": 4.7,
+   "phase": 259.2,
+   "illum": 0.59,
+   "minutes": 64,
+   "ut_mid": "1833-05-10T18:51Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-11",
+   "date_julian": "1833-04-29",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:58",
+   "az": 289.0,
+   "alt": 4.88,
+   "sun_alt": 4.9,
+   "phase": 270.1,
+   "illum": 0.5,
+   "minutes": 64,
+   "ut_mid": "1833-05-11T18:51Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-12",
+   "date_julian": "1833-04-30",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:00",
+   "az": 289.5,
+   "alt": 4.66,
+   "sun_alt": 4.7,
+   "phase": 281.0,
+   "illum": 0.4,
+   "minutes": 64,
+   "ut_mid": "1833-05-12T18:53Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-13",
+   "date_julian": "1833-05-01",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:00",
+   "az": 289.7,
+   "alt": 4.8,
+   "sun_alt": 4.8,
+   "phase": 291.9,
+   "illum": 0.31,
+   "minutes": 64,
+   "ut_mid": "1833-05-13T18:53Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-14",
+   "date_julian": "1833-05-02",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:02",
+   "az": 289.9,
+   "alt": 4.95,
+   "sun_alt": 4.9,
+   "phase": 303.1,
+   "illum": 0.23,
+   "minutes": 66,
+   "ut_mid": "1833-05-14T18:53Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-15",
+   "date_julian": "1833-05-03",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:02",
+   "az": 290.4,
+   "alt": 4.73,
+   "sun_alt": 4.7,
+   "phase": 314.4,
+   "illum": 0.15,
+   "minutes": 64,
+   "ut_mid": "1833-05-15T18:55Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-16",
+   "date_julian": "1833-05-04",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:00",
+   "az": 290.3,
+   "alt": 5.23,
+   "sun_alt": 5.2,
+   "phase": 326.1,
+   "illum": 0.09,
+   "minutes": 62,
+   "ut_mid": "1833-05-16T18:53Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-17",
+   "date_julian": "1833-05-05",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:00",
+   "az": 290.5,
+   "alt": 5.37,
+   "sun_alt": 5.4,
+   "phase": 338.0,
+   "illum": 0.04,
+   "minutes": 62,
+   "ut_mid": "1833-05-17T18:53Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-18",
+   "date_julian": "1833-05-06",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:58",
+   "az": 290.7,
+   "alt": 5.51,
+   "sun_alt": 5.5,
+   "phase": 350.3,
+   "illum": 0.01,
+   "minutes": 58,
+   "ut_mid": "1833-05-18T18:53Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-19",
+   "date_julian": "1833-05-07",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:58",
+   "az": 290.8,
+   "alt": 5.65,
+   "sun_alt": 5.6,
+   "phase": 2.8,
+   "illum": 0.0,
+   "minutes": 58,
+   "ut_mid": "1833-05-19T18:53Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-20",
+   "date_julian": "1833-05-08",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:56",
+   "az": 291.0,
+   "alt": 5.78,
+   "sun_alt": 5.8,
+   "phase": 15.6,
+   "illum": 0.02,
+   "minutes": 56,
+   "ut_mid": "1833-05-20T18:53Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-21",
+   "date_julian": "1833-05-09",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:56",
+   "az": 291.1,
+   "alt": 5.92,
+   "sun_alt": 5.9,
+   "phase": 28.5,
+   "illum": 0.06,
+   "minutes": 54,
+   "ut_mid": "1833-05-21T18:53Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-22",
+   "date_julian": "1833-05-10",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:54",
+   "az": 291.3,
+   "alt": 6.05,
+   "sun_alt": 6.0,
+   "phase": 41.7,
+   "illum": 0.13,
+   "minutes": 52,
+   "ut_mid": "1833-05-22T18:53Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-23",
+   "date_julian": "1833-05-11",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:54",
+   "az": 291.4,
+   "alt": 6.18,
+   "sun_alt": 6.2,
+   "phase": 54.9,
+   "illum": 0.21,
+   "minutes": 52,
+   "ut_mid": "1833-05-23T18:53Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-24",
+   "date_julian": "1833-05-12",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:52",
+   "az": 291.6,
+   "alt": 6.31,
+   "sun_alt": 6.3,
+   "phase": 68.1,
+   "illum": 0.31,
+   "minutes": 48,
+   "ut_mid": "1833-05-24T18:53Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-25",
+   "date_julian": "1833-05-13",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:52",
+   "az": 291.7,
+   "alt": 6.43,
+   "sun_alt": 6.4,
+   "phase": 81.3,
+   "illum": 0.42,
+   "minutes": 48,
+   "ut_mid": "1833-05-25T18:53Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-26",
+   "date_julian": "1833-05-14",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:50",
+   "az": 291.5,
+   "alt": 6.92,
+   "sun_alt": 6.9,
+   "phase": 94.5,
+   "illum": 0.54,
+   "minutes": 46,
+   "ut_mid": "1833-05-26T18:51Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-27",
+   "date_julian": "1833-05-15",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:50",
+   "az": 291.9,
+   "alt": 6.68,
+   "sun_alt": 6.7,
+   "phase": 107.7,
+   "illum": 0.65,
+   "minutes": 44,
+   "ut_mid": "1833-05-27T18:53Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-28",
+   "date_julian": "1833-05-16",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:50",
+   "az": 292.0,
+   "alt": 6.79,
+   "sun_alt": 6.8,
+   "phase": 120.8,
+   "illum": 0.76,
+   "minutes": 44,
+   "ut_mid": "1833-05-28T18:53Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-29",
+   "date_julian": "1833-05-17",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:48",
+   "az": 291.9,
+   "alt": 7.27,
+   "sun_alt": 7.3,
+   "phase": 133.7,
+   "illum": 0.85,
+   "minutes": 42,
+   "ut_mid": "1833-05-29T18:51Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-30",
+   "date_julian": "1833-05-18",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:48",
+   "az": 292.3,
+   "alt": 7.02,
+   "sun_alt": 7.0,
+   "phase": 146.5,
+   "illum": 0.92,
+   "minutes": 40,
+   "ut_mid": "1833-05-30T18:53Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1833-05-31",
+   "date_julian": "1833-05-19",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:48",
+   "az": 292.3,
+   "alt": 7.14,
+   "sun_alt": 7.1,
+   "phase": 159.1,
+   "illum": 0.97,
+   "minutes": 40,
+   "ut_mid": "1833-05-31T18:53Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+    "Stay in Seville late April-October 1833."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 32,
+  "expected_by_chance": 27.06,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.08,
+ "confidence": "undatable"
+}

@@ -1,0 +1,111 @@
+{
+ "id": "gallen-kallela-taos-1925",
+ "wikidata": "Q20789681",
+ "title": "Taos Home in Moonlight",
+ "artist": "Akseli Gallen-Kallela",
+ "year_text": "1925",
+ "museum": "Finnish National Gallery (A III 2157)",
+ "page_url": "http://kokoelmat.fng.fi/app?si=A+III+2157",
+ "image": {
+  "local": "datos/img/500/81/Q20789681.jpg",
+  "commons_file": "Akseli Gallen-Kallela -Taos Home in Moonlight.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-Taos_Home_in_Moonlight.jpg",
+  "licence": "Public domain",
+  "credit": "Finnish National Gallery (A III 2157), via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "The Finnish painter spent some seven months in Taos, New Mexico, as a guest of the artists' colony. The house is adobe, there is snow on the ground, and a big round Moon comes up behind the Sangre de Cristo mountains, which stand to the east of the town. That only happens at dusk on two or three evenings around each full Moon. His stay leaves room for five of them.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Large pale round disc half hidden behind the snowy mountains at upper right, in a clear blue twilight: a rising full or nearly full Moon.",
+  "phase": "full"
+ },
+ "source_batch": "V04-skagen-oeste",
+ "site": {
+  "place": "Taos, New Mexico (guest house of Mabel Dodge Luhan's colony, at the edge of the Pueblo land)",
+  "observer": {
+   "lat": 36.407,
+   "lon": -105.573,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Family rented a colony guest house; exact house not named, coordinates are the town",
+  "sources": [
+   {
+    "url": "https://europeana.eu/ga/exhibitions/an-ecstasy-of-beauty/gallen-kallela-and-the-taos-colony",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   310
+  ],
+  "target": {
+   "x": 478,
+   "y": 54
+  },
+  "horizon_y": 180,
+  "azimuth": 75,
+  "azimuth_err": 35,
+  "how": "The snowy range behind the house read as the Sangre de Cristo mountains east and north-east of Taos; consistent with a rising Moon. Individual peaks not identified.",
+  "altitude": 10,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1924-12-01",
+  "end": "1925-04-30",
+  "why": "The family lived in Taos from late 1924, for about seven months, and the canvas is dated 1925. We searched from December to April because of the snow. The exact months are our assumption.",
+  "sources": [
+   {
+    "url": "https://europeana.eu/ga/exhibitions/an-ecstasy-of-beauty/gallen-kallela-and-the-taos-colony",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+   "source": null,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Rented a guest house of the Taos colony; stay of seven months.",
+   "source": "https://europeana.eu/ga/exhibitions/an-ecstasy-of-beauty/gallen-kallela-and-the-taos-colony",
+   "supports": {
+    "after": "1924-09-01",
+    "before": "1925-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Peaks not identified",
+  "Stay months not documented to the day",
+  "Moon size and place may be arranged",
+  "Exact house unknown"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://europeana.eu/ga/exhibitions/an-ecstasy-of-beauty/gallen-kallela-and-the-taos-colony",
+   "what_it_supports": "seven months in Taos, rented guest house by the reservation"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1865-1931",
+ "headline": "A full Moon of the winter of 1924 to 1925",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

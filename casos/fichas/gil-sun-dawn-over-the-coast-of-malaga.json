@@ -1,0 +1,124 @@
+{
+ "id": "gil-sun-dawn-over-the-coast-of-malaga",
+ "wikidata": "Q97576704",
+ "title": "Dusk over the Coast of Málaga",
+ "artist": "Guillermo Gómez Gil",
+ "year_text": "1918",
+ "museum": "Carmen Thyssen Museum",
+ "page_url": "https://carmenthyssenmalaga.org/en/obra/atardecer-sobre-la-costa-de-malaga",
+ "image": {
+  "local": "datos/img/1280/04/Q97576704.jpg",
+  "commons_file": "Guillermo Gómez Gil - Atardecer sobre la costa de Málaga.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Guillermo_Gómez_Gil_-_Atardecer_sobre_la_costa_de_Málaga.jpg",
+  "licence": "Public domain",
+  "credit": "Carmen Thyssen Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Málaga's old lighthouse and cathedral are seen across the water from a beach east of the city, with a large golden disc over the bay. It may be the evening Sun, though a setting full Moon cannot be ruled out.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk_or_night",
+  "why_phase": "Full round yellow disc a little above a hazy grey-violet band over the sea, with glitter path and pink clouds; harbour lamp lit. The museum title says dusk (Sun), but the painting looks roughly west-south-west and pink clouds above a blue-grey band also suit a full Moon setting at dawn. Both should be tested."
+ },
+ "source_batch": "V05-soles",
+ "site": {
+  "place": "Shore east of Málaga city (between La Caleta and Pedregalejo), looking back towards the port",
+  "observer": {
+   "lat": 36.7205,
+   "lon": -4.385,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Museum identifies Málaga bay by lighthouse, cathedral and chimneys; the left-to-right order and spacing of La Farola, cathedral tower and hill fit a shore point about here.",
+  "sources": [
+   {
+    "url": "https://carmenthyssenmalaga.org/en/obra/atardecer-sobre-la-costa-de-malaga",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1181,
+   917
+  ],
+  "target": {
+   "x": 418.0,
+   "y": 207.0
+  },
+  "horizon_y": 316.0,
+  "azimuth": 243,
+  "azimuth_err": 10,
+  "how": "Disc is 210 px left of the lighthouse; with observer between lon -4.37 and -4.39 the lighthouse bears 255-260 and the scale from lighthouse-cathedral spacing puts the disc at about 240-250. Rough hand estimate, landmarks are given for a proper fit.",
+  "altitude": 7.5,
+  "altitude_err": 4,
+  "landmarks": [
+   {
+    "name": "La Farola (Málaga lighthouse)",
+    "x": 628.0,
+    "lat": 36.7136252,
+    "lon": -4.4140943,
+    "source": "https://www.openstreetmap.org/node/5653429924"
+   },
+   {
+    "name": "Málaga Cathedral tower",
+    "x": 860.0,
+    "lat": 36.7201788,
+    "lon": -4.4194052,
+    "source": "https://www.openstreetmap.org/way/1015333951"
+   },
+   {
+    "name": "Gibralfaro hill (assumed to be the hill at right)",
+    "x": 1040.0,
+    "y": 262.0,
+    "height": 130,
+    "lat": 36.7232782,
+    "lon": -4.4102284,
+    "source": "https://www.openstreetmap.org/node/5127034430"
+   }
+  ]
+ },
+ "window": {
+  "start": "1890-01-01",
+  "end": "1918-12-31",
+  "why": "Signed and catalogued 1918; no document found that fixes when he sketched the view (he had known this shore since youth).",
+  "sources": [
+   {
+    "url": "https://carmenthyssenmalaga.org/en/obra/atardecer-sobre-la-costa-de-malaga",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signature at lower left followed by figures read as 918; museum catalogue dates it 1918.",
+   "source": "https://carmenthyssenmalaga.org/en/obra/atardecer-sobre-la-costa-de-malaga",
+   "independent": true
+  },
+  {
+   "text": "Museum essay mentions a related version in a private Málaga collection with no city in the background and a half-hidden low sun.",
+   "source": "https://carmenthyssenmalaga.org/en/obra/atardecer-sobre-la-costa-de-malaga",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Sun or Moon undecided",
+  "Very likely studio composition from memory and sketches; a variant without the city shows the motif was rearranged",
+  "Observer position is inferred, not documented",
+  "Hill identification assumed"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://carmenthyssenmalaga.org/en/obra/atardecer-sobre-la-costa-de-malaga",
+   "what_it_supports": "Date 1918, Málaga bay identified by lighthouse, cathedral, chimneys; related version"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/5653429924",
+   "what_it_supports": "La Farola coordinates"
+  }
+ ],
+ "why_undatable": "The lighthouse and the cathedral show that he was looking west from the beaches of Málaga. The title says dawn, the museum says dusk, and the disc could be the Sun or a setting Moon.",
+ "artist_dates": "1862-1942",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

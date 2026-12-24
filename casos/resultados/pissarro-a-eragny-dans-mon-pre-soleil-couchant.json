@@ -1,0 +1,7629 @@
+{
+ "id": "pissarro-a-eragny-dans-mon-pre-soleil-couchant",
+ "computed_at": "2026-12-24T16:09",
+ "constraint": {
+  "lat": 49.31333,
+  "lon": 1.77528,
+  "start": "1894-01-01",
+  "end": "1894-12-31",
+  "body": "sun",
+  "az": 265,
+  "az_tol": 40,
+  "alt": [
+   2,
+   14
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 365,
+ "n_after_clues": 153,
+ "lunations": [
+  [
+   "1894-03-01",
+   "1894-03-02",
+   "1894-03-03",
+   "1894-03-04",
+   "1894-03-05",
+   "1894-03-06",
+   "1894-03-07",
+   "1894-03-08",
+   "1894-03-09",
+   "1894-03-10",
+   "1894-03-11",
+   "1894-03-12",
+   "1894-03-13",
+   "1894-03-14",
+   "1894-03-15",
+   "1894-03-16",
+   "1894-03-17",
+   "1894-03-18",
+   "1894-03-19",
+   "1894-03-20",
+   "1894-03-21",
+   "1894-03-22",
+   "1894-03-23",
+   "1894-03-24",
+   "1894-03-25",
+   "1894-03-26",
+   "1894-03-27",
+   "1894-03-28",
+   "1894-03-29",
+   "1894-03-30",
+   "1894-03-31",
+   "1894-04-01",
+   "1894-04-02",
+   "1894-04-03",
+   "1894-04-04",
+   "1894-04-05",
+   "1894-04-06",
+   "1894-04-07",
+   "1894-04-08",
+   "1894-04-09",
+   "1894-04-10",
+   "1894-04-11",
+   "1894-04-12",
+   "1894-04-13",
+   "1894-04-14",
+   "1894-04-15",
+   "1894-04-16",
+   "1894-04-17",
+   "1894-04-18",
+   "1894-04-19",
+   "1894-04-20",
+   "1894-04-21",
+   "1894-04-22",
+   "1894-04-23",
+   "1894-04-24",
+   "1894-04-25",
+   "1894-04-26",
+   "1894-04-27",
+   "1894-04-28",
+   "1894-04-29",
+   "1894-04-30"
+  ],
+  [
+   "1894-10-01",
+   "1894-10-02",
+   "1894-10-03",
+   "1894-10-04",
+   "1894-10-05",
+   "1894-10-06",
+   "1894-10-07",
+   "1894-10-08",
+   "1894-10-09",
+   "1894-10-10",
+   "1894-10-11",
+   "1894-10-12",
+   "1894-10-13",
+   "1894-10-14",
+   "1894-10-15",
+   "1894-10-16",
+   "1894-10-17",
+   "1894-10-18",
+   "1894-10-19",
+   "1894-10-20",
+   "1894-10-21",
+   "1894-10-22",
+   "1894-10-23",
+   "1894-10-24",
+   "1894-10-25",
+   "1894-10-26",
+   "1894-10-27",
+   "1894-10-28",
+   "1894-10-29",
+   "1894-10-30",
+   "1894-10-31",
+   "1894-11-01",
+   "1894-11-02",
+   "1894-11-03",
+   "1894-11-04",
+   "1894-11-05",
+   "1894-11-06",
+   "1894-11-07",
+   "1894-11-08",
+   "1894-11-09",
+   "1894-11-10",
+   "1894-11-11",
+   "1894-11-12",
+   "1894-11-13",
+   "1894-11-14",
+   "1894-11-15",
+   "1894-11-16",
+   "1894-11-17",
+   "1894-11-18",
+   "1894-11-19",
+   "1894-11-20",
+   "1894-11-21",
+   "1894-11-22",
+   "1894-11-23",
+   "1894-11-24",
+   "1894-11-25",
+   "1894-11-26",
+   "1894-11-27",
+   "1894-11-28",
+   "1894-11-29",
+   "1894-11-30",
+   "1894-12-01",
+   "1894-12-02",
+   "1894-12-03",
+   "1894-12-04",
+   "1894-12-05",
+   "1894-12-06",
+   "1894-12-07",
+   "1894-12-08",
+   "1894-12-09",
+   "1894-12-10",
+   "1894-12-11",
+   "1894-12-12",
+   "1894-12-13",
+   "1894-12-14",
+   "1894-12-15",
+   "1894-12-16",
+   "1894-12-17",
+   "1894-12-18",
+   "1894-12-19",
+   "1894-12-20",
+   "1894-12-21",
+   "1894-12-22",
+   "1894-12-23",
+   "1894-12-24",
+   "1894-12-25",
+   "1894-12-26",
+   "1894-12-27",
+   "1894-12-28",
+   "1894-12-29",
+   "1894-12-30",
+   "1894-12-31"
+  ]
+ ],
+ "runs": [
+  [
+   "1894-03-01",
+   "1894-04-30",
+   61
+  ],
+  [
+   "1894-10-01",
+   "1894-12-31",
+   92
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1894-03-27",
+   "date_julian": "1894-03-15",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:06",
+   "az": 265.1,
+   "alt": 7.98,
+   "sun_alt": 8.0,
+   "phase": 252.2,
+   "illum": 0.65,
+   "minutes": 74,
+   "ut_mid": "1894-03-27T17:22Z",
+   "fit": 0.0,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-26",
+   "date_julian": "1894-03-14",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:06",
+   "az": 264.8,
+   "alt": 7.73,
+   "sun_alt": 7.7,
+   "phase": 241.1,
+   "illum": 0.74,
+   "minutes": 76,
+   "ut_mid": "1894-03-26T17:22Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-28",
+   "date_julian": "1894-03-16",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:32",
+   "lmt_end": "18:08",
+   "az": 265.8,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 263.2,
+   "illum": 0.56,
+   "minutes": 76,
+   "ut_mid": "1894-03-28T17:24Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-25",
+   "date_julian": "1894-03-13",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:28",
+   "lmt_end": "18:04",
+   "az": 264.1,
+   "alt": 7.81,
+   "sun_alt": 7.8,
+   "phase": 229.8,
+   "illum": 0.82,
+   "minutes": 76,
+   "ut_mid": "1894-03-25T17:20Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-29",
+   "date_julian": "1894-03-17",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:10",
+   "az": 266.5,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 274.1,
+   "illum": 0.46,
+   "minutes": 76,
+   "ut_mid": "1894-03-29T17:26Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-24",
+   "date_julian": "1894-03-12",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:26",
+   "lmt_end": "18:02",
+   "az": 263.4,
+   "alt": 7.88,
+   "sun_alt": 7.9,
+   "phase": 218.2,
+   "illum": 0.89,
+   "minutes": 76,
+   "ut_mid": "1894-03-24T17:18Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-30",
+   "date_julian": "1894-03-18",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:12",
+   "az": 267.2,
+   "alt": 7.74,
+   "sun_alt": 7.7,
+   "phase": 285.0,
+   "illum": 0.37,
+   "minutes": 76,
+   "ut_mid": "1894-03-30T17:28Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-31",
+   "date_julian": "1894-03-19",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:12",
+   "az": 267.5,
+   "alt": 7.98,
+   "sun_alt": 8.0,
+   "phase": 296.0,
+   "illum": 0.28,
+   "minutes": 74,
+   "ut_mid": "1894-03-31T17:28Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-23",
+   "date_julian": "1894-03-11",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:24",
+   "lmt_end": "18:00",
+   "az": 262.7,
+   "alt": 7.95,
+   "sun_alt": 8.0,
+   "phase": 206.3,
+   "illum": 0.95,
+   "minutes": 76,
+   "ut_mid": "1894-03-23T17:16Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-22",
+   "date_julian": "1894-03-10",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:24",
+   "lmt_end": "18:00",
+   "az": 262.4,
+   "alt": 7.71,
+   "sun_alt": 7.7,
+   "phase": 194.1,
+   "illum": 0.98,
+   "minutes": 76,
+   "ut_mid": "1894-03-22T17:16Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-01",
+   "date_julian": "1894-03-20",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:14",
+   "az": 268.2,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 307.2,
+   "illum": 0.2,
+   "minutes": 74,
+   "ut_mid": "1894-04-01T17:30Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-21",
+   "date_julian": "1894-03-09",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:58",
+   "az": 261.7,
+   "alt": 7.78,
+   "sun_alt": 7.8,
+   "phase": 181.6,
+   "illum": 1.0,
+   "minutes": 76,
+   "ut_mid": "1894-03-21T17:14Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-02",
+   "date_julian": "1894-03-21",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:16",
+   "az": 268.9,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 318.6,
+   "illum": 0.12,
+   "minutes": 76,
+   "ut_mid": "1894-04-02T17:32Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-20",
+   "date_julian": "1894-03-08",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:56",
+   "az": 261.0,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 168.8,
+   "illum": 0.99,
+   "minutes": 76,
+   "ut_mid": "1894-03-20T17:12Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-03",
+   "date_julian": "1894-03-22",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:18",
+   "az": 269.6,
+   "alt": 7.74,
+   "sun_alt": 7.7,
+   "phase": 330.3,
+   "illum": 0.07,
+   "minutes": 76,
+   "ut_mid": "1894-04-03T17:34Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-04",
+   "date_julian": "1894-03-23",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:18",
+   "az": 269.9,
+   "alt": 7.97,
+   "sun_alt": 8.0,
+   "phase": 342.3,
+   "illum": 0.02,
+   "minutes": 74,
+   "ut_mid": "1894-04-04T17:34Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-19",
+   "date_julian": "1894-03-07",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:54",
+   "az": 260.3,
+   "alt": 7.91,
+   "sun_alt": 7.9,
+   "phase": 155.7,
+   "illum": 0.96,
+   "minutes": 76,
+   "ut_mid": "1894-03-19T17:10Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-18",
+   "date_julian": "1894-03-06",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:54",
+   "az": 259.6,
+   "alt": 7.97,
+   "sun_alt": 8.0,
+   "phase": 142.5,
+   "illum": 0.9,
+   "minutes": 78,
+   "ut_mid": "1894-03-18T17:08Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-05",
+   "date_julian": "1894-03-24",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:20",
+   "az": 270.6,
+   "alt": 7.89,
+   "sun_alt": 7.9,
+   "phase": 354.6,
+   "illum": 0.0,
+   "minutes": 74,
+   "ut_mid": "1894-04-05T17:36Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-17",
+   "date_julian": "1894-03-05",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:52",
+   "az": 258.9,
+   "alt": 8.04,
+   "sun_alt": 8.0,
+   "phase": 129.2,
+   "illum": 0.82,
+   "minutes": 78,
+   "ut_mid": "1894-03-17T17:06Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-06",
+   "date_julian": "1894-03-25",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:22",
+   "az": 271.3,
+   "alt": 7.8,
+   "sun_alt": 7.8,
+   "phase": 7.2,
+   "illum": 0.0,
+   "minutes": 76,
+   "ut_mid": "1894-04-06T17:38Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-16",
+   "date_julian": "1894-03-04",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:50",
+   "az": 258.6,
+   "alt": 7.78,
+   "sun_alt": 7.8,
+   "phase": 115.8,
+   "illum": 0.72,
+   "minutes": 76,
+   "ut_mid": "1894-03-16T17:06Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-07",
+   "date_julian": "1894-03-26",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:24",
+   "az": 271.9,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 20.1,
+   "illum": 0.03,
+   "minutes": 76,
+   "ut_mid": "1894-04-07T17:40Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-08",
+   "date_julian": "1894-03-27",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:24",
+   "az": 272.2,
+   "alt": 7.95,
+   "sun_alt": 7.9,
+   "phase": 33.1,
+   "illum": 0.08,
+   "minutes": 74,
+   "ut_mid": "1894-04-08T17:40Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-15",
+   "date_julian": "1894-03-03",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:12",
+   "lmt_end": "17:48",
+   "az": 257.9,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 102.5,
+   "illum": 0.61,
+   "minutes": 76,
+   "ut_mid": "1894-03-15T17:04Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-14",
+   "date_julian": "1894-03-02",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:46",
+   "az": 257.2,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 89.2,
+   "illum": 0.49,
+   "minutes": 76,
+   "ut_mid": "1894-03-14T17:02Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-09",
+   "date_julian": "1894-03-28",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:26",
+   "az": 272.9,
+   "alt": 7.86,
+   "sun_alt": 7.9,
+   "phase": 46.3,
+   "illum": 0.15,
+   "minutes": 76,
+   "ut_mid": "1894-04-09T17:42Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-13",
+   "date_julian": "1894-03-01",
+   "lmt_start": "16:30",
+   "lmt_mid": "17:08",
+   "lmt_end": "17:46",
+   "az": 256.5,
+   "alt": 7.96,
+   "sun_alt": 8.0,
+   "phase": 76.1,
+   "illum": 0.38,
+   "minutes": 78,
+   "ut_mid": "1894-03-13T17:00Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-10",
+   "date_julian": "1894-03-29",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:28",
+   "az": 273.6,
+   "alt": 7.77,
+   "sun_alt": 7.8,
+   "phase": 59.7,
+   "illum": 0.25,
+   "minutes": 76,
+   "ut_mid": "1894-04-10T17:44Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-11",
+   "date_julian": "1894-03-30",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:54",
+   "lmt_end": "18:30",
+   "az": 274.3,
+   "alt": 7.68,
+   "sun_alt": 7.7,
+   "phase": 73.0,
+   "illum": 0.35,
+   "minutes": 76,
+   "ut_mid": "1894-04-11T17:46Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-12",
+   "date_julian": "1894-02-28",
+   "lmt_start": "16:28",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:44",
+   "az": 255.8,
+   "alt": 8.01,
+   "sun_alt": 8.0,
+   "phase": 63.2,
+   "illum": 0.27,
+   "minutes": 78,
+   "ut_mid": "1894-03-12T16:58Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-12",
+   "date_julian": "1894-03-31",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:54",
+   "lmt_end": "18:30",
+   "az": 274.6,
+   "alt": 7.91,
+   "sun_alt": 7.9,
+   "phase": 86.3,
+   "illum": 0.47,
+   "minutes": 74,
+   "ut_mid": "1894-04-12T17:46Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-01",
+   "date_julian": "1894-09-19",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:44",
+   "lmt_end": "17:22",
+   "az": 255.3,
+   "alt": 8.11,
+   "sun_alt": 8.1,
+   "phase": 31.3,
+   "illum": 0.07,
+   "minutes": 78,
+   "ut_mid": "1894-10-01T16:36Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-11",
+   "date_julian": "1894-02-27",
+   "lmt_start": "16:26",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:42",
+   "az": 255.1,
+   "alt": 8.06,
+   "sun_alt": 8.1,
+   "phase": 50.4,
+   "illum": 0.18,
+   "minutes": 78,
+   "ut_mid": "1894-03-11T16:56Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-13",
+   "date_julian": "1894-04-01",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:32",
+   "az": 275.2,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 99.5,
+   "illum": 0.58,
+   "minutes": 76,
+   "ut_mid": "1894-04-13T17:48Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-02",
+   "date_julian": "1894-09-20",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:42",
+   "lmt_end": "17:20",
+   "az": 254.7,
+   "alt": 8.07,
+   "sun_alt": 8.1,
+   "phase": 43.4,
+   "illum": 0.14,
+   "minutes": 78,
+   "ut_mid": "1894-10-02T16:34Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-09",
+   "date_julian": "1894-02-25",
+   "lmt_start": "16:22",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:40",
+   "az": 254.1,
+   "alt": 7.85,
+   "sun_alt": 7.9,
+   "phase": 25.4,
+   "illum": 0.05,
+   "minutes": 80,
+   "ut_mid": "1894-03-09T16:54Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-10",
+   "date_julian": "1894-02-26",
+   "lmt_start": "16:24",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:40",
+   "az": 254.4,
+   "alt": 8.12,
+   "sun_alt": 8.1,
+   "phase": 37.8,
+   "illum": 0.1,
+   "minutes": 78,
+   "ut_mid": "1894-03-10T16:54Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-14",
+   "date_julian": "1894-04-02",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:34",
+   "az": 275.9,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 112.6,
+   "illum": 0.69,
+   "minutes": 76,
+   "ut_mid": "1894-04-14T17:50Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-03",
+   "date_julian": "1894-09-21",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:40",
+   "lmt_end": "17:18",
+   "az": 254.1,
+   "alt": 8.04,
+   "sun_alt": 8.0,
+   "phase": 55.2,
+   "illum": 0.21,
+   "minutes": 78,
+   "ut_mid": "1894-10-03T16:32Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-15",
+   "date_julian": "1894-04-03",
+   "lmt_start": "17:22",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:36",
+   "az": 276.5,
+   "alt": 7.63,
+   "sun_alt": 7.6,
+   "phase": 125.5,
+   "illum": 0.79,
+   "minutes": 76,
+   "ut_mid": "1894-04-15T17:52Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-08",
+   "date_julian": "1894-02-24",
+   "lmt_start": "16:20",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:38",
+   "az": 253.4,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 13.2,
+   "illum": 0.01,
+   "minutes": 80,
+   "ut_mid": "1894-03-08T16:52Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-16",
+   "date_julian": "1894-04-04",
+   "lmt_start": "17:22",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:36",
+   "az": 276.8,
+   "alt": 7.85,
+   "sun_alt": 7.9,
+   "phase": 138.3,
+   "illum": 0.87,
+   "minutes": 76,
+   "ut_mid": "1894-04-16T17:52Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-04",
+   "date_julian": "1894-09-22",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:38",
+   "lmt_end": "17:16",
+   "az": 253.5,
+   "alt": 8.0,
+   "sun_alt": 8.0,
+   "phase": 66.6,
+   "illum": 0.3,
+   "minutes": 78,
+   "ut_mid": "1894-10-04T16:30Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-05",
+   "date_julian": "1894-09-23",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:36",
+   "lmt_end": "17:14",
+   "az": 253.0,
+   "alt": 7.97,
+   "sun_alt": 8.0,
+   "phase": 77.8,
+   "illum": 0.39,
+   "minutes": 78,
+   "ut_mid": "1894-10-05T16:28Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-07",
+   "date_julian": "1894-02-23",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:36",
+   "az": 252.7,
+   "alt": 7.95,
+   "sun_alt": 7.9,
+   "phase": 1.3,
+   "illum": 0.0,
+   "minutes": 80,
+   "ut_mid": "1894-03-07T16:50Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-17",
+   "date_julian": "1894-04-05",
+   "lmt_start": "17:24",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:38",
+   "az": 277.5,
+   "alt": 7.76,
+   "sun_alt": 7.8,
+   "phase": 150.9,
+   "illum": 0.94,
+   "minutes": 76,
+   "ut_mid": "1894-04-17T17:54Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-18",
+   "date_julian": "1894-04-06",
+   "lmt_start": "17:26",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:40",
+   "az": 278.1,
+   "alt": 7.66,
+   "sun_alt": 7.7,
+   "phase": 163.3,
+   "illum": 0.98,
+   "minutes": 76,
+   "ut_mid": "1894-04-18T17:56Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-06",
+   "date_julian": "1894-09-24",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:12",
+   "az": 252.4,
+   "alt": 7.94,
+   "sun_alt": 7.9,
+   "phase": 88.8,
+   "illum": 0.49,
+   "minutes": 80,
+   "ut_mid": "1894-10-06T16:26Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-06",
+   "date_julian": "1894-02-22",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:34",
+   "az": 252.0,
+   "alt": 7.99,
+   "sun_alt": 8.0,
+   "phase": 349.5,
+   "illum": 0.01,
+   "minutes": 80,
+   "ut_mid": "1894-03-06T16:48Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-07",
+   "date_julian": "1894-09-25",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:10",
+   "az": 251.8,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 99.7,
+   "illum": 0.58,
+   "minutes": 80,
+   "ut_mid": "1894-10-07T16:24Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-05",
+   "date_julian": "1894-02-21",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:32",
+   "az": 251.3,
+   "alt": 8.03,
+   "sun_alt": 8.0,
+   "phase": 338.0,
+   "illum": 0.04,
+   "minutes": 80,
+   "ut_mid": "1894-03-05T16:46Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-19",
+   "date_julian": "1894-04-07",
+   "lmt_start": "17:26",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:42",
+   "az": 278.4,
+   "alt": 7.89,
+   "sun_alt": 7.9,
+   "phase": 175.5,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1894-04-19T17:56Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-20",
+   "date_julian": "1894-04-08",
+   "lmt_start": "17:28",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:42",
+   "az": 279.0,
+   "alt": 7.79,
+   "sun_alt": 7.8,
+   "phase": 187.4,
+   "illum": 1.0,
+   "minutes": 76,
+   "ut_mid": "1894-04-20T17:58Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-04",
+   "date_julian": "1894-02-20",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:30",
+   "az": 250.6,
+   "alt": 8.07,
+   "sun_alt": 8.1,
+   "phase": 326.7,
+   "illum": 0.08,
+   "minutes": 80,
+   "ut_mid": "1894-03-04T16:44Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-08",
+   "date_julian": "1894-09-26",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:08",
+   "az": 251.2,
+   "alt": 7.87,
+   "sun_alt": 7.9,
+   "phase": 110.6,
+   "illum": 0.68,
+   "minutes": 80,
+   "ut_mid": "1894-10-08T16:22Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-21",
+   "date_julian": "1894-04-09",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:44",
+   "az": 279.7,
+   "alt": 7.69,
+   "sun_alt": 7.7,
+   "phase": 199.1,
+   "illum": 0.97,
+   "minutes": 76,
+   "ut_mid": "1894-04-21T18:00Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-09",
+   "date_julian": "1894-09-27",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:06",
+   "az": 250.6,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 121.5,
+   "illum": 0.76,
+   "minutes": 80,
+   "ut_mid": "1894-10-09T16:20Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-03",
+   "date_julian": "1894-02-19",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:30",
+   "az": 250.4,
+   "alt": 7.81,
+   "sun_alt": 7.8,
+   "phase": 315.6,
+   "illum": 0.14,
+   "minutes": 80,
+   "ut_mid": "1894-03-03T16:44Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-22",
+   "date_julian": "1894-04-10",
+   "lmt_start": "17:32",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:46",
+   "az": 280.3,
+   "alt": 7.59,
+   "sun_alt": 7.6,
+   "phase": 210.6,
+   "illum": 0.93,
+   "minutes": 76,
+   "ut_mid": "1894-04-22T18:02Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-10",
+   "date_julian": "1894-09-28",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:04",
+   "az": 250.1,
+   "alt": 7.81,
+   "sun_alt": 7.8,
+   "phase": 132.5,
+   "illum": 0.84,
+   "minutes": 80,
+   "ut_mid": "1894-10-10T16:18Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-02",
+   "date_julian": "1894-02-18",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:28",
+   "az": 249.7,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 304.6,
+   "illum": 0.22,
+   "minutes": 80,
+   "ut_mid": "1894-03-02T16:42Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-23",
+   "date_julian": "1894-04-11",
+   "lmt_start": "17:32",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:48",
+   "az": 280.6,
+   "alt": 7.81,
+   "sun_alt": 7.8,
+   "phase": 221.8,
+   "illum": 0.87,
+   "minutes": 78,
+   "ut_mid": "1894-04-23T18:02Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-01",
+   "date_julian": "1894-02-17",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:26",
+   "az": 249.0,
+   "alt": 7.88,
+   "sun_alt": 7.9,
+   "phase": 293.7,
+   "illum": 0.3,
+   "minutes": 80,
+   "ut_mid": "1894-03-01T16:40Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-24",
+   "date_julian": "1894-04-12",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:48",
+   "az": 281.2,
+   "alt": 7.71,
+   "sun_alt": 7.7,
+   "phase": 233.0,
+   "illum": 0.8,
+   "minutes": 76,
+   "ut_mid": "1894-04-24T18:04Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-11",
+   "date_julian": "1894-09-29",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:22",
+   "lmt_end": "17:02",
+   "az": 249.1,
+   "alt": 8.08,
+   "sun_alt": 8.1,
+   "phase": 143.7,
+   "illum": 0.9,
+   "minutes": 82,
+   "ut_mid": "1894-10-11T16:14Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-12",
+   "date_julian": "1894-09-30",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:20",
+   "lmt_end": "17:00",
+   "az": 248.5,
+   "alt": 8.05,
+   "sun_alt": 8.0,
+   "phase": 155.1,
+   "illum": 0.95,
+   "minutes": 82,
+   "ut_mid": "1894-10-12T16:12Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-25",
+   "date_julian": "1894-04-13",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:50",
+   "az": 281.8,
+   "alt": 7.61,
+   "sun_alt": 7.6,
+   "phase": 243.9,
+   "illum": 0.72,
+   "minutes": 76,
+   "ut_mid": "1894-04-25T18:06Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-26",
+   "date_julian": "1894-04-14",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:52",
+   "az": 282.0,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 254.9,
+   "illum": 0.63,
+   "minutes": 78,
+   "ut_mid": "1894-04-26T18:06Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-13",
+   "date_julian": "1894-10-01",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:58",
+   "az": 247.9,
+   "alt": 8.02,
+   "sun_alt": 8.0,
+   "phase": 166.8,
+   "illum": 0.99,
+   "minutes": 82,
+   "ut_mid": "1894-10-13T16:10Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-27",
+   "date_julian": "1894-04-15",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:52",
+   "az": 282.7,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 265.8,
+   "illum": 0.54,
+   "minutes": 76,
+   "ut_mid": "1894-04-27T18:08Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-14",
+   "date_julian": "1894-10-02",
+   "lmt_start": "15:36",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:56",
+   "az": 247.4,
+   "alt": 7.99,
+   "sun_alt": 8.0,
+   "phase": 178.7,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1894-10-14T16:08Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-28",
+   "date_julian": "1894-04-16",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:54",
+   "az": 282.9,
+   "alt": 7.93,
+   "sun_alt": 7.9,
+   "phase": 276.8,
+   "illum": 0.44,
+   "minutes": 78,
+   "ut_mid": "1894-04-28T18:08Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-29",
+   "date_julian": "1894-04-17",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:56",
+   "az": 283.5,
+   "alt": 7.83,
+   "sun_alt": 7.8,
+   "phase": 288.0,
+   "illum": 0.35,
+   "minutes": 78,
+   "ut_mid": "1894-04-29T18:10Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-15",
+   "date_julian": "1894-10-03",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:54",
+   "az": 246.8,
+   "alt": 7.97,
+   "sun_alt": 8.0,
+   "phase": 191.0,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1894-10-15T16:06Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-04-30",
+   "date_julian": "1894-04-18",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:58",
+   "az": 284.1,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 299.4,
+   "illum": 0.25,
+   "minutes": 78,
+   "ut_mid": "1894-04-30T18:12Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-16",
+   "date_julian": "1894-10-04",
+   "lmt_start": "15:30",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:50",
+   "az": 245.8,
+   "alt": 8.23,
+   "sun_alt": 8.2,
+   "phase": 203.4,
+   "illum": 0.96,
+   "minutes": 82,
+   "ut_mid": "1894-10-16T16:02Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-17",
+   "date_julian": "1894-10-05",
+   "lmt_start": "15:28",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:48",
+   "az": 245.2,
+   "alt": 8.21,
+   "sun_alt": 8.2,
+   "phase": 216.1,
+   "illum": 0.9,
+   "minutes": 82,
+   "ut_mid": "1894-10-17T16:00Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-18",
+   "date_julian": "1894-10-06",
+   "lmt_start": "15:26",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:46",
+   "az": 244.6,
+   "alt": 8.18,
+   "sun_alt": 8.2,
+   "phase": 229.0,
+   "illum": 0.83,
+   "minutes": 82,
+   "ut_mid": "1894-10-18T15:58Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-19",
+   "date_julian": "1894-10-07",
+   "lmt_start": "15:24",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:44",
+   "az": 244.1,
+   "alt": 8.16,
+   "sun_alt": 8.2,
+   "phase": 242.1,
+   "illum": 0.73,
+   "minutes": 82,
+   "ut_mid": "1894-10-19T15:56Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-20",
+   "date_julian": "1894-10-08",
+   "lmt_start": "15:20",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:44",
+   "az": 243.5,
+   "alt": 8.14,
+   "sun_alt": 8.1,
+   "phase": 255.2,
+   "illum": 0.63,
+   "minutes": 86,
+   "ut_mid": "1894-10-20T15:54Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-21",
+   "date_julian": "1894-10-09",
+   "lmt_start": "15:18",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:42",
+   "az": 242.9,
+   "alt": 8.12,
+   "sun_alt": 8.1,
+   "phase": 268.3,
+   "illum": 0.51,
+   "minutes": 86,
+   "ut_mid": "1894-10-21T15:52Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-22",
+   "date_julian": "1894-10-10",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:40",
+   "az": 242.3,
+   "alt": 8.1,
+   "sun_alt": 8.1,
+   "phase": 281.5,
+   "illum": 0.4,
+   "minutes": 86,
+   "ut_mid": "1894-10-22T15:50Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-23",
+   "date_julian": "1894-10-11",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:38",
+   "az": 241.7,
+   "alt": 8.09,
+   "sun_alt": 8.1,
+   "phase": 294.6,
+   "illum": 0.29,
+   "minutes": 86,
+   "ut_mid": "1894-10-23T15:48Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-24",
+   "date_julian": "1894-10-12",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:36",
+   "az": 241.2,
+   "alt": 8.08,
+   "sun_alt": 8.1,
+   "phase": 307.7,
+   "illum": 0.19,
+   "minutes": 86,
+   "ut_mid": "1894-10-24T15:46Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-25",
+   "date_julian": "1894-10-13",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:34",
+   "az": 240.6,
+   "alt": 8.06,
+   "sun_alt": 8.1,
+   "phase": 320.7,
+   "illum": 0.11,
+   "minutes": 88,
+   "ut_mid": "1894-10-25T15:44Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-26",
+   "date_julian": "1894-10-14",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:32",
+   "az": 240.0,
+   "alt": 8.05,
+   "sun_alt": 8.1,
+   "phase": 333.6,
+   "illum": 0.05,
+   "minutes": 88,
+   "ut_mid": "1894-10-26T15:42Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-27",
+   "date_julian": "1894-10-15",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:30",
+   "az": 239.4,
+   "alt": 8.05,
+   "sun_alt": 8.0,
+   "phase": 346.3,
+   "illum": 0.01,
+   "minutes": 88,
+   "ut_mid": "1894-10-27T15:40Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-28",
+   "date_julian": "1894-10-16",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:28",
+   "az": 238.8,
+   "alt": 8.04,
+   "sun_alt": 8.0,
+   "phase": 358.8,
+   "illum": 0.0,
+   "minutes": 88,
+   "ut_mid": "1894-10-28T15:38Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-29",
+   "date_julian": "1894-10-17",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:26",
+   "az": 238.2,
+   "alt": 8.04,
+   "sun_alt": 8.0,
+   "phase": 11.1,
+   "illum": 0.01,
+   "minutes": 88,
+   "ut_mid": "1894-10-29T15:36Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-30",
+   "date_julian": "1894-10-18",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:24",
+   "az": 237.3,
+   "alt": 8.31,
+   "sun_alt": 8.3,
+   "phase": 23.0,
+   "illum": 0.04,
+   "minutes": 90,
+   "ut_mid": "1894-10-30T15:32Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-31",
+   "date_julian": "1894-10-19",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:22",
+   "az": 236.7,
+   "alt": 8.31,
+   "sun_alt": 8.3,
+   "phase": 34.7,
+   "illum": 0.09,
+   "minutes": 90,
+   "ut_mid": "1894-10-31T15:30Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-01",
+   "date_julian": "1894-10-20",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:20",
+   "az": 236.1,
+   "alt": 8.31,
+   "sun_alt": 8.3,
+   "phase": 46.2,
+   "illum": 0.15,
+   "minutes": 90,
+   "ut_mid": "1894-11-01T15:28Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-02",
+   "date_julian": "1894-10-21",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:20",
+   "az": 235.9,
+   "alt": 8.05,
+   "sun_alt": 8.1,
+   "phase": 57.4,
+   "illum": 0.23,
+   "minutes": 92,
+   "ut_mid": "1894-11-02T15:28Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-03",
+   "date_julian": "1894-10-22",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:18",
+   "az": 235.3,
+   "alt": 8.06,
+   "sun_alt": 8.1,
+   "phase": 68.4,
+   "illum": 0.32,
+   "minutes": 92,
+   "ut_mid": "1894-11-03T15:26Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-04",
+   "date_julian": "1894-10-23",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:32",
+   "lmt_end": "16:16",
+   "az": 234.8,
+   "alt": 8.07,
+   "sun_alt": 8.1,
+   "phase": 79.2,
+   "illum": 0.41,
+   "minutes": 92,
+   "ut_mid": "1894-11-04T15:24Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-05",
+   "date_julian": "1894-10-24",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:32",
+   "lmt_end": "16:14",
+   "az": 234.6,
+   "alt": 7.83,
+   "sun_alt": 7.8,
+   "phase": 90.1,
+   "illum": 0.5,
+   "minutes": 88,
+   "ut_mid": "1894-11-05T15:24Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-06",
+   "date_julian": "1894-10-25",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:12",
+   "az": 234.0,
+   "alt": 7.85,
+   "sun_alt": 7.8,
+   "phase": 100.9,
+   "illum": 0.59,
+   "minutes": 86,
+   "ut_mid": "1894-11-06T15:22Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-07",
+   "date_julian": "1894-10-26",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:10",
+   "az": 233.8,
+   "alt": 7.61,
+   "sun_alt": 7.6,
+   "phase": 111.9,
+   "illum": 0.69,
+   "minutes": 84,
+   "ut_mid": "1894-11-07T15:22Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-08",
+   "date_julian": "1894-10-27",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:10",
+   "az": 233.6,
+   "alt": 7.38,
+   "sun_alt": 7.4,
+   "phase": 123.1,
+   "illum": 0.77,
+   "minutes": 82,
+   "ut_mid": "1894-11-08T15:22Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-09",
+   "date_julian": "1894-10-28",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:08",
+   "az": 233.5,
+   "alt": 7.15,
+   "sun_alt": 7.2,
+   "phase": 134.6,
+   "illum": 0.85,
+   "minutes": 80,
+   "ut_mid": "1894-11-09T15:22Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-10",
+   "date_julian": "1894-10-29",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:06",
+   "az": 232.9,
+   "alt": 7.19,
+   "sun_alt": 7.2,
+   "phase": 146.4,
+   "illum": 0.92,
+   "minutes": 78,
+   "ut_mid": "1894-11-10T15:20Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-11",
+   "date_julian": "1894-10-30",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:04",
+   "az": 232.7,
+   "alt": 6.98,
+   "sun_alt": 7.0,
+   "phase": 158.6,
+   "illum": 0.97,
+   "minutes": 74,
+   "ut_mid": "1894-11-11T15:20Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-12",
+   "date_julian": "1894-10-31",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:04",
+   "az": 232.5,
+   "alt": 6.77,
+   "sun_alt": 6.8,
+   "phase": 171.2,
+   "illum": 0.99,
+   "minutes": 74,
+   "ut_mid": "1894-11-12T15:20Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-13",
+   "date_julian": "1894-11-01",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:02",
+   "az": 232.4,
+   "alt": 6.57,
+   "sun_alt": 6.6,
+   "phase": 184.1,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1894-11-13T15:20Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-14",
+   "date_julian": "1894-11-02",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:00",
+   "az": 232.2,
+   "alt": 6.37,
+   "sun_alt": 6.4,
+   "phase": 197.3,
+   "illum": 0.98,
+   "minutes": 68,
+   "ut_mid": "1894-11-14T15:20Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-15",
+   "date_julian": "1894-11-03",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:00",
+   "az": 232.0,
+   "alt": 6.18,
+   "sun_alt": 6.2,
+   "phase": 210.7,
+   "illum": 0.93,
+   "minutes": 68,
+   "ut_mid": "1894-11-15T15:20Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-16",
+   "date_julian": "1894-11-04",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:58",
+   "az": 231.9,
+   "alt": 6.0,
+   "sun_alt": 6.0,
+   "phase": 224.1,
+   "illum": 0.86,
+   "minutes": 64,
+   "ut_mid": "1894-11-16T15:20Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-17",
+   "date_julian": "1894-11-05",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:56",
+   "az": 231.3,
+   "alt": 6.07,
+   "sun_alt": 6.1,
+   "phase": 237.6,
+   "illum": 0.77,
+   "minutes": 62,
+   "ut_mid": "1894-11-17T15:18Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-18",
+   "date_julian": "1894-11-06",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:56",
+   "az": 231.5,
+   "alt": 5.65,
+   "sun_alt": 5.6,
+   "phase": 250.9,
+   "illum": 0.66,
+   "minutes": 60,
+   "ut_mid": "1894-11-18T15:20Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-19",
+   "date_julian": "1894-11-07",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:54",
+   "az": 230.9,
+   "alt": 5.73,
+   "sun_alt": 5.7,
+   "phase": 264.1,
+   "illum": 0.55,
+   "minutes": 58,
+   "ut_mid": "1894-11-19T15:18Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-20",
+   "date_julian": "1894-11-08",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:54",
+   "az": 230.8,
+   "alt": 5.57,
+   "sun_alt": 5.6,
+   "phase": 277.1,
+   "illum": 0.44,
+   "minutes": 58,
+   "ut_mid": "1894-11-20T15:18Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-21",
+   "date_julian": "1894-11-09",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:52",
+   "az": 230.6,
+   "alt": 5.42,
+   "sun_alt": 5.4,
+   "phase": 290.0,
+   "illum": 0.33,
+   "minutes": 54,
+   "ut_mid": "1894-11-21T15:18Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-22",
+   "date_julian": "1894-11-10",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:52",
+   "az": 230.4,
+   "alt": 5.28,
+   "sun_alt": 5.3,
+   "phase": 302.6,
+   "illum": 0.23,
+   "minutes": 54,
+   "ut_mid": "1894-11-22T15:18Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-23",
+   "date_julian": "1894-11-11",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:50",
+   "az": 230.3,
+   "alt": 5.14,
+   "sun_alt": 5.1,
+   "phase": 315.1,
+   "illum": 0.15,
+   "minutes": 52,
+   "ut_mid": "1894-11-23T15:18Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-24",
+   "date_julian": "1894-11-12",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:50",
+   "az": 230.1,
+   "alt": 5.01,
+   "sun_alt": 5.0,
+   "phase": 327.3,
+   "illum": 0.08,
+   "minutes": 50,
+   "ut_mid": "1894-11-24T15:18Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-25",
+   "date_julian": "1894-11-13",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:48",
+   "az": 229.9,
+   "alt": 4.88,
+   "sun_alt": 4.9,
+   "phase": 339.5,
+   "illum": 0.03,
+   "minutes": 48,
+   "ut_mid": "1894-11-25T15:18Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-26",
+   "date_julian": "1894-11-14",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:48",
+   "az": 229.8,
+   "alt": 4.77,
+   "sun_alt": 4.8,
+   "phase": 351.4,
+   "illum": 0.01,
+   "minutes": 46,
+   "ut_mid": "1894-11-26T15:18Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-27",
+   "date_julian": "1894-11-15",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 229.6,
+   "alt": 4.66,
+   "sun_alt": 4.7,
+   "phase": 3.1,
+   "illum": 0.0,
+   "minutes": 44,
+   "ut_mid": "1894-11-27T15:18Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-28",
+   "date_julian": "1894-11-16",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 229.4,
+   "alt": 4.55,
+   "sun_alt": 4.6,
+   "phase": 14.6,
+   "illum": 0.02,
+   "minutes": 44,
+   "ut_mid": "1894-11-28T15:18Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-29",
+   "date_julian": "1894-11-17",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:46",
+   "az": 229.3,
+   "alt": 4.45,
+   "sun_alt": 4.5,
+   "phase": 25.9,
+   "illum": 0.05,
+   "minutes": 42,
+   "ut_mid": "1894-11-29T15:18Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-11-30",
+   "date_julian": "1894-11-18",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:44",
+   "az": 229.1,
+   "alt": 4.36,
+   "sun_alt": 4.4,
+   "phase": 37.1,
+   "illum": 0.1,
+   "minutes": 40,
+   "ut_mid": "1894-11-30T15:18Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-01",
+   "date_julian": "1894-11-19",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:44",
+   "az": 229.0,
+   "alt": 4.28,
+   "sun_alt": 4.3,
+   "phase": 48.0,
+   "illum": 0.17,
+   "minutes": 38,
+   "ut_mid": "1894-12-01T15:18Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-02",
+   "date_julian": "1894-11-20",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:44",
+   "az": 228.8,
+   "alt": 4.2,
+   "sun_alt": 4.2,
+   "phase": 58.9,
+   "illum": 0.24,
+   "minutes": 38,
+   "ut_mid": "1894-12-02T15:18Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-03",
+   "date_julian": "1894-11-21",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:42",
+   "az": 228.7,
+   "alt": 4.13,
+   "sun_alt": 4.1,
+   "phase": 69.7,
+   "illum": 0.33,
+   "minutes": 36,
+   "ut_mid": "1894-12-03T15:18Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-04",
+   "date_julian": "1894-11-22",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:42",
+   "az": 228.5,
+   "alt": 4.07,
+   "sun_alt": 4.1,
+   "phase": 80.5,
+   "illum": 0.42,
+   "minutes": 34,
+   "ut_mid": "1894-12-04T15:18Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-05",
+   "date_julian": "1894-11-23",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:42",
+   "az": 228.4,
+   "alt": 4.02,
+   "sun_alt": 4.0,
+   "phase": 91.4,
+   "illum": 0.51,
+   "minutes": 34,
+   "ut_mid": "1894-12-05T15:18Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-06",
+   "date_julian": "1894-11-24",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:42",
+   "az": 228.2,
+   "alt": 3.97,
+   "sun_alt": 4.0,
+   "phase": 102.5,
+   "illum": 0.61,
+   "minutes": 34,
+   "ut_mid": "1894-12-06T15:18Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-07",
+   "date_julian": "1894-11-25",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:42",
+   "az": 228.5,
+   "alt": 3.69,
+   "sun_alt": 3.7,
+   "phase": 114.0,
+   "illum": 0.7,
+   "minutes": 32,
+   "ut_mid": "1894-12-07T15:20Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-08",
+   "date_julian": "1894-11-26",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:42",
+   "az": 228.3,
+   "alt": 3.66,
+   "sun_alt": 3.7,
+   "phase": 125.8,
+   "illum": 0.79,
+   "minutes": 32,
+   "ut_mid": "1894-12-08T15:20Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-09",
+   "date_julian": "1894-11-27",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:26",
+   "lmt_end": "15:40",
+   "az": 227.8,
+   "alt": 3.86,
+   "sun_alt": 3.9,
+   "phase": 138.0,
+   "illum": 0.87,
+   "minutes": 30,
+   "ut_mid": "1894-12-09T15:18Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-10",
+   "date_julian": "1894-11-28",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:40",
+   "az": 228.0,
+   "alt": 3.61,
+   "sun_alt": 3.6,
+   "phase": 150.8,
+   "illum": 0.94,
+   "minutes": 28,
+   "ut_mid": "1894-12-10T15:20Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-11",
+   "date_julian": "1894-11-29",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:40",
+   "az": 227.9,
+   "alt": 3.59,
+   "sun_alt": 3.6,
+   "phase": 163.9,
+   "illum": 0.98,
+   "minutes": 28,
+   "ut_mid": "1894-12-11T15:20Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-12",
+   "date_julian": "1894-11-30",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:40",
+   "az": 227.8,
+   "alt": 3.58,
+   "sun_alt": 3.6,
+   "phase": 177.5,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1894-12-12T15:20Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-13",
+   "date_julian": "1894-12-01",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:40",
+   "az": 227.6,
+   "alt": 3.58,
+   "sun_alt": 3.6,
+   "phase": 191.3,
+   "illum": 0.99,
+   "minutes": 26,
+   "ut_mid": "1894-12-13T15:20Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-14",
+   "date_julian": "1894-12-02",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:40",
+   "az": 227.5,
+   "alt": 3.59,
+   "sun_alt": 3.6,
+   "phase": 205.2,
+   "illum": 0.95,
+   "minutes": 26,
+   "ut_mid": "1894-12-14T15:20Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-15",
+   "date_julian": "1894-12-03",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:28",
+   "lmt_end": "15:40",
+   "az": 227.4,
+   "alt": 3.6,
+   "sun_alt": 3.6,
+   "phase": 219.1,
+   "illum": 0.89,
+   "minutes": 26,
+   "ut_mid": "1894-12-15T15:20Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-16",
+   "date_julian": "1894-12-04",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:42",
+   "az": 227.7,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 232.8,
+   "illum": 0.8,
+   "minutes": 26,
+   "ut_mid": "1894-12-16T15:22Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-24",
+   "date_julian": "1894-12-12",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:44",
+   "az": 227.6,
+   "alt": 3.33,
+   "sun_alt": 3.3,
+   "phase": 332.2,
+   "illum": 0.06,
+   "minutes": 24,
+   "ut_mid": "1894-12-24T15:26Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-27",
+   "date_julian": "1894-12-15",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:46",
+   "az": 227.4,
+   "alt": 3.58,
+   "sun_alt": 3.6,
+   "phase": 6.1,
+   "illum": 0.0,
+   "minutes": 26,
+   "ut_mid": "1894-12-27T15:26Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-28",
+   "date_julian": "1894-12-16",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:48",
+   "az": 227.7,
+   "alt": 3.45,
+   "sun_alt": 3.5,
+   "phase": 17.1,
+   "illum": 0.02,
+   "minutes": 26,
+   "ut_mid": "1894-12-28T15:28Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-29",
+   "date_julian": "1894-12-17",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:36",
+   "lmt_end": "15:48",
+   "az": 227.7,
+   "alt": 3.55,
+   "sun_alt": 3.6,
+   "phase": 28.0,
+   "illum": 0.06,
+   "minutes": 26,
+   "ut_mid": "1894-12-29T15:28Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-30",
+   "date_julian": "1894-12-18",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:50",
+   "az": 228.0,
+   "alt": 3.43,
+   "sun_alt": 3.4,
+   "phase": 38.8,
+   "illum": 0.11,
+   "minutes": 28,
+   "ut_mid": "1894-12-30T15:30Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-31",
+   "date_julian": "1894-12-19",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:50",
+   "az": 227.9,
+   "alt": 3.55,
+   "sun_alt": 3.5,
+   "phase": 49.5,
+   "illum": 0.18,
+   "minutes": 28,
+   "ut_mid": "1894-12-31T15:30Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-17",
+   "date_julian": "1894-12-05",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:42",
+   "az": 227.6,
+   "alt": 3.42,
+   "sun_alt": 3.4,
+   "phase": 246.3,
+   "illum": 0.7,
+   "minutes": 26,
+   "ut_mid": "1894-12-17T15:22Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-18",
+   "date_julian": "1894-12-06",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:30",
+   "lmt_end": "15:42",
+   "az": 227.4,
+   "alt": 3.45,
+   "sun_alt": 3.5,
+   "phase": 259.4,
+   "illum": 0.59,
+   "minutes": 26,
+   "ut_mid": "1894-12-18T15:22Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-19",
+   "date_julian": "1894-12-07",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:42",
+   "az": 227.7,
+   "alt": 3.26,
+   "sun_alt": 3.3,
+   "phase": 272.2,
+   "illum": 0.48,
+   "minutes": 24,
+   "ut_mid": "1894-12-19T15:24Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-20",
+   "date_julian": "1894-12-08",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:42",
+   "az": 227.6,
+   "alt": 3.31,
+   "sun_alt": 3.3,
+   "phase": 284.7,
+   "illum": 0.37,
+   "minutes": 24,
+   "ut_mid": "1894-12-20T15:24Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-21",
+   "date_julian": "1894-12-09",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:42",
+   "az": 227.5,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 296.9,
+   "illum": 0.27,
+   "minutes": 24,
+   "ut_mid": "1894-12-21T15:24Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-22",
+   "date_julian": "1894-12-10",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:32",
+   "lmt_end": "15:44",
+   "az": 227.4,
+   "alt": 3.42,
+   "sun_alt": 3.4,
+   "phase": 308.9,
+   "illum": 0.19,
+   "minutes": 26,
+   "ut_mid": "1894-12-22T15:24Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-23",
+   "date_julian": "1894-12-11",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:44",
+   "az": 227.7,
+   "alt": 3.26,
+   "sun_alt": 3.3,
+   "phase": 320.7,
+   "illum": 0.11,
+   "minutes": 24,
+   "ut_mid": "1894-12-23T15:26Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-25",
+   "date_julian": "1894-12-13",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:46",
+   "az": 227.6,
+   "alt": 3.41,
+   "sun_alt": 3.4,
+   "phase": 343.7,
+   "illum": 0.02,
+   "minutes": 26,
+   "ut_mid": "1894-12-25T15:26Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-26",
+   "date_julian": "1894-12-14",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:34",
+   "lmt_end": "15:46",
+   "az": 227.5,
+   "alt": 3.49,
+   "sun_alt": 3.5,
+   "phase": 354.9,
+   "illum": 0.0,
+   "minutes": 26,
+   "ut_mid": "1894-12-26T15:26Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-09-15",
+   "date_julian": "1894-09-03",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:56",
+   "az": 265.2,
+   "alt": 7.98,
+   "sun_alt": 8.0,
+   "phase": 186.2,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1894-09-15T17:12Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-16",
+   "date_julian": "1894-09-04",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:54",
+   "az": 264.6,
+   "alt": 7.95,
+   "sun_alt": 8.0,
+   "phase": 197.8,
+   "illum": 0.98,
+   "minutes": 74,
+   "ut_mid": "1894-09-16T17:10Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-14",
+   "date_julian": "1894-09-02",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:58",
+   "az": 265.8,
+   "alt": 8.0,
+   "sun_alt": 8.0,
+   "phase": 174.7,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1894-09-14T17:14Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-17",
+   "date_julian": "1894-09-05",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:52",
+   "az": 264.1,
+   "alt": 7.92,
+   "sun_alt": 7.9,
+   "phase": 209.7,
+   "illum": 0.93,
+   "minutes": 76,
+   "ut_mid": "1894-09-17T17:08Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-13",
+   "date_julian": "1894-09-01",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:26",
+   "lmt_end": "18:02",
+   "az": 266.7,
+   "alt": 7.7,
+   "sun_alt": 7.7,
+   "phase": 163.5,
+   "illum": 0.98,
+   "minutes": 76,
+   "ut_mid": "1894-09-13T17:18Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-18",
+   "date_julian": "1894-09-06",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:50",
+   "az": 263.5,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 221.8,
+   "illum": 0.87,
+   "minutes": 76,
+   "ut_mid": "1894-09-18T17:06Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-12",
+   "date_julian": "1894-08-31",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:28",
+   "lmt_end": "18:04",
+   "az": 267.3,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 152.3,
+   "illum": 0.94,
+   "minutes": 76,
+   "ut_mid": "1894-09-12T17:20Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-19",
+   "date_julian": "1894-09-07",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:12",
+   "lmt_end": "17:48",
+   "az": 262.9,
+   "alt": 7.87,
+   "sun_alt": 7.9,
+   "phase": 234.1,
+   "illum": 0.79,
+   "minutes": 76,
+   "ut_mid": "1894-09-19T17:04Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-11",
+   "date_julian": "1894-08-30",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:06",
+   "az": 267.8,
+   "alt": 7.74,
+   "sun_alt": 7.7,
+   "phase": 141.4,
+   "illum": 0.89,
+   "minutes": 76,
+   "ut_mid": "1894-09-11T17:22Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-10",
+   "date_julian": "1894-08-29",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:32",
+   "lmt_end": "18:08",
+   "az": 268.4,
+   "alt": 7.76,
+   "sun_alt": 7.8,
+   "phase": 130.4,
+   "illum": 0.82,
+   "minutes": 76,
+   "ut_mid": "1894-09-10T17:24Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-20",
+   "date_julian": "1894-09-08",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:46",
+   "az": 262.4,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 246.6,
+   "illum": 0.7,
+   "minutes": 76,
+   "ut_mid": "1894-09-20T17:02Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-09",
+   "date_julian": "1894-08-28",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:10",
+   "az": 269.0,
+   "alt": 7.78,
+   "sun_alt": 7.8,
+   "phase": 119.6,
+   "illum": 0.75,
+   "minutes": 76,
+   "ut_mid": "1894-09-09T17:26Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-21",
+   "date_julian": "1894-09-09",
+   "lmt_start": "16:30",
+   "lmt_mid": "17:08",
+   "lmt_end": "17:44",
+   "az": 261.8,
+   "alt": 7.81,
+   "sun_alt": 7.8,
+   "phase": 259.4,
+   "illum": 0.59,
+   "minutes": 76,
+   "ut_mid": "1894-09-21T17:00Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-08",
+   "date_julian": "1894-08-27",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:12",
+   "az": 269.5,
+   "alt": 7.79,
+   "sun_alt": 7.8,
+   "phase": 108.7,
+   "illum": 0.66,
+   "minutes": 76,
+   "ut_mid": "1894-09-08T17:28Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-22",
+   "date_julian": "1894-09-10",
+   "lmt_start": "16:28",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:42",
+   "az": 261.2,
+   "alt": 7.78,
+   "sun_alt": 7.8,
+   "phase": 272.4,
+   "illum": 0.48,
+   "minutes": 76,
+   "ut_mid": "1894-09-22T16:58Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-23",
+   "date_julian": "1894-09-11",
+   "lmt_start": "16:26",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:40",
+   "az": 260.6,
+   "alt": 7.75,
+   "sun_alt": 7.7,
+   "phase": 285.6,
+   "illum": 0.37,
+   "minutes": 76,
+   "ut_mid": "1894-09-23T16:56Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-07",
+   "date_julian": "1894-08-26",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:14",
+   "az": 270.1,
+   "alt": 7.81,
+   "sun_alt": 7.8,
+   "phase": 97.7,
+   "illum": 0.57,
+   "minutes": 76,
+   "ut_mid": "1894-09-07T17:30Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-24",
+   "date_julian": "1894-09-12",
+   "lmt_start": "16:22",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:38",
+   "az": 259.7,
+   "alt": 8.03,
+   "sun_alt": 8.0,
+   "phase": 299.0,
+   "illum": 0.26,
+   "minutes": 78,
+   "ut_mid": "1894-09-24T16:52Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-06",
+   "date_julian": "1894-08-25",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:16",
+   "az": 270.7,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 86.5,
+   "illum": 0.47,
+   "minutes": 76,
+   "ut_mid": "1894-09-06T17:32Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-05",
+   "date_julian": "1894-08-24",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:18",
+   "az": 271.2,
+   "alt": 7.83,
+   "sun_alt": 7.8,
+   "phase": 75.1,
+   "illum": 0.37,
+   "minutes": 76,
+   "ut_mid": "1894-09-05T17:34Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-25",
+   "date_julian": "1894-09-13",
+   "lmt_start": "16:20",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:36",
+   "az": 259.1,
+   "alt": 8.0,
+   "sun_alt": 8.0,
+   "phase": 312.5,
+   "illum": 0.16,
+   "minutes": 78,
+   "ut_mid": "1894-09-25T16:50Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-04",
+   "date_julian": "1894-08-23",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:20",
+   "az": 271.8,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 63.3,
+   "illum": 0.28,
+   "minutes": 76,
+   "ut_mid": "1894-09-04T17:36Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-26",
+   "date_julian": "1894-09-14",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:34",
+   "az": 258.5,
+   "alt": 7.96,
+   "sun_alt": 8.0,
+   "phase": 326.0,
+   "illum": 0.09,
+   "minutes": 78,
+   "ut_mid": "1894-09-26T16:48Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-03",
+   "date_julian": "1894-08-22",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:22",
+   "az": 272.3,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 51.2,
+   "illum": 0.19,
+   "minutes": 76,
+   "ut_mid": "1894-09-03T17:38Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-27",
+   "date_julian": "1894-09-15",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:30",
+   "az": 258.0,
+   "alt": 7.93,
+   "sun_alt": 7.9,
+   "phase": 339.5,
+   "illum": 0.03,
+   "minutes": 76,
+   "ut_mid": "1894-09-27T16:46Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-02",
+   "date_julian": "1894-08-21",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:24",
+   "az": 272.9,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 38.7,
+   "illum": 0.11,
+   "minutes": 76,
+   "ut_mid": "1894-09-02T17:40Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-28",
+   "date_julian": "1894-09-16",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:28",
+   "az": 257.4,
+   "alt": 7.9,
+   "sun_alt": 7.9,
+   "phase": 352.9,
+   "illum": 0.0,
+   "minutes": 76,
+   "ut_mid": "1894-09-28T16:44Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-01",
+   "date_julian": "1894-08-20",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:26",
+   "az": 273.5,
+   "alt": 7.85,
+   "sun_alt": 7.8,
+   "phase": 25.7,
+   "illum": 0.05,
+   "minutes": 76,
+   "ut_mid": "1894-09-01T17:42Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-29",
+   "date_julian": "1894-09-17",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:26",
+   "az": 256.8,
+   "alt": 7.86,
+   "sun_alt": 7.9,
+   "phase": 6.0,
+   "illum": 0.0,
+   "minutes": 76,
+   "ut_mid": "1894-09-29T16:42Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-31",
+   "date_julian": "1894-08-19",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:28",
+   "az": 274.0,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 12.4,
+   "illum": 0.01,
+   "minutes": 76,
+   "ut_mid": "1894-08-31T17:44Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-30",
+   "date_julian": "1894-09-18",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:46",
+   "lmt_end": "17:24",
+   "az": 255.8,
+   "alt": 8.14,
+   "sun_alt": 8.1,
+   "phase": 18.8,
+   "illum": 0.03,
+   "minutes": 78,
+   "ut_mid": "1894-09-30T16:38Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-30",
+   "date_julian": "1894-08-18",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:54",
+   "lmt_end": "18:30",
+   "az": 274.6,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 358.7,
+   "illum": 0.0,
+   "minutes": 76,
+   "ut_mid": "1894-08-30T17:46Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-29",
+   "date_julian": "1894-08-17",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:32",
+   "az": 275.1,
+   "alt": 7.83,
+   "sun_alt": 7.8,
+   "phase": 344.8,
+   "illum": 0.02,
+   "minutes": 76,
+   "ut_mid": "1894-08-29T17:48Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-28",
+   "date_julian": "1894-08-16",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:34",
+   "az": 275.7,
+   "alt": 7.83,
+   "sun_alt": 7.8,
+   "phase": 330.8,
+   "illum": 0.06,
+   "minutes": 76,
+   "ut_mid": "1894-08-28T17:50Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-27",
+   "date_julian": "1894-08-15",
+   "lmt_start": "17:22",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:36",
+   "az": 276.2,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 316.9,
+   "illum": 0.14,
+   "minutes": 76,
+   "ut_mid": "1894-08-27T17:52Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-26",
+   "date_julian": "1894-08-14",
+   "lmt_start": "17:24",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:38",
+   "az": 276.8,
+   "alt": 7.8,
+   "sun_alt": 7.8,
+   "phase": 303.1,
+   "illum": 0.23,
+   "minutes": 76,
+   "ut_mid": "1894-08-26T17:54Z",
+   "fit": 0.25,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-25",
+   "date_julian": "1894-08-13",
+   "lmt_start": "17:26",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:40",
+   "az": 277.4,
+   "alt": 7.78,
+   "sun_alt": 7.8,
+   "phase": 289.7,
+   "illum": 0.33,
+   "minutes": 76,
+   "ut_mid": "1894-08-25T17:56Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-23",
+   "date_julian": "1894-08-11",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:44",
+   "az": 278.5,
+   "alt": 7.74,
+   "sun_alt": 7.7,
+   "phase": 263.9,
+   "illum": 0.55,
+   "minutes": 76,
+   "ut_mid": "1894-08-23T18:00Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-24",
+   "date_julian": "1894-08-12",
+   "lmt_start": "17:28",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:42",
+   "az": 277.9,
+   "alt": 7.77,
+   "sun_alt": 7.8,
+   "phase": 276.6,
+   "illum": 0.44,
+   "minutes": 76,
+   "ut_mid": "1894-08-24T17:58Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-22",
+   "date_julian": "1894-08-10",
+   "lmt_start": "17:32",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:46",
+   "az": 279.0,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 251.5,
+   "illum": 0.66,
+   "minutes": 76,
+   "ut_mid": "1894-08-22T18:02Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-21",
+   "date_julian": "1894-08-09",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:48",
+   "az": 279.6,
+   "alt": 7.69,
+   "sun_alt": 7.7,
+   "phase": 239.4,
+   "illum": 0.75,
+   "minutes": 76,
+   "ut_mid": "1894-08-21T18:04Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-20",
+   "date_julian": "1894-08-08",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:50",
+   "az": 280.1,
+   "alt": 7.66,
+   "sun_alt": 7.7,
+   "phase": 227.6,
+   "illum": 0.84,
+   "minutes": 76,
+   "ut_mid": "1894-08-20T18:06Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-19",
+   "date_julian": "1894-08-07",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:52",
+   "az": 280.6,
+   "alt": 7.63,
+   "sun_alt": 7.6,
+   "phase": 216.0,
+   "illum": 0.9,
+   "minutes": 76,
+   "ut_mid": "1894-08-19T18:08Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-18",
+   "date_julian": "1894-08-06",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:54",
+   "az": 281.2,
+   "alt": 7.59,
+   "sun_alt": 7.6,
+   "phase": 204.6,
+   "illum": 0.95,
+   "minutes": 76,
+   "ut_mid": "1894-08-18T18:10Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-17",
+   "date_julian": "1894-08-05",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:56",
+   "az": 281.4,
+   "alt": 7.86,
+   "sun_alt": 7.9,
+   "phase": 193.4,
+   "illum": 0.99,
+   "minutes": 78,
+   "ut_mid": "1894-08-17T18:10Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-27",
+   "date_julian": "1894-02-15",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:44",
+   "lmt_end": "17:22",
+   "az": 247.7,
+   "alt": 7.94,
+   "sun_alt": 7.9,
+   "phase": 271.9,
+   "illum": 0.48,
+   "minutes": 80,
+   "ut_mid": "1894-02-27T16:36Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-02-28",
+   "date_julian": "1894-02-16",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:46",
+   "lmt_end": "17:24",
+   "az": 248.3,
+   "alt": 7.91,
+   "sun_alt": 7.9,
+   "phase": 282.8,
+   "illum": 0.39,
+   "minutes": 80,
+   "ut_mid": "1894-02-28T16:38Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-16",
+   "date_julian": "1894-08-04",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:58",
+   "az": 281.9,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 182.3,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1894-08-16T18:12Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-15",
+   "date_julian": "1894-08-03",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:22",
+   "lmt_end": "19:00",
+   "az": 282.4,
+   "alt": 7.77,
+   "sun_alt": 7.8,
+   "phase": 171.3,
+   "illum": 0.99,
+   "minutes": 78,
+   "ut_mid": "1894-08-15T18:14Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-26",
+   "date_julian": "1894-02-14",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:42",
+   "lmt_end": "17:22",
+   "az": 247.0,
+   "alt": 7.97,
+   "sun_alt": 8.0,
+   "phase": 260.8,
+   "illum": 0.58,
+   "minutes": 84,
+   "ut_mid": "1894-02-26T16:34Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-14",
+   "date_julian": "1894-08-02",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:24",
+   "lmt_end": "19:00",
+   "az": 283.0,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 160.3,
+   "illum": 0.97,
+   "minutes": 76,
+   "ut_mid": "1894-08-14T18:16Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-13",
+   "date_julian": "1894-08-01",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:26",
+   "lmt_end": "19:02",
+   "az": 283.5,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 149.4,
+   "illum": 0.93,
+   "minutes": 76,
+   "ut_mid": "1894-08-13T18:18Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-24",
+   "date_julian": "1894-02-12",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:38",
+   "lmt_end": "17:18",
+   "az": 245.7,
+   "alt": 8.02,
+   "sun_alt": 8.0,
+   "phase": 238.0,
+   "illum": 0.76,
+   "minutes": 84,
+   "ut_mid": "1894-02-24T16:30Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-02-25",
+   "date_julian": "1894-02-13",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:40",
+   "lmt_end": "17:20",
+   "az": 246.4,
+   "alt": 7.99,
+   "sun_alt": 8.0,
+   "phase": 249.6,
+   "illum": 0.67,
+   "minutes": 84,
+   "ut_mid": "1894-02-25T16:32Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-12",
+   "date_julian": "1894-07-31",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:26",
+   "lmt_end": "19:04",
+   "az": 283.7,
+   "alt": 7.92,
+   "sun_alt": 7.9,
+   "phase": 138.5,
+   "illum": 0.87,
+   "minutes": 78,
+   "ut_mid": "1894-08-12T18:18Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-05-01",
+   "date_julian": "1894-04-19",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:58",
+   "az": 284.3,
+   "alt": 7.93,
+   "sun_alt": 7.9,
+   "phase": 311.2,
+   "illum": 0.17,
+   "minutes": 78,
+   "ut_mid": "1894-05-01T18:12Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-11",
+   "date_julian": "1894-07-30",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:28",
+   "lmt_end": "19:06",
+   "az": 284.2,
+   "alt": 7.86,
+   "sun_alt": 7.9,
+   "phase": 127.6,
+   "illum": 0.81,
+   "minutes": 78,
+   "ut_mid": "1894-08-11T18:20Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-23",
+   "date_julian": "1894-02-11",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:36",
+   "lmt_end": "17:16",
+   "az": 245.0,
+   "alt": 8.04,
+   "sun_alt": 8.0,
+   "phase": 226.1,
+   "illum": 0.85,
+   "minutes": 84,
+   "ut_mid": "1894-02-23T16:28Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-02",
+   "date_julian": "1894-04-20",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:22",
+   "lmt_end": "19:00",
+   "az": 284.9,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 323.3,
+   "illum": 0.1,
+   "minutes": 78,
+   "ut_mid": "1894-05-02T18:14Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-10",
+   "date_julian": "1894-07-29",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:08",
+   "az": 284.8,
+   "alt": 7.79,
+   "sun_alt": 7.8,
+   "phase": 116.6,
+   "illum": 0.72,
+   "minutes": 78,
+   "ut_mid": "1894-08-10T18:22Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-22",
+   "date_julian": "1894-02-10",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:14",
+   "az": 244.4,
+   "alt": 8.06,
+   "sun_alt": 8.1,
+   "phase": 213.8,
+   "illum": 0.92,
+   "minutes": 84,
+   "ut_mid": "1894-02-22T16:26Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-03",
+   "date_julian": "1894-04-21",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:24",
+   "lmt_end": "19:02",
+   "az": 285.5,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 335.8,
+   "illum": 0.04,
+   "minutes": 78,
+   "ut_mid": "1894-05-03T18:16Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-09",
+   "date_julian": "1894-07-28",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:10",
+   "az": 285.3,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 105.4,
+   "illum": 0.63,
+   "minutes": 78,
+   "ut_mid": "1894-08-09T18:24Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-21",
+   "date_julian": "1894-02-09",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:12",
+   "az": 243.8,
+   "alt": 8.08,
+   "sun_alt": 8.1,
+   "phase": 201.0,
+   "illum": 0.97,
+   "minutes": 84,
+   "ut_mid": "1894-02-21T16:24Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-04",
+   "date_julian": "1894-04-22",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:24",
+   "lmt_end": "19:02",
+   "az": 285.7,
+   "alt": 7.92,
+   "sun_alt": 7.9,
+   "phase": 348.7,
+   "illum": 0.01,
+   "minutes": 78,
+   "ut_mid": "1894-05-04T18:16Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-08",
+   "date_julian": "1894-07-27",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:10",
+   "az": 285.5,
+   "alt": 7.96,
+   "sun_alt": 8.0,
+   "phase": 94.0,
+   "illum": 0.54,
+   "minutes": 78,
+   "ut_mid": "1894-08-08T18:24Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-05-05",
+   "date_julian": "1894-04-23",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:26",
+   "lmt_end": "19:04",
+   "az": 286.3,
+   "alt": 7.81,
+   "sun_alt": 7.8,
+   "phase": 2.0,
+   "illum": 0.0,
+   "minutes": 78,
+   "ut_mid": "1894-05-05T18:18Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-07",
+   "date_julian": "1894-07-26",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:12",
+   "az": 286.0,
+   "alt": 7.88,
+   "sun_alt": 7.9,
+   "phase": 82.3,
+   "illum": 0.43,
+   "minutes": 78,
+   "ut_mid": "1894-08-07T18:26Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-19",
+   "date_julian": "1894-02-07",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:10",
+   "az": 242.5,
+   "alt": 8.12,
+   "sun_alt": 8.1,
+   "phase": 174.4,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1894-02-19T16:20Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-02-20",
+   "date_julian": "1894-02-08",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:10",
+   "az": 243.1,
+   "alt": 8.1,
+   "sun_alt": 8.1,
+   "phase": 187.9,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1894-02-20T16:22Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-06",
+   "date_julian": "1894-04-24",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:28",
+   "lmt_end": "19:06",
+   "az": 286.8,
+   "alt": 7.7,
+   "sun_alt": 7.7,
+   "phase": 15.6,
+   "illum": 0.02,
+   "minutes": 80,
+   "ut_mid": "1894-05-06T18:20Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-06",
+   "date_julian": "1894-07-25",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:14",
+   "az": 286.5,
+   "alt": 7.8,
+   "sun_alt": 7.8,
+   "phase": 70.3,
+   "illum": 0.33,
+   "minutes": 78,
+   "ut_mid": "1894-08-06T18:28Z",
+   "fit": 0.46,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-05-07",
+   "date_julian": "1894-04-25",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:28",
+   "lmt_end": "19:06",
+   "az": 287.0,
+   "alt": 7.89,
+   "sun_alt": 7.9,
+   "phase": 29.3,
+   "illum": 0.06,
+   "minutes": 78,
+   "ut_mid": "1894-05-07T18:20Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-04",
+   "date_julian": "1894-07-23",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:18",
+   "az": 287.6,
+   "alt": 7.63,
+   "sun_alt": 7.6,
+   "phase": 45.0,
+   "illum": 0.15,
+   "minutes": 80,
+   "ut_mid": "1894-08-04T18:32Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-05",
+   "date_julian": "1894-07-24",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:16",
+   "az": 287.1,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 57.9,
+   "illum": 0.23,
+   "minutes": 78,
+   "ut_mid": "1894-08-05T18:30Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-18",
+   "date_julian": "1894-02-06",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:08",
+   "az": 241.8,
+   "alt": 8.13,
+   "sun_alt": 8.1,
+   "phase": 160.7,
+   "illum": 0.97,
+   "minutes": 86,
+   "ut_mid": "1894-02-18T16:18Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-08",
+   "date_julian": "1894-04-26",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:30",
+   "lmt_end": "19:08",
+   "az": 287.6,
+   "alt": 7.78,
+   "sun_alt": 7.8,
+   "phase": 43.0,
+   "illum": 0.13,
+   "minutes": 78,
+   "ut_mid": "1894-05-08T18:22Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-09",
+   "date_julian": "1894-04-27",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:10",
+   "az": 288.1,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 56.7,
+   "illum": 0.23,
+   "minutes": 80,
+   "ut_mid": "1894-05-09T18:24Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-10",
+   "date_julian": "1894-04-28",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:12",
+   "az": 288.7,
+   "alt": 7.55,
+   "sun_alt": 7.6,
+   "phase": 70.3,
+   "illum": 0.33,
+   "minutes": 80,
+   "ut_mid": "1894-05-10T18:26Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-02",
+   "date_julian": "1894-07-21",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:20",
+   "az": 288.3,
+   "alt": 7.74,
+   "sun_alt": 7.7,
+   "phase": 17.8,
+   "illum": 0.02,
+   "minutes": 78,
+   "ut_mid": "1894-08-02T18:34Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-03",
+   "date_julian": "1894-07-22",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:18",
+   "az": 287.7,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 31.6,
+   "illum": 0.07,
+   "minutes": 78,
+   "ut_mid": "1894-08-03T18:32Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-16",
+   "date_julian": "1894-02-04",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:22",
+   "lmt_end": "17:04",
+   "az": 240.6,
+   "alt": 8.15,
+   "sun_alt": 8.2,
+   "phase": 133.1,
+   "illum": 0.84,
+   "minutes": 86,
+   "ut_mid": "1894-02-16T16:14Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-02-17",
+   "date_julian": "1894-02-05",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:24",
+   "lmt_end": "17:06",
+   "az": 241.2,
+   "alt": 8.14,
+   "sun_alt": 8.1,
+   "phase": 146.9,
+   "illum": 0.92,
+   "minutes": 86,
+   "ut_mid": "1894-02-17T16:16Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-08-01",
+   "date_julian": "1894-07-20",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:22",
+   "az": 288.8,
+   "alt": 7.64,
+   "sun_alt": 7.6,
+   "phase": 3.7,
+   "illum": 0.0,
+   "minutes": 80,
+   "ut_mid": "1894-08-01T18:36Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-05-11",
+   "date_julian": "1894-04-29",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:12",
+   "az": 288.8,
+   "alt": 7.74,
+   "sun_alt": 7.7,
+   "phase": 83.5,
+   "illum": 0.44,
+   "minutes": 80,
+   "ut_mid": "1894-05-11T18:26Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-12",
+   "date_julian": "1894-04-30",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:14",
+   "az": 289.4,
+   "alt": 7.62,
+   "sun_alt": 7.6,
+   "phase": 96.5,
+   "illum": 0.56,
+   "minutes": 80,
+   "ut_mid": "1894-05-12T18:28Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-31",
+   "date_julian": "1894-07-19",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:24",
+   "az": 289.3,
+   "alt": 7.53,
+   "sun_alt": 7.5,
+   "phase": 349.4,
+   "illum": 0.01,
+   "minutes": 80,
+   "ut_mid": "1894-07-31T18:38Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-15",
+   "date_julian": "1894-02-03",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:20",
+   "lmt_end": "17:02",
+   "az": 240.0,
+   "alt": 8.16,
+   "sun_alt": 8.2,
+   "phase": 119.4,
+   "illum": 0.75,
+   "minutes": 86,
+   "ut_mid": "1894-02-15T16:12Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-13",
+   "date_julian": "1894-05-01",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:16",
+   "az": 289.9,
+   "alt": 7.5,
+   "sun_alt": 7.5,
+   "phase": 109.3,
+   "illum": 0.67,
+   "minutes": 80,
+   "ut_mid": "1894-05-13T18:30Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-29",
+   "date_julian": "1894-07-17",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:26",
+   "az": 290.0,
+   "alt": 7.61,
+   "sun_alt": 7.6,
+   "phase": 321.1,
+   "illum": 0.11,
+   "minutes": 80,
+   "ut_mid": "1894-07-29T18:40Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-30",
+   "date_julian": "1894-07-18",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:24",
+   "az": 289.5,
+   "alt": 7.73,
+   "sun_alt": 7.7,
+   "phase": 335.2,
+   "illum": 0.05,
+   "minutes": 80,
+   "ut_mid": "1894-07-30T18:38Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-14",
+   "date_julian": "1894-02-02",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:18",
+   "lmt_end": "17:00",
+   "az": 239.4,
+   "alt": 8.17,
+   "sun_alt": 8.2,
+   "phase": 106.0,
+   "illum": 0.64,
+   "minutes": 88,
+   "ut_mid": "1894-02-14T16:10Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-14",
+   "date_julian": "1894-05-02",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:16",
+   "az": 290.1,
+   "alt": 7.69,
+   "sun_alt": 7.7,
+   "phase": 121.7,
+   "illum": 0.76,
+   "minutes": 80,
+   "ut_mid": "1894-05-14T18:30Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-28",
+   "date_julian": "1894-07-16",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:28",
+   "az": 290.1,
+   "alt": 7.79,
+   "sun_alt": 7.8,
+   "phase": 307.4,
+   "illum": 0.2,
+   "minutes": 82,
+   "ut_mid": "1894-07-28T18:40Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-13",
+   "date_julian": "1894-02-01",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:58",
+   "az": 238.8,
+   "alt": 8.18,
+   "sun_alt": 8.2,
+   "phase": 92.9,
+   "illum": 0.53,
+   "minutes": 88,
+   "ut_mid": "1894-02-13T16:08Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-15",
+   "date_julian": "1894-05-03",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:18",
+   "az": 290.6,
+   "alt": 7.56,
+   "sun_alt": 7.6,
+   "phase": 134.0,
+   "illum": 0.85,
+   "minutes": 80,
+   "ut_mid": "1894-05-15T18:32Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-16",
+   "date_julian": "1894-05-04",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:18",
+   "az": 290.7,
+   "alt": 7.74,
+   "sun_alt": 7.7,
+   "phase": 146.0,
+   "illum": 0.91,
+   "minutes": 80,
+   "ut_mid": "1894-05-16T18:32Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-26",
+   "date_julian": "1894-07-14",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:30",
+   "az": 291.1,
+   "alt": 7.54,
+   "sun_alt": 7.5,
+   "phase": 281.2,
+   "illum": 0.4,
+   "minutes": 80,
+   "ut_mid": "1894-07-26T18:44Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-27",
+   "date_julian": "1894-07-15",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:28",
+   "az": 290.6,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 294.1,
+   "illum": 0.3,
+   "minutes": 80,
+   "ut_mid": "1894-07-27T18:42Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-12",
+   "date_julian": "1894-01-31",
+   "lmt_start": "15:30",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:58",
+   "az": 238.2,
+   "alt": 8.18,
+   "sun_alt": 8.2,
+   "phase": 80.1,
+   "illum": 0.41,
+   "minutes": 90,
+   "ut_mid": "1894-02-12T16:06Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-17",
+   "date_julian": "1894-05-05",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:20",
+   "az": 291.2,
+   "alt": 7.61,
+   "sun_alt": 7.6,
+   "phase": 157.8,
+   "illum": 0.96,
+   "minutes": 80,
+   "ut_mid": "1894-05-17T18:34Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-18",
+   "date_julian": "1894-05-06",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:22",
+   "az": 291.4,
+   "alt": 7.78,
+   "sun_alt": 7.8,
+   "phase": 169.4,
+   "illum": 0.99,
+   "minutes": 82,
+   "ut_mid": "1894-05-18T18:34Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-19",
+   "date_julian": "1894-05-07",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:22",
+   "az": 291.9,
+   "alt": 7.65,
+   "sun_alt": 7.7,
+   "phase": 180.9,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1894-05-19T18:36Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-24",
+   "date_julian": "1894-07-12",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:32",
+   "az": 291.8,
+   "alt": 7.57,
+   "sun_alt": 7.6,
+   "phase": 256.8,
+   "illum": 0.61,
+   "minutes": 80,
+   "ut_mid": "1894-07-24T18:46Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-25",
+   "date_julian": "1894-07-13",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:30",
+   "az": 291.3,
+   "alt": 7.71,
+   "sun_alt": 7.7,
+   "phase": 268.8,
+   "illum": 0.51,
+   "minutes": 80,
+   "ut_mid": "1894-07-25T18:44Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-10",
+   "date_julian": "1894-01-29",
+   "lmt_start": "15:26",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:54",
+   "az": 237.0,
+   "alt": 8.19,
+   "sun_alt": 8.2,
+   "phase": 55.4,
+   "illum": 0.22,
+   "minutes": 90,
+   "ut_mid": "1894-02-10T16:02Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-02-11",
+   "date_julian": "1894-01-30",
+   "lmt_start": "15:28",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:56",
+   "az": 237.6,
+   "alt": 8.18,
+   "sun_alt": 8.2,
+   "phase": 67.6,
+   "illum": 0.31,
+   "minutes": 90,
+   "ut_mid": "1894-02-11T16:04Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-23",
+   "date_julian": "1894-07-11",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:34",
+   "az": 291.9,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 245.1,
+   "illum": 0.71,
+   "minutes": 82,
+   "ut_mid": "1894-07-23T18:46Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-05-20",
+   "date_julian": "1894-05-08",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:24",
+   "az": 292.0,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 192.2,
+   "illum": 0.99,
+   "minutes": 82,
+   "ut_mid": "1894-05-20T18:36Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-21",
+   "date_julian": "1894-05-09",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:26",
+   "az": 292.5,
+   "alt": 7.68,
+   "sun_alt": 7.7,
+   "phase": 203.4,
+   "illum": 0.96,
+   "minutes": 82,
+   "ut_mid": "1894-05-21T18:38Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-22",
+   "date_julian": "1894-05-10",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:26",
+   "az": 292.6,
+   "alt": 7.84,
+   "sun_alt": 7.8,
+   "phase": 214.4,
+   "illum": 0.91,
+   "minutes": 82,
+   "ut_mid": "1894-05-22T18:38Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-20",
+   "date_julian": "1894-07-08",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:36",
+   "az": 292.7,
+   "alt": 7.86,
+   "sun_alt": 7.9,
+   "phase": 211.4,
+   "illum": 0.93,
+   "minutes": 82,
+   "ut_mid": "1894-07-20T18:48Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-21",
+   "date_julian": "1894-07-09",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:36",
+   "az": 292.6,
+   "alt": 7.72,
+   "sun_alt": 7.7,
+   "phase": 222.5,
+   "illum": 0.87,
+   "minutes": 82,
+   "ut_mid": "1894-07-21T18:48Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-22",
+   "date_julian": "1894-07-10",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:34",
+   "az": 292.4,
+   "alt": 7.58,
+   "sun_alt": 7.6,
+   "phase": 233.7,
+   "illum": 0.8,
+   "minutes": 80,
+   "ut_mid": "1894-07-22T18:48Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-09",
+   "date_julian": "1894-01-28",
+   "lmt_start": "15:24",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:52",
+   "az": 236.4,
+   "alt": 8.19,
+   "sun_alt": 8.2,
+   "phase": 43.4,
+   "illum": 0.14,
+   "minutes": 90,
+   "ut_mid": "1894-02-09T16:00Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-23",
+   "date_julian": "1894-05-11",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:28",
+   "az": 293.1,
+   "alt": 7.7,
+   "sun_alt": 7.7,
+   "phase": 225.4,
+   "illum": 0.85,
+   "minutes": 82,
+   "ut_mid": "1894-05-23T18:40Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-02-08",
+   "date_julian": "1894-01-27",
+   "lmt_start": "15:20",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:50",
+   "az": 235.8,
+   "alt": 8.19,
+   "sun_alt": 8.2,
+   "phase": 31.6,
+   "illum": 0.07,
+   "minutes": 92,
+   "ut_mid": "1894-02-08T15:58Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-24",
+   "date_julian": "1894-05-12",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:28",
+   "az": 293.2,
+   "alt": 7.86,
+   "sun_alt": 7.9,
+   "phase": 236.3,
+   "illum": 0.78,
+   "minutes": 82,
+   "ut_mid": "1894-05-24T18:40Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-25",
+   "date_julian": "1894-05-13",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:30",
+   "az": 293.6,
+   "alt": 7.71,
+   "sun_alt": 7.7,
+   "phase": 247.2,
+   "illum": 0.69,
+   "minutes": 82,
+   "ut_mid": "1894-05-25T18:42Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-17",
+   "date_julian": "1894-07-05",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:40",
+   "az": 293.8,
+   "alt": 7.65,
+   "sun_alt": 7.7,
+   "phase": 178.6,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1894-07-17T18:52Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-18",
+   "date_julian": "1894-07-06",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:38",
+   "az": 293.3,
+   "alt": 7.82,
+   "sun_alt": 7.8,
+   "phase": 189.5,
+   "illum": 0.99,
+   "minutes": 82,
+   "ut_mid": "1894-07-18T18:50Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-19",
+   "date_julian": "1894-07-07",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:38",
+   "az": 293.2,
+   "alt": 7.7,
+   "sun_alt": 7.7,
+   "phase": 200.4,
+   "illum": 0.97,
+   "minutes": 82,
+   "ut_mid": "1894-07-19T18:50Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-07",
+   "date_julian": "1894-01-26",
+   "lmt_start": "15:18",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:48",
+   "az": 235.2,
+   "alt": 8.19,
+   "sun_alt": 8.2,
+   "phase": 20.0,
+   "illum": 0.03,
+   "minutes": 92,
+   "ut_mid": "1894-02-07T15:56Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-26",
+   "date_julian": "1894-05-14",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:30",
+   "az": 293.7,
+   "alt": 7.86,
+   "sun_alt": 7.9,
+   "phase": 258.2,
+   "illum": 0.6,
+   "minutes": 82,
+   "ut_mid": "1894-05-26T18:42Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-27",
+   "date_julian": "1894-05-15",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:32",
+   "az": 294.2,
+   "alt": 7.71,
+   "sun_alt": 7.7,
+   "phase": 269.4,
+   "illum": 0.51,
+   "minutes": 82,
+   "ut_mid": "1894-05-27T18:44Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-16",
+   "date_julian": "1894-07-04",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:40",
+   "az": 293.9,
+   "alt": 7.77,
+   "sun_alt": 7.8,
+   "phase": 167.6,
+   "illum": 0.99,
+   "minutes": 82,
+   "ut_mid": "1894-07-16T18:52Z",
+   "fit": 0.61,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-06",
+   "date_julian": "1894-01-25",
+   "lmt_start": "15:18",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:46",
+   "az": 234.6,
+   "alt": 8.19,
+   "sun_alt": 8.2,
+   "phase": 8.5,
+   "illum": 0.01,
+   "minutes": 90,
+   "ut_mid": "1894-02-06T15:54Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-28",
+   "date_julian": "1894-05-16",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:34",
+   "az": 294.6,
+   "alt": 7.55,
+   "sun_alt": 7.6,
+   "phase": 280.8,
+   "illum": 0.41,
+   "minutes": 84,
+   "ut_mid": "1894-05-28T18:46Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-14",
+   "date_julian": "1894-07-02",
+   "lmt_start": "18:22",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:42",
+   "az": 294.5,
+   "alt": 7.69,
+   "sun_alt": 7.7,
+   "phase": 145.7,
+   "illum": 0.91,
+   "minutes": 82,
+   "ut_mid": "1894-07-14T18:54Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-15",
+   "date_julian": "1894-07-03",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:42",
+   "az": 294.4,
+   "alt": 7.58,
+   "sun_alt": 7.6,
+   "phase": 156.7,
+   "illum": 0.96,
+   "minutes": 84,
+   "ut_mid": "1894-07-15T18:54Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-05",
+   "date_julian": "1894-01-24",
+   "lmt_start": "15:18",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:44",
+   "az": 234.5,
+   "alt": 7.92,
+   "sun_alt": 7.9,
+   "phase": 357.3,
+   "illum": 0.0,
+   "minutes": 88,
+   "ut_mid": "1894-02-05T15:54Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-29",
+   "date_julian": "1894-05-17",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:34",
+   "az": 294.7,
+   "alt": 7.69,
+   "sun_alt": 7.7,
+   "phase": 292.5,
+   "illum": 0.31,
+   "minutes": 82,
+   "ut_mid": "1894-05-29T18:46Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-30",
+   "date_julian": "1894-05-18",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:36",
+   "az": 295.1,
+   "alt": 7.53,
+   "sun_alt": 7.5,
+   "phase": 304.7,
+   "illum": 0.22,
+   "minutes": 84,
+   "ut_mid": "1894-05-30T18:48Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-12",
+   "date_julian": "1894-06-30",
+   "lmt_start": "18:22",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:44",
+   "az": 295.1,
+   "alt": 7.59,
+   "sun_alt": 7.6,
+   "phase": 123.4,
+   "illum": 0.78,
+   "minutes": 84,
+   "ut_mid": "1894-07-12T18:56Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-13",
+   "date_julian": "1894-07-01",
+   "lmt_start": "18:22",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:42",
+   "az": 294.7,
+   "alt": 7.79,
+   "sun_alt": 7.8,
+   "phase": 134.6,
+   "illum": 0.85,
+   "minutes": 82,
+   "ut_mid": "1894-07-13T18:54Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-04",
+   "date_julian": "1894-01-23",
+   "lmt_start": "15:18",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:44",
+   "az": 234.3,
+   "alt": 7.66,
+   "sun_alt": 7.7,
+   "phase": 346.1,
+   "illum": 0.01,
+   "minutes": 88,
+   "ut_mid": "1894-02-04T15:54Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-05-31",
+   "date_julian": "1894-05-19",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:36",
+   "az": 295.2,
+   "alt": 7.66,
+   "sun_alt": 7.7,
+   "phase": 317.2,
+   "illum": 0.13,
+   "minutes": 84,
+   "ut_mid": "1894-05-31T18:48Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-01",
+   "date_julian": "1894-05-20",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:38",
+   "az": 295.6,
+   "alt": 7.5,
+   "sun_alt": 7.5,
+   "phase": 330.3,
+   "illum": 0.07,
+   "minutes": 84,
+   "ut_mid": "1894-06-01T18:50Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-02",
+   "date_julian": "1894-05-21",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:38",
+   "az": 295.7,
+   "alt": 7.62,
+   "sun_alt": 7.6,
+   "phase": 343.8,
+   "illum": 0.02,
+   "minutes": 84,
+   "ut_mid": "1894-06-02T18:50Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-10",
+   "date_julian": "1894-06-28",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:44",
+   "az": 295.4,
+   "alt": 7.76,
+   "sun_alt": 7.8,
+   "phase": 100.3,
+   "illum": 0.59,
+   "minutes": 82,
+   "ut_mid": "1894-07-10T18:56Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-11",
+   "date_julian": "1894-06-29",
+   "lmt_start": "18:22",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:44",
+   "az": 295.2,
+   "alt": 7.68,
+   "sun_alt": 7.7,
+   "phase": 112.0,
+   "illum": 0.69,
+   "minutes": 84,
+   "ut_mid": "1894-07-11T18:56Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-03",
+   "date_julian": "1894-01-22",
+   "lmt_start": "15:18",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:42",
+   "az": 233.8,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 335.1,
+   "illum": 0.05,
+   "minutes": 86,
+   "ut_mid": "1894-02-03T15:52Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-03",
+   "date_julian": "1894-05-22",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:38",
+   "az": 295.7,
+   "alt": 7.74,
+   "sun_alt": 7.7,
+   "phase": 357.6,
+   "illum": 0.0,
+   "minutes": 82,
+   "ut_mid": "1894-06-03T18:50Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-04",
+   "date_julian": "1894-05-23",
+   "lmt_start": "18:18",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:40",
+   "az": 296.1,
+   "alt": 7.56,
+   "sun_alt": 7.6,
+   "phase": 11.7,
+   "illum": 0.01,
+   "minutes": 84,
+   "ut_mid": "1894-06-04T18:52Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-05",
+   "date_julian": "1894-05-24",
+   "lmt_start": "18:18",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:40",
+   "az": 296.1,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 25.9,
+   "illum": 0.05,
+   "minutes": 84,
+   "ut_mid": "1894-06-05T18:52Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-06",
+   "date_julian": "1894-05-25",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:42",
+   "az": 296.5,
+   "alt": 7.49,
+   "sun_alt": 7.5,
+   "phase": 39.9,
+   "illum": 0.12,
+   "minutes": 84,
+   "ut_mid": "1894-06-06T18:54Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-06",
+   "date_julian": "1894-06-24",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:46",
+   "az": 296.1,
+   "alt": 7.74,
+   "sun_alt": 7.7,
+   "phase": 49.9,
+   "illum": 0.18,
+   "minutes": 82,
+   "ut_mid": "1894-07-06T18:58Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-07",
+   "date_julian": "1894-06-25",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:46",
+   "az": 296.0,
+   "alt": 7.68,
+   "sun_alt": 7.7,
+   "phase": 63.2,
+   "illum": 0.27,
+   "minutes": 84,
+   "ut_mid": "1894-07-07T18:58Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-08",
+   "date_julian": "1894-06-26",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:46",
+   "az": 295.9,
+   "alt": 7.61,
+   "sun_alt": 7.6,
+   "phase": 76.0,
+   "illum": 0.38,
+   "minutes": 84,
+   "ut_mid": "1894-07-08T18:58Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-09",
+   "date_julian": "1894-06-27",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:46",
+   "az": 295.8,
+   "alt": 7.54,
+   "sun_alt": 7.5,
+   "phase": 88.3,
+   "illum": 0.49,
+   "minutes": 84,
+   "ut_mid": "1894-07-09T18:58Z",
+   "fit": 0.65,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-02",
+   "date_julian": "1894-01-21",
+   "lmt_start": "15:20",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:40",
+   "az": 233.6,
+   "alt": 7.41,
+   "sun_alt": 7.4,
+   "phase": 324.2,
+   "illum": 0.09,
+   "minutes": 82,
+   "ut_mid": "1894-02-02T15:52Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-07",
+   "date_julian": "1894-05-26",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:42",
+   "az": 296.6,
+   "alt": 7.59,
+   "sun_alt": 7.6,
+   "phase": 53.7,
+   "illum": 0.2,
+   "minutes": 84,
+   "ut_mid": "1894-06-07T18:54Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-08",
+   "date_julian": "1894-05-27",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:42",
+   "az": 296.6,
+   "alt": 7.68,
+   "sun_alt": 7.7,
+   "phase": 67.2,
+   "illum": 0.31,
+   "minutes": 84,
+   "ut_mid": "1894-06-08T18:54Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-04",
+   "date_julian": "1894-06-22",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 296.7,
+   "alt": 7.55,
+   "sun_alt": 7.5,
+   "phase": 22.2,
+   "illum": 0.04,
+   "minutes": 84,
+   "ut_mid": "1894-07-04T19:00Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-05",
+   "date_julian": "1894-06-23",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 296.6,
+   "alt": 7.5,
+   "sun_alt": 7.5,
+   "phase": 36.3,
+   "illum": 0.1,
+   "minutes": 84,
+   "ut_mid": "1894-07-05T19:00Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-02-01",
+   "date_julian": "1894-01-20",
+   "lmt_start": "15:20",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:38",
+   "az": 233.5,
+   "alt": 7.15,
+   "sun_alt": 7.2,
+   "phase": 313.4,
+   "illum": 0.16,
+   "minutes": 80,
+   "ut_mid": "1894-02-01T15:52Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-09",
+   "date_julian": "1894-05-28",
+   "lmt_start": "18:22",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:44",
+   "az": 297.0,
+   "alt": 7.49,
+   "sun_alt": 7.5,
+   "phase": 80.3,
+   "illum": 0.42,
+   "minutes": 84,
+   "ut_mid": "1894-06-09T18:56Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-10",
+   "date_julian": "1894-05-29",
+   "lmt_start": "18:22",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:44",
+   "az": 297.0,
+   "alt": 7.58,
+   "sun_alt": 7.6,
+   "phase": 93.0,
+   "illum": 0.53,
+   "minutes": 84,
+   "ut_mid": "1894-06-10T18:56Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-07-01",
+   "date_julian": "1894-06-19",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 296.9,
+   "alt": 7.65,
+   "sun_alt": 7.7,
+   "phase": 339.4,
+   "illum": 0.03,
+   "minutes": 84,
+   "ut_mid": "1894-07-01T19:00Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-02",
+   "date_julian": "1894-06-20",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 296.8,
+   "alt": 7.62,
+   "sun_alt": 7.6,
+   "phase": 353.6,
+   "illum": 0.0,
+   "minutes": 84,
+   "ut_mid": "1894-07-02T19:00Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-07-03",
+   "date_julian": "1894-06-21",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 296.8,
+   "alt": 7.59,
+   "sun_alt": 7.6,
+   "phase": 7.9,
+   "illum": 0.0,
+   "minutes": 84,
+   "ut_mid": "1894-07-03T19:00Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-01-31",
+   "date_julian": "1894-01-19",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:36",
+   "az": 233.0,
+   "alt": 7.16,
+   "sun_alt": 7.2,
+   "phase": 302.5,
+   "illum": 0.23,
+   "minutes": 78,
+   "ut_mid": "1894-01-31T15:50Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-11",
+   "date_julian": "1894-05-30",
+   "lmt_start": "18:22",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:44",
+   "az": 297.0,
+   "alt": 7.66,
+   "sun_alt": 7.7,
+   "phase": 105.3,
+   "illum": 0.63,
+   "minutes": 84,
+   "ut_mid": "1894-06-11T18:56Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-12",
+   "date_julian": "1894-05-31",
+   "lmt_start": "18:22",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:46",
+   "az": 297.0,
+   "alt": 7.73,
+   "sun_alt": 7.7,
+   "phase": 117.3,
+   "illum": 0.73,
+   "minutes": 86,
+   "ut_mid": "1894-06-12T18:56Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-13",
+   "date_julian": "1894-06-01",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:46",
+   "az": 297.4,
+   "alt": 7.52,
+   "sun_alt": 7.5,
+   "phase": 129.1,
+   "illum": 0.82,
+   "minutes": 84,
+   "ut_mid": "1894-06-13T18:58Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-14",
+   "date_julian": "1894-06-02",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:46",
+   "az": 297.3,
+   "alt": 7.59,
+   "sun_alt": 7.6,
+   "phase": 140.7,
+   "illum": 0.89,
+   "minutes": 84,
+   "ut_mid": "1894-06-14T18:58Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-15",
+   "date_julian": "1894-06-03",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:46",
+   "az": 297.3,
+   "alt": 7.65,
+   "sun_alt": 7.7,
+   "phase": 152.0,
+   "illum": 0.94,
+   "minutes": 84,
+   "ut_mid": "1894-06-15T18:58Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-16",
+   "date_julian": "1894-06-04",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:46",
+   "az": 297.3,
+   "alt": 7.71,
+   "sun_alt": 7.7,
+   "phase": 163.3,
+   "illum": 0.98,
+   "minutes": 84,
+   "ut_mid": "1894-06-16T18:58Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-17",
+   "date_julian": "1894-06-05",
+   "lmt_start": "18:24",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:48",
+   "az": 297.3,
+   "alt": 7.76,
+   "sun_alt": 7.8,
+   "phase": 174.4,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1894-06-17T18:58Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-18",
+   "date_julian": "1894-06-06",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 297.6,
+   "alt": 7.52,
+   "sun_alt": 7.5,
+   "phase": 185.5,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1894-06-18T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-19",
+   "date_julian": "1894-06-07",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 297.6,
+   "alt": 7.57,
+   "sun_alt": 7.6,
+   "phase": 196.4,
+   "illum": 0.98,
+   "minutes": 84,
+   "ut_mid": "1894-06-19T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-20",
+   "date_julian": "1894-06-08",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 297.6,
+   "alt": 7.6,
+   "sun_alt": 7.6,
+   "phase": 207.4,
+   "illum": 0.94,
+   "minutes": 84,
+   "ut_mid": "1894-06-20T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-21",
+   "date_julian": "1894-06-09",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 297.5,
+   "alt": 7.63,
+   "sun_alt": 7.6,
+   "phase": 218.3,
+   "illum": 0.89,
+   "minutes": 84,
+   "ut_mid": "1894-06-21T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-22",
+   "date_julian": "1894-06-10",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 297.5,
+   "alt": 7.66,
+   "sun_alt": 7.7,
+   "phase": 229.2,
+   "illum": 0.83,
+   "minutes": 84,
+   "ut_mid": "1894-06-22T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-23",
+   "date_julian": "1894-06-11",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 297.4,
+   "alt": 7.68,
+   "sun_alt": 7.7,
+   "phase": 240.2,
+   "illum": 0.75,
+   "minutes": 84,
+   "ut_mid": "1894-06-23T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-24",
+   "date_julian": "1894-06-12",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 297.4,
+   "alt": 7.7,
+   "sun_alt": 7.7,
+   "phase": 251.3,
+   "illum": 0.66,
+   "minutes": 84,
+   "ut_mid": "1894-06-24T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-25",
+   "date_julian": "1894-06-13",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 297.3,
+   "alt": 7.71,
+   "sun_alt": 7.7,
+   "phase": 262.7,
+   "illum": 0.56,
+   "minutes": 84,
+   "ut_mid": "1894-06-25T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-26",
+   "date_julian": "1894-06-14",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:50",
+   "az": 297.3,
+   "alt": 7.71,
+   "sun_alt": 7.7,
+   "phase": 274.4,
+   "illum": 0.46,
+   "minutes": 86,
+   "ut_mid": "1894-06-26T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-27",
+   "date_julian": "1894-06-15",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:50",
+   "az": 297.2,
+   "alt": 7.71,
+   "sun_alt": 7.7,
+   "phase": 286.5,
+   "illum": 0.36,
+   "minutes": 86,
+   "ut_mid": "1894-06-27T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-28",
+   "date_julian": "1894-06-16",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:50",
+   "az": 297.2,
+   "alt": 7.7,
+   "sun_alt": 7.7,
+   "phase": 299.0,
+   "illum": 0.26,
+   "minutes": 86,
+   "ut_mid": "1894-06-28T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-29",
+   "date_julian": "1894-06-17",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:50",
+   "az": 297.1,
+   "alt": 7.69,
+   "sun_alt": 7.7,
+   "phase": 312.0,
+   "illum": 0.17,
+   "minutes": 86,
+   "ut_mid": "1894-06-29T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-06-30",
+   "date_julian": "1894-06-18",
+   "lmt_start": "18:26",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:48",
+   "az": 297.0,
+   "alt": 7.67,
+   "sun_alt": 7.7,
+   "phase": 325.5,
+   "illum": 0.09,
+   "minutes": 84,
+   "ut_mid": "1894-06-30T19:00Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-30",
+   "date_julian": "1894-01-18",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:34",
+   "az": 232.9,
+   "alt": 6.91,
+   "sun_alt": 6.9,
+   "phase": 291.7,
+   "illum": 0.32,
+   "minutes": 74,
+   "ut_mid": "1894-01-30T15:50Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-29",
+   "date_julian": "1894-01-17",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:32",
+   "az": 232.7,
+   "alt": 6.66,
+   "sun_alt": 6.7,
+   "phase": 280.7,
+   "illum": 0.41,
+   "minutes": 72,
+   "ut_mid": "1894-01-29T15:50Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-28",
+   "date_julian": "1894-01-16",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:32",
+   "az": 232.6,
+   "alt": 6.42,
+   "sun_alt": 6.4,
+   "phase": 269.5,
+   "illum": 0.5,
+   "minutes": 72,
+   "ut_mid": "1894-01-28T15:50Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-27",
+   "date_julian": "1894-01-15",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:30",
+   "az": 232.1,
+   "alt": 6.43,
+   "sun_alt": 6.4,
+   "phase": 258.1,
+   "illum": 0.6,
+   "minutes": 70,
+   "ut_mid": "1894-01-27T15:48Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-26",
+   "date_julian": "1894-01-14",
+   "lmt_start": "15:22",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:28",
+   "az": 232.0,
+   "alt": 6.19,
+   "sun_alt": 6.2,
+   "phase": 246.3,
+   "illum": 0.7,
+   "minutes": 68,
+   "ut_mid": "1894-01-26T15:48Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-25",
+   "date_julian": "1894-01-13",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:26",
+   "az": 231.9,
+   "alt": 5.96,
+   "sun_alt": 6.0,
+   "phase": 234.0,
+   "illum": 0.79,
+   "minutes": 64,
+   "ut_mid": "1894-01-25T15:48Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-23",
+   "date_julian": "1894-01-11",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:22",
+   "az": 231.3,
+   "alt": 5.75,
+   "sun_alt": 5.7,
+   "phase": 208.0,
+   "illum": 0.94,
+   "minutes": 60,
+   "ut_mid": "1894-01-23T15:46Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-24",
+   "date_julian": "1894-01-12",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:24",
+   "az": 231.4,
+   "alt": 5.98,
+   "sun_alt": 6.0,
+   "phase": 221.3,
+   "illum": 0.88,
+   "minutes": 62,
+   "ut_mid": "1894-01-24T15:46Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-22",
+   "date_julian": "1894-01-10",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:20",
+   "az": 230.9,
+   "alt": 5.77,
+   "sun_alt": 5.8,
+   "phase": 194.3,
+   "illum": 0.98,
+   "minutes": 58,
+   "ut_mid": "1894-01-22T15:44Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-20",
+   "date_julian": "1894-01-08",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:18",
+   "az": 230.7,
+   "alt": 5.33,
+   "sun_alt": 5.3,
+   "phase": 166.1,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1894-01-20T15:44Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-21",
+   "date_julian": "1894-01-09",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:20",
+   "az": 230.8,
+   "alt": 5.55,
+   "sun_alt": 5.5,
+   "phase": 180.3,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1894-01-21T15:44Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-19",
+   "date_julian": "1894-01-07",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:16",
+   "az": 230.3,
+   "alt": 5.36,
+   "sun_alt": 5.4,
+   "phase": 151.9,
+   "illum": 0.94,
+   "minutes": 54,
+   "ut_mid": "1894-01-19T15:42Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-17",
+   "date_julian": "1894-01-05",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:12",
+   "az": 230.2,
+   "alt": 4.95,
+   "sun_alt": 4.9,
+   "phase": 124.3,
+   "illum": 0.78,
+   "minutes": 48,
+   "ut_mid": "1894-01-17T15:42Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-18",
+   "date_julian": "1894-01-06",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:14",
+   "az": 230.2,
+   "alt": 5.15,
+   "sun_alt": 5.2,
+   "phase": 137.9,
+   "illum": 0.87,
+   "minutes": 50,
+   "ut_mid": "1894-01-18T15:42Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-16",
+   "date_julian": "1894-01-04",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:12",
+   "az": 230.1,
+   "alt": 4.74,
+   "sun_alt": 4.7,
+   "phase": 111.0,
+   "illum": 0.68,
+   "minutes": 48,
+   "ut_mid": "1894-01-16T15:42Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-14",
+   "date_julian": "1894-01-02",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:08",
+   "az": 229.7,
+   "alt": 4.59,
+   "sun_alt": 4.6,
+   "phase": 85.7,
+   "illum": 0.46,
+   "minutes": 44,
+   "ut_mid": "1894-01-14T15:40Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-15",
+   "date_julian": "1894-01-03",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:10",
+   "az": 229.7,
+   "alt": 4.79,
+   "sun_alt": 4.8,
+   "phase": 98.1,
+   "illum": 0.57,
+   "minutes": 46,
+   "ut_mid": "1894-01-15T15:40Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-12",
+   "date_julian": "1893-12-31",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:06",
+   "az": 229.2,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 61.8,
+   "illum": 0.26,
+   "minutes": 42,
+   "ut_mid": "1894-01-12T15:38Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-13",
+   "date_julian": "1894-01-01",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:06",
+   "az": 229.3,
+   "alt": 4.64,
+   "sun_alt": 4.6,
+   "phase": 73.6,
+   "illum": 0.36,
+   "minutes": 42,
+   "ut_mid": "1894-01-13T15:38Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-10",
+   "date_julian": "1893-12-29",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:02",
+   "az": 228.8,
+   "alt": 4.34,
+   "sun_alt": 4.3,
+   "phase": 38.9,
+   "illum": 0.11,
+   "minutes": 38,
+   "ut_mid": "1894-01-10T15:36Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-11",
+   "date_julian": "1893-12-30",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:04",
+   "az": 229.2,
+   "alt": 4.28,
+   "sun_alt": 4.3,
+   "phase": 50.3,
+   "illum": 0.18,
+   "minutes": 40,
+   "ut_mid": "1894-01-11T15:38Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-07",
+   "date_julian": "1893-12-26",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:42",
+   "lmt_end": "15:58",
+   "az": 228.5,
+   "alt": 4.08,
+   "sun_alt": 4.1,
+   "phase": 5.7,
+   "illum": 0.0,
+   "minutes": 34,
+   "ut_mid": "1894-01-07T15:34Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-08",
+   "date_julian": "1893-12-27",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:00",
+   "az": 228.8,
+   "alt": 4.0,
+   "sun_alt": 4.0,
+   "phase": 16.7,
+   "illum": 0.02,
+   "minutes": 36,
+   "ut_mid": "1894-01-08T15:36Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-09",
+   "date_julian": "1893-12-28",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:02",
+   "az": 228.8,
+   "alt": 4.17,
+   "sun_alt": 4.2,
+   "phase": 27.7,
+   "illum": 0.06,
+   "minutes": 38,
+   "ut_mid": "1894-01-09T15:36Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-05",
+   "date_julian": "1893-12-24",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:42",
+   "lmt_end": "15:56",
+   "az": 228.5,
+   "alt": 3.77,
+   "sun_alt": 3.8,
+   "phase": 343.9,
+   "illum": 0.02,
+   "minutes": 32,
+   "ut_mid": "1894-01-05T15:34Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-06",
+   "date_julian": "1893-12-25",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:42",
+   "lmt_end": "15:58",
+   "az": 228.5,
+   "alt": 3.92,
+   "sun_alt": 3.9,
+   "phase": 354.8,
+   "illum": 0.0,
+   "minutes": 34,
+   "ut_mid": "1894-01-06T15:34Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-03",
+   "date_julian": "1893-12-22",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:40",
+   "lmt_end": "15:54",
+   "az": 228.2,
+   "alt": 3.72,
+   "sun_alt": 3.7,
+   "phase": 322.2,
+   "illum": 0.1,
+   "minutes": 32,
+   "ut_mid": "1894-01-03T15:32Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-04",
+   "date_julian": "1893-12-23",
+   "lmt_start": "15:26",
+   "lmt_mid": "15:40",
+   "lmt_end": "15:54",
+   "az": 228.1,
+   "alt": 3.86,
+   "sun_alt": 3.9,
+   "phase": 333.1,
+   "illum": 0.05,
+   "minutes": 30,
+   "ut_mid": "1894-01-04T15:32Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-01",
+   "date_julian": "1893-12-20",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:52",
+   "az": 227.9,
+   "alt": 3.7,
+   "sun_alt": 3.7,
+   "phase": 300.4,
+   "illum": 0.25,
+   "minutes": 30,
+   "ut_mid": "1894-01-01T15:30Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  },
+  {
+   "date": "1894-01-02",
+   "date_julian": "1893-12-21",
+   "lmt_start": "15:24",
+   "lmt_mid": "15:38",
+   "lmt_end": "15:52",
+   "az": 227.8,
+   "alt": 3.82,
+   "sun_alt": 3.8,
+   "phase": 311.3,
+   "illum": 0.17,
+   "minutes": 30,
+   "ut_mid": "1894-01-02T15:30Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 366,
+  "expected_by_chance": 210.82,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "undatable"
+}

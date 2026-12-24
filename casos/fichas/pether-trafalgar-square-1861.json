@@ -1,0 +1,141 @@
+{
+ "id": "pether-trafalgar-square-1861",
+ "wikidata": "Q74742071",
+ "title": "Trafalgar Square by Moonlight",
+ "artist": "Henry Pether",
+ "year_text": "1864-1865",
+ "museum": "London Museum",
+ "page_url": "https://collections.museumoflondon.org.uk/online/object/102210.html",
+ "image": {
+  "local": "datos/img/1280/71/Q74742071.jpg",
+  "commons_file": "'Trafalgar Square by Moonlight', c1865 MoL.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:'Trafalgar_Square_by_Moonlight',_c1865_MoL.jpg",
+  "licence": "Public domain",
+  "credit": "London Museum, via Wikimedia Commons"
+ },
+ "category": "shortlist",
+ "summary": "Pether looks south from the steps of the National Gallery. The Moon hangs between Nelson's Column and the Victoria Tower, so we can read its place in the sky to within a few degrees: 175 degrees round and 11 up. In London a full Moon crosses the south that low only in the weeks around midsummer. The statue of Havelock is already there, and Landseer's lions are not. That leaves April 1861 to January 1867. The Moon's path tilts a little more or less over 18.6 years, and after 1863 the summer full Moons ran too high. Nine full Moons are left.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full round disc, white with a warm halo, low-middle sky among light clouds, south beyond Whitehall.",
+  "phase": "full"
+ },
+ "source_batch": "U08-grimshaw-pether",
+ "site": {
+  "place": "North side of Trafalgar Square, by the National Gallery terrace (raised viewpoint), looking south",
+  "observer": {
+   "lat": 51.50852,
+   "lon": -0.12777,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Balustrade, fountains, Nelson's Column, George IV statue at left, Victoria Tower down Whitehall.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   895,
+   600
+  ],
+  "target": {
+   "x": 398.0,
+   "y": 300.0
+  },
+  "horizon_y": 400.0,
+  "azimuth": 175,
+  "azimuth_err": 7,
+  "how": "Fit of four landmarks (two with assumed plinth coordinates): image centre 180.6 deg, focal length 496 px.",
+  "altitude": 11,
+  "altitude_err": 4,
+  "landmarks": [
+   {
+    "name": "Nelson's Column (top of statue)",
+    "x": 505.0,
+    "lat": 51.50776,
+    "lon": -0.12793,
+    "source": "https://www.openstreetmap.org/way/150920358"
+   },
+   {
+    "name": "Victoria Tower",
+    "x": 368.0,
+    "lat": 51.49833,
+    "lon": -0.12536,
+    "source": "https://www.openstreetmap.org/way/367642689"
+   },
+   {
+    "name": "Havelock statue (south-east plinth)",
+    "x": 278.0,
+    "lat": 51.50775,
+    "lon": -0.12737,
+    "source": "https://en.wikipedia.org/wiki/Statue_of_Henry_Havelock,_Trafalgar_Square"
+   },
+   {
+    "name": "Napier statue (south-west plinth)",
+    "x": 740.0,
+    "lat": 51.50775,
+    "lon": -0.12852,
+    "source": "https://www.wikiwand.com/en/articles/List_of_public_art_in_Trafalgar_Square_and_the_vicinity"
+   }
+  ]
+ },
+ "window": {
+  "start": "1861-04-10",
+  "end": "1867-01-30",
+  "why": "Havelock statue (unveiled 10 April 1861) is present and Landseer's lions (unveiled 31 January 1867) are absent.",
+  "sources": [
+   {
+    "url": "https://www.wikiwand.com/en/articles/List_of_public_art_in_Trafalgar_Square_and_the_vicinity",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Statue_of_Henry_Havelock,_Trafalgar_Square",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Havelock statue present.",
+   "source": "https://www.wikiwand.com/en/articles/List_of_public_art_in_Trafalgar_Square_and_the_vicinity",
+   "supports": {
+    "after": "1861-04-10"
+   },
+   "independent": true
+  },
+  {
+   "text": "No lions at the column base.",
+   "source": "https://www.wikiwand.com/en/articles/List_of_public_art_in_Trafalgar_Square_and_the_vicinity",
+   "supports": {
+    "before": "1867-01-30"
+   },
+   "independent": true
+  },
+  {
+   "text": "Museum dating about 1862 to 1867.",
+   "source": "https://shop.londonmuseum.org.uk/products/pod447659",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Pether used a formulaic full Moon and may have moved it for effect.",
+  "Lions judged absent from a small image.",
+  "Museum page refused access.",
+  "Pether painted full Moons for a living. The place in the sky is a possible one, but he may still have chosen it because it looked good beside the column."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikiwand.com/en/articles/List_of_public_art_in_Trafalgar_Square_and_the_vicinity",
+   "what_it_supports": "Havelock and lion dates"
+  },
+  {
+   "url": "https://shop.londonmuseum.org.uk/products/pod447659",
+   "what_it_supports": "museum dating"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1800-1880",
+ "headline": "A full Moon this low stood over Whitehall in the summers of 1861, 1862 and 1863",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

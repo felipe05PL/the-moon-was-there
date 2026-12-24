@@ -1,0 +1,5364 @@
+{
+ "id": "pissarro-snow-setting-sun-eragny",
+ "computed_at": "2026-12-24T16:06",
+ "constraint": {
+  "lat": 49.31333,
+  "lon": 1.77528,
+  "start": "1894-01-01",
+  "end": "1894-12-31",
+  "body": "sun",
+  "az": 245,
+  "az_tol": 35,
+  "alt": [
+   -0.5,
+   10
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 255,
+ "n_after_clues": 121,
+ "lunations": [
+  [
+   "1894-01-01",
+   "1894-01-02",
+   "1894-01-03",
+   "1894-01-04",
+   "1894-01-05",
+   "1894-01-06",
+   "1894-01-07",
+   "1894-01-08",
+   "1894-01-09",
+   "1894-01-10",
+   "1894-01-11",
+   "1894-01-12",
+   "1894-01-13",
+   "1894-01-14",
+   "1894-01-15",
+   "1894-01-16",
+   "1894-01-17",
+   "1894-01-18",
+   "1894-01-19",
+   "1894-01-20",
+   "1894-01-21",
+   "1894-01-22",
+   "1894-01-23",
+   "1894-01-24",
+   "1894-01-25",
+   "1894-01-26",
+   "1894-01-27",
+   "1894-01-28",
+   "1894-01-29",
+   "1894-01-30",
+   "1894-01-31",
+   "1894-02-01",
+   "1894-02-02",
+   "1894-02-03",
+   "1894-02-04",
+   "1894-02-05",
+   "1894-02-06",
+   "1894-02-07",
+   "1894-02-08",
+   "1894-02-09",
+   "1894-02-10",
+   "1894-02-11",
+   "1894-02-12",
+   "1894-02-13",
+   "1894-02-14",
+   "1894-02-15",
+   "1894-02-16",
+   "1894-02-17",
+   "1894-02-18",
+   "1894-02-19",
+   "1894-02-20",
+   "1894-02-21",
+   "1894-02-22",
+   "1894-02-23",
+   "1894-02-24",
+   "1894-02-25",
+   "1894-02-26",
+   "1894-02-27",
+   "1894-02-28",
+   "1894-03-01",
+   "1894-03-02",
+   "1894-03-03",
+   "1894-03-04",
+   "1894-03-05",
+   "1894-03-06",
+   "1894-03-07",
+   "1894-03-08",
+   "1894-03-09",
+   "1894-03-10",
+   "1894-03-11",
+   "1894-03-12",
+   "1894-03-13",
+   "1894-03-14",
+   "1894-03-15",
+   "1894-03-16",
+   "1894-03-17",
+   "1894-03-18",
+   "1894-03-19",
+   "1894-03-20",
+   "1894-03-21",
+   "1894-03-22",
+   "1894-03-23",
+   "1894-03-24",
+   "1894-03-25",
+   "1894-03-26",
+   "1894-03-27",
+   "1894-03-28",
+   "1894-03-29",
+   "1894-03-30",
+   "1894-03-31"
+  ],
+  [
+   "1894-12-01",
+   "1894-12-02",
+   "1894-12-03",
+   "1894-12-04",
+   "1894-12-05",
+   "1894-12-06",
+   "1894-12-07",
+   "1894-12-08",
+   "1894-12-09",
+   "1894-12-10",
+   "1894-12-11",
+   "1894-12-12",
+   "1894-12-13",
+   "1894-12-14",
+   "1894-12-15",
+   "1894-12-16",
+   "1894-12-17",
+   "1894-12-18",
+   "1894-12-19",
+   "1894-12-20",
+   "1894-12-21",
+   "1894-12-22",
+   "1894-12-23",
+   "1894-12-24",
+   "1894-12-25",
+   "1894-12-26",
+   "1894-12-27",
+   "1894-12-28",
+   "1894-12-29",
+   "1894-12-30",
+   "1894-12-31"
+  ]
+ ],
+ "runs": [
+  [
+   "1894-01-01",
+   "1894-03-31",
+   90
+  ],
+  [
+   "1894-12-01",
+   "1894-12-31",
+   31
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1894-02-15",
+   "date_julian": "1894-02-03",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:44",
+   "lmt_end": "17:20",
+   "az": 244.7,
+   "alt": 4.76,
+   "sun_alt": 4.8,
+   "phase": 119.6,
+   "illum": 0.75,
+   "minutes": 74,
+   "ut_mid": "1894-02-15T16:36Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-16",
+   "date_julian": "1894-02-04",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:46",
+   "lmt_end": "17:22",
+   "az": 245.3,
+   "alt": 4.74,
+   "sun_alt": 4.7,
+   "phase": 133.3,
+   "illum": 0.84,
+   "minutes": 74,
+   "ut_mid": "1894-02-16T16:38Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-14",
+   "date_julian": "1894-02-02",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:44",
+   "lmt_end": "17:20",
+   "az": 244.5,
+   "alt": 4.51,
+   "sun_alt": 4.5,
+   "phase": 106.3,
+   "illum": 0.64,
+   "minutes": 76,
+   "ut_mid": "1894-02-14T16:36Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-17",
+   "date_julian": "1894-02-05",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:24",
+   "az": 246.0,
+   "alt": 4.71,
+   "sun_alt": 4.7,
+   "phase": 147.1,
+   "illum": 0.92,
+   "minutes": 74,
+   "ut_mid": "1894-02-17T16:40Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-13",
+   "date_julian": "1894-02-01",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:42",
+   "lmt_end": "17:18",
+   "az": 243.9,
+   "alt": 4.53,
+   "sun_alt": 4.5,
+   "phase": 93.2,
+   "illum": 0.53,
+   "minutes": 76,
+   "ut_mid": "1894-02-13T16:34Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-18",
+   "date_julian": "1894-02-06",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:26",
+   "az": 246.6,
+   "alt": 4.68,
+   "sun_alt": 4.7,
+   "phase": 160.9,
+   "illum": 0.97,
+   "minutes": 74,
+   "ut_mid": "1894-02-18T16:42Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-12",
+   "date_julian": "1894-01-31",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:40",
+   "lmt_end": "17:16",
+   "az": 243.3,
+   "alt": 4.56,
+   "sun_alt": 4.6,
+   "phase": 80.4,
+   "illum": 0.42,
+   "minutes": 76,
+   "ut_mid": "1894-02-12T16:32Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-19",
+   "date_julian": "1894-02-07",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:28",
+   "az": 247.2,
+   "alt": 4.65,
+   "sun_alt": 4.6,
+   "phase": 174.6,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1894-02-19T16:44Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-11",
+   "date_julian": "1894-01-30",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:38",
+   "lmt_end": "17:14",
+   "az": 242.7,
+   "alt": 4.58,
+   "sun_alt": 4.6,
+   "phase": 67.8,
+   "illum": 0.31,
+   "minutes": 76,
+   "ut_mid": "1894-02-11T16:30Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-20",
+   "date_julian": "1894-02-08",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:30",
+   "az": 247.8,
+   "alt": 4.61,
+   "sun_alt": 4.6,
+   "phase": 188.1,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1894-02-20T16:46Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-10",
+   "date_julian": "1894-01-29",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:36",
+   "lmt_end": "17:12",
+   "az": 242.1,
+   "alt": 4.61,
+   "sun_alt": 4.6,
+   "phase": 55.6,
+   "illum": 0.22,
+   "minutes": 76,
+   "ut_mid": "1894-02-10T16:28Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-21",
+   "date_julian": "1894-02-09",
+   "lmt_start": "16:20",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:30",
+   "az": 248.5,
+   "alt": 4.58,
+   "sun_alt": 4.6,
+   "phase": 201.2,
+   "illum": 0.97,
+   "minutes": 72,
+   "ut_mid": "1894-02-21T16:48Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-09",
+   "date_julian": "1894-01-28",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:10",
+   "az": 241.6,
+   "alt": 4.63,
+   "sun_alt": 4.6,
+   "phase": 43.6,
+   "illum": 0.14,
+   "minutes": 76,
+   "ut_mid": "1894-02-09T16:26Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-08",
+   "date_julian": "1894-01-27",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:10",
+   "az": 241.0,
+   "alt": 4.65,
+   "sun_alt": 4.7,
+   "phase": 31.8,
+   "illum": 0.08,
+   "minutes": 78,
+   "ut_mid": "1894-02-08T16:24Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-22",
+   "date_julian": "1894-02-10",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:32",
+   "az": 249.1,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 214.0,
+   "illum": 0.91,
+   "minutes": 72,
+   "ut_mid": "1894-02-22T16:50Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-23",
+   "date_julian": "1894-02-11",
+   "lmt_start": "16:24",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:34",
+   "az": 249.8,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 226.3,
+   "illum": 0.85,
+   "minutes": 72,
+   "ut_mid": "1894-02-23T16:52Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-07",
+   "date_julian": "1894-01-26",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:08",
+   "az": 240.4,
+   "alt": 4.67,
+   "sun_alt": 4.7,
+   "phase": 20.2,
+   "illum": 0.03,
+   "minutes": 78,
+   "ut_mid": "1894-02-07T16:22Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-24",
+   "date_julian": "1894-02-12",
+   "lmt_start": "16:26",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:36",
+   "az": 250.4,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 238.2,
+   "illum": 0.76,
+   "minutes": 72,
+   "ut_mid": "1894-02-24T16:54Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-06",
+   "date_julian": "1894-01-25",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:06",
+   "az": 239.8,
+   "alt": 4.69,
+   "sun_alt": 4.7,
+   "phase": 8.7,
+   "illum": 0.01,
+   "minutes": 80,
+   "ut_mid": "1894-02-06T16:20Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-05",
+   "date_julian": "1894-01-24",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:04",
+   "az": 239.3,
+   "alt": 4.71,
+   "sun_alt": 4.7,
+   "phase": 357.5,
+   "illum": 0.0,
+   "minutes": 80,
+   "ut_mid": "1894-02-05T16:18Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-25",
+   "date_julian": "1894-02-13",
+   "lmt_start": "16:28",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:38",
+   "az": 251.1,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 249.8,
+   "illum": 0.67,
+   "minutes": 72,
+   "ut_mid": "1894-02-25T16:56Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-03",
+   "date_julian": "1894-01-22",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:22",
+   "lmt_end": "17:00",
+   "az": 238.2,
+   "alt": 4.75,
+   "sun_alt": 4.8,
+   "phase": 335.3,
+   "illum": 0.05,
+   "minutes": 80,
+   "ut_mid": "1894-02-03T16:14Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-04",
+   "date_julian": "1894-01-23",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:24",
+   "lmt_end": "17:02",
+   "az": 238.7,
+   "alt": 4.73,
+   "sun_alt": 4.7,
+   "phase": 346.3,
+   "illum": 0.01,
+   "minutes": 80,
+   "ut_mid": "1894-02-04T16:16Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-26",
+   "date_julian": "1894-02-14",
+   "lmt_start": "16:30",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:40",
+   "az": 251.7,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 261.0,
+   "illum": 0.58,
+   "minutes": 72,
+   "ut_mid": "1894-02-26T16:58Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-27",
+   "date_julian": "1894-02-15",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:40",
+   "az": 252.0,
+   "alt": 4.64,
+   "sun_alt": 4.6,
+   "phase": 272.1,
+   "illum": 0.48,
+   "minutes": 70,
+   "ut_mid": "1894-02-27T16:58Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-02",
+   "date_julian": "1894-01-21",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:20",
+   "lmt_end": "17:00",
+   "az": 237.6,
+   "alt": 4.77,
+   "sun_alt": 4.8,
+   "phase": 324.4,
+   "illum": 0.09,
+   "minutes": 82,
+   "ut_mid": "1894-02-02T16:12Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-01",
+   "date_julian": "1894-01-20",
+   "lmt_start": "15:38",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:58",
+   "az": 237.1,
+   "alt": 4.79,
+   "sun_alt": 4.8,
+   "phase": 313.5,
+   "illum": 0.16,
+   "minutes": 82,
+   "ut_mid": "1894-02-01T16:10Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-02-28",
+   "date_julian": "1894-02-16",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:08",
+   "lmt_end": "17:42",
+   "az": 252.7,
+   "alt": 4.6,
+   "sun_alt": 4.6,
+   "phase": 283.0,
+   "illum": 0.39,
+   "minutes": 72,
+   "ut_mid": "1894-02-28T17:00Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-01",
+   "date_julian": "1894-02-17",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:44",
+   "az": 253.3,
+   "alt": 4.55,
+   "sun_alt": 4.6,
+   "phase": 293.9,
+   "illum": 0.3,
+   "minutes": 72,
+   "ut_mid": "1894-03-01T17:02Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-31",
+   "date_julian": "1894-01-19",
+   "lmt_start": "15:36",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:56",
+   "az": 236.6,
+   "alt": 4.81,
+   "sun_alt": 4.8,
+   "phase": 302.7,
+   "illum": 0.23,
+   "minutes": 82,
+   "ut_mid": "1894-01-31T16:08Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-30",
+   "date_julian": "1894-01-18",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:54",
+   "az": 236.0,
+   "alt": 4.83,
+   "sun_alt": 4.8,
+   "phase": 291.8,
+   "illum": 0.31,
+   "minutes": 82,
+   "ut_mid": "1894-01-30T16:06Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-02",
+   "date_julian": "1894-02-18",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:12",
+   "lmt_end": "17:46",
+   "az": 254.0,
+   "alt": 4.51,
+   "sun_alt": 4.5,
+   "phase": 304.8,
+   "illum": 0.21,
+   "minutes": 72,
+   "ut_mid": "1894-03-02T17:04Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-28",
+   "date_julian": "1894-01-16",
+   "lmt_start": "15:30",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:50",
+   "az": 235.0,
+   "alt": 4.88,
+   "sun_alt": 4.9,
+   "phase": 269.6,
+   "illum": 0.5,
+   "minutes": 82,
+   "ut_mid": "1894-01-28T16:02Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-29",
+   "date_julian": "1894-01-17",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:52",
+   "az": 235.5,
+   "alt": 4.85,
+   "sun_alt": 4.9,
+   "phase": 280.8,
+   "illum": 0.41,
+   "minutes": 82,
+   "ut_mid": "1894-01-29T16:04Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-03",
+   "date_julian": "1894-02-19",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:48",
+   "az": 254.7,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 315.7,
+   "illum": 0.14,
+   "minutes": 72,
+   "ut_mid": "1894-03-03T17:06Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-27",
+   "date_julian": "1894-01-15",
+   "lmt_start": "15:28",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:50",
+   "az": 234.9,
+   "alt": 4.64,
+   "sun_alt": 4.6,
+   "phase": 258.2,
+   "illum": 0.6,
+   "minutes": 84,
+   "ut_mid": "1894-01-27T16:02Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-04",
+   "date_julian": "1894-02-20",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:48",
+   "az": 254.9,
+   "alt": 4.71,
+   "sun_alt": 4.7,
+   "phase": 326.9,
+   "illum": 0.08,
+   "minutes": 70,
+   "ut_mid": "1894-03-04T17:06Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-25",
+   "date_julian": "1894-01-13",
+   "lmt_start": "15:24",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:46",
+   "az": 233.9,
+   "alt": 4.69,
+   "sun_alt": 4.7,
+   "phase": 234.1,
+   "illum": 0.79,
+   "minutes": 84,
+   "ut_mid": "1894-01-25T15:58Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-26",
+   "date_julian": "1894-01-14",
+   "lmt_start": "15:26",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:48",
+   "az": 234.4,
+   "alt": 4.66,
+   "sun_alt": 4.7,
+   "phase": 246.4,
+   "illum": 0.7,
+   "minutes": 84,
+   "ut_mid": "1894-01-26T16:00Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-05",
+   "date_julian": "1894-02-21",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:50",
+   "az": 255.6,
+   "alt": 4.66,
+   "sun_alt": 4.7,
+   "phase": 338.2,
+   "illum": 0.04,
+   "minutes": 70,
+   "ut_mid": "1894-03-05T17:08Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-24",
+   "date_julian": "1894-01-12",
+   "lmt_start": "15:22",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:44",
+   "az": 233.4,
+   "alt": 4.72,
+   "sun_alt": 4.7,
+   "phase": 221.3,
+   "illum": 0.88,
+   "minutes": 84,
+   "ut_mid": "1894-01-24T15:56Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-06",
+   "date_julian": "1894-02-22",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:52",
+   "az": 256.3,
+   "alt": 4.61,
+   "sun_alt": 4.6,
+   "phase": 349.7,
+   "illum": 0.01,
+   "minutes": 70,
+   "ut_mid": "1894-03-06T17:10Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-22",
+   "date_julian": "1894-01-10",
+   "lmt_start": "15:18",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:42",
+   "az": 232.5,
+   "alt": 4.77,
+   "sun_alt": 4.8,
+   "phase": 194.4,
+   "illum": 0.98,
+   "minutes": 86,
+   "ut_mid": "1894-01-22T15:52Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-23",
+   "date_julian": "1894-01-11",
+   "lmt_start": "15:20",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:42",
+   "az": 232.9,
+   "alt": 4.74,
+   "sun_alt": 4.7,
+   "phase": 208.1,
+   "illum": 0.94,
+   "minutes": 84,
+   "ut_mid": "1894-01-23T15:54Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-07",
+   "date_julian": "1894-02-23",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:54",
+   "az": 257.0,
+   "alt": 4.56,
+   "sun_alt": 4.6,
+   "phase": 1.4,
+   "illum": 0.0,
+   "minutes": 70,
+   "ut_mid": "1894-03-07T17:12Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-21",
+   "date_julian": "1894-01-09",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:40",
+   "az": 232.0,
+   "alt": 4.8,
+   "sun_alt": 4.8,
+   "phase": 180.4,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1894-01-21T15:50Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-08",
+   "date_julian": "1894-02-24",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:56",
+   "az": 257.7,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 13.4,
+   "illum": 0.01,
+   "minutes": 70,
+   "ut_mid": "1894-03-08T17:14Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-09",
+   "date_julian": "1894-02-25",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:56",
+   "az": 258.3,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 25.6,
+   "illum": 0.05,
+   "minutes": 68,
+   "ut_mid": "1894-03-09T17:16Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-19",
+   "date_julian": "1894-01-07",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:36",
+   "az": 231.1,
+   "alt": 4.87,
+   "sun_alt": 4.9,
+   "phase": 152.0,
+   "illum": 0.94,
+   "minutes": 88,
+   "ut_mid": "1894-01-19T15:46Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-20",
+   "date_julian": "1894-01-08",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:38",
+   "az": 231.5,
+   "alt": 4.84,
+   "sun_alt": 4.8,
+   "phase": 166.2,
+   "illum": 0.99,
+   "minutes": 88,
+   "ut_mid": "1894-01-20T15:48Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-18",
+   "date_julian": "1894-01-06",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:36",
+   "az": 230.6,
+   "alt": 4.91,
+   "sun_alt": 4.9,
+   "phase": 138.0,
+   "illum": 0.87,
+   "minutes": 90,
+   "ut_mid": "1894-01-18T15:44Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-10",
+   "date_julian": "1894-02-26",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:58",
+   "az": 258.6,
+   "alt": 4.7,
+   "sun_alt": 4.7,
+   "phase": 38.0,
+   "illum": 0.11,
+   "minutes": 70,
+   "ut_mid": "1894-03-10T17:16Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-17",
+   "date_julian": "1894-01-05",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:34",
+   "az": 230.2,
+   "alt": 4.95,
+   "sun_alt": 4.9,
+   "phase": 124.3,
+   "illum": 0.78,
+   "minutes": 90,
+   "ut_mid": "1894-01-17T15:42Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-11",
+   "date_julian": "1894-02-27",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:26",
+   "lmt_end": "18:00",
+   "az": 259.3,
+   "alt": 4.64,
+   "sun_alt": 4.6,
+   "phase": 50.6,
+   "illum": 0.18,
+   "minutes": 70,
+   "ut_mid": "1894-03-11T17:18Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-16",
+   "date_julian": "1894-01-04",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:32",
+   "az": 229.7,
+   "alt": 4.99,
+   "sun_alt": 5.0,
+   "phase": 111.0,
+   "illum": 0.68,
+   "minutes": 90,
+   "ut_mid": "1894-01-16T15:40Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-14",
+   "date_julian": "1894-01-02",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:30",
+   "az": 229.3,
+   "alt": 4.83,
+   "sun_alt": 4.8,
+   "phase": 85.6,
+   "illum": 0.46,
+   "minutes": 90,
+   "ut_mid": "1894-01-14T15:38Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-15",
+   "date_julian": "1894-01-03",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:30",
+   "az": 229.7,
+   "alt": 4.79,
+   "sun_alt": 4.8,
+   "phase": 98.1,
+   "illum": 0.57,
+   "minutes": 88,
+   "ut_mid": "1894-01-15T15:40Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-12",
+   "date_julian": "1894-02-28",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:28",
+   "lmt_end": "18:02",
+   "az": 260.0,
+   "alt": 4.58,
+   "sun_alt": 4.6,
+   "phase": 63.3,
+   "illum": 0.28,
+   "minutes": 70,
+   "ut_mid": "1894-03-12T17:20Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-13",
+   "date_julian": "1894-01-01",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:28",
+   "az": 228.9,
+   "alt": 4.88,
+   "sun_alt": 4.9,
+   "phase": 73.5,
+   "illum": 0.36,
+   "minutes": 90,
+   "ut_mid": "1894-01-13T15:36Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-13",
+   "date_julian": "1894-03-01",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:02",
+   "az": 260.7,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 76.3,
+   "illum": 0.38,
+   "minutes": 68,
+   "ut_mid": "1894-03-13T17:22Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-11",
+   "date_julian": "1893-12-30",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:26",
+   "az": 228.4,
+   "alt": 4.75,
+   "sun_alt": 4.8,
+   "phase": 50.2,
+   "illum": 0.18,
+   "minutes": 92,
+   "ut_mid": "1894-01-11T15:34Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-12",
+   "date_julian": "1893-12-31",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:26",
+   "az": 228.5,
+   "alt": 4.94,
+   "sun_alt": 4.9,
+   "phase": 61.8,
+   "illum": 0.26,
+   "minutes": 90,
+   "ut_mid": "1894-01-12T15:34Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-09",
+   "date_julian": "1893-12-28",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:22",
+   "az": 227.7,
+   "alt": 4.88,
+   "sun_alt": 4.9,
+   "phase": 27.7,
+   "illum": 0.06,
+   "minutes": 92,
+   "ut_mid": "1894-01-09T15:30Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-10",
+   "date_julian": "1893-12-29",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:24",
+   "az": 228.0,
+   "alt": 4.81,
+   "sun_alt": 4.8,
+   "phase": 38.9,
+   "illum": 0.11,
+   "minutes": 92,
+   "ut_mid": "1894-01-10T15:32Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-14",
+   "date_julian": "1894-03-02",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:32",
+   "lmt_end": "18:04",
+   "az": 261.4,
+   "alt": 4.45,
+   "sun_alt": 4.5,
+   "phase": 89.4,
+   "illum": 0.49,
+   "minutes": 68,
+   "ut_mid": "1894-03-14T17:24Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-01",
+   "date_julian": "1894-11-19",
+   "lmt_start": "14:36",
+   "lmt_mid": "15:22",
+   "lmt_end": "16:06",
+   "az": 228.2,
+   "alt": 4.76,
+   "sun_alt": 4.8,
+   "phase": 48.0,
+   "illum": 0.17,
+   "minutes": 92,
+   "ut_mid": "1894-12-01T15:14Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-02",
+   "date_julian": "1894-11-20",
+   "lmt_start": "14:34",
+   "lmt_mid": "15:20",
+   "lmt_end": "16:04",
+   "az": 227.6,
+   "alt": 4.91,
+   "sun_alt": 4.9,
+   "phase": 58.8,
+   "illum": 0.24,
+   "minutes": 92,
+   "ut_mid": "1894-12-02T15:12Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-03",
+   "date_julian": "1894-11-21",
+   "lmt_start": "14:34",
+   "lmt_mid": "15:20",
+   "lmt_end": "16:04",
+   "az": 227.5,
+   "alt": 4.84,
+   "sun_alt": 4.8,
+   "phase": 69.6,
+   "illum": 0.33,
+   "minutes": 92,
+   "ut_mid": "1894-12-03T15:12Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-04",
+   "date_julian": "1894-11-22",
+   "lmt_start": "14:32",
+   "lmt_mid": "15:18",
+   "lmt_end": "16:04",
+   "az": 226.9,
+   "alt": 5.01,
+   "sun_alt": 5.0,
+   "phase": 80.4,
+   "illum": 0.42,
+   "minutes": 94,
+   "ut_mid": "1894-12-04T15:10Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-07",
+   "date_julian": "1893-12-26",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:20",
+   "az": 226.9,
+   "alt": 5.02,
+   "sun_alt": 5.0,
+   "phase": 5.6,
+   "illum": 0.0,
+   "minutes": 94,
+   "ut_mid": "1894-01-07T15:26Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-08",
+   "date_julian": "1893-12-27",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:22",
+   "az": 227.3,
+   "alt": 4.94,
+   "sun_alt": 4.9,
+   "phase": 16.6,
+   "illum": 0.02,
+   "minutes": 94,
+   "ut_mid": "1894-01-08T15:28Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-15",
+   "date_julian": "1894-03-03",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:06",
+   "az": 262.1,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 102.7,
+   "illum": 0.61,
+   "minutes": 68,
+   "ut_mid": "1894-03-15T17:26Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-05",
+   "date_julian": "1894-11-23",
+   "lmt_start": "14:32",
+   "lmt_mid": "15:18",
+   "lmt_end": "16:04",
+   "az": 226.8,
+   "alt": 4.95,
+   "sun_alt": 4.9,
+   "phase": 91.3,
+   "illum": 0.51,
+   "minutes": 94,
+   "ut_mid": "1894-12-05T15:10Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-05",
+   "date_julian": "1893-12-24",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:32",
+   "lmt_end": "16:18",
+   "az": 226.5,
+   "alt": 4.94,
+   "sun_alt": 4.9,
+   "phase": 343.8,
+   "illum": 0.02,
+   "minutes": 94,
+   "ut_mid": "1894-01-05T15:24Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-06",
+   "date_julian": "1893-12-25",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:18",
+   "az": 226.9,
+   "alt": 4.86,
+   "sun_alt": 4.9,
+   "phase": 354.7,
+   "illum": 0.0,
+   "minutes": 92,
+   "ut_mid": "1894-01-06T15:26Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-16",
+   "date_julian": "1894-03-04",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:08",
+   "az": 262.4,
+   "alt": 4.63,
+   "sun_alt": 4.6,
+   "phase": 116.0,
+   "illum": 0.72,
+   "minutes": 70,
+   "ut_mid": "1894-03-16T17:26Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-06",
+   "date_julian": "1894-11-24",
+   "lmt_start": "14:32",
+   "lmt_mid": "15:18",
+   "lmt_end": "16:04",
+   "az": 226.6,
+   "alt": 4.9,
+   "sun_alt": 4.9,
+   "phase": 102.5,
+   "illum": 0.61,
+   "minutes": 94,
+   "ut_mid": "1894-12-06T15:10Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-01",
+   "date_julian": "1893-12-20",
+   "lmt_start": "14:40",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:14",
+   "az": 225.9,
+   "alt": 4.85,
+   "sun_alt": 4.8,
+   "phase": 300.3,
+   "illum": 0.25,
+   "minutes": 96,
+   "ut_mid": "1894-01-01T15:20Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-03",
+   "date_julian": "1893-12-22",
+   "lmt_start": "14:42",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:16",
+   "az": 226.2,
+   "alt": 4.88,
+   "sun_alt": 4.9,
+   "phase": 322.2,
+   "illum": 0.11,
+   "minutes": 96,
+   "ut_mid": "1894-01-03T15:22Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-04",
+   "date_julian": "1893-12-23",
+   "lmt_start": "14:44",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:16",
+   "az": 226.2,
+   "alt": 5.02,
+   "sun_alt": 5.0,
+   "phase": 333.0,
+   "illum": 0.05,
+   "minutes": 94,
+   "ut_mid": "1894-01-04T15:22Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-07",
+   "date_julian": "1894-11-25",
+   "lmt_start": "14:30",
+   "lmt_mid": "15:18",
+   "lmt_end": "16:04",
+   "az": 226.5,
+   "alt": 4.85,
+   "sun_alt": 4.9,
+   "phase": 113.9,
+   "illum": 0.7,
+   "minutes": 96,
+   "ut_mid": "1894-12-07T15:10Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-08",
+   "date_julian": "1894-11-26",
+   "lmt_start": "14:30",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:02",
+   "az": 225.9,
+   "alt": 5.04,
+   "sun_alt": 5.0,
+   "phase": 125.7,
+   "illum": 0.79,
+   "minutes": 94,
+   "ut_mid": "1894-12-08T15:08Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-01-02",
+   "date_julian": "1893-12-21",
+   "lmt_start": "14:42",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:14",
+   "az": 225.8,
+   "alt": 4.98,
+   "sun_alt": 5.0,
+   "phase": 311.3,
+   "illum": 0.17,
+   "minutes": 94,
+   "ut_mid": "1894-01-02T15:20Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-17",
+   "date_julian": "1894-03-05",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:10",
+   "az": 263.1,
+   "alt": 4.57,
+   "sun_alt": 4.6,
+   "phase": 129.4,
+   "illum": 0.82,
+   "minutes": 70,
+   "ut_mid": "1894-03-17T17:28Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-09",
+   "date_julian": "1894-11-27",
+   "lmt_start": "14:30",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:02",
+   "az": 225.8,
+   "alt": 5.01,
+   "sun_alt": 5.0,
+   "phase": 137.9,
+   "illum": 0.87,
+   "minutes": 94,
+   "ut_mid": "1894-12-09T15:08Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-10",
+   "date_julian": "1894-11-28",
+   "lmt_start": "14:30",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:02",
+   "az": 225.7,
+   "alt": 4.99,
+   "sun_alt": 5.0,
+   "phase": 150.7,
+   "illum": 0.94,
+   "minutes": 94,
+   "ut_mid": "1894-12-10T15:08Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-11",
+   "date_julian": "1894-11-29",
+   "lmt_start": "14:28",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:02",
+   "az": 225.5,
+   "alt": 4.97,
+   "sun_alt": 5.0,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 96,
+   "ut_mid": "1894-12-11T15:08Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-12",
+   "date_julian": "1894-11-30",
+   "lmt_start": "14:28",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:02",
+   "az": 225.4,
+   "alt": 4.96,
+   "sun_alt": 5.0,
+   "phase": 177.4,
+   "illum": 1.0,
+   "minutes": 96,
+   "ut_mid": "1894-12-12T15:08Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-13",
+   "date_julian": "1894-12-01",
+   "lmt_start": "14:28",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:02",
+   "az": 225.3,
+   "alt": 4.96,
+   "sun_alt": 5.0,
+   "phase": 191.2,
+   "illum": 0.99,
+   "minutes": 96,
+   "ut_mid": "1894-12-13T15:08Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-14",
+   "date_julian": "1894-12-02",
+   "lmt_start": "14:28",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:02",
+   "az": 225.1,
+   "alt": 4.96,
+   "sun_alt": 5.0,
+   "phase": 205.1,
+   "illum": 0.95,
+   "minutes": 96,
+   "ut_mid": "1894-12-14T15:08Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-30",
+   "date_julian": "1894-12-18",
+   "lmt_start": "14:38",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:12",
+   "az": 225.6,
+   "alt": 4.81,
+   "sun_alt": 4.8,
+   "phase": 38.7,
+   "illum": 0.11,
+   "minutes": 96,
+   "ut_mid": "1894-12-30T15:18Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-31",
+   "date_julian": "1894-12-19",
+   "lmt_start": "14:38",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:12",
+   "az": 225.6,
+   "alt": 4.92,
+   "sun_alt": 4.9,
+   "phase": 49.4,
+   "illum": 0.17,
+   "minutes": 96,
+   "ut_mid": "1894-12-31T15:18Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-18",
+   "date_julian": "1894-03-06",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:10",
+   "az": 263.8,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 142.7,
+   "illum": 0.9,
+   "minutes": 68,
+   "ut_mid": "1894-03-18T17:30Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-15",
+   "date_julian": "1894-12-03",
+   "lmt_start": "14:28",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:02",
+   "az": 225.0,
+   "alt": 4.97,
+   "sun_alt": 5.0,
+   "phase": 219.0,
+   "illum": 0.89,
+   "minutes": 96,
+   "ut_mid": "1894-12-15T15:08Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-16",
+   "date_julian": "1894-12-04",
+   "lmt_start": "14:28",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:04",
+   "az": 224.9,
+   "alt": 4.99,
+   "sun_alt": 5.0,
+   "phase": 232.7,
+   "illum": 0.8,
+   "minutes": 98,
+   "ut_mid": "1894-12-16T15:08Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-17",
+   "date_julian": "1894-12-05",
+   "lmt_start": "14:28",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:04",
+   "az": 224.8,
+   "alt": 5.01,
+   "sun_alt": 5.0,
+   "phase": 246.1,
+   "illum": 0.7,
+   "minutes": 98,
+   "ut_mid": "1894-12-17T15:08Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-20",
+   "date_julian": "1894-12-08",
+   "lmt_start": "14:30",
+   "lmt_mid": "15:18",
+   "lmt_end": "16:04",
+   "az": 224.9,
+   "alt": 4.9,
+   "sun_alt": 4.9,
+   "phase": 284.6,
+   "illum": 0.37,
+   "minutes": 96,
+   "ut_mid": "1894-12-20T15:10Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-21",
+   "date_julian": "1894-12-09",
+   "lmt_start": "14:30",
+   "lmt_mid": "15:18",
+   "lmt_end": "16:04",
+   "az": 224.8,
+   "alt": 4.95,
+   "sun_alt": 5.0,
+   "phase": 296.8,
+   "illum": 0.27,
+   "minutes": 96,
+   "ut_mid": "1894-12-21T15:10Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-24",
+   "date_julian": "1894-12-12",
+   "lmt_start": "14:32",
+   "lmt_mid": "15:20",
+   "lmt_end": "16:06",
+   "az": 224.9,
+   "alt": 4.92,
+   "sun_alt": 4.9,
+   "phase": 332.1,
+   "illum": 0.06,
+   "minutes": 96,
+   "ut_mid": "1894-12-24T15:12Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-25",
+   "date_julian": "1894-12-13",
+   "lmt_start": "14:32",
+   "lmt_mid": "15:20",
+   "lmt_end": "16:08",
+   "az": 224.8,
+   "alt": 5.0,
+   "sun_alt": 5.0,
+   "phase": 343.6,
+   "illum": 0.02,
+   "minutes": 98,
+   "ut_mid": "1894-12-25T15:12Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-27",
+   "date_julian": "1894-12-15",
+   "lmt_start": "14:34",
+   "lmt_mid": "15:22",
+   "lmt_end": "16:08",
+   "az": 225.0,
+   "alt": 4.95,
+   "sun_alt": 4.9,
+   "phase": 6.0,
+   "illum": 0.0,
+   "minutes": 96,
+   "ut_mid": "1894-12-27T15:14Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-28",
+   "date_julian": "1894-12-16",
+   "lmt_start": "14:34",
+   "lmt_mid": "15:22",
+   "lmt_end": "16:10",
+   "az": 225.0,
+   "alt": 5.05,
+   "sun_alt": 5.0,
+   "phase": 17.0,
+   "illum": 0.02,
+   "minutes": 98,
+   "ut_mid": "1894-12-28T15:14Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-29",
+   "date_julian": "1894-12-17",
+   "lmt_start": "14:36",
+   "lmt_mid": "15:24",
+   "lmt_end": "16:10",
+   "az": 225.3,
+   "alt": 4.92,
+   "sun_alt": 4.9,
+   "phase": 27.9,
+   "illum": 0.06,
+   "minutes": 96,
+   "ut_mid": "1894-12-29T15:16Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-18",
+   "date_julian": "1894-12-06",
+   "lmt_start": "14:28",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:04",
+   "az": 224.7,
+   "alt": 5.04,
+   "sun_alt": 5.0,
+   "phase": 259.3,
+   "illum": 0.59,
+   "minutes": 98,
+   "ut_mid": "1894-12-18T15:08Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-19",
+   "date_julian": "1894-12-07",
+   "lmt_start": "14:28",
+   "lmt_mid": "15:16",
+   "lmt_end": "16:04",
+   "az": 224.6,
+   "alt": 5.08,
+   "sun_alt": 5.1,
+   "phase": 272.1,
+   "illum": 0.48,
+   "minutes": 98,
+   "ut_mid": "1894-12-19T15:08Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-22",
+   "date_julian": "1894-12-10",
+   "lmt_start": "14:30",
+   "lmt_mid": "15:18",
+   "lmt_end": "16:06",
+   "az": 224.7,
+   "alt": 5.01,
+   "sun_alt": 5.0,
+   "phase": 308.7,
+   "illum": 0.19,
+   "minutes": 98,
+   "ut_mid": "1894-12-22T15:10Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-23",
+   "date_julian": "1894-12-11",
+   "lmt_start": "14:30",
+   "lmt_mid": "15:18",
+   "lmt_end": "16:06",
+   "az": 224.6,
+   "alt": 5.07,
+   "sun_alt": 5.1,
+   "phase": 320.5,
+   "illum": 0.11,
+   "minutes": 98,
+   "ut_mid": "1894-12-23T15:10Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-12-26",
+   "date_julian": "1894-12-14",
+   "lmt_start": "14:34",
+   "lmt_mid": "15:22",
+   "lmt_end": "16:08",
+   "az": 225.1,
+   "alt": 4.86,
+   "sun_alt": 4.9,
+   "phase": 354.8,
+   "illum": 0.0,
+   "minutes": 96,
+   "ut_mid": "1894-12-26T15:14Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-19",
+   "date_julian": "1894-03-07",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:12",
+   "az": 264.5,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 155.9,
+   "illum": 0.96,
+   "minutes": 68,
+   "ut_mid": "1894-03-19T17:32Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-20",
+   "date_julian": "1894-03-08",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:14",
+   "az": 265.2,
+   "alt": 4.36,
+   "sun_alt": 4.4,
+   "phase": 169.0,
+   "illum": 0.99,
+   "minutes": 68,
+   "ut_mid": "1894-03-20T17:34Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-21",
+   "date_julian": "1894-03-09",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:16",
+   "az": 265.5,
+   "alt": 4.6,
+   "sun_alt": 4.6,
+   "phase": 181.8,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1894-03-21T17:34Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-22",
+   "date_julian": "1894-03-10",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:16",
+   "az": 266.2,
+   "alt": 4.53,
+   "sun_alt": 4.5,
+   "phase": 194.3,
+   "illum": 0.98,
+   "minutes": 68,
+   "ut_mid": "1894-03-22T17:36Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-23",
+   "date_julian": "1894-03-11",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:18",
+   "az": 266.9,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 206.5,
+   "illum": 0.95,
+   "minutes": 68,
+   "ut_mid": "1894-03-23T17:38Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-24",
+   "date_julian": "1894-03-12",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:20",
+   "az": 267.6,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 218.4,
+   "illum": 0.89,
+   "minutes": 68,
+   "ut_mid": "1894-03-24T17:40Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-25",
+   "date_julian": "1894-03-13",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:22",
+   "az": 268.3,
+   "alt": 4.31,
+   "sun_alt": 4.3,
+   "phase": 230.0,
+   "illum": 0.82,
+   "minutes": 68,
+   "ut_mid": "1894-03-25T17:42Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-26",
+   "date_julian": "1894-03-14",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:22",
+   "az": 268.6,
+   "alt": 4.55,
+   "sun_alt": 4.5,
+   "phase": 241.3,
+   "illum": 0.74,
+   "minutes": 68,
+   "ut_mid": "1894-03-26T17:42Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-27",
+   "date_julian": "1894-03-15",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:24",
+   "az": 269.3,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 252.4,
+   "illum": 0.65,
+   "minutes": 68,
+   "ut_mid": "1894-03-27T17:44Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-28",
+   "date_julian": "1894-03-16",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:54",
+   "lmt_end": "18:26",
+   "az": 270.0,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 263.3,
+   "illum": 0.56,
+   "minutes": 68,
+   "ut_mid": "1894-03-28T17:46Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-29",
+   "date_julian": "1894-03-17",
+   "lmt_start": "17:22",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:28",
+   "az": 270.7,
+   "alt": 4.31,
+   "sun_alt": 4.3,
+   "phase": 274.2,
+   "illum": 0.46,
+   "minutes": 68,
+   "ut_mid": "1894-03-29T17:48Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-30",
+   "date_julian": "1894-03-18",
+   "lmt_start": "17:22",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:30",
+   "az": 271.0,
+   "alt": 4.55,
+   "sun_alt": 4.6,
+   "phase": 285.2,
+   "illum": 0.37,
+   "minutes": 70,
+   "ut_mid": "1894-03-30T17:48Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-03-31",
+   "date_julian": "1894-03-19",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:30",
+   "az": 271.7,
+   "alt": 4.47,
+   "sun_alt": 4.5,
+   "phase": 296.2,
+   "illum": 0.28,
+   "minutes": 68,
+   "ut_mid": "1894-03-31T17:50Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1894-10-25",
+   "date_julian": "1894-10-13",
+   "lmt_start": "15:40",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:52",
+   "az": 245.3,
+   "alt": 4.64,
+   "sun_alt": 4.6,
+   "phase": 320.9,
+   "illum": 0.11,
+   "minutes": 74,
+   "ut_mid": "1894-10-25T16:08Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-26",
+   "date_julian": "1894-10-14",
+   "lmt_start": "15:36",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:50",
+   "az": 244.7,
+   "alt": 4.65,
+   "sun_alt": 4.6,
+   "phase": 333.8,
+   "illum": 0.05,
+   "minutes": 76,
+   "ut_mid": "1894-10-26T16:06Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-27",
+   "date_julian": "1894-10-15",
+   "lmt_start": "15:34",
+   "lmt_mid": "16:12",
+   "lmt_end": "16:48",
+   "az": 244.2,
+   "alt": 4.66,
+   "sun_alt": 4.7,
+   "phase": 346.5,
+   "illum": 0.01,
+   "minutes": 76,
+   "ut_mid": "1894-10-27T16:04Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-23",
+   "date_julian": "1894-10-11",
+   "lmt_start": "15:44",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:56",
+   "az": 246.5,
+   "alt": 4.63,
+   "sun_alt": 4.6,
+   "phase": 294.9,
+   "illum": 0.29,
+   "minutes": 74,
+   "ut_mid": "1894-10-23T16:12Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-24",
+   "date_julian": "1894-10-12",
+   "lmt_start": "15:42",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:54",
+   "az": 245.9,
+   "alt": 4.63,
+   "sun_alt": 4.6,
+   "phase": 307.9,
+   "illum": 0.19,
+   "minutes": 74,
+   "ut_mid": "1894-10-24T16:10Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-28",
+   "date_julian": "1894-10-16",
+   "lmt_start": "15:32",
+   "lmt_mid": "16:10",
+   "lmt_end": "16:46",
+   "az": 243.6,
+   "alt": 4.67,
+   "sun_alt": 4.7,
+   "phase": 359.0,
+   "illum": 0.0,
+   "minutes": 76,
+   "ut_mid": "1894-10-28T16:02Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-22",
+   "date_julian": "1894-10-10",
+   "lmt_start": "15:46",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:58",
+   "az": 247.0,
+   "alt": 4.63,
+   "sun_alt": 4.6,
+   "phase": 281.7,
+   "illum": 0.4,
+   "minutes": 74,
+   "ut_mid": "1894-10-22T16:14Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-21",
+   "date_julian": "1894-10-09",
+   "lmt_start": "15:48",
+   "lmt_mid": "16:24",
+   "lmt_end": "17:00",
+   "az": 247.6,
+   "alt": 4.63,
+   "sun_alt": 4.6,
+   "phase": 268.5,
+   "illum": 0.51,
+   "minutes": 74,
+   "ut_mid": "1894-10-21T16:16Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-29",
+   "date_julian": "1894-10-17",
+   "lmt_start": "15:30",
+   "lmt_mid": "16:08",
+   "lmt_end": "16:44",
+   "az": 243.0,
+   "alt": 4.69,
+   "sun_alt": 4.7,
+   "phase": 11.3,
+   "illum": 0.01,
+   "minutes": 76,
+   "ut_mid": "1894-10-29T16:00Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-30",
+   "date_julian": "1894-10-18",
+   "lmt_start": "15:28",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:44",
+   "az": 242.4,
+   "alt": 4.71,
+   "sun_alt": 4.7,
+   "phase": 23.2,
+   "illum": 0.04,
+   "minutes": 78,
+   "ut_mid": "1894-10-30T15:58Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-20",
+   "date_julian": "1894-10-08",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:26",
+   "lmt_end": "17:02",
+   "az": 248.2,
+   "alt": 4.63,
+   "sun_alt": 4.6,
+   "phase": 255.4,
+   "illum": 0.63,
+   "minutes": 74,
+   "ut_mid": "1894-10-20T16:18Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-31",
+   "date_julian": "1894-10-19",
+   "lmt_start": "15:26",
+   "lmt_mid": "16:04",
+   "lmt_end": "16:42",
+   "az": 241.8,
+   "alt": 4.73,
+   "sun_alt": 4.7,
+   "phase": 34.9,
+   "illum": 0.09,
+   "minutes": 78,
+   "ut_mid": "1894-10-31T15:56Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-19",
+   "date_julian": "1894-10-07",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:28",
+   "lmt_end": "17:04",
+   "az": 248.8,
+   "alt": 4.64,
+   "sun_alt": 4.6,
+   "phase": 242.3,
+   "illum": 0.73,
+   "minutes": 74,
+   "ut_mid": "1894-10-19T16:20Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-18",
+   "date_julian": "1894-10-06",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:30",
+   "lmt_end": "17:06",
+   "az": 249.4,
+   "alt": 4.65,
+   "sun_alt": 4.6,
+   "phase": 229.3,
+   "illum": 0.83,
+   "minutes": 74,
+   "ut_mid": "1894-10-18T16:22Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-01",
+   "date_julian": "1894-10-20",
+   "lmt_start": "15:24",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:40",
+   "az": 241.3,
+   "alt": 4.75,
+   "sun_alt": 4.8,
+   "phase": 46.4,
+   "illum": 0.15,
+   "minutes": 78,
+   "ut_mid": "1894-11-01T15:54Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-02",
+   "date_julian": "1894-10-21",
+   "lmt_start": "15:22",
+   "lmt_mid": "16:00",
+   "lmt_end": "16:38",
+   "az": 240.7,
+   "alt": 4.78,
+   "sun_alt": 4.8,
+   "phase": 57.5,
+   "illum": 0.23,
+   "minutes": 78,
+   "ut_mid": "1894-11-02T15:52Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-17",
+   "date_julian": "1894-10-05",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:06",
+   "az": 249.9,
+   "alt": 4.65,
+   "sun_alt": 4.7,
+   "phase": 216.4,
+   "illum": 0.9,
+   "minutes": 72,
+   "ut_mid": "1894-10-17T16:24Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-03",
+   "date_julian": "1894-10-22",
+   "lmt_start": "15:20",
+   "lmt_mid": "15:58",
+   "lmt_end": "16:36",
+   "az": 240.1,
+   "alt": 4.81,
+   "sun_alt": 4.8,
+   "phase": 68.5,
+   "illum": 0.32,
+   "minutes": 78,
+   "ut_mid": "1894-11-03T15:50Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-04",
+   "date_julian": "1894-10-23",
+   "lmt_start": "15:18",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:34",
+   "az": 239.5,
+   "alt": 4.84,
+   "sun_alt": 4.8,
+   "phase": 79.4,
+   "illum": 0.41,
+   "minutes": 78,
+   "ut_mid": "1894-11-04T15:48Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-16",
+   "date_julian": "1894-10-04",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:08",
+   "az": 250.5,
+   "alt": 4.67,
+   "sun_alt": 4.7,
+   "phase": 203.6,
+   "illum": 0.96,
+   "minutes": 72,
+   "ut_mid": "1894-10-16T16:26Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-05",
+   "date_julian": "1894-10-24",
+   "lmt_start": "15:16",
+   "lmt_mid": "15:56",
+   "lmt_end": "16:34",
+   "az": 239.4,
+   "alt": 4.61,
+   "sun_alt": 4.6,
+   "phase": 90.2,
+   "illum": 0.5,
+   "minutes": 80,
+   "ut_mid": "1894-11-05T15:48Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-15",
+   "date_julian": "1894-10-03",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:36",
+   "lmt_end": "17:10",
+   "az": 251.1,
+   "alt": 4.68,
+   "sun_alt": 4.7,
+   "phase": 191.1,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1894-10-15T16:28Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-14",
+   "date_julian": "1894-10-02",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:38",
+   "lmt_end": "17:12",
+   "az": 251.7,
+   "alt": 4.69,
+   "sun_alt": 4.7,
+   "phase": 178.9,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1894-10-14T16:30Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-06",
+   "date_julian": "1894-10-25",
+   "lmt_start": "15:14",
+   "lmt_mid": "15:54",
+   "lmt_end": "16:32",
+   "az": 238.8,
+   "alt": 4.65,
+   "sun_alt": 4.6,
+   "phase": 101.1,
+   "illum": 0.6,
+   "minutes": 80,
+   "ut_mid": "1894-11-06T15:46Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-13",
+   "date_julian": "1894-10-01",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:40",
+   "lmt_end": "17:14",
+   "az": 252.2,
+   "alt": 4.71,
+   "sun_alt": 4.7,
+   "phase": 166.9,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1894-10-13T16:32Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-07",
+   "date_julian": "1894-10-26",
+   "lmt_start": "15:12",
+   "lmt_mid": "15:52",
+   "lmt_end": "16:30",
+   "az": 238.2,
+   "alt": 4.69,
+   "sun_alt": 4.7,
+   "phase": 112.1,
+   "illum": 0.69,
+   "minutes": 80,
+   "ut_mid": "1894-11-07T15:44Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-08",
+   "date_julian": "1894-10-27",
+   "lmt_start": "15:10",
+   "lmt_mid": "15:50",
+   "lmt_end": "16:28",
+   "az": 237.6,
+   "alt": 4.74,
+   "sun_alt": 4.7,
+   "phase": 123.3,
+   "illum": 0.77,
+   "minutes": 80,
+   "ut_mid": "1894-11-08T15:42Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-12",
+   "date_julian": "1894-09-30",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:42",
+   "lmt_end": "17:16",
+   "az": 252.8,
+   "alt": 4.72,
+   "sun_alt": 4.7,
+   "phase": 155.3,
+   "illum": 0.95,
+   "minutes": 70,
+   "ut_mid": "1894-10-12T16:34Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-09",
+   "date_julian": "1894-10-28",
+   "lmt_start": "15:08",
+   "lmt_mid": "15:48",
+   "lmt_end": "16:28",
+   "az": 237.1,
+   "alt": 4.79,
+   "sun_alt": 4.8,
+   "phase": 134.8,
+   "illum": 0.85,
+   "minutes": 82,
+   "ut_mid": "1894-11-09T15:40Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-10",
+   "date_julian": "1894-10-29",
+   "lmt_start": "15:06",
+   "lmt_mid": "15:46",
+   "lmt_end": "16:26",
+   "az": 236.5,
+   "alt": 4.84,
+   "sun_alt": 4.8,
+   "phase": 146.6,
+   "illum": 0.92,
+   "minutes": 82,
+   "ut_mid": "1894-11-10T15:38Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-11",
+   "date_julian": "1894-09-29",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:44",
+   "lmt_end": "17:18",
+   "az": 253.4,
+   "alt": 4.74,
+   "sun_alt": 4.7,
+   "phase": 143.8,
+   "illum": 0.9,
+   "minutes": 70,
+   "ut_mid": "1894-10-11T16:36Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-11",
+   "date_julian": "1894-10-30",
+   "lmt_start": "15:04",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:24",
+   "az": 235.9,
+   "alt": 4.9,
+   "sun_alt": 4.9,
+   "phase": 158.7,
+   "illum": 0.97,
+   "minutes": 82,
+   "ut_mid": "1894-11-11T15:36Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-10",
+   "date_julian": "1894-09-28",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:22",
+   "az": 254.4,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 132.7,
+   "illum": 0.84,
+   "minutes": 72,
+   "ut_mid": "1894-10-10T16:40Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-12",
+   "date_julian": "1894-10-31",
+   "lmt_start": "15:02",
+   "lmt_mid": "15:44",
+   "lmt_end": "16:24",
+   "az": 235.7,
+   "alt": 4.7,
+   "sun_alt": 4.7,
+   "phase": 171.3,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1894-11-12T15:36Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-08",
+   "date_julian": "1894-09-26",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:26",
+   "az": 255.5,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 110.8,
+   "illum": 0.68,
+   "minutes": 72,
+   "ut_mid": "1894-10-08T16:44Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-09",
+   "date_julian": "1894-09-27",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:24",
+   "az": 254.9,
+   "alt": 4.48,
+   "sun_alt": 4.5,
+   "phase": 121.7,
+   "illum": 0.76,
+   "minutes": 72,
+   "ut_mid": "1894-10-09T16:42Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-13",
+   "date_julian": "1894-11-01",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:42",
+   "lmt_end": "16:22",
+   "az": 235.2,
+   "alt": 4.76,
+   "sun_alt": 4.8,
+   "phase": 184.2,
+   "illum": 1.0,
+   "minutes": 84,
+   "ut_mid": "1894-11-13T15:34Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-14",
+   "date_julian": "1894-11-02",
+   "lmt_start": "15:00",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:20",
+   "az": 234.6,
+   "alt": 4.83,
+   "sun_alt": 4.8,
+   "phase": 197.4,
+   "illum": 0.98,
+   "minutes": 82,
+   "ut_mid": "1894-11-14T15:32Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-07",
+   "date_julian": "1894-09-25",
+   "lmt_start": "16:20",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:28",
+   "az": 256.1,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 99.9,
+   "illum": 0.59,
+   "minutes": 70,
+   "ut_mid": "1894-10-07T16:46Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-15",
+   "date_julian": "1894-11-03",
+   "lmt_start": "14:58",
+   "lmt_mid": "15:40",
+   "lmt_end": "16:20",
+   "az": 234.4,
+   "alt": 4.65,
+   "sun_alt": 4.6,
+   "phase": 210.8,
+   "illum": 0.93,
+   "minutes": 84,
+   "ut_mid": "1894-11-15T15:32Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-16",
+   "date_julian": "1894-11-04",
+   "lmt_start": "14:56",
+   "lmt_mid": "15:38",
+   "lmt_end": "16:18",
+   "az": 233.8,
+   "alt": 4.73,
+   "sun_alt": 4.7,
+   "phase": 224.2,
+   "illum": 0.86,
+   "minutes": 84,
+   "ut_mid": "1894-11-16T15:30Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-06",
+   "date_julian": "1894-09-24",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:30",
+   "az": 256.6,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 89.0,
+   "illum": 0.49,
+   "minutes": 70,
+   "ut_mid": "1894-10-06T16:48Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-17",
+   "date_julian": "1894-11-05",
+   "lmt_start": "14:54",
+   "lmt_mid": "15:36",
+   "lmt_end": "16:18",
+   "az": 233.3,
+   "alt": 4.81,
+   "sun_alt": 4.8,
+   "phase": 237.7,
+   "illum": 0.77,
+   "minutes": 86,
+   "ut_mid": "1894-11-17T15:28Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-18",
+   "date_julian": "1894-11-06",
+   "lmt_start": "14:52",
+   "lmt_mid": "15:34",
+   "lmt_end": "16:16",
+   "az": 232.7,
+   "alt": 4.89,
+   "sun_alt": 4.9,
+   "phase": 251.0,
+   "illum": 0.66,
+   "minutes": 86,
+   "ut_mid": "1894-11-18T15:26Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-05",
+   "date_julian": "1894-09-23",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:32",
+   "az": 257.2,
+   "alt": 4.57,
+   "sun_alt": 4.6,
+   "phase": 78.0,
+   "illum": 0.4,
+   "minutes": 70,
+   "ut_mid": "1894-10-05T16:50Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-19",
+   "date_julian": "1894-11-07",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:32",
+   "lmt_end": "16:14",
+   "az": 232.1,
+   "alt": 4.98,
+   "sun_alt": 5.0,
+   "phase": 264.2,
+   "illum": 0.55,
+   "minutes": 86,
+   "ut_mid": "1894-11-19T15:24Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-04",
+   "date_julian": "1894-09-22",
+   "lmt_start": "16:26",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:34",
+   "az": 257.8,
+   "alt": 4.59,
+   "sun_alt": 4.6,
+   "phase": 66.8,
+   "illum": 0.3,
+   "minutes": 70,
+   "ut_mid": "1894-10-04T16:52Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-20",
+   "date_julian": "1894-11-08",
+   "lmt_start": "14:50",
+   "lmt_mid": "15:32",
+   "lmt_end": "16:14",
+   "az": 232.0,
+   "alt": 4.83,
+   "sun_alt": 4.8,
+   "phase": 277.2,
+   "illum": 0.44,
+   "minutes": 86,
+   "ut_mid": "1894-11-20T15:24Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-21",
+   "date_julian": "1894-11-09",
+   "lmt_start": "14:48",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:12",
+   "az": 231.4,
+   "alt": 4.93,
+   "sun_alt": 4.9,
+   "phase": 290.0,
+   "illum": 0.33,
+   "minutes": 86,
+   "ut_mid": "1894-11-21T15:22Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-03",
+   "date_julian": "1894-09-21",
+   "lmt_start": "16:28",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:36",
+   "az": 258.4,
+   "alt": 4.62,
+   "sun_alt": 4.6,
+   "phase": 55.3,
+   "illum": 0.22,
+   "minutes": 70,
+   "ut_mid": "1894-10-03T16:54Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-22",
+   "date_julian": "1894-11-10",
+   "lmt_start": "14:46",
+   "lmt_mid": "15:30",
+   "lmt_end": "16:12",
+   "az": 231.2,
+   "alt": 4.79,
+   "sun_alt": 4.8,
+   "phase": 302.6,
+   "illum": 0.23,
+   "minutes": 88,
+   "ut_mid": "1894-11-22T15:22Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-23",
+   "date_julian": "1894-11-11",
+   "lmt_start": "14:44",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:12",
+   "az": 230.7,
+   "alt": 4.89,
+   "sun_alt": 4.9,
+   "phase": 315.1,
+   "illum": 0.15,
+   "minutes": 90,
+   "ut_mid": "1894-11-23T15:20Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-02",
+   "date_julian": "1894-09-20",
+   "lmt_start": "16:30",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:38",
+   "az": 258.9,
+   "alt": 4.64,
+   "sun_alt": 4.6,
+   "phase": 43.6,
+   "illum": 0.14,
+   "minutes": 70,
+   "ut_mid": "1894-10-02T16:56Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-24",
+   "date_julian": "1894-11-12",
+   "lmt_start": "14:44",
+   "lmt_mid": "15:28",
+   "lmt_end": "16:10",
+   "az": 230.5,
+   "alt": 4.76,
+   "sun_alt": 4.8,
+   "phase": 327.4,
+   "illum": 0.08,
+   "minutes": 88,
+   "ut_mid": "1894-11-24T15:20Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-10-01",
+   "date_julian": "1894-09-19",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:40",
+   "az": 259.5,
+   "alt": 4.67,
+   "sun_alt": 4.7,
+   "phase": 31.4,
+   "illum": 0.07,
+   "minutes": 70,
+   "ut_mid": "1894-10-01T16:58Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-25",
+   "date_julian": "1894-11-13",
+   "lmt_start": "14:42",
+   "lmt_mid": "15:26",
+   "lmt_end": "16:10",
+   "az": 229.9,
+   "alt": 4.88,
+   "sun_alt": 4.9,
+   "phase": 339.5,
+   "illum": 0.03,
+   "minutes": 90,
+   "ut_mid": "1894-11-25T15:18Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-26",
+   "date_julian": "1894-11-14",
+   "lmt_start": "14:40",
+   "lmt_mid": "15:24",
+   "lmt_end": "16:08",
+   "az": 229.4,
+   "alt": 5.01,
+   "sun_alt": 5.0,
+   "phase": 351.4,
+   "illum": 0.01,
+   "minutes": 90,
+   "ut_mid": "1894-11-26T15:16Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-27",
+   "date_julian": "1894-11-15",
+   "lmt_start": "14:40",
+   "lmt_mid": "15:24",
+   "lmt_end": "16:08",
+   "az": 229.2,
+   "alt": 4.9,
+   "sun_alt": 4.9,
+   "phase": 3.1,
+   "illum": 0.0,
+   "minutes": 90,
+   "ut_mid": "1894-11-27T15:16Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-09-30",
+   "date_julian": "1894-09-18",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:42",
+   "az": 260.5,
+   "alt": 4.38,
+   "sun_alt": 4.4,
+   "phase": 19.0,
+   "illum": 0.03,
+   "minutes": 68,
+   "ut_mid": "1894-09-30T17:02Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-11-28",
+   "date_julian": "1894-11-16",
+   "lmt_start": "14:38",
+   "lmt_mid": "15:24",
+   "lmt_end": "16:08",
+   "az": 229.0,
+   "alt": 4.79,
+   "sun_alt": 4.8,
+   "phase": 14.6,
+   "illum": 0.02,
+   "minutes": 92,
+   "ut_mid": "1894-11-28T15:16Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-09-29",
+   "date_julian": "1894-09-17",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:12",
+   "lmt_end": "17:44",
+   "az": 261.0,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 6.2,
+   "illum": 0.0,
+   "minutes": 68,
+   "ut_mid": "1894-09-29T17:04Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-11-29",
+   "date_julian": "1894-11-17",
+   "lmt_start": "14:38",
+   "lmt_mid": "15:22",
+   "lmt_end": "16:06",
+   "az": 228.5,
+   "alt": 4.93,
+   "sun_alt": 4.9,
+   "phase": 25.9,
+   "illum": 0.05,
+   "minutes": 90,
+   "ut_mid": "1894-11-29T15:14Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-11-30",
+   "date_julian": "1894-11-18",
+   "lmt_start": "14:36",
+   "lmt_mid": "15:22",
+   "lmt_end": "16:06",
+   "az": 228.3,
+   "alt": 4.84,
+   "sun_alt": 4.8,
+   "phase": 37.0,
+   "illum": 0.1,
+   "minutes": 92,
+   "ut_mid": "1894-11-30T15:14Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-09-28",
+   "date_julian": "1894-09-16",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:46",
+   "az": 261.6,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 353.1,
+   "illum": 0.0,
+   "minutes": 68,
+   "ut_mid": "1894-09-28T17:06Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-27",
+   "date_julian": "1894-09-15",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:48",
+   "az": 262.2,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 339.7,
+   "illum": 0.03,
+   "minutes": 68,
+   "ut_mid": "1894-09-27T17:08Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-26",
+   "date_julian": "1894-09-14",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:50",
+   "az": 262.8,
+   "alt": 4.49,
+   "sun_alt": 4.5,
+   "phase": 326.2,
+   "illum": 0.08,
+   "minutes": 68,
+   "ut_mid": "1894-09-26T17:10Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-25",
+   "date_julian": "1894-09-13",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:52",
+   "az": 263.3,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 312.7,
+   "illum": 0.16,
+   "minutes": 68,
+   "ut_mid": "1894-09-25T17:12Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-24",
+   "date_julian": "1894-09-12",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:54",
+   "az": 263.9,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 299.2,
+   "illum": 0.26,
+   "minutes": 68,
+   "ut_mid": "1894-09-24T17:14Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-23",
+   "date_julian": "1894-09-11",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:56",
+   "az": 264.5,
+   "alt": 4.57,
+   "sun_alt": 4.6,
+   "phase": 285.8,
+   "illum": 0.36,
+   "minutes": 68,
+   "ut_mid": "1894-09-23T17:16Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-22",
+   "date_julian": "1894-09-10",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:28",
+   "lmt_end": "18:00",
+   "az": 265.4,
+   "alt": 4.28,
+   "sun_alt": 4.3,
+   "phase": 272.6,
+   "illum": 0.48,
+   "minutes": 68,
+   "ut_mid": "1894-09-22T17:20Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-21",
+   "date_julian": "1894-09-09",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:30",
+   "lmt_end": "18:02",
+   "az": 266.0,
+   "alt": 4.31,
+   "sun_alt": 4.3,
+   "phase": 259.6,
+   "illum": 0.59,
+   "minutes": 68,
+   "ut_mid": "1894-09-21T17:22Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-20",
+   "date_julian": "1894-09-08",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:32",
+   "lmt_end": "18:04",
+   "az": 266.6,
+   "alt": 4.34,
+   "sun_alt": 4.3,
+   "phase": 246.8,
+   "illum": 0.7,
+   "minutes": 68,
+   "ut_mid": "1894-09-20T17:24Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-19",
+   "date_julian": "1894-09-07",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:06",
+   "az": 267.1,
+   "alt": 4.36,
+   "sun_alt": 4.4,
+   "phase": 234.3,
+   "illum": 0.79,
+   "minutes": 68,
+   "ut_mid": "1894-09-19T17:26Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-18",
+   "date_julian": "1894-09-06",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:08",
+   "az": 267.7,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 222.0,
+   "illum": 0.87,
+   "minutes": 68,
+   "ut_mid": "1894-09-18T17:28Z",
+   "fit": 0.54,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-17",
+   "date_julian": "1894-09-05",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:10",
+   "az": 268.3,
+   "alt": 4.41,
+   "sun_alt": 4.4,
+   "phase": 209.9,
+   "illum": 0.93,
+   "minutes": 68,
+   "ut_mid": "1894-09-17T17:30Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-16",
+   "date_julian": "1894-09-04",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:12",
+   "az": 268.8,
+   "alt": 4.44,
+   "sun_alt": 4.4,
+   "phase": 198.0,
+   "illum": 0.98,
+   "minutes": 68,
+   "ut_mid": "1894-09-16T17:32Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-15",
+   "date_julian": "1894-09-03",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:14",
+   "az": 269.4,
+   "alt": 4.46,
+   "sun_alt": 4.5,
+   "phase": 186.3,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1894-09-15T17:34Z",
+   "fit": 0.59,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-14",
+   "date_julian": "1894-09-02",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:16",
+   "az": 269.9,
+   "alt": 4.48,
+   "sun_alt": 4.5,
+   "phase": 174.9,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1894-09-14T17:36Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-13",
+   "date_julian": "1894-09-01",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:18",
+   "az": 270.5,
+   "alt": 4.5,
+   "sun_alt": 4.5,
+   "phase": 163.6,
+   "illum": 0.98,
+   "minutes": 68,
+   "ut_mid": "1894-09-13T17:38Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-12",
+   "date_julian": "1894-08-31",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:20",
+   "az": 271.1,
+   "alt": 4.52,
+   "sun_alt": 4.5,
+   "phase": 152.5,
+   "illum": 0.94,
+   "minutes": 68,
+   "ut_mid": "1894-09-12T17:40Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-11",
+   "date_julian": "1894-08-30",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:22",
+   "az": 271.6,
+   "alt": 4.54,
+   "sun_alt": 4.5,
+   "phase": 141.5,
+   "illum": 0.89,
+   "minutes": 66,
+   "ut_mid": "1894-09-11T17:42Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-01",
+   "date_julian": "1894-03-20",
+   "lmt_start": "17:26",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:32",
+   "az": 272.4,
+   "alt": 4.39,
+   "sun_alt": 4.4,
+   "phase": 307.4,
+   "illum": 0.2,
+   "minutes": 68,
+   "ut_mid": "1894-04-01T17:52Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-09-10",
+   "date_julian": "1894-08-29",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:54",
+   "lmt_end": "18:26",
+   "az": 272.6,
+   "alt": 4.25,
+   "sun_alt": 4.2,
+   "phase": 130.6,
+   "illum": 0.83,
+   "minutes": 68,
+   "ut_mid": "1894-09-10T17:46Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-02",
+   "date_julian": "1894-03-21",
+   "lmt_start": "17:28",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:34",
+   "az": 273.1,
+   "alt": 4.31,
+   "sun_alt": 4.3,
+   "phase": 318.8,
+   "illum": 0.12,
+   "minutes": 68,
+   "ut_mid": "1894-04-02T17:54Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-09-09",
+   "date_julian": "1894-08-28",
+   "lmt_start": "17:22",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:28",
+   "az": 273.1,
+   "alt": 4.26,
+   "sun_alt": 4.3,
+   "phase": 119.7,
+   "illum": 0.75,
+   "minutes": 68,
+   "ut_mid": "1894-09-09T17:48Z",
+   "fit": 0.67,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-03",
+   "date_julian": "1894-03-22",
+   "lmt_start": "17:28",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:36",
+   "az": 273.4,
+   "alt": 4.55,
+   "sun_alt": 4.5,
+   "phase": 330.5,
+   "illum": 0.06,
+   "minutes": 70,
+   "ut_mid": "1894-04-03T17:54Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-09-08",
+   "date_julian": "1894-08-27",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:30",
+   "az": 273.7,
+   "alt": 4.28,
+   "sun_alt": 4.3,
+   "phase": 108.8,
+   "illum": 0.66,
+   "minutes": 68,
+   "ut_mid": "1894-09-08T17:50Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-04",
+   "date_julian": "1894-03-23",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:34",
+   "az": 273.7,
+   "alt": 4.78,
+   "sun_alt": 4.8,
+   "phase": 342.5,
+   "illum": 0.02,
+   "minutes": 66,
+   "ut_mid": "1894-04-04T17:54Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-09-06",
+   "date_julian": "1894-08-25",
+   "lmt_start": "17:28",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:28",
+   "az": 274.1,
+   "alt": 4.94,
+   "sun_alt": 4.9,
+   "phase": 86.6,
+   "illum": 0.47,
+   "minutes": 62,
+   "ut_mid": "1894-09-06T17:50Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-07",
+   "date_julian": "1894-08-26",
+   "lmt_start": "17:26",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:30",
+   "az": 273.9,
+   "alt": 4.61,
+   "sun_alt": 4.6,
+   "phase": 97.8,
+   "illum": 0.57,
+   "minutes": 66,
+   "ut_mid": "1894-09-07T17:50Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-05",
+   "date_julian": "1894-03-24",
+   "lmt_start": "17:32",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:32",
+   "az": 274.0,
+   "alt": 5.01,
+   "sun_alt": 5.0,
+   "phase": 354.7,
+   "illum": 0.0,
+   "minutes": 62,
+   "ut_mid": "1894-04-05T17:54Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-04-06",
+   "date_julian": "1894-03-25",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:32",
+   "az": 274.7,
+   "alt": 4.93,
+   "sun_alt": 4.9,
+   "phase": 7.4,
+   "illum": 0.0,
+   "minutes": 60,
+   "ut_mid": "1894-04-06T17:56Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-09-05",
+   "date_julian": "1894-08-24",
+   "lmt_start": "17:30",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:28",
+   "az": 274.6,
+   "alt": 4.95,
+   "sun_alt": 4.9,
+   "phase": 75.2,
+   "illum": 0.37,
+   "minutes": 60,
+   "ut_mid": "1894-09-05T17:52Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-04",
+   "date_julian": "1894-08-23",
+   "lmt_start": "17:32",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:26",
+   "az": 274.8,
+   "alt": 5.27,
+   "sun_alt": 5.3,
+   "phase": 63.5,
+   "illum": 0.28,
+   "minutes": 56,
+   "ut_mid": "1894-09-04T17:52Z",
+   "fit": 0.74,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-07",
+   "date_julian": "1894-03-26",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:30",
+   "az": 274.6,
+   "alt": 5.48,
+   "sun_alt": 5.5,
+   "phase": 20.2,
+   "illum": 0.03,
+   "minutes": 58,
+   "ut_mid": "1894-04-07T17:54Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-04-08",
+   "date_julian": "1894-03-27",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:28",
+   "az": 274.9,
+   "alt": 5.71,
+   "sun_alt": 5.7,
+   "phase": 33.2,
+   "illum": 0.08,
+   "minutes": 54,
+   "ut_mid": "1894-04-08T17:54Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-09-03",
+   "date_julian": "1894-08-22",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:26",
+   "az": 275.0,
+   "alt": 5.6,
+   "sun_alt": 5.6,
+   "phase": 51.3,
+   "illum": 0.19,
+   "minutes": 54,
+   "ut_mid": "1894-09-03T17:52Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-09-02",
+   "date_julian": "1894-08-21",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:24",
+   "az": 275.2,
+   "alt": 5.92,
+   "sun_alt": 5.9,
+   "phase": 38.8,
+   "illum": 0.11,
+   "minutes": 50,
+   "ut_mid": "1894-09-02T17:52Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-09",
+   "date_julian": "1894-03-28",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:26",
+   "az": 275.2,
+   "alt": 5.94,
+   "sun_alt": 5.9,
+   "phase": 46.5,
+   "illum": 0.16,
+   "minutes": 50,
+   "ut_mid": "1894-04-09T17:54Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-04-10",
+   "date_julian": "1894-03-29",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:26",
+   "az": 275.9,
+   "alt": 5.85,
+   "sun_alt": 5.9,
+   "phase": 59.8,
+   "illum": 0.25,
+   "minutes": 48,
+   "ut_mid": "1894-04-10T17:56Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-09-01",
+   "date_julian": "1894-08-20",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:24",
+   "az": 275.7,
+   "alt": 5.92,
+   "sun_alt": 5.9,
+   "phase": 25.8,
+   "illum": 0.05,
+   "minutes": 48,
+   "ut_mid": "1894-09-01T17:54Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-11",
+   "date_julian": "1894-03-30",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:24",
+   "az": 275.8,
+   "alt": 6.4,
+   "sun_alt": 6.4,
+   "phase": 73.1,
+   "illum": 0.35,
+   "minutes": 46,
+   "ut_mid": "1894-04-11T17:54Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-31",
+   "date_julian": "1894-08-19",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:22",
+   "az": 275.9,
+   "alt": 6.24,
+   "sun_alt": 6.2,
+   "phase": 12.5,
+   "illum": 0.01,
+   "minutes": 44,
+   "ut_mid": "1894-08-31T17:54Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-12",
+   "date_julian": "1894-03-31",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:22",
+   "az": 276.1,
+   "alt": 6.63,
+   "sun_alt": 6.6,
+   "phase": 86.3,
+   "illum": 0.47,
+   "minutes": 42,
+   "ut_mid": "1894-04-12T17:54Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-30",
+   "date_julian": "1894-08-18",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:22",
+   "az": 276.1,
+   "alt": 6.56,
+   "sun_alt": 6.6,
+   "phase": 358.8,
+   "illum": 0.0,
+   "minutes": 42,
+   "ut_mid": "1894-08-30T17:54Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-13",
+   "date_julian": "1894-04-01",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:20",
+   "az": 276.3,
+   "alt": 6.86,
+   "sun_alt": 6.9,
+   "phase": 99.5,
+   "illum": 0.58,
+   "minutes": 38,
+   "ut_mid": "1894-04-13T17:54Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-28",
+   "date_julian": "1894-08-16",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:20",
+   "az": 276.8,
+   "alt": 6.87,
+   "sun_alt": 6.9,
+   "phase": 330.9,
+   "illum": 0.06,
+   "minutes": 36,
+   "ut_mid": "1894-08-28T17:56Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-29",
+   "date_julian": "1894-08-17",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:20",
+   "az": 276.3,
+   "alt": 6.87,
+   "sun_alt": 6.9,
+   "phase": 344.8,
+   "illum": 0.02,
+   "minutes": 38,
+   "ut_mid": "1894-08-29T17:54Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-14",
+   "date_julian": "1894-04-02",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:18",
+   "az": 276.6,
+   "alt": 7.09,
+   "sun_alt": 7.1,
+   "phase": 112.6,
+   "illum": 0.69,
+   "minutes": 36,
+   "ut_mid": "1894-04-14T17:54Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-04-15",
+   "date_julian": "1894-04-03",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:18",
+   "az": 276.9,
+   "alt": 7.31,
+   "sun_alt": 7.3,
+   "phase": 125.6,
+   "illum": 0.79,
+   "minutes": 34,
+   "ut_mid": "1894-04-15T17:54Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-27",
+   "date_julian": "1894-08-15",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:20",
+   "az": 277.0,
+   "alt": 7.18,
+   "sun_alt": 7.2,
+   "phase": 316.9,
+   "illum": 0.13,
+   "minutes": 34,
+   "ut_mid": "1894-08-27T17:56Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-16",
+   "date_julian": "1894-04-04",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:16",
+   "az": 277.2,
+   "alt": 7.54,
+   "sun_alt": 7.5,
+   "phase": 138.3,
+   "illum": 0.87,
+   "minutes": 30,
+   "ut_mid": "1894-04-16T17:54Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-26",
+   "date_julian": "1894-08-14",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:18",
+   "az": 277.2,
+   "alt": 7.48,
+   "sun_alt": 7.5,
+   "phase": 303.2,
+   "illum": 0.23,
+   "minutes": 30,
+   "ut_mid": "1894-08-26T17:56Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-17",
+   "date_julian": "1894-04-05",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:14",
+   "az": 277.5,
+   "alt": 7.76,
+   "sun_alt": 7.8,
+   "phase": 150.9,
+   "illum": 0.94,
+   "minutes": 26,
+   "ut_mid": "1894-04-17T17:54Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-25",
+   "date_julian": "1894-08-13",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:18",
+   "az": 277.7,
+   "alt": 7.47,
+   "sun_alt": 7.5,
+   "phase": 289.7,
+   "illum": 0.33,
+   "minutes": 28,
+   "ut_mid": "1894-08-25T17:58Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-18",
+   "date_julian": "1894-04-06",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:14",
+   "az": 277.7,
+   "alt": 7.98,
+   "sun_alt": 8.0,
+   "phase": 163.3,
+   "illum": 0.98,
+   "minutes": 26,
+   "ut_mid": "1894-04-18T17:54Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-24",
+   "date_julian": "1894-08-12",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:16",
+   "az": 277.9,
+   "alt": 7.77,
+   "sun_alt": 7.8,
+   "phase": 276.6,
+   "illum": 0.44,
+   "minutes": 24,
+   "ut_mid": "1894-08-24T17:58Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-19",
+   "date_julian": "1894-04-07",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:12",
+   "az": 278.0,
+   "alt": 8.2,
+   "sun_alt": 8.2,
+   "phase": 175.4,
+   "illum": 1.0,
+   "minutes": 22,
+   "ut_mid": "1894-04-19T17:54Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-23",
+   "date_julian": "1894-08-11",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:16",
+   "az": 278.1,
+   "alt": 8.06,
+   "sun_alt": 8.1,
+   "phase": 263.8,
+   "illum": 0.55,
+   "minutes": 24,
+   "ut_mid": "1894-08-23T17:58Z",
+   "fit": 0.9,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-20",
+   "date_julian": "1894-04-08",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:10",
+   "az": 278.3,
+   "alt": 8.42,
+   "sun_alt": 8.4,
+   "phase": 187.4,
+   "illum": 1.0,
+   "minutes": 18,
+   "ut_mid": "1894-04-20T17:54Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-22",
+   "date_julian": "1894-08-10",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:14",
+   "az": 278.3,
+   "alt": 8.36,
+   "sun_alt": 8.4,
+   "phase": 251.4,
+   "illum": 0.66,
+   "minutes": 20,
+   "ut_mid": "1894-08-22T17:58Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-21",
+   "date_julian": "1894-04-09",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:08",
+   "az": 278.6,
+   "alt": 8.64,
+   "sun_alt": 8.6,
+   "phase": 199.1,
+   "illum": 0.97,
+   "minutes": 16,
+   "ut_mid": "1894-04-21T17:54Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-21",
+   "date_julian": "1894-08-09",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:14",
+   "az": 278.4,
+   "alt": 8.65,
+   "sun_alt": 8.6,
+   "phase": 239.3,
+   "illum": 0.76,
+   "minutes": 18,
+   "ut_mid": "1894-08-21T17:58Z",
+   "fit": 0.93,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-22",
+   "date_julian": "1894-04-10",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:08",
+   "az": 278.8,
+   "alt": 8.86,
+   "sun_alt": 8.9,
+   "phase": 210.5,
+   "illum": 0.93,
+   "minutes": 14,
+   "ut_mid": "1894-04-22T17:54Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-20",
+   "date_julian": "1894-08-08",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:12",
+   "az": 278.6,
+   "alt": 8.93,
+   "sun_alt": 8.9,
+   "phase": 227.5,
+   "illum": 0.84,
+   "minutes": 14,
+   "ut_mid": "1894-08-20T17:58Z",
+   "fit": 0.94,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-23",
+   "date_julian": "1894-04-11",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:06",
+   "az": 279.1,
+   "alt": 9.08,
+   "sun_alt": 9.1,
+   "phase": 221.8,
+   "illum": 0.87,
+   "minutes": 10,
+   "ut_mid": "1894-04-23T17:54Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-19",
+   "date_julian": "1894-08-07",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:12",
+   "az": 279.2,
+   "alt": 8.9,
+   "sun_alt": 8.9,
+   "phase": 215.9,
+   "illum": 0.9,
+   "minutes": 12,
+   "ut_mid": "1894-08-19T18:00Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-18",
+   "date_julian": "1894-08-06",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:10",
+   "az": 279.3,
+   "alt": 9.18,
+   "sun_alt": 9.2,
+   "phase": 204.5,
+   "illum": 0.95,
+   "minutes": 8,
+   "ut_mid": "1894-08-18T18:00Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-24",
+   "date_julian": "1894-04-12",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:04",
+   "az": 279.3,
+   "alt": 9.29,
+   "sun_alt": 9.3,
+   "phase": 232.9,
+   "illum": 0.8,
+   "minutes": 8,
+   "ut_mid": "1894-04-24T17:54Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-04-25",
+   "date_julian": "1894-04-13",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:04",
+   "az": 279.6,
+   "alt": 9.51,
+   "sun_alt": 9.5,
+   "phase": 243.9,
+   "illum": 0.72,
+   "minutes": 6,
+   "ut_mid": "1894-04-25T17:54Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-17",
+   "date_julian": "1894-08-05",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:10",
+   "az": 279.5,
+   "alt": 9.45,
+   "sun_alt": 9.5,
+   "phase": 193.3,
+   "illum": 0.99,
+   "minutes": 6,
+   "ut_mid": "1894-08-17T18:00Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-04-26",
+   "date_julian": "1894-04-14",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:02",
+   "az": 279.8,
+   "alt": 9.72,
+   "sun_alt": 9.7,
+   "phase": 254.8,
+   "illum": 0.63,
+   "minutes": 2,
+   "ut_mid": "1894-04-26T17:54Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Pissarro was in Belgium from late June to early October 1894."
+   ],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter."
+   ]
+  },
+  {
+   "date": "1894-08-16",
+   "date_julian": "1894-08-04",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:08",
+   "az": 279.7,
+   "alt": 9.72,
+   "sun_alt": 9.7,
+   "phase": 182.2,
+   "illum": 1.0,
+   "minutes": 2,
+   "ut_mid": "1894-08-16T18:00Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  },
+  {
+   "date": "1894-08-15",
+   "date_julian": "1894-08-03",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:08",
+   "az": 279.9,
+   "alt": 9.99,
+   "sun_alt": 10.0,
+   "phase": 171.2,
+   "illum": 0.99,
+   "minutes": 2,
+   "ut_mid": "1894-08-15T18:00Z",
+   "fit": 1.0,
+   "clues_for": [],
+   "clues_against": [
+    "Thin snow or frost, bare trees: winter.",
+    "Pissarro was in Belgium from late June to early October 1894."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 366,
+  "expected_by_chance": 189.47,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "undatable"
+}

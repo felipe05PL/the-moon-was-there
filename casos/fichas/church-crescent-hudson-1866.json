@@ -1,0 +1,90 @@
+{
+ "id": "church-crescent-hudson-1866",
+ "title": "Crescent Moon above the Hudson River",
+ "artist": "Frederic Edwin Church",
+ "artist_dates": "1826–1900",
+ "year_text": "November 1866",
+ "museum": "Cooper Hewitt, Smithsonian Design Museum (1917-4-1092)",
+ "page_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22051",
+ "image": {
+  "local": "datos/img/church/sichndm_191741092.jpg",
+  "page": "https://collection.cooperhewitt.org/view/objects/asitem/id/22051",
+  "licence": "CC0",
+  "credit": "Cooper Hewitt, Smithsonian Design Museum, gift of Louis P. Church, 1917-4-1092"
+ },
+ "category": "site",
+ "summary": "Church wrote “Nov 1866” on this pencil sketch, and drew the young Moon over the river to the left of the Catskills. The view is from his own hill, Olana. The Moon was there on only a few evenings of that month.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "phase": "crescent_waxing",
+  "why_phase": "Small crescent lit on the right, noted before looking at title or date; his colour notes describe a sunset sky"
+ },
+ "site": {
+  "sources": [
+   {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "what_it_supports": "Shape of the real horizon"
+   },
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22051",
+    "what_it_supports": "Museum record: title, place and period"
+   }
+  ],
+  "place": "Olana, near Hudson, New York, looking south-west over the river to the Catskills",
+  "observer": {
+   "lat": 42.2178,
+   "lon": -73.8293,
+   "eye_m": 4
+  },
+  "certainty": "sure",
+  "how_identified": "Museum record; Kaaterskill High Peak and Overlook Mountain match the horizon computed from Olana"
+ },
+ "view": {
+  "size": [
+   1100,
+   750
+  ],
+  "target": {
+   "x": 337,
+   "y": 52
+  },
+  "azimuth": 221,
+  "azimuth_err": 8,
+  "altitude_range": [
+   3,
+   24
+  ],
+  "spot_checked": true,
+  "how": "Kaaterskill High Peak (253 degrees) and Overlook (236 degrees) fix the right side; the Moon lies outside them, so the margin is wide. The height depends on how much he stretched the mountains"
+ },
+ "window": {
+  "start": "1866-11-01",
+  "end": "1866-11-30",
+  "why": "Inscribed by the artist: Nov 1866",
+  "sources": [
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22051",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "“Nov 1866” written by the artist on the sheet",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/22051",
+   "supports": {
+    "after": "1866-10-31",
+    "before": "1866-12-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The Moon is drawn near the edge of the sheet, where a quick sketch is least reliable"
+ ],
+ "already_dated": null,
+ "sources": [],
+ "researched_by": "Claude Opus",
+ "source_batch": "church"
+}

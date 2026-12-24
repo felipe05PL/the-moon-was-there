@@ -1,0 +1,102 @@
+{
+ "id": "church-el-altar-moonlight-1853",
+ "title": "Mountains by Moonlight, Colombia or Ecuador",
+ "artist": "Frederic Edwin Church",
+ "artist_dates": "1826–1900",
+ "year_text": "1853",
+ "museum": "Cooper Hewitt, Smithsonian Design Museum (1917-4-337-b)",
+ "page_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22915",
+ "image": {
+  "local": "datos/img/church/sichndm_19174337b.jpg",
+  "page": "https://collection.cooperhewitt.org/view/objects/asitem/id/22915",
+  "licence": "CC0",
+  "credit": "Cooper Hewitt, Smithsonian Design Museum, gift of Louis P. Church, 1917-4-337-b"
+ },
+ "category": "shortlist",
+ "summary": "The museum does not know which mountains these are. They are El Altar in Ecuador, seen from the plain a few kilometres north-west of Riobamba. The evidence is a pencil sketch in the same collection: same snow peak on the left, same dark ridge, same patch of snow on the right, same cloud under the Moon, and Church's own note, “Splendid Moon light, El Altar”.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk_or_night",
+  "phase": "full",
+  "why_phase": "Round disc with a halo, noted before looking at title or date"
+ },
+ "site": {
+  "sources": [
+   {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "what_it_supports": "Shape of the real horizon"
+   },
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22915",
+    "what_it_supports": "Museum record: title, place and period"
+   }
+  ],
+  "place": "The plain about 4 km north-west of Riobamba, Ecuador, looking east-south-east to El Altar",
+  "observer": {
+   "lat": -1.65,
+   "lon": -78.676,
+   "eye_m": 3
+  },
+  "certainty": "probable",
+  "how_identified": "The painted ridge and the pencilled ridge were fitted separately to the real terrain from 154 possible spots around Riobamba; both choose the same spot and the same direction for the snow peak (98 degrees)"
+ },
+ "view": {
+  "size": [
+   1300,
+   850
+  ],
+  "target": {
+   "x": 715,
+   "y": 120
+  },
+  "azimuth": 110.5,
+  "azimuth_err": 8,
+  "altitude": 17,
+  "altitude_err": 7,
+  "spot_checked": true,
+  "how": "Direction from the fitted ridge. The height is loose, because Church drew the mountains taller than they are"
+ },
+ "window": {
+  "start": "1853-04-28",
+  "end": "1853-10-31",
+  "why": "His first journey to South America, April to October 1853",
+  "sources": [
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22915",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The pencil sketch of the same view, “Splendid Moon light, El Altar”, is dated September 1853 by the museum",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/22121",
+   "supports": {
+    "months": [
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "On 30 August 1853 he was drawing Cotopaxi, and on 2 September a church in Quito, some 160 km north of Riobamba",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/22121",
+   "supports": {
+    "after": "1853-09-03"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "He was in Riobamba again in July 1857. The museum places both sketches on the first journey, and we follow it",
+  "The oil may have been finished later from the pencil sketch"
+ ],
+ "already_dated": null,
+ "sources": [],
+ "researched_by": "Claude Opus",
+ "source_batch": "church",
+ "conf_cap": "shortlist",
+ "margin_changes": [
+  "24 Dec 2026, after a first computation: the azimuth margin went from 5 to 8 degrees. Church's spot was rebuilt from the outline of the mountains, not documented, so the project's wider margin applies. With 5 degrees no night of September 1853 fitted; the evening of the 15th missed by less than one degree. That is why the case is not given more than a shortlist."
+ ]
+}

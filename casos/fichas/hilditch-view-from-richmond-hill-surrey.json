@@ -1,0 +1,109 @@
+{
+ "id": "hilditch-view-from-richmond-hill-surrey",
+ "wikidata": "Q119050642",
+ "title": "View from Richmond Hill, Surrey",
+ "artist": "George Hilditch",
+ "year_text": "1840",
+ "museum": "Orleans House Gallery",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/1280/42/Q119050642.jpg",
+  "commons_file": "George Hilditch (1803-1857) - View from Richmond Hill, Surrey - LDORL , 00199 - Orleans House Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:George_Hilditch_(1803-1857)_-_View_from_Richmond_Hill,_Surrey_-_LDORL_,_00199_-_Orleans_House_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Orleans House Gallery, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "From Richmond Hill the Thames winds away towards a low evening Sun, with trees turning to autumn colour. The direction is roughly south-west, but the year is not tightly fixed.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small white-yellow Sun in a hazy evening sky with pink clouds, its glitter on the Thames below; autumn colour in the trees."
+ },
+ "source_batch": "V05-soles",
+ "site": {
+  "place": "Richmond Hill, near Terrace Walk, looking up the Thames",
+  "observer": {
+   "lat": 51.45278,
+   "lon": -0.29917,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Inscribed title at lower left and the well-known view over the river bend.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Richmond_Hill,_London",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   944,
+   652
+  ],
+  "target": {
+   "x": 449.0,
+   "y": 167.0
+  },
+  "horizon_y": 262.0,
+  "azimuth": 238,
+  "azimuth_err": 15,
+  "how": "The classic view up the Thames from the terrace: Glover's Island bears about 234 degrees from the hill and the river runs on to the south-west; the Sun stands just left of the picture centre above the far reach. No landmark could be pinned to a pixel (the river may be idealised).",
+  "altitude": 6.5,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1823-01-01",
+  "end": "1857-12-31",
+  "why": "Hilditch's working years (first exhibited 1823, died 1857); catalogued here as 1840, not verified on a museum record for this canvas.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/George_Hilditch",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Yellow and russet foliage with trees still full: early autumn.",
+   "source": null,
+   "supports": {
+    "months": [
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Inscribed at lower left 'Richmond on Thames' with a name (partly legible at this resolution).",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Date 1840 not verified; the Orleans House page found is a different view (00161)",
+  "Signature not clearly read",
+  "No landmark fitted",
+  "Popular view painted many times, partly from convention"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Richmond_Hill,_London",
+   "what_it_supports": "Coordinates and south-westerly view"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/George_Hilditch",
+   "what_it_supports": "Painter's life and Richmond views"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/9709174",
+   "what_it_supports": "Glover's Island position"
+  }
+ ],
+ "why_undatable": "The most painted view in England. The Sun stands where it does in autumn, but the year is not known.",
+ "artist_dates": "1803-1857",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

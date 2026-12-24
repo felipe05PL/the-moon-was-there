@@ -1,0 +1,120 @@
+{
+ "id": "hamilton-burning-oil-well-at-night-near-rousevi",
+ "wikidata": "Q20540550",
+ "title": "Burning Oil Well at Night, near Rouseville, Pennsylvania",
+ "artist": "James Hamilton",
+ "year_text": "1861",
+ "museum": "Smithsonian American Art Museum",
+ "page_url": "https://americanart.si.edu/collections/search/artwork/?id=9887",
+ "image": {
+  "local": "datos/img/1280/55/wa0005_10655.jpg",
+  "commons_file": "James Hamilton - Burning Oil Well at Night, near Rouseville, Pennsylvania - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_Hamilton_-_Burning_Oil_Well_at_Night,_near_Rouseville,_Pennsylvania_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Smithsonian American Art Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The painting shows a burning oil gusher near Rouseville, probably the deadly fire of 17 April 1861. The Moon can be compared with that evening, but nothing shows the painter saw it.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Sharp white full disc high at upper left inside a neat blue ring, next to the blazing gusher.",
+  "phase": "full"
+ },
+ "source_batch": "U04-viajeros",
+ "site": {
+  "place": "Buchanan farm on Oil Creek, Rouseville, Pennsylvania (the event; no evidence Hamilton was there)",
+  "observer": {
+   "lat": 41.4689,
+   "lon": -79.6909,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title and documented fire",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/relation/187831",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1191,
+   1600
+  ],
+  "target": {
+   "x": 112,
+   "y": 219
+  },
+  "horizon_y": 1260,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1861-04-17",
+  "end": "1861-04-17",
+  "why": "The Little and Merrick well exploded on the evening of 17 April 1861 (around six o'clock by one account) and burned for many hours; this assumes the painting shows that first night",
+  "sources": [
+   {
+    "url": "https://aoghs.org/tag/henry-rouse/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://hd.housedivided.dickinson.edu/node/35844",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Fire of 17 April 1861 on the Buchanan farm; it burned more than twenty hours.",
+   "source": "https://aoghs.org/tag/henry-rouse/",
+   "supports": {
+    "months": [
+     4
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "SAAM dates the painting ca. 1861; Hamilton was a Philadelphia painter.",
+   "source": "https://americanart.si.edu/collections/search/artwork/?id=9887",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Probably painted from reports, not observed",
+  "Orientation of the view unknown, so no azimuth",
+  "Moon with its ring looks like a pictorial device",
+  "Link to the 17 April fire is an inference from title and date"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://americanart.si.edu/collections/search/artwork/?id=9887",
+   "what_it_supports": "ca. 1861, subject"
+  },
+  {
+   "url": "https://aoghs.org/tag/henry-rouse/",
+   "what_it_supports": "fire date and duration"
+  },
+  {
+   "url": "https://hd.housedivided.dickinson.edu/node/35844",
+   "what_it_supports": "time of the explosion"
+  },
+  {
+   "url": "https://www.openstreetmap.org/relation/187831",
+   "what_it_supports": "coordinates of Rouseville"
+  }
+ ],
+ "why_undatable": "The well at Rouseville caught fire on 17 April 1861. That evening the real Moon was half lit, and Hamilton painted it full. We do not know that he meant that very night, so we leave it here.",
+ "artist_dates": "1819-1878",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

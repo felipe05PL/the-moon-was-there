@@ -1,0 +1,126 @@
+{
+ "id": "bradford-the-sun-sets-perce-rock-gaspe-quebec",
+ "wikidata": null,
+ "title": "The Sun Sets, Percé Rock, Gaspé, Quebec",
+ "artist": "William Bradford",
+ "year_text": "1867.0",
+ "museum": "",
+ "page_url": "https://www.artchive.com/artwork/the-sun-sets-perce-rock-gaspe-quebec-william-bradford-1867/",
+ "image": {
+  "local": "datos/img/500/15/wa0001_715.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A low Sun glows beside the great pillar of Perce Rock, seen from the beach. The geometry points to a morning view toward the east, although the title calls it a sunset.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Soft bright Sun low just right of the detached pillar, yellow sky, glitter path. The traditional title says sunset, but on this geometry the view is eastward, so it would be a sunrise."
+ },
+ "source_batch": "U03-america-costa",
+ "site": {
+  "place": "Pebble beach south-west of Perce Rock (Anse du Sud side), Perce, Quebec",
+  "observer": {
+   "lat": 48.5205,
+   "lon": -64.2085,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Arch on the left and the Obelisk on the right is how the rock looks from its south-western shore; exact spot on the beach is assumed. From the north side the pillar would fall on the left",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/114757851",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 164,
+   "y": 115
+  },
+  "horizon_y": 149,
+  "azimuth": 82,
+  "azimuth_err": 22,
+  "how": "bearing from the assumed beach spot to the Obelisk is about 75; the Sun is a few degrees to its right. Pixels in this record are converted to the squashed 256x256 batch image",
+  "altitude": 3.5,
+  "altitude_err": 2,
+  "landmarks": [
+   {
+    "name": "The Obelisk (L'Obelisque), detached pillar at the seaward end",
+    "x": 123,
+    "lat": 48.52268,
+    "lon": -64.19585,
+    "source": "https://www.openstreetmap.org/way/114757851"
+   },
+   {
+    "name": "Arch of Perce Rock",
+    "x": 41,
+    "lat": 48.5232,
+    "lon": -64.1975,
+    "source": "https://www.openstreetmap.org/way/114758002"
+   }
+  ]
+ },
+ "window": {
+  "start": "1861-06-01",
+  "end": "1867-09-30",
+  "why": "Bradford's summer expeditions to the north-eastern coast ran 1861-1867 and the canvas is listed as 1867; no document for a day at Perce was found (assumption)",
+  "sources": [
+   {
+    "url": "https://www.artchive.com/artwork/the-sun-sets-perce-rock-gaspe-quebec-william-bradford-1867/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikipedia.org/wiki/William_Bradford_(painter)",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Summer voyages along the Canadian coast (assumption)",
+   "source": null,
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Title says sunset; the eastward geometry contradicts it",
+  "Better image comes from an art-reproduction site, not a museum",
+  "Visit to Perce not documented",
+  "Simplified rock shapes, possibly composed in the studio"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.artchive.com/artwork/the-sun-sets-perce-rock-gaspe-quebec-william-bradford-1867/",
+   "what_it_supports": "title, date 1867, larger image"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/114757851",
+   "what_it_supports": "Obelisk position"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/114758002",
+   "what_it_supports": "Perce Rock outline and ends"
+  }
+ ],
+ "why_undatable": "It is called a sunset, but the great arch and the pillar stand in this order only from the south, and there a low Sun beside the pillar is in the east. If the picture is not reversed, it is a sunrise. The exact spot on the beach is not known well enough for a date.",
+ "artist_dates": "1823-1892",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

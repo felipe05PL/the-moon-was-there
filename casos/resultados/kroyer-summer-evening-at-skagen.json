@@ -1,0 +1,797 @@
+{
+ "id": "kroyer-summer-evening-at-skagen",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 57.72,
+  "lon": 10.602,
+  "start": "1892-06-01",
+  "end": "1892-09-30",
+  "body": "moon",
+  "az": 135,
+  "az_tol": 35,
+  "alt": [
+   3,
+   17
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 36,
+ "n_after_clues": 36,
+ "lunations": [
+  [
+   "1892-06-07",
+   "1892-06-08",
+   "1892-06-09",
+   "1892-06-10",
+   "1892-06-12",
+   "1892-06-13",
+   "1892-06-14",
+   "1892-06-15",
+   "1892-06-16",
+   "1892-06-17",
+   "1892-06-18",
+   "1892-06-19"
+  ],
+  [
+   "1892-07-07",
+   "1892-07-08",
+   "1892-07-09",
+   "1892-07-10",
+   "1892-07-12",
+   "1892-07-13",
+   "1892-07-14",
+   "1892-07-15",
+   "1892-07-16",
+   "1892-07-17"
+  ],
+  [
+   "1892-08-05",
+   "1892-08-06",
+   "1892-08-07",
+   "1892-08-08",
+   "1892-08-09",
+   "1892-08-10",
+   "1892-08-11"
+  ],
+  [
+   "1892-09-02",
+   "1892-09-03",
+   "1892-09-04",
+   "1892-09-05",
+   "1892-09-06",
+   "1892-09-07"
+  ],
+  [
+   "1892-09-30"
+  ]
+ ],
+ "runs": [
+  [
+   "1892-06-07",
+   "1892-06-19",
+   12
+  ],
+  [
+   "1892-07-07",
+   "1892-07-17",
+   10
+  ],
+  [
+   "1892-08-05",
+   "1892-08-11",
+   7
+  ],
+  [
+   "1892-09-02",
+   "1892-09-07",
+   6
+  ],
+  [
+   "1892-09-30",
+   "1892-09-30",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1892-07-14",
+   "date_julian": "1892-07-02",
+   "lmt_start": "23:16",
+   "lmt_mid": "00:32",
+   "lmt_end": "01:46",
+   "az": 135.5,
+   "alt": 11.07,
+   "sun_alt": -9.8,
+   "phase": 229.6,
+   "illum": 0.82,
+   "minutes": 152,
+   "ut_mid": "1892-07-13T23:49Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-17",
+   "date_julian": "1892-06-05",
+   "lmt_start": "01:06",
+   "lmt_mid": "02:04",
+   "lmt_end": "03:00",
+   "az": 128.1,
+   "alt": 9.58,
+   "sun_alt": -4.3,
+   "phase": 259.4,
+   "illum": 0.59,
+   "minutes": 116,
+   "ut_mid": "1892-06-17T01:21Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-16",
+   "date_julian": "1892-06-04",
+   "lmt_start": "01:02",
+   "lmt_mid": "02:02",
+   "lmt_end": "03:00",
+   "az": 140.7,
+   "alt": 8.72,
+   "sun_alt": -4.4,
+   "phase": 246.5,
+   "illum": 0.7,
+   "minutes": 120,
+   "ut_mid": "1892-06-16T01:19Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-07-13",
+   "date_julian": "1892-07-01",
+   "lmt_start": "23:12",
+   "lmt_mid": "00:38",
+   "lmt_end": "02:04",
+   "az": 150.0,
+   "alt": 10.28,
+   "sun_alt": -9.6,
+   "phase": 216.7,
+   "illum": 0.9,
+   "minutes": 174,
+   "ut_mid": "1892-07-12T23:55Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-07-15",
+   "date_julian": "1892-07-03",
+   "lmt_start": "23:20",
+   "lmt_mid": "00:20",
+   "lmt_end": "01:20",
+   "az": 119.5,
+   "alt": 10.38,
+   "sun_alt": -10.1,
+   "phase": 242.5,
+   "illum": 0.73,
+   "minutes": 122,
+   "ut_mid": "1892-07-14T23:37Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-09-05",
+   "date_julian": "1892-08-24",
+   "lmt_start": "19:36",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:22",
+   "az": 134.5,
+   "alt": 5.4,
+   "sun_alt": -9.4,
+   "phase": 165.5,
+   "illum": 0.98,
+   "minutes": 48,
+   "ut_mid": "1892-09-05T19:17Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-09-06",
+   "date_julian": "1892-08-25",
+   "lmt_start": "19:40",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:18",
+   "az": 120.8,
+   "alt": 5.44,
+   "sun_alt": -9.8,
+   "phase": 179.0,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1892-09-06T19:17Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-18",
+   "date_julian": "1892-06-06",
+   "lmt_start": "01:10",
+   "lmt_mid": "02:06",
+   "lmt_end": "03:00",
+   "az": 115.2,
+   "alt": 10.05,
+   "sun_alt": -4.1,
+   "phase": 272.4,
+   "illum": 0.48,
+   "minutes": 112,
+   "ut_mid": "1892-06-18T01:23Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-08-08",
+   "date_julian": "1892-07-27",
+   "lmt_start": "21:22",
+   "lmt_mid": "21:46",
+   "lmt_end": "22:08",
+   "az": 141.1,
+   "alt": 5.17,
+   "sun_alt": -10.4,
+   "phase": 184.9,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1892-08-08T21:03Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-15",
+   "date_julian": "1892-06-03",
+   "lmt_start": "00:58",
+   "lmt_mid": "02:00",
+   "lmt_end": "03:00",
+   "az": 153.0,
+   "alt": 7.6,
+   "sun_alt": -4.6,
+   "phase": 233.9,
+   "illum": 0.79,
+   "minutes": 124,
+   "ut_mid": "1892-06-15T01:17Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-08-09",
+   "date_julian": "1892-07-28",
+   "lmt_start": "21:26",
+   "lmt_mid": "21:44",
+   "lmt_end": "22:02",
+   "az": 127.4,
+   "alt": 5.03,
+   "sun_alt": -10.6,
+   "phase": 198.1,
+   "illum": 0.98,
+   "minutes": 38,
+   "ut_mid": "1892-08-09T21:01Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-09-04",
+   "date_julian": "1892-08-23",
+   "lmt_start": "19:32",
+   "lmt_mid": "19:58",
+   "lmt_end": "20:24",
+   "az": 147.3,
+   "alt": 5.01,
+   "sun_alt": -8.8,
+   "phase": 152.3,
+   "illum": 0.94,
+   "minutes": 54,
+   "ut_mid": "1892-09-04T19:15Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-08-10",
+   "date_julian": "1892-07-29",
+   "lmt_start": "21:30",
+   "lmt_mid": "21:44",
+   "lmt_end": "21:58",
+   "az": 113.9,
+   "alt": 4.85,
+   "sun_alt": -10.9,
+   "phase": 211.4,
+   "illum": 0.93,
+   "minutes": 30,
+   "ut_mid": "1892-08-10T21:01Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-07-12",
+   "date_julian": "1892-06-30",
+   "lmt_start": "23:06",
+   "lmt_mid": "00:08",
+   "lmt_end": "01:08",
+   "az": 156.2,
+   "alt": 7.11,
+   "sun_alt": -9.7,
+   "phase": 203.7,
+   "illum": 0.96,
+   "minutes": 124,
+   "ut_mid": "1892-07-11T23:25Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-08",
+   "date_julian": "1892-05-27",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:24",
+   "lmt_end": "21:54",
+   "az": 163.0,
+   "alt": 8.98,
+   "sun_alt": -2.5,
+   "phase": 160.7,
+   "illum": 0.97,
+   "minutes": 62,
+   "ut_mid": "1892-06-08T20:41Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-07-16",
+   "date_julian": "1892-07-04",
+   "lmt_start": "23:52",
+   "lmt_mid": "00:34",
+   "lmt_end": "01:14",
+   "az": 109.0,
+   "alt": 12.07,
+   "sun_alt": -10.1,
+   "phase": 255.8,
+   "illum": 0.62,
+   "minutes": 84,
+   "ut_mid": "1892-07-15T23:51Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-08-07",
+   "date_julian": "1892-07-26",
+   "lmt_start": "21:16",
+   "lmt_mid": "21:44",
+   "lmt_end": "22:12",
+   "az": 153.7,
+   "alt": 4.83,
+   "sun_alt": -10.0,
+   "phase": 172.0,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1892-08-07T21:01Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-14",
+   "date_julian": "1892-06-02",
+   "lmt_start": "00:50",
+   "lmt_mid": "01:36",
+   "lmt_end": "02:20",
+   "az": 160.3,
+   "alt": 5.49,
+   "sun_alt": -5.9,
+   "phase": 221.3,
+   "illum": 0.88,
+   "minutes": 92,
+   "ut_mid": "1892-06-14T00:53Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-09",
+   "date_julian": "1892-05-28",
+   "lmt_start": "21:16",
+   "lmt_mid": "22:00",
+   "lmt_end": "22:42",
+   "az": 160.7,
+   "alt": 5.26,
+   "sun_alt": -4.9,
+   "phase": 172.3,
+   "illum": 1.0,
+   "minutes": 88,
+   "ut_mid": "1892-06-09T21:17Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-19",
+   "date_julian": "1892-06-07",
+   "lmt_start": "01:58",
+   "lmt_mid": "02:30",
+   "lmt_end": "03:00",
+   "az": 106.7,
+   "alt": 12.85,
+   "sun_alt": -2.5,
+   "phase": 285.8,
+   "illum": 0.36,
+   "minutes": 64,
+   "ut_mid": "1892-06-19T01:47Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-09-07",
+   "date_julian": "1892-08-26",
+   "lmt_start": "19:44",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:14",
+   "az": 107.0,
+   "alt": 5.21,
+   "sun_alt": -10.2,
+   "phase": 192.7,
+   "illum": 0.99,
+   "minutes": 32,
+   "ut_mid": "1892-09-07T19:17Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-09-03",
+   "date_julian": "1892-08-22",
+   "lmt_start": "19:26",
+   "lmt_mid": "19:58",
+   "lmt_end": "20:28",
+   "az": 160.2,
+   "alt": 4.69,
+   "sun_alt": -8.5,
+   "phase": 139.6,
+   "illum": 0.88,
+   "minutes": 64,
+   "ut_mid": "1892-09-03T19:15Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-07-10",
+   "date_julian": "1892-06-28",
+   "lmt_start": "22:58",
+   "lmt_mid": "23:36",
+   "lmt_end": "00:12",
+   "az": 161.9,
+   "alt": 4.88,
+   "sun_alt": -9.4,
+   "phase": 190.9,
+   "illum": 0.99,
+   "minutes": 76,
+   "ut_mid": "1892-07-10T22:53Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-07-07",
+   "date_julian": "1892-06-25",
+   "lmt_start": "20:56",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:24",
+   "az": 166.6,
+   "alt": 4.69,
+   "sun_alt": -1.3,
+   "phase": 153.6,
+   "illum": 0.95,
+   "minutes": 30,
+   "ut_mid": "1892-07-07T20:27Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-08-06",
+   "date_julian": "1892-07-25",
+   "lmt_start": "21:06",
+   "lmt_mid": "21:34",
+   "lmt_end": "22:00",
+   "az": 164.2,
+   "alt": 4.24,
+   "sun_alt": -8.9,
+   "phase": 159.3,
+   "illum": 0.97,
+   "minutes": 56,
+   "ut_mid": "1892-08-06T20:51Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-09-30",
+   "date_julian": "1892-09-18",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:28",
+   "az": 164.2,
+   "alt": 4.1,
+   "sun_alt": -3.7,
+   "phase": 107.1,
+   "illum": 0.65,
+   "minutes": 54,
+   "ut_mid": "1892-09-30T17:19Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-13",
+   "date_julian": "1892-06-01",
+   "lmt_start": "00:36",
+   "lmt_mid": "01:00",
+   "lmt_end": "01:24",
+   "az": 164.8,
+   "alt": 3.93,
+   "sun_alt": -7.5,
+   "phase": 208.8,
+   "illum": 0.94,
+   "minutes": 50,
+   "ut_mid": "1892-06-13T00:17Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-10",
+   "date_julian": "1892-05-29",
+   "lmt_start": "22:48",
+   "lmt_mid": "23:10",
+   "lmt_end": "23:32",
+   "az": 164.9,
+   "alt": 3.83,
+   "sun_alt": -7.9,
+   "phase": 184.3,
+   "illum": 1.0,
+   "minutes": 46,
+   "ut_mid": "1892-06-10T22:27Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-07",
+   "date_julian": "1892-05-26",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:10",
+   "az": 167.8,
+   "alt": 13.85,
+   "sun_alt": -0.8,
+   "phase": 149.5,
+   "illum": 0.93,
+   "minutes": 18,
+   "ut_mid": "1892-06-07T20:19Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-07-09",
+   "date_julian": "1892-06-27",
+   "lmt_start": "22:40",
+   "lmt_mid": "22:58",
+   "lmt_end": "23:14",
+   "az": 166.2,
+   "alt": 3.69,
+   "sun_alt": -8.2,
+   "phase": 178.2,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1892-07-09T22:15Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-09-02",
+   "date_julian": "1892-08-21",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:30",
+   "lmt_end": "19:46",
+   "az": 166.6,
+   "alt": 3.65,
+   "sun_alt": -4.7,
+   "phase": 127.0,
+   "illum": 0.8,
+   "minutes": 36,
+   "ut_mid": "1892-09-02T18:47Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-07-17",
+   "date_julian": "1892-07-05",
+   "lmt_start": "00:58",
+   "lmt_mid": "01:08",
+   "lmt_end": "01:16",
+   "az": 102.4,
+   "alt": 15.9,
+   "sun_alt": -9.5,
+   "phase": 269.2,
+   "illum": 0.51,
+   "minutes": 20,
+   "ut_mid": "1892-07-17T00:25Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-06-12",
+   "date_julian": "1892-05-31",
+   "lmt_start": "00:02",
+   "lmt_mid": "00:16",
+   "lmt_end": "00:28",
+   "az": 167.4,
+   "alt": 3.47,
+   "sun_alt": -8.4,
+   "phase": 196.5,
+   "illum": 0.98,
+   "minutes": 28,
+   "ut_mid": "1892-06-11T23:33Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-07-08",
+   "date_julian": "1892-06-26",
+   "lmt_start": "21:50",
+   "lmt_mid": "22:04",
+   "lmt_end": "22:18",
+   "az": 166.7,
+   "alt": 3.47,
+   "sun_alt": -5.4,
+   "phase": 165.8,
+   "illum": 0.98,
+   "minutes": 30,
+   "ut_mid": "1892-07-08T21:21Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-08-05",
+   "date_julian": "1892-07-24",
+   "lmt_start": "20:38",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:02",
+   "az": 167.2,
+   "alt": 3.41,
+   "sun_alt": -4.7,
+   "phase": 146.7,
+   "illum": 0.92,
+   "minutes": 26,
+   "ut_mid": "1892-08-05T20:07Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1892-08-11",
+   "date_julian": "1892-07-30",
+   "lmt_start": "21:44",
+   "lmt_mid": "21:50",
+   "lmt_end": "21:54",
+   "az": 101.6,
+   "alt": 5.2,
+   "sun_alt": -11.6,
+   "phase": 224.9,
+   "illum": 0.85,
+   "minutes": 12,
+   "ut_mid": "1892-08-11T21:07Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Summer scene; first exhibited 1893 at Den Frie Udstilling."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 109,
+  "expected_by_chance": 29.16,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.33,
+ "confidence": "undatable"
+}

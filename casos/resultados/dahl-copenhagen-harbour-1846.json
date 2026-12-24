@@ -1,0 +1,768 @@
+{
+ "id": "dahl-copenhagen-harbour-1846",
+ "computed_at": "2026-12-24T14:14",
+ "constraint": {
+  "lat": 55.6834,
+  "lon": 12.5946,
+  "start": "1811-01-01",
+  "end": "1846-12-31",
+  "body": "moon",
+  "az": 186.3,
+  "az_tol": 4.770744176750622,
+  "alt": [
+   0.4920127592031096,
+   5.50798724079689
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 5
+ },
+ "measurement": {
+  "az": 186.3,
+  "alt": 3.0,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.28,
+  "scale_px_per_deg": 18.61,
+  "field_of_view_deg": 62.0,
+  "residuals_deg": [
+   -0.04,
+   0.36,
+   -0.31
+  ],
+  "n_landmarks": 3
+ },
+ "n_sky_only": 31,
+ "n_after_clues": 31,
+ "lunations": [
+  [
+   "1818-06-19"
+  ],
+  [
+   "1818-07-16"
+  ],
+  [
+   "1819-05-12"
+  ],
+  [
+   "1819-06-09",
+   "1819-06-10"
+  ],
+  [
+   "1819-07-05",
+   "1819-07-06"
+  ],
+  [
+   "1820-05-29",
+   "1820-05-30"
+  ],
+  [
+   "1820-06-24",
+   "1820-06-26"
+  ],
+  [
+   "1820-07-23"
+  ],
+  [
+   "1821-05-19"
+  ],
+  [
+   "1821-06-15",
+   "1821-06-16"
+  ],
+  [
+   "1821-07-12",
+   "1821-07-13"
+  ],
+  [
+   "1837-05-22"
+  ],
+  [
+   "1837-06-19"
+  ],
+  [
+   "1837-07-16"
+  ],
+  [
+   "1838-06-09",
+   "1838-06-10"
+  ],
+  [
+   "1838-07-05",
+   "1838-07-06"
+  ],
+  [
+   "1838-08-03"
+  ],
+  [
+   "1839-05-30"
+  ],
+  [
+   "1839-06-25",
+   "1839-06-27"
+  ],
+  [
+   "1839-07-24"
+  ],
+  [
+   "1840-06-15"
+  ],
+  [
+   "1840-07-12"
+  ]
+ ],
+ "runs": [
+  [
+   "1818-06-19",
+   "1818-06-19",
+   1
+  ],
+  [
+   "1818-07-16",
+   "1818-07-16",
+   1
+  ],
+  [
+   "1819-05-12",
+   "1819-05-12",
+   1
+  ],
+  [
+   "1819-06-09",
+   "1819-06-10",
+   2
+  ],
+  [
+   "1819-07-05",
+   "1819-07-06",
+   2
+  ],
+  [
+   "1820-05-29",
+   "1820-05-30",
+   2
+  ],
+  [
+   "1820-06-24",
+   "1820-06-26",
+   2
+  ],
+  [
+   "1820-07-23",
+   "1820-07-23",
+   1
+  ],
+  [
+   "1821-05-19",
+   "1821-05-19",
+   1
+  ],
+  [
+   "1821-06-15",
+   "1821-06-16",
+   2
+  ],
+  [
+   "1821-07-12",
+   "1821-07-13",
+   2
+  ],
+  [
+   "1837-05-22",
+   "1837-05-22",
+   1
+  ],
+  [
+   "1837-06-19",
+   "1837-06-19",
+   1
+  ],
+  [
+   "1837-07-16",
+   "1837-07-16",
+   1
+  ],
+  [
+   "1838-06-09",
+   "1838-06-10",
+   2
+  ],
+  [
+   "1838-07-05",
+   "1838-07-06",
+   2
+  ],
+  [
+   "1838-08-03",
+   "1838-08-03",
+   1
+  ],
+  [
+   "1839-05-30",
+   "1839-05-30",
+   1
+  ],
+  [
+   "1839-06-25",
+   "1839-06-27",
+   2
+  ],
+  [
+   "1839-07-24",
+   "1839-07-24",
+   1
+  ],
+  [
+   "1840-06-15",
+   "1840-06-15",
+   1
+  ],
+  [
+   "1840-07-12",
+   "1840-07-12",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1820-06-26",
+   "date_julian": "1820-06-14",
+   "lmt_start": "23:50",
+   "lmt_mid": "00:09",
+   "lmt_end": "00:30",
+   "az": 185.8,
+   "alt": 4.85,
+   "sun_alt": -10.3,
+   "phase": 175.7,
+   "illum": 1.0,
+   "minutes": 45,
+   "ut_mid": "1820-06-25T23:19Z",
+   "fit": 0.64,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1819-07-06",
+   "date_julian": "1819-06-24",
+   "lmt_start": "23:30",
+   "lmt_mid": "23:50",
+   "lmt_end": "00:09",
+   "az": 186.1,
+   "alt": 4.97,
+   "sun_alt": -11.0,
+   "phase": 170.2,
+   "illum": 0.99,
+   "minutes": 45,
+   "ut_mid": "1819-07-06T22:59Z",
+   "fit": 0.68,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1838-06-09",
+   "date_julian": "1838-05-28",
+   "lmt_start": "00:49",
+   "lmt_mid": "01:09",
+   "lmt_end": "01:29",
+   "az": 186.0,
+   "alt": 4.96,
+   "sun_alt": -9.4,
+   "phase": 190.2,
+   "illum": 0.99,
+   "minutes": 45,
+   "ut_mid": "1838-06-09T00:19Z",
+   "fit": 0.68,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1839-05-30",
+   "date_julian": "1839-05-18",
+   "lmt_start": "01:25",
+   "lmt_mid": "01:44",
+   "lmt_end": "02:04",
+   "az": 186.8,
+   "alt": 4.92,
+   "sun_alt": -8.8,
+   "phase": 198.1,
+   "illum": 0.98,
+   "minutes": 45,
+   "ut_mid": "1839-05-30T00:54Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1820-05-30",
+   "date_julian": "1820-05-18",
+   "lmt_start": "02:05",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:45",
+   "az": 185.9,
+   "alt": 5.0,
+   "sun_alt": -5.8,
+   "phase": 207.7,
+   "illum": 0.94,
+   "minutes": 45,
+   "ut_mid": "1820-05-30T01:34Z",
+   "fit": 0.7,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1838-07-06",
+   "date_julian": "1838-06-24",
+   "lmt_start": "23:39",
+   "lmt_mid": "23:59",
+   "lmt_end": "00:20",
+   "az": 186.8,
+   "alt": 4.93,
+   "sun_alt": -11.1,
+   "phase": 171.7,
+   "illum": 0.99,
+   "minutes": 45,
+   "ut_mid": "1838-07-06T23:09Z",
+   "fit": 0.7,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1820-05-29",
+   "date_julian": "1820-05-17",
+   "lmt_start": "01:05",
+   "lmt_mid": "01:25",
+   "lmt_end": "01:45",
+   "az": 186.3,
+   "alt": 5.11,
+   "sun_alt": -9.9,
+   "phase": 194.2,
+   "illum": 0.98,
+   "minutes": 45,
+   "ut_mid": "1820-05-29T00:34Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1820-07-23",
+   "date_julian": "1820-07-11",
+   "lmt_start": "22:35",
+   "lmt_mid": "22:55",
+   "lmt_end": "23:15",
+   "az": 186.0,
+   "alt": 5.08,
+   "sun_alt": -12.3,
+   "phase": 156.7,
+   "illum": 0.96,
+   "minutes": 45,
+   "ut_mid": "1820-07-23T22:04Z",
+   "fit": 0.73,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1819-06-09",
+   "date_julian": "1819-05-28",
+   "lmt_start": "00:45",
+   "lmt_mid": "01:05",
+   "lmt_end": "01:25",
+   "az": 186.0,
+   "alt": 5.16,
+   "sun_alt": -9.6,
+   "phase": 189.2,
+   "illum": 0.99,
+   "minutes": 45,
+   "ut_mid": "1819-06-09T00:14Z",
+   "fit": 0.75,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1839-06-27",
+   "date_julian": "1839-06-15",
+   "lmt_start": "00:09",
+   "lmt_mid": "00:29",
+   "lmt_end": "00:49",
+   "az": 186.1,
+   "alt": 5.13,
+   "sun_alt": -10.1,
+   "phase": 179.8,
+   "illum": 1.0,
+   "minutes": 45,
+   "ut_mid": "1839-06-26T23:39Z",
+   "fit": 0.75,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1839-06-25",
+   "date_julian": "1839-06-13",
+   "lmt_start": "23:14",
+   "lmt_mid": "23:35",
+   "lmt_end": "23:55",
+   "az": 186.1,
+   "alt": 5.17,
+   "sun_alt": -10.1,
+   "phase": 167.7,
+   "illum": 0.99,
+   "minutes": 45,
+   "ut_mid": "1839-06-25T22:44Z",
+   "fit": 0.76,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1821-07-12",
+   "date_julian": "1821-06-30",
+   "lmt_start": "22:15",
+   "lmt_mid": "22:34",
+   "lmt_end": "22:50",
+   "az": 187.0,
+   "alt": 5.13,
+   "sun_alt": -9.4,
+   "phase": 152.2,
+   "illum": 0.94,
+   "minutes": 40,
+   "ut_mid": "1821-07-12T21:44Z",
+   "fit": 0.77,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1821-06-16",
+   "date_julian": "1821-06-04",
+   "lmt_start": "00:24",
+   "lmt_mid": "00:44",
+   "lmt_end": "00:59",
+   "az": 186.8,
+   "alt": 5.13,
+   "sun_alt": -9.8,
+   "phase": 183.3,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1821-06-15T23:54Z",
+   "fit": 0.78,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1819-06-10",
+   "date_julian": "1819-05-29",
+   "lmt_start": "01:55",
+   "lmt_mid": "02:15",
+   "lmt_end": "02:35",
+   "az": 186.6,
+   "alt": 5.31,
+   "sun_alt": -5.6,
+   "phase": 204.0,
+   "illum": 0.96,
+   "minutes": 45,
+   "ut_mid": "1819-06-10T01:24Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1838-07-05",
+   "date_julian": "1838-06-23",
+   "lmt_start": "22:39",
+   "lmt_mid": "22:59",
+   "lmt_end": "23:14",
+   "az": 187.0,
+   "alt": 5.25,
+   "sun_alt": -9.8,
+   "phase": 158.3,
+   "illum": 0.96,
+   "minutes": 40,
+   "ut_mid": "1838-07-05T22:09Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1821-05-19",
+   "date_julian": "1821-05-07",
+   "lmt_start": "01:44",
+   "lmt_mid": "02:00",
+   "lmt_end": "02:14",
+   "az": 187.6,
+   "alt": 5.28,
+   "sun_alt": -9.6,
+   "phase": 201.5,
+   "illum": 0.97,
+   "minutes": 35,
+   "ut_mid": "1821-05-19T01:09Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1837-06-19",
+   "date_julian": "1837-06-07",
+   "lmt_start": "00:34",
+   "lmt_mid": "00:54",
+   "lmt_end": "01:09",
+   "az": 187.4,
+   "alt": 5.24,
+   "sun_alt": -9.5,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 40,
+   "ut_mid": "1837-06-19T00:04Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1838-06-10",
+   "date_julian": "1838-05-29",
+   "lmt_start": "01:59",
+   "lmt_mid": "02:14",
+   "lmt_end": "02:29",
+   "az": 187.0,
+   "alt": 5.33,
+   "sun_alt": -5.6,
+   "phase": 203.6,
+   "illum": 0.96,
+   "minutes": 35,
+   "ut_mid": "1838-06-10T01:24Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1837-07-16",
+   "date_julian": "1837-07-04",
+   "lmt_start": "23:24",
+   "lmt_mid": "23:39",
+   "lmt_end": "23:55",
+   "az": 187.5,
+   "alt": 5.3,
+   "sun_alt": -12.3,
+   "phase": 165.8,
+   "illum": 0.98,
+   "minutes": 35,
+   "ut_mid": "1837-07-16T22:49Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1838-08-03",
+   "date_julian": "1838-07-22",
+   "lmt_start": "22:39",
+   "lmt_mid": "22:50",
+   "lmt_end": "22:59",
+   "az": 188.1,
+   "alt": 5.35,
+   "sun_alt": -14.6,
+   "phase": 152.6,
+   "illum": 0.94,
+   "minutes": 25,
+   "ut_mid": "1838-08-03T21:59Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1840-06-15",
+   "date_julian": "1840-06-03",
+   "lmt_start": "00:20",
+   "lmt_mid": "00:29",
+   "lmt_end": "00:40",
+   "az": 188.3,
+   "alt": 5.32,
+   "sun_alt": -10.2,
+   "phase": 178.6,
+   "illum": 1.0,
+   "minutes": 25,
+   "ut_mid": "1840-06-14T23:39Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1840-07-12",
+   "date_julian": "1840-06-30",
+   "lmt_start": "23:10",
+   "lmt_mid": "23:19",
+   "lmt_end": "23:24",
+   "az": 189.0,
+   "alt": 5.32,
+   "sun_alt": -11.3,
+   "phase": 160.1,
+   "illum": 0.97,
+   "minutes": 20,
+   "ut_mid": "1840-07-12T22:29Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1821-07-13",
+   "date_julian": "1821-07-01",
+   "lmt_start": "23:35",
+   "lmt_mid": "23:45",
+   "lmt_end": "23:49",
+   "az": 189.8,
+   "alt": 5.24,
+   "sun_alt": -11.8,
+   "phase": 164.8,
+   "illum": 0.98,
+   "minutes": 20,
+   "ut_mid": "1821-07-13T22:54Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1818-06-19",
+   "date_julian": "1818-06-07",
+   "lmt_start": "01:00",
+   "lmt_mid": "01:05",
+   "lmt_end": "01:10",
+   "az": 189.2,
+   "alt": 5.37,
+   "sun_alt": -9.1,
+   "phase": 185.2,
+   "illum": 1.0,
+   "minutes": 15,
+   "ut_mid": "1818-06-19T00:14Z",
+   "fit": 0.9,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1818-07-16",
+   "date_julian": "1818-07-04",
+   "lmt_start": "23:45",
+   "lmt_mid": "23:50",
+   "lmt_end": "23:55",
+   "az": 189.3,
+   "alt": 5.38,
+   "sun_alt": -12.3,
+   "phase": 166.3,
+   "illum": 0.99,
+   "minutes": 15,
+   "ut_mid": "1818-07-16T22:59Z",
+   "fit": 0.91,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1820-06-24",
+   "date_julian": "1820-06-12",
+   "lmt_start": "23:24",
+   "lmt_mid": "23:30",
+   "lmt_end": "23:30",
+   "az": 190.6,
+   "alt": 5.34,
+   "sun_alt": -10.0,
+   "phase": 162.3,
+   "illum": 0.98,
+   "minutes": 10,
+   "ut_mid": "1820-06-24T22:39Z",
+   "fit": 0.93,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1819-07-05",
+   "date_julian": "1819-06-23",
+   "lmt_start": "23:05",
+   "lmt_mid": "23:05",
+   "lmt_end": "23:05",
+   "az": 190.8,
+   "alt": 5.42,
+   "sun_alt": -9.9,
+   "phase": 155.7,
+   "illum": 0.96,
+   "minutes": 5,
+   "ut_mid": "1819-07-05T22:14Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1821-06-15",
+   "date_julian": "1821-06-03",
+   "lmt_start": "00:04",
+   "lmt_mid": "00:04",
+   "lmt_end": "00:04",
+   "az": 190.2,
+   "alt": 5.45,
+   "sun_alt": -10.4,
+   "phase": 171.2,
+   "illum": 0.99,
+   "minutes": 5,
+   "ut_mid": "1821-06-14T23:14Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1837-05-22",
+   "date_julian": "1837-05-10",
+   "lmt_start": "02:19",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:24",
+   "az": 191.0,
+   "alt": 5.34,
+   "sun_alt": -7.1,
+   "phase": 203.4,
+   "illum": 0.96,
+   "minutes": 10,
+   "ut_mid": "1837-05-22T01:34Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1819-05-12",
+   "date_julian": "1819-04-30",
+   "lmt_start": "02:40",
+   "lmt_mid": "02:40",
+   "lmt_end": "02:40",
+   "az": 190.7,
+   "alt": 5.47,
+   "sun_alt": -8.1,
+   "phase": 207.9,
+   "illum": 0.94,
+   "minutes": 5,
+   "ut_mid": "1819-05-12T01:49Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": []
+  },
+  {
+   "date": "1839-07-24",
+   "date_julian": "1839-07-12",
+   "lmt_start": "23:35",
+   "lmt_mid": "23:35",
+   "lmt_end": "23:35",
+   "az": 190.3,
+   "alt": 5.48,
+   "sun_alt": -13.6,
+   "phase": 161.3,
+   "illum": 0.97,
+   "minutes": 5,
+   "ut_mid": "1839-07-24T22:44Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 2164,
+  "expected_by_chance": 163.14,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 36.0,
+ "confidence": "undatable"
+}

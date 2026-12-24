@@ -1,0 +1,70 @@
+{
+ "id": "dahl-swinoujscie-in-the-moonlight",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 53.917,
+  "lon": 14.25,
+  "start": "1839-10-08",
+  "end": "1839-10-09",
+  "body": "moon",
+  "az": 260,
+  "az_tol": 45,
+  "alt": [
+   -0.5,
+   6.5
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 1,
+ "n_after_clues": 1,
+ "lunations": [
+  [
+   "1839-10-09"
+  ]
+ ],
+ "runs": [
+  [
+   "1839-10-09",
+   "1839-10-09",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1839-10-09",
+   "date_julian": "1839-09-27",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:22",
+   "az": 237.7,
+   "alt": -0.2,
+   "sun_alt": -0.3,
+   "phase": 22.8,
+   "illum": 0.04,
+   "minutes": 6,
+   "ut_mid": "1839-10-09T16:23Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Two coloured pencil drawings made from the deck on 8 October 1839",
+    "Painted in Dresden in 1840 from the 1839 drawings and small studies"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 1,
+  "expected_by_chance": 1.0,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.0,
+ "confidence": "undatable"
+}

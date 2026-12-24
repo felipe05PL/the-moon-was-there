@@ -1,0 +1,132 @@
+{
+ "id": "brown-walton-1859",
+ "wikidata": "Q98150339",
+ "title": "Walton-on-the-Naze",
+ "artist": "Ford Madox Brown",
+ "year_text": "1859-1860",
+ "museum": "Birmingham Museum and Art Gallery",
+ "page_url": "https://artuk.org/discover/artworks/walton-on-the-naze-33601",
+ "image": {
+  "local": "datos/img/1280/39/Q98150339.jpg",
+  "commons_file": "Ford Madox Brown - Walton-on-the-Naze - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_Walton-on-the-Naze_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Birmingham Museums Trust, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A full Moon and a rainbow, side by side over the sea in Essex. The rainbow turned out to be our ruler. A real one is always a circle 42 degrees wide, centred opposite the Sun, and Brown's fits that rule to a third of a degree. That tells us how wide his view is, and that the Sun stood 5 degrees high behind him. With that scale, the brick Naze Tower, the tide mill and the Martello tower on the right put him in a field some 190 metres from the Martello tower. From there the Moon can only be the one that rose at dusk on 13 or 14 September 1859, or a month later. The rainbow needs a Sun that stands there from 29 August to 3 October, so September is the better guess. The two never shared a sky. With the Sun 5 degrees up, that Moon had not risen yet. He saw the rainbow one afternoon and the Moon another evening.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "A round, pale disc above the pink band that appears opposite the Sun just after sunset.",
+  "phase": "full"
+ },
+ "source_batch": "V00-fiestas-diarios",
+ "site": {
+  "place": "A field west of Walton Mere, Walton-on-the-Naze, Essex",
+  "observer": {
+   "lat": 51.8522,
+   "lon": 1.2645,
+   "eye_m": 5
+  },
+  "certainty": "probable",
+  "how_identified": "The rainbow gives the scale of the picture (85 degrees from side to side). With it, the Naze Tower, the tide mill (its site is now the yacht club) and Martello Tower K fix one single spot. The Martello tower would then be 21 metres wide. The real one is a little less.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+   },
+   {
+    "url": "https://new.millsarchive.org/mills/index/8190",
+    "what_it_supports": "The tide mill and the windmill on the Mere"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   960
+  ],
+  "target": {
+   "x": 584,
+   "y": 409
+  },
+  "horizon_y": 505,
+  "azimuth": 81,
+  "azimuth_err": 8,
+  "how": "Three landmarks and the scale given by the rainbow. Moving the mill by its own width or the scale by three per cent changes the direction by one degree.",
+  "altitude": 7.8,
+  "altitude_err": 2.5,
+  "landmarks": [
+   {
+    "name": "Naze Tower (assumed to be the thin brick tower on the far left hill)",
+    "x": 141.0,
+    "lat": 51.86443,
+    "lon": 1.28813,
+    "source": "https://www.openstreetmap.org/"
+   },
+   {
+    "name": "Martello Tower K (flag on top)",
+    "x": 1190.0,
+    "lat": 51.85128,
+    "lon": 1.26681,
+    "source": "https://www.openstreetmap.org/"
+   }
+  ],
+  "spot_checked": true
+ },
+ "window": {
+  "start": "1859-08-01",
+  "end": "1859-10-31",
+  "why": "The family was at Walton in August 1859, and his grandson's biography lists an 'autumn landscape' of the place among the work of that year. Brown signed the picture in 1860. We end the window in October, which is our assumption.",
+  "sources": [
+   {
+    "url": "https://archive.org/details/fordmadoxbrownre00ford",
+    "what_it_supports": "Ford M. Hueffer, 1896: an autumn landscape of Walton-on-the-Naze, 1859"
+   },
+   {
+    "url": "https://eclecticlight.co/2020/01/27/ford-madox-brown-constrained-by-pre-raphaelite-ideals/",
+    "what_it_supports": "Visit at the end of August 1859"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The rainbow. Its centre gives the direction of the Sun: 268 degrees, 5 degrees high. In 1859 the Sun passed there in the afternoons from 29 August to 3 October (and in spring).",
+   "source": "https://www.openstreetmap.org/",
+   "independent": true
+  },
+  {
+   "text": "Donald Olson studied this same painting in his book of 2018, with the Moon, the landmarks and the rainbow. We have only read the opening pages of the chapter, so we do not know whether his date agrees with ours.",
+   "source": "https://content.e-bookshelf.de/media/reading/L-10750953-2e407abebd.pdf",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "We found no letter or diary page with the days of the stay.",
+  "The mill is gone, and its place is taken from the yacht club that stands there now.",
+  "If he moved the Moon to balance the picture, the date falls. The rainbow would still point to September."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://archive.org/details/fordmadoxbrownre00ford",
+   "what_it_supports": "The visit and the first owner"
+  },
+  {
+   "url": "https://content.e-bookshelf.de/media/reading/L-10750953-2e407abebd.pdf",
+   "what_it_supports": "D. W. Olson, Further Adventures of the Celestial Sleuth (2018), opening pages: earlier study of this painting"
+  },
+  {
+   "url": "https://www.openstreetmap.org/",
+   "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1821-1893",
+ "headline": "13 or 14 September 1859, or 11 or 12 October",
+ "margin_changes": [
+  "The light was first noted as sunset, because of the rainbow. The rainbow and this Moon cannot be simultaneous, and the pink band under the Moon belongs to dusk, so it was changed to dusk. The end of the window was moved from September to October after reading the biography of 1896. Both changes add nights."
+ ],
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

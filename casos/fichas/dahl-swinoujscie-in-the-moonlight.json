@@ -1,0 +1,112 @@
+{
+ "id": "dahl-swinoujscie-in-the-moonlight",
+ "wikidata": "Q56690768",
+ "title": "Świnoujście (Swinemünde) in the Moonlight",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1840",
+ "museum": "Pomeranian State Museum",
+ "page_url": "https://artsandculture.google.com/asset/kQGV6YrXsT8PEg",
+ "image": {
+  "local": "datos/img/1280/68/Q56690768.jpg",
+  "commons_file": "Johan Christian Claussen Dahl - Swinemünde i måneskinn.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Claussen_Dahl_-_Swinemünde_i_måneskinn.jpg",
+  "licence": "Public domain",
+  "credit": "Pomeranian State Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Dahl sketched Swinemünde from a ship on 8 October 1839 and painted this large moonlit view in his Dresden studio in 1840. The church spire and very likely the Moon were added by him.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Half disc on the horizon behind the harbour, pale yellow, with faint warm glow and thin lit clouds; could be read as a low Sun, rising or setting cannot be told from the picture",
+  "phase": null
+ },
+ "source_batch": "U01-nordicos",
+ "site": {
+  "place": "On board in the Świna channel off Swinemünde",
+  "observer": {
+   "lat": 53.917,
+   "lon": 14.25,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Dahl drew the town from the deck on 8 October 1839; the point in the channel is assumed",
+  "sources": [
+   {
+    "url": "https://daxermarschall.com/wp-content/uploads/2015/02/Dahl_D.pdf",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   853
+  ],
+  "target": {
+   "x": 616.0,
+   "y": 532.0
+  },
+  "horizon_y": 539.0,
+  "azimuth": 260,
+  "azimuth_err": 45,
+  "how": "Assumption: the old town lies on the west bank of the Świna, so a view of the town from the river faces roughly west. The church spire is invented, so no landmark fit is possible.",
+  "altitude": 0.5,
+  "altitude_err": 0.5
+ },
+ "window": {
+  "start": "1839-10-08",
+  "end": "1839-10-09",
+  "why": "The only documented sight of Swinemünde behind this composition: the deck drawings of 8 October 1839. The painting itself was made in Dresden in 1840.",
+  "sources": [
+   {
+    "url": "https://daxermarschall.com/wp-content/uploads/2015/02/Dahl_D.pdf",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Two coloured pencil drawings made from the deck on 8 October 1839",
+   "source": "https://daxermarschall.com/wp-content/uploads/2015/02/Dahl_D.pdf",
+   "supports": {
+    "months": [
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "The high Gothic church spire is Dahl's free invention",
+   "source": "https://daxermarschall.com/wp-content/uploads/2015/02/Dahl_D.pdf",
+   "independent": true
+  },
+  {
+   "text": "Painted in Dresden in 1840 from the 1839 drawings and small studies",
+   "source": "https://daxermarschall.com/wp-content/uploads/2015/02/Dahl_D.pdf",
+   "supports": {
+    "after": "1839-10-08"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Composed studio picture with an invented spire",
+  "Nothing shows that the drawings were made at night or with the Moon",
+  "Direction is an assumption"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://daxermarschall.com/wp-content/uploads/2015/02/Dahl_D.pdf",
+   "what_it_supports": "Deck drawings of 8 October 1839, invented spire, 1840 version in Greifswald"
+  },
+  {
+   "url": "https://www.kulturstiftung.de/9188/",
+   "what_it_supports": "Greifswald painting composed in the studio"
+  }
+ ],
+ "why_undatable": "Dahl drew Swinemünde from a ship on 8 October 1839, and there was no Moon that night. He painted this in Dresden a year later, with an invented spire and an invented Moon.",
+ "artist_dates": "1788-1857",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

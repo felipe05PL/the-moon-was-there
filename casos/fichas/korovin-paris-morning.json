@@ -1,0 +1,109 @@
+{
+ "id": "korovin-paris-morning",
+ "wikidata": null,
+ "title": "Paris. Morning",
+ "artist": "Konstantin Korovin",
+ "year_text": "1906",
+ "museum": "",
+ "page_url": "https://www.wikiart.org/en/konstantin-korovin/paris-morning-1906",
+ "image": {
+  "local": "datos/img/500/29/wa0006_12029.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A red morning Sun hangs in the haze above Paris rooftops, painted from a high window. The street is unidentified and a Sun alone gives no way to pick a day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small red disc high at the upper right in a grey smoky sky, seen from a high window above a street and roofs."
+ },
+ "source_batch": "U06-boudin-paris",
+ "site": {
+  "place": "High window over a Paris street, not identified",
+  "observer": {
+   "lat": 48.871,
+   "lon": 2.333,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "No recognisable monument; central Paris coordinate",
+  "sources": [
+   {
+    "url": "https://www.wikiart.org/en/konstantin-korovin/paris-morning-1906",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 178,
+   "y": 18
+  },
+  "horizon_y": null,
+  "azimuth": 100,
+  "azimuth_err": 45,
+  "how": "Only from the title 'Morning': the Sun lies in the eastern half of the sky",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1906-01-01",
+  "end": "1906-12-31",
+  "why": "Dated 1906; no dated letters found",
+  "sources": [
+   {
+    "url": "https://www.wikiart.org/en/konstantin-korovin/paris-morning-1906",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://arthive.com/konstantinkorovin/works/31567~Paris_Morning",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Chimneys smoking and leafless-looking street, suggesting a cold season (guess)",
+   "source": "https://www.wikiart.org/en/konstantin-korovin/paris-morning-1906",
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Street unidentified",
+  "Direction taken from the title only",
+  "Season clue is a guess"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/konstantin-korovin/paris-morning-1906",
+   "what_it_supports": "title, 1906"
+  },
+  {
+   "url": "https://arthive.com/konstantinkorovin/works/31567~Paris_Morning",
+   "what_it_supports": "73 x 60 cm (search result)"
+  }
+ ],
+ "why_undatable": "The red Sun is just up over the roofs, seen from a high window. The street has no name.",
+ "artist_dates": "1861-1939",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

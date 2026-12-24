@@ -1,0 +1,112 @@
+{
+ "id": "lawson-high-bridge-early-moon",
+ "wikidata": "Q23941048",
+ "title": "High Bridge - Early Moon",
+ "artist": "Ernest Lawson",
+ "year_text": "1910; museum page says 'before 1911'",
+ "museum": "The Phillips Collection (1192)",
+ "page_url": "https://www.phillipscollection.org/collection/browse-the-collection?id=1192",
+ "image": {
+  "local": "datos/img/1280/48/Q23941048.jpg",
+  "commons_file": "Ernest Lawson - High Bridge - Early Moon - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ernest_Lawson_-_High_Bridge_-_Early_Moon_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "The Phillips Collection (1192), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Lawson painted the old stone High Bridge over the Harlem River with a faint pink Moon rising beyond it. The documents leave more than ten years open, so no single night can be expected.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk_or_night",
+  "why_phase": "Small pink blurred patch, not a sharp disc, in a pale yellow sky above the far bank. By the title a low Moon; on looks alone it could be a hazy low Sun.",
+  "phase": null
+ },
+ "source_batch": "V01-lunas-lugar",
+ "site": {
+  "place": "Manhattan bank of the Harlem River, slope a little south of the High Bridge, looking north-east to the Bronx",
+  "observer": {
+   "lat": 40.84,
+   "lon": -73.9318,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The stone arches start near at the left and run to the far bank; a quotation of the museum caption says the view is towards the Bronx. Exact spot assumed",
+  "sources": [
+   {
+    "url": "https://www.goodreads.com/author_blog_posts/13751546-two-enchanting-views-of-new-york-s-high-bridge",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1062
+  ],
+  "target": {
+   "x": 529.9,
+   "y": 76.8
+  },
+  "horizon_y": 255.9,
+  "azimuth": 72,
+  "azimuth_err": 30,
+  "how": "Bearing from the assumed spot to the Bronx end of the bridge is about 60 degrees; the disc sits about above it or a little further",
+  "altitude": 8,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1898-01-01",
+  "end": "1910-12-31",
+  "why": "Lawson settled in Washington Heights in 1898 and the museum dates the canvas before 1911; he moved downtown about 1906 but could still return",
+  "sources": [
+   {
+    "url": "https://www.phillipscollection.org/collection/browse-the-collection?id=1192",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.art.state.gov/personnel/ernest_lawson/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Bare trees with some russet leaves: late autumn to early spring",
+   "source": null,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The patch may not be drawn accurately; no phase can be read",
+  "Exact viewpoint assumed",
+  "No exhibition that narrows the latest date was found"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.phillipscollection.org/collection/browse-the-collection?id=1192",
+   "what_it_supports": "Date 'before 1911', acquired about 1912"
+  },
+  {
+   "url": "https://www.art.state.gov/personnel/ernest_lawson/",
+   "what_it_supports": "Washington Heights from 1898 (search result)"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/60251530",
+   "what_it_supports": "Bridge coordinates"
+  }
+ ],
+ "why_undatable": "The Moon is a pale pink disc over the Harlem River. Without its phase, and with twelve years to choose from, nothing can be ruled out.",
+ "artist_dates": "1873-1939",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

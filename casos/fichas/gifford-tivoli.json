@@ -1,0 +1,111 @@
+{
+ "id": "gifford-tivoli",
+ "wikidata": null,
+ "title": "Tivoli",
+ "artist": "Sanford Robinson Gifford",
+ "year_text": "1870",
+ "museum": "The Metropolitan Museum of Art",
+ "page_url": "https://www.metmuseum.org/art/collection/search/10947",
+ "image": {
+  "local": "datos/img/1280/47/met10947.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "The Metropolitan Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Gifford sketched Tivoli in October 1868 and turned the sketches into this golden view in New York in 1870. The Sun is part of a studio composition, so it cannot pick out a day.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Small pale disc with a wide halo in a golden hazy sky above the Roman Campagna; town and cliffs are side-lit and backlit, so it is the Sun."
+ },
+ "source_batch": "U04-viajeros",
+ "site": {
+  "place": "Valley below Tivoli, looking out toward the Campagna",
+  "observer": {
+   "lat": 41.9609,
+   "lon": 12.7989,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Town on the cliff with falls, plain beyond",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/relation/41662",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   838
+  ],
+  "target": {
+   "x": 792,
+   "y": 210
+  },
+  "horizon_y": 320,
+  "azimuth": 265,
+  "azimuth_err": 35,
+  "how": "View from Tivoli toward Rome and the plain, i.e. westward; no landmark fit",
+  "altitude": 6,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1868-10-01",
+  "end": "1868-10-31",
+  "why": "Pencil sketches at Tivoli dated October 1868 (Brooklyn sketchbook); canvas painted later for Robert Gordon",
+  "sources": [
+   {
+    "url": "https://www.brooklynmuseum.org/opencollection/objects/1601",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.metmuseum.org/art/collection/search/10947",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Sketchbook 1867-68 has a Tivoli drawing inscribed 14 October 1868.",
+   "source": "https://www.brooklynmuseum.org/opencollection/objects/1601",
+   "supports": {
+    "months": [
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Gifford had also visited Tivoli in 1856 and worked the painting up from quick pencil sketches.",
+   "source": "https://www.metmuseum.org/art/collection/search/10947",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Composed in the studio",
+  "Sun position and colour may be invented",
+  "Direction is from the town's topography, not a measured fit"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/10947",
+   "what_it_supports": "painting from pencil sketches, visits 1856 and 1868"
+  },
+  {
+   "url": "https://www.brooklynmuseum.org/opencollection/objects/1601",
+   "what_it_supports": "sketchbook with October 1868 dates"
+  },
+  {
+   "url": "https://www.openstreetmap.org/relation/41662",
+   "what_it_supports": "coordinates of Tivoli"
+  }
+ ],
+ "why_undatable": "Gifford sketched at Tivoli in October 1868 and composed this in his studio afterwards. A Sun over the plain towards Rome fits every evening of that month.",
+ "artist_dates": "1823-1880",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

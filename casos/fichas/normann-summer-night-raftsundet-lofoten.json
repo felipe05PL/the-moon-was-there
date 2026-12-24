@@ -1,0 +1,87 @@
+{
+ "id": "normann-summer-night-raftsundet-lofoten",
+ "wikidata": "Q141672642",
+ "title": "Summer Night, Raftsundet, Lofoten",
+ "artist": "Adelsteen Normann",
+ "year_text": "1887",
+ "museum": "Trondheim  art museum",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/1280/42/Q141672642.jpg",
+  "commons_file": "Adelsteen Normann - Sommernatt i Raftsund - TKM-29-1887 - Trondheim kunstmuseum (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adelsteen_Normann_-_Sommernatt_i_Raftsund_-_TKM-29-1887_-_Trondheim_kunstmuseum_(cropped).jpg",
+  "licence": "Public domain",
+  "credit": "Trondheim  art museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A hazy orange Sun hangs over the narrow Raftsundet sound in northern Norway. It is a studio picture whose peaks cannot be pinned down, so no direction can be measured.",
+ "sky": {
+  "body": "sun",
+  "light": "dusk_or_night",
+  "why_phase": "Large pale orange disc in thick orange haze, above a sound flanked by jagged peaks; boats, houses on both shores, steamer. Sun (too high and hazy for a certain 'midnight' view)."
+ },
+ "source_batch": "V05-soles",
+ "site": {
+  "place": "Raftsundet, Lofoten/Vesterålen (spot not identified; harbour may be Digermulen)",
+  "certainty": "weak",
+  "how_identified": "Title only; the peaks could not be matched to named summits.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   861
+  ],
+  "target": {
+   "x": 615.0,
+   "y": 442.0
+  },
+  "horizon_y": 683.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 11,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1870-01-01",
+  "end": "1887-12-31",
+  "why": "Dated 1887; Normann was then living in Berlin and visiting Norway in summers. No document for a particular visit found.",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.1997.1225",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Title says summer night; patches of snow remain on the peaks.",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewpoint and peaks not identified",
+  "Painted in the studio, probably in Germany",
+  "Disc height may be chosen for effect"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.1997.1225",
+   "what_it_supports": "Normann's Digermulen drawing (about 1889, seen in search results) shows he worked there"
+  }
+ ],
+ "why_undatable": "Normann painted the fjords in his Berlin studio. We could not name the peaks.",
+ "artist_dates": "1848-1918",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

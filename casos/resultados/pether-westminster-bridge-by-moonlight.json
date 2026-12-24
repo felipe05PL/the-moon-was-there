@@ -1,0 +1,886 @@
+{
+ "id": "pether-westminster-bridge-by-moonlight",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 51.503,
+  "lon": -0.1233,
+  "start": "1862-05-24",
+  "end": "1863-12-31",
+  "body": "moon",
+  "az": 160,
+  "az_tol": 10,
+  "alt": [
+   12,
+   32
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 38,
+ "n_after_clues": 38,
+ "lunations": [
+  [
+   "1862-06-10",
+   "1862-06-11",
+   "1862-06-12",
+   "1862-06-14"
+  ],
+  [
+   "1862-07-09",
+   "1862-07-10",
+   "1862-07-11",
+   "1862-07-13"
+  ],
+  [
+   "1862-08-07",
+   "1862-08-08",
+   "1862-08-09",
+   "1862-08-10"
+  ],
+  [
+   "1862-09-06",
+   "1862-09-07"
+  ],
+  [
+   "1863-03-06"
+  ],
+  [
+   "1863-04-02",
+   "1863-04-03",
+   "1863-04-04",
+   "1863-04-06"
+  ],
+  [
+   "1863-05-01",
+   "1863-05-02",
+   "1863-05-03",
+   "1863-05-04"
+  ],
+  [
+   "1863-05-31",
+   "1863-06-01",
+   "1863-06-02"
+  ],
+  [
+   "1863-06-29",
+   "1863-06-30",
+   "1863-07-01",
+   "1863-07-03"
+  ],
+  [
+   "1863-07-28",
+   "1863-07-29",
+   "1863-07-30",
+   "1863-08-01"
+  ],
+  [
+   "1863-08-26",
+   "1863-08-27",
+   "1863-08-28"
+  ],
+  [
+   "1863-09-25"
+  ]
+ ],
+ "runs": [
+  [
+   "1862-06-10",
+   "1862-06-14",
+   4
+  ],
+  [
+   "1862-07-09",
+   "1862-07-13",
+   4
+  ],
+  [
+   "1862-08-07",
+   "1862-08-10",
+   4
+  ],
+  [
+   "1862-09-06",
+   "1862-09-07",
+   2
+  ],
+  [
+   "1863-03-06",
+   "1863-03-06",
+   1
+  ],
+  [
+   "1863-04-02",
+   "1863-04-06",
+   4
+  ],
+  [
+   "1863-05-01",
+   "1863-05-04",
+   4
+  ],
+  [
+   "1863-05-31",
+   "1863-06-02",
+   3
+  ],
+  [
+   "1863-06-29",
+   "1863-07-03",
+   4
+  ],
+  [
+   "1863-07-28",
+   "1863-08-01",
+   4
+  ],
+  [
+   "1863-08-26",
+   "1863-08-28",
+   3
+  ],
+  [
+   "1863-09-25",
+   "1863-09-25",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1862-07-13",
+   "date_julian": "1862-07-01",
+   "lmt_start": "23:26",
+   "lmt_mid": "00:06",
+   "lmt_end": "00:46",
+   "az": 159.8,
+   "alt": 21.32,
+   "sun_alt": -16.0,
+   "phase": 199.6,
+   "illum": 0.97,
+   "minutes": 82,
+   "ut_mid": "1862-07-13T00:06Z",
+   "fit": 0.06,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-04-04",
+   "date_julian": "1863-03-23",
+   "lmt_start": "22:42",
+   "lmt_mid": "23:20",
+   "lmt_end": "23:58",
+   "az": 159.8,
+   "alt": 22.68,
+   "sun_alt": -31.5,
+   "phase": 190.2,
+   "illum": 0.99,
+   "minutes": 78,
+   "ut_mid": "1863-04-04T23:20Z",
+   "fit": 0.07,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-07-03",
+   "date_julian": "1863-06-21",
+   "lmt_start": "23:46",
+   "lmt_mid": "00:26",
+   "lmt_end": "01:06",
+   "az": 159.6,
+   "alt": 20.8,
+   "sun_alt": -14.8,
+   "phase": 204.8,
+   "illum": 0.95,
+   "minutes": 82,
+   "ut_mid": "1863-07-03T00:26Z",
+   "fit": 0.1,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-07-30",
+   "date_julian": "1863-07-18",
+   "lmt_start": "22:30",
+   "lmt_mid": "23:10",
+   "lmt_end": "23:48",
+   "az": 160.2,
+   "alt": 23.19,
+   "sun_alt": -18.4,
+   "phase": 185.7,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1863-07-30T23:10Z",
+   "fit": 0.1,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-05-02",
+   "date_julian": "1863-04-20",
+   "lmt_start": "21:18",
+   "lmt_mid": "21:58",
+   "lmt_end": "22:38",
+   "az": 159.7,
+   "alt": 20.29,
+   "sun_alt": -17.7,
+   "phase": 170.7,
+   "illum": 0.99,
+   "minutes": 82,
+   "ut_mid": "1863-05-02T21:58Z",
+   "fit": 0.14,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-08-09",
+   "date_julian": "1862-07-28",
+   "lmt_start": "22:08",
+   "lmt_mid": "22:48",
+   "lmt_end": "23:26",
+   "az": 159.9,
+   "alt": 23.96,
+   "sun_alt": -20.2,
+   "phase": 180.5,
+   "illum": 1.0,
+   "minutes": 80,
+   "ut_mid": "1862-08-09T22:48Z",
+   "fit": 0.16,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-05-01",
+   "date_julian": "1863-04-19",
+   "lmt_start": "20:32",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:48",
+   "az": 159.8,
+   "alt": 24.83,
+   "sun_alt": -13.6,
+   "phase": 157.3,
+   "illum": 0.96,
+   "minutes": 78,
+   "ut_mid": "1863-05-01T21:10Z",
+   "fit": 0.24,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-08-08",
+   "date_julian": "1862-07-27",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:50",
+   "lmt_end": "22:30",
+   "az": 160.1,
+   "alt": 19.03,
+   "sun_alt": -15.8,
+   "phase": 166.6,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1862-08-08T21:50Z",
+   "fit": 0.25,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-07-29",
+   "date_julian": "1863-07-17",
+   "lmt_start": "21:24",
+   "lmt_mid": "22:06",
+   "lmt_end": "22:46",
+   "az": 160.0,
+   "alt": 18.6,
+   "sun_alt": -14.5,
+   "phase": 170.8,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1863-07-29T22:06Z",
+   "fit": 0.28,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-04-06",
+   "date_julian": "1863-03-25",
+   "lmt_start": "23:28",
+   "lmt_mid": "00:10",
+   "lmt_end": "00:50",
+   "az": 160.0,
+   "alt": 18.56,
+   "sun_alt": -31.9,
+   "phase": 203.5,
+   "illum": 0.96,
+   "minutes": 84,
+   "ut_mid": "1863-04-06T00:10Z",
+   "fit": 0.29,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-08-27",
+   "date_julian": "1863-08-15",
+   "lmt_start": "21:12",
+   "lmt_mid": "21:50",
+   "lmt_end": "22:28",
+   "az": 159.8,
+   "alt": 25.64,
+   "sun_alt": -21.8,
+   "phase": 166.5,
+   "illum": 0.99,
+   "minutes": 78,
+   "ut_mid": "1863-08-27T21:50Z",
+   "fit": 0.31,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-08-26",
+   "date_julian": "1863-08-14",
+   "lmt_start": "21:06",
+   "lmt_mid": "21:18",
+   "lmt_end": "21:28",
+   "az": 167.0,
+   "alt": 22.09,
+   "sun_alt": -18.3,
+   "phase": 152.1,
+   "illum": 0.94,
+   "minutes": 24,
+   "ut_mid": "1863-08-26T21:18Z",
+   "fit": 0.4,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-09-06",
+   "date_julian": "1862-08-25",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:32",
+   "lmt_end": "22:08",
+   "az": 160.1,
+   "alt": 27.06,
+   "sun_alt": -23.8,
+   "phase": 161.7,
+   "illum": 0.97,
+   "minutes": 76,
+   "ut_mid": "1862-09-06T21:32Z",
+   "fit": 0.41,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-07-11",
+   "date_julian": "1862-06-29",
+   "lmt_start": "22:22",
+   "lmt_mid": "23:06",
+   "lmt_end": "23:48",
+   "az": 160.0,
+   "alt": 16.79,
+   "sun_alt": -14.8,
+   "phase": 185.5,
+   "illum": 1.0,
+   "minutes": 88,
+   "ut_mid": "1862-07-11T23:06Z",
+   "fit": 0.43,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-07-01",
+   "date_julian": "1863-06-19",
+   "lmt_start": "22:40",
+   "lmt_mid": "23:24",
+   "lmt_end": "00:06",
+   "az": 160.1,
+   "alt": 16.88,
+   "sun_alt": -14.3,
+   "phase": 189.9,
+   "illum": 0.99,
+   "minutes": 88,
+   "ut_mid": "1863-07-01T23:24Z",
+   "fit": 0.43,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-05-03",
+   "date_julian": "1863-04-21",
+   "lmt_start": "22:10",
+   "lmt_mid": "22:52",
+   "lmt_end": "23:34",
+   "az": 160.0,
+   "alt": 16.7,
+   "sun_alt": -20.8,
+   "phase": 184.5,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1863-05-03T22:52Z",
+   "fit": 0.45,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-04-03",
+   "date_julian": "1863-03-22",
+   "lmt_start": "21:58",
+   "lmt_mid": "22:34",
+   "lmt_end": "23:10",
+   "az": 159.8,
+   "alt": 27.5,
+   "sun_alt": -29.5,
+   "phase": 177.1,
+   "illum": 1.0,
+   "minutes": 74,
+   "ut_mid": "1863-04-03T22:34Z",
+   "fit": 0.46,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-08-01",
+   "date_julian": "1863-07-20",
+   "lmt_start": "23:32",
+   "lmt_mid": "00:10",
+   "lmt_end": "00:46",
+   "az": 160.0,
+   "alt": 28.54,
+   "sun_alt": -19.8,
+   "phase": 200.5,
+   "illum": 0.97,
+   "minutes": 76,
+   "ut_mid": "1863-08-01T00:10Z",
+   "fit": 0.53,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-07-28",
+   "date_julian": "1863-07-16",
+   "lmt_start": "20:42",
+   "lmt_mid": "21:14",
+   "lmt_end": "21:44",
+   "az": 162.9,
+   "alt": 15.97,
+   "sun_alt": -9.5,
+   "phase": 156.0,
+   "illum": 0.96,
+   "minutes": 64,
+   "ut_mid": "1863-07-28T21:14Z",
+   "fit": 0.56,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-05-31",
+   "date_julian": "1863-05-19",
+   "lmt_start": "20:58",
+   "lmt_mid": "21:36",
+   "lmt_end": "22:14",
+   "az": 160.9,
+   "alt": 15.49,
+   "sun_alt": -9.7,
+   "phase": 165.1,
+   "illum": 0.98,
+   "minutes": 78,
+   "ut_mid": "1863-05-31T21:36Z",
+   "fit": 0.57,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-08-07",
+   "date_julian": "1862-07-26",
+   "lmt_start": "20:24",
+   "lmt_mid": "20:58",
+   "lmt_end": "21:30",
+   "az": 162.2,
+   "alt": 15.58,
+   "sun_alt": -10.3,
+   "phase": 152.6,
+   "illum": 0.94,
+   "minutes": 68,
+   "ut_mid": "1862-08-07T20:58Z",
+   "fit": 0.58,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-06-14",
+   "date_julian": "1862-06-02",
+   "lmt_start": "23:40",
+   "lmt_mid": "00:24",
+   "lmt_end": "01:06",
+   "az": 160.1,
+   "alt": 15.04,
+   "sun_alt": -14.5,
+   "phase": 204.7,
+   "illum": 0.95,
+   "minutes": 88,
+   "ut_mid": "1862-06-14T00:24Z",
+   "fit": 0.59,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-08-10",
+   "date_julian": "1862-07-29",
+   "lmt_start": "23:08",
+   "lmt_mid": "23:44",
+   "lmt_end": "00:20",
+   "az": 160.0,
+   "alt": 29.53,
+   "sun_alt": -22.4,
+   "phase": 194.1,
+   "illum": 0.98,
+   "minutes": 74,
+   "ut_mid": "1862-08-10T23:44Z",
+   "fit": 0.62,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-06-30",
+   "date_julian": "1863-06-18",
+   "lmt_start": "21:42",
+   "lmt_mid": "22:22",
+   "lmt_end": "23:02",
+   "az": 160.8,
+   "alt": 14.47,
+   "sun_alt": -11.5,
+   "phase": 175.0,
+   "illum": 1.0,
+   "minutes": 82,
+   "ut_mid": "1863-06-30T22:22Z",
+   "fit": 0.65,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-05-04",
+   "date_julian": "1863-04-22",
+   "lmt_start": "23:12",
+   "lmt_mid": "23:52",
+   "lmt_end": "00:32",
+   "az": 160.7,
+   "alt": 14.43,
+   "sun_alt": -22.0,
+   "phase": 198.5,
+   "illum": 0.97,
+   "minutes": 82,
+   "ut_mid": "1863-05-04T23:52Z",
+   "fit": 0.66,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-06-02",
+   "date_julian": "1863-05-21",
+   "lmt_start": "23:08",
+   "lmt_mid": "23:44",
+   "lmt_end": "00:18",
+   "az": 162.0,
+   "alt": 14.08,
+   "sun_alt": -15.7,
+   "phase": 194.1,
+   "illum": 0.98,
+   "minutes": 72,
+   "ut_mid": "1863-06-02T23:44Z",
+   "fit": 0.7,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-03-06",
+   "date_julian": "1863-02-22",
+   "lmt_start": "23:22",
+   "lmt_mid": "23:58",
+   "lmt_end": "00:32",
+   "az": 160.3,
+   "alt": 30.61,
+   "sun_alt": -43.6,
+   "phase": 196.7,
+   "illum": 0.98,
+   "minutes": 72,
+   "ut_mid": "1863-03-06T23:58Z",
+   "fit": 0.71,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-06-01",
+   "date_julian": "1863-05-20",
+   "lmt_start": "22:04",
+   "lmt_mid": "22:40",
+   "lmt_end": "23:14",
+   "az": 161.8,
+   "alt": 14.02,
+   "sun_alt": -13.9,
+   "phase": 179.5,
+   "illum": 1.0,
+   "minutes": 72,
+   "ut_mid": "1863-06-01T22:40Z",
+   "fit": 0.71,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-07-10",
+   "date_julian": "1862-06-28",
+   "lmt_start": "21:38",
+   "lmt_mid": "22:12",
+   "lmt_end": "22:46",
+   "az": 162.2,
+   "alt": 13.97,
+   "sun_alt": -11.7,
+   "phase": 171.1,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1862-07-10T22:12Z",
+   "fit": 0.72,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-06-29",
+   "date_julian": "1863-06-17",
+   "lmt_start": "21:16",
+   "lmt_mid": "21:36",
+   "lmt_end": "21:56",
+   "az": 165.0,
+   "alt": 14.42,
+   "sun_alt": -8.0,
+   "phase": 160.4,
+   "illum": 0.97,
+   "minutes": 42,
+   "ut_mid": "1863-06-29T21:36Z",
+   "fit": 0.73,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-08-28",
+   "date_julian": "1863-08-16",
+   "lmt_start": "22:14",
+   "lmt_mid": "22:40",
+   "lmt_end": "23:04",
+   "az": 157.2,
+   "alt": 30.63,
+   "sun_alt": -25.9,
+   "phase": 181.0,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1863-08-28T22:40Z",
+   "fit": 0.76,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-06-10",
+   "date_julian": "1862-05-29",
+   "lmt_start": "21:10",
+   "lmt_mid": "21:32",
+   "lmt_end": "21:52",
+   "az": 165.1,
+   "alt": 13.91,
+   "sun_alt": -8.2,
+   "phase": 160.6,
+   "illum": 0.97,
+   "minutes": 44,
+   "ut_mid": "1862-06-10T21:32Z",
+   "fit": 0.78,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-06-12",
+   "date_julian": "1862-05-31",
+   "lmt_start": "23:12",
+   "lmt_mid": "23:38",
+   "lmt_end": "00:02",
+   "az": 164.3,
+   "alt": 13.35,
+   "sun_alt": -14.6,
+   "phase": 190.2,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1862-06-12T23:38Z",
+   "fit": 0.81,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-07-09",
+   "date_julian": "1862-06-27",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:24",
+   "lmt_end": "21:40",
+   "az": 166.0,
+   "alt": 13.03,
+   "sun_alt": -7.6,
+   "phase": 156.6,
+   "illum": 0.96,
+   "minutes": 34,
+   "ut_mid": "1862-07-09T21:24Z",
+   "fit": 0.86,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-09-07",
+   "date_julian": "1862-08-26",
+   "lmt_start": "21:50",
+   "lmt_mid": "22:02",
+   "lmt_end": "22:14",
+   "az": 153.5,
+   "alt": 31.16,
+   "sun_alt": -27.0,
+   "phase": 174.8,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1862-09-07T22:02Z",
+   "fit": 0.86,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-06-11",
+   "date_julian": "1862-05-30",
+   "lmt_start": "22:20",
+   "lmt_mid": "22:38",
+   "lmt_end": "22:56",
+   "az": 165.5,
+   "alt": 12.81,
+   "sun_alt": -12.7,
+   "phase": 175.5,
+   "illum": 1.0,
+   "minutes": 38,
+   "ut_mid": "1862-06-11T22:38Z",
+   "fit": 0.87,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-04-02",
+   "date_julian": "1863-03-21",
+   "lmt_start": "21:16",
+   "lmt_mid": "21:28",
+   "lmt_end": "21:38",
+   "az": 153.3,
+   "alt": 31.36,
+   "sun_alt": -24.0,
+   "phase": 164.1,
+   "illum": 0.98,
+   "minutes": 24,
+   "ut_mid": "1863-04-02T21:28Z",
+   "fit": 0.88,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1863-09-25",
+   "date_julian": "1863-09-13",
+   "lmt_start": "20:58",
+   "lmt_mid": "20:58",
+   "lmt_end": "20:58",
+   "az": 150.5,
+   "alt": 31.94,
+   "sun_alt": -27.2,
+   "phase": 161.5,
+   "illum": 0.97,
+   "minutes": 2,
+   "ut_mid": "1863-09-25T20:58Z",
+   "fit": 0.99,
+   "clues_for": [
+    "New iron Westminster Bridge complete with lamps."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 94,
+  "expected_by_chance": 34.29,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.6,
+ "confidence": "undatable"
+}

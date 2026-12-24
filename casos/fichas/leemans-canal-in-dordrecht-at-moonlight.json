@@ -1,0 +1,92 @@
+{
+ "id": "leemans-canal-in-dordrecht-at-moonlight",
+ "wikidata": "Q100771463",
+ "title": "Canal in Dordrecht by Moonlight",
+ "artist": "Egide François Leemans",
+ "year_text": "1875",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q100771463",
+ "image": {
+  "local": "datos/img/1280/63/Q100771463.jpg",
+  "commons_file": "Egide François Leemans - Canal in Dordrecht at moonlight.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Egide_François_Leemans_-_Canal_in_Dordrecht_at_moonlight.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full Moon sits beside the Dordrecht church tower above a dark harbour. It looks like a studio nocturne by a painter who specialised in moonlight.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full white disc just left of the Grote Kerk tower, behind thin cloud.",
+  "phase": "full"
+ },
+ "source_batch": "U02-holanda",
+ "site": {
+  "place": "Dordrecht harbour canal north-east of the Grote Kerk (assumed)",
+  "observer": {
+   "lat": 51.8155,
+   "lon": 4.664,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Church seen broadside with the nave to the left of the tower, so looking roughly south to west",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Grote_Kerk,_Dordrecht",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   831,
+   1101
+  ],
+  "target": {
+   "x": 199.0,
+   "y": 572.0
+  },
+  "horizon_y": 830.0,
+  "azimuth": 215,
+  "azimuth_err": 35,
+  "how": "Tower bearing from the assumed spot, Moon a few degrees left; assumption",
+  "altitude": 12,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1860-01-01",
+  "end": "1875-12-31",
+  "why": "Signed and dated 1875; Antwerp painter 1839-1883, no documented Dordrecht visit found.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Egide_Fran%C3%A7ois_Leemans",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q100771463",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "Probably a studio composition",
+  "Viewpoint assumed",
+  "Full Moon is the stock choice for this genre"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Egide_Fran%C3%A7ois_Leemans",
+   "what_it_supports": "artist dates and moonlight speciality"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Grote_Kerk,_Dordrecht",
+   "what_it_supports": "church coordinates"
+  }
+ ],
+ "why_undatable": "Leemans sold many moonlit canals made to the same recipe. The church is Dordrecht, but nothing says when, or whether, he saw this Moon.",
+ "artist_dates": "1839-1883",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

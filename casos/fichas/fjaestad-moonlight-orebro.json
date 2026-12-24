@@ -1,0 +1,98 @@
+{
+ "id": "fjaestad-moonlight-orebro",
+ "wikidata": null,
+ "title": "Moonlight, Örebro",
+ "artist": "Gustav Edolf Fjaestad",
+ "year_text": "1897",
+ "museum": "Art Institute of Chicago",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/m/aic265481.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Art Institute of Chicago, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A woman stands by moonlit water in Örebro, Sweden, in the summer of 1897. The Moon itself is not shown and the spot has not been found, so it cannot be dated from the sky.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Moon outside the picture; a broad rippled glitter path on the water, house with two lit windows, overhanging leaves, figure holding a chain."
+ },
+ "source_batch": "V05-soles",
+ "site": {
+  "place": "Waterside in Örebro, presumably the Svartån river (spot not identified)",
+  "certainty": "weak",
+  "how_identified": "Title only.",
+  "sources": [
+   {
+    "url": "https://www.bukowskis.com/en/auctions/637/834-gustaf-fjaestad-figur-i-mansken-orebro",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   843,
+   1118
+  ],
+  "target": null,
+  "horizon_y": null,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1897-01-01",
+  "end": "1897-12-31",
+  "why": "Dated 1897; an auction record for a related gouache 'Moonlit scene, Örebro' is also dated 1897.",
+  "sources": [
+   {
+    "url": "https://www.bukowskis.com/en/auctions/637/834-gustaf-fjaestad-figur-i-mansken-orebro",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf: late spring to early autumn (reading of the picture).",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "A 57 x 44 cm gouache of 1897, 'Moonlit scene, Örebro', sold at Bukowskis in 2021.",
+   "source": "https://www.bukowskis.com/en/auctions/637/834-gustaf-fjaestad-figur-i-mansken-orebro",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Moon not visible",
+  "Place on the river unknown; the house is not the castle",
+  "Strongly stylised design"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.bukowskis.com/en/auctions/637/834-gustaf-fjaestad-figur-i-mansken-orebro",
+   "what_it_supports": "1897 Örebro moonlit gouache by the same artist"
+  }
+ ],
+ "why_undatable": "The Moon is outside the frame and we did not find the house.",
+ "artist_dates": "1868-1948",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

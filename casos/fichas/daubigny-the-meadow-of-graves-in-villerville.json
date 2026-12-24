@@ -1,0 +1,108 @@
+{
+ "id": "daubigny-the-meadow-of-graves-in-villerville",
+ "wikidata": null,
+ "title": "The Meadow of Les Graves at Villerville",
+ "artist": "Charles-François Daubigny",
+ "year_text": "c.1874",
+ "museum": "Musee d'Orsay, Paris",
+ "page_url": "https://www.musee-orsay.fr/en/artworks/le-pre-des-graves-villerville-16483",
+ "image": {
+  "local": "datos/img/500/22/wa0001_822.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Musee d'Orsay, Paris, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Daubigny's cows graze at Villerville as a low Moon shines through the trees. The trees hide the horizon, so the direction cannot be measured.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Small yellow-white disc low among trees in a dim evening sky, cows in the meadow. Seen on a 758x477 reproduction.",
+  "phase": "full"
+ },
+ "source_batch": "U05-francia-norte",
+ "site": {
+  "place": "Le Pre des Graves, meadow at Villerville; exact spot unknown",
+  "observer": {
+   "lat": 49.4017,
+   "lon": 0.1294,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title; the meadow is a known Daubigny motif",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Villerville",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 155,
+   "y": 110
+  },
+  "horizon_y": null,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 4,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1874-06-01",
+  "end": "1875-10-31",
+  "why": "Orsay dates Le Pre des Graves a Villerville (RF 1962 22, 88.4 x 141.2 cm) to 1875; WikiArt says c.1874. Summer stays are an assumption.",
+  "sources": [
+   {
+    "url": "https://www.musee-orsay.fr/en/artworks/le-pre-des-graves-villerville-16483",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikiart.org/en/charles-francois-daubigny/the-meadow-of-graves-in-villerville",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf, green grass",
+   "source": "https://www.wikiart.org/en/charles-francois-daubigny/the-meadow-of-graves-in-villerville",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Direction unknown",
+  "Signature year on the reproduction is hard to read (1875 or 1877)",
+  "body_px refers to the squashed 256x256 batch image"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/charles-francois-daubigny/the-meadow-of-graves-in-villerville",
+   "what_it_supports": "758x477 reproduction, Orsay location"
+  },
+  {
+   "url": "https://www.musee-orsay.fr/en/artworks/le-pre-des-graves-villerville-16483",
+   "what_it_supports": "date 1875, size, inventory (read through search results; page refused the fetch)"
+  }
+ ],
+ "why_undatable": "Trees hide the horizon and the sea, so neither the direction nor the height can be measured.",
+ "artist_dates": "1817-1878",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

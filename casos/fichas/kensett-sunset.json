@@ -1,0 +1,126 @@
+{
+ "id": "kensett-sunset",
+ "wikidata": null,
+ "title": "Sunset",
+ "artist": "John Frederick Kensett",
+ "year_text": "1872",
+ "museum": "The Metropolitan Museum of Art",
+ "page_url": "https://www.metmuseum.org/art/collection/search/11324",
+ "image": {
+  "local": "datos/img/1280/24/met11324.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "The Metropolitan Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Kensett looks over Long Island Sound from his Connecticut island as the hazy Sun sinks beside a rocky point. It belongs to the work of his last summer, so the period is short but the Sun gives only a time of year.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "No sharp disc: a soft bright patch behind haze under a band of pink cloud, with its reflection on the water; the Sun low in the sky, near setting."
+ },
+ "source_batch": "U03-america-costa",
+ "site": {
+  "place": "South-western shore of Contentment Island, Darien, Connecticut (Kensett's studio)",
+  "observer": {
+   "lat": 41.047,
+   "lon": -73.461,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Painted in the last summer's work at his Contentment Island studio; article says his western views are sunsets toward Long Neck Point. Coordinates of the shore spot are assumed",
+  "sources": [
+   {
+    "url": "https://www.antiquesandthearts.com/john-kensett-and-the-connecticut-shore/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   929
+  ],
+  "target": {
+   "x": 850,
+   "y": 525
+  },
+  "horizon_y": 685,
+  "azimuth": 225,
+  "azimuth_err": 30,
+  "how": "bearing from the island shore to Long Neck Point is about 225-230; the glow is about 305 px (roughly 10 degrees) left of the tip, but the point's identity and the field of view are uncertain, so the margin is wide and leans west",
+  "altitude": 5.5,
+  "altitude_err": 2.5
+ },
+ "window": {
+  "start": "1872-06-01",
+  "end": "1872-11-30",
+  "why": "Dated 1872 and among 'The Last Summer's Work' painted on Contentment Island; he was still there in November and died in December 1872",
+  "sources": [
+   {
+    "url": "https://www.metmuseum.org/essays/john-frederick-kensett-1816-1872",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.antiquesandthearts.com/john-kensett-and-the-connecticut-shore/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/11324",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Given by his brother from the studio pictures known as The Last Summer's Work",
+   "source": "https://www.metmuseum.org/essays/john-frederick-kensett-1816-1872",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "after": "1872-06-01",
+    "before": "1872-11-30"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Headland identification not confirmed by a catalogue",
+  "No visible disc",
+  "A summer date and a south-westerly Sun may be in tension; the geometry should be checked",
+  "Kensett simplified his shorelines"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/11324",
+   "what_it_supports": "date 1872, gift of Thomas Kensett"
+  },
+  {
+   "url": "https://www.metmuseum.org/essays/john-frederick-kensett-1816-1872",
+   "what_it_supports": "entire summer 1872 on Contentment Island"
+  },
+  {
+   "url": "https://www.antiquesandthearts.com/john-kensett-and-the-connecticut-shore/",
+   "what_it_supports": "western views are sunsets toward Long Neck Point, present in November"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/7525199612",
+   "what_it_supports": "Long Neck Point coordinates"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/359262065",
+   "what_it_supports": "Contentment Island"
+  }
+ ],
+ "why_undatable": "It was painted near his studio in Connecticut in the last summer and autumn of his life, 1872. The rocky point should give the direction, but the one usually near his studio would put the Sun where it never sets, so the point is another one, still unidentified.",
+ "artist_dates": "1816-1872",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

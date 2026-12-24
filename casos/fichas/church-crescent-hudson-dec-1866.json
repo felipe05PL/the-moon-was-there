@@ -1,0 +1,95 @@
+{
+ "id": "church-crescent-hudson-dec-1866",
+ "title": "Sunset over the Hudson Valley",
+ "artist": "Frederic Edwin Church",
+ "artist_dates": "1826–1900",
+ "year_text": "December 1866",
+ "museum": "Cooper Hewitt, Smithsonian Design Museum (1917-4-1261)",
+ "page_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22300",
+ "image": {
+  "local": "datos/img/church/sichndm_191741261.jpg",
+  "page": "https://collection.cooperhewitt.org/view/objects/asitem/id/22300",
+  "licence": "CC0",
+  "credit": "Cooper Hewitt, Smithsonian Design Museum, gift of Louis P. Church, 1917-4-1261"
+ },
+ "category": "impossible",
+ "summary": "Blue rays fan out from a Sun that has just set, with a hairline Moon high among them and the Catskills on the right. Church painted what he saw from his hill, but not all of it at once: the Moon is to the right of the place where the rays meet. On a December evening the young Moon always stands to the left of the Sun.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "phase": "crescent_waxing",
+  "why_phase": "Thin crescent lit from below, noted before looking at title or date"
+ },
+ "site": {
+  "sources": [
+   {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "what_it_supports": "Shape of the real horizon"
+   },
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22300",
+    "what_it_supports": "Museum record: title, place and period"
+   }
+  ],
+  "place": "Olana, near Hudson, New York, looking south-west to the Catskills",
+  "observer": {
+   "lat": 42.2178,
+   "lon": -73.8293,
+   "eye_m": 4
+  },
+  "certainty": "sure",
+  "how_identified": "Museum record; the painted Catskills fit the horizon computed from Olana"
+ },
+ "view": {
+  "size": [
+   1100,
+   800
+  ],
+  "target": {
+   "x": 703,
+   "y": 75
+  },
+  "azimuth": 236,
+  "azimuth_err": 6,
+  "altitude": 19,
+  "altitude_err": 6,
+  "spot_checked": true,
+  "how": "The painted mountains fitted to the terrain: nine good fits give 235 to 237 degrees; the height runs from 15 to 24 degrees, because the mountains are painted two or three times too high"
+ },
+ "window": {
+  "start": "1866-12-01",
+  "end": "1866-12-31",
+  "why": "Dated December 1866 by the museum",
+  "sources": [
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22300",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The rays meet about eight degrees to the left of the Moon. On 9 December 1866, the likeliest evening for so thin a Moon, the real one stood twenty degrees to the left of the Sun",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/22300",
+   "supports": {},
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "If the month were wrong the Moon would still be on the wrong side: from this latitude the evening crescent is never to the right of the Sun by that much"
+ ],
+ "already_dated": null,
+ "sources": [],
+ "researched_by": "Claude Opus",
+ "source_batch": "church",
+ "real_sky": {
+  "ut": "1866-12-09T21:45Z",
+  "lat": 42.2178,
+  "lon": -73.8293,
+  "az": 232,
+  "alt": 14,
+  "fov": 62,
+  "ground": "hills",
+  "caption": "The real sky from Olana on 9 December 1866, a quarter of an hour after sunset. The young Moon is to the left of the glow, over the river; Church put it to the right, over the Catskills."
+ }
+}

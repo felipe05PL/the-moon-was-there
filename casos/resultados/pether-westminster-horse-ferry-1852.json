@@ -1,0 +1,52 @@
+{
+ "id": "pether-westminster-horse-ferry-1852",
+ "computed_at": "2026-12-24T14:14",
+ "constraint": {
+  "lat": 51.4949,
+  "lon": -0.1249,
+  "start": "1850-01-01",
+  "end": "1852-12-31",
+  "body": "moon",
+  "az": 25.2,
+  "az_tol": 10.182828683622255,
+  "alt": [
+   6.502942449707396,
+   13.297057550292605
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 25.2,
+  "alt": 9.9,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.0,
+  "scale_px_per_deg": 15.37,
+  "field_of_view_deg": 72.0,
+  "residuals_deg": [
+   -0.0,
+   0.0
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 179,
+  "expected_by_chance": 30.92,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 3.0,
+ "confidence": "no_match"
+}

@@ -1,0 +1,196 @@
+{
+ "id": "arnesen-sound-1926",
+ "computed_at": "2026-12-24T16:05",
+ "constraint": {
+  "lat": 55.938,
+  "lon": 12.52,
+  "start": "1926-05-01",
+  "end": "1926-10-15",
+  "body": "moon",
+  "az": 110,
+  "az_tol": 35,
+  "alt": [
+   4,
+   16
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -4,
+   4
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 6,
+ "n_after_clues": 6,
+ "lunations": [
+  [
+   "1926-05-25",
+   "1926-05-26"
+  ],
+  [
+   "1926-06-24",
+   "1926-06-25"
+  ],
+  [
+   "1926-07-23"
+  ],
+  [
+   "1926-08-21"
+  ]
+ ],
+ "runs": [
+  [
+   "1926-05-25",
+   "1926-05-26",
+   2
+  ],
+  [
+   "1926-06-24",
+   "1926-06-25",
+   2
+  ],
+  [
+   "1926-07-23",
+   "1926-07-23",
+   1
+  ],
+  [
+   "1926-08-21",
+   "1926-08-21",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1926-05-26",
+   "date_julian": "1926-05-13",
+   "lmt_start": "19:44",
+   "lmt_mid": "20:24",
+   "lmt_end": "21:02",
+   "az": 136.1,
+   "alt": 8.33,
+   "sun_alt": -0.2,
+   "phase": 171.5,
+   "illum": 0.99,
+   "minutes": 80,
+   "ut_mid": "1926-05-26T19:33Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Signed and dated 26",
+    "Calm summer-looking sea, fishing-net stakes, people in an open boat"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1926-05-25",
+   "date_julian": "1926-05-12",
+   "lmt_start": "19:42",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:18",
+   "az": 140.1,
+   "alt": 14.51,
+   "sun_alt": 1.9,
+   "phase": 158.9,
+   "illum": 0.97,
+   "minutes": 38,
+   "ut_mid": "1926-05-25T19:09Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Signed and dated 26",
+    "Calm summer-looking sea, fishing-net stakes, people in an open boat"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1926-06-24",
+   "date_julian": "1926-06-11",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:20",
+   "lmt_end": "20:32",
+   "az": 142.4,
+   "alt": 5.51,
+   "sun_alt": 2.5,
+   "phase": 165.8,
+   "illum": 0.98,
+   "minutes": 28,
+   "ut_mid": "1926-06-24T19:29Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Signed and dated 26",
+    "Calm summer-looking sea, fishing-net stakes, people in an open boat"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1926-08-21",
+   "date_julian": "1926-08-08",
+   "lmt_start": "19:34",
+   "lmt_mid": "19:44",
+   "lmt_end": "19:54",
+   "az": 142.3,
+   "alt": 4.94,
+   "sun_alt": -2.7,
+   "phase": 155.4,
+   "illum": 0.95,
+   "minutes": 22,
+   "ut_mid": "1926-08-21T18:53Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Signed and dated 26",
+    "Calm summer-looking sea, fishing-net stakes, people in an open boat"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1926-06-25",
+   "date_julian": "1926-06-12",
+   "lmt_start": "21:20",
+   "lmt_mid": "21:24",
+   "lmt_end": "21:28",
+   "az": 144.0,
+   "alt": 4.31,
+   "sun_alt": -3.2,
+   "phase": 179.6,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1926-06-25T20:33Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Signed and dated 26",
+    "Calm summer-looking sea, fishing-net stakes, people in an open boat"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1926-07-23",
+   "date_julian": "1926-07-10",
+   "lmt_start": "20:08",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:10",
+   "az": 144.9,
+   "alt": 4.3,
+   "sun_alt": 1.2,
+   "phase": 160.5,
+   "illum": 0.97,
+   "minutes": 4,
+   "ut_mid": "1926-07-23T19:19Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Signed and dated 26",
+    "Calm summer-looking sea, fishing-net stakes, people in an open boat"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 16,
+  "expected_by_chance": 7.56,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.46,
+ "confidence": "shortlist"
+}
