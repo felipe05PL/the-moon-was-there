@@ -1,0 +1,88 @@
+{
+ "id": "finch-august-night-1898",
+ "title": "August Night",
+ "artist": "Alfred William Finch",
+ "artist_dates": "1854-1930",
+ "year_text": "1898",
+ "museum": "Ateneum, Finnish National Gallery, Helsinki",
+ "inventory": "A III 2407",
+ "page_url": "https://kokoelma.kansallisgalleria.fi/en/object/454253",
+ "image": {
+  "local": "datos/img/casos/finch-august-night-1898.jpg",
+  "page": "https://kokoelma.kansallisgalleria.fi/en/object/454253",
+  "licence": "CC0",
+  "credit": "Finnish National Gallery / Ateneum Art Museum"
+ },
+ "category": "impossible",
+ "headline": "This Moon had already set",
+ "summary": "Finch signed this at Borgå, now Porvoo, in Finland, in 1898, and called it August Night. A Moon less than half lit, bright on the right, shines high over the haystacks. In August, that far north, such a Moon keeps very low and goes down with the Sun. On 23, 24 and 25 August 1898 it was at the horizon by sunset. It could not hang there in the dark.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent_waxing",
+  "light": "night",
+  "lit_side": "right",
+  "why_phase": "A thick yellow crescent, lit on the right, a little less than half.",
+  "other_bodies": []
+ },
+ "real_sky": {
+  "ut": "1898-08-23T17:20Z",
+  "lat": 60.39,
+  "lon": 25.66,
+  "az": 203,
+  "alt": 2.5,
+  "fov": 50,
+  "ground": "hills",
+  "caption": "The real sky at Porvoo just before sunset on 23 August 1898, with the Moon 38% lit and almost down. Ring: about how high Finch painted it, if the picture spans an ordinary 50 degrees. We do not know which way he looked, so only the height counts."
+ },
+ "site": {
+  "place": "Porvoo (Borgå)",
+  "country": "Finland",
+  "observer": {
+   "lat": 60.39,
+   "lon": 25.66
+  },
+  "certainty": "sure",
+  "how_identified": "Written by the painter beside his signature. The field itself was not identified.",
+  "sources": [
+   {
+    "url": "https://kokoelma.kansallisgalleria.fi/en/object/454253",
+    "what_it_supports": "Title, year, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1000,
+   789
+  ],
+  "target": {
+   "x": 812,
+   "y": 78
+  },
+  "horizon_y": 440,
+  "azimuth": 219,
+  "azimuth_err": 180,
+  "altitude": 18,
+  "altitude_err": 8,
+  "how": "Direction not measured; the view is simply turned to the Moon. The height assumes that the picture spans 50 degrees."
+ },
+ "clues": [
+  {
+   "text": "Signed \"A W Finch Borgå 1898\".",
+   "source": "https://kokoelma.kansallisgalleria.fi/en/object/454253"
+  }
+ ],
+ "weak_points": [
+  "If the title was given later and it is not August, the Moon could be real.",
+  "The blue of the sky could be dusk rather than night. Even then the Moon was only two or three degrees high."
+ ],
+ "sources": [
+  {
+   "url": "https://kokoelma.kansallisgalleria.fi/en/object/454253",
+   "what_it_supports": "Title, year, signature, image",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude"
+}
