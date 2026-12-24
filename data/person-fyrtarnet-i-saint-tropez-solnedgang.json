@@ -1,0 +1,90 @@
+{
+ "id": "person-fyrtarnet-i-saint-tropez-solnedgang",
+ "wikidata": null,
+ "title": "The Lighthouse at Saint-Tropez, Sunset",
+ "artist": "Paul Signac",
+ "year_text": "",
+ "museum": "National Gallery of Denmark",
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Signac drew the Saint-Tropez lighthouse and noted that this was the previous evening's sunset. The sheet carries no date and the sun itself is not drawn.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "No disc drawn. Handwritten inscription read from the image: 'Le coucher de soleil d'hier soir - les courbes des montagnes se perdaient dans les volutes de nuages' ('Yesterday evening's sunset - the curves of the mountains were lost in the scrolls of cloud'). No date, month, place name or signature visible on the sheet."
+ },
+ "site": {
+  "place": "Saint-Tropez harbour quay, looking across the harbour mouth to the lighthouse and the hills over the gulf",
+  "observer": {
+   "lat": 43.2715,
+   "lon": 6.6355,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Lighthouse (from the title) between two moles with a mountain line behind; exact quay not identified",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/179777479",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   400,
+   319
+  ],
+  "target": null,
+  "horizon_y": 193,
+  "azimuth": 300,
+  "azimuth_err": 45,
+  "how": "Assumed: looking from the port past the lighthouse to the hills across the gulf, towards the sunset side. The mountains could not be identified and no sun is drawn.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1892-01-01",
+  "end": "1913-09-30",
+  "why": "Signac first went to Saint-Tropez in 1892 and moved to Antibes in September 1913; nothing on the sheet narrows it",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Paul_Signac",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Inscription says the sunset was seen the evening before ('hier soir'); no date given",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Museum record could not be opened (SMK API timed out), so any museum date or letter context is unchecked",
+  "Sun not drawn; direction is an assumption",
+  "Window spans two decades"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Paul_Signac",
+   "what_it_supports": "Saint-Tropez years"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/179777479",
+   "what_it_supports": "lighthouse position"
+  }
+ ],
+ "why_undatable": "Signac wrote on it \"yesterday evening's sunset\". He did not write which evening, and he lived there for twenty years.",
+ "artist_dates": "1863-1935",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

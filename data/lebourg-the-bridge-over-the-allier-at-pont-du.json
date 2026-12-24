@@ -1,0 +1,114 @@
+{
+ "id": "lebourg-the-bridge-over-the-allier-at-pont-du",
+ "wikidata": "Q126366332",
+ "title": "The Bridge over the Allier at Pont-du-Château in Winter",
+ "artist": "Albert Lebourg",
+ "year_text": "signed 'A. Lebourg 85'",
+ "museum": "Musee d'art Roger-Quilliot, 54-4-1",
+ "page_url": "https://pop.culture.gouv.fr/notice/joconde/M0121002959",
+ "image": {
+  "commons_file": "Albert Lebourg - La Neige à Pont-du-Château (MARQ 54-4-1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Albert_Lebourg_-_La_Neige_à_Pont-du-Château_(MARQ_54-4-1).jpg",
+  "licence": "Public domain",
+  "credit": "Musee d'art Roger-Quilliot, 54-4-1, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Lebourg painted the snowbound bridge over the Allier in the last months of 1885. The hazy Sun cannot single out a day.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Veiled warm glow, no hard edge, above snowy hills."
+ },
+ "site": {
+  "place": "Above the north bank by the bridge over the Allier, Pont-du-Chateau, looking south",
+  "observer": {
+   "lat": 45.7976,
+   "lon": 3.2581,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The town side is north of the river; looking south puts the bridge on the left and the river running away to the west, as painted. Bridge position from OpenStreetMap (assumed to be the 18th-century bridge).",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/37908252",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   330,
+   227
+  ],
+  "target": {
+   "x": 182,
+   "y": 39
+  },
+  "horizon_y": null,
+  "azimuth": 190,
+  "azimuth_err": 30,
+  "how": "Bridge runs about north-south; the glow is a little right of its far end.",
+  "altitude": 13,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1885-10-01",
+  "end": "1885-12-31",
+  "why": "Dated 85; Lebourg's second stay ran from late September 1885 to early March 1886, so snow in an 1885 canvas falls in this part (end of September to 31 December).",
+  "sources": [
+   {
+    "url": "https://pop.culture.gouv.fr/notice/joconde/M0121002959",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.sothebys.com/en/buy/auction/2022/art-impressionniste-et-moderne-day-sale/pont-du-chateau-matinee-dautomne",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Snow and veiled winter Sun.",
+   "source": "https://pop.culture.gouv.fr/notice/joconde/M0121002959",
+   "supports": {
+    "months": [
+     11,
+     12
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Stay from late September 1885 to early March 1886.",
+   "source": "https://www.sothebys.com/en/buy/auction/2022/art-impressionniste-et-moderne-day-sale/pont-du-chateau-matinee-dautomne",
+   "supports": {
+    "after": "1885-09-20",
+    "before": "1886-03-10"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "A winter Sun changes too little to date a day; snow records would be the better filter.",
+  "If Lebourg dated the canvas later from memory, the window fails."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://pop.culture.gouv.fr/notice/joconde/M0121002959",
+   "what_it_supports": "signed and dated 85, stay of 1885"
+  },
+  {
+   "url": "https://www.sothebys.com/en/buy/auction/2022/art-impressionniste-et-moderne-day-sale/pont-du-chateau-matinee-dautomne",
+   "what_it_supports": "dates of stays"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/37908252",
+   "what_it_supports": "bridge coordinates"
+  }
+ ],
+ "why_undatable": "Snow, a low Sun in the south and the winter of 1885. That is all of November and December.",
+ "artist_dates": "1849-1928",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

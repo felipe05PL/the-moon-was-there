@@ -1,0 +1,111 @@
+{
+ "id": "waud-harpers-ferry-moonlight-1863",
+ "museum": "Library of Congress, Washington",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Harpers_Ferry_by_moonlight_LCCN2004661196.jpg",
+ "image": {
+  "page": "https://commons.wikimedia.org/wiki/File:Harpers_Ferry_by_moonlight_LCCN2004661196.jpg",
+  "commons_file": "Harpers Ferry by moonlight LCCN2004661196.jpg",
+  "licence": "Public domain",
+  "credit": "Library of Congress, via Wikimedia Commons"
+ },
+ "title": "Harpers Ferry by Moonlight",
+ "artist": "Alfred R. Waud",
+ "artist_dates": "1828-1891",
+ "year_text": "December 1863",
+ "category": "impossible",
+ "headline": "A real place and a real month, but no full Moon hangs that low there in December",
+ "summary": "Alfred Waud drew for Harper's Weekly and followed the Union army for the whole war. On this sheet he wrote the month, December 1863, and the name of every hill: Maryland Heights on the left, Loudoun Heights in the gap, Bolivar Heights on the right. So we know which way he was looking, east-south-east down the Potomac, and the Moon is over Loudoun Heights. He drew it round and barely above the hills. A December full Moon does not do that. It rises far to the north-east, and by the time it gets round to Loudoun Heights it is about 50 degrees up, far off the top of the sheet. He must have pulled it down to fit it in.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Bank of the Potomac below Bolivar Heights, Harpers Ferry, West Virginia",
+  "country": "United States",
+  "observer": {
+   "lat": 39.3335,
+   "lon": -77.762
+  },
+  "certainty": "probable",
+  "how_identified": "Waud wrote the names of the three heights and the river along the bottom of the sheet. Only the Potomac bank west of the town has them in that order.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Harpers_Ferry_by_moonlight_LCCN2004661196.jpg",
+    "what_it_supports": "Drawing with the names written on it",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1226,
+   872
+  ],
+  "target": {
+   "x": 768,
+   "y": 171
+  },
+  "horizon_y": 452,
+  "azimuth": 117,
+  "azimuth_err": 15,
+  "altitude": 8,
+  "altitude_err": 6,
+  "how": "Direction of Loudoun Heights from the bank. Maryland Heights stands about 6 degrees above the river there, which gives the scale."
+ },
+ "window": {
+  "start": "1863-12-01",
+  "end": "1863-12-31",
+  "why": "The month is written on the sheet twice.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Harpers_Ferry_by_moonlight_LCCN2004661196.jpg",
+    "what_it_supports": "Inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "Why it cannot be",
+ "clues": [
+  {
+   "text": "Written on the sheet: \"Harpers Ferry by moonlight, Dec 1863\", and the names Maryland heights, Potomac river, Loudoun heights and Bolivar heights.",
+   "source": "https://commons.wikimedia.org/wiki/File:Harpers_Ferry_by_moonlight_LCCN2004661196.jpg"
+  },
+  {
+   "text": "The Moon was more than 90% lit from 21 to 28 December 1863. On those nights it passed over Loudoun Heights (105 to 130 degrees) at least 39 degrees up, and 48 degrees or more around full Moon.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Drawn height above the river: between 5 and 12 degrees, taking Maryland Heights as the ruler.",
+   "source": "Our computation"
+  },
+  {
+   "text": "A Moon does stand that low there in the first week of December 1863, before dawn, but it is a thick crescent and not a round disc.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "He may have drawn a crescent or half Moon as a plain dot. It is only a few millimetres wide.",
+  "The sheet says \"over\", so there is a note on the back that we have not read."
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Harpers_Ferry_by_moonlight_LCCN2004661196.jpg",
+   "what_it_supports": "Title, inscriptions, date and image",
+   "seen": "page"
+  }
+ ],
+ "real_sky": {
+  "ut": "1863-12-25T02:45Z",
+  "lat": 39.3335,
+  "lon": -77.762,
+  "az": 117,
+  "alt": 26,
+  "fov": 70,
+  "ground": "land",
+  "caption": "The real sky on 24 December 1863, about half past nine in the evening, looking towards Loudoun Heights. The full Moon is some 50 degrees up."
+ },
+ "researched_by": "Claude",
+ "res": null
+}

@@ -1,0 +1,101 @@
+{
+ "id": "homer-the-artist-s-studio-in-an-afternoon-fo",
+ "wikidata": "Q138589492",
+ "title": "The Artist's Studio in an Afternoon Fog",
+ "artist": "Winslow Homer",
+ "year_text": "1894",
+ "museum": "Memorial Art Gallery, 1941.32",
+ "page_url": "https://magart.rochester.edu/objects-1/info/455",
+ "image": {
+  "commons_file": "Winslow Homer - The Artist's Studio in an Afternoon Fog (1894).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Winslow_Homer_-_The_Artist's_Studio_in_an_Afternoon_Fog_(1894).jpg",
+  "licence": "Public domain",
+  "credit": "Memorial Art Gallery, 1941.32, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Homer shows his own studio on the Maine coast with the Sun glowing through afternoon fog. Only the year is documented.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Small white disc seen through fog above the silhouetted houses, surrounded by a broad glow."
+ },
+ "site": {
+  "place": "Shore rocks east of Homer's studio, Prouts Neck, looking roughly west",
+  "observer": {
+   "lat": 43.5282,
+   "lon": -70.3187,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The studio's balcony projects on the left of the middle building and sea shows at lower left, so the sea (south) is on the viewer's left (our reading).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Winslow_Homer_Studio",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   330,
+   261
+  ],
+  "target": {
+   "x": 184,
+   "y": 51
+  },
+  "horizon_y": null,
+  "azimuth": 260,
+  "azimuth_err": 35,
+  "how": "Viewer assumed east or south-east of the studio; the Sun stands almost above it.",
+  "altitude": 14,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1894-01-01",
+  "end": "1894-12-31",
+  "why": "Signed and dated 1894; no month found.",
+  "sources": [
+   {
+    "url": "https://magart.rochester.edu/objects-1/info/455",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Title says afternoon fog.",
+   "source": "https://magart.rochester.edu/objects-1/info/455",
+   "independent": true
+  },
+  {
+   "text": "Given to the architect J. C. Stevens in payment for a house design of 1894 (search summary of a Down East article).",
+   "source": "https://downeast.com/homers-window/",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Museum page shows a human check and was not used beyond search summaries.",
+  "Image is only 330 px wide.",
+  "No month, so little to constrain."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://magart.rochester.edu/objects-1/info/455",
+   "what_it_supports": "date, signature, subject (search summary)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Winslow_Homer_Studio",
+   "what_it_supports": "studio coordinates via Wikipedia API"
+  },
+  {
+   "url": "https://downeast.com/homers-window/",
+   "what_it_supports": "1894, Stevens (search summary)"
+  }
+ ],
+ "why_undatable": "We know the house and the year. But the Sun is high enough in the fog to fit an afternoon in any month of 1894.",
+ "artist_dates": "1836-1910",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

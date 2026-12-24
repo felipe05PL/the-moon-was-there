@@ -1,0 +1,903 @@
+{
+ "id": "flandrin-rome-at-night-1836",
+ "wikidata": null,
+ "title": "View of Rome at Night",
+ "artist": "Hippolyte Flandrin",
+ "year_text": "1836",
+ "museum": "Städel Museum, Frankfurt am Main",
+ "page_url": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+ "image": {
+  "commons_file": "",
+  "page": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+  "licence": "Public domain",
+  "credit": "Städel Museum, Frankfurt am Main"
+ },
+ "category": "shortlist",
+ "summary": "Hippolyte Flandrin was living at the Villa Medici, the French Academy in Rome, when he made this watercolour. He wrote on it where he stood, on the loggia, and the year. The tower on the left is on the Capitol and the dome is the Gesù, so he was looking south. On 29 August 1836 he told a friend in a letter that \"the other evening\", before going to bed, he had taken a chair out to the loggia to enjoy the city by moonlight, with the light behind the buildings. The Moon was full on the 26th. Late in the evening on those nights it stood exactly there, in the south behind the rooftops, but at least 20 degrees up and not 6.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Whitish round disc behind thin cloud bands, upper left; city silhouetted against a lighter lower sky. Museum indexes it as full moon.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Loggia of the Villa Medici, Rome",
+  "observer": {
+   "lat": 41.9083,
+   "lon": 12.4825,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Inscribed by the artist 'de la Loge de la Villa Medicis / Hte Flandrin. Rome. 1836.'",
+  "sources": [
+   {
+    "url": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   900,
+   563
+  ],
+  "target": {
+   "x": 162,
+   "y": 58
+  },
+  "horizon_y": 278,
+  "azimuth": 176,
+  "azimuth_err": 20,
+  "how": "The tower of the Palazzo Senatorio, the dome of the Gesù and the column of Marcus Aurelius give the direction and the scale. The Moon is just left of the tower, almost due south.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ],
+  "landmarks_used": [
+   {
+    "name": "Campidoglio, tower of Palazzo Senatorio (identification by bearing fit)",
+    "x": 225,
+    "lat": 41.89291,
+    "lon": 12.48335,
+    "source": "https://nominatim.openstreetmap.org/search?q=Palazzo+Senatorio+Roma"
+   },
+   {
+    "name": "Dome of the Gesu (identification by bearing fit)",
+    "x": 693,
+    "lat": 41.89588,
+    "lon": 12.47982,
+    "source": "https://nominatim.openstreetmap.org/search?q=Chiesa+del+Gesu+Roma"
+   },
+   {
+    "name": "Column of Marcus Aurelius (identification by bearing fit)",
+    "x": 862,
+    "lat": 41.90085,
+    "lon": 12.47999,
+    "source": "https://nominatim.openstreetmap.org/search?q=Colonna+di+Marco+Aurelio+Roma"
+   }
+  ]
+ },
+ "window": {
+  "start": "1836-01-01",
+  "end": "1836-12-31",
+  "why": "Dated 1836; he was a pensioner at the Villa Medici all year (autumn fever; in Albano 2-18 December).",
+  "sources": [
+   {
+    "url": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.mba-lyon.fr/sites/mba/files/medias/images/2021-03/Chronologie_Freres_Flandrin.pdf",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://archive.org/details/lettresetpense00flanuoft",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\".",
+   "source": "https://archive.org/details/lettresetpense00flanuoft",
+   "supports": {
+    "after": "1836-08-20",
+    "before": "1836-08-29"
+   },
+   "independent": true
+  },
+  {
+   "text": "Signed: \"de la Loge de la Villa Medicis, Hte Flandrin. Rome. 1836\"",
+   "source": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+   "independent": true
+  },
+  {
+   "text": "He spent 2 to 18 December 1836 in Albano.",
+   "source": "https://www.mba-lyon.fr/sites/mba/files/medias/images/2021-03/Chronologie_Freres_Flandrin.pdf",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The letter does not mention a watercolour. Without it, every full Moon of 1836 is possible.",
+  "He painted the Moon about 6 degrees above the horizon. In the south of Rome it never got lower than 20 degrees that year.",
+  "The last figure of the year is small. The museum reads 1836.",
+  "We take \"the other evening\" to mean the nine days before the letter. That is our assumption."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://sammlung.staedelmuseum.de/en/work/view-of-rome-at-night",
+   "what_it_supports": "inscription, date, full-moon index"
+  },
+  {
+   "url": "https://archive.org/details/lettresetpense00flanuoft",
+   "what_it_supports": "Delaborde 1865, letter of 29 August 1836"
+  },
+  {
+   "url": "https://www.mba-lyon.fr/sites/mba/files/medias/images/2021-03/Chronologie_Freres_Flandrin.pdf",
+   "what_it_supports": "Flandrin chronology 1836"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1809-1864",
+ "inventory": "16722 Z",
+ "headline": "The nights of 24 to 27 August 1836, if his letter is about this evening",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": {
+  "id": "flandrin-rome-at-night-1836",
+  "computed_at": "2026-12-24T20:21",
+  "constraint": {
+   "lat": 41.9083,
+   "lon": 12.4825,
+   "start": "1836-01-01",
+   "end": "1836-12-31",
+   "body": "moon",
+   "az": 176,
+   "az_tol": 20,
+   "alt": [
+    0,
+    60
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 37,
+  "n_after_clues": 4,
+  "lunations": [
+   [
+    "1836-08-24",
+    "1836-08-25",
+    "1836-08-27",
+    "1836-08-28"
+   ]
+  ],
+  "runs": [
+   [
+    "1836-08-24",
+    "1836-08-28",
+    4
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1836-08-25",
+    "date_julian": "1836-08-13",
+    "lmt_start": "22:04",
+    "lmt_mid": "23:20",
+    "lmt_end": "00:36",
+    "az": 175.7,
+    "alt": 28.97,
+    "sun_alt": -36.3,
+    "phase": 171.4,
+    "illum": 0.99,
+    "minutes": 154,
+    "ut_mid": "1836-08-25T22:30Z",
+    "fit": 0.03,
+    "clues_for": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-08-27",
+    "date_julian": "1836-08-15",
+    "lmt_start": "23:04",
+    "lmt_mid": "00:14",
+    "lmt_end": "01:24",
+    "az": 175.5,
+    "alt": 34.84,
+    "sun_alt": -37.5,
+    "phase": 185.5,
+    "illum": 1.0,
+    "minutes": 142,
+    "ut_mid": "1836-08-26T23:24Z",
+    "fit": 0.16,
+    "clues_for": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-08-24",
+    "date_julian": "1836-08-12",
+    "lmt_start": "20:58",
+    "lmt_mid": "22:22",
+    "lmt_end": "23:44",
+    "az": 176.0,
+    "alt": 24.2,
+    "sun_alt": -32.0,
+    "phase": 157.1,
+    "illum": 0.96,
+    "minutes": 168,
+    "ut_mid": "1836-08-24T21:32Z",
+    "fit": 0.19,
+    "clues_for": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-08-28",
+    "date_julian": "1836-08-16",
+    "lmt_start": "00:04",
+    "lmt_mid": "01:06",
+    "lmt_end": "02:08",
+    "az": 175.8,
+    "alt": 41.32,
+    "sun_alt": -35.8,
+    "phase": 199.2,
+    "illum": 0.97,
+    "minutes": 126,
+    "ut_mid": "1836-08-28T00:16Z",
+    "fit": 0.36,
+    "clues_for": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1836-05-02",
+    "date_julian": "1836-04-20",
+    "lmt_start": "23:02",
+    "lmt_mid": "00:18",
+    "lmt_end": "01:34",
+    "az": 176.0,
+    "alt": 29.23,
+    "sun_alt": -32.2,
+    "phase": 188.9,
+    "illum": 0.99,
+    "minutes": 154,
+    "ut_mid": "1836-05-01T23:28Z",
+    "fit": 0.03,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-07-30",
+    "date_julian": "1836-07-18",
+    "lmt_start": "00:22",
+    "lmt_mid": "01:36",
+    "lmt_end": "02:50",
+    "az": 175.7,
+    "alt": 31.76,
+    "sun_alt": -25.6,
+    "phase": 204.8,
+    "illum": 0.95,
+    "minutes": 150,
+    "ut_mid": "1836-07-30T00:46Z",
+    "fit": 0.06,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-05-28",
+    "date_julian": "1836-05-16",
+    "lmt_start": "20:48",
+    "lmt_mid": "22:02",
+    "lmt_end": "23:14",
+    "az": 176.1,
+    "alt": 32.23,
+    "sun_alt": -20.7,
+    "phase": 155.0,
+    "illum": 0.95,
+    "minutes": 148,
+    "ut_mid": "1836-05-28T21:12Z",
+    "fit": 0.07,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-09-22",
+    "date_julian": "1836-09-10",
+    "lmt_start": "20:58",
+    "lmt_mid": "22:08",
+    "lmt_end": "23:16",
+    "az": 177.1,
+    "alt": 32.16,
+    "sun_alt": -41.5,
+    "phase": 152.6,
+    "illum": 0.94,
+    "minutes": 140,
+    "ut_mid": "1836-09-22T21:18Z",
+    "fit": 0.07,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-05-29",
+    "date_julian": "1836-05-17",
+    "lmt_start": "21:36",
+    "lmt_mid": "22:56",
+    "lmt_end": "00:16",
+    "az": 175.7,
+    "alt": 26.68,
+    "sun_alt": -24.3,
+    "phase": 169.5,
+    "illum": 0.99,
+    "minutes": 162,
+    "ut_mid": "1836-05-29T22:06Z",
+    "fit": 0.11,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-07-29",
+    "date_julian": "1836-07-17",
+    "lmt_start": "23:18",
+    "lmt_mid": "00:38",
+    "lmt_end": "01:58",
+    "az": 175.5,
+    "alt": 26.37,
+    "sun_alt": -28.4,
+    "phase": 190.5,
+    "illum": 0.99,
+    "minutes": 162,
+    "ut_mid": "1836-07-28T23:48Z",
+    "fit": 0.12,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-04-04",
+    "date_julian": "1836-03-23",
+    "lmt_start": "00:24",
+    "lmt_mid": "00:56",
+    "lmt_end": "01:26",
+    "az": 164.6,
+    "alt": 31.21,
+    "sun_alt": -40.6,
+    "phase": 207.7,
+    "illum": 0.94,
+    "minutes": 64,
+    "ut_mid": "1836-04-04T00:06Z",
+    "fit": 0.16,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-04-30",
+    "date_julian": "1836-04-18",
+    "lmt_start": "22:16",
+    "lmt_mid": "23:26",
+    "lmt_end": "00:34",
+    "az": 176.4,
+    "alt": 35.24,
+    "sun_alt": -32.2,
+    "phase": 174.7,
+    "illum": 1.0,
+    "minutes": 140,
+    "ut_mid": "1836-04-30T22:36Z",
+    "fit": 0.17,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-05-03",
+    "date_julian": "1836-04-21",
+    "lmt_start": "23:52",
+    "lmt_mid": "01:16",
+    "lmt_end": "02:38",
+    "az": 176.1,
+    "alt": 24.36,
+    "sun_alt": -29.2,
+    "phase": 203.4,
+    "illum": 0.96,
+    "minutes": 168,
+    "ut_mid": "1836-05-03T00:26Z",
+    "fit": 0.19,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-05-30",
+    "date_julian": "1836-05-18",
+    "lmt_start": "22:32",
+    "lmt_mid": "23:58",
+    "lmt_end": "01:22",
+    "az": 176.0,
+    "alt": 22.52,
+    "sun_alt": -25.7,
+    "phase": 184.2,
+    "illum": 1.0,
+    "minutes": 172,
+    "ut_mid": "1836-05-30T23:08Z",
+    "fit": 0.25,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-07-27",
+    "date_julian": "1836-07-15",
+    "lmt_start": "22:10",
+    "lmt_mid": "23:36",
+    "lmt_end": "01:02",
+    "az": 175.6,
+    "alt": 22.34,
+    "sun_alt": -28.2,
+    "phase": 175.9,
+    "illum": 1.0,
+    "minutes": 174,
+    "ut_mid": "1836-07-27T22:46Z",
+    "fit": 0.25,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-09-23",
+    "date_julian": "1836-09-11",
+    "lmt_start": "21:48",
+    "lmt_mid": "22:54",
+    "lmt_end": "00:00",
+    "az": 175.6,
+    "alt": 38.27,
+    "sun_alt": -46.1,
+    "phase": 166.2,
+    "illum": 0.99,
+    "minutes": 134,
+    "ut_mid": "1836-09-23T22:04Z",
+    "fit": 0.26,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-04-03",
+    "date_julian": "1836-03-22",
+    "lmt_start": "23:42",
+    "lmt_mid": "00:48",
+    "lmt_end": "01:52",
+    "az": 176.3,
+    "alt": 38.56,
+    "sun_alt": -41.4,
+    "phase": 194.2,
+    "illum": 0.98,
+    "minutes": 132,
+    "ut_mid": "1836-04-02T23:58Z",
+    "fit": 0.28,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-06-27",
+    "date_julian": "1836-06-15",
+    "lmt_start": "21:12",
+    "lmt_mid": "22:40",
+    "lmt_end": "00:06",
+    "az": 175.9,
+    "alt": 21.18,
+    "sun_alt": -21.5,
+    "phase": 165.0,
+    "illum": 0.98,
+    "minutes": 176,
+    "ut_mid": "1836-06-27T21:50Z",
+    "fit": 0.29,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-06-30",
+    "date_julian": "1836-06-18",
+    "lmt_start": "23:26",
+    "lmt_mid": "00:54",
+    "lmt_end": "02:20",
+    "az": 175.9,
+    "alt": 21.05,
+    "sun_alt": -23.3,
+    "phase": 195.0,
+    "illum": 0.98,
+    "minutes": 176,
+    "ut_mid": "1836-06-30T00:04Z",
+    "fit": 0.29,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-06-01",
+    "date_julian": "1836-05-20",
+    "lmt_start": "23:34",
+    "lmt_mid": "01:02",
+    "lmt_end": "02:30",
+    "az": 175.7,
+    "alt": 20.25,
+    "sun_alt": -23.9,
+    "phase": 199.1,
+    "illum": 0.97,
+    "minutes": 178,
+    "ut_mid": "1836-06-01T00:12Z",
+    "fit": 0.32,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-07-26",
+    "date_julian": "1836-07-14",
+    "lmt_start": "21:02",
+    "lmt_mid": "22:30",
+    "lmt_end": "23:58",
+    "az": 175.6,
+    "alt": 20.19,
+    "sun_alt": -24.4,
+    "phase": 161.1,
+    "illum": 0.97,
+    "minutes": 178,
+    "ut_mid": "1836-07-26T21:40Z",
+    "fit": 0.32,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-06-28",
+    "date_julian": "1836-06-16",
+    "lmt_start": "22:18",
+    "lmt_mid": "23:46",
+    "lmt_end": "01:14",
+    "az": 175.8,
+    "alt": 19.97,
+    "sun_alt": -24.2,
+    "phase": 180.0,
+    "illum": 1.0,
+    "minutes": 178,
+    "ut_mid": "1836-06-28T22:56Z",
+    "fit": 0.33,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-04-29",
+    "date_julian": "1836-04-17",
+    "lmt_start": "21:34",
+    "lmt_mid": "22:36",
+    "lmt_end": "23:36",
+    "az": 176.2,
+    "alt": 41.83,
+    "sun_alt": -30.0,
+    "phase": 160.7,
+    "illum": 0.97,
+    "minutes": 124,
+    "ut_mid": "1836-04-29T21:46Z",
+    "fit": 0.38,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-09-24",
+    "date_julian": "1836-09-12",
+    "lmt_start": "22:44",
+    "lmt_mid": "23:44",
+    "lmt_end": "00:42",
+    "az": 176.0,
+    "alt": 44.86,
+    "sun_alt": -48.5,
+    "phase": 179.5,
+    "illum": 1.0,
+    "minutes": 120,
+    "ut_mid": "1836-09-24T22:54Z",
+    "fit": 0.47,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-04-02",
+    "date_julian": "1836-03-21",
+    "lmt_start": "23:02",
+    "lmt_mid": "00:00",
+    "lmt_end": "00:58",
+    "az": 176.1,
+    "alt": 45.2,
+    "sun_alt": -42.9,
+    "phase": 180.6,
+    "illum": 1.0,
+    "minutes": 118,
+    "ut_mid": "1836-04-01T23:10Z",
+    "fit": 0.49,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-10-22",
+    "date_julian": "1836-10-10",
+    "lmt_start": "21:28",
+    "lmt_mid": "22:24",
+    "lmt_end": "23:18",
+    "az": 176.1,
+    "alt": 48.7,
+    "sun_alt": -54.5,
+    "phase": 160.1,
+    "illum": 0.97,
+    "minutes": 112,
+    "ut_mid": "1836-10-22T21:34Z",
+    "fit": 0.59,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-03-05",
+    "date_julian": "1836-02-22",
+    "lmt_start": "00:28",
+    "lmt_mid": "01:22",
+    "lmt_end": "02:16",
+    "az": 176.1,
+    "alt": 48.95,
+    "sun_alt": -50.7,
+    "phase": 200.2,
+    "illum": 0.97,
+    "minutes": 110,
+    "ut_mid": "1836-03-05T00:32Z",
+    "fit": 0.6,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-09-26",
+    "date_julian": "1836-09-14",
+    "lmt_start": "23:38",
+    "lmt_mid": "00:30",
+    "lmt_end": "01:22",
+    "az": 175.6,
+    "alt": 51.4,
+    "sun_alt": -48.0,
+    "phase": 192.5,
+    "illum": 0.99,
+    "minutes": 106,
+    "ut_mid": "1836-09-25T23:40Z",
+    "fit": 0.67,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-03-31",
+    "date_julian": "1836-03-19",
+    "lmt_start": "22:22",
+    "lmt_mid": "23:14",
+    "lmt_end": "00:04",
+    "az": 176.1,
+    "alt": 51.82,
+    "sun_alt": -41.9,
+    "phase": 167.2,
+    "illum": 0.99,
+    "minutes": 104,
+    "ut_mid": "1836-03-31T22:24Z",
+    "fit": 0.69,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-10-23",
+    "date_julian": "1836-10-11",
+    "lmt_start": "22:22",
+    "lmt_mid": "23:10",
+    "lmt_end": "23:56",
+    "az": 176.1,
+    "alt": 55.04,
+    "sun_alt": -58.6,
+    "phase": 172.7,
+    "illum": 1.0,
+    "minutes": 96,
+    "ut_mid": "1836-10-23T22:20Z",
+    "fit": 0.78,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-03-04",
+    "date_julian": "1836-02-21",
+    "lmt_start": "23:50",
+    "lmt_mid": "00:38",
+    "lmt_end": "01:24",
+    "az": 176.6,
+    "alt": 55.28,
+    "sun_alt": -53.9,
+    "phase": 187.2,
+    "illum": 1.0,
+    "minutes": 96,
+    "ut_mid": "1836-03-03T23:48Z",
+    "fit": 0.8,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-09-27",
+    "date_julian": "1836-09-15",
+    "lmt_start": "00:32",
+    "lmt_mid": "01:18",
+    "lmt_end": "02:02",
+    "az": 176.2,
+    "alt": 57.65,
+    "sun_alt": -44.8,
+    "phase": 205.1,
+    "illum": 0.95,
+    "minutes": 92,
+    "ut_mid": "1836-09-27T00:28Z",
+    "fit": 0.86,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-03-30",
+    "date_julian": "1836-03-18",
+    "lmt_start": "21:44",
+    "lmt_mid": "22:28",
+    "lmt_end": "23:12",
+    "az": 176.0,
+    "alt": 58.07,
+    "sun_alt": -38.7,
+    "phase": 154.1,
+    "illum": 0.95,
+    "minutes": 90,
+    "ut_mid": "1836-03-30T21:38Z",
+    "fit": 0.89,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-11-20",
+    "date_julian": "1836-11-08",
+    "lmt_start": "21:08",
+    "lmt_mid": "21:52",
+    "lmt_end": "22:34",
+    "az": 176.3,
+    "alt": 58.84,
+    "sun_alt": -57.1,
+    "phase": 153.0,
+    "illum": 0.95,
+    "minutes": 88,
+    "ut_mid": "1836-11-20T21:02Z",
+    "fit": 0.9,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-02-05",
+    "date_julian": "1836-01-24",
+    "lmt_start": "01:14",
+    "lmt_mid": "01:58",
+    "lmt_end": "02:40",
+    "az": 176.6,
+    "alt": 59.0,
+    "sun_alt": -55.8,
+    "phase": 206.9,
+    "illum": 0.95,
+    "minutes": 88,
+    "ut_mid": "1836-02-05T01:08Z",
+    "fit": 0.92,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-10-24",
+    "date_julian": "1836-10-12",
+    "lmt_start": "23:14",
+    "lmt_mid": "23:22",
+    "lmt_end": "23:30",
+    "az": 159.8,
+    "alt": 59.5,
+    "sun_alt": -59.5,
+    "phase": 184.7,
+    "illum": 1.0,
+    "minutes": 18,
+    "ut_mid": "1836-10-24T22:32Z",
+    "fit": 0.97,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   },
+   {
+    "date": "1836-03-02",
+    "date_julian": "1836-02-19",
+    "lmt_start": "23:10",
+    "lmt_mid": "23:14",
+    "lmt_end": "23:18",
+    "az": 158.3,
+    "alt": 59.73,
+    "sun_alt": -52.4,
+    "phase": 174.1,
+    "illum": 1.0,
+    "minutes": 10,
+    "ut_mid": "1836-03-02T22:24Z",
+    "fit": 0.98,
+    "clues_for": [],
+    "clues_against": [
+     "Letter to Ambroise Thomas, 29 August 1836: \"L'autre soir, avant de me coucher, je pris une chaise et j'allai m'établir sur la loge\"."
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 62,
+   "expected_by_chance": 35.62,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 1.0,
+  "confidence": "probable"
+ }
+}

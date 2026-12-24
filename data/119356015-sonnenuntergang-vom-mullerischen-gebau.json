@@ -1,0 +1,97 @@
+{
+ "id": "119356015-sonnenuntergang-vom-mullerischen-gebau",
+ "wikidata": null,
+ "title": "Sunset from the Müller Building, Vienna",
+ "artist": "Blasius Höfel",
+ "year_text": "sketchbook III, 1820-1822",
+ "museum": "Albertina, 35115/24v",
+ "page_url": "https://sammlungenonline.albertina.at/objects/258422",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "A Vienna engraver noted the colours of a setting Sun from a building beside the old Rotenturm gate. His sketchbook dates it to 1820-1822.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Half disc labelled 'roth' (red) resting on a wooded ridge, rays fanning up, bands of small clouds; note at top 'am unteren Rande goldgelb' (golden yellow at the lower edge)."
+ },
+ "site": {
+  "place": "Mullersches Gebaude by the Rotenturm, Vienna",
+  "observer": {
+   "lat": 48.2117,
+   "lon": 16.377,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title names the building; neighbouring sheets of the sketchbook are Vienna (Prater, Am Tabor, Bisamberg); a Vienna playbill places the 'Mullerisches Gebaude' next to the Rothenthurm.",
+  "sources": [
+   {
+    "url": "https://www.digital.wienbibliothek.at/id/1933120",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   960
+  ],
+  "target": {
+   "x": 612,
+   "y": 495
+  },
+  "horizon_y": null,
+  "azimuth": 285,
+  "azimuth_err": 30,
+  "how": "Assumption: a sunset seen over wooded hills from that spot means the Wienerwald, west to north-west of the city centre. No landmark in the sketch was identified.",
+  "altitude": 3,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1820-01-01",
+  "end": "1822-12-31",
+  "why": "Albertina dates sketchbook III to 1820-1822.",
+  "sources": [
+   {
+    "url": "https://sammlungenonline.albertina.at/objects/258422",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Leaves just before this one (22r, 22v-23r) are dated 1 October 1820; this is leaf 24v. If the book was filled in order, the sketch is after that day (assumption).",
+   "source": "https://sammlungenonline.albertina.at/objects/258422",
+   "supports": {
+    "after": "1820-10-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The handwriting could be read as 'Sonnenaufgang' (sunrise) at first sight; the Albertina reads 'Sonnenuntergang', which also fits wooded hills being to the west.",
+  "No day or month on the sheet.",
+  "A Sun sketch constrains season and hour, not a single day."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://sammlungenonline.albertina.at/objects/258422",
+   "what_it_supports": "artist, sketchbook dates, inscriptions, neighbouring sheets"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q881901",
+   "what_it_supports": "GND 119356015 is Blasius Hofel"
+  },
+  {
+   "url": "https://www.digital.wienbibliothek.at/id/1933120",
+   "what_it_supports": "Mullerisches Gebaude next to the Rothenthurm (seen via Europeana search)"
+  }
+ ],
+ "why_undatable": "A quick sketch of a sunset over the roofs of Vienna, with the colours noted in words. It comes from a sketchbook of about 1820 to 1822, and the direction is only a guess.",
+ "artist_dates": "1792-1863",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

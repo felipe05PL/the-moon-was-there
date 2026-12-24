@@ -1,0 +1,118 @@
+{
+ "id": "sandby-caernarvon-castle-night",
+ "wikidata": null,
+ "title": "Caernarvon Castle (Night)",
+ "artist": "Paul Sandby",
+ "year_text": "1776",
+ "museum": "National Gallery of Art, Washington",
+ "page_url": "https://www.nga.gov/artworks/222965-caernarvon-castle-night",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Sandby's print shows Caernarfon Castle from across the Seiont with the Moon breaking through clouds. It was made years after his tour, and the night effect is probably pictorial.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright disc partly veiled by streaked cloud at left; roughly round, phase not reliable. Fires or smoke at right.",
+  "phase": null
+ },
+ "site": {
+  "place": "South bank of the river Seiont opposite the castle, looking north",
+  "observer": {
+   "lat": 53.1381,
+   "lon": -4.2764,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Eagle Tower with its turrets at the left (west) end of the castle, town waterfront beyond it, river in front",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/70264991",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   380
+  ],
+  "target": {
+   "x": 130,
+   "y": 147
+  },
+  "horizon_y": 240,
+  "azimuth": 310,
+  "azimuth_err": 30,
+  "how": "Eagle Tower bears about north-north-west from the south bank; Moon 165 px further left with assumed focal length 430 px",
+  "altitude": 12,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1770-01-01",
+  "end": "1771-09-04",
+  "why": "Sandby first visited Wales in 1770 and toured north Wales with Sir Watkin Williams-Wynn 21 August to 4 September 1771; the plate is published 1 September 1776",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sir_Watkin_Williams-Wynn,_4th_Baronet",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Paul_Sandby",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Published 1 September 1776 (plate inscription as reported in search)",
+   "source": "https://www.nga.gov/collection/art-object-page.222965.html",
+   "supports": {
+    "before": "1776-09-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Aquatint composed for publication",
+  "No record that he saw the castle by moonlight",
+  "Caernarfon not named in the tour dates found",
+  "NGA page answered 403"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Sir_Watkin_Williams-Wynn,_4th_Baronet",
+   "what_it_supports": "1771 tour dates"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Paul_Sandby",
+   "what_it_supports": "1770 first Welsh visit"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/70264991",
+   "what_it_supports": "castle position"
+  }
+ ],
+ "why_undatable": "Sandby toured North Wales in 1770 and 1771 and published this plate in 1776. Nine nights would fit, but the night effect was most likely added in the workshop.",
+ "artist_dates": "1731-1809",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

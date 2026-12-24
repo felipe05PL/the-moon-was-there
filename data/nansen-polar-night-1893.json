@@ -1,0 +1,91 @@
+{
+ "id": "nansen-polar-night-1893",
+ "artist": "Fridtjof Nansen",
+ "artist_dates": "1861-1930",
+ "museum": "Plate in Farthest North, 1897",
+ "page_url": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html#plate10",
+ "image": {
+  "page": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html#plate10",
+  "licence": "Public domain",
+  "credit": "Farthest North, volume II, 1897, via Project Gutenberg"
+ },
+ "title": "The Polar Night",
+ "year_text": "24 November 1893",
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1893-11-24",
+ "headline": "24 November 1893: the Moon that never set, at the right height",
+ "summary": "At noon on 24 November 1893 the Sun was 8 degrees below the horizon at the Fram, and the Moon had not set for two days. Nansen painted it with a full ring, two mock moons and an arc on top. The ring is 22 degrees from the Moon, so it gives us the scale: he put the Moon about 15 degrees above the ice. That day the real one went round the whole sky without ever coming lower than 12.6 degrees. It was between 11 and 19 degrees up from twenty past seven in the morning until half past four, so he most likely drew it in what should have been daytime. Three more of his plates carry a date from those days, and in all three the height fits as well.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "On board the Fram, frozen into the ice of the Arctic Ocean",
+  "country": "Arctic Ocean",
+  "observer": {
+   "lat": 78.2,
+   "lon": 138.5,
+   "eye_m": 5
+  },
+  "certainty": "sure",
+  "how_identified": "Nansen's diary gives the position every few days: 77° 43' north, 138° 8' east on 7 November 1893, and a little further north by the end of the month.",
+  "sources": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/30197/pg30197-images.html",
+    "what_it_supports": "Position of the ship",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "What he drew and what was there",
+ "clues": [
+  {
+   "text": "Caption: \"The Polar Night, 24th November 1893. Water-Colour Sketch\".",
+   "source": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html#plate10"
+  },
+  {
+   "text": "Height by the ring: 15.3 degrees here, and 15.6 in the pastel of the same day. The real Moon was between 12.6 and 37.5 degrees up that day.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The two plates dated 22 November give 3.6 and 10.5 degrees. That day the real Moon went from 2.4 up to 29 degrees.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The ring that ice crystals make round the Moon has a radius of about 22 degrees.",
+   "source": "https://en.wikipedia.org/wiki/22%C2%B0_halo"
+  }
+ ],
+ "weak_points": [
+  "The book itself says that the Moon was full on 23 November, and we had read it. So this was not a blind test, and we leave it out of the score on the \"Painters under oath\" page.",
+  "The heights come from hand drawings, good to about 4 degrees.",
+  "The hours are local time by the Sun. The ship's clock may have been different."
+ ],
+ "sources": [
+  {
+   "url": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html",
+   "what_it_supports": "Plate, caption, date and image",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/22%C2%B0_halo",
+   "what_it_supports": "Size of the ring",
+   "seen": "page"
+  }
+ ],
+ "real_sky": {
+  "ut": "1893-11-24T02:46Z",
+  "lat": 78.2,
+  "lon": 138.5,
+  "az": 356,
+  "alt": 12,
+  "fov": 80,
+  "ground": "sea",
+  "caption": "The real sky at the Fram on 24 November 1893 at noon, looking north. The full Moon is at its lowest, 12.6 degrees up."
+ },
+ "researched_by": "Claude",
+ "res": null
+}

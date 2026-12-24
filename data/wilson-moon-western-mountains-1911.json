@@ -1,0 +1,221 @@
+{
+ "id": "wilson-moon-western-mountains-1911",
+ "artist": "Edward Adrian Wilson",
+ "artist_dates": "1872-1912",
+ "museum": "Plate in Scott's Last Expedition, 1913",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Scott%27s_last_expedition_BHL48066061.jpg",
+ "image": {
+  "page": "https://commons.wikimedia.org/wiki/File:Scott%27s_last_expedition_BHL48066061.jpg",
+  "commons_file": "Scott's last expedition BHL48066061.jpg",
+  "licence": "Public domain",
+  "credit": "Scott's Last Expedition, 1913, via Wikimedia Commons"
+ },
+ "title": "Moonlight over the Western Mountains, Looking West from Cape Evans",
+ "year_text": "August 1911",
+ "category": "shortlist",
+ "conf_cap": "shortlist",
+ "headline": "Most likely the morning of 12 August 1911",
+ "summary": "A small round Moon with a yellow glow hangs over the mountains across McMurdo Sound. Wilson wrote \"Aug. 1911, looking West from Cape Evans\" and left the day blank. So close to the Pole the full Moon can go round the sky for days without setting, and it is only low in the west for a few hours. That August a round Moon was there on just three mornings, the 10th, the 11th and the 12th. Scott's diary helps with the rest. On the 11th a blizzard was blowing, and on the 10th the Moon was still too high. The 12th was the first of \"two delightfully calm days\", and it fits best.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk_or_night",
+  "why_phase": "Small round disc",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Cape Evans, Ross Island, Antarctica",
+  "country": "Antarctica",
+  "observer": {
+   "lat": -77.636,
+   "lon": 166.4,
+   "eye_m": 8
+  },
+  "certainty": "sure",
+  "how_identified": "Written on the sheet: looking West from Cape Evans.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Scott%27s_last_expedition_BHL48066061.jpg",
+    "what_it_supports": "Inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   958
+  ],
+  "target": {
+   "x": 395,
+   "y": 310
+  },
+  "horizon_y": 595,
+  "azimuth": 270,
+  "azimuth_err": 30,
+  "altitude": 10,
+  "altitude_err": 8,
+  "how": "He wrote that he was looking west. The Moon is left of the middle, so we allow 30 degrees either way. The mountains across the Sound are only 1 or 2 degrees high, which makes the Moon a few degrees up, but he may have stretched them."
+ },
+ "window": {
+  "start": "1911-08-01",
+  "end": "1911-08-31",
+  "why": "Written on the sheet: August 1911, with the day left blank.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Scott%27s_last_expedition_BHL48066061.jpg",
+    "what_it_supports": "Inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Scott, 11 August 1911: \"The long-expected blizzard came in the night; it is still blowing hard with drift.\"",
+   "source": "https://www.gutenberg.org/ebooks/11579",
+   "independent": true,
+   "supports": {
+    "not_between": [
+     "1911-08-11",
+     "1911-08-11"
+    ]
+   }
+  },
+  {
+   "text": "Scott, 14 August: since Friday's storm \"we have had two delightfully calm days\".",
+   "source": "https://www.gutenberg.org/ebooks/11579",
+   "independent": true
+  },
+  {
+   "text": "Scott, 10 August: the day before, the full Moon opposite the twilight lit the icebergs \"by the yellow lunar light\".",
+   "source": "https://www.gutenberg.org/ebooks/11579",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The direction is only as good as the word \"west\". The free terrain model of Antarctica is too coarse to measure it on the mountains.",
+  "On the 13th, also calm, the Moon was 92% lit and lower. If he painted it rounder than it was, that morning is possible too.",
+  "He often worked up his pencil notes into watercolours days later."
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Scott%27s_last_expedition_BHL48066061.jpg",
+   "what_it_supports": "Inscription and image",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.gutenberg.org/ebooks/11579",
+   "what_it_supports": "Weather and Moon in August 1911",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude",
+ "res": {
+  "id": "wilson-moon-western-mountains-1911",
+  "computed_at": "2026-12-24T20:19",
+  "constraint": {
+   "lat": -77.636,
+   "lon": 166.4,
+   "start": "1911-08-01",
+   "end": "1911-08-31",
+   "body": "moon",
+   "az": 270,
+   "az_tol": 30,
+   "alt": [
+    2,
+    18
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 3,
+  "n_after_clues": 2,
+  "lunations": [
+   [
+    "1911-08-10",
+    "1911-08-12"
+   ]
+  ],
+  "runs": [
+   [
+    "1911-08-10",
+    "1911-08-12",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1911-08-12",
+    "date_julian": "1911-07-30",
+    "lmt_start": "05:24",
+    "lmt_mid": "07:24",
+    "lmt_end": "09:24",
+    "az": 268.4,
+    "alt": 11.51,
+    "sun_alt": -10.4,
+    "phase": 200.1,
+    "illum": 0.97,
+    "minutes": 242,
+    "ut_mid": "1911-08-11T20:18Z",
+    "fit": 0.13,
+    "clues_for": [
+     "Scott, 11 August 1911: \"The long-expected blizzard came in the night; it is still blowing hard with drift.\""
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1911-08-10",
+    "date_julian": "1911-07-28",
+    "lmt_start": "06:44",
+    "lmt_mid": "07:14",
+    "lmt_end": "07:44",
+    "az": 247.0,
+    "alt": 16.45,
+    "sun_alt": -11.5,
+    "phase": 176.8,
+    "illum": 1.0,
+    "minutes": 62,
+    "ut_mid": "1911-08-09T20:08Z",
+    "fit": 0.79,
+    "clues_for": [
+     "Scott, 11 August 1911: \"The long-expected blizzard came in the night; it is still blowing hard with drift.\""
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1911-08-11",
+    "date_julian": "1911-07-29",
+    "lmt_start": "06:14",
+    "lmt_mid": "07:24",
+    "lmt_end": "08:34",
+    "az": 256.6,
+    "alt": 14.11,
+    "sun_alt": -10.7,
+    "phase": 188.4,
+    "illum": 0.99,
+    "minutes": 142,
+    "ut_mid": "1911-08-10T20:18Z",
+    "fit": 0.49,
+    "clues_for": [],
+    "clues_against": [
+     "Scott, 11 August 1911: \"The long-expected blizzard came in the night; it is still blowing hard with drift.\""
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 6,
+   "expected_by_chance": 3.66,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.08,
+  "confidence": "shortlist"
+ }
+}

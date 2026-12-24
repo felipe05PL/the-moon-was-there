@@ -1,0 +1,191 @@
+{
+ "id": "nansen-moonlight-phenomena-1893",
+ "artist": "Fridtjof Nansen",
+ "artist_dates": "1861-1930",
+ "museum": "Plate in Farthest North, 1897",
+ "page_url": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html#plate12",
+ "image": {
+  "page": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html#plate12",
+  "licence": "Public domain",
+  "credit": "Farthest North, volume II, 1897, via Project Gutenberg"
+ },
+ "title": "Moonlight Phenomena at the Beginning of the Polar Night",
+ "year_text": "November 1893",
+ "category": "shortlist",
+ "conf_cap": "shortlist",
+ "headline": "22 or 23 November 1893: the ring round the Moon gives the night",
+ "summary": "In the autumn of 1893 Nansen let the ice close round his ship, the Fram, and waited for it to carry him towards the Pole. The Sun set for the last time and he drew the Moon instead. This plate is dated only \"November 1893\". But the two bright spots on either side are mock moons, made by ice crystals in the air, and they always stand 22 degrees from the Moon. So the drawing has its own ruler. It says that the Moon was only about 3 degrees above the ice. With our usual margins, a round Moon was that low over the Fram on just two days of that month, 22 and 23 November. Before that it was not round yet. After that it stayed higher all day long. The 22nd fits best, and Nansen dated another plate with almost the same sky to that very day.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "why_phase": "Round disc",
+  "other_bodies": [
+   "stars"
+  ]
+ },
+ "site": {
+  "place": "On board the Fram, frozen into the ice of the Arctic Ocean",
+  "country": "Arctic Ocean",
+  "observer": {
+   "lat": 78.2,
+   "lon": 138.5,
+   "eye_m": 5
+  },
+  "certainty": "sure",
+  "how_identified": "Nansen's diary gives the position every few days: 77° 43' north, 138° 8' east on 7 November 1893, and a little further north by the end of the month.",
+  "sources": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/30197/pg30197-images.html",
+    "what_it_supports": "Position of the ship",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   708,
+   491
+  ],
+  "target": {
+   "x": 364,
+   "y": 247
+  },
+  "horizon_y": 288,
+  "altitude": 3.4,
+  "altitude_err": 4,
+  "how": "The mock moons are drawn 262 pixels from the Moon on average. They stand 22 degrees from it in nature. The Moon is 41 pixels above the horizon, so 3.4 degrees. The direction is not known and we do not use it."
+ },
+ "window": {
+  "start": "1893-11-01",
+  "end": "1893-11-30",
+  "why": "The caption says November 1893.",
+  "sources": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html",
+    "what_it_supports": "Caption",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Caption: \"Moonlight Phenomena at the Beginning of the Polar Night, November 1893\".",
+   "source": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html",
+   "independent": true
+  },
+  {
+   "text": "Another plate shows almost the same sky, with the Moon 3.6 degrees up by the same ruler. That one is dated 22 November 1893.",
+   "source": "https://www.gutenberg.org/cache/epub/30197/pg30197-images.html#plate08",
+   "independent": true
+  },
+  {
+   "text": "In his diary he writes that \"these last days\" the Moon had rings, mock moons and axes.",
+   "source": "https://www.gutenberg.org/cache/epub/30197/pg30197-images.html",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The height comes from a hand drawing. We decided on 4 degrees of error before computing, and our program never takes less than 6 for a height estimated like this. With 4 degrees the 23rd drops out.",
+  "On the 21st the Moon was already 90% lit. If he drew it rounder than it was, that night is possible too.",
+  "We used a copy of the printed plate, not the original sketch."
+ ],
+ "sources": [
+  {
+   "url": "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html",
+   "what_it_supports": "Plate, caption, date and image",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/22%C2%B0_halo",
+   "what_it_supports": "Size of the ring",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude",
+ "res": {
+  "id": "nansen-moonlight-phenomena-1893",
+  "computed_at": "2026-12-24T20:01",
+  "constraint": {
+   "lat": 78.2,
+   "lon": 138.5,
+   "start": "1893-11-01",
+   "end": "1893-11-30",
+   "body": "moon",
+   "az": null,
+   "az_tol": 4,
+   "alt": [
+    -0.5,
+    9.4
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 2,
+  "n_after_clues": 2,
+  "lunations": [
+   [
+    "1893-11-22",
+    "1893-11-23"
+   ]
+  ],
+  "runs": [
+   [
+    "1893-11-22",
+    "1893-11-23",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1893-11-22",
+    "date_julian": "1893-11-10",
+    "lmt_start": "05:00",
+    "lmt_mid": "09:42",
+    "lmt_end": "14:24",
+    "az": 354.0,
+    "alt": 2.4,
+    "sun_alt": -9.4,
+    "phase": 155.8,
+    "illum": 0.96,
+    "minutes": 566,
+    "ut_mid": "1893-11-22T00:28Z",
+    "fit": 0.0,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1893-11-23",
+    "date_julian": "1893-11-11",
+    "lmt_start": "08:48",
+    "lmt_mid": "10:46",
+    "lmt_end": "12:42",
+    "az": 355.9,
+    "alt": 8.09,
+    "sun_alt": -8.4,
+    "phase": 170.3,
+    "illum": 0.99,
+    "minutes": 236,
+    "ut_mid": "1893-11-23T01:32Z",
+    "fit": 0.74,
+    "clues_for": [],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 3,
+   "expected_by_chance": null,
+   "p_at_least_one": null
+  },
+  "years_searched": 0.08,
+  "confidence": "shortlist"
+ }
+}

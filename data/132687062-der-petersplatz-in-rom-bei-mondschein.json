@@ -1,0 +1,124 @@
+{
+ "id": "132687062-der-petersplatz-in-rom-bei-mondschein",
+ "wikidata": null,
+ "title": "St Peter's Square in Rome by Moonlight",
+ "artist": "https://d-nb.info/gnd/132687062",
+ "year_text": "",
+ "museum": "The Albertina Museum",
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "A show view of St Peter's Square by moonlight, attributed in the batch record to the Roman view-painter Francesco Panini. It is a repeatable studio composition, so the Moon need not record a real night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small full white disc among thin clouds at far left, south of the facade. The facade and square lighting do not follow it consistently.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "East end of Piazza San Pietro (raised, idealised viewpoint) looking west to the basilica",
+  "observer": {
+   "lat": 41.9022,
+   "lon": 12.46,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Symmetrical view on the basilica axis",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/799694267",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   770
+  ],
+  "target": {
+   "x": 85,
+   "y": 330
+  },
+  "horizon_y": 500,
+  "azimuth": 232,
+  "azimuth_err": 12,
+  "how": "View axis about 268 deg (obelisk to dome); Moon about 475 px left of the axis with a focal length estimated 500-800 px. The wide veduta perspective is not strictly consistent.",
+  "altitude": 14,
+  "altitude_err": 7,
+  "landmarks": [
+   {
+    "name": "Vatican obelisk (top)",
+    "x": 561,
+    "lat": 41.90224,
+    "lon": 12.45726,
+    "source": "https://www.openstreetmap.org/way/799694267"
+   },
+   {
+    "name": "St Peter's dome (top of cross)",
+    "x": 512,
+    "lat": 41.90213,
+    "lon": 12.45337,
+    "source": "https://www.openstreetmap.org/way/117968816"
+   },
+   {
+    "name": "Maderno fountain (north, right)",
+    "x": 829,
+    "lat": 41.90278,
+    "lon": 12.45724,
+    "source": "https://www.openstreetmap.org/way/244928138"
+   },
+   {
+    "name": "Bernini fountain (south, left)",
+    "x": 252,
+    "lat": 41.9017,
+    "lon": 12.45728,
+    "source": "https://www.openstreetmap.org/way/244928574"
+   }
+  ]
+ },
+ "window": {
+  "start": "1765-01-01",
+  "end": "1812-12-31",
+  "why": "Panini's working life; a moonlit view of the square published by him is listed as c.1770 (search result title, page answered 403)",
+  "sources": [
+   {
+    "url": "https://lobid.org/gnd/132687062.json",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.rct.uk/collection/705163-d",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Undated sheet; related moonlit print c.1770",
+   "source": "https://www.rct.uk/collection/705163-d",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Standard veduta formula",
+  "No date on record",
+  "Window of decades"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://lobid.org/gnd/132687062.json",
+   "what_it_supports": "artist identity and life dates"
+  },
+  {
+   "url": "https://www.rct.uk/collection/705163-d",
+   "what_it_supports": "related moonlit view c.1770, seen only as a search result"
+  }
+ ],
+ "why_undatable": "St Peter's Square is exact. The date of the view is not known to within decades.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}
