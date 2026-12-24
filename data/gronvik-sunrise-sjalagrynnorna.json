@@ -1,0 +1,100 @@
+{
+ "id": "gronvik-sunrise-sjalagrynnorna",
+ "wikidata": "Q20791608",
+ "title": "Sunrise, Själagrynnorna",
+ "artist": "Gunvor Grönvik",
+ "year_text": "1944",
+ "museum": "Finnish National Gallery (A III 2558)",
+ "page_url": "https://kokoelma.kansallisgalleria.fi/en/object/460049",
+ "image": {
+  "commons_file": "Gunvor Grönvik - Sunrise, Själagrynnorna - A III 2558 - Finnish National Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gunvor_Grönvik_-_Sunrise,_Själagrynnorna_-_A_III_2558_-_Finnish_National_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Finnish National Gallery (A III 2558), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Grönvik shows a red sun rising behind a rocky islet in 1944. The skerries could not be located, so no particular morning can be tied to it.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Red-orange full disc just above the far shore, behind a bare granite skerry with a beached rowing boat."
+ },
+ "site": {
+  "place": "Själagrynnorna skerries (presumably Finnish coast; not located)",
+  "certainty": "weak",
+  "how_identified": "Title only; neither OpenStreetMap nor web searches found the name",
+  "sources": [
+   {
+    "url": "https://kokoelma.kansallisgalleria.fi/en/object/460049",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1097
+  ],
+  "target": {
+   "x": 950.0,
+   "y": 385.0
+  },
+  "horizon_y": 412.0,
+  "azimuth": 50,
+  "azimuth_err": 40,
+  "how": "Assumption: title says sunrise, so a north-easterly to easterly direction for a Finnish summer; nothing in the picture measures it.",
+  "altitude": 1,
+  "altitude_err": 1.5
+ },
+ "window": {
+  "start": "1944-05-01",
+  "end": "1944-09-30",
+  "why": "Signed and dated 1944; open water and green-brown grass imply the ice-free season (assumption).",
+  "sources": [
+   {
+    "url": "https://kokoelma.kansallisgalleria.fi/en/object/460049",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signature 'Gunvor Grönvik -44'; no ice or snow.",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Born in Turku; painted sea motifs; no record found of where she spent summer 1944.",
+   "source": "https://sv.wikipedia.org/wiki/Gunvor_Gr%C3%B6nvik",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Place not found",
+  "No summer chronology for 1944",
+  "Sun direction unmeasured"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://kokoelma.kansallisgalleria.fi/en/object/460049",
+   "what_it_supports": "Title and museum record"
+  },
+  {
+   "url": "https://sv.wikipedia.org/wiki/Gunvor_Gr%C3%B6nvik",
+   "what_it_supports": "Biography"
+  }
+ ],
+ "why_undatable": "A sunrise among the skerries, signed in 1944. We could not find any place called Själagrynnorna on the maps.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

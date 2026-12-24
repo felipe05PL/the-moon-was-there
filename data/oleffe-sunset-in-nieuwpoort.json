@@ -1,0 +1,103 @@
+{
+ "id": "oleffe-sunset-in-nieuwpoort",
+ "wikidata": "Q21620224",
+ "title": "Sunset in Nieuwpoort",
+ "artist": "Auguste Oleffe",
+ "year_text": "1906",
+ "museum": "Royal Museum of Fine Arts Antwerp",
+ "page_url": "https://www.wikidata.org/wiki/Q21620224",
+ "image": {
+  "commons_file": "Auguste Oleffe - Zonsondergang in Nieuwpoort - 2192 - Royal Museum of Fine Arts Antwerp.tiff",
+  "page": "https://commons.wikimedia.org/wiki/File:Auguste_Oleffe_-_Zonsondergang_in_Nieuwpoort_-_2192_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+  "licence": "Public domain",
+  "credit": "Royal Museum of Fine Arts Antwerp, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Auguste Oleffe painted a red sunset over the harbour at Nieuwpoort in 1906. The view cannot be fixed and the month is unknown, so the Sun cannot name a day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Pale half-hidden disc just on a dark low horizon with red cloud above and a reflection in the water; the setting Sun (title)."
+ },
+ "site": {
+  "place": "By the harbour channel with timber jetties, Nieuwpoort",
+  "observer": {
+   "lat": 51.1167,
+   "lon": 2.75,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Inscribed 'Nieuwpoort 1906'; a water channel between timber pile structures. Exact spot and facing not identified (\"assumption\": true); coordinates are those of the town.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nieuwpoort,_Belgium",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1038
+  ],
+  "target": {
+   "x": 592.0,
+   "y": 525.0
+  },
+  "horizon_y": 552.0,
+  "azimuth": 290,
+  "azimuth_err": 45,
+  "how": "Only that it is a sunset seen across the harbour with a dark far shore; no landmark fixes the facing.",
+  "altitude": 1,
+  "altitude_err": 1
+ },
+ "window": {
+  "start": "1906-01-01",
+  "end": "1906-12-31",
+  "why": "Dated 1906 on the canvas with the place name. He is said to have moved to Auderghem in 1906, which may shorten the period.",
+  "sources": [
+   {
+    "url": "https://www.kmska.be/nl/meesterwerk/zonsondergang-in-nieuwpoort",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikiwand.com/nl/Auguste_Oleffe",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Inscription 'Nieuwpoort 1906'.",
+   "source": "https://www.kmska.be/nl/meesterwerk/zonsondergang-in-nieuwpoort",
+   "supports": {
+    "after": "1906-01-01",
+    "before": "1906-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No identifiable landmark; loose brushwork.",
+  "Facing unknown, so the Sun's azimuth gives no usable season."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.kmska.be/nl/meesterwerk/zonsondergang-in-nieuwpoort",
+   "what_it_supports": "date 1906, size, inventory 2192"
+  },
+  {
+   "url": "https://www.wikiwand.com/nl/Auguste_Oleffe",
+   "what_it_supports": "Oleffe in Nieuwpoort from 1895, moved in 1906"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Nieuwpoort,_Belgium",
+   "what_it_supports": "town location"
+  }
+ ],
+ "why_undatable": "The town and the year, 1906, are written on it. The harbour is only a dark band, so any evening of the year fits.",
+ "artist_dates": "1867-1931",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

@@ -1,0 +1,119 @@
+{
+ "id": "daubigny-castle-gaillard-in-andelys-eure",
+ "wikidata": null,
+ "title": "Château Gaillard at Les Andelys",
+ "artist": "Charles-François Daubigny",
+ "year_text": "1877",
+ "museum": "Musée d'Orsay, Paris (RF 3782, per WikiArt)",
+ "page_url": "https://www.wikiart.org/en/charles-francois-daubigny/castle-gaillard-in-andelys-eure-1877",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "The ruined Château Gaillard stands against a red evening Sun above the Seine valley. The panel is dated 1877.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Red disc low to the right of the castle ruin in an orange-yellow sky. The 256x256 image is squashed: the panel is 39 x 67 cm (WikiArt data; the Orsay page showed a bot check and was not read). Frame visible in the image."
+ },
+ "site": {
+  "place": "Hillside east of Château Gaillard, Les Andelys, looking west-north-west",
+  "observer": {
+   "lat": 49.2375,
+   "lon": 1.4075,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Ruin in the left foreground, Seine valley and a possible church spire to the right. The spot was worked out from that arrangement, not documented.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Ch%C3%A2teau+Gaillard,+Les+Andelys&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 107,
+   "y": 117
+  },
+  "horizon_y": 124,
+  "azimuth": 290,
+  "azimuth_err": 35,
+  "how": "Estimated from the arrangement of ruin (left) and possible church (right) seen from the east side; Sun between them, near the ruin. The spire identification is doubtful.",
+  "altitude": 1.0,
+  "altitude_err": 1.0,
+  "landmarks": [
+   {
+    "name": "Château Gaillard keep",
+    "x": 52,
+    "lat": 49.238,
+    "lon": 1.4036,
+    "source": "https://nominatim.openstreetmap.org/search?q=Ch%C3%A2teau+Gaillard,+Les+Andelys&format=json"
+   },
+   {
+    "name": "Possible spire of Saint-Sauveur, Petit Andely (very uncertain identification)",
+    "x": 215,
+    "lat": 49.2422,
+    "lon": 1.3999,
+    "source": "https://nominatim.openstreetmap.org/search?q=%C3%89glise+Saint-Sauveur,+Les+Andelys&format=json"
+   }
+  ]
+ },
+ "window": {
+  "start": "1874-05-01",
+  "end": "1877-10-31",
+  "why": "Dated 1877; Henriet records a stop at Les Andelys on a boat trip in the mid-1870s, so sketches may be earlier than the panel. Bounds are an assumption.",
+  "sources": [
+   {
+    "url": "https://www.wikiart.org/en/charles-francois-daubigny/castle-gaillard-in-andelys-eure-1877",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "http://www.daubigny.van-gogh.fr/daubigny-charles-francois-page-3.php",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Orsay alternative title mentions the effect of the setting Sun (seen in search results).",
+   "source": "https://www.musee-orsay.fr/en/artworks/chateau-gaillard-les-andelys-239",
+   "independent": true
+  },
+  {
+   "text": "Stop at Les Andelys during a Seine boat trip.",
+   "source": "http://www.daubigny.van-gogh.fr/daubigny-charles-francois-page-3.php",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewpoint and spire not verified; direction could be well off.",
+  "Painted landscape may be recomposed in the studio.",
+  "Far hills raise the horizon, so altitude is rough."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/charles-francois-daubigny/castle-gaillard-in-andelys-eure-1877",
+   "what_it_supports": "date, size, collection"
+  },
+  {
+   "url": "http://www.daubigny.van-gogh.fr/daubigny-charles-francois-page-3.php",
+   "what_it_supports": "Les Andelys stop"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Ch%C3%A2teau+Gaillard,+Les+Andelys&format=json",
+   "what_it_supports": "castle coordinates"
+  }
+ ],
+ "why_undatable": "The ruined castle is certain, the hill he painted from is not. The Sun could be setting at any time from February to October.",
+ "artist_dates": "1817-1878",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

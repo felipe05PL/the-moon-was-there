@@ -1,0 +1,105 @@
+{
+ "id": "aivazovsky-the-monastery-of-george-cape-fiolent",
+ "wikidata": "Q73119484",
+ "title": "The Monastery of Saint George, Cape Fiolent",
+ "artist": "Ivan Aivazovsky",
+ "year_text": "1846",
+ "museum": "Feodosia Aivazovsky gallery (unverified)",
+ "page_url": "https://gallerix.org/s/1819898631/N/391687011",
+ "image": {
+  "commons_file": "Мыс Фиолен Айвазовского.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Мыс_Фиолен_Айвазовского.jpg",
+  "licence": "Public domain",
+  "credit": "Feodosia Aivazovsky gallery (unverified), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Aivazovsky's moonlit view of the cliffs under the monastery at Cape Fiolent in Crimea, dated 1846. It is a studio composition with no documented night behind it.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright disc low in a hazy sky among lit clouds, with a long glitter path. Image squashed to 256x256 (canvas 122.5 x 192.5 cm).",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Shore below the St George Monastery at Fiolent, Crimea",
+  "observer": {
+   "lat": 44.501,
+   "lon": 33.51,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title; the rocks are loosely rendered and the composition looks reworked in the studio.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   813
+  ],
+  "target": {
+   "x": 655.0,
+   "y": 397.0
+  },
+  "horizon_y": 578.0,
+  "azimuth": 110,
+  "azimuth_err": 60,
+  "how": "Judged: land on the left and open sea on the right on a coast running roughly east-west suggests an easterly view.",
+  "altitude": 10,
+  "altitude_err": 6
+ },
+ "window": {
+  "start": "1846-01-01",
+  "end": "1846-12-31",
+  "why": "Dated 1846. No document found placing him at Fiolent on particular days; he may have relied on an earlier visit.",
+  "sources": [
+   {
+    "url": "https://gallerix.org/s/1819898631/N/391687011",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://download.osmand.net/wiki/File:%D0%9C%D1%8B%D1%81_%D0%A4%D0%B8%D0%BE%D0%BB%D0%B5%D0%BD_%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE.jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dated 1846",
+   "source": "https://download.osmand.net/wiki/File:%D0%9C%D1%8B%D1%81_%D0%A4%D0%B8%D0%BE%D0%BB%D0%B5%D0%BD_%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE.jpg",
+   "supports": {
+    "before": "1846-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Visit not documented",
+  "Viewing direction speculative",
+  "Studio painting",
+  "Holding museum not confirmed"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://gallerix.org/s/1819898631/N/391687011",
+   "what_it_supports": "title, 1846, size"
+  },
+  {
+   "url": "https://download.osmand.net/wiki/File:%D0%9C%D1%8B%D1%81_%D0%A4%D0%B8%D0%BE%D0%BB%D0%B5%D0%BD_%D0%90%D0%B9%D0%B2%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE.jpg",
+   "what_it_supports": "title, 1846, 122.5 x 192.5 cm"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9+%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8C&format=json",
+   "what_it_supports": "monastery coordinates"
+  }
+ ],
+ "why_undatable": "Aivazovsky painted the sea from memory, in the studio, and said so. No visit to the cape is recorded for 1846.",
+ "artist_dates": "1817-1900",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

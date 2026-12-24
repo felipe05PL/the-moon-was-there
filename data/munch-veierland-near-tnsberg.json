@@ -1,0 +1,119 @@
+{
+ "id": "munch-veierland-near-tnsberg",
+ "wikidata": "Q18891345",
+ "title": "Veierland near Tønsberg",
+ "artist": "Edvard Munch",
+ "year_text": "1887",
+ "museum": "National Museum of Art, Architecture and Design",
+ "page_url": "https://www.wikidata.org/wiki/Q18891345",
+ "image": {
+  "commons_file": "Edvard Munch - Flowery Meadow at Veierland - NG.M.01235b - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Flowery_Meadow_at_Veierland_-_NG.M.01235b_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Photo: Nasjonalmuseet, Oslo, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Munch painted a flowering meadow on the island of Veierland under a high pale Moon during the family's summer there in 1887. Which way he faced is unknown, so the sky cannot choose a date.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Round creamy disc high in a blue-green sky over a flowering meadow; first exhibited as a summer evening, so the Moon; soft edge leaves a veiled Sun just possible.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "A meadow (Løkka) a few minutes' walk from Vestgården, Veierland",
+  "observer": {
+   "lat": 59.164,
+   "lon": 10.345,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The local history society places the motif near Vestgården, where the family lodged; the exact meadow and facing are not given.",
+  "sources": [
+   {
+    "url": "https://www.notteroyhistorielag.no/edvard-munch-og-mer-enn-vrengen-landhandel/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1929
+  ],
+  "target": {
+   "x": 648.0,
+   "y": 195.0
+  },
+  "horizon_y": 640.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 17,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1887-06-01",
+  "end": "1887-08-31",
+  "why": "The family rented on Veierland in summer 1887; no exact dates found. The picture is unsigned and dated from the place name.",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01235b",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.notteroyhistorielag.no/edvard-munch-og-mer-enn-vrengen-landhandel/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Shown in 1889 as 'Sommeraften på Veirland' (Summer evening on Veierland).",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01235b",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8
+    ],
+    "before": "1889-04-01"
+   },
+   "independent": true
+  },
+  {
+   "text": "Meadow in full white bloom.",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01235b",
+   "supports": {
+    "months": [
+     6,
+     7
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No compass direction.",
+  "No dates for the family's stay beyond 'summer 1887'."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01235b",
+   "what_it_supports": "date inferred, summer 1887, 1889 exhibition title"
+  },
+  {
+   "url": "https://www.notteroyhistorielag.no/edvard-munch-og-mer-enn-vrengen-landhandel/",
+   "what_it_supports": "Vestgården lodging, meadow nearby"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/6181695031",
+   "what_it_supports": "Vestgården position"
+  }
+ ],
+ "why_undatable": "Summer of 1887, a white meadow and a high pale Moon. Which way he was facing is not known.",
+ "artist_dates": "1863-1944",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

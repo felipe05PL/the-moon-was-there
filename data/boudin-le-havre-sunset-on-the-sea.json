@@ -1,0 +1,95 @@
+{
+ "id": "boudin-le-havre-sunset-on-the-sea",
+ "wikidata": "Q108479138",
+ "title": "Le Havre: Sunset on the Sea",
+ "artist": "Eugène Boudin",
+ "year_text": "1885",
+ "museum": "Museum Barberini, Potsdam (Hasso Plattner Collection)",
+ "page_url": "https://sammlung.museum-barberini.de/en/MB-Bou-06",
+ "image": {
+  "commons_file": "Eugène Boudin. Le-Havre. Sonnenuntergang am Meer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eugène_Boudin._Le-Havre._Sonnenuntergang_am_Meer.jpg",
+  "licence": "Public domain",
+  "credit": "Museum Barberini, Potsdam (Hasso Plattner Collection), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A round pale Sun sinks into the sea off Le Havre, mirrored in the wet sand. The canvas is dated 1885.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Pale round disc just above the sea horizon in a pink evening sky, wet sand in front. It could be a rising Moon, but the title and warm sky indicate the Sun."
+ },
+ "site": {
+  "place": "Beach at Le Havre",
+  "observer": {
+   "lat": 49.495,
+   "lon": 0.092,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only.",
+  "sources": [
+   {
+    "url": "https://sammlung.museum-barberini.de/en/MB-Bou-06",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   896
+  ],
+  "target": {
+   "x": 655.0,
+   "y": 622.0
+  },
+  "horizon_y": 660.0,
+  "azimuth": 280,
+  "azimuth_err": 40,
+  "how": "Open sea horizon seen from Le Havre's west-facing shore; no landmark.",
+  "altitude": 1.8,
+  "altitude_err": 1.0
+ },
+ "window": {
+  "start": "1885-04-01",
+  "end": "1885-10-31",
+  "why": "Signed and dated 85; no document places him on particular days. Coast-season bounds are an assumption.",
+  "sources": [
+   {
+    "url": "https://sammlung.museum-barberini.de/en/MB-Bou-06",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.muma-lehavre.fr/en/node/991",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated E. Boudin 85.",
+   "source": "https://sammlung.museum-barberini.de/en/MB-Bou-06",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No landmark.",
+  "No 1885 itinerary found."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://sammlung.museum-barberini.de/en/MB-Bou-06",
+   "what_it_supports": "date, title, size"
+  },
+  {
+   "url": "https://www.muma-lehavre.fr/en/node/991",
+   "what_it_supports": "chronology without 1885 stays"
+  }
+ ],
+ "why_undatable": "Only sea and Sun. Boudin painted dozens of them, and this one gives a year, 1885, and no direction.",
+ "artist_dates": "1824-1898",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

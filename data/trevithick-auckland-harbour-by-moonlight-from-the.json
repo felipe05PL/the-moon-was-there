@@ -1,0 +1,129 @@
+{
+ "id": "trevithick-auckland-harbour-by-moonlight-from-the",
+ "wikidata": "Q27883410",
+ "title": "Auckland Harbour by Moonlight, from the North Shore",
+ "artist": "James Trevithick",
+ "year_text": "1881",
+ "museum": "Auckland Art Gallery",
+ "page_url": "https://www.aucklandartgallery.com/explore-art-and-ideas/artwork/7796",
+ "image": {
+  "commons_file": "James Trevithick - Auckland Harbour by Moonlight, from the North Shore - 1994-31 - Auckland Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_Trevithick_-_Auckland_Harbour_by_Moonlight,_from_the_North_Shore_-_1994-31_-_Auckland_Art_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Auckland Art Gallery, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full Moon lights Auckland's harbour, seen from the North Shore. A matching picture was already being reviewed in April 1881, and the view seems to face east toward Browns Island.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Sharp full disc about 15 deg up among broken cloud, broad glitter path on the harbour.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Torpedo Bay shore, Devonport (North Shore), looking east",
+  "observer": {
+   "lat": -36.8297,
+   "lon": 174.8076,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title says North Shore; left bluff read as North Head and the low island as Browns Island (both assumptions)",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/255793557",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   829
+  ],
+  "target": {
+   "x": 826.0,
+   "y": 261.0
+  },
+  "horizon_y": 556.0,
+  "azimuth": 100,
+  "azimuth_err": 20,
+  "how": "Browns Island bears about 91 deg; Moon is 171 px to its right (about 9 deg with assumed 60 deg field). Bluff edge and island do not fit perfectly, hence large error.",
+  "altitude": 15,
+  "altitude_err": 5,
+  "landmarks": [
+   {
+    "name": "Browns Island / Motukorea",
+    "x": 655.0,
+    "y": 548.0,
+    "height": 68,
+    "lat": -36.8314,
+    "lon": 174.8956,
+    "source": "https://www.openstreetmap.org/relation/8536583"
+   },
+   {
+    "name": "South end of North Head (edge of bluff)",
+    "x": 310.0,
+    "lat": -36.8295,
+    "lon": 174.8135,
+    "source": "https://www.openstreetmap.org/way/23616377"
+   }
+  ]
+ },
+ "window": {
+  "start": "1880-01-01",
+  "end": "1881-04-06",
+  "why": "Trevithick arrived in Auckland in 1879; the Auckland Star of 7 April 1881 praises his Auckland harbour by moonlight at the Society of Arts show (assumed same canvas).",
+  "sources": [
+   {
+    "url": "https://paperspast.natlib.govt.nz/newspapers/AS18810407.2.15",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://nzetc.victoria.ac.nz/tm/scholarly/tei-Cyc02Cycl-t1-body1-d1-d22-d20.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "A moonlit Auckland harbour by Trevithick was already on show in early April 1881",
+   "source": "https://paperspast.natlib.govt.nz/newspapers/AS18810407.2.15",
+   "supports": {
+    "before": "1881-04-07"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Island and headland identifications are assumptions",
+  "Newspaper text seen only as a search snippet (site has a bot check)",
+  "Exhibited picture may be a different version"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.aucklandartgallery.com/explore-art-and-ideas/artwork/7796",
+   "what_it_supports": "title, date (seen in search results)"
+  },
+  {
+   "url": "https://paperspast.natlib.govt.nz/newspapers/AS18810407.2.15",
+   "what_it_supports": "April 1881 review (search snippet)"
+  },
+  {
+   "url": "https://nzetc.victoria.ac.nz/tm/scholarly/tei-Cyc02Cycl-t1-body1-d1-d22-d20.html",
+   "what_it_supports": "arrival in Auckland 1879"
+  },
+  {
+   "url": "https://www.openstreetmap.org/relation/8536583",
+   "what_it_supports": "island coordinates"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/23616377",
+   "what_it_supports": "North Head coordinates"
+  }
+ ],
+ "why_undatable": "A newspaper praised his moonlit harbour in April 1881. The headland and the island can only be guessed, and at least 37 nights fit.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

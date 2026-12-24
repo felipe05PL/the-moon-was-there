@@ -1,0 +1,104 @@
+{
+ "id": "boudin-le-havre-the-outer-harbor-at-sunset",
+ "wikidata": "Q108479135",
+ "title": "Le Havre: The Outer Harbour at Sunset",
+ "artist": "Eugène Boudin",
+ "year_text": "1882",
+ "museum": "Museum Barberini, Potsdam (Hasso Plattner Collection)",
+ "page_url": "https://sammlung.museum-barberini.de/en/MB-Bou-04",
+ "image": {
+  "commons_file": "Eugène Boudin. Le Havre. Der Außenhafen bei Sonnenuntergang.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eugène_Boudin._Le_Havre._Der_Außenhafen_bei_Sonnenuntergang.jpg",
+  "licence": "Public domain",
+  "credit": "Museum Barberini, Potsdam (Hasso Plattner Collection), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Ships lie in the outer harbour of Le Havre while the veiled Sun sets towards the sea. Boudin wrote the year 1882 and the town on the canvas.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Bright whitish-yellow Sun veiled in cloud, low above the far jetty, reflected in the water. Sun."
+ },
+ "site": {
+  "place": "Quayside of the outer harbour (avant-port) of Le Havre, near the Grand Quai, looking towards the harbour mouth",
+  "observer": {
+   "lat": 49.4853,
+   "lon": 0.1065,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title and inscription give Le Havre's outer harbour; houses on the right and a low jetty across the far water fit a view west from the quay.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Quai+de+Southampton,+Le+Havre&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   923
+  ],
+  "target": {
+   "x": 585.0,
+   "y": 630.0
+  },
+  "horizon_y": 692.0,
+  "azimuth": 280,
+  "azimuth_err": 30,
+  "how": "Looking from inside the outer harbour towards its seaward entrance (roughly west to west-north-west). No landmark positively identified; 19th-century harbour since rebuilt.",
+  "altitude": 2.8,
+  "altitude_err": 1.5
+ },
+ "window": {
+  "start": "1882-04-01",
+  "end": "1882-11-15",
+  "why": "Signed, dated and inscribed '82 Le Havre'. MuMa lists 1882 stays at Berck, Le Portel and Boulogne, without months. Seasonal bounds are an assumption.",
+  "sources": [
+   {
+    "url": "https://sammlung.museum-barberini.de/en/MB-Bou-04",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.muma-lehavre.fr/en/node/991",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed, dated and inscribed E. Boudin 82 Le Havre.",
+   "source": "https://sammlung.museum-barberini.de/en/MB-Bou-04",
+   "independent": true
+  },
+  {
+   "text": "1882: stays at Berck, Le Portel, Boulogne-sur-Mer (no months).",
+   "source": "https://www.muma-lehavre.fr/en/node/991",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Direction from harbour layout only, not from a period map or identified tower.",
+  "Months are assumed."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://sammlung.museum-barberini.de/en/MB-Bou-04",
+   "what_it_supports": "date, inscription, size"
+  },
+  {
+   "url": "https://www.muma-lehavre.fr/en/node/991",
+   "what_it_supports": "1882 travels"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Quai+de+Southampton,+Le+Havre&format=json",
+   "what_it_supports": "quay coordinates"
+  }
+ ],
+ "why_undatable": "Signed at Le Havre in 1882. The old outer harbour was rebuilt and no tower shows, so any sunset from spring to autumn fits.",
+ "artist_dates": "1824-1898",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

@@ -1,0 +1,93 @@
+{
+ "id": "jobling-moonlight-tynemouth-priory",
+ "wikidata": "Q119728864",
+ "title": "Moonlight, Tynemouth Priory",
+ "artist": "Robert Jobling",
+ "year_text": "1922",
+ "museum": "Laing Art Gallery",
+ "page_url": null,
+ "image": {
+  "commons_file": "Robert Jobling (1841-1923) - Moonlight, Tynemouth Priory - TWCMS , G4605 - Laing Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robert_Jobling_(1841-1923)_-_Moonlight,_Tynemouth_Priory_-_TWCMS_,_G4605_-_Laing_Art_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Laing Art Gallery, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The ruined priory at Tynemouth above a moonlit bay. The viewpoint is recognisable, but the Moon itself is not shown and the date is only approximate.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Moon not in the frame or veiled above it: bright patch in the cloud at top centre and a strong glitter on the sea; windows lit. Sun unlikely but the light could be read as hazy sunset.",
+  "phase": null
+ },
+ "site": {
+  "place": "Cliffs on the north-west side of King Edward's Bay, looking south-east to Tynemouth Priory",
+  "observer": {
+   "lat": 55.0215,
+   "lon": -1.4207,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Ruined presbytery wall on the headland with the point running out to the left (east) across a bay.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   842
+  ],
+  "target": null,
+  "horizon_y": null,
+  "azimuth": 143,
+  "azimuth_err": 30,
+  "how": "Glitter path (x about 570) lies left of the ruin, whose bearing is 140-160 deg from the assumed spot.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1900-01-01",
+  "end": "1922-12-31",
+  "why": "Dated about 1922 (Art UK); start year is an assumption; no document narrows it.",
+  "sources": [
+   {
+    "url": "https://artuk.org/discover/artworks/search/actor:jobling-robert-18411923",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Catalogued as c.1922",
+   "source": "https://artuk.org/discover/artworks/search/actor:jobling-robert-18411923",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No disc, so no altitude or phase",
+  "Date is 'circa'",
+  "No letters or exhibition record found"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://artuk.org/discover/artworks/search/actor:jobling-robert-18411923",
+   "what_it_supports": "title, date c.1922, Laing"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/",
+   "what_it_supports": "coordinates"
+  }
+ ],
+ "why_undatable": "The Moon is outside the picture. Only its light on the sea tells where it was.",
+ "artist_dates": "1841-1923",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

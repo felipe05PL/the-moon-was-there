@@ -1,0 +1,105 @@
+{
+ "id": "boudin-twilight-on-the-bassin-du-commerce-in",
+ "wikidata": "Q18918036",
+ "title": "Twilight on the Bassin du Commerce, Le Havre",
+ "artist": "Eugène Boudin",
+ "year_text": "c. 1892-1894",
+ "museum": "MuMa, Le Havre",
+ "page_url": "https://pop.culture.gouv.fr/notice/joconde/07200000355",
+ "image": {
+  "commons_file": "Eugène Boudin 001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eugène_Boudin_001.jpg",
+  "licence": "Public domain",
+  "credit": "MuMa, Le Havre, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A sketchy evening view of a Le Havre dock under a pale disc that may be the Sun or the Moon. Its date is only approximate.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk",
+  "why_phase": "Pale yellowish-white disc fairly high in a murky dusk sky with red-yellow patches; may be a veiled Sun or a Moon."
+ },
+ "site": {
+  "place": "West end of the Bassin du Commerce, Le Havre (or its east end looking west)",
+  "observer": {
+   "lat": 49.4903,
+   "lon": 0.109,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The basin is named in the title; which end he stood at is unknown.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Bassin+du+Commerce,+Le+Havre&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   920
+  ],
+  "target": {
+   "x": 662.0,
+   "y": 382.0
+  },
+  "horizon_y": 650.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 11,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1892-05-01",
+  "end": "1894-10-31",
+  "why": "Museum dates it about 1892 or about 1894; winters spent in the south are excluded by assumption.",
+  "sources": [
+   {
+    "url": "https://pop.culture.gouv.fr/notice/joconde/07200000355",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.muma-lehavre.fr/en/node/991",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Joconde: about 1892 or about 1894; 39.7 x 55 cm.",
+   "source": "https://pop.culture.gouv.fr/notice/joconde/07200000355",
+   "independent": true
+  },
+  {
+   "text": "1892: discovers Villefranche, also stays at Cherbourg and Saint-Vaast.",
+   "source": "https://www.muma-lehavre.fr/en/node/991",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Body unclear.",
+  "Direction unknown: the basin can be viewed either way.",
+  "No fixed date."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://pop.culture.gouv.fr/notice/joconde/07200000355",
+   "what_it_supports": "date, size, subject"
+  },
+  {
+   "url": "https://www.muma-lehavre.fr/en/node/991",
+   "what_it_supports": "chronology"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Bassin+du+Commerce,+Le+Havre&format=json",
+   "what_it_supports": "basin coordinates"
+  }
+ ],
+ "why_undatable": "A hazy disc over the masts of the harbour. We cannot even tell whether it is the Sun or the Moon.",
+ "artist_dates": "1824-1898",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

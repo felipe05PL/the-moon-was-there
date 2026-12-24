@@ -1,0 +1,96 @@
+{
+ "id": "daubigny-sunset-near-villerville",
+ "wikidata": "Q84962522",
+ "title": "Sunset near Villerville",
+ "artist": "Charles-François Daubigny",
+ "year_text": "c. 1876",
+ "museum": "The Mesdag Collection, The Hague",
+ "page_url": "https://www.demesdagcollectie.nl/en/collection/hwm0089",
+ "image": {
+  "commons_file": "Charles-François Daubigny (1817 - 1878) - Ondergaande zon bij Villerville - hwm0089 - The Mesdag Collection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles-François_Daubigny_(1817_-_1878)_-_Ondergaande_zon_bij_Villerville_-_hwm0089_-_The_Mesdag_Collection.jpg",
+  "licence": "Public domain",
+  "credit": "The Mesdag Collection, The Hague, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A low Sun over an open sea, with two women carrying baskets along the Villerville shore. The museum dates it only to about 1876.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Pale yellow disc just above an open sea horizon with yellow glow and reflections. Sun."
+ },
+ "site": {
+  "place": "Shore at Villerville",
+  "observer": {
+   "lat": 49.4,
+   "lon": 0.125,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; no fixed point in the picture.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Villerville&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   875
+  ],
+  "target": {
+   "x": 606.0,
+   "y": 438.0
+  },
+  "horizon_y": 475.0,
+  "azimuth": 280,
+  "azimuth_err": 40,
+  "how": "Open sea with no coast visible: from Villerville this means somewhere between about west and north-west. No landmark.",
+  "altitude": 1.7,
+  "altitude_err": 1.0
+ },
+ "window": {
+  "start": "1873-05-01",
+  "end": "1877-10-31",
+  "why": "Museum date is only 'c. 1876'; Daubigny died in February 1878. Bounds are an assumption.",
+  "sources": [
+   {
+    "url": "https://www.demesdagcollectie.nl/en/collection/hwm0089",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Museum: c. 1876, reworked several times although it looks done in one sitting.",
+   "source": "https://www.demesdagcollectie.nl/en/collection/hwm0089",
+   "independent": true
+  },
+  {
+   "text": "A biography page places him at Dieppe in summer 1876, so a Villerville stay that summer is not documented.",
+   "source": "http://www.daubigny.van-gogh.fr/daubigny-charles-francois-page-3.php",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No landmark, so the direction is very loose.",
+  "Date approximate; canvas reworked."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.demesdagcollectie.nl/en/collection/hwm0089",
+   "what_it_supports": "date c.1876, size, reworking"
+  },
+  {
+   "url": "http://www.daubigny.van-gogh.fr/daubigny-charles-francois-page-3.php",
+   "what_it_supports": "Dieppe 1876"
+  }
+ ],
+ "why_undatable": "The Sun goes down over the open sea, with nothing to measure it from, in a year the museum gives only as about 1876.",
+ "artist_dates": "1817-1878",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

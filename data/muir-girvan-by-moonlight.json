@@ -1,0 +1,126 @@
+{
+ "id": "muir-girvan-by-moonlight",
+ "wikidata": "Q119122047",
+ "title": "Girvan by Moonlight",
+ "artist": "William Muir",
+ "year_text": "1876",
+ "museum": "Rozelle House Galleries",
+ "page_url": null,
+ "image": {
+  "commons_file": "William Muir (1828-1910) - Girvan by Moonlight - AYRRH-001805 - Rozelle House Galleries.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:William_Muir_(1828-1910)_-_Girvan_by_Moonlight_-_AYRRH-001805_-_Rozelle_House_Galleries.jpg",
+  "licence": "Public domain",
+  "credit": "Rozelle House Galleries, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A Girvan baker-painter shows his own harbour with the Moon over the hills behind the town. The view faces roughly south-east, but the picture only tells us it was finished in 1876.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small pale-yellow disc among broken clouds above the Carrick hills, glitter path in the harbour. Round disc; could not be the Sun given lit windows.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "North side of Girvan harbour (river mouth), looking south-east over the water to the town",
+  "observer": {
+   "lat": 55.2458,
+   "lon": -4.86,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The Stumpy steeple on Knockcushion and the Carrick hills behind are seen across the harbour, so the painter stood on the north bank. Position along that bank estimated.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   746
+  ],
+  "target": {
+   "x": 539.0,
+   "y": 226.0
+  },
+  "horizon_y": 445.0,
+  "azimuth": 148,
+  "azimuth_err": 30,
+  "how": "Stumpy bears about 135-145 deg from the north bank; the Moon is 156 px to its right (about +10 to +18 deg). The identification of the left spire fits (smaller azimuth) but is not proven.",
+  "altitude": 11,
+  "altitude_err": 6,
+  "landmarks_used": [
+   {
+    "name": "Girvan steeple (Stumpy), tower with clock",
+    "x": 383.0,
+    "lat": 55.24327,
+    "lon": -4.85594,
+    "source": "https://en.wikipedia.org/wiki/Girvan_Steeple"
+   },
+   {
+    "name": "Thin spire at left, perhaps the old parish church in Church Square",
+    "x": 235.0,
+    "lat": 55.24342,
+    "lon": -4.85335,
+    "source": "https://nominatim.openstreetmap.org/"
+   }
+  ]
+ },
+ "window": {
+  "start": "1858-01-01",
+  "end": "1876-12-31",
+  "why": "Signed and dated 1876; Muir moved to Girvan about 1858 and lived there until 1903, so he could see it on any night. No document narrows it.",
+  "sources": [
+   {
+    "url": "https://www.futuremuseum.co.uk/collections/people/key-people/artists/william-muir",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.scottish-places.info/people/famousfirst4234.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 1876 (legible on the canvas)",
+   "source": null,
+   "supports": {
+    "before": "1876-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Muir also painted 'Girvan by Morning Light' 1876 and 'Sunset from Girvan Harbour' 1876",
+   "source": "https://www.futuremuseum.co.uk/collections/people/key-people/artists/william-muir/girvan-by-morning-light-1876",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No day-level document",
+  "Viewpoint along the harbour uncertain",
+  "Hills look enlarged; altitude rough",
+  "A local artist could have composed it from memory"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.futuremuseum.co.uk/collections/people/key-people/artists/william-muir",
+   "what_it_supports": "Muir lived in Girvan, painted local views"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Girvan_Steeple",
+   "what_it_supports": "steeple, built 1827, 29 m tall, on Knockcushan Street"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/",
+   "what_it_supports": "coordinates"
+  }
+ ],
+ "why_undatable": "The old steeple and the hills are easy to recognise. But William Muir had lived in Girvan since about 1858 when he signed this in 1876, and any full Moon would do.",
+ "artist_dates": "1828-1910",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

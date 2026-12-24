@@ -1,0 +1,118 @@
+{
+ "id": "daubigny-sunset-at-villerville",
+ "wikidata": "Q19838033",
+ "title": "Sunset at Villerville",
+ "artist": "Charles-François Daubigny",
+ "year_text": "1874",
+ "museum": "The Mesdag Collection, The Hague",
+ "page_url": "https://www.demesdagcollectie.nl/en/collection/hwm0091",
+ "image": {
+  "commons_file": "Charles-François Daubigny (1817 - 1878), Villerville - Ondergaande zon bij Villerville - hwm0091 - The Mesdag Collection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles-François_Daubigny_(1817_-_1878),_Villerville_-_Ondergaande_zon_bij_Villerville_-_hwm0091_-_The_Mesdag_Collection.jpg",
+  "licence": "Public domain",
+  "credit": "The Mesdag Collection, The Hague, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Daubigny shows a hazy orange Sun setting over the sea at Villerville in Normandy, seen from a grassy slope at low tide. The picture is dated 1874.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small orange disc a little above a haze bank over the sea, with a short reflection; low tide, evening. Sun."
+ },
+ "site": {
+  "place": "Grassy slope above the foreshore at Villerville, looking roughly west along the coast",
+  "observer": {
+   "lat": 49.399,
+   "lon": 0.122,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title and museum place it at Villerville; coast on the left and open sea ahead/right fit a view towards the west. Exact spot not identified.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Villerville&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   724
+  ],
+  "target": {
+   "x": 902.0,
+   "y": 365.0
+  },
+  "horizon_y": 398.0,
+  "azimuth": 265,
+  "azimuth_err": 25,
+  "how": "Coast geometry only: land on the left and open sea ahead. From Villerville the dark headland at left would be the shore towards Trouville (about 230-245 deg); the Sun lies roughly 30 deg to its right for an assumed 45-65 deg field of view. No landmark was positively identified.",
+  "altitude": 1.5,
+  "altitude_err": 1.0
+ },
+ "window": {
+  "start": "1874-05-01",
+  "end": "1874-10-31",
+  "why": "Signed and dated 1874. Henriet (1875) says Daubigny's latest landscape campaign, 'last summer', was at Villerville; the start and end months are an assumption.",
+  "sources": [
+   {
+    "url": "https://www.demesdagcollectie.nl/en/collection/hwm0091",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "http://www.daubigny.van-gogh.fr/daubigny-charles-francois-page-3.php",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 1874 lower left; 84 x 147 cm.",
+   "source": "https://www.demesdagcollectie.nl/en/collection/hwm0091",
+   "independent": true
+  },
+  {
+   "text": "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly.",
+   "source": "http://www.daubigny.van-gogh.fr/daubigny-charles-francois-page-3.php",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Low tide: wide exposed rocky foreshore.",
+   "source": "https://www.demesdagcollectie.nl/en/collection/hwm0091",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Direction is inferred from the general coastline, not from identified points.",
+  "A large canvas: may have been finished in the studio.",
+  "Months in the window are assumed."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.demesdagcollectie.nl/en/collection/hwm0091",
+   "what_it_supports": "date, size, title, provenance"
+  },
+  {
+   "url": "http://www.daubigny.van-gogh.fr/daubigny-charles-francois-page-3.php",
+   "what_it_supports": "campaign at Villerville"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Villerville&format=json",
+   "what_it_supports": "village coordinates"
+  }
+ ],
+ "why_undatable": "A real evening on the beach at Villerville, in the summer of 1874. No headland can be named, so the direction of the Sun is too loose: two months of evenings fit.",
+ "artist_dates": "1817-1878",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

@@ -1,0 +1,109 @@
+{
+ "id": "turner-alnwick-castle-northumberland",
+ "wikidata": null,
+ "title": "Alnwick Castle, Northumberland",
+ "artist": "J. M. W. Turner",
+ "year_text": "c.1828",
+ "museum": "Art Gallery of South Australia",
+ "page_url": "https://digital.nga.gov.au/archive/exhibition/turner/default.cfm%3firn=3523&bioartistirn=18113&mnuid=3&galid=7&viewid=2.html",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Turner's moonlit Alnwick Castle was painted in the studio some thirty years after his only visit sketch. The setting is exact, but the Moon is most likely his invention.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright disc low to the left of the castle, reflected under the bridge; blue night haze. Image is squashed to 256x256 (sheet is 28.3 x 48.3 cm, so real width is 1.71 times the height).",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Field just west of the Lion Bridge, Alnwick, looking south-south-east",
+  "observer": {
+   "lat": 55.4184,
+   "lon": -1.708,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Published identification of the viewpoint.",
+  "sources": [
+   {
+    "url": "https://sublimesites.co/2019/06/29/england-and-wales-revisited-34-alnwick-castle-northumberland",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 78,
+   "y": 89
+  },
+  "horizon_y": null,
+  "azimuth": 155,
+  "azimuth_err": 25,
+  "how": "Published estimate of about 157 deg; consistent with the Moon a little left of the castle.",
+  "altitude": 21,
+  "altitude_err": 8,
+  "landmarks": [
+   {
+    "name": "Alnwick Castle (main towers)",
+    "x": 140,
+    "lat": 55.41547,
+    "lon": -1.70649,
+    "source": "https://nominatim.openstreetmap.org/"
+   },
+   {
+    "name": "Lion Bridge (middle)",
+    "x": 65,
+    "lat": 55.41798,
+    "lon": -1.70739,
+    "source": "https://nominatim.openstreetmap.org/"
+   }
+  ]
+ },
+ "window": {
+  "start": "1797-06-01",
+  "end": "1797-09-30",
+  "why": "Turner's only Alnwick sketches are from his 1797 northern tour (tour months are an assumption); the watercolour was made about 1829 in the studio.",
+  "sources": [
+   {
+    "url": "https://sublimesites.co/2019/06/29/england-and-wales-revisited-34-alnwick-castle-northumberland",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Based on a 1797 sketch (Tate D00951), watercolour c.1829, engraved 1830",
+   "source": "https://sublimesites.co/2019/06/29/england-and-wales-revisited-34-alnwick-castle-northumberland",
+   "supports": {
+    "before": "1830-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio work 32 years after the sketch",
+  "Squashed image; pixel positions approximate"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://sublimesites.co/2019/06/29/england-and-wales-revisited-34-alnwick-castle-northumberland",
+   "what_it_supports": "viewpoint, sketches, moon estimate"
+  },
+  {
+   "url": "https://www.lancaster.ac.uk/fass/ruskin/empi/notes/gaew03.htm",
+   "what_it_supports": "series and engraving"
+  }
+ ],
+ "why_undatable": "Turner drew the castle by day in 1797 and added the Moon in the studio some thirty years later.",
+ "artist_dates": "1775-1851",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

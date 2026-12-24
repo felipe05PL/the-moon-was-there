@@ -1,0 +1,131 @@
+{
+ "id": "pether-walmer-castle-1852",
+ "wikidata": "Q119080674",
+ "title": "Walmer Castle by Moonlight",
+ "artist": "Henry Pether",
+ "year_text": "1852",
+ "museum": "Government Art Collection, London",
+ "page_url": "https://artcollection.dcms.gov.uk/artwork/8532/",
+ "image": {
+  "commons_file": "Henry Pether (1800-1880) - Walmer Castle by Moonlight - 8532 - Government Art Collection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_-_Walmer_Castle_by_Moonlight_-_8532_-_Government_Art_Collection.jpg",
+  "licence": "Public domain",
+  "credit": "Government Art Collection, via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "Walmer Castle is on the left and the sea is on the right. On this coast that can only be a view to the north, towards Deal, with the ships in the Downs beyond the beach. Pether hung a full Moon over them. In 1851 and 1852 no full Moon at that height came closer to due north than 57 degrees, and his is less than thirty degrees from it. The Duke of Wellington died in this castle on 14 September 1852, the year on the canvas.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Sharp full disc low over the sea to the right of the shore, glitter path on the water, figures' shadows toward the viewer. Painted position is impossible for the real Moon (see direction).",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Shore path just south-east of Walmer Castle, looking north along the beach",
+  "observer": {
+   "lat": 51.1998,
+   "lon": 1.4038,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Castle on the left, sea and ships (the Downs) on the right, so the view is northwards on this east-facing coast. Exact spot estimated from the layout.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Walmer_Castle",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   858
+  ],
+  "target": {
+   "x": 1108.0,
+   "y": 412.0
+  },
+  "horizon_y": 598.0,
+  "azimuth": 10,
+  "azimuth_err": 20,
+  "how": "Shore vanishing point (x about 975) taken as the beach bearing, about 0-5 deg (towards Deal); Moon about 5-8 deg to its right. An azimuth near north cannot be reached by the Moon at this latitude, so the Moon was placed for effect.",
+  "altitude": 9,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1852-04-01",
+  "end": "1852-11-05",
+  "why": "Verso reported as signed and dated 5 Nov 1852 (Government Art Collection record, read through a search result; the page itself returned 403). Trees in full leaf; start date is an assumption.",
+  "sources": [
+   {
+    "url": "https://artcollection.dcms.gov.uk/?p=5433",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Verso dated 5 Nov 1852",
+   "source": "https://artcollection.dcms.gov.uk/?p=5433",
+   "supports": {
+    "before": "1852-11-05"
+   },
+   "independent": true
+  },
+  {
+   "text": "Trees in full leaf, animals grazing",
+   "source": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_-_Walmer_Castle_by_Moonlight_-_8532_-_Government_Art_Collection.jpg",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Duke of Wellington died at Walmer Castle 14 Sep 1852; a link with the picture is only a guess",
+   "source": "https://artcollection.culture.gov.uk/?p=5433",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Moon azimuth physically impossible",
+  "Only one fixed landmark",
+  "Viewpoint and focal length estimated",
+  "Verso date not seen on the museum page itself"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://artcollection.dcms.gov.uk/?p=5433",
+   "what_it_supports": "verso date, size, purchase"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_-_Walmer_Castle_by_Moonlight_-_8532_-_Government_Art_Collection.jpg",
+   "what_it_supports": "collection and size"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Walmer_Castle",
+   "what_it_supports": "castle coordinates and size"
+  }
+ ],
+ "headline": "A full Moon where none can be",
+ "artist_dates": "1800-1880",
+ "real_sky": {
+  "ut": "1852-12-26T16:30Z",
+  "lat": 51.199,
+  "lon": 1.404,
+  "az": 24,
+  "alt": 9,
+  "fov": 75,
+  "ground": "water",
+  "caption": "The real sky on 26 December 1852, looking north along the beach as Pether did. That evening the full Moon rose as far north as it could, and it was still outside the picture, some fifty degrees to the right of the painted one."
+ },
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

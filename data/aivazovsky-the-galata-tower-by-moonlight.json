@@ -1,0 +1,135 @@
+{
+ "id": "aivazovsky-the-galata-tower-by-moonlight",
+ "wikidata": "Q105404296",
+ "title": "The Galata Tower by Moonlight",
+ "artist": "Ivan Aivazovsky",
+ "year_text": "1845",
+ "museum": "private collection (sold Sotheby's London 2012, lot 5)",
+ "page_url": "https://www.sothebys.com/en/auctions/ecatalogue/2012/important-russian-art/lot.5.html",
+ "image": {
+  "commons_file": "Галатская башня в лунном свете.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Галатская_башня_в_лунном_свете.jpg",
+  "licence": "Public domain",
+  "credit": "private collection (sold Sotheby's London 2012, lot 5), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Aivazovsky first saw Constantinople in spring 1845 and painted this moonlit panorama the same year. It is a studio memory, so the Moon may not record one particular evening.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full yellow disc low over the water with glitter path, between the Galata Tower and the old city.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "High ground in Pera just north-west of the Galata Tower, Constantinople",
+  "observer": {
+   "lat": 41.027,
+   "lon": 28.9722,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Inferred from the order of tower, Seraglio point and Hagia Sophia; the picture is a composed view.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Galata+Kulesi&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   879
+  ],
+  "target": {
+   "x": 458.0,
+   "y": 535.0
+  },
+  "horizon_y": 630.0,
+  "azimuth": 140,
+  "azimuth_err": 30,
+  "how": "Judged: the Moon stands between the tower and the old city, towards the Bosphorus mouth and Sea of Marmara. A pixel fit of the two landmarks is unreliable because the perspective is compressed.",
+  "altitude": 6,
+  "altitude_err": 4,
+  "landmarks": [
+   {
+    "name": "Galata Tower",
+    "x": 272.0,
+    "lat": 41.025641,
+    "lon": 28.974213,
+    "source": "https://nominatim.openstreetmap.org/search?q=Galata+Kulesi&format=json"
+   },
+   {
+    "name": "Hagia Sophia (dome, identification assumed)",
+    "x": 800.0,
+    "lat": 41.008515,
+    "lon": 28.979991,
+    "source": "https://nominatim.openstreetmap.org/search?q=Ayasofya&format=json"
+   }
+  ]
+ },
+ "window": {
+  "start": "1845-04-13",
+  "end": "1845-07-14",
+  "why": "His only visit before the painting's date: with Litke and Grand Duke Konstantin in spring 1845 (Sotheby's says April). Limits are a generous Gregorian bracket of April to early July in the Julian calendar (+12 days).",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2012/important-russian-art/lot.5.html",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://arar.sci.am/Content/300513/Ayvazovski-pdf.pdf",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Painted from first impressions of an April 1845 visit; next visit 1857",
+   "source": "https://www.sothebys.com/en/auctions/ecatalogue/2012/important-russian-art/lot.5.html",
+   "supports": {
+    "months": [
+     4,
+     5,
+     6
+    ],
+    "after": "1845-04-13",
+    "before": "1845-07-14"
+   },
+   "independent": true
+  },
+  {
+   "text": "Likely presented to Nicholas I in November 1845 (auction house)",
+   "source": "https://www.sothebys.com/en/auctions/ecatalogue/2012/important-russian-art/lot.5.html",
+   "supports": {
+    "before": "1845-11-30"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio work",
+  "Exact arrival and departure days in Constantinople not found; calendar of 'April' in the auction note not stated",
+  "Permission to join the expedition dated 13 April 1845 (Julian) seen only in a search snippet",
+  "Viewpoint and compass direction inferred"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2012/important-russian-art/lot.5.html",
+   "what_it_supports": "signed 1845, April 1845 visit, 52 x 80 cm"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Galata+Kulesi&format=json",
+   "what_it_supports": "tower coordinates"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Ayasofya&format=json",
+   "what_it_supports": "Hagia Sophia coordinates"
+  }
+ ],
+ "why_undatable": "He did see Constantinople in the spring of 1845. Back in his studio he built this view from memory: the tower, the old city and the Moon do not fit in one real panorama.",
+ "artist_dates": "1817-1900",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

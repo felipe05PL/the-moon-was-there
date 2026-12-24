@@ -1,0 +1,358 @@
+{
+ "id": "hitchcock-diamond-head-1914",
+ "wikidata": "Q19915012",
+ "title": "Moon and Stars over Diamond Head",
+ "artist": "D. Howard Hitchcock",
+ "year_text": "1914",
+ "museum": "",
+ "page_url": "https://commons.wikimedia.org/wiki/File:%27Moon_and_Stars_over_Diamond_Head%27_by_D._Howard_Hitchcock,_1914.jpg",
+ "image": {
+  "commons_file": "'Moon and Stars over Diamond Head' by D. Howard Hitchcock, 1914.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:'Moon_and_Stars_over_Diamond_Head'_by_D._Howard_Hitchcock,_1914.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Diamond Head seen across the reef from the shore west of Waikiki, with a pale Moon cut by a strip of cloud. The outline of the crater gives both the direction and the scale: the Moon is 12 degrees up, to the left of the summit. In 1914 a full Moon stood there in the evening on nine nights, seven of them in April, early August and early September.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk_or_night",
+  "why_phase": "A round disc, with a bar of cloud across its lower half.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "The shore at Kalia, west of Waikiki, Honolulu",
+  "observer": {
+   "lat": 21.282,
+   "lon": -157.843,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Diamond Head profile with summit toward the right, seen across shallow reef water; exact spot assumed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   915
+  ],
+  "target": {
+   "x": 358.0,
+   "y": 258.0
+  },
+  "horizon_y": 657.0,
+  "azimuth": 110,
+  "azimuth_err": 15,
+  "how": "From that shore the summit of Diamond Head lies at 120 degrees on the map and its foot, by the lighthouse, at 130. In the picture that is 328 pixels, and the height of the crater gives the same scale. The Moon is 11 degrees to the left of the summit.",
+  "altitude": 12,
+  "altitude_err": 5,
+  "landmarks": [
+   {
+    "name": "Diamond Head (Leahi) summit",
+    "x": 757.0,
+    "y": 548.0,
+    "height": 232,
+    "lat": 21.2619,
+    "lon": -157.8056,
+    "source": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii"
+   },
+   {
+    "name": "Seaward foot of Diamond Head (right end of land, near the lighthouse)",
+    "x": 1085.0,
+    "lat": 21.2556,
+    "lon": -157.8094,
+    "source": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii"
+   }
+  ]
+ },
+ "window": {
+  "start": "1914-01-01",
+  "end": "1914-12-31",
+  "why": "Signed and dated 1914; Hitchcock lived in Hawaii. No narrower document found.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:%27Moon_and_Stars_over_Diamond_Head%27_by_D._Howard_Hitchcock,_1914.jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "The title comes from a book of 1987. No stars can be seen, and a hazy morning Sun would look much the same.",
+  "The exact spot on the shore is not known. Moving it along the bay changes the direction by a few degrees.",
+  "Hitchcock lived in Honolulu. No document ties him to one evening."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:%27Moon_and_Stars_over_Diamond_Head%27_by_D._Howard_Hitchcock,_1914.jpg",
+   "what_it_supports": "date 1914, source Maxon 1987"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii",
+   "what_it_supports": "Diamond Head coordinates"
+  }
+ ],
+ "margins_fixed": "2026-12-24, before running the engine with the phase",
+ "conf_cap": "shortlist",
+ "artist_dates": "1861-1943",
+ "headline": "A full Moon of 1914, most likely in April, August or September",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": {
+  "id": "hitchcock-diamond-head-1914",
+  "computed_at": "2026-12-24T09:33",
+  "constraint": {
+   "lat": 21.282,
+   "lon": -157.843,
+   "start": "1914-01-01",
+   "end": "1914-12-31",
+   "body": "moon",
+   "az": 107.6,
+   "az_tol": 8.06225774829855,
+   "alt": [
+    9.39201275920311,
+    14.40798724079689
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 107.6,
+   "alt": 11.9,
+   "az_err": 1.0,
+   "alt_err": 0.5,
+   "fit_rms_deg": 0.08,
+   "scale_px_per_deg": 31.93,
+   "field_of_view_deg": 38.6,
+   "residuals_deg": [
+    0.08,
+    -0.08
+   ],
+   "n_landmarks": 2
+  },
+  "n_sky_only": 9,
+  "n_after_clues": 9,
+  "lunations": [
+   [
+    "1914-03-12"
+   ],
+   [
+    "1914-04-09",
+    "1914-04-10"
+   ],
+   [
+    "1914-05-08"
+   ],
+   [
+    "1914-08-05",
+    "1914-08-06",
+    "1914-08-07"
+   ],
+   [
+    "1914-09-02",
+    "1914-09-03"
+   ]
+  ],
+  "runs": [
+   [
+    "1914-03-12",
+    "1914-03-12",
+    1
+   ],
+   [
+    "1914-04-09",
+    "1914-04-10",
+    2
+   ],
+   [
+    "1914-05-08",
+    "1914-05-08",
+    1
+   ],
+   [
+    "1914-08-05",
+    "1914-08-07",
+    3
+   ],
+   [
+    "1914-09-02",
+    "1914-09-03",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1914-08-06",
+    "date_julian": "1914-07-24",
+    "lmt_start": "20:12",
+    "lmt_mid": "20:22",
+    "lmt_end": "20:32",
+    "az": 109.0,
+    "alt": 11.94,
+    "sun_alt": -22.8,
+    "phase": 194.9,
+    "illum": 0.98,
+    "minutes": 22,
+    "ut_mid": "1914-08-07T06:53Z",
+    "fit": 0.15,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1914-09-03",
+    "date_julian": "1914-08-21",
+    "lmt_start": "18:44",
+    "lmt_mid": "18:54",
+    "lmt_end": "19:04",
+    "az": 105.0,
+    "alt": 11.93,
+    "sun_alt": -9.3,
+    "phase": 175.9,
+    "illum": 1.0,
+    "minutes": 22,
+    "ut_mid": "1914-09-04T05:25Z",
+    "fit": 0.29,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1914-04-09",
+    "date_julian": "1914-03-27",
+    "lmt_start": "18:38",
+    "lmt_mid": "18:50",
+    "lmt_end": "19:00",
+    "az": 104.4,
+    "alt": 12.21,
+    "sun_alt": -7.8,
+    "phase": 175.2,
+    "illum": 1.0,
+    "minutes": 24,
+    "ut_mid": "1914-04-10T05:21Z",
+    "fit": 0.38,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1914-09-02",
+    "date_julian": "1914-08-20",
+    "lmt_start": "18:16",
+    "lmt_mid": "18:24",
+    "lmt_end": "18:32",
+    "az": 111.7,
+    "alt": 12.42,
+    "sun_alt": -2.1,
+    "phase": 164.1,
+    "illum": 0.98,
+    "minutes": 18,
+    "ut_mid": "1914-09-03T04:55Z",
+    "fit": 0.43,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1914-04-10",
+    "date_julian": "1914-03-28",
+    "lmt_start": "19:46",
+    "lmt_mid": "19:58",
+    "lmt_end": "20:08",
+    "az": 112.3,
+    "alt": 12.15,
+    "sun_alt": -23.0,
+    "phase": 190.1,
+    "illum": 0.99,
+    "minutes": 24,
+    "ut_mid": "1914-04-11T06:29Z",
+    "fit": 0.5,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1914-08-07",
+    "date_julian": "1914-07-25",
+    "lmt_start": "20:44",
+    "lmt_mid": "20:54",
+    "lmt_end": "21:04",
+    "az": 102.5,
+    "alt": 11.98,
+    "sun_alt": -29.4,
+    "phase": 206.8,
+    "illum": 0.95,
+    "minutes": 22,
+    "ut_mid": "1914-08-08T07:25Z",
+    "fit": 0.56,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1914-03-12",
+    "date_julian": "1914-02-27",
+    "lmt_start": "20:00",
+    "lmt_mid": "20:10",
+    "lmt_end": "20:18",
+    "az": 100.7,
+    "alt": 12.61,
+    "sun_alt": -28.6,
+    "phase": 195.6,
+    "illum": 0.98,
+    "minutes": 20,
+    "ut_mid": "1914-03-13T06:41Z",
+    "fit": 0.8,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1914-08-05",
+    "date_julian": "1914-07-23",
+    "lmt_start": "19:36",
+    "lmt_mid": "19:44",
+    "lmt_end": "19:50",
+    "az": 114.8,
+    "alt": 11.24,
+    "sun_alt": -14.8,
+    "phase": 182.8,
+    "illum": 1.0,
+    "minutes": 16,
+    "ut_mid": "1914-08-06T06:15Z",
+    "fit": 0.82,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1914-05-08",
+    "date_julian": "1914-04-25",
+    "lmt_start": "18:30",
+    "lmt_mid": "18:36",
+    "lmt_end": "18:42",
+    "az": 114.9,
+    "alt": 10.78,
+    "sun_alt": -2.0,
+    "phase": 170.3,
+    "illum": 0.99,
+    "minutes": 14,
+    "ut_mid": "1914-05-09T05:07Z",
+    "fit": 0.86,
+    "clues_for": [],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 60,
+   "expected_by_chance": 10.1,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 1.0,
+  "confidence": "shortlist"
+ }
+}

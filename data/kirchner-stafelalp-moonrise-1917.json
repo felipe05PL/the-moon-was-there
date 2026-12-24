@@ -1,0 +1,359 @@
+{
+ "id": "kirchner-stafelalp-moonrise-1917",
+ "wikidata": "Q27062239",
+ "title": "Moon Rising over the Staffelalp",
+ "artist": "Ernst Ludwig Kirchner",
+ "year_text": "1917",
+ "museum": "Private collection",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Mondaufgang_auf_der_Staffelalp.jpg",
+ "image": {
+  "commons_file": "Kirchner - Mondaufgang auf der Staffelalp.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Mondaufgang_auf_der_Staffelalp.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Kirchner came to the mountain huts above Davos on 29 June 1917, ill and shaken by the war, and stayed until 1 September. He saw three full Moons come up over the ridge across the valley. The first is the interesting one: on the evening of 4 July the Moon cleared that ridge soon after nine, with the Earth's shadow already biting into it, and at ten to ten it was totally eclipsed. We found no letter that mentions it, and the painting alone cannot tell the three apart.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Small yellow disc inside large orange-pink concentric halo, half behind a forested ridge; titled as a moonrise. Halo and colour are expressionist. Lower edge of disc is cut by the ridge.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "The huts of Stafelalp, above Frauenkirch, Davos",
+  "observer": {
+   "lat": 46.77,
+   "lon": 9.7846,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The title, and the peak on the right, which a local study of the picture names as the Tinzenhorn.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Stafelalp%2C+Davos&format=json&extratags=1",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1112
+  ],
+  "target": {
+   "x": 520.0,
+   "y": 272.0
+  },
+  "horizon_y": null,
+  "azimuth": 140,
+  "azimuth_err": 35,
+  "how": "Judged, not measured: the shapes are too free. The Moon comes up behind the ridge on the other side of the valley, east to south-east, and well to the left of the Tinzenhorn, which lies at 206 degrees. The disc is cut by the ridge, so its height is the height of the ridge: the Swiss terrain model puts that between 5 and 9 degrees.",
+  "altitude": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   4.5,
+   10.5
+  ]
+ },
+ "window": {
+  "start": "1917-06-29",
+  "end": "1917-09-01",
+  "why": "The canvas is signed 17, and a study of his years on the alp gives the dates of the stay.",
+  "sources": [
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-16572520-7e51607f18.pdf",
+    "what_it_supports": "First stay, 29 June to 1 September 1917 (in German)"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Green meadows without snow; people outdoors on the grass",
+   "source": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Mondaufgang_auf_der_Staffelalp.jpg",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Kirchner came back in the summers of 1918 to 1920, and is known for putting early dates on his works.",
+  "The rings around the Moon belong to his style. They do not show an eclipse.",
+  "The direction is judged, not measured."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://api3.geo.admin.ch/services/sdiservices.html#profile",
+   "what_it_supports": "Height of the ridge seen from the alp (swisstopo)"
+  },
+  {
+   "url": "https://content.e-bookshelf.de/media/reading/L-16572520-7e51607f18.pdf",
+   "what_it_supports": "Dates of the stay"
+  },
+  {
+   "url": "http://davospictures.ch/?p=10210",
+   "what_it_supports": "The place, and the Tinzenhorn on the right"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Mondaufgang_auf_der_Staffelalp.jpg",
+   "what_it_supports": "The picture, dated 1917"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1880-1938",
+ "headline": "A full Moon of July or August 1917, perhaps the eclipsed one",
+ "margin_changes": [
+  "The first margin for the height of the Moon was 11 ± 7 degrees, judged by eye. The Swiss terrain model gives the real ridge at 5 to 9 degrees, so it became 4.5 to 10.5. We had already seen the first table of dates; the change comes only from the terrain and removes no full Moon of the summer."
+ ],
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": {
+  "id": "kirchner-stafelalp-moonrise-1917",
+  "computed_at": "2026-12-24T09:33",
+  "constraint": {
+   "lat": 46.77,
+   "lon": 9.7846,
+   "start": "1917-06-29",
+   "end": "1917-09-01",
+   "body": "moon",
+   "az": 140,
+   "az_tol": 35,
+   "alt": [
+    4.5,
+    10.5
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -12,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 9,
+  "n_after_clues": 9,
+  "lunations": [
+   [
+    "1917-07-03",
+    "1917-07-04",
+    "1917-07-05"
+   ],
+   [
+    "1917-08-01",
+    "1917-08-02",
+    "1917-08-03",
+    "1917-08-04"
+   ],
+   [
+    "1917-08-31",
+    "1917-09-01"
+   ]
+  ],
+  "runs": [
+   [
+    "1917-07-03",
+    "1917-07-05",
+    3
+   ],
+   [
+    "1917-08-01",
+    "1917-08-04",
+    4
+   ],
+   [
+    "1917-08-31",
+    "1917-09-01",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1917-07-03",
+    "date_julian": "1917-06-20",
+    "lmt_start": "19:56",
+    "lmt_mid": "20:16",
+    "lmt_end": "20:34",
+    "az": 142.9,
+    "alt": 8.66,
+    "sun_alt": -2.8,
+    "phase": 165.3,
+    "illum": 0.98,
+    "minutes": 40,
+    "ut_mid": "1917-07-03T19:36Z",
+    "fit": 0.02,
+    "clues_for": [
+     "Green meadows without snow; people outdoors on the grass"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1917-07-04",
+    "date_julian": "1917-06-21",
+    "lmt_start": "20:28",
+    "lmt_mid": "20:54",
+    "lmt_end": "21:20",
+    "az": 137.3,
+    "alt": 7.73,
+    "sun_alt": -7.6,
+    "phase": 179.2,
+    "illum": 1.0,
+    "minutes": 54,
+    "ut_mid": "1917-07-04T20:14Z",
+    "fit": 0.08,
+    "clues_for": [
+     "Green meadows without snow; people outdoors on the grass"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1917-07-05",
+    "date_julian": "1917-06-22",
+    "lmt_start": "21:06",
+    "lmt_mid": "21:20",
+    "lmt_end": "21:32",
+    "az": 128.9,
+    "alt": 6.51,
+    "sun_alt": -10.6,
+    "phase": 193.2,
+    "illum": 0.99,
+    "minutes": 28,
+    "ut_mid": "1917-07-05T20:40Z",
+    "fit": 0.25,
+    "clues_for": [
+     "Green meadows without snow; people outdoors on the grass"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1917-08-02",
+    "date_julian": "1917-07-20",
+    "lmt_start": "19:34",
+    "lmt_mid": "19:56",
+    "lmt_end": "20:16",
+    "az": 126.7,
+    "alt": 7.71,
+    "sun_alt": -3.9,
+    "phase": 174.2,
+    "illum": 1.0,
+    "minutes": 44,
+    "ut_mid": "1917-08-02T19:16Z",
+    "fit": 0.35,
+    "clues_for": [
+     "Green meadows without snow; people outdoors on the grass"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1917-08-01",
+    "date_julian": "1917-07-19",
+    "lmt_start": "19:32",
+    "lmt_mid": "19:40",
+    "lmt_end": "19:48",
+    "az": 137.4,
+    "alt": 9.54,
+    "sun_alt": -1.3,
+    "phase": 160.0,
+    "illum": 0.97,
+    "minutes": 18,
+    "ut_mid": "1917-08-01T19:00Z",
+    "fit": 0.38,
+    "clues_for": [
+     "Green meadows without snow; people outdoors on the grass"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1917-08-03",
+    "date_julian": "1917-07-21",
+    "lmt_start": "20:02",
+    "lmt_mid": "20:22",
+    "lmt_end": "20:40",
+    "az": 117.6,
+    "alt": 7.67,
+    "sun_alt": -7.8,
+    "phase": 188.6,
+    "illum": 0.99,
+    "minutes": 40,
+    "ut_mid": "1917-08-03T19:42Z",
+    "fit": 0.59,
+    "clues_for": [
+     "Green meadows without snow; people outdoors on the grass"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1917-08-31",
+    "date_julian": "1917-08-18",
+    "lmt_start": "18:42",
+    "lmt_mid": "18:52",
+    "lmt_end": "19:02",
+    "az": 114.4,
+    "alt": 8.71,
+    "sun_alt": -1.8,
+    "phase": 169.1,
+    "illum": 0.99,
+    "minutes": 22,
+    "ut_mid": "1917-08-31T18:12Z",
+    "fit": 0.71,
+    "clues_for": [
+     "Green meadows without snow; people outdoors on the grass"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1917-08-04",
+    "date_julian": "1917-07-22",
+    "lmt_start": "20:30",
+    "lmt_mid": "20:40",
+    "lmt_end": "20:50",
+    "az": 106.9,
+    "alt": 6.78,
+    "sun_alt": -10.5,
+    "phase": 203.0,
+    "illum": 0.96,
+    "minutes": 22,
+    "ut_mid": "1917-08-04T20:00Z",
+    "fit": 0.89,
+    "clues_for": [
+     "Green meadows without snow; people outdoors on the grass"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1917-09-01",
+    "date_julian": "1917-08-19",
+    "lmt_start": "19:20",
+    "lmt_mid": "19:24",
+    "lmt_end": "19:26",
+    "az": 106.1,
+    "alt": 10.12,
+    "sun_alt": -7.3,
+    "phase": 183.8,
+    "illum": 1.0,
+    "minutes": 8,
+    "ut_mid": "1917-09-01T18:44Z",
+    "fit": 0.97,
+    "clues_for": [
+     "Green meadows without snow; people outdoors on the grass"
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 9,
+   "expected_by_chance": 4.49,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.18,
+  "confidence": "shortlist"
+ }
+}

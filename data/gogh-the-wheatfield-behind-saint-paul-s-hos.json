@@ -1,0 +1,131 @@
+{
+ "id": "gogh-the-wheatfield-behind-saint-paul-s-hos",
+ "wikidata": "Q21693144",
+ "title": "Wheat Field behind Saint-Paul Hospital with a Reaper",
+ "artist": "Vincent van Gogh",
+ "year_text": "1889",
+ "museum": "Museum Folkwang",
+ "page_url": "https://www.wikidata.org/wiki/Q21693144",
+ "image": {
+  "commons_file": "Vincent van Gogh - Wheat Field Behind Saint-Paul Hospital with a Reaper - Google Art & Culture.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Wheat_Field_Behind_Saint-Paul_Hospital_with_a_Reaper_-_Google_Art_&_Culture.jpg",
+  "licence": "Public domain",
+  "credit": "Museum Folkwang, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "This is Van Gogh's small third version of The Reaper, painted indoors at the end of September 1889 for his mother. The blazing Sun comes from the first canvas, begun from nature in summer, so it does not date a moment in the sky.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Big pale-yellow disc with orange rim, high above the walled field, green streaked sky. This canvas is F619 / JH 1792 (Folkwang G 62, 59.5 x 72.5 cm): the small studio reduction made for his mother at the end of September 1889, after the from-nature F617 and the large repetition F618. Its Sun is copied, not observed."
+ },
+ "site": {
+  "place": "Upper-floor window, east side of Saint-Paul-de-Mausole asylum, Saint-Rémy-de-Provence",
+  "observer": {
+   "lat": 43.7765,
+   "lon": 4.8357,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Letter 776: through his barred window he saw a walled square of wheat and saw the sun rise above it in the morning. Exact window position is assumed (\"assumption\": true); building footprint from OpenStreetMap.",
+  "sources": [
+   {
+    "url": "https://vangoghletters.org/en/let776",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1048
+  ],
+  "target": {
+   "x": 530.0,
+   "y": 83.0
+  },
+  "horizon_y": 320.0,
+  "azimuth": 110,
+  "azimuth_err": 35,
+  "how": "Morning sun in letter 776 puts the field view in the eastern half. Terrain profile (SRTM 30 m, computed here from the asylum) is flat and distant at azimuth 50-90 and rises to 5-9 degrees at azimuth 120-165, so hills that climb to the right mean a view centred east-south-east. The disc is slightly left of centre. It records the composition of F617, not a sighting in late September.",
+  "altitude": 12,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1889-06-20",
+  "end": "1889-09-06",
+  "why": "The observation behind the composition is F617: begun late June 1889 (letter 784), resumed and finished 5-6 September (letter 800). F619 itself was painted at the end of September (letter 800 note, letter 806), after the harvest.",
+  "sources": [
+   {
+    "url": "https://vangoghletters.org/en/let784",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://vangoghletters.org/en/let800",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://vangoghletters.org/en/let806",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://vangoghworldwide.org/artwork/F619",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Wheat being reaped; the study begun from nature in late June showed a little reaper and a big sun.",
+   "source": "https://vangoghletters.org/en/let784",
+   "supports": {
+    "months": [
+     6,
+     7
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "'at the end of September ... a smaller version of the reaper': F619 is a repetition of a repetition.",
+   "source": "https://vangoghletters.org/en/let806",
+   "supports": {
+    "after": "1889-09-06",
+    "before": "1889-09-28"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio reduction: the date it was finished is not the date of any observed sky.",
+  "The from-nature original (F617) spans late June to early September.",
+  "Sun position and hills are simplified."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://vangoghworldwide.org/artwork/F619",
+   "what_it_supports": "F619 / JH 1792, size, owner"
+  },
+  {
+   "url": "https://vangoghletters.org/en/let784",
+   "what_it_supports": "reaper with big sun begun by early July"
+  },
+  {
+   "url": "https://vangoghletters.org/en/let800",
+   "what_it_supports": "F617 finished, F618 repetition, F619 for his mother (notes)"
+  },
+  {
+   "url": "https://vangoghletters.org/en/let806",
+   "what_it_supports": "F617 painted from nature; F619 smaller version, no. 20 canvas"
+  },
+  {
+   "url": "https://vangoghletters.org/en/let776",
+   "what_it_supports": "window view towards sunrise"
+  }
+ ],
+ "why_undatable": "The third version of the reaper, painted indoors for his mother at the end of September 1889. The Sun is copied from the first one, begun in June.",
+ "artist_dates": "1853-1890",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

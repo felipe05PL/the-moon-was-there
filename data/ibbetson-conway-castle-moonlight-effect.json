@@ -1,0 +1,120 @@
+{
+ "id": "ibbetson-conway-castle-moonlight-effect",
+ "wikidata": "Q119021187",
+ "title": "Conway Castle: Moonlight Effect",
+ "artist": "Julius Caesar Ibbetson",
+ "year_text": "1794",
+ "museum": "Victoria and Albert Museum",
+ "page_url": "https://collections.vam.ac.uk/item/O58532/conway-castle-moonlight-effect-oil-painting-ibbetson-julius-caesar/",
+ "image": {
+  "commons_file": "Julius Caesar Ibbetson (1759-1817) - Conway Castle, Moonlight Effect - 377-1888 - Victoria and Albert Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Julius_Caesar_Ibbetson_(1759-1817)_-_Conway_Castle,_Moonlight_Effect_-_377-1888_-_Victoria_and_Albert_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "Victoria and Albert Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Ibbetson painted this ferry crossing below Conwy Castle two years after his Welsh tour, including himself sketching. The Moon is plausible in direction but is a studio 'moonlight effect'.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full disc in a break of the clouds just left of the castle towers, with reflections on the river.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "East bank of the Conwy (ferry landing side), looking south-west to the castle",
+  "observer": {
+   "lat": 53.2822,
+   "lon": -3.8228,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Castle on the right across the water with the river running away upstream on the left.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   979
+  ],
+  "target": {
+   "x": 790.0,
+   "y": 210.0
+  },
+  "horizon_y": 560.0,
+  "azimuth": 205,
+  "azimuth_err": 35,
+  "how": "Castle bears about 215 deg from the assumed spot; Moon about 10 deg to its left.",
+  "altitude": 14,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1792-06-01",
+  "end": "1792-09-30",
+  "why": "V&A: Ibbetson visited Conwy in 1792; dealer note says summer 1792 tour with R. F. Greville, at Llangollen in July.",
+  "sources": [
+   {
+    "url": "https://collections.vam.ac.uk/item/O58532/conway-castle-moonlight-effect-oil-painting-ibbetson-julius-caesar/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://peppiattfineart.co.uk/generate/pdf/open/landscapes/welsh-views/washerwomen-by-the-banks-of-the-dee-llangollen",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+   "source": "https://collections.vam.ac.uk/item/O58532/conway-castle-moonlight-effect-oil-painting-ibbetson-julius-caesar/",
+   "supports": {
+    "before": "1794-05-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Summer 1792 tour of North Wales",
+   "source": "https://peppiattfineart.co.uk/generate/pdf/open/landscapes/welsh-views/washerwomen-by-the-banks-of-the-dee-llangollen",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "after": "1792-01-01",
+    "before": "1792-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Painted 1794 from memory and sketches",
+  "Painted at least three times",
+  "Viewpoint and focal length estimated",
+  "No day in Conwy documented"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collections.vam.ac.uk/item/O58532/conway-castle-moonlight-effect-oil-painting-ibbetson-julius-caesar/",
+   "what_it_supports": "date, 1792 visit, RA exhibition"
+  },
+  {
+   "url": "https://peppiattfineart.co.uk/generate/pdf/open/landscapes/welsh-views/washerwomen-by-the-banks-of-the-dee-llangollen",
+   "what_it_supports": "1792 summer tour"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/",
+   "what_it_supports": "castle coordinates"
+  }
+ ],
+ "why_undatable": "Ibbetson was in Conwy in the summer of 1792. He painted this two years later, repeated it at least twice, and the title calls it an effect.",
+ "artist_dates": "1759-1817",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

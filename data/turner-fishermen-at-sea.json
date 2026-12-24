@@ -1,0 +1,113 @@
+{
+ "id": "turner-fishermen-at-sea",
+ "wikidata": "Q3412132",
+ "title": "Fishermen at Sea",
+ "artist": "J. M. W. Turner",
+ "year_text": "c.1796",
+ "museum": "Tate",
+ "page_url": "https://www.tate.org.uk/art/research-publications/the-sublime/joseph-mallord-william-turner-fishermen-at-sea-r1105568",
+ "image": {
+  "commons_file": "Joseph Mallord William Turner - Fishermen at Sea - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Fishermen_at_Sea_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Tate, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Turner's first exhibited oil shows fishing boats under the Moon off the Isle of Wight. It was composed afterwards in the studio and the viewing direction cannot be fixed.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright Moon in a gap between dark clouds, high above the sea. Image squashed to 256x256 (canvas 91.4 x 122.2 cm, width 1.34 times height).",
+  "phase": null
+ },
+ "site": {
+  "place": "At sea or on the shore near the Needles / Freshwater Bay, Isle of Wight",
+  "observer": {
+   "lat": 50.665,
+   "lon": -1.59,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Rocks at left traditionally called the Needles; some place them at Freshwater Bay.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Fishermen_at_Sea",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   951
+  ],
+  "target": {
+   "x": 480.0,
+   "y": 245.2
+  },
+  "horizon_y": 549.8,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 28,
+  "altitude_err": 12
+ },
+ "window": {
+  "start": "1795-08-01",
+  "end": "1795-09-30",
+  "why": "Finberg's suggested months for Turner's Isle of Wight tour, as cited in the Tate sketchbook entry (seen in search results).",
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/isle-of-wight-sketchbook-r1140981",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Exhibited Royal Academy 1796",
+   "source": "https://www.tate.org.uk/art/research-publications/the-sublime/joseph-mallord-william-turner-fishermen-at-sea-r1105568",
+   "supports": {
+    "before": "1796-04-30"
+   },
+   "independent": true
+  },
+  {
+   "text": "Isle of Wight tour 1795",
+   "source": "https://en.wikipedia.org/wiki/Fishermen_at_Sea",
+   "supports": {
+    "months": [
+     8,
+     9
+    ],
+    "after": "1795-01-01",
+    "before": "1795-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio composition",
+  "Location of rocks disputed",
+  "No direction"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/the-sublime/joseph-mallord-william-turner-fishermen-at-sea-r1105568",
+   "what_it_supports": "exhibition, Needles"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Fishermen_at_Sea",
+   "what_it_supports": "tour, location doubt"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/isle-of-wight-sketchbook-r1140981",
+   "what_it_supports": "tour months"
+  }
+ ],
+ "why_undatable": "Turner visited the Isle of Wight in 1795 and showed this in London the next year. He built the night in the studio, and scholars still argue whether the rocks are the Needles or the cliffs of Freshwater Bay.",
+ "artist_dates": "1775-1851",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

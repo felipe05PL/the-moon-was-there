@@ -1,0 +1,115 @@
+{
+ "id": "csordak-moonlit-landscape-with-hrad-slanec",
+ "wikidata": "Q50682866",
+ "title": "Moonlit Landscape with Slanec Castle",
+ "artist": "Ľudovít Čordák (Lajos Csordák)",
+ "year_text": "1896",
+ "museum": "Slovak National Gallery, O 399",
+ "page_url": "https://www.webumenia.sk/dielo/SVK:SNG.O_399",
+ "image": {
+  "commons_file": "Ľudovít Čordák - Mesačná krajina so Slaneckým hradom - O 399 - Slovak National Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ľudovít_Čordák_-_Mesačná_krajina_so_Slaneckým_hradom_-_O_399_-_Slovak_National_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Slovak National Gallery, O 399, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The full Moon hangs beside the ruined castle of Slanec in a summer evening painted in 1896. The year and place are secure; the exact viewpoint and month are not.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Full round yellow disc just right of the castle tower, in a blue-green evening sky; the castle hill is warmly lit.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Meadow and wood below Slanec castle, eastern Slovakia",
+  "observer": {
+   "lat": 48.641,
+   "lon": 21.466,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The castle is Slanec (title); the side from which it is seen is assumed (north-west of it, looking south-east).",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Slanec+castle&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   842
+  ],
+  "target": {
+   "x": 579.0,
+   "y": 309.0
+  },
+  "horizon_y": 560.0,
+  "azimuth": 120,
+  "azimuth_err": 45,
+  "how": "Judged from the light: a full Moon near a sunlit hill lies opposite the low Sun, so east to south-east. One landmark only, and the viewing side is not established.",
+  "altitude": 11,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1896-05-01",
+  "end": "1896-09-30",
+  "why": "Signed 96; trees in full leaf.",
+  "sources": [
+   {
+    "url": "https://www.webumenia.sk/dielo/SVK:SNG.O_399",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 'Csordák L. 96'",
+   "source": "https://www.webumenia.sk/dielo/SVK:SNG.O_399",
+   "supports": {
+    "after": "1896-01-01",
+    "before": "1896-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Trees in full summer leaf",
+   "source": "https://www.webumenia.sk/dielo/SVK:SNG.O_399",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewpoint side of the castle assumed",
+  "Composition may be arranged in the studio",
+  "No diary or exhibition record found"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.webumenia.sk/dielo/SVK:SNG.O_399",
+   "what_it_supports": "1896, signature, size 33 x 21.5 cm, inventory O 399"
+  },
+  {
+   "url": "https://artsandculture.google.com/asset/GAEq2UrD1-Peqg",
+   "what_it_supports": "SNG, title, Čordák settled in Slanec"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Slanec+castle&format=json",
+   "what_it_supports": "castle coordinates"
+  }
+ ],
+ "why_undatable": "The castle of Slanec is there, in the summer of 1896. But one landmark does not say from which side he saw it.",
+ "artist_dates": "1864-1937",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}
