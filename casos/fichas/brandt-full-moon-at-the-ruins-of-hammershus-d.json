@@ -1,0 +1,116 @@
+{
+ "id": "brandt-full-moon-at-the-ruins-of-hammershus-d",
+ "wikidata": "Q116868879",
+ "title": "Full Moon at the Ruins of Hammershus",
+ "artist": "Johannes Herman Brandt",
+ "year_text": "1886",
+ "museum": "",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Johannes_Herman_Brandt_-_Hammershus_ved_fuldm%C3%A5ne_-_1886.png",
+ "image": {
+  "local": "datos/img/1280/79/Q116868879.jpg",
+  "commons_file": "Johannes Herman Brandt - Hammershus ved fuldmåne - 1886.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Johannes_Herman_Brandt_-_Hammershus_ved_fuldmåne_-_1886.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The ruined tower of Hammershus stands dark against a moonlit sky. The painter lived nearby, so nothing narrows the picture to one night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Round yellow-white disc among broken cloud, with a glitter path on the sea seen through the valley. Painted as full.",
+  "phase": "full"
+ },
+ "source_batch": "T01-sol-y-mar",
+ "site": {
+  "place": "Inland (east) of the castle, by the valley below Hammershus",
+  "observer": {
+   "lat": 55.2702,
+   "lon": 14.759,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Assumption from the ruin on a hill at right and the sea through a gap at left",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Mantelt%C3%A5rnet%2C+Bornholm",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   982
+  ],
+  "target": {
+   "x": 535.0,
+   "y": 251.0
+  },
+  "horizon_y": 688.0,
+  "azimuth": 255,
+  "azimuth_err": 35,
+  "how": "The tower bears about 280 deg from the assumed spot and the Moon is about 19 deg to its left (focal length about 1372 px, assumed). Seen from the inland side: the sea is to the left of the ruin.",
+  "altitude": 17,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1884-01-01",
+  "end": "1886-12-31",
+  "why": "Signed 1886; Brandt lived in northern Bornholm from 1871, so he could see the ruin in any year. The narrower window is an assumption.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Johannes_Herman_Brandt_-_Hammershus_ved_fuldm%C3%A5ne_-_1886.png",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://bornholmske-samlinger.dk/2020-4-rk-14",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed 'I.H. Brandt 1886'; trees in leaf.",
+   "source": "https://commons.wikimedia.org/wiki/File:Johannes_Herman_Brandt_-_Hammershus_ved_fuldm%C3%A5ne_-_1886.png",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Brandt lived on northern Bornholm 1871-1926.",
+   "source": "https://bornholmske-samlinger.dk/2020-4-rk-14",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewpoint assumed",
+  "Romantic composition",
+  "No documented night"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Johannes_Herman_Brandt_-_Hammershus_ved_fuldm%C3%A5ne_-_1886.png",
+   "what_it_supports": "Title, date, signature"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?format=json&q=Mantelt%C3%A5rnet%2C+Bornholm",
+   "what_it_supports": "Tower coordinates"
+  },
+  {
+   "url": "https://bornholmske-samlinger.dk/2020-4-rk-14",
+   "what_it_supports": "Residence on Bornholm (seen in search result)"
+  }
+ ],
+ "why_undatable": "Brandt lived a few miles from the ruin for half a century and could walk there any night. The tower is clear, his spot in the valley is not.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

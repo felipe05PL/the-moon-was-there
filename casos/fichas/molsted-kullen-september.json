@@ -1,0 +1,119 @@
+{
+ "id": "molsted-kullen-september",
+ "wikidata": "Q96174779",
+ "title": "Sunset at Kullen, September. The Diamond Cliffs at Ransvik",
+ "artist": "Christian Mølsted",
+ "year_text": "1911",
+ "museum": "",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Christian_Mølsted_-_Solnedgang_ved_Kullen,_september._Diamantklipperne_ved_Ransvik_-_1911.png",
+ "image": {
+  "local": "datos/img/1280/79/Q96174779.jpg",
+  "commons_file": "Christian Mølsted - Solnedgang ved Kullen, september. Diamantklipperne ved Ransvik - 1911.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Christian_Mølsted_-_Solnedgang_ved_Kullen,_september._Diamantklipperne_ved_Ransvik_-_1911.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "The bay of Ransvik, on the Swedish side of the Sound, with a red Sun touching the sea beside the headland. The title says September but no day. The cliff in the picture matches the real profile of the hill, seen from the beach, almost degree by degree. That puts the Sun a little north of west, and the Sun only sets there in the weeks before the September equinox, or in spring. The title and the sky agree.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Full round orange Sun low over a hazy sea, just left of the foot of the far headland; reflection below; sailing ship and rowing boat."
+ },
+ "source_batch": "T01-sol-y-mar",
+ "site": {
+  "place": "The beach at Ransvik, Kullaberg, Sweden",
+  "observer": {
+   "lat": 56.291,
+   "lon": 12.4765,
+   "eye_m": 3
+  },
+  "certainty": "probable",
+  "how_identified": "The title names the bay, and the outline of the headland fits the terrain model.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+   },
+   {
+    "url": "https://www.opentopodata.org/datasets/eudem/",
+    "what_it_supports": "Height of the headland (EU-DEM)"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   846
+  ],
+  "target": {
+   "x": 480.0,
+   "y": 529.0
+  },
+  "horizon_y": 570.0,
+  "azimuth": 276,
+  "azimuth_err": 5,
+  "how": "From the beach the foot of the headland lies at 275 to 281 degrees on the map. The hill then climbs to 5 degrees at 286 and to 12 at 310, and the painted cliff rises in the same way if a degree is 19 pixels. The Sun is two degrees to the left of the foot.",
+  "altitude": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   -0.5,
+   4.5
+  ]
+ },
+ "window": {
+  "start": "1910-04-01",
+  "end": "1911-09-30",
+  "why": "The picture is dated 1911. Another study of the same cliffs is inscribed September 1910, so the sunset may belong to either year.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Christian_Mølsted_-_Solnedgang_ved_Kullen,_september._Diamantklipperne_ved_Ransvik_-_1911.png",
+    "what_it_supports": "Title and date"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Christian_Mølsted_-_A_rocky_coast_at_Kullen_in_Sweden_(1910).jpg",
+    "what_it_supports": "The study of September 1910"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The title: Sunset at Kullen, September.",
+   "source": "https://commons.wikimedia.org/wiki/File:Christian_Mølsted_-_Solnedgang_ved_Kullen,_september._Diamantklipperne_ved_Ransvik_-_1911.png",
+   "independent": true,
+   "supports": {
+    "months": [
+     9
+    ]
+   }
+  },
+  {
+   "text": "A study of the same cliffs is inscribed \"Diamant Klippan, Kullen, Sept. 1910\".",
+   "source": "https://commons.wikimedia.org/wiki/File:Christian_Mølsted_-_A_rocky_coast_at_Kullen_in_Sweden_(1910).jpg",
+   "independent": true,
+   "supports": {
+    "months": [
+     9
+    ]
+   }
+  }
+ ],
+ "weak_points": [
+  "It is a finished picture of 1911, probably made from studies.",
+  "The spot on the beach is not known. Along the bay the headland moves by some eight degrees.",
+  "The sky does not choose between 1910 and 1911."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Christian_M%C3%B8lsted_-_A_rocky_coast_at_Kullen_in_Sweden_(1910).jpg",
+   "what_it_supports": "At Kullen in September 1910"
+  }
+ ],
+ "artist_dates": "1862-1930",
+ "headline": "September, just as the title says",
+ "margin_changes": [
+  "The first reading put the headland at 294 to 302 degrees, with the Sun at 288 ± 15. Checked against the coastline and the height of the hill, the headland one sees from the beach is a nearer one, and the direction became 276 ± 8. We had already seen the first dates."
+ ],
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

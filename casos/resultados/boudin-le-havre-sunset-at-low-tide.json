@@ -1,0 +1,5816 @@
+{
+ "id": "boudin-le-havre-sunset-at-low-tide",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 49.495,
+  "lon": 0.095,
+  "start": "1883-04-01",
+  "end": "1884-03-15",
+  "body": "sun",
+  "az": 280,
+  "az_tol": 40,
+  "alt": [
+   -0.5,
+   7.8
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 288,
+ "n_after_clues": 288,
+ "lunations": [
+  [
+   "1883-04-01",
+   "1883-04-02",
+   "1883-04-03",
+   "1883-04-04",
+   "1883-04-05",
+   "1883-04-06",
+   "1883-04-07",
+   "1883-04-08",
+   "1883-04-09",
+   "1883-04-10",
+   "1883-04-11",
+   "1883-04-12",
+   "1883-04-13",
+   "1883-04-14",
+   "1883-04-15",
+   "1883-04-16",
+   "1883-04-17",
+   "1883-04-18",
+   "1883-04-19",
+   "1883-04-20",
+   "1883-04-21",
+   "1883-04-22",
+   "1883-04-23",
+   "1883-04-24",
+   "1883-04-25",
+   "1883-04-26",
+   "1883-04-27",
+   "1883-04-28",
+   "1883-04-29",
+   "1883-04-30",
+   "1883-05-01",
+   "1883-05-02",
+   "1883-05-03",
+   "1883-05-04",
+   "1883-05-05",
+   "1883-05-06",
+   "1883-05-07",
+   "1883-05-08",
+   "1883-05-09",
+   "1883-05-10",
+   "1883-05-11",
+   "1883-05-12",
+   "1883-05-13",
+   "1883-05-14",
+   "1883-05-15",
+   "1883-05-16",
+   "1883-05-17",
+   "1883-05-18",
+   "1883-05-19",
+   "1883-05-20",
+   "1883-05-21",
+   "1883-05-22",
+   "1883-05-23",
+   "1883-05-24",
+   "1883-05-25",
+   "1883-05-26",
+   "1883-05-27",
+   "1883-05-28",
+   "1883-05-29",
+   "1883-05-30",
+   "1883-05-31",
+   "1883-06-01",
+   "1883-06-02",
+   "1883-06-03",
+   "1883-06-04",
+   "1883-06-05",
+   "1883-06-06",
+   "1883-06-07",
+   "1883-06-08",
+   "1883-06-09",
+   "1883-06-10",
+   "1883-06-11",
+   "1883-06-12",
+   "1883-06-13",
+   "1883-06-14",
+   "1883-06-15",
+   "1883-06-16",
+   "1883-06-17",
+   "1883-06-18",
+   "1883-06-19",
+   "1883-06-20",
+   "1883-06-21",
+   "1883-06-22",
+   "1883-06-23",
+   "1883-06-24",
+   "1883-06-25",
+   "1883-06-26",
+   "1883-06-27",
+   "1883-06-28",
+   "1883-06-29",
+   "1883-06-30",
+   "1883-07-01",
+   "1883-07-02",
+   "1883-07-03",
+   "1883-07-04",
+   "1883-07-05",
+   "1883-07-06",
+   "1883-07-07",
+   "1883-07-08",
+   "1883-07-09",
+   "1883-07-10",
+   "1883-07-11",
+   "1883-07-12",
+   "1883-07-13",
+   "1883-07-14",
+   "1883-07-15",
+   "1883-07-16",
+   "1883-07-17",
+   "1883-07-18",
+   "1883-07-19",
+   "1883-07-20",
+   "1883-07-21",
+   "1883-07-22",
+   "1883-07-23",
+   "1883-07-24",
+   "1883-07-25",
+   "1883-07-26",
+   "1883-07-27",
+   "1883-07-28",
+   "1883-07-29",
+   "1883-07-30",
+   "1883-07-31",
+   "1883-08-01",
+   "1883-08-02",
+   "1883-08-03",
+   "1883-08-04",
+   "1883-08-05",
+   "1883-08-06",
+   "1883-08-07",
+   "1883-08-08",
+   "1883-08-09",
+   "1883-08-10",
+   "1883-08-11",
+   "1883-08-12",
+   "1883-08-13",
+   "1883-08-14",
+   "1883-08-15",
+   "1883-08-16",
+   "1883-08-17",
+   "1883-08-18",
+   "1883-08-19",
+   "1883-08-20",
+   "1883-08-21",
+   "1883-08-22",
+   "1883-08-23",
+   "1883-08-24",
+   "1883-08-25",
+   "1883-08-26",
+   "1883-08-27",
+   "1883-08-28",
+   "1883-08-29",
+   "1883-08-30",
+   "1883-08-31",
+   "1883-09-01",
+   "1883-09-02",
+   "1883-09-03",
+   "1883-09-04",
+   "1883-09-05",
+   "1883-09-06",
+   "1883-09-07",
+   "1883-09-08",
+   "1883-09-09",
+   "1883-09-10",
+   "1883-09-11",
+   "1883-09-12",
+   "1883-09-13",
+   "1883-09-14",
+   "1883-09-15",
+   "1883-09-16",
+   "1883-09-17",
+   "1883-09-18",
+   "1883-09-19",
+   "1883-09-20",
+   "1883-09-21",
+   "1883-09-22",
+   "1883-09-23",
+   "1883-09-24",
+   "1883-09-25",
+   "1883-09-26",
+   "1883-09-27",
+   "1883-09-28",
+   "1883-09-29",
+   "1883-09-30",
+   "1883-10-01",
+   "1883-10-02",
+   "1883-10-03",
+   "1883-10-04",
+   "1883-10-05",
+   "1883-10-06",
+   "1883-10-07",
+   "1883-10-08",
+   "1883-10-09",
+   "1883-10-10",
+   "1883-10-11",
+   "1883-10-12",
+   "1883-10-13",
+   "1883-10-14",
+   "1883-10-15",
+   "1883-10-16",
+   "1883-10-17",
+   "1883-10-18",
+   "1883-10-19",
+   "1883-10-20",
+   "1883-10-21",
+   "1883-10-22",
+   "1883-10-23",
+   "1883-10-24",
+   "1883-10-25",
+   "1883-10-26",
+   "1883-10-27",
+   "1883-10-28",
+   "1883-10-29",
+   "1883-10-30",
+   "1883-10-31",
+   "1883-11-01",
+   "1883-11-02",
+   "1883-11-03",
+   "1883-11-04",
+   "1883-11-05",
+   "1883-11-06",
+   "1883-11-07",
+   "1883-11-08",
+   "1883-11-09",
+   "1883-11-10",
+   "1883-11-11",
+   "1883-11-12",
+   "1883-11-13",
+   "1883-11-14",
+   "1883-11-15",
+   "1883-11-16",
+   "1883-11-17",
+   "1883-11-18",
+   "1883-11-19",
+   "1883-11-20"
+  ],
+  [
+   "1884-01-22",
+   "1884-01-23",
+   "1884-01-24",
+   "1884-01-25",
+   "1884-01-26",
+   "1884-01-27",
+   "1884-01-28",
+   "1884-01-29",
+   "1884-01-30",
+   "1884-01-31",
+   "1884-02-01",
+   "1884-02-02",
+   "1884-02-03",
+   "1884-02-04",
+   "1884-02-05",
+   "1884-02-06",
+   "1884-02-07",
+   "1884-02-08",
+   "1884-02-09",
+   "1884-02-10",
+   "1884-02-11",
+   "1884-02-12",
+   "1884-02-13",
+   "1884-02-14",
+   "1884-02-15",
+   "1884-02-16",
+   "1884-02-17",
+   "1884-02-18",
+   "1884-02-19",
+   "1884-02-20",
+   "1884-02-21",
+   "1884-02-22",
+   "1884-02-23",
+   "1884-02-24",
+   "1884-02-25",
+   "1884-02-26",
+   "1884-02-27",
+   "1884-02-28",
+   "1884-02-29",
+   "1884-03-01",
+   "1884-03-02",
+   "1884-03-03",
+   "1884-03-04",
+   "1884-03-05",
+   "1884-03-06",
+   "1884-03-07",
+   "1884-03-08",
+   "1884-03-09",
+   "1884-03-10",
+   "1884-03-11",
+   "1884-03-12",
+   "1884-03-13",
+   "1884-03-14",
+   "1884-03-15"
+  ]
+ ],
+ "runs": [
+  [
+   "1883-04-01",
+   "1883-11-20",
+   234
+  ],
+  [
+   "1884-01-22",
+   "1884-03-15",
+   54
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1883-04-13",
+   "date_julian": "1883-04-01",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:50",
+   "az": 280.4,
+   "alt": 3.37,
+   "sun_alt": 3.4,
+   "phase": 82.8,
+   "illum": 0.44,
+   "minutes": 56,
+   "ut_mid": "1883-04-13T18:23Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-14",
+   "date_julian": "1883-04-02",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:52",
+   "az": 281.0,
+   "alt": 3.29,
+   "sun_alt": 3.3,
+   "phase": 94.7,
+   "illum": 0.54,
+   "minutes": 56,
+   "ut_mid": "1883-04-14T18:25Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-11",
+   "date_julian": "1883-03-30",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:48",
+   "az": 279.4,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 57.7,
+   "illum": 0.23,
+   "minutes": 56,
+   "ut_mid": "1883-04-11T18:21Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-12",
+   "date_julian": "1883-03-31",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:48",
+   "az": 279.7,
+   "alt": 3.45,
+   "sun_alt": 3.4,
+   "phase": 70.5,
+   "illum": 0.33,
+   "minutes": 54,
+   "ut_mid": "1883-04-12T18:21Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-15",
+   "date_julian": "1883-04-03",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:54",
+   "az": 281.7,
+   "alt": 3.21,
+   "sun_alt": 3.2,
+   "phase": 106.3,
+   "illum": 0.64,
+   "minutes": 56,
+   "ut_mid": "1883-04-15T18:27Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-28",
+   "date_julian": "1883-08-16",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:54",
+   "az": 281.4,
+   "alt": 3.24,
+   "sun_alt": 3.2,
+   "phase": 314.7,
+   "illum": 0.15,
+   "minutes": 56,
+   "ut_mid": "1883-08-28T18:27Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-29",
+   "date_julian": "1883-08-17",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:52",
+   "az": 280.8,
+   "alt": 3.24,
+   "sun_alt": 3.2,
+   "phase": 326.8,
+   "illum": 0.08,
+   "minutes": 56,
+   "ut_mid": "1883-08-29T18:25Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-30",
+   "date_julian": "1883-08-18",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:50",
+   "az": 280.3,
+   "alt": 3.24,
+   "sun_alt": 3.2,
+   "phase": 338.7,
+   "illum": 0.03,
+   "minutes": 56,
+   "ut_mid": "1883-08-30T18:23Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-31",
+   "date_julian": "1883-08-19",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:48",
+   "az": 279.7,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 350.4,
+   "illum": 0.01,
+   "minutes": 56,
+   "ut_mid": "1883-08-31T18:21Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-01",
+   "date_julian": "1883-08-20",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:46",
+   "az": 279.2,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 1.9,
+   "illum": 0.0,
+   "minutes": 56,
+   "ut_mid": "1883-09-01T18:19Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-10",
+   "date_julian": "1883-03-29",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:46",
+   "az": 278.8,
+   "alt": 3.3,
+   "sun_alt": 3.3,
+   "phase": 44.5,
+   "illum": 0.14,
+   "minutes": 56,
+   "ut_mid": "1883-04-10T18:19Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-16",
+   "date_julian": "1883-04-04",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:54",
+   "az": 282.0,
+   "alt": 3.43,
+   "sun_alt": 3.4,
+   "phase": 117.7,
+   "illum": 0.73,
+   "minutes": 54,
+   "ut_mid": "1883-04-16T18:27Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-27",
+   "date_julian": "1883-08-15",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:56",
+   "az": 281.9,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 302.3,
+   "illum": 0.23,
+   "minutes": 56,
+   "ut_mid": "1883-08-27T18:29Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-02",
+   "date_julian": "1883-08-21",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:42",
+   "az": 278.2,
+   "alt": 3.53,
+   "sun_alt": 3.5,
+   "phase": 13.2,
+   "illum": 0.01,
+   "minutes": 54,
+   "ut_mid": "1883-09-02T18:15Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-26",
+   "date_julian": "1883-08-14",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:32",
+   "lmt_end": "18:58",
+   "az": 282.5,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 289.8,
+   "illum": 0.33,
+   "minutes": 56,
+   "ut_mid": "1883-08-26T18:31Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-08",
+   "date_julian": "1883-03-27",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:42",
+   "az": 277.4,
+   "alt": 3.46,
+   "sun_alt": 3.5,
+   "phase": 16.9,
+   "illum": 0.02,
+   "minutes": 54,
+   "ut_mid": "1883-04-08T18:15Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-09",
+   "date_julian": "1883-03-28",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:44",
+   "az": 278.1,
+   "alt": 3.38,
+   "sun_alt": 3.4,
+   "phase": 30.9,
+   "illum": 0.07,
+   "minutes": 56,
+   "ut_mid": "1883-04-09T18:17Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-17",
+   "date_julian": "1883-04-05",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:56",
+   "az": 282.6,
+   "alt": 3.35,
+   "sun_alt": 3.3,
+   "phase": 128.8,
+   "illum": 0.81,
+   "minutes": 56,
+   "ut_mid": "1883-04-17T18:29Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-18",
+   "date_julian": "1883-04-06",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:32",
+   "lmt_end": "18:58",
+   "az": 283.3,
+   "alt": 3.26,
+   "sun_alt": 3.3,
+   "phase": 139.8,
+   "illum": 0.88,
+   "minutes": 56,
+   "ut_mid": "1883-04-18T18:31Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-25",
+   "date_julian": "1883-08-13",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:00",
+   "az": 283.0,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 277.0,
+   "illum": 0.44,
+   "minutes": 56,
+   "ut_mid": "1883-08-25T18:33Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-03",
+   "date_julian": "1883-08-22",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:40",
+   "az": 277.7,
+   "alt": 3.52,
+   "sun_alt": 3.5,
+   "phase": 24.3,
+   "illum": 0.04,
+   "minutes": 54,
+   "ut_mid": "1883-09-03T18:13Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-24",
+   "date_julian": "1883-08-12",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:02",
+   "az": 283.6,
+   "alt": 3.21,
+   "sun_alt": 3.2,
+   "phase": 264.1,
+   "illum": 0.55,
+   "minutes": 56,
+   "ut_mid": "1883-08-24T18:35Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-04",
+   "date_julian": "1883-08-23",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:38",
+   "az": 277.1,
+   "alt": 3.51,
+   "sun_alt": 3.5,
+   "phase": 35.3,
+   "illum": 0.09,
+   "minutes": 54,
+   "ut_mid": "1883-09-04T18:11Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-07",
+   "date_julian": "1883-03-26",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:40",
+   "az": 276.7,
+   "alt": 3.54,
+   "sun_alt": 3.5,
+   "phase": 2.7,
+   "illum": 0.0,
+   "minutes": 54,
+   "ut_mid": "1883-04-07T18:13Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-19",
+   "date_julian": "1883-04-07",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:00",
+   "az": 283.9,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 150.7,
+   "illum": 0.94,
+   "minutes": 56,
+   "ut_mid": "1883-04-19T18:33Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-23",
+   "date_julian": "1883-08-11",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:04",
+   "az": 284.1,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 250.9,
+   "illum": 0.66,
+   "minutes": 56,
+   "ut_mid": "1883-08-23T18:37Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-06",
+   "date_julian": "1883-03-25",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:40",
+   "az": 276.4,
+   "alt": 3.31,
+   "sun_alt": 3.3,
+   "phase": 348.5,
+   "illum": 0.01,
+   "minutes": 56,
+   "ut_mid": "1883-04-06T18:13Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-20",
+   "date_julian": "1883-04-08",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:34",
+   "lmt_end": "19:00",
+   "az": 284.2,
+   "alt": 3.4,
+   "sun_alt": 3.4,
+   "phase": 161.5,
+   "illum": 0.97,
+   "minutes": 56,
+   "ut_mid": "1883-04-20T18:33Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-05",
+   "date_julian": "1883-08-24",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:36",
+   "az": 276.6,
+   "alt": 3.5,
+   "sun_alt": 3.5,
+   "phase": 46.1,
+   "illum": 0.15,
+   "minutes": 54,
+   "ut_mid": "1883-09-05T18:09Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-21",
+   "date_julian": "1883-04-09",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:02",
+   "az": 284.8,
+   "alt": 3.32,
+   "sun_alt": 3.3,
+   "phase": 172.4,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1883-04-21T18:35Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-21",
+   "date_julian": "1883-08-09",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:08",
+   "az": 285.2,
+   "alt": 3.17,
+   "sun_alt": 3.2,
+   "phase": 224.0,
+   "illum": 0.86,
+   "minutes": 56,
+   "ut_mid": "1883-08-21T18:41Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-22",
+   "date_julian": "1883-08-10",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:06",
+   "az": 284.7,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 237.5,
+   "illum": 0.77,
+   "minutes": 56,
+   "ut_mid": "1883-08-22T18:39Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-06",
+   "date_julian": "1883-08-25",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:34",
+   "az": 276.0,
+   "alt": 3.49,
+   "sun_alt": 3.5,
+   "phase": 56.9,
+   "illum": 0.23,
+   "minutes": 54,
+   "ut_mid": "1883-09-06T18:07Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-05",
+   "date_julian": "1883-03-24",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:38",
+   "az": 275.8,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 334.3,
+   "illum": 0.05,
+   "minutes": 54,
+   "ut_mid": "1883-04-05T18:11Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-07",
+   "date_julian": "1883-08-26",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:32",
+   "az": 275.4,
+   "alt": 3.47,
+   "sun_alt": 3.5,
+   "phase": 67.7,
+   "illum": 0.31,
+   "minutes": 54,
+   "ut_mid": "1883-09-07T18:05Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-04",
+   "date_julian": "1883-03-23",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:36",
+   "az": 275.1,
+   "alt": 3.47,
+   "sun_alt": 3.5,
+   "phase": 320.4,
+   "illum": 0.11,
+   "minutes": 54,
+   "ut_mid": "1883-04-04T18:09Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-22",
+   "date_julian": "1883-04-10",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:04",
+   "az": 285.4,
+   "alt": 3.24,
+   "sun_alt": 3.2,
+   "phase": 183.3,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1883-04-22T18:37Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-23",
+   "date_julian": "1883-04-11",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:06",
+   "az": 285.7,
+   "alt": 3.45,
+   "sun_alt": 3.5,
+   "phase": 194.2,
+   "illum": 0.98,
+   "minutes": 58,
+   "ut_mid": "1883-04-23T18:37Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-20",
+   "date_julian": "1883-08-08",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:10",
+   "az": 285.4,
+   "alt": 3.45,
+   "sun_alt": 3.4,
+   "phase": 210.4,
+   "illum": 0.93,
+   "minutes": 58,
+   "ut_mid": "1883-08-20T18:41Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-08",
+   "date_julian": "1883-08-27",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:30",
+   "az": 274.9,
+   "alt": 3.46,
+   "sun_alt": 3.5,
+   "phase": 78.6,
+   "illum": 0.4,
+   "minutes": 54,
+   "ut_mid": "1883-09-08T18:03Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-03",
+   "date_julian": "1883-03-22",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:34",
+   "az": 274.4,
+   "alt": 3.54,
+   "sun_alt": 3.5,
+   "phase": 306.8,
+   "illum": 0.2,
+   "minutes": 54,
+   "ut_mid": "1883-04-03T18:07Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-19",
+   "date_julian": "1883-08-07",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:12",
+   "az": 285.9,
+   "alt": 3.42,
+   "sun_alt": 3.4,
+   "phase": 196.8,
+   "illum": 0.98,
+   "minutes": 58,
+   "ut_mid": "1883-08-19T18:43Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-09",
+   "date_julian": "1883-08-28",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:28",
+   "az": 274.3,
+   "alt": 3.44,
+   "sun_alt": 3.4,
+   "phase": 89.7,
+   "illum": 0.5,
+   "minutes": 54,
+   "ut_mid": "1883-09-09T18:01Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-24",
+   "date_julian": "1883-04-12",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:06",
+   "az": 286.3,
+   "alt": 3.37,
+   "sun_alt": 3.4,
+   "phase": 205.3,
+   "illum": 0.95,
+   "minutes": 56,
+   "ut_mid": "1883-04-24T18:39Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-25",
+   "date_julian": "1883-04-13",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:08",
+   "az": 286.9,
+   "alt": 3.28,
+   "sun_alt": 3.3,
+   "phase": 216.5,
+   "illum": 0.9,
+   "minutes": 56,
+   "ut_mid": "1883-04-25T18:41Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-18",
+   "date_julian": "1883-08-06",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:14",
+   "az": 286.4,
+   "alt": 3.4,
+   "sun_alt": 3.4,
+   "phase": 183.3,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1883-08-18T18:45Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-02",
+   "date_julian": "1883-03-21",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:34",
+   "az": 274.1,
+   "alt": 3.31,
+   "sun_alt": 3.3,
+   "phase": 293.7,
+   "illum": 0.3,
+   "minutes": 56,
+   "ut_mid": "1883-04-02T18:07Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-17",
+   "date_julian": "1883-08-05",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:16",
+   "az": 287.0,
+   "alt": 3.37,
+   "sun_alt": 3.4,
+   "phase": 170.0,
+   "illum": 0.99,
+   "minutes": 58,
+   "ut_mid": "1883-08-17T18:47Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-10",
+   "date_julian": "1883-08-29",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:26",
+   "az": 273.8,
+   "alt": 3.42,
+   "sun_alt": 3.4,
+   "phase": 101.1,
+   "illum": 0.6,
+   "minutes": 54,
+   "ut_mid": "1883-09-10T17:59Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-01",
+   "date_julian": "1883-03-20",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:32",
+   "az": 273.4,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 281.1,
+   "illum": 0.4,
+   "minutes": 54,
+   "ut_mid": "1883-04-01T18:05Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-26",
+   "date_julian": "1883-04-14",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:10",
+   "az": 287.2,
+   "alt": 3.5,
+   "sun_alt": 3.5,
+   "phase": 227.9,
+   "illum": 0.84,
+   "minutes": 58,
+   "ut_mid": "1883-04-26T18:41Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-16",
+   "date_julian": "1883-08-04",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:16",
+   "az": 287.5,
+   "alt": 3.34,
+   "sun_alt": 3.3,
+   "phase": 157.1,
+   "illum": 0.96,
+   "minutes": 56,
+   "ut_mid": "1883-08-16T18:49Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-11",
+   "date_julian": "1883-08-30",
+   "lmt_start": "17:32",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:24",
+   "az": 273.2,
+   "alt": 3.4,
+   "sun_alt": 3.4,
+   "phase": 112.8,
+   "illum": 0.69,
+   "minutes": 54,
+   "ut_mid": "1883-09-11T17:57Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-27",
+   "date_julian": "1883-04-15",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:12",
+   "az": 287.8,
+   "alt": 3.41,
+   "sun_alt": 3.4,
+   "phase": 239.5,
+   "illum": 0.75,
+   "minutes": 58,
+   "ut_mid": "1883-04-27T18:43Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-15",
+   "date_julian": "1883-08-03",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:18",
+   "az": 288.1,
+   "alt": 3.3,
+   "sun_alt": 3.3,
+   "phase": 144.5,
+   "illum": 0.91,
+   "minutes": 56,
+   "ut_mid": "1883-08-15T18:51Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-12",
+   "date_julian": "1883-08-31",
+   "lmt_start": "17:30",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:22",
+   "az": 272.6,
+   "alt": 3.38,
+   "sun_alt": 3.4,
+   "phase": 124.9,
+   "illum": 0.79,
+   "minutes": 54,
+   "ut_mid": "1883-09-12T17:55Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-28",
+   "date_julian": "1883-04-16",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:14",
+   "az": 288.4,
+   "alt": 3.33,
+   "sun_alt": 3.3,
+   "phase": 251.4,
+   "illum": 0.66,
+   "minutes": 58,
+   "ut_mid": "1883-04-28T18:45Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-29",
+   "date_julian": "1883-04-17",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:14",
+   "az": 288.6,
+   "alt": 3.53,
+   "sun_alt": 3.5,
+   "phase": 263.6,
+   "illum": 0.56,
+   "minutes": 58,
+   "ut_mid": "1883-04-29T18:45Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-13",
+   "date_julian": "1883-08-01",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:22",
+   "az": 288.8,
+   "alt": 3.52,
+   "sun_alt": 3.5,
+   "phase": 120.6,
+   "illum": 0.75,
+   "minutes": 58,
+   "ut_mid": "1883-08-13T18:53Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-14",
+   "date_julian": "1883-08-02",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:20",
+   "az": 288.6,
+   "alt": 3.27,
+   "sun_alt": 3.3,
+   "phase": 132.3,
+   "illum": 0.84,
+   "minutes": 56,
+   "ut_mid": "1883-08-14T18:53Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-13",
+   "date_julian": "1883-09-01",
+   "lmt_start": "17:28",
+   "lmt_mid": "17:54",
+   "lmt_end": "18:20",
+   "az": 272.1,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 137.5,
+   "illum": 0.87,
+   "minutes": 54,
+   "ut_mid": "1883-09-13T17:53Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-04-30",
+   "date_julian": "1883-04-18",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:16",
+   "az": 289.2,
+   "alt": 3.45,
+   "sun_alt": 3.4,
+   "phase": 276.2,
+   "illum": 0.45,
+   "minutes": 58,
+   "ut_mid": "1883-04-30T18:47Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-12",
+   "date_julian": "1883-07-31",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:24",
+   "az": 289.3,
+   "alt": 3.48,
+   "sun_alt": 3.5,
+   "phase": 109.1,
+   "illum": 0.66,
+   "minutes": 58,
+   "ut_mid": "1883-08-12T18:55Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-14",
+   "date_julian": "1883-09-02",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:18",
+   "az": 271.5,
+   "alt": 3.34,
+   "sun_alt": 3.3,
+   "phase": 150.6,
+   "illum": 0.94,
+   "minutes": 56,
+   "ut_mid": "1883-09-14T17:51Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-01",
+   "date_julian": "1883-04-19",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:18",
+   "az": 289.8,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 289.2,
+   "illum": 0.34,
+   "minutes": 58,
+   "ut_mid": "1883-05-01T18:49Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-02",
+   "date_julian": "1883-04-20",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:20",
+   "az": 290.4,
+   "alt": 3.27,
+   "sun_alt": 3.3,
+   "phase": 302.5,
+   "illum": 0.23,
+   "minutes": 60,
+   "ut_mid": "1883-05-02T18:51Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-10",
+   "date_julian": "1883-07-29",
+   "lmt_start": "18:32",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:28",
+   "az": 290.4,
+   "alt": 3.38,
+   "sun_alt": 3.4,
+   "phase": 87.0,
+   "illum": 0.47,
+   "minutes": 58,
+   "ut_mid": "1883-08-10T18:59Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-11",
+   "date_julian": "1883-07-30",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:26",
+   "az": 289.8,
+   "alt": 3.43,
+   "sun_alt": 3.4,
+   "phase": 98.0,
+   "illum": 0.57,
+   "minutes": 58,
+   "ut_mid": "1883-08-11T18:57Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-15",
+   "date_julian": "1883-09-03",
+   "lmt_start": "17:22",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:16",
+   "az": 271.0,
+   "alt": 3.31,
+   "sun_alt": 3.3,
+   "phase": 164.0,
+   "illum": 0.98,
+   "minutes": 56,
+   "ut_mid": "1883-09-15T17:49Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-16",
+   "date_julian": "1883-09-04",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:12",
+   "az": 270.0,
+   "alt": 3.6,
+   "sun_alt": 3.6,
+   "phase": 177.7,
+   "illum": 1.0,
+   "minutes": 54,
+   "ut_mid": "1883-09-16T17:45Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-03",
+   "date_julian": "1883-04-21",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:20",
+   "az": 290.6,
+   "alt": 3.48,
+   "sun_alt": 3.5,
+   "phase": 316.2,
+   "illum": 0.14,
+   "minutes": 58,
+   "ut_mid": "1883-05-03T18:51Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-04",
+   "date_julian": "1883-04-22",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:22",
+   "az": 291.2,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 330.1,
+   "illum": 0.07,
+   "minutes": 58,
+   "ut_mid": "1883-05-04T18:53Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-09",
+   "date_julian": "1883-07-28",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:30",
+   "az": 290.9,
+   "alt": 3.32,
+   "sun_alt": 3.3,
+   "phase": 76.2,
+   "illum": 0.38,
+   "minutes": 58,
+   "ut_mid": "1883-08-09T19:01Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-17",
+   "date_julian": "1883-09-05",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:10",
+   "az": 269.4,
+   "alt": 3.58,
+   "sun_alt": 3.6,
+   "phase": 191.7,
+   "illum": 0.99,
+   "minutes": 54,
+   "ut_mid": "1883-09-17T17:43Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-07",
+   "date_julian": "1883-07-26",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:32",
+   "az": 291.6,
+   "alt": 3.49,
+   "sun_alt": 3.5,
+   "phase": 54.5,
+   "illum": 0.21,
+   "minutes": 58,
+   "ut_mid": "1883-08-07T19:03Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-08",
+   "date_julian": "1883-07-27",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:32",
+   "az": 291.4,
+   "alt": 3.27,
+   "sun_alt": 3.3,
+   "phase": 65.4,
+   "illum": 0.29,
+   "minutes": 60,
+   "ut_mid": "1883-08-08T19:03Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-18",
+   "date_julian": "1883-09-06",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:08",
+   "az": 268.9,
+   "alt": 3.55,
+   "sun_alt": 3.5,
+   "phase": 205.6,
+   "illum": 0.95,
+   "minutes": 54,
+   "ut_mid": "1883-09-18T17:41Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-05",
+   "date_julian": "1883-04-23",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:24",
+   "az": 291.7,
+   "alt": 3.3,
+   "sun_alt": 3.3,
+   "phase": 344.2,
+   "illum": 0.02,
+   "minutes": 60,
+   "ut_mid": "1883-05-05T18:55Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-06",
+   "date_julian": "1883-04-24",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:26",
+   "az": 292.3,
+   "alt": 3.21,
+   "sun_alt": 3.2,
+   "phase": 358.2,
+   "illum": 0.0,
+   "minutes": 60,
+   "ut_mid": "1883-05-06T18:57Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-19",
+   "date_julian": "1883-09-07",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:06",
+   "az": 268.3,
+   "alt": 3.52,
+   "sun_alt": 3.5,
+   "phase": 219.5,
+   "illum": 0.89,
+   "minutes": 54,
+   "ut_mid": "1883-09-19T17:39Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-07",
+   "date_julian": "1883-04-25",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:26",
+   "az": 292.5,
+   "alt": 3.41,
+   "sun_alt": 3.4,
+   "phase": 12.2,
+   "illum": 0.01,
+   "minutes": 58,
+   "ut_mid": "1883-05-07T18:57Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-06",
+   "date_julian": "1883-07-25",
+   "lmt_start": "18:38",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:34",
+   "az": 292.1,
+   "alt": 3.43,
+   "sun_alt": 3.4,
+   "phase": 43.4,
+   "illum": 0.14,
+   "minutes": 58,
+   "ut_mid": "1883-08-06T19:05Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-08",
+   "date_julian": "1883-04-26",
+   "lmt_start": "18:30",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:28",
+   "az": 293.0,
+   "alt": 3.31,
+   "sun_alt": 3.3,
+   "phase": 25.9,
+   "illum": 0.05,
+   "minutes": 60,
+   "ut_mid": "1883-05-08T18:59Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-04",
+   "date_julian": "1883-07-23",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:38",
+   "az": 293.2,
+   "alt": 3.29,
+   "sun_alt": 3.3,
+   "phase": 20.7,
+   "illum": 0.03,
+   "minutes": 60,
+   "ut_mid": "1883-08-04T19:09Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-05",
+   "date_julian": "1883-07-24",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:36",
+   "az": 292.6,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 32.2,
+   "illum": 0.08,
+   "minutes": 58,
+   "ut_mid": "1883-08-05T19:07Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-20",
+   "date_julian": "1883-09-08",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:04",
+   "az": 267.8,
+   "alt": 3.5,
+   "sun_alt": 3.5,
+   "phase": 233.2,
+   "illum": 0.8,
+   "minutes": 54,
+   "ut_mid": "1883-09-20T17:37Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-09",
+   "date_julian": "1883-04-27",
+   "lmt_start": "18:32",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:30",
+   "az": 293.6,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 39.2,
+   "illum": 0.11,
+   "minutes": 60,
+   "ut_mid": "1883-05-09T19:01Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-21",
+   "date_julian": "1883-09-09",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:02",
+   "az": 267.2,
+   "alt": 3.47,
+   "sun_alt": 3.5,
+   "phase": 246.6,
+   "illum": 0.7,
+   "minutes": 54,
+   "ut_mid": "1883-09-21T17:35Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-10",
+   "date_julian": "1883-04-28",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:30",
+   "az": 293.8,
+   "alt": 3.41,
+   "sun_alt": 3.4,
+   "phase": 52.1,
+   "illum": 0.19,
+   "minutes": 58,
+   "ut_mid": "1883-05-10T19:01Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-02",
+   "date_julian": "1883-07-21",
+   "lmt_start": "18:44",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:40",
+   "az": 293.8,
+   "alt": 3.42,
+   "sun_alt": 3.4,
+   "phase": 356.8,
+   "illum": 0.0,
+   "minutes": 58,
+   "ut_mid": "1883-08-02T19:11Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-03",
+   "date_julian": "1883-07-22",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:40",
+   "az": 293.7,
+   "alt": 3.21,
+   "sun_alt": 3.2,
+   "phase": 8.9,
+   "illum": 0.01,
+   "minutes": 60,
+   "ut_mid": "1883-08-03T19:11Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-11",
+   "date_julian": "1883-04-29",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:32",
+   "az": 294.3,
+   "alt": 3.32,
+   "sun_alt": 3.3,
+   "phase": 64.5,
+   "illum": 0.28,
+   "minutes": 60,
+   "ut_mid": "1883-05-11T19:03Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-08-01",
+   "date_julian": "1883-07-20",
+   "lmt_start": "18:44",
+   "lmt_mid": "19:14",
+   "lmt_end": "19:42",
+   "az": 294.4,
+   "alt": 3.33,
+   "sun_alt": 3.3,
+   "phase": 344.5,
+   "illum": 0.02,
+   "minutes": 60,
+   "ut_mid": "1883-08-01T19:13Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-22",
+   "date_julian": "1883-09-10",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:00",
+   "az": 266.6,
+   "alt": 3.44,
+   "sun_alt": 3.4,
+   "phase": 259.7,
+   "illum": 0.59,
+   "minutes": 54,
+   "ut_mid": "1883-09-22T17:33Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-12",
+   "date_julian": "1883-04-30",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:34",
+   "az": 294.8,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 76.5,
+   "illum": 0.38,
+   "minutes": 60,
+   "ut_mid": "1883-05-12T19:05Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-31",
+   "date_julian": "1883-07-19",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:44",
+   "az": 294.9,
+   "alt": 3.25,
+   "sun_alt": 3.2,
+   "phase": 332.0,
+   "illum": 0.06,
+   "minutes": 60,
+   "ut_mid": "1883-07-31T19:15Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-23",
+   "date_julian": "1883-09-11",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:32",
+   "lmt_end": "17:58",
+   "az": 266.0,
+   "alt": 3.42,
+   "sun_alt": 3.4,
+   "phase": 272.5,
+   "illum": 0.48,
+   "minutes": 54,
+   "ut_mid": "1883-09-23T17:31Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-13",
+   "date_julian": "1883-05-01",
+   "lmt_start": "18:38",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:36",
+   "az": 295.4,
+   "alt": 3.13,
+   "sun_alt": 3.1,
+   "phase": 88.2,
+   "illum": 0.48,
+   "minutes": 60,
+   "ut_mid": "1883-05-13T19:07Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-14",
+   "date_julian": "1883-05-02",
+   "lmt_start": "18:38",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:36",
+   "az": 295.5,
+   "alt": 3.31,
+   "sun_alt": 3.3,
+   "phase": 99.5,
+   "illum": 0.58,
+   "minutes": 60,
+   "ut_mid": "1883-05-14T19:07Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-30",
+   "date_julian": "1883-07-18",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:46",
+   "az": 295.4,
+   "alt": 3.16,
+   "sun_alt": 3.2,
+   "phase": 319.3,
+   "illum": 0.12,
+   "minutes": 60,
+   "ut_mid": "1883-07-30T19:17Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-24",
+   "date_julian": "1883-09-12",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:30",
+   "lmt_end": "17:56",
+   "az": 265.5,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 284.9,
+   "illum": 0.37,
+   "minutes": 56,
+   "ut_mid": "1883-09-24T17:29Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-29",
+   "date_julian": "1883-07-17",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:46",
+   "az": 295.5,
+   "alt": 3.34,
+   "sun_alt": 3.3,
+   "phase": 306.5,
+   "illum": 0.2,
+   "minutes": 60,
+   "ut_mid": "1883-07-29T19:17Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-15",
+   "date_julian": "1883-05-03",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:38",
+   "az": 296.0,
+   "alt": 3.21,
+   "sun_alt": 3.2,
+   "phase": 110.7,
+   "illum": 0.68,
+   "minutes": 60,
+   "ut_mid": "1883-05-15T19:09Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-16",
+   "date_julian": "1883-05-04",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:40",
+   "az": 296.2,
+   "alt": 3.38,
+   "sun_alt": 3.4,
+   "phase": 121.6,
+   "illum": 0.76,
+   "minutes": 62,
+   "ut_mid": "1883-05-16T19:09Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-28",
+   "date_julian": "1883-07-16",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:20",
+   "lmt_end": "19:48",
+   "az": 296.0,
+   "alt": 3.24,
+   "sun_alt": 3.2,
+   "phase": 293.5,
+   "illum": 0.3,
+   "minutes": 60,
+   "ut_mid": "1883-07-28T19:19Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-25",
+   "date_julian": "1883-09-13",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:28",
+   "lmt_end": "17:54",
+   "az": 264.9,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 297.0,
+   "illum": 0.27,
+   "minutes": 56,
+   "ut_mid": "1883-09-25T17:27Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-17",
+   "date_julian": "1883-05-05",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:40",
+   "az": 296.7,
+   "alt": 3.28,
+   "sun_alt": 3.3,
+   "phase": 132.5,
+   "illum": 0.84,
+   "minutes": 60,
+   "ut_mid": "1883-05-17T19:11Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-18",
+   "date_julian": "1883-05-06",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:42",
+   "az": 296.8,
+   "alt": 3.45,
+   "sun_alt": 3.5,
+   "phase": 143.3,
+   "illum": 0.9,
+   "minutes": 62,
+   "ut_mid": "1883-05-18T19:11Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-26",
+   "date_julian": "1883-07-14",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:50",
+   "az": 296.7,
+   "alt": 3.31,
+   "sun_alt": 3.3,
+   "phase": 267.3,
+   "illum": 0.52,
+   "minutes": 60,
+   "ut_mid": "1883-07-26T19:21Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-27",
+   "date_julian": "1883-07-15",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:20",
+   "lmt_end": "19:50",
+   "az": 296.2,
+   "alt": 3.42,
+   "sun_alt": 3.4,
+   "phase": 280.5,
+   "illum": 0.41,
+   "minutes": 62,
+   "ut_mid": "1883-07-27T19:19Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-26",
+   "date_julian": "1883-09-14",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:26",
+   "lmt_end": "17:52",
+   "az": 264.3,
+   "alt": 3.33,
+   "sun_alt": 3.3,
+   "phase": 308.9,
+   "illum": 0.19,
+   "minutes": 56,
+   "ut_mid": "1883-09-26T17:25Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-25",
+   "date_julian": "1883-07-13",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:52",
+   "az": 297.2,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 254.2,
+   "illum": 0.64,
+   "minutes": 60,
+   "ut_mid": "1883-07-25T19:23Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-19",
+   "date_julian": "1883-05-07",
+   "lmt_start": "18:44",
+   "lmt_mid": "19:14",
+   "lmt_end": "19:44",
+   "az": 297.3,
+   "alt": 3.34,
+   "sun_alt": 3.3,
+   "phase": 154.2,
+   "illum": 0.95,
+   "minutes": 62,
+   "ut_mid": "1883-05-19T19:13Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-20",
+   "date_julian": "1883-05-08",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:44",
+   "az": 297.8,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 165.2,
+   "illum": 0.98,
+   "minutes": 60,
+   "ut_mid": "1883-05-20T19:15Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-23",
+   "date_julian": "1883-07-11",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:54",
+   "az": 297.8,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 227.7,
+   "illum": 0.84,
+   "minutes": 60,
+   "ut_mid": "1883-07-23T19:25Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-24",
+   "date_julian": "1883-07-12",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:54",
+   "az": 297.3,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 240.9,
+   "illum": 0.74,
+   "minutes": 62,
+   "ut_mid": "1883-07-24T19:23Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-27",
+   "date_julian": "1883-09-15",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:50",
+   "az": 263.8,
+   "alt": 3.31,
+   "sun_alt": 3.3,
+   "phase": 320.5,
+   "illum": 0.11,
+   "minutes": 56,
+   "ut_mid": "1883-09-27T17:23Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-28",
+   "date_julian": "1883-09-16",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:46",
+   "az": 262.8,
+   "alt": 3.59,
+   "sun_alt": 3.6,
+   "phase": 331.9,
+   "illum": 0.06,
+   "minutes": 54,
+   "ut_mid": "1883-09-28T17:19Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-15",
+   "date_julian": "1884-03-03",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:06",
+   "az": 263.4,
+   "alt": 3.54,
+   "sun_alt": 3.5,
+   "phase": 223.9,
+   "illum": 0.86,
+   "minutes": 54,
+   "ut_mid": "1884-03-15T17:39Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-21",
+   "date_julian": "1883-05-09",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:46",
+   "az": 297.9,
+   "alt": 3.4,
+   "sun_alt": 3.4,
+   "phase": 176.3,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1883-05-21T19:15Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-22",
+   "date_julian": "1883-07-10",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:56",
+   "az": 298.0,
+   "alt": 3.38,
+   "sun_alt": 3.4,
+   "phase": 214.5,
+   "illum": 0.91,
+   "minutes": 62,
+   "ut_mid": "1883-07-22T19:25Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-14",
+   "date_julian": "1884-03-02",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:06",
+   "az": 263.1,
+   "alt": 3.29,
+   "sun_alt": 3.3,
+   "phase": 213.0,
+   "illum": 0.92,
+   "minutes": 56,
+   "ut_mid": "1884-03-14T17:39Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-22",
+   "date_julian": "1883-05-10",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:48",
+   "az": 298.4,
+   "alt": 3.28,
+   "sun_alt": 3.3,
+   "phase": 187.6,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1883-05-22T19:17Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-21",
+   "date_julian": "1883-07-09",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:58",
+   "az": 298.5,
+   "alt": 3.25,
+   "sun_alt": 3.3,
+   "phase": 201.4,
+   "illum": 0.97,
+   "minutes": 62,
+   "ut_mid": "1883-07-21T19:27Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-29",
+   "date_julian": "1883-09-17",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:44",
+   "az": 262.2,
+   "alt": 3.56,
+   "sun_alt": 3.6,
+   "phase": 343.1,
+   "illum": 0.02,
+   "minutes": 54,
+   "ut_mid": "1883-09-29T17:17Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-13",
+   "date_julian": "1884-03-01",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:04",
+   "az": 262.4,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 201.8,
+   "illum": 0.96,
+   "minutes": 56,
+   "ut_mid": "1884-03-13T17:37Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-23",
+   "date_julian": "1883-05-11",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:48",
+   "az": 298.5,
+   "alt": 3.44,
+   "sun_alt": 3.4,
+   "phase": 199.0,
+   "illum": 0.97,
+   "minutes": 62,
+   "ut_mid": "1883-05-23T19:17Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-24",
+   "date_julian": "1883-05-12",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:20",
+   "lmt_end": "19:50",
+   "az": 299.0,
+   "alt": 3.32,
+   "sun_alt": 3.3,
+   "phase": 210.7,
+   "illum": 0.93,
+   "minutes": 62,
+   "ut_mid": "1883-05-24T19:19Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-19",
+   "date_julian": "1883-07-07",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:00",
+   "az": 299.1,
+   "alt": 3.25,
+   "sun_alt": 3.3,
+   "phase": 175.8,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1883-07-19T19:29Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-20",
+   "date_julian": "1883-07-08",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:58",
+   "az": 298.6,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 188.5,
+   "illum": 0.99,
+   "minutes": 62,
+   "ut_mid": "1883-07-20T19:27Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-09-30",
+   "date_julian": "1883-09-18",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:42",
+   "az": 261.7,
+   "alt": 3.53,
+   "sun_alt": 3.5,
+   "phase": 354.2,
+   "illum": 0.0,
+   "minutes": 54,
+   "ut_mid": "1883-09-30T17:15Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-25",
+   "date_julian": "1883-05-13",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:52",
+   "az": 299.4,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 222.7,
+   "illum": 0.87,
+   "minutes": 64,
+   "ut_mid": "1883-05-25T19:21Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-26",
+   "date_julian": "1883-05-14",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:52",
+   "az": 299.5,
+   "alt": 3.35,
+   "sun_alt": 3.3,
+   "phase": 234.8,
+   "illum": 0.79,
+   "minutes": 62,
+   "ut_mid": "1883-05-26T19:21Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-18",
+   "date_julian": "1883-07-06",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:00",
+   "az": 299.2,
+   "alt": 3.38,
+   "sun_alt": 3.4,
+   "phase": 163.4,
+   "illum": 0.98,
+   "minutes": 62,
+   "ut_mid": "1883-07-18T19:29Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-01",
+   "date_julian": "1883-09-19",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:40",
+   "az": 261.1,
+   "alt": 3.51,
+   "sun_alt": 3.5,
+   "phase": 5.2,
+   "illum": 0.0,
+   "minutes": 54,
+   "ut_mid": "1883-10-01T17:13Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-12",
+   "date_julian": "1884-02-29",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:02",
+   "az": 261.7,
+   "alt": 3.42,
+   "sun_alt": 3.4,
+   "phase": 190.5,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1884-03-12T17:35Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-27",
+   "date_julian": "1883-05-15",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:54",
+   "az": 300.0,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 247.2,
+   "illum": 0.69,
+   "minutes": 64,
+   "ut_mid": "1883-05-27T19:23Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-15",
+   "date_julian": "1883-07-03",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:04",
+   "az": 300.3,
+   "alt": 3.19,
+   "sun_alt": 3.2,
+   "phase": 128.3,
+   "illum": 0.81,
+   "minutes": 64,
+   "ut_mid": "1883-07-15T19:33Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-16",
+   "date_julian": "1883-07-04",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:02",
+   "az": 299.8,
+   "alt": 3.34,
+   "sun_alt": 3.3,
+   "phase": 139.7,
+   "illum": 0.88,
+   "minutes": 62,
+   "ut_mid": "1883-07-16T19:31Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-17",
+   "date_julian": "1883-07-05",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:02",
+   "az": 299.7,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 151.4,
+   "illum": 0.94,
+   "minutes": 64,
+   "ut_mid": "1883-07-17T19:31Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-11",
+   "date_julian": "1884-02-28",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:00",
+   "az": 261.0,
+   "alt": 3.48,
+   "sun_alt": 3.5,
+   "phase": 179.0,
+   "illum": 1.0,
+   "minutes": 54,
+   "ut_mid": "1884-03-11T17:33Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-28",
+   "date_julian": "1883-05-16",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:54",
+   "az": 300.1,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 259.8,
+   "illum": 0.59,
+   "minutes": 62,
+   "ut_mid": "1883-05-28T19:23Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-29",
+   "date_julian": "1883-05-17",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:56",
+   "az": 300.5,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 272.7,
+   "illum": 0.48,
+   "minutes": 64,
+   "ut_mid": "1883-05-29T19:25Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-14",
+   "date_julian": "1883-07-02",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:04",
+   "az": 300.4,
+   "alt": 3.29,
+   "sun_alt": 3.3,
+   "phase": 117.2,
+   "illum": 0.73,
+   "minutes": 64,
+   "ut_mid": "1883-07-14T19:33Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-02",
+   "date_julian": "1883-09-20",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:12",
+   "lmt_end": "17:38",
+   "az": 260.5,
+   "alt": 3.48,
+   "sun_alt": 3.5,
+   "phase": 16.0,
+   "illum": 0.02,
+   "minutes": 54,
+   "ut_mid": "1883-10-02T17:11Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-10",
+   "date_julian": "1884-02-27",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:32",
+   "lmt_end": "17:58",
+   "az": 260.3,
+   "alt": 3.54,
+   "sun_alt": 3.5,
+   "phase": 167.2,
+   "illum": 0.99,
+   "minutes": 54,
+   "ut_mid": "1884-03-10T17:31Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-30",
+   "date_julian": "1883-05-18",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:56",
+   "az": 300.6,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 285.9,
+   "illum": 0.36,
+   "minutes": 62,
+   "ut_mid": "1883-05-30T19:25Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-05-31",
+   "date_julian": "1883-05-19",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:58",
+   "az": 301.0,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 299.3,
+   "illum": 0.26,
+   "minutes": 64,
+   "ut_mid": "1883-05-31T19:27Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-01",
+   "date_julian": "1883-05-20",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:58",
+   "az": 301.1,
+   "alt": 3.35,
+   "sun_alt": 3.3,
+   "phase": 312.8,
+   "illum": 0.16,
+   "minutes": 62,
+   "ut_mid": "1883-06-01T19:27Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-11",
+   "date_julian": "1883-06-29",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:06",
+   "az": 301.1,
+   "alt": 3.3,
+   "sun_alt": 3.3,
+   "phase": 84.5,
+   "illum": 0.45,
+   "minutes": 64,
+   "ut_mid": "1883-07-11T19:35Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-12",
+   "date_julian": "1883-06-30",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:06",
+   "az": 301.0,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 95.3,
+   "illum": 0.55,
+   "minutes": 64,
+   "ut_mid": "1883-07-12T19:35Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-13",
+   "date_julian": "1883-07-01",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:04",
+   "az": 300.5,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 106.2,
+   "illum": 0.64,
+   "minutes": 62,
+   "ut_mid": "1883-07-13T19:33Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-03",
+   "date_julian": "1883-09-21",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:36",
+   "az": 260.0,
+   "alt": 3.46,
+   "sun_alt": 3.5,
+   "phase": 26.8,
+   "illum": 0.05,
+   "minutes": 56,
+   "ut_mid": "1883-10-03T17:09Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-09",
+   "date_julian": "1884-02-26",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:32",
+   "lmt_end": "17:58",
+   "az": 260.0,
+   "alt": 3.29,
+   "sun_alt": 3.3,
+   "phase": 155.2,
+   "illum": 0.95,
+   "minutes": 56,
+   "ut_mid": "1884-03-09T17:31Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-02",
+   "date_julian": "1883-05-21",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:00",
+   "az": 301.5,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 326.6,
+   "illum": 0.08,
+   "minutes": 64,
+   "ut_mid": "1883-06-02T19:29Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-03",
+   "date_julian": "1883-05-22",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:00",
+   "az": 301.5,
+   "alt": 3.32,
+   "sun_alt": 3.3,
+   "phase": 340.3,
+   "illum": 0.03,
+   "minutes": 64,
+   "ut_mid": "1883-06-03T19:29Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-10",
+   "date_julian": "1883-06-28",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:08",
+   "az": 301.6,
+   "alt": 3.12,
+   "sun_alt": 3.1,
+   "phase": 73.5,
+   "illum": 0.36,
+   "minutes": 64,
+   "ut_mid": "1883-07-10T19:37Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-04",
+   "date_julian": "1883-05-23",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:02",
+   "az": 301.9,
+   "alt": 3.17,
+   "sun_alt": 3.2,
+   "phase": 354.0,
+   "illum": 0.0,
+   "minutes": 64,
+   "ut_mid": "1883-06-04T19:31Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-07",
+   "date_julian": "1883-06-25",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:08",
+   "az": 301.9,
+   "alt": 3.33,
+   "sun_alt": 3.3,
+   "phase": 39.4,
+   "illum": 0.11,
+   "minutes": 64,
+   "ut_mid": "1883-07-07T19:37Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-08",
+   "date_julian": "1883-06-26",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:08",
+   "az": 301.8,
+   "alt": 3.27,
+   "sun_alt": 3.3,
+   "phase": 51.1,
+   "illum": 0.19,
+   "minutes": 64,
+   "ut_mid": "1883-07-08T19:37Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-09",
+   "date_julian": "1883-06-27",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:08",
+   "az": 301.7,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 62.4,
+   "illum": 0.27,
+   "minutes": 64,
+   "ut_mid": "1883-07-09T19:37Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-04",
+   "date_julian": "1883-09-22",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:08",
+   "lmt_end": "17:34",
+   "az": 259.4,
+   "alt": 3.43,
+   "sun_alt": 3.4,
+   "phase": 37.6,
+   "illum": 0.1,
+   "minutes": 56,
+   "ut_mid": "1883-10-04T17:07Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-08",
+   "date_julian": "1884-02-25",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:30",
+   "lmt_end": "17:56",
+   "az": 259.3,
+   "alt": 3.35,
+   "sun_alt": 3.4,
+   "phase": 143.0,
+   "illum": 0.9,
+   "minutes": 56,
+   "ut_mid": "1884-03-08T17:29Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-05",
+   "date_julian": "1883-05-24",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:02",
+   "az": 302.0,
+   "alt": 3.28,
+   "sun_alt": 3.3,
+   "phase": 7.5,
+   "illum": 0.0,
+   "minutes": 64,
+   "ut_mid": "1883-06-05T19:31Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-06",
+   "date_julian": "1883-05-25",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:04",
+   "az": 302.4,
+   "alt": 3.12,
+   "sun_alt": 3.1,
+   "phase": 20.7,
+   "illum": 0.03,
+   "minutes": 64,
+   "ut_mid": "1883-06-06T19:33Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-07",
+   "date_julian": "1883-05-26",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:04",
+   "az": 302.4,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 33.5,
+   "illum": 0.08,
+   "minutes": 64,
+   "ut_mid": "1883-06-07T19:33Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-04",
+   "date_julian": "1883-06-22",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:10",
+   "az": 302.5,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 2.5,
+   "illum": 0.0,
+   "minutes": 64,
+   "ut_mid": "1883-07-04T19:39Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-05",
+   "date_julian": "1883-06-23",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:10",
+   "az": 302.4,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 15.1,
+   "illum": 0.02,
+   "minutes": 64,
+   "ut_mid": "1883-07-05T19:39Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-06",
+   "date_julian": "1883-06-24",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:10",
+   "az": 302.4,
+   "alt": 3.13,
+   "sun_alt": 3.1,
+   "phase": 27.4,
+   "illum": 0.06,
+   "minutes": 64,
+   "ut_mid": "1883-07-06T19:39Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-05",
+   "date_julian": "1883-09-23",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:32",
+   "az": 258.8,
+   "alt": 3.41,
+   "sun_alt": 3.4,
+   "phase": 48.4,
+   "illum": 0.17,
+   "minutes": 56,
+   "ut_mid": "1883-10-05T17:05Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-08",
+   "date_julian": "1883-05-27",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:06",
+   "az": 302.4,
+   "alt": 3.32,
+   "sun_alt": 3.3,
+   "phase": 46.0,
+   "illum": 0.15,
+   "minutes": 66,
+   "ut_mid": "1883-06-08T19:33Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-09",
+   "date_julian": "1883-05-28",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:06",
+   "az": 302.8,
+   "alt": 3.15,
+   "sun_alt": 3.1,
+   "phase": 58.1,
+   "illum": 0.24,
+   "minutes": 64,
+   "ut_mid": "1883-06-09T19:35Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-10",
+   "date_julian": "1883-05-29",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:06",
+   "az": 302.8,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 69.8,
+   "illum": 0.33,
+   "minutes": 64,
+   "ut_mid": "1883-06-10T19:35Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-02",
+   "date_julian": "1883-06-20",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 302.7,
+   "alt": 3.31,
+   "sun_alt": 3.3,
+   "phase": 336.4,
+   "illum": 0.04,
+   "minutes": 66,
+   "ut_mid": "1883-07-02T19:39Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-03",
+   "date_julian": "1883-06-21",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:10",
+   "az": 302.6,
+   "alt": 3.27,
+   "sun_alt": 3.3,
+   "phase": 349.5,
+   "illum": 0.01,
+   "minutes": 64,
+   "ut_mid": "1883-07-03T19:39Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-06",
+   "date_julian": "1884-02-23",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:26",
+   "lmt_end": "17:52",
+   "az": 257.9,
+   "alt": 3.46,
+   "sun_alt": 3.5,
+   "phase": 117.9,
+   "illum": 0.73,
+   "minutes": 56,
+   "ut_mid": "1884-03-06T17:25Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-07",
+   "date_julian": "1884-02-24",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:28",
+   "lmt_end": "17:54",
+   "az": 258.6,
+   "alt": 3.41,
+   "sun_alt": 3.4,
+   "phase": 130.5,
+   "illum": 0.82,
+   "minutes": 56,
+   "ut_mid": "1884-03-07T17:27Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-11",
+   "date_julian": "1883-05-30",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:08",
+   "az": 302.8,
+   "alt": 3.31,
+   "sun_alt": 3.3,
+   "phase": 81.1,
+   "illum": 0.42,
+   "minutes": 66,
+   "ut_mid": "1883-06-11T19:35Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-12",
+   "date_julian": "1883-05-31",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:08",
+   "az": 302.8,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 92.3,
+   "illum": 0.52,
+   "minutes": 66,
+   "ut_mid": "1883-06-12T19:35Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-13",
+   "date_julian": "1883-06-01",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:08",
+   "az": 303.2,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 103.2,
+   "illum": 0.61,
+   "minutes": 64,
+   "ut_mid": "1883-06-13T19:37Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-14",
+   "date_julian": "1883-06-02",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:08",
+   "az": 303.2,
+   "alt": 3.27,
+   "sun_alt": 3.3,
+   "phase": 114.1,
+   "illum": 0.7,
+   "minutes": 64,
+   "ut_mid": "1883-06-14T19:37Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-15",
+   "date_julian": "1883-06-03",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:10",
+   "az": 303.2,
+   "alt": 3.33,
+   "sun_alt": 3.3,
+   "phase": 124.9,
+   "illum": 0.79,
+   "minutes": 66,
+   "ut_mid": "1883-06-15T19:37Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-17",
+   "date_julian": "1883-06-05",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:10",
+   "az": 303.5,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 147.0,
+   "illum": 0.92,
+   "minutes": 64,
+   "ut_mid": "1883-06-17T19:39Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-18",
+   "date_julian": "1883-06-06",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:10",
+   "az": 303.5,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 158.3,
+   "illum": 0.96,
+   "minutes": 64,
+   "ut_mid": "1883-06-18T19:39Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-19",
+   "date_julian": "1883-06-07",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 303.4,
+   "alt": 3.27,
+   "sun_alt": 3.3,
+   "phase": 169.8,
+   "illum": 0.99,
+   "minutes": 66,
+   "ut_mid": "1883-06-19T19:39Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-20",
+   "date_julian": "1883-06-08",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 303.4,
+   "alt": 3.3,
+   "sun_alt": 3.3,
+   "phase": 181.6,
+   "illum": 1.0,
+   "minutes": 66,
+   "ut_mid": "1883-06-20T19:39Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-21",
+   "date_julian": "1883-06-09",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 303.4,
+   "alt": 3.33,
+   "sun_alt": 3.3,
+   "phase": 193.6,
+   "illum": 0.99,
+   "minutes": 66,
+   "ut_mid": "1883-06-21T19:39Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-26",
+   "date_julian": "1883-06-14",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 303.1,
+   "alt": 3.4,
+   "sun_alt": 3.4,
+   "phase": 256.9,
+   "illum": 0.61,
+   "minutes": 66,
+   "ut_mid": "1883-06-26T19:39Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-27",
+   "date_julian": "1883-06-15",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 303.1,
+   "alt": 3.4,
+   "sun_alt": 3.4,
+   "phase": 270.0,
+   "illum": 0.5,
+   "minutes": 66,
+   "ut_mid": "1883-06-27T19:39Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-28",
+   "date_julian": "1883-06-16",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 303.0,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 283.2,
+   "illum": 0.39,
+   "minutes": 66,
+   "ut_mid": "1883-06-28T19:39Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-29",
+   "date_julian": "1883-06-17",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 302.9,
+   "alt": 3.38,
+   "sun_alt": 3.4,
+   "phase": 296.5,
+   "illum": 0.28,
+   "minutes": 66,
+   "ut_mid": "1883-06-29T19:39Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-30",
+   "date_julian": "1883-06-18",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 302.9,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 309.8,
+   "illum": 0.18,
+   "minutes": 66,
+   "ut_mid": "1883-06-30T19:39Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-07-01",
+   "date_julian": "1883-06-19",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 302.8,
+   "alt": 3.34,
+   "sun_alt": 3.3,
+   "phase": 323.1,
+   "illum": 0.1,
+   "minutes": 66,
+   "ut_mid": "1883-07-01T19:39Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-06",
+   "date_julian": "1883-09-24",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:30",
+   "az": 258.2,
+   "alt": 3.38,
+   "sun_alt": 3.4,
+   "phase": 59.3,
+   "illum": 0.24,
+   "minutes": 56,
+   "ut_mid": "1883-10-06T17:03Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-07",
+   "date_julian": "1883-09-25",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:28",
+   "az": 257.7,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 70.3,
+   "illum": 0.33,
+   "minutes": 56,
+   "ut_mid": "1883-10-07T17:01Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-16",
+   "date_julian": "1883-06-04",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:10",
+   "az": 303.1,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 135.9,
+   "illum": 0.86,
+   "minutes": 66,
+   "ut_mid": "1883-06-16T19:37Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-22",
+   "date_julian": "1883-06-10",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 303.3,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 205.9,
+   "illum": 0.95,
+   "minutes": 66,
+   "ut_mid": "1883-06-22T19:39Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-23",
+   "date_julian": "1883-06-11",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 303.3,
+   "alt": 3.38,
+   "sun_alt": 3.4,
+   "phase": 218.4,
+   "illum": 0.89,
+   "minutes": 66,
+   "ut_mid": "1883-06-23T19:39Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-24",
+   "date_julian": "1883-06-12",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 303.2,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 231.1,
+   "illum": 0.81,
+   "minutes": 66,
+   "ut_mid": "1883-06-24T19:39Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-06-25",
+   "date_julian": "1883-06-13",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:12",
+   "az": 303.2,
+   "alt": 3.4,
+   "sun_alt": 3.4,
+   "phase": 243.9,
+   "illum": 0.72,
+   "minutes": 66,
+   "ut_mid": "1883-06-25T19:39Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-05",
+   "date_julian": "1884-02-22",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:50",
+   "az": 257.3,
+   "alt": 3.52,
+   "sun_alt": 3.5,
+   "phase": 105.0,
+   "illum": 0.63,
+   "minutes": 56,
+   "ut_mid": "1884-03-05T17:23Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-08",
+   "date_julian": "1883-09-26",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:26",
+   "az": 257.1,
+   "alt": 3.34,
+   "sun_alt": 3.3,
+   "phase": 81.6,
+   "illum": 0.43,
+   "minutes": 56,
+   "ut_mid": "1883-10-08T16:59Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-04",
+   "date_julian": "1884-02-21",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:50",
+   "az": 257.0,
+   "alt": 3.27,
+   "sun_alt": 3.3,
+   "phase": 92.1,
+   "illum": 0.52,
+   "minutes": 56,
+   "ut_mid": "1884-03-04T17:23Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-09",
+   "date_julian": "1883-09-27",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:24",
+   "az": 256.5,
+   "alt": 3.32,
+   "sun_alt": 3.3,
+   "phase": 93.3,
+   "illum": 0.53,
+   "minutes": 56,
+   "ut_mid": "1883-10-09T16:57Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-03",
+   "date_julian": "1884-02-20",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:48",
+   "az": 256.3,
+   "alt": 3.32,
+   "sun_alt": 3.3,
+   "phase": 79.0,
+   "illum": 0.4,
+   "minutes": 56,
+   "ut_mid": "1884-03-03T17:21Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-10",
+   "date_julian": "1883-09-28",
+   "lmt_start": "16:28",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:22",
+   "az": 255.9,
+   "alt": 3.3,
+   "sun_alt": 3.3,
+   "phase": 105.3,
+   "illum": 0.63,
+   "minutes": 56,
+   "ut_mid": "1883-10-10T16:55Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-02",
+   "date_julian": "1884-02-19",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:46",
+   "az": 255.6,
+   "alt": 3.37,
+   "sun_alt": 3.4,
+   "phase": 65.7,
+   "illum": 0.29,
+   "minutes": 56,
+   "ut_mid": "1884-03-02T17:19Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-11",
+   "date_julian": "1883-09-29",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:20",
+   "az": 255.4,
+   "alt": 3.29,
+   "sun_alt": 3.3,
+   "phase": 117.7,
+   "illum": 0.73,
+   "minutes": 56,
+   "ut_mid": "1883-10-11T16:53Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-03-01",
+   "date_julian": "1884-02-18",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:44",
+   "az": 255.0,
+   "alt": 3.41,
+   "sun_alt": 3.4,
+   "phase": 52.4,
+   "illum": 0.19,
+   "minutes": 56,
+   "ut_mid": "1884-03-01T17:17Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-12",
+   "date_julian": "1883-09-30",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:18",
+   "az": 254.4,
+   "alt": 3.57,
+   "sun_alt": 3.6,
+   "phase": 130.6,
+   "illum": 0.83,
+   "minutes": 58,
+   "ut_mid": "1883-10-12T16:49Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-29",
+   "date_julian": "1884-02-17",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:42",
+   "az": 254.3,
+   "alt": 3.46,
+   "sun_alt": 3.5,
+   "phase": 39.0,
+   "illum": 0.11,
+   "minutes": 56,
+   "ut_mid": "1884-02-29T17:15Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-13",
+   "date_julian": "1883-10-01",
+   "lmt_start": "16:20",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:16",
+   "az": 253.8,
+   "alt": 3.56,
+   "sun_alt": 3.6,
+   "phase": 143.9,
+   "illum": 0.9,
+   "minutes": 58,
+   "ut_mid": "1883-10-13T16:47Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-14",
+   "date_julian": "1883-10-02",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:46",
+   "lmt_end": "17:14",
+   "az": 253.3,
+   "alt": 3.54,
+   "sun_alt": 3.5,
+   "phase": 157.7,
+   "illum": 0.96,
+   "minutes": 58,
+   "ut_mid": "1883-10-14T16:45Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-28",
+   "date_julian": "1884-02-16",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:42",
+   "az": 253.6,
+   "alt": 3.51,
+   "sun_alt": 3.5,
+   "phase": 25.6,
+   "illum": 0.05,
+   "minutes": 58,
+   "ut_mid": "1884-02-28T17:13Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-27",
+   "date_julian": "1884-02-15",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:12",
+   "lmt_end": "17:40",
+   "az": 253.0,
+   "alt": 3.55,
+   "sun_alt": 3.6,
+   "phase": 12.3,
+   "illum": 0.01,
+   "minutes": 58,
+   "ut_mid": "1884-02-27T17:11Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-15",
+   "date_julian": "1883-10-03",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:44",
+   "lmt_end": "17:12",
+   "az": 252.7,
+   "alt": 3.53,
+   "sun_alt": 3.5,
+   "phase": 171.7,
+   "illum": 0.99,
+   "minutes": 58,
+   "ut_mid": "1883-10-15T16:43Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-16",
+   "date_julian": "1883-10-04",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:42",
+   "lmt_end": "17:10",
+   "az": 252.1,
+   "alt": 3.52,
+   "sun_alt": 3.5,
+   "phase": 185.9,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1883-10-16T16:41Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-26",
+   "date_julian": "1884-02-14",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:38",
+   "az": 252.3,
+   "alt": 3.59,
+   "sun_alt": 3.6,
+   "phase": 359.2,
+   "illum": 0.0,
+   "minutes": 58,
+   "ut_mid": "1884-02-26T17:09Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-25",
+   "date_julian": "1884-02-13",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:08",
+   "lmt_end": "17:36",
+   "az": 251.7,
+   "alt": 3.63,
+   "sun_alt": 3.6,
+   "phase": 346.4,
+   "illum": 0.01,
+   "minutes": 58,
+   "ut_mid": "1884-02-25T17:07Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-17",
+   "date_julian": "1883-10-05",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:40",
+   "lmt_end": "17:08",
+   "az": 251.5,
+   "alt": 3.51,
+   "sun_alt": 3.5,
+   "phase": 200.1,
+   "illum": 0.97,
+   "minutes": 58,
+   "ut_mid": "1883-10-17T16:39Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-24",
+   "date_julian": "1884-02-12",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:34",
+   "az": 251.0,
+   "alt": 3.67,
+   "sun_alt": 3.7,
+   "phase": 333.9,
+   "illum": 0.05,
+   "minutes": 58,
+   "ut_mid": "1884-02-24T17:05Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-18",
+   "date_julian": "1883-10-06",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:38",
+   "lmt_end": "17:06",
+   "az": 251.0,
+   "alt": 3.5,
+   "sun_alt": 3.5,
+   "phase": 214.1,
+   "illum": 0.91,
+   "minutes": 58,
+   "ut_mid": "1883-10-18T16:37Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-23",
+   "date_julian": "1884-02-11",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:32",
+   "az": 250.8,
+   "alt": 3.42,
+   "sun_alt": 3.4,
+   "phase": 321.7,
+   "illum": 0.11,
+   "minutes": 56,
+   "ut_mid": "1884-02-23T17:05Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-19",
+   "date_julian": "1883-10-07",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:36",
+   "lmt_end": "17:04",
+   "az": 250.4,
+   "alt": 3.5,
+   "sun_alt": 3.5,
+   "phase": 227.8,
+   "illum": 0.84,
+   "minutes": 58,
+   "ut_mid": "1883-10-19T16:35Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-20",
+   "date_julian": "1883-10-08",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:02",
+   "az": 249.8,
+   "alt": 3.49,
+   "sun_alt": 3.5,
+   "phase": 241.1,
+   "illum": 0.74,
+   "minutes": 58,
+   "ut_mid": "1883-10-20T16:33Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-22",
+   "date_julian": "1884-02-10",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:32",
+   "az": 250.1,
+   "alt": 3.46,
+   "sun_alt": 3.5,
+   "phase": 309.9,
+   "illum": 0.18,
+   "minutes": 58,
+   "ut_mid": "1884-02-22T17:03Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-21",
+   "date_julian": "1883-10-09",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:32",
+   "lmt_end": "17:00",
+   "az": 249.2,
+   "alt": 3.49,
+   "sun_alt": 3.5,
+   "phase": 254.0,
+   "illum": 0.64,
+   "minutes": 58,
+   "ut_mid": "1883-10-21T16:31Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-21",
+   "date_julian": "1884-02-09",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:30",
+   "az": 249.5,
+   "alt": 3.49,
+   "sun_alt": 3.5,
+   "phase": 298.4,
+   "illum": 0.26,
+   "minutes": 58,
+   "ut_mid": "1884-02-21T17:01Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-20",
+   "date_julian": "1884-02-08",
+   "lmt_start": "16:32",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:28",
+   "az": 248.9,
+   "alt": 3.53,
+   "sun_alt": 3.5,
+   "phase": 287.2,
+   "illum": 0.35,
+   "minutes": 58,
+   "ut_mid": "1884-02-20T16:59Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-22",
+   "date_julian": "1883-10-10",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:30",
+   "lmt_end": "16:58",
+   "az": 248.6,
+   "alt": 3.49,
+   "sun_alt": 3.5,
+   "phase": 266.5,
+   "illum": 0.53,
+   "minutes": 58,
+   "ut_mid": "1883-10-22T16:29Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-19",
+   "date_julian": "1884-02-07",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:26",
+   "az": 248.2,
+   "alt": 3.56,
+   "sun_alt": 3.6,
+   "phase": 276.2,
+   "illum": 0.45,
+   "minutes": 58,
+   "ut_mid": "1884-02-19T16:57Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-23",
+   "date_julian": "1883-10-11",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:28",
+   "lmt_end": "16:56",
+   "az": 248.1,
+   "alt": 3.5,
+   "sun_alt": 3.5,
+   "phase": 278.6,
+   "illum": 0.43,
+   "minutes": 58,
+   "ut_mid": "1883-10-23T16:27Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-18",
+   "date_julian": "1884-02-06",
+   "lmt_start": "16:28",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:24",
+   "az": 247.6,
+   "alt": 3.6,
+   "sun_alt": 3.6,
+   "phase": 265.4,
+   "illum": 0.54,
+   "minutes": 58,
+   "ut_mid": "1884-02-18T16:55Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-24",
+   "date_julian": "1883-10-12",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:26",
+   "lmt_end": "16:54",
+   "az": 247.5,
+   "alt": 3.5,
+   "sun_alt": 3.5,
+   "phase": 290.4,
+   "illum": 0.33,
+   "minutes": 58,
+   "ut_mid": "1883-10-24T16:25Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-25",
+   "date_julian": "1883-10-13",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:24",
+   "lmt_end": "16:52",
+   "az": 246.9,
+   "alt": 3.51,
+   "sun_alt": 3.5,
+   "phase": 301.8,
+   "illum": 0.24,
+   "minutes": 60,
+   "ut_mid": "1883-10-25T16:23Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-17",
+   "date_julian": "1884-02-05",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:22",
+   "az": 247.0,
+   "alt": 3.63,
+   "sun_alt": 3.6,
+   "phase": 254.6,
+   "illum": 0.63,
+   "minutes": 58,
+   "ut_mid": "1884-02-17T16:53Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-16",
+   "date_julian": "1884-02-04",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:22",
+   "az": 246.8,
+   "alt": 3.37,
+   "sun_alt": 3.4,
+   "phase": 243.7,
+   "illum": 0.72,
+   "minutes": 60,
+   "ut_mid": "1884-02-16T16:53Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-26",
+   "date_julian": "1883-10-14",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:50",
+   "az": 246.3,
+   "alt": 3.52,
+   "sun_alt": 3.5,
+   "phase": 313.0,
+   "illum": 0.16,
+   "minutes": 60,
+   "ut_mid": "1883-10-26T16:21Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-15",
+   "date_julian": "1884-02-03",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:20",
+   "az": 246.2,
+   "alt": 3.41,
+   "sun_alt": 3.4,
+   "phase": 232.7,
+   "illum": 0.8,
+   "minutes": 60,
+   "ut_mid": "1884-02-15T16:51Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-27",
+   "date_julian": "1883-10-15",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:48",
+   "az": 245.8,
+   "alt": 3.54,
+   "sun_alt": 3.5,
+   "phase": 324.0,
+   "illum": 0.1,
+   "minutes": 58,
+   "ut_mid": "1883-10-27T16:19Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-28",
+   "date_julian": "1883-10-16",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:46",
+   "az": 245.6,
+   "alt": 3.27,
+   "sun_alt": 3.3,
+   "phase": 335.0,
+   "illum": 0.05,
+   "minutes": 56,
+   "ut_mid": "1883-10-28T16:19Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-13",
+   "date_julian": "1884-02-01",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:16",
+   "az": 245.3,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 210.0,
+   "illum": 0.93,
+   "minutes": 54,
+   "ut_mid": "1884-02-13T16:49Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-14",
+   "date_julian": "1884-02-02",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:18",
+   "az": 245.5,
+   "alt": 3.44,
+   "sun_alt": 3.4,
+   "phase": 221.5,
+   "illum": 0.87,
+   "minutes": 58,
+   "ut_mid": "1884-02-14T16:49Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-29",
+   "date_julian": "1883-10-17",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:44",
+   "az": 245.4,
+   "alt": 3.01,
+   "sun_alt": 3.0,
+   "phase": 345.8,
+   "illum": 0.02,
+   "minutes": 52,
+   "ut_mid": "1883-10-29T16:19Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-30",
+   "date_julian": "1883-10-18",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:44",
+   "az": 245.2,
+   "alt": 2.75,
+   "sun_alt": 2.8,
+   "phase": 356.6,
+   "illum": 0.0,
+   "minutes": 52,
+   "ut_mid": "1883-10-30T16:19Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-12",
+   "date_julian": "1884-01-31",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:14",
+   "az": 245.1,
+   "alt": 2.93,
+   "sun_alt": 2.9,
+   "phase": 198.3,
+   "illum": 0.97,
+   "minutes": 52,
+   "ut_mid": "1884-02-12T16:49Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-10-31",
+   "date_julian": "1883-10-19",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:42",
+   "az": 245.0,
+   "alt": 2.5,
+   "sun_alt": 2.5,
+   "phase": 7.4,
+   "illum": 0.0,
+   "minutes": 48,
+   "ut_mid": "1883-10-31T16:19Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-11",
+   "date_julian": "1884-01-30",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:12",
+   "az": 244.9,
+   "alt": 2.69,
+   "sun_alt": 2.7,
+   "phase": 186.2,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1884-02-11T16:49Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-01",
+   "date_julian": "1883-10-20",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:40",
+   "az": 244.4,
+   "alt": 2.53,
+   "sun_alt": 2.5,
+   "phase": 18.2,
+   "illum": 0.02,
+   "minutes": 46,
+   "ut_mid": "1883-11-01T16:17Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-10",
+   "date_julian": "1884-01-29",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:12",
+   "az": 244.7,
+   "alt": 2.44,
+   "sun_alt": 2.4,
+   "phase": 173.8,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1884-02-10T16:49Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-09",
+   "date_julian": "1884-01-28",
+   "lmt_start": "16:28",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:10",
+   "az": 244.5,
+   "alt": 2.2,
+   "sun_alt": 2.2,
+   "phase": 161.1,
+   "illum": 0.97,
+   "minutes": 44,
+   "ut_mid": "1884-02-09T16:49Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-02",
+   "date_julian": "1883-10-21",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:38",
+   "az": 244.2,
+   "alt": 2.29,
+   "sun_alt": 2.3,
+   "phase": 29.0,
+   "illum": 0.06,
+   "minutes": 42,
+   "ut_mid": "1883-11-02T16:17Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-03",
+   "date_julian": "1883-10-22",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:36",
+   "az": 244.0,
+   "alt": 2.06,
+   "sun_alt": 2.1,
+   "phase": 40.0,
+   "illum": 0.12,
+   "minutes": 40,
+   "ut_mid": "1883-11-03T16:17Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-08",
+   "date_julian": "1884-01-27",
+   "lmt_start": "16:28",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:08",
+   "az": 244.0,
+   "alt": 2.23,
+   "sun_alt": 2.2,
+   "phase": 148.2,
+   "illum": 0.93,
+   "minutes": 42,
+   "ut_mid": "1884-02-08T16:47Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-07",
+   "date_julian": "1884-01-26",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:06",
+   "az": 243.8,
+   "alt": 1.99,
+   "sun_alt": 2.0,
+   "phase": 135.2,
+   "illum": 0.85,
+   "minutes": 38,
+   "ut_mid": "1884-02-07T16:47Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-04",
+   "date_julian": "1883-10-23",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:34",
+   "az": 243.9,
+   "alt": 1.83,
+   "sun_alt": 1.8,
+   "phase": 51.2,
+   "illum": 0.19,
+   "minutes": 36,
+   "ut_mid": "1883-11-04T16:17Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-06",
+   "date_julian": "1884-01-25",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:04",
+   "az": 243.6,
+   "alt": 1.76,
+   "sun_alt": 1.8,
+   "phase": 122.1,
+   "illum": 0.77,
+   "minutes": 36,
+   "ut_mid": "1884-02-06T16:47Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-05",
+   "date_julian": "1883-10-24",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:18",
+   "lmt_end": "16:34",
+   "az": 243.7,
+   "alt": 1.61,
+   "sun_alt": 1.6,
+   "phase": 62.5,
+   "illum": 0.27,
+   "minutes": 36,
+   "ut_mid": "1883-11-05T16:17Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-06",
+   "date_julian": "1883-10-25",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:32",
+   "az": 243.1,
+   "alt": 1.66,
+   "sun_alt": 1.7,
+   "phase": 74.1,
+   "illum": 0.36,
+   "minutes": 34,
+   "ut_mid": "1883-11-06T16:15Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-04",
+   "date_julian": "1884-01-23",
+   "lmt_start": "16:32",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:02",
+   "az": 243.3,
+   "alt": 1.3,
+   "sun_alt": 1.3,
+   "phase": 95.9,
+   "illum": 0.55,
+   "minutes": 32,
+   "ut_mid": "1884-02-04T16:47Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-05",
+   "date_julian": "1884-01-24",
+   "lmt_start": "16:32",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:02",
+   "az": 243.4,
+   "alt": 1.52,
+   "sun_alt": 1.5,
+   "phase": 109.0,
+   "illum": 0.66,
+   "minutes": 32,
+   "ut_mid": "1884-02-05T16:47Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-07",
+   "date_julian": "1883-10-26",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:30",
+   "az": 242.9,
+   "alt": 1.45,
+   "sun_alt": 1.5,
+   "phase": 86.0,
+   "illum": 0.47,
+   "minutes": 30,
+   "ut_mid": "1883-11-07T16:15Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-08",
+   "date_julian": "1883-10-27",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:28",
+   "az": 242.7,
+   "alt": 1.25,
+   "sun_alt": 1.3,
+   "phase": 98.3,
+   "illum": 0.57,
+   "minutes": 28,
+   "ut_mid": "1883-11-08T16:15Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-03",
+   "date_julian": "1884-01-22",
+   "lmt_start": "16:32",
+   "lmt_mid": "16:46",
+   "lmt_end": "17:00",
+   "az": 242.7,
+   "alt": 1.33,
+   "sun_alt": 1.3,
+   "phase": 82.8,
+   "illum": 0.44,
+   "minutes": 30,
+   "ut_mid": "1884-02-03T16:45Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-09",
+   "date_julian": "1883-10-28",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:28",
+   "az": 242.5,
+   "alt": 1.06,
+   "sun_alt": 1.1,
+   "phase": 111.0,
+   "illum": 0.68,
+   "minutes": 26,
+   "ut_mid": "1883-11-09T16:15Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-01",
+   "date_julian": "1884-01-20",
+   "lmt_start": "16:34",
+   "lmt_mid": "16:46",
+   "lmt_end": "16:56",
+   "az": 242.4,
+   "alt": 0.89,
+   "sun_alt": 0.9,
+   "phase": 56.8,
+   "illum": 0.23,
+   "minutes": 24,
+   "ut_mid": "1884-02-01T16:45Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-02-02",
+   "date_julian": "1884-01-21",
+   "lmt_start": "16:34",
+   "lmt_mid": "16:46",
+   "lmt_end": "16:58",
+   "az": 242.6,
+   "alt": 1.11,
+   "sun_alt": 1.1,
+   "phase": 69.8,
+   "illum": 0.33,
+   "minutes": 26,
+   "ut_mid": "1884-02-02T16:45Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-10",
+   "date_julian": "1883-10-29",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:26",
+   "az": 242.3,
+   "alt": 0.87,
+   "sun_alt": 0.9,
+   "phase": 124.1,
+   "illum": 0.78,
+   "minutes": 24,
+   "ut_mid": "1883-11-10T16:15Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-01-31",
+   "date_julian": "1884-01-19",
+   "lmt_start": "16:36",
+   "lmt_mid": "16:46",
+   "lmt_end": "16:54",
+   "az": 242.3,
+   "alt": 0.67,
+   "sun_alt": 0.7,
+   "phase": 43.9,
+   "illum": 0.14,
+   "minutes": 20,
+   "ut_mid": "1884-01-31T16:45Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-11",
+   "date_julian": "1883-10-30",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:24",
+   "az": 242.2,
+   "alt": 0.69,
+   "sun_alt": 0.7,
+   "phase": 137.6,
+   "illum": 0.87,
+   "minutes": 20,
+   "ut_mid": "1883-11-11T16:15Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-12",
+   "date_julian": "1883-10-31",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:24",
+   "az": 242.0,
+   "alt": 0.52,
+   "sun_alt": 0.5,
+   "phase": 151.5,
+   "illum": 0.94,
+   "minutes": 20,
+   "ut_mid": "1883-11-12T16:15Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-01-29",
+   "date_julian": "1884-01-17",
+   "lmt_start": "16:36",
+   "lmt_mid": "16:44",
+   "lmt_end": "16:52",
+   "az": 241.6,
+   "alt": 0.5,
+   "sun_alt": 0.5,
+   "phase": 18.5,
+   "illum": 0.03,
+   "minutes": 18,
+   "ut_mid": "1884-01-29T16:43Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-01-30",
+   "date_julian": "1884-01-18",
+   "lmt_start": "16:36",
+   "lmt_mid": "16:44",
+   "lmt_end": "16:52",
+   "az": 241.8,
+   "alt": 0.71,
+   "sun_alt": 0.7,
+   "phase": 31.1,
+   "illum": 0.07,
+   "minutes": 18,
+   "ut_mid": "1884-01-30T16:43Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-13",
+   "date_julian": "1883-11-01",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:22",
+   "az": 241.8,
+   "alt": 0.35,
+   "sun_alt": 0.4,
+   "phase": 165.6,
+   "illum": 0.98,
+   "minutes": 16,
+   "ut_mid": "1883-11-13T16:15Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-01-28",
+   "date_julian": "1884-01-16",
+   "lmt_start": "16:38",
+   "lmt_mid": "16:44",
+   "lmt_end": "16:50",
+   "az": 241.5,
+   "alt": 0.3,
+   "sun_alt": 0.3,
+   "phase": 6.0,
+   "illum": 0.0,
+   "minutes": 14,
+   "ut_mid": "1884-01-28T16:43Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-14",
+   "date_julian": "1883-11-02",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:20",
+   "az": 241.2,
+   "alt": 0.43,
+   "sun_alt": 0.4,
+   "phase": 179.8,
+   "illum": 1.0,
+   "minutes": 14,
+   "ut_mid": "1883-11-14T16:13Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-15",
+   "date_julian": "1883-11-03",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:16",
+   "lmt_end": "16:20",
+   "az": 241.4,
+   "alt": 0.04,
+   "sun_alt": 0.0,
+   "phase": 193.9,
+   "illum": 0.99,
+   "minutes": 12,
+   "ut_mid": "1883-11-15T16:15Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-16",
+   "date_julian": "1883-11-04",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:18",
+   "az": 240.8,
+   "alt": 0.13,
+   "sun_alt": 0.1,
+   "phase": 207.8,
+   "illum": 0.94,
+   "minutes": 10,
+   "ut_mid": "1883-11-16T16:13Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-01-26",
+   "date_julian": "1884-01-14",
+   "lmt_start": "16:38",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:46",
+   "az": 240.9,
+   "alt": 0.14,
+   "sun_alt": 0.1,
+   "phase": 341.8,
+   "illum": 0.03,
+   "minutes": 10,
+   "ut_mid": "1884-01-26T16:41Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-01-27",
+   "date_julian": "1884-01-15",
+   "lmt_start": "16:38",
+   "lmt_mid": "16:44",
+   "lmt_end": "16:48",
+   "az": 241.4,
+   "alt": 0.1,
+   "sun_alt": 0.1,
+   "phase": 353.8,
+   "illum": 0.0,
+   "minutes": 12,
+   "ut_mid": "1884-01-27T16:43Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-17",
+   "date_julian": "1883-11-05",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:16",
+   "az": 240.7,
+   "alt": -0.01,
+   "sun_alt": -0.0,
+   "phase": 221.4,
+   "illum": 0.87,
+   "minutes": 6,
+   "ut_mid": "1883-11-17T16:13Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-01-25",
+   "date_julian": "1884-01-13",
+   "lmt_start": "16:38",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:44",
+   "az": 240.8,
+   "alt": -0.05,
+   "sun_alt": -0.0,
+   "phase": 330.1,
+   "illum": 0.07,
+   "minutes": 8,
+   "ut_mid": "1884-01-25T16:41Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-18",
+   "date_julian": "1883-11-06",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:16",
+   "az": 240.5,
+   "alt": -0.15,
+   "sun_alt": -0.1,
+   "phase": 234.6,
+   "illum": 0.79,
+   "minutes": 6,
+   "ut_mid": "1883-11-18T16:13Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-01-24",
+   "date_julian": "1884-01-12",
+   "lmt_start": "16:40",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:44",
+   "az": 240.7,
+   "alt": -0.24,
+   "sun_alt": -0.2,
+   "phase": 318.7,
+   "illum": 0.12,
+   "minutes": 6,
+   "ut_mid": "1884-01-24T16:41Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-19",
+   "date_julian": "1883-11-07",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:14",
+   "az": 240.3,
+   "alt": -0.28,
+   "sun_alt": -0.3,
+   "phase": 247.2,
+   "illum": 0.69,
+   "minutes": 2,
+   "ut_mid": "1883-11-19T16:13Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-01-23",
+   "date_julian": "1884-01-11",
+   "lmt_start": "16:40",
+   "lmt_mid": "16:42",
+   "lmt_end": "16:42",
+   "az": 240.6,
+   "alt": -0.44,
+   "sun_alt": -0.4,
+   "phase": 307.6,
+   "illum": 0.19,
+   "minutes": 4,
+   "ut_mid": "1884-01-23T16:41Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1883-11-20",
+   "date_julian": "1883-11-08",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:14",
+   "lmt_end": "16:14",
+   "az": 240.1,
+   "alt": -0.41,
+   "sun_alt": -0.4,
+   "phase": 259.4,
+   "illum": 0.59,
+   "minutes": 2,
+   "ut_mid": "1883-11-20T16:13Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1884-01-22",
+   "date_julian": "1884-01-10",
+   "lmt_start": "16:40",
+   "lmt_mid": "16:40",
+   "lmt_end": "16:40",
+   "az": 240.1,
+   "alt": -0.38,
+   "sun_alt": -0.4,
+   "phase": 296.7,
+   "illum": 0.28,
+   "minutes": 2,
+   "ut_mid": "1884-01-22T16:39Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886)."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 351,
+  "expected_by_chance": 190.79,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.96,
+ "confidence": "undatable"
+}

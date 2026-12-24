@@ -1,0 +1,87 @@
+{
+ "id": "locke-canute-tower-at-town-quay-southampton",
+ "wikidata": "Q119146881",
+ "title": "Canute Tower at Town Quay, Southampton, by Moonlight",
+ "artist": "After Henry Edward Locke",
+ "year_text": "1894",
+ "museum": "Southampton City Museums",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Henry_Edward_Locke_(1862-1925)_(after)_-_Canute_Tower_at_Town_Quay,_Southampton_by_Moonlight_-_M1469_-_Southampton_City_Museums.jpg",
+ "image": {
+  "local": "datos/img/1280/81/Q119146881.jpg",
+  "commons_file": "Henry Edward Locke (1862-1925) (after) - Canute Tower at Town Quay, Southampton by Moonlight - M1469 - Southampton City Museums.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Edward_Locke_(1862-1925)_(after)_-_Canute_Tower_at_Town_Quay,_Southampton_by_Moonlight_-_M1469_-_Southampton_City_Museums.jpg",
+  "licence": "Public domain",
+  "credit": "Southampton City Museums, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A copy-type moonlight view of an old Southampton waterfront tower. It cannot be tied to a real night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Slightly oval full disc in cloud over the water, in the manner of earlier Pether-type moonlights; catalogued as 'after' Locke.",
+  "phase": "full"
+ },
+ "source_batch": "R19-topografia-britanica",
+ "site": {
+  "place": "Southampton Town Quay shore (tower not located)",
+  "observer": {
+   "lat": 50.896,
+   "lon": -1.404,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "From the title only; I found no record of a tower of that name.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1199
+  ],
+  "target": {
+   "x": 1038.0,
+   "y": 517.0
+  },
+  "horizon_y": 858.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": null,
+  "end": "1894-12-31",
+  "why": "Dated 1894; a copy or derivative of a view of an older waterfront, so it does not record a night the painter saw.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Henry_Edward_Locke_(1862-1925)_(after)_-_Canute_Tower_at_Town_Quay,_Southampton_by_Moonlight_-_M1469_-_Southampton_City_Museums.jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "Attributed 'after' Locke, original unknown",
+  "Tower not identified or located",
+  "No usable direction"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Henry_Edward_Locke_(1862-1925)_(after)_-_Canute_Tower_at_Town_Quay,_Southampton_by_Moonlight_-_M1469_-_Southampton_City_Museums.jpg",
+   "what_it_supports": "date 1894, attribution, collection"
+  }
+ ],
+ "why_undatable": "The museum lists it as a copy after Locke. A copy cannot be a witness.",
+ "artist_dates": "1862-1925",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

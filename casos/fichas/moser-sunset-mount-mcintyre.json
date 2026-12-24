@@ -1,0 +1,107 @@
+{
+ "id": "moser-sunset-mount-mcintyre",
+ "wikidata": "Q20493296",
+ "title": "Sunset, Mount McIntyre",
+ "artist": "James Henry Moser",
+ "year_text": "1907",
+ "museum": "Smithsonian American Art Museum",
+ "page_url": "https://americanart.si.edu/collections/search/artwork/?id=17982",
+ "image": {
+  "local": "datos/img/1280/96/Q20493296.jpg",
+  "commons_file": "James Henry Moser - Sunset, Mount McIntyre - 1909.7.49 - Smithsonian American Art Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_Henry_Moser_-_Sunset,_Mount_McIntyre_-_1909.7.49_-_Smithsonian_American_Art_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "Smithsonian American Art Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A thin young Moon hangs in the sunset over Mount McIntyre in the Adirondacks. Where Moser stood and when he was there in 1907 are not documented.",
+ "sky": {
+  "body": "moon",
+  "light": "sunset",
+  "why_phase": "Very thin crescent high left of the mountain in a yellow-green sunset sky; bright limb toward lower right, toward the set Sun."
+ },
+ "source_batch": "R16-pacifico-america",
+ "site": {
+  "place": "Somewhere with a view of the MacIntyre range, Adirondacks (probably north or east side, with water below)",
+  "certainty": "weak",
+  "how_identified": "title only; viewpoint not identified",
+  "sources": [
+   {
+    "url": "https://americanart.si.edu/collections/search/artwork/?id=17982",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   965
+  ],
+  "target": {
+   "x": 256.0,
+   "y": 133.1
+  },
+  "horizon_y": null,
+  "azimuth": 240,
+  "azimuth_err": 45,
+  "how": "Sunset sky behind the mountain implies a westerly view; no second landmark",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1907-01-01",
+  "end": "1907-12-31",
+  "why": "Dated 1907; Moser usually spent summers painting in the Adirondacks, Berkshires, Blue Mountains or Cornwall, Connecticut. Could rest on earlier sketches.",
+  "sources": [
+   {
+    "url": "https://americanart.si.edu/collections/search/artwork/?id=17982",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.accuracyproject.org/cbe-Moser,JamesHenry.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Summers were his usual outdoor painting time (which region in 1907 not documented)",
+   "source": "https://www.accuracyproject.org/cbe-Moser,JamesHenry.html",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No viewpoint",
+  "Direction is a guess",
+  "Crescent is tiny in the reproduction"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://americanart.si.edu/collections/search/artwork/?id=17982",
+   "what_it_supports": "date 1907, subject"
+  },
+  {
+   "url": "https://www.accuracyproject.org/cbe-Moser,JamesHenry.html",
+   "what_it_supports": "summer habits"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Algonquin_Peak",
+   "what_it_supports": "peak coordinates"
+  }
+ ],
+ "why_undatable": "A crescent at sunset over a mountain of the Adirondacks, in 1907. We could not find the place Moser painted from, so every month of the year fits.",
+ "artist_dates": "1854-1913",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

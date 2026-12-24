@@ -1,0 +1,109 @@
+{
+ "id": "munch-aasgaardstrand",
+ "wikidata": "Q18889503",
+ "title": "Åsgårdstrand",
+ "artist": "Edvard Munch",
+ "year_text": "1904",
+ "museum": "Wadsworth Atheneum Museum of Art",
+ "page_url": "https://www.wikidata.org/wiki/Q18889503",
+ "image": {
+  "local": "datos/img/1280/03/Q18889503.jpg",
+  "commons_file": "Edvard Munch - Aasgaardstrand - 1974.57 - Wadsworth Atheneum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Aasgaardstrand_-_1974.57_-_Wadsworth_Atheneum.jpg",
+  "licence": "Public domain",
+  "credit": "Wadsworth Atheneum Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Munch painted the curving shore at Åsgårdstrand with a small pale disc high over the road. His stay in summer 1904 gives a window of weeks, but the viewpoint and the disc are too loosely drawn to single out a day.",
+ "sky": {
+  "body": "moon",
+  "light": "day",
+  "why_phase": "Small pale yellow-white disc, high in a light daytime or summer-evening sky; pale enough to be the Moon, a veiled Sun cannot be fully excluded.",
+  "phase": "full"
+ },
+ "source_batch": "T02-ciudades",
+ "site": {
+  "place": "Shore road at Åsgårdstrand, looking south along the beach",
+  "observer": {
+   "lat": 59.349,
+   "lon": 10.469,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The shore curves with the sea on the left; the Åsgårdstrand coast faces east, so this looks southward. The exact stretch is not identified (\"assumption\": true).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/%C3%85sg%C3%A5rdstrand",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   893
+  ],
+  "target": {
+   "x": 718.0,
+   "y": 78.0
+  },
+  "horizon_y": 300.0,
+  "azimuth": 175,
+  "azimuth_err": 35,
+  "how": "Looking south with water to the left (east); the disc is slightly right of centre.",
+  "altitude": 12,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1904-06-01",
+  "end": "1904-08-31",
+  "why": "Munch returned to Åsgårdstrand in June 1904 and left during the summer (Art Institute of Chicago chronology, seen in a search summary; the page itself refused to load).",
+  "sources": [
+   {
+    "url": "https://archive.artic.edu/munch/chronology/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://vestfoldmuseene.no/munchs-hus/en/edvard-munchs-life-in-asg%C3%A5rdstrand",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Full green foliage and summer light.",
+   "source": "https://www.wikidata.org/wiki/Q18889503",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No fixed landmark; direction estimated from the coastline only.",
+  "Departure date in summer 1904 not confirmed from a primary source.",
+  "Munch often painted discs from memory."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://archive.artic.edu/munch/chronology/",
+   "what_it_supports": "June 1904 return, July departure (search summary)"
+  },
+  {
+   "url": "https://vestfoldmuseene.no/munchs-hus/en/edvard-munchs-life-in-asg%C3%A5rdstrand",
+   "what_it_supports": "Munch in Åsgårdstrand 1889-1905"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q18889503",
+   "what_it_supports": "painting, 1904, Wadsworth Atheneum 1974.57"
+  }
+ ],
+ "why_undatable": "The shore road Munch knew by heart. No house or point can be named, and the little disc may even be the Sun.",
+ "artist_dates": "1863-1944",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

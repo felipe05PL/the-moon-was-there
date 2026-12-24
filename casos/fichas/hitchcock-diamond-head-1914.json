@@ -1,0 +1,108 @@
+{
+ "id": "hitchcock-diamond-head-1914",
+ "wikidata": "Q19915012",
+ "title": "Moon and Stars over Diamond Head",
+ "artist": "D. Howard Hitchcock",
+ "year_text": "1914",
+ "museum": "",
+ "page_url": "https://commons.wikimedia.org/wiki/File:%27Moon_and_Stars_over_Diamond_Head%27_by_D._Howard_Hitchcock,_1914.jpg",
+ "image": {
+  "local": "datos/img/1280/12/Q19915012.jpg",
+  "commons_file": "'Moon and Stars over Diamond Head' by D. Howard Hitchcock, 1914.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:'Moon_and_Stars_over_Diamond_Head'_by_D._Howard_Hitchcock,_1914.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Diamond Head seen across the reef from the shore west of Waikiki, with a pale Moon cut by a strip of cloud. The outline of the crater gives both the direction and the scale: the Moon is 12 degrees up, to the left of the summit. In 1914 a full Moon stood there in the evening on nine nights, seven of them in April, early August and early September.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk_or_night",
+  "why_phase": "A round disc, with a bar of cloud across its lower half.",
+  "phase": "full"
+ },
+ "source_batch": "R16-pacifico-america",
+ "site": {
+  "place": "The shore at Kalia, west of Waikiki, Honolulu",
+  "observer": {
+   "lat": 21.282,
+   "lon": -157.843,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Diamond Head profile with summit toward the right, seen across shallow reef water; exact spot assumed",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   915
+  ],
+  "target": {
+   "x": 358.0,
+   "y": 258.0
+  },
+  "horizon_y": 657.0,
+  "azimuth": 110,
+  "azimuth_err": 15,
+  "how": "From that shore the summit of Diamond Head lies at 120 degrees on the map and its foot, by the lighthouse, at 130. In the picture that is 328 pixels, and the height of the crater gives the same scale. The Moon is 11 degrees to the left of the summit.",
+  "altitude": 12,
+  "altitude_err": 5,
+  "landmarks": [
+   {
+    "name": "Diamond Head (Leahi) summit",
+    "x": 757.0,
+    "y": 548.0,
+    "height": 232,
+    "lat": 21.2619,
+    "lon": -157.8056,
+    "source": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii"
+   },
+   {
+    "name": "Seaward foot of Diamond Head (right end of land, near the lighthouse)",
+    "x": 1085.0,
+    "lat": 21.2556,
+    "lon": -157.8094,
+    "source": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii"
+   }
+  ]
+ },
+ "window": {
+  "start": "1914-01-01",
+  "end": "1914-12-31",
+  "why": "Signed and dated 1914; Hitchcock lived in Hawaii. No narrower document found.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:%27Moon_and_Stars_over_Diamond_Head%27_by_D._Howard_Hitchcock,_1914.jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "The title comes from a book of 1987. No stars can be seen, and a hazy morning Sun would look much the same.",
+  "The exact spot on the shore is not known. Moving it along the bay changes the direction by a few degrees.",
+  "Hitchcock lived in Honolulu. No document ties him to one evening."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:%27Moon_and_Stars_over_Diamond_Head%27_by_D._Howard_Hitchcock,_1914.jpg",
+   "what_it_supports": "date 1914, source Maxon 1987"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii",
+   "what_it_supports": "Diamond Head coordinates"
+  }
+ ],
+ "margins_fixed": "2026-12-24, before running the engine with the phase",
+ "conf_cap": "shortlist",
+ "artist_dates": "1861-1943",
+ "headline": "A full Moon of 1914, most likely in April, August or September",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

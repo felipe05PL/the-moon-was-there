@@ -1,0 +1,3462 @@
+{
+ "id": "coventry-by-night-1826",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 52.4085,
+  "lon": -1.5096,
+  "start": "1825-01-01",
+  "end": "1827-12-31",
+  "body": "moon",
+  "az": 103.0,
+  "az_tol": 135.28651078359587,
+  "alt": [
+   1.6922059340716054,
+   38.9077940659284
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 103.0,
+  "alt": 20.3,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.0,
+  "scale_px_per_deg": 26.61,
+  "field_of_view_deg": 45.5,
+  "residuals_deg": [
+   0.0,
+   0.0
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 172,
+ "n_after_clues": 55,
+ "lunations": [
+  [
+   "1826-01-21",
+   "1826-01-22",
+   "1826-01-23",
+   "1826-01-24",
+   "1826-01-25",
+   "1826-01-26"
+  ],
+  [
+   "1826-02-20",
+   "1826-02-21",
+   "1826-02-22",
+   "1826-02-23",
+   "1826-02-24"
+  ],
+  [
+   "1826-03-22",
+   "1826-03-23",
+   "1826-03-25"
+  ],
+  [
+   "1826-04-20",
+   "1826-04-21",
+   "1826-04-23",
+   "1826-04-24"
+  ],
+  [
+   "1826-05-19",
+   "1826-05-20",
+   "1826-05-21",
+   "1826-05-23"
+  ],
+  [
+   "1826-06-18",
+   "1826-06-19",
+   "1826-06-20",
+   "1826-06-21"
+  ],
+  [
+   "1826-07-17",
+   "1826-07-19",
+   "1826-07-20",
+   "1826-07-21"
+  ],
+  [
+   "1826-08-15",
+   "1826-08-16",
+   "1826-08-18",
+   "1826-08-19"
+  ],
+  [
+   "1826-09-13",
+   "1826-09-14",
+   "1826-09-15",
+   "1826-09-16",
+   "1826-09-17",
+   "1826-09-18"
+  ],
+  [
+   "1826-10-13",
+   "1826-10-14",
+   "1826-10-15",
+   "1826-10-16",
+   "1826-10-17"
+  ],
+  [
+   "1826-11-12",
+   "1826-11-13",
+   "1826-11-14",
+   "1826-11-15",
+   "1826-11-16"
+  ],
+  [
+   "1826-12-12",
+   "1826-12-13",
+   "1826-12-14",
+   "1826-12-15",
+   "1826-12-16"
+  ]
+ ],
+ "runs": [
+  [
+   "1826-01-21",
+   "1826-01-26",
+   6
+  ],
+  [
+   "1826-02-20",
+   "1826-02-24",
+   5
+  ],
+  [
+   "1826-03-22",
+   "1826-03-25",
+   3
+  ],
+  [
+   "1826-04-20",
+   "1826-04-24",
+   4
+  ],
+  [
+   "1826-05-19",
+   "1826-05-23",
+   4
+  ],
+  [
+   "1826-06-18",
+   "1826-06-21",
+   4
+  ],
+  [
+   "1826-07-17",
+   "1826-07-21",
+   4
+  ],
+  [
+   "1826-08-15",
+   "1826-08-19",
+   4
+  ],
+  [
+   "1826-09-13",
+   "1826-09-18",
+   6
+  ],
+  [
+   "1826-10-13",
+   "1826-10-17",
+   5
+  ],
+  [
+   "1826-11-12",
+   "1826-11-16",
+   5
+  ],
+  [
+   "1826-12-12",
+   "1826-12-16",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1826-02-21",
+   "date_julian": "1826-02-09",
+   "lmt_start": "18:04",
+   "lmt_mid": "19:48",
+   "lmt_end": "21:30",
+   "az": 112.7,
+   "alt": 26.81,
+   "sun_alt": -22.1,
+   "phase": 170.6,
+   "illum": 0.99,
+   "minutes": 208,
+   "ut_mid": "1826-02-21T19:54Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-09-17",
+   "date_julian": "1826-09-05",
+   "lmt_start": "18:50",
+   "lmt_mid": "20:54",
+   "lmt_end": "22:58",
+   "az": 108.7,
+   "alt": 23.27,
+   "sun_alt": -23.1,
+   "phase": 198.7,
+   "illum": 0.97,
+   "minutes": 250,
+   "ut_mid": "1826-09-17T21:00Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-10-15",
+   "date_julian": "1826-10-03",
+   "lmt_start": "17:46",
+   "lmt_mid": "19:32",
+   "lmt_end": "21:16",
+   "az": 106.5,
+   "alt": 24.95,
+   "sun_alt": -22.3,
+   "phase": 179.1,
+   "illum": 1.0,
+   "minutes": 212,
+   "ut_mid": "1826-10-15T19:38Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-01-24",
+   "date_julian": "1826-01-12",
+   "lmt_start": "17:56",
+   "lmt_mid": "20:12",
+   "lmt_end": "22:28",
+   "az": 98.9,
+   "alt": 20.95,
+   "sun_alt": -32.8,
+   "phase": 190.7,
+   "illum": 0.99,
+   "minutes": 274,
+   "ut_mid": "1826-01-24T20:18Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-01-25",
+   "date_julian": "1826-01-13",
+   "lmt_start": "19:16",
+   "lmt_mid": "21:44",
+   "lmt_end": "00:10",
+   "az": 110.7,
+   "alt": 22.6,
+   "sun_alt": -45.5,
+   "phase": 204.6,
+   "illum": 0.95,
+   "minutes": 296,
+   "ut_mid": "1826-01-25T21:50Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-10-14",
+   "date_julian": "1826-10-02",
+   "lmt_start": "17:48",
+   "lmt_mid": "19:28",
+   "lmt_end": "21:08",
+   "az": 117.8,
+   "alt": 27.2,
+   "sun_alt": -21.4,
+   "phase": 167.9,
+   "illum": 0.99,
+   "minutes": 202,
+   "ut_mid": "1826-10-14T19:34Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-11-12",
+   "date_julian": "1826-10-31",
+   "lmt_start": "16:56",
+   "lmt_mid": "18:18",
+   "lmt_end": "19:40",
+   "az": 105.7,
+   "alt": 27.48,
+   "sun_alt": -18.5,
+   "phase": 159.4,
+   "illum": 0.97,
+   "minutes": 166,
+   "ut_mid": "1826-11-12T18:24Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-02-22",
+   "date_julian": "1826-02-10",
+   "lmt_start": "18:12",
+   "lmt_mid": "20:56",
+   "lmt_end": "23:40",
+   "az": 119.6,
+   "alt": 24.36,
+   "sun_alt": -31.6,
+   "phase": 184.7,
+   "illum": 1.0,
+   "minutes": 330,
+   "ut_mid": "1826-02-22T21:02Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-09-16",
+   "date_julian": "1826-09-04",
+   "lmt_start": "18:54",
+   "lmt_mid": "20:58",
+   "lmt_end": "23:02",
+   "az": 122.0,
+   "alt": 26.19,
+   "sun_alt": -23.2,
+   "phase": 187.3,
+   "illum": 1.0,
+   "minutes": 250,
+   "ut_mid": "1826-09-16T21:04Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-10-16",
+   "date_julian": "1826-10-04",
+   "lmt_start": "17:44",
+   "lmt_mid": "19:40",
+   "lmt_end": "21:36",
+   "az": 96.6,
+   "alt": 22.37,
+   "sun_alt": -23.8,
+   "phase": 190.2,
+   "illum": 0.99,
+   "minutes": 234,
+   "ut_mid": "1826-10-16T19:46Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-01-23",
+   "date_julian": "1826-01-11",
+   "lmt_start": "17:14",
+   "lmt_mid": "19:10",
+   "lmt_end": "21:04",
+   "az": 94.1,
+   "alt": 22.88,
+   "sun_alt": -23.5,
+   "phase": 177.4,
+   "illum": 1.0,
+   "minutes": 232,
+   "ut_mid": "1826-01-23T19:16Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-10-13",
+   "date_julian": "1826-10-01",
+   "lmt_start": "17:50",
+   "lmt_mid": "19:40",
+   "lmt_end": "21:28",
+   "az": 133.7,
+   "alt": 30.23,
+   "sun_alt": -22.8,
+   "phase": 156.7,
+   "illum": 0.96,
+   "minutes": 220,
+   "ut_mid": "1826-10-13T19:46Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-11-13",
+   "date_julian": "1826-11-01",
+   "lmt_start": "16:54",
+   "lmt_mid": "18:30",
+   "lmt_end": "20:06",
+   "az": 96.7,
+   "alt": 25.04,
+   "sun_alt": -20.6,
+   "phase": 170.4,
+   "illum": 0.99,
+   "minutes": 194,
+   "ut_mid": "1826-11-13T18:36Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-03-22",
+   "date_julian": "1826-03-10",
+   "lmt_start": "18:54",
+   "lmt_mid": "22:50",
+   "lmt_end": "02:46",
+   "az": 174.3,
+   "alt": 36.93,
+   "sun_alt": -34.1,
+   "phase": 166.1,
+   "illum": 0.99,
+   "minutes": 474,
+   "ut_mid": "1826-03-22T22:56Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-08-19",
+   "date_julian": "1826-08-07",
+   "lmt_start": "20:02",
+   "lmt_mid": "22:32",
+   "lmt_end": "01:00",
+   "az": 126.5,
+   "alt": 25.46,
+   "sun_alt": -21.4,
+   "phase": 206.8,
+   "illum": 0.95,
+   "minutes": 300,
+   "ut_mid": "1826-08-19T22:38Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-10-17",
+   "date_julian": "1826-10-05",
+   "lmt_start": "17:48",
+   "lmt_mid": "19:56",
+   "lmt_end": "22:04",
+   "az": 88.9,
+   "alt": 20.19,
+   "sun_alt": -26.5,
+   "phase": 201.2,
+   "illum": 0.97,
+   "minutes": 258,
+   "ut_mid": "1826-10-17T20:02Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-12-16",
+   "date_julian": "1826-12-04",
+   "lmt_start": "18:22",
+   "lmt_mid": "20:34",
+   "lmt_end": "22:44",
+   "az": 88.1,
+   "alt": 20.08,
+   "sun_alt": -41.7,
+   "phase": 206.3,
+   "illum": 0.95,
+   "minutes": 264,
+   "ut_mid": "1826-12-16T20:40Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-01-22",
+   "date_julian": "1826-01-10",
+   "lmt_start": "17:12",
+   "lmt_mid": "18:32",
+   "lmt_end": "19:50",
+   "az": 94.8,
+   "alt": 27.61,
+   "sun_alt": -18.0,
+   "phase": 164.6,
+   "illum": 0.98,
+   "minutes": 160,
+   "ut_mid": "1826-01-22T18:38Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-09-15",
+   "date_julian": "1826-09-03",
+   "lmt_start": "18:56",
+   "lmt_mid": "23:02",
+   "lmt_end": "03:08",
+   "az": 169.4,
+   "alt": 36.4,
+   "sun_alt": -33.1,
+   "phase": 176.7,
+   "illum": 1.0,
+   "minutes": 494,
+   "ut_mid": "1826-09-15T23:08Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-11-14",
+   "date_julian": "1826-11-02",
+   "lmt_start": "16:52",
+   "lmt_mid": "18:46",
+   "lmt_end": "20:38",
+   "az": 89.2,
+   "alt": 22.34,
+   "sun_alt": -23.2,
+   "phase": 181.3,
+   "illum": 1.0,
+   "minutes": 228,
+   "ut_mid": "1826-11-14T18:52Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-12-15",
+   "date_julian": "1826-12-03",
+   "lmt_start": "17:22",
+   "lmt_mid": "19:34",
+   "lmt_end": "21:44",
+   "az": 84.5,
+   "alt": 19.89,
+   "sun_alt": -32.7,
+   "phase": 194.7,
+   "illum": 0.98,
+   "minutes": 264,
+   "ut_mid": "1826-12-15T19:40Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-11-15",
+   "date_julian": "1826-11-03",
+   "lmt_start": "16:58",
+   "lmt_mid": "19:08",
+   "lmt_end": "21:18",
+   "az": 83.3,
+   "alt": 19.74,
+   "sun_alt": -26.7,
+   "phase": 192.3,
+   "illum": 0.99,
+   "minutes": 262,
+   "ut_mid": "1826-11-15T19:14Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-12-12",
+   "date_julian": "1826-11-30",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:56",
+   "lmt_end": "19:16",
+   "az": 93.4,
+   "alt": 27.08,
+   "sun_alt": -17.9,
+   "phase": 161.3,
+   "illum": 0.97,
+   "minutes": 164,
+   "ut_mid": "1826-12-12T18:02Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-12-14",
+   "date_julian": "1826-12-02",
+   "lmt_start": "16:34",
+   "lmt_mid": "18:42",
+   "lmt_end": "20:48",
+   "az": 83.2,
+   "alt": 20.21,
+   "sun_alt": -24.8,
+   "phase": 183.3,
+   "illum": 1.0,
+   "minutes": 256,
+   "ut_mid": "1826-12-14T18:48Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-02-24",
+   "date_julian": "1826-02-12",
+   "lmt_start": "19:36",
+   "lmt_mid": "00:22",
+   "lmt_end": "05:08",
+   "az": 161.9,
+   "alt": 32.83,
+   "sun_alt": -47.0,
+   "phase": 200.4,
+   "illum": 0.97,
+   "minutes": 574,
+   "ut_mid": "1826-02-24T00:28Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-11-16",
+   "date_julian": "1826-11-04",
+   "lmt_start": "17:42",
+   "lmt_mid": "19:52",
+   "lmt_end": "22:02",
+   "az": 82.2,
+   "alt": 19.58,
+   "sun_alt": -33.6,
+   "phase": 203.4,
+   "illum": 0.96,
+   "minutes": 262,
+   "ut_mid": "1826-11-16T19:58Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-12-13",
+   "date_julian": "1826-12-01",
+   "lmt_start": "16:34",
+   "lmt_mid": "18:18",
+   "lmt_end": "20:00",
+   "az": 87.7,
+   "alt": 23.89,
+   "sun_alt": -21.2,
+   "phase": 172.3,
+   "illum": 1.0,
+   "minutes": 208,
+   "ut_mid": "1826-12-13T18:24Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-02-20",
+   "date_julian": "1826-02-08",
+   "lmt_start": "18:02",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:58",
+   "az": 110.5,
+   "alt": 31.28,
+   "sun_alt": -15.1,
+   "phase": 157.1,
+   "illum": 0.96,
+   "minutes": 118,
+   "ut_mid": "1826-02-20T19:06Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-03-23",
+   "date_julian": "1826-03-11",
+   "lmt_start": "18:56",
+   "lmt_mid": "23:26",
+   "lmt_end": "03:54",
+   "az": 169.7,
+   "alt": 30.9,
+   "sun_alt": -35.4,
+   "phase": 180.4,
+   "illum": 1.0,
+   "minutes": 540,
+   "ut_mid": "1826-03-23T23:32Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-09-14",
+   "date_julian": "1826-09-02",
+   "lmt_start": "18:58",
+   "lmt_mid": "22:48",
+   "lmt_end": "02:36",
+   "az": 179.0,
+   "alt": 32.24,
+   "sun_alt": -32.0,
+   "phase": 164.8,
+   "illum": 0.98,
+   "minutes": 460,
+   "ut_mid": "1826-09-14T22:54Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-08-18",
+   "date_julian": "1826-08-06",
+   "lmt_start": "20:06",
+   "lmt_mid": "00:04",
+   "lmt_end": "04:02",
+   "az": 178.2,
+   "alt": 29.3,
+   "sun_alt": -23.7,
+   "phase": 183.5,
+   "illum": 1.0,
+   "minutes": 478,
+   "ut_mid": "1826-08-18T00:10Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-03-25",
+   "date_julian": "1826-03-13",
+   "lmt_start": "19:56",
+   "lmt_mid": "00:30",
+   "lmt_end": "05:04",
+   "az": 172.6,
+   "alt": 25.64,
+   "sun_alt": -35.4,
+   "phase": 195.2,
+   "illum": 0.98,
+   "minutes": 550,
+   "ut_mid": "1826-03-25T00:36Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-04-20",
+   "date_julian": "1826-04-08",
+   "lmt_start": "19:48",
+   "lmt_mid": "23:14",
+   "lmt_end": "02:38",
+   "az": 189.3,
+   "alt": 28.09,
+   "sun_alt": -24.8,
+   "phase": 161.0,
+   "illum": 0.97,
+   "minutes": 412,
+   "ut_mid": "1826-04-20T23:20Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-07-21",
+   "date_julian": "1826-07-09",
+   "lmt_start": "21:02",
+   "lmt_mid": "00:06",
+   "lmt_end": "03:10",
+   "az": 157.5,
+   "alt": 24.07,
+   "sun_alt": -16.4,
+   "phase": 201.9,
+   "illum": 0.96,
+   "minutes": 370,
+   "ut_mid": "1826-07-21T00:12Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-08-16",
+   "date_julian": "1826-08-04",
+   "lmt_start": "20:08",
+   "lmt_mid": "23:46",
+   "lmt_end": "03:24",
+   "az": 186.4,
+   "alt": 24.69,
+   "sun_alt": -23.3,
+   "phase": 170.9,
+   "illum": 0.99,
+   "minutes": 438,
+   "ut_mid": "1826-08-16T23:52Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-04-21",
+   "date_julian": "1826-04-09",
+   "lmt_start": "19:50",
+   "lmt_mid": "23:50",
+   "lmt_end": "03:48",
+   "az": 183.5,
+   "alt": 23.41,
+   "sun_alt": -25.2,
+   "phase": 175.5,
+   "illum": 1.0,
+   "minutes": 480,
+   "ut_mid": "1826-04-21T23:56Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-07-20",
+   "date_julian": "1826-07-08",
+   "lmt_start": "21:04",
+   "lmt_mid": "00:06",
+   "lmt_end": "03:08",
+   "az": 171.3,
+   "alt": 21.99,
+   "sun_alt": -16.2,
+   "phase": 189.2,
+   "illum": 0.99,
+   "minutes": 366,
+   "ut_mid": "1826-07-20T00:12Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-06-21",
+   "date_julian": "1826-06-09",
+   "lmt_start": "21:42",
+   "lmt_mid": "23:16",
+   "lmt_end": "00:50",
+   "az": 141.1,
+   "alt": 12.07,
+   "sun_alt": -12.9,
+   "phase": 207.1,
+   "illum": 0.94,
+   "minutes": 190,
+   "ut_mid": "1826-06-21T23:22Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-08-15",
+   "date_julian": "1826-08-03",
+   "lmt_start": "20:10",
+   "lmt_mid": "23:28",
+   "lmt_end": "02:44",
+   "az": 194.4,
+   "alt": 19.94,
+   "sun_alt": -22.6,
+   "phase": 158.1,
+   "illum": 0.96,
+   "minutes": 396,
+   "ut_mid": "1826-08-15T23:34Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-04-23",
+   "date_julian": "1826-04-11",
+   "lmt_start": "20:16",
+   "lmt_mid": "00:10",
+   "lmt_end": "04:04",
+   "az": 173.6,
+   "alt": 19.17,
+   "sun_alt": -24.8,
+   "phase": 190.0,
+   "illum": 0.99,
+   "minutes": 470,
+   "ut_mid": "1826-04-23T00:16Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-07-19",
+   "date_julian": "1826-07-07",
+   "lmt_start": "21:06",
+   "lmt_mid": "00:06",
+   "lmt_end": "03:06",
+   "az": 184.9,
+   "alt": 18.79,
+   "sun_alt": -16.0,
+   "phase": 176.1,
+   "illum": 1.0,
+   "minutes": 362,
+   "ut_mid": "1826-07-19T00:12Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-05-20",
+   "date_julian": "1826-05-08",
+   "lmt_start": "20:46",
+   "lmt_mid": "23:56",
+   "lmt_end": "03:06",
+   "az": 189.4,
+   "alt": 17.25,
+   "sun_alt": -17.0,
+   "phase": 171.0,
+   "illum": 0.99,
+   "minutes": 382,
+   "ut_mid": "1826-05-21T00:02Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-04-24",
+   "date_julian": "1826-04-12",
+   "lmt_start": "21:40",
+   "lmt_mid": "00:52",
+   "lmt_end": "04:02",
+   "az": 169.2,
+   "alt": 15.9,
+   "sun_alt": -23.5,
+   "phase": 204.6,
+   "illum": 0.95,
+   "minutes": 384,
+   "ut_mid": "1826-04-24T00:58Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-07-17",
+   "date_julian": "1826-07-05",
+   "lmt_start": "21:06",
+   "lmt_mid": "23:56",
+   "lmt_end": "02:44",
+   "az": 195.9,
+   "alt": 15.09,
+   "sun_alt": -15.8,
+   "phase": 162.7,
+   "illum": 0.98,
+   "minutes": 340,
+   "ut_mid": "1826-07-18T00:02Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-05-19",
+   "date_julian": "1826-05-07",
+   "lmt_start": "20:44",
+   "lmt_mid": "23:40",
+   "lmt_end": "02:34",
+   "az": 200.7,
+   "alt": 18.93,
+   "sun_alt": -17.2,
+   "phase": 156.7,
+   "illum": 0.96,
+   "minutes": 352,
+   "ut_mid": "1826-05-19T23:46Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-05-21",
+   "date_julian": "1826-05-09",
+   "lmt_start": "20:48",
+   "lmt_mid": "23:56",
+   "lmt_end": "03:04",
+   "az": 174.6,
+   "alt": 15.54,
+   "sun_alt": -16.8,
+   "phase": 185.2,
+   "illum": 1.0,
+   "minutes": 378,
+   "ut_mid": "1826-05-22T00:02Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-05-23",
+   "date_julian": "1826-05-11",
+   "lmt_start": "21:36",
+   "lmt_mid": "00:20",
+   "lmt_end": "03:02",
+   "az": 165.7,
+   "alt": 14.06,
+   "sun_alt": -16.4,
+   "phase": 199.4,
+   "illum": 0.97,
+   "minutes": 328,
+   "ut_mid": "1826-05-23T00:26Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-06-19",
+   "date_julian": "1826-06-07",
+   "lmt_start": "21:22",
+   "lmt_mid": "00:00",
+   "lmt_end": "02:38",
+   "az": 193.4,
+   "alt": 14.23,
+   "sun_alt": -13.6,
+   "phase": 166.9,
+   "illum": 0.99,
+   "minutes": 318,
+   "ut_mid": "1826-06-19T00:06Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-06-20",
+   "date_julian": "1826-06-08",
+   "lmt_start": "21:22",
+   "lmt_mid": "00:00",
+   "lmt_end": "02:38",
+   "az": 179.0,
+   "alt": 15.55,
+   "sun_alt": -13.6,
+   "phase": 180.7,
+   "illum": 1.0,
+   "minutes": 318,
+   "ut_mid": "1826-06-20T00:06Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-01-21",
+   "date_julian": "1826-01-09",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:44",
+   "az": 100.1,
+   "alt": 34.1,
+   "sun_alt": -15.1,
+   "phase": 152.3,
+   "illum": 0.94,
+   "minutes": 66,
+   "ut_mid": "1826-01-21T18:18Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-09-13",
+   "date_julian": "1826-09-01",
+   "lmt_start": "21:26",
+   "lmt_mid": "23:44",
+   "lmt_end": "02:00",
+   "az": 206.4,
+   "alt": 24.58,
+   "sun_alt": -33.4,
+   "phase": 153.2,
+   "illum": 0.95,
+   "minutes": 276,
+   "ut_mid": "1826-09-13T23:50Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-06-18",
+   "date_julian": "1826-06-06",
+   "lmt_start": "22:16",
+   "lmt_mid": "00:06",
+   "lmt_end": "01:54",
+   "az": 209.0,
+   "alt": 11.76,
+   "sun_alt": -13.6,
+   "phase": 153.1,
+   "illum": 0.95,
+   "minutes": 220,
+   "ut_mid": "1826-06-18T00:12Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-02-23",
+   "date_julian": "1826-02-11",
+   "lmt_start": "01:14",
+   "lmt_mid": "02:38",
+   "lmt_end": "04:02",
+   "az": 217.7,
+   "alt": 33.19,
+   "sun_alt": -38.2,
+   "phase": 188.0,
+   "illum": 1.0,
+   "minutes": 170,
+   "ut_mid": "1826-02-23T02:44Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-01-26",
+   "date_julian": "1826-01-14",
+   "lmt_start": "03:24",
+   "lmt_mid": "03:38",
+   "lmt_end": "03:52",
+   "az": 213.5,
+   "alt": 37.76,
+   "sun_alt": -37.7,
+   "phase": 207.9,
+   "illum": 0.94,
+   "minutes": 30,
+   "ut_mid": "1826-01-26T03:44Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1826-09-18",
+   "date_julian": "1826-09-06",
+   "lmt_start": "03:20",
+   "lmt_mid": "03:48",
+   "lmt_end": "04:14",
+   "az": 231.3,
+   "alt": 35.78,
+   "sun_alt": -16.3,
+   "phase": 201.9,
+   "illum": 0.96,
+   "minutes": 56,
+   "ut_mid": "1826-09-18T03:54Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1825-09-27",
+   "date_julian": "1825-09-15",
+   "lmt_start": "18:26",
+   "lmt_mid": "20:16",
+   "lmt_end": "22:06",
+   "az": 110.3,
+   "alt": 24.92,
+   "sun_alt": -22.2,
+   "phase": 187.4,
+   "illum": 1.0,
+   "minutes": 222,
+   "ut_mid": "1825-09-27T20:22Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-10-05",
+   "date_julian": "1827-09-23",
+   "lmt_start": "18:08",
+   "lmt_mid": "20:10",
+   "lmt_end": "22:12",
+   "az": 106.5,
+   "alt": 23.12,
+   "sun_alt": -24.1,
+   "phase": 189.2,
+   "illum": 0.99,
+   "minutes": 246,
+   "ut_mid": "1827-10-05T20:16Z",
+   "fit": 0.0,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-03-03",
+   "date_julian": "1825-02-19",
+   "lmt_start": "18:22",
+   "lmt_mid": "19:50",
+   "lmt_end": "21:16",
+   "az": 119.2,
+   "alt": 29.4,
+   "sun_alt": -19.6,
+   "phase": 164.7,
+   "illum": 0.98,
+   "minutes": 176,
+   "ut_mid": "1825-03-03T19:56Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-02-11",
+   "date_julian": "1827-01-30",
+   "lmt_start": "17:46",
+   "lmt_mid": "19:52",
+   "lmt_end": "21:56",
+   "az": 106.2,
+   "alt": 23.37,
+   "sun_alt": -25.4,
+   "phase": 178.7,
+   "illum": 1.0,
+   "minutes": 252,
+   "ut_mid": "1827-02-11T19:58Z",
+   "fit": 0.01,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-02-03",
+   "date_julian": "1825-01-22",
+   "lmt_start": "17:38",
+   "lmt_mid": "19:56",
+   "lmt_end": "22:14",
+   "az": 100.6,
+   "alt": 21.12,
+   "sun_alt": -27.9,
+   "phase": 185.0,
+   "illum": 1.0,
+   "minutes": 278,
+   "ut_mid": "1825-02-03T20:02Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-10-24",
+   "date_julian": "1825-10-12",
+   "lmt_start": "17:26",
+   "lmt_mid": "18:52",
+   "lmt_end": "20:18",
+   "az": 119.5,
+   "alt": 28.87,
+   "sun_alt": -19.2,
+   "phase": 157.0,
+   "illum": 0.96,
+   "minutes": 174,
+   "ut_mid": "1825-10-24T18:58Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-11-01",
+   "date_julian": "1827-10-20",
+   "lmt_start": "17:14",
+   "lmt_mid": "18:46",
+   "lmt_end": "20:18",
+   "az": 116.7,
+   "alt": 27.79,
+   "sun_alt": -20.3,
+   "phase": 157.5,
+   "illum": 0.96,
+   "minutes": 186,
+   "ut_mid": "1827-11-01T18:52Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-10-25",
+   "date_julian": "1825-10-13",
+   "lmt_start": "17:26",
+   "lmt_mid": "18:56",
+   "lmt_end": "20:24",
+   "az": 108.3,
+   "alt": 27.08,
+   "sun_alt": -20.1,
+   "phase": 167.9,
+   "illum": 0.99,
+   "minutes": 180,
+   "ut_mid": "1825-10-25T19:02Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-11-02",
+   "date_julian": "1827-10-21",
+   "lmt_start": "17:12",
+   "lmt_mid": "18:54",
+   "lmt_end": "20:34",
+   "az": 105.6,
+   "alt": 25.37,
+   "sun_alt": -21.8,
+   "phase": 169.4,
+   "illum": 0.99,
+   "minutes": 204,
+   "ut_mid": "1827-11-02T19:00Z",
+   "fit": 0.03,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-08-30",
+   "date_julian": "1825-08-18",
+   "lmt_start": "19:34",
+   "lmt_mid": "21:44",
+   "lmt_end": "23:54",
+   "az": 114.0,
+   "alt": 23.69,
+   "sun_alt": -21.6,
+   "phase": 206.6,
+   "illum": 0.95,
+   "minutes": 262,
+   "ut_mid": "1825-08-30T21:50Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-09-28",
+   "date_julian": "1825-09-16",
+   "lmt_start": "18:24",
+   "lmt_mid": "20:20",
+   "lmt_end": "22:16",
+   "az": 99.6,
+   "alt": 22.62,
+   "sun_alt": -23.1,
+   "phase": 198.3,
+   "illum": 0.97,
+   "minutes": 234,
+   "ut_mid": "1825-09-28T20:26Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-01-14",
+   "date_julian": "1827-01-02",
+   "lmt_start": "18:24",
+   "lmt_mid": "20:40",
+   "lmt_end": "22:54",
+   "az": 98.4,
+   "alt": 21.04,
+   "sun_alt": -39.1,
+   "phase": 198.5,
+   "illum": 0.97,
+   "minutes": 272,
+   "ut_mid": "1827-01-14T20:46Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-02-12",
+   "date_julian": "1827-01-31",
+   "lmt_start": "18:32",
+   "lmt_mid": "21:04",
+   "lmt_end": "23:36",
+   "az": 114.3,
+   "alt": 23.08,
+   "sun_alt": -35.6,
+   "phase": 191.4,
+   "illum": 0.99,
+   "minutes": 306,
+   "ut_mid": "1827-02-12T21:10Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-10-06",
+   "date_julian": "1827-09-24",
+   "lmt_start": "18:12",
+   "lmt_mid": "20:22",
+   "lmt_end": "22:32",
+   "az": 96.7,
+   "alt": 20.7,
+   "sun_alt": -26.1,
+   "phase": 201.2,
+   "illum": 0.97,
+   "minutes": 262,
+   "ut_mid": "1827-10-06T20:28Z",
+   "fit": 0.04,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-01-06",
+   "date_julian": "1824-12-25",
+   "lmt_start": "18:44",
+   "lmt_mid": "21:00",
+   "lmt_end": "23:14",
+   "az": 95.4,
+   "alt": 20.83,
+   "sun_alt": -43.3,
+   "phase": 205.6,
+   "illum": 0.95,
+   "minutes": 272,
+   "ut_mid": "1825-01-06T21:06Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-02-04",
+   "date_julian": "1825-01-23",
+   "lmt_start": "19:08",
+   "lmt_mid": "21:44",
+   "lmt_end": "00:20",
+   "az": 115.8,
+   "alt": 23.53,
+   "sun_alt": -42.8,
+   "phase": 200.2,
+   "illum": 0.97,
+   "minutes": 314,
+   "ut_mid": "1825-02-04T21:50Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-02-10",
+   "date_julian": "1827-01-29",
+   "lmt_start": "17:44",
+   "lmt_mid": "19:10",
+   "lmt_end": "20:36",
+   "az": 104.9,
+   "alt": 27.28,
+   "sun_alt": -19.3,
+   "phase": 166.5,
+   "illum": 0.99,
+   "minutes": 174,
+   "ut_mid": "1827-02-10T19:16Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-10-04",
+   "date_julian": "1827-09-22",
+   "lmt_start": "18:12",
+   "lmt_mid": "20:10",
+   "lmt_end": "22:06",
+   "az": 119.6,
+   "alt": 26.32,
+   "sun_alt": -23.8,
+   "phase": 177.0,
+   "illum": 1.0,
+   "minutes": 236,
+   "ut_mid": "1827-10-04T20:16Z",
+   "fit": 0.05,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-09-26",
+   "date_julian": "1825-09-14",
+   "lmt_start": "18:28",
+   "lmt_mid": "20:20",
+   "lmt_end": "22:12",
+   "az": 123.3,
+   "alt": 27.3,
+   "sun_alt": -22.3,
+   "phase": 176.5,
+   "illum": 1.0,
+   "minutes": 226,
+   "ut_mid": "1825-09-26T20:26Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-11-03",
+   "date_julian": "1827-10-22",
+   "lmt_start": "17:10",
+   "lmt_mid": "19:06",
+   "lmt_end": "21:00",
+   "az": 96.1,
+   "alt": 22.61,
+   "sun_alt": -23.9,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 232,
+   "ut_mid": "1827-11-03T19:12Z",
+   "fit": 0.06,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-10-26",
+   "date_julian": "1825-10-14",
+   "lmt_start": "17:24",
+   "lmt_mid": "19:04",
+   "lmt_end": "20:42",
+   "az": 98.2,
+   "alt": 24.84,
+   "sun_alt": -21.6,
+   "phase": 178.8,
+   "illum": 1.0,
+   "minutes": 200,
+   "ut_mid": "1825-10-26T19:10Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-01-13",
+   "date_julian": "1827-01-01",
+   "lmt_start": "17:18",
+   "lmt_mid": "19:30",
+   "lmt_end": "21:40",
+   "az": 91.6,
+   "alt": 20.43,
+   "sun_alt": -28.7,
+   "phase": 186.4,
+   "illum": 1.0,
+   "minutes": 264,
+   "ut_mid": "1827-01-13T19:36Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-03-12",
+   "date_julian": "1827-02-28",
+   "lmt_start": "18:36",
+   "lmt_mid": "22:54",
+   "lmt_end": "03:10",
+   "az": 166.1,
+   "alt": 38.02,
+   "sun_alt": -38.1,
+   "phase": 173.0,
+   "illum": 1.0,
+   "minutes": 516,
+   "ut_mid": "1827-03-12T23:00Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-09-06",
+   "date_julian": "1827-08-25",
+   "lmt_start": "19:18",
+   "lmt_mid": "21:42",
+   "lmt_end": "00:04",
+   "az": 123.6,
+   "alt": 25.59,
+   "sun_alt": -23.9,
+   "phase": 196.7,
+   "illum": 0.98,
+   "minutes": 288,
+   "ut_mid": "1827-09-06T21:48Z",
+   "fit": 0.07,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-02-02",
+   "date_julian": "1825-01-21",
+   "lmt_start": "17:30",
+   "lmt_mid": "19:04",
+   "lmt_end": "20:38",
+   "az": 97.9,
+   "alt": 25.89,
+   "sun_alt": -20.2,
+   "phase": 170.5,
+   "illum": 0.99,
+   "minutes": 190,
+   "ut_mid": "1825-02-02T19:10Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-03-04",
+   "date_julian": "1825-02-20",
+   "lmt_start": "18:24",
+   "lmt_mid": "23:04",
+   "lmt_end": "03:44",
+   "az": 159.8,
+   "alt": 36.43,
+   "sun_alt": -41.4,
+   "phase": 181.0,
+   "illum": 1.0,
+   "minutes": 562,
+   "ut_mid": "1825-03-04T23:10Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-03-11",
+   "date_julian": "1827-02-27",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:48",
+   "lmt_end": "21:00",
+   "az": 125.4,
+   "alt": 31.38,
+   "sun_alt": -17.2,
+   "phase": 158.9,
+   "illum": 0.97,
+   "minutes": 148,
+   "ut_mid": "1827-03-11T19:54Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-12-01",
+   "date_julian": "1827-11-19",
+   "lmt_start": "16:36",
+   "lmt_mid": "18:06",
+   "lmt_end": "19:34",
+   "az": 98.2,
+   "alt": 26.36,
+   "sun_alt": -19.1,
+   "phase": 161.2,
+   "illum": 0.97,
+   "minutes": 180,
+   "ut_mid": "1827-12-01T18:12Z",
+   "fit": 0.08,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-11-23",
+   "date_julian": "1825-11-11",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:56",
+   "lmt_end": "19:10",
+   "az": 98.7,
+   "alt": 28.02,
+   "sun_alt": -16.9,
+   "phase": 158.8,
+   "illum": 0.97,
+   "minutes": 150,
+   "ut_mid": "1825-11-23T18:02Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-11-04",
+   "date_julian": "1827-10-23",
+   "lmt_start": "17:16",
+   "lmt_mid": "19:26",
+   "lmt_end": "21:34",
+   "az": 88.9,
+   "alt": 20.26,
+   "sun_alt": -27.2,
+   "phase": 192.6,
+   "illum": 0.99,
+   "minutes": 260,
+   "ut_mid": "1827-11-04T19:32Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-01-05",
+   "date_julian": "1824-12-24",
+   "lmt_start": "17:20",
+   "lmt_mid": "19:34",
+   "lmt_end": "21:46",
+   "az": 86.5,
+   "alt": 20.16,
+   "sun_alt": -30.6,
+   "phase": 191.2,
+   "illum": 0.99,
+   "minutes": 268,
+   "ut_mid": "1825-01-05T19:40Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-10-27",
+   "date_julian": "1825-10-15",
+   "lmt_start": "17:22",
+   "lmt_mid": "19:16",
+   "lmt_end": "21:08",
+   "az": 89.5,
+   "alt": 22.24,
+   "sun_alt": -23.7,
+   "phase": 189.8,
+   "illum": 0.99,
+   "minutes": 228,
+   "ut_mid": "1825-10-27T19:22Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-12-26",
+   "date_julian": "1825-12-14",
+   "lmt_start": "17:44",
+   "lmt_mid": "19:56",
+   "lmt_end": "22:08",
+   "az": 86.7,
+   "alt": 19.84,
+   "sun_alt": -35.3,
+   "phase": 197.5,
+   "illum": 0.98,
+   "minutes": 266,
+   "ut_mid": "1825-12-26T20:02Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-01-12",
+   "date_julian": "1826-12-31",
+   "lmt_start": "16:56",
+   "lmt_mid": "18:46",
+   "lmt_end": "20:36",
+   "az": 90.6,
+   "alt": 23.06,
+   "sun_alt": -22.1,
+   "phase": 174.7,
+   "illum": 1.0,
+   "minutes": 222,
+   "ut_mid": "1827-01-12T18:52Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-02-14",
+   "date_julian": "1827-02-02",
+   "lmt_start": "19:46",
+   "lmt_mid": "00:30",
+   "lmt_end": "05:12",
+   "az": 157.1,
+   "alt": 34.58,
+   "sun_alt": -50.5,
+   "phase": 205.5,
+   "illum": 0.95,
+   "minutes": 568,
+   "ut_mid": "1827-02-14T00:36Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-10-03",
+   "date_julian": "1827-09-21",
+   "lmt_start": "18:14",
+   "lmt_mid": "22:18",
+   "lmt_end": "02:22",
+   "az": 169.4,
+   "alt": 37.71,
+   "sun_alt": -37.6,
+   "phase": 165.7,
+   "illum": 0.98,
+   "minutes": 490,
+   "ut_mid": "1827-10-03T22:24Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-11-05",
+   "date_julian": "1827-10-24",
+   "lmt_start": "17:54",
+   "lmt_mid": "20:04",
+   "lmt_end": "22:14",
+   "az": 85.8,
+   "alt": 19.88,
+   "sun_alt": -33.0,
+   "phase": 204.1,
+   "illum": 0.96,
+   "minutes": 262,
+   "ut_mid": "1827-11-05T20:10Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-12-02",
+   "date_julian": "1827-11-20",
+   "lmt_start": "16:36",
+   "lmt_mid": "18:24",
+   "lmt_end": "20:10",
+   "az": 91.0,
+   "alt": 23.32,
+   "sun_alt": -21.9,
+   "phase": 172.5,
+   "illum": 1.0,
+   "minutes": 216,
+   "ut_mid": "1827-12-02T18:30Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-12-05",
+   "date_julian": "1827-11-23",
+   "lmt_start": "18:14",
+   "lmt_mid": "20:26",
+   "lmt_end": "22:36",
+   "az": 86.6,
+   "alt": 20.12,
+   "sun_alt": -40.6,
+   "phase": 206.3,
+   "illum": 0.95,
+   "minutes": 264,
+   "ut_mid": "1827-12-05T20:32Z",
+   "fit": 0.1,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-09-25",
+   "date_julian": "1825-09-13",
+   "lmt_start": "18:32",
+   "lmt_mid": "22:30",
+   "lmt_end": "02:26",
+   "az": 172.3,
+   "alt": 36.93,
+   "sun_alt": -35.5,
+   "phase": 166.6,
+   "illum": 0.99,
+   "minutes": 476,
+   "ut_mid": "1825-09-25T22:36Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-12-03",
+   "date_julian": "1827-11-21",
+   "lmt_start": "16:36",
+   "lmt_mid": "18:46",
+   "lmt_end": "20:54",
+   "az": 85.3,
+   "alt": 20.14,
+   "sun_alt": -25.3,
+   "phase": 183.8,
+   "illum": 1.0,
+   "minutes": 260,
+   "ut_mid": "1827-12-03T18:52Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-12-04",
+   "date_julian": "1827-11-22",
+   "lmt_start": "17:22",
+   "lmt_mid": "19:32",
+   "lmt_end": "21:42",
+   "az": 84.8,
+   "alt": 19.84,
+   "sun_alt": -32.4,
+   "phase": 195.1,
+   "illum": 0.98,
+   "minutes": 262,
+   "ut_mid": "1827-12-04T19:38Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-12-30",
+   "date_julian": "1827-12-18",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:52",
+   "az": 98.1,
+   "alt": 29.65,
+   "sun_alt": -15.5,
+   "phase": 152.8,
+   "illum": 0.94,
+   "minutes": 132,
+   "ut_mid": "1827-12-30T17:54Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-12-31",
+   "date_julian": "1827-12-19",
+   "lmt_start": "16:42",
+   "lmt_mid": "18:10",
+   "lmt_end": "19:38",
+   "az": 92.7,
+   "alt": 26.07,
+   "sun_alt": -18.6,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 178,
+   "ut_mid": "1827-12-31T18:16Z",
+   "fit": 0.11,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-11-24",
+   "date_julian": "1825-11-12",
+   "lmt_start": "16:42",
+   "lmt_mid": "18:14",
+   "lmt_end": "19:44",
+   "az": 91.0,
+   "alt": 25.65,
+   "sun_alt": -19.8,
+   "phase": 169.9,
+   "illum": 0.99,
+   "minutes": 184,
+   "ut_mid": "1825-11-24T18:20Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-01-11",
+   "date_julian": "1826-12-30",
+   "lmt_start": "16:56",
+   "lmt_mid": "18:16",
+   "lmt_end": "19:36",
+   "az": 93.1,
+   "alt": 27.12,
+   "sun_alt": -17.8,
+   "phase": 163.3,
+   "illum": 0.98,
+   "minutes": 162,
+   "ut_mid": "1827-01-11T18:22Z",
+   "fit": 0.12,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-10-28",
+   "date_julian": "1825-10-16",
+   "lmt_start": "17:24",
+   "lmt_mid": "19:34",
+   "lmt_end": "21:44",
+   "az": 82.3,
+   "alt": 19.62,
+   "sun_alt": -26.7,
+   "phase": 201.0,
+   "illum": 0.97,
+   "minutes": 262,
+   "ut_mid": "1825-10-28T19:40Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-12-25",
+   "date_julian": "1825-12-13",
+   "lmt_start": "16:38",
+   "lmt_mid": "18:50",
+   "lmt_end": "21:00",
+   "az": 82.4,
+   "alt": 19.88,
+   "sun_alt": -25.3,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 264,
+   "ut_mid": "1825-12-25T18:56Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-03-13",
+   "date_julian": "1827-03-01",
+   "lmt_start": "18:42",
+   "lmt_mid": "23:28",
+   "lmt_end": "04:12",
+   "az": 162.6,
+   "alt": 32.57,
+   "sun_alt": -39.4,
+   "phase": 186.0,
+   "illum": 1.0,
+   "minutes": 572,
+   "ut_mid": "1827-03-13T23:34Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-09-05",
+   "date_julian": "1827-08-24",
+   "lmt_start": "19:20",
+   "lmt_mid": "23:34",
+   "lmt_end": "03:48",
+   "az": 168.6,
+   "alt": 34.87,
+   "sun_alt": -30.1,
+   "phase": 184.9,
+   "illum": 1.0,
+   "minutes": 510,
+   "ut_mid": "1827-09-05T23:40Z",
+   "fit": 0.13,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-01-04",
+   "date_julian": "1824-12-23",
+   "lmt_start": "16:48",
+   "lmt_mid": "18:38",
+   "lmt_end": "20:26",
+   "az": 84.7,
+   "alt": 23.11,
+   "sun_alt": -22.2,
+   "phase": 177.2,
+   "illum": 1.0,
+   "minutes": 220,
+   "ut_mid": "1825-01-04T18:44Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-11-25",
+   "date_julian": "1825-11-13",
+   "lmt_start": "16:40",
+   "lmt_mid": "18:32",
+   "lmt_end": "20:24",
+   "az": 83.9,
+   "alt": 22.25,
+   "sun_alt": -22.6,
+   "phase": 181.2,
+   "illum": 1.0,
+   "minutes": 226,
+   "ut_mid": "1825-11-25T18:38Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-11-26",
+   "date_julian": "1825-11-14",
+   "lmt_start": "16:48",
+   "lmt_mid": "19:00",
+   "lmt_end": "21:12",
+   "az": 79.2,
+   "alt": 19.32,
+   "sun_alt": -27.0,
+   "phase": 192.8,
+   "illum": 0.99,
+   "minutes": 266,
+   "ut_mid": "1825-11-26T19:06Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-11-27",
+   "date_julian": "1825-11-15",
+   "lmt_start": "17:44",
+   "lmt_mid": "19:56",
+   "lmt_end": "22:08",
+   "az": 80.3,
+   "alt": 19.46,
+   "sun_alt": -35.6,
+   "phase": 204.8,
+   "illum": 0.95,
+   "minutes": 266,
+   "ut_mid": "1825-11-27T20:02Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-12-23",
+   "date_julian": "1825-12-11",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:52",
+   "lmt_end": "19:06",
+   "az": 90.3,
+   "alt": 28.03,
+   "sun_alt": -16.7,
+   "phase": 160.9,
+   "illum": 0.97,
+   "minutes": 152,
+   "ut_mid": "1825-12-23T17:58Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-12-24",
+   "date_julian": "1825-12-12",
+   "lmt_start": "16:38",
+   "lmt_mid": "18:18",
+   "lmt_end": "19:58",
+   "az": 85.4,
+   "alt": 24.01,
+   "sun_alt": -20.5,
+   "phase": 172.7,
+   "illum": 1.0,
+   "minutes": 202,
+   "ut_mid": "1825-12-24T18:24Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-04-01",
+   "date_julian": "1825-03-20",
+   "lmt_start": "19:14",
+   "lmt_mid": "22:52",
+   "lmt_end": "02:28",
+   "az": 181.5,
+   "alt": 34.87,
+   "sun_alt": -30.4,
+   "phase": 161.3,
+   "illum": 0.97,
+   "minutes": 436,
+   "ut_mid": "1825-04-01T22:58Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-08-28",
+   "date_julian": "1825-08-16",
+   "lmt_start": "19:40",
+   "lmt_mid": "23:48",
+   "lmt_end": "03:54",
+   "az": 172.1,
+   "alt": 33.68,
+   "sun_alt": -27.5,
+   "phase": 185.5,
+   "illum": 1.0,
+   "minutes": 496,
+   "ut_mid": "1825-08-28T23:54Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-01-03",
+   "date_julian": "1824-12-22",
+   "lmt_start": "16:46",
+   "lmt_mid": "18:02",
+   "lmt_end": "19:16",
+   "az": 87.7,
+   "alt": 27.94,
+   "sun_alt": -16.9,
+   "phase": 163.8,
+   "illum": 0.98,
+   "minutes": 152,
+   "ut_mid": "1825-01-03T18:08Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-03-06",
+   "date_julian": "1825-02-22",
+   "lmt_start": "19:30",
+   "lmt_mid": "00:14",
+   "lmt_end": "04:56",
+   "az": 165.7,
+   "alt": 30.76,
+   "sun_alt": -43.1,
+   "phase": 196.0,
+   "illum": 0.98,
+   "minutes": 568,
+   "ut_mid": "1825-03-06T00:20Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-09-24",
+   "date_julian": "1825-09-12",
+   "lmt_start": "18:34",
+   "lmt_mid": "22:16",
+   "lmt_end": "01:56",
+   "az": 180.7,
+   "alt": 32.52,
+   "sun_alt": -34.1,
+   "phase": 155.4,
+   "illum": 0.95,
+   "minutes": 444,
+   "ut_mid": "1825-09-24T22:22Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-04-10",
+   "date_julian": "1827-03-29",
+   "lmt_start": "19:30",
+   "lmt_mid": "23:14",
+   "lmt_end": "02:58",
+   "az": 182.1,
+   "alt": 31.07,
+   "sun_alt": -28.4,
+   "phase": 166.6,
+   "illum": 0.99,
+   "minutes": 450,
+   "ut_mid": "1827-04-10T23:20Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-08-09",
+   "date_julian": "1827-07-28",
+   "lmt_start": "20:26",
+   "lmt_mid": "00:06",
+   "lmt_end": "03:44",
+   "az": 155.1,
+   "alt": 29.98,
+   "sun_alt": -20.9,
+   "phase": 203.9,
+   "illum": 0.96,
+   "minutes": 440,
+   "ut_mid": "1827-08-09T00:12Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-02-01",
+   "date_julian": "1825-01-20",
+   "lmt_start": "17:28",
+   "lmt_mid": "18:22",
+   "lmt_end": "19:14",
+   "az": 98.2,
+   "alt": 31.38,
+   "sun_alt": -14.1,
+   "phase": 156.4,
+   "illum": 0.96,
+   "minutes": 108,
+   "ut_mid": "1825-02-01T18:28Z",
+   "fit": 0.17,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-08-01",
+   "date_julian": "1825-07-20",
+   "lmt_start": "20:42",
+   "lmt_mid": "00:06",
+   "lmt_end": "03:30",
+   "az": 155.2,
+   "alt": 27.86,
+   "sun_alt": -18.9,
+   "phase": 203.9,
+   "illum": 0.96,
+   "minutes": 410,
+   "ut_mid": "1825-08-01T00:12Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-04-02",
+   "date_julian": "1825-03-21",
+   "lmt_start": "19:16",
+   "lmt_mid": "23:28",
+   "lmt_end": "03:40",
+   "az": 176.4,
+   "alt": 28.7,
+   "sun_alt": -31.6,
+   "phase": 175.9,
+   "illum": 1.0,
+   "minutes": 506,
+   "ut_mid": "1825-04-02T23:34Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-03-15",
+   "date_julian": "1827-03-03",
+   "lmt_start": "20:00",
+   "lmt_mid": "00:38",
+   "lmt_end": "05:16",
+   "az": 168.8,
+   "alt": 28.39,
+   "sun_alt": -39.4,
+   "phase": 199.7,
+   "illum": 0.97,
+   "minutes": 558,
+   "ut_mid": "1827-03-15T00:44Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-09-04",
+   "date_julian": "1827-08-23",
+   "lmt_start": "19:24",
+   "lmt_mid": "23:18",
+   "lmt_end": "03:10",
+   "az": 179.1,
+   "alt": 30.7,
+   "sun_alt": -29.3,
+   "phase": 171.7,
+   "illum": 0.99,
+   "minutes": 468,
+   "ut_mid": "1827-09-04T23:24Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-08-27",
+   "date_julian": "1825-08-15",
+   "lmt_start": "19:42",
+   "lmt_mid": "23:34",
+   "lmt_end": "03:24",
+   "az": 180.4,
+   "alt": 29.28,
+   "sun_alt": -26.9,
+   "phase": 174.2,
+   "illum": 1.0,
+   "minutes": 464,
+   "ut_mid": "1825-08-27T23:40Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-02-09",
+   "date_julian": "1827-01-28",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:28",
+   "az": 105.7,
+   "alt": 31.78,
+   "sun_alt": -14.3,
+   "phase": 154.6,
+   "illum": 0.95,
+   "minutes": 108,
+   "ut_mid": "1827-02-09T18:42Z",
+   "fit": 0.2,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-08-08",
+   "date_julian": "1827-07-27",
+   "lmt_start": "20:28",
+   "lmt_mid": "00:06",
+   "lmt_end": "03:42",
+   "az": 170.3,
+   "alt": 27.7,
+   "sun_alt": -20.6,
+   "phase": 190.5,
+   "illum": 0.99,
+   "minutes": 436,
+   "ut_mid": "1827-08-08T00:12Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-04-11",
+   "date_julian": "1827-03-30",
+   "lmt_start": "19:32",
+   "lmt_mid": "23:48",
+   "lmt_end": "04:02",
+   "az": 177.0,
+   "alt": 26.37,
+   "sun_alt": -28.8,
+   "phase": 180.3,
+   "illum": 1.0,
+   "minutes": 512,
+   "ut_mid": "1827-04-11T23:54Z",
+   "fit": 0.23,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-07-31",
+   "date_julian": "1825-07-19",
+   "lmt_start": "20:44",
+   "lmt_mid": "00:06",
+   "lmt_end": "03:28",
+   "az": 167.7,
+   "alt": 25.45,
+   "sun_alt": -18.6,
+   "phase": 192.6,
+   "illum": 0.99,
+   "minutes": 406,
+   "ut_mid": "1825-07-31T00:12Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-09-03",
+   "date_julian": "1827-08-22",
+   "lmt_start": "19:26",
+   "lmt_mid": "22:58",
+   "lmt_end": "02:28",
+   "az": 188.0,
+   "alt": 25.94,
+   "sun_alt": -28.1,
+   "phase": 158.1,
+   "illum": 0.96,
+   "minutes": 424,
+   "ut_mid": "1827-09-03T23:04Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-08-26",
+   "date_julian": "1825-08-14",
+   "lmt_start": "19:44",
+   "lmt_mid": "23:18",
+   "lmt_end": "02:52",
+   "az": 187.7,
+   "alt": 24.56,
+   "sun_alt": -26.2,
+   "phase": 162.8,
+   "illum": 0.98,
+   "minutes": 430,
+   "ut_mid": "1825-08-26T23:24Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-04-04",
+   "date_julian": "1825-03-23",
+   "lmt_start": "19:52",
+   "lmt_mid": "00:20",
+   "lmt_end": "04:48",
+   "az": 175.6,
+   "alt": 23.05,
+   "sun_alt": -31.6,
+   "phase": 190.6,
+   "illum": 0.99,
+   "minutes": 538,
+   "ut_mid": "1825-04-04T00:26Z",
+   "fit": 0.27,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-08-07",
+   "date_julian": "1827-07-26",
+   "lmt_start": "20:30",
+   "lmt_mid": "00:06",
+   "lmt_end": "03:40",
+   "az": 185.1,
+   "alt": 23.78,
+   "sun_alt": -20.4,
+   "phase": 176.8,
+   "illum": 1.0,
+   "minutes": 432,
+   "ut_mid": "1827-08-07T00:12Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-04-13",
+   "date_julian": "1827-04-01",
+   "lmt_start": "20:16",
+   "lmt_mid": "00:22",
+   "lmt_end": "04:28",
+   "az": 171.6,
+   "alt": 21.96,
+   "sun_alt": -28.3,
+   "phase": 194.2,
+   "illum": 0.98,
+   "minutes": 494,
+   "ut_mid": "1827-04-13T00:28Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-07-30",
+   "date_julian": "1825-07-18",
+   "lmt_start": "20:46",
+   "lmt_mid": "00:06",
+   "lmt_end": "03:26",
+   "az": 179.9,
+   "alt": 22.02,
+   "sun_alt": -18.4,
+   "phase": 181.0,
+   "illum": 1.0,
+   "minutes": 402,
+   "ut_mid": "1825-07-30T00:12Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-07-10",
+   "date_julian": "1827-06-28",
+   "lmt_start": "21:16",
+   "lmt_mid": "00:06",
+   "lmt_end": "02:54",
+   "az": 164.9,
+   "alt": 20.66,
+   "sun_alt": -14.7,
+   "phase": 195.1,
+   "illum": 0.98,
+   "minutes": 340,
+   "ut_mid": "1827-07-10T00:12Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-05-01",
+   "date_julian": "1825-04-19",
+   "lmt_start": "20:10",
+   "lmt_mid": "23:54",
+   "lmt_end": "03:36",
+   "az": 189.3,
+   "alt": 20.19,
+   "sun_alt": -21.9,
+   "phase": 171.4,
+   "illum": 0.99,
+   "minutes": 448,
+   "ut_mid": "1825-05-02T00:00Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-05-10",
+   "date_julian": "1827-04-28",
+   "lmt_start": "20:28",
+   "lmt_mid": "23:56",
+   "lmt_end": "03:24",
+   "az": 185.0,
+   "alt": 20.34,
+   "sun_alt": -19.5,
+   "phase": 175.1,
+   "illum": 1.0,
+   "minutes": 418,
+   "ut_mid": "1827-05-11T00:02Z",
+   "fit": 0.31,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-04-30",
+   "date_julian": "1825-04-18",
+   "lmt_start": "20:08",
+   "lmt_mid": "23:18",
+   "lmt_end": "02:26",
+   "az": 195.1,
+   "alt": 24.48,
+   "sun_alt": -21.7,
+   "phase": 157.1,
+   "illum": 0.96,
+   "minutes": 380,
+   "ut_mid": "1825-04-30T23:24Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-05-09",
+   "date_julian": "1827-04-27",
+   "lmt_start": "20:26",
+   "lmt_mid": "23:38",
+   "lmt_end": "02:48",
+   "az": 195.4,
+   "alt": 22.9,
+   "sun_alt": -19.6,
+   "phase": 161.2,
+   "illum": 0.97,
+   "minutes": 384,
+   "ut_mid": "1827-05-09T23:44Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-08-05",
+   "date_julian": "1827-07-24",
+   "lmt_start": "20:32",
+   "lmt_mid": "23:50",
+   "lmt_end": "03:06",
+   "az": 195.2,
+   "alt": 19.2,
+   "sun_alt": -20.0,
+   "phase": 162.7,
+   "illum": 0.98,
+   "minutes": 396,
+   "ut_mid": "1827-08-05T23:56Z",
+   "fit": 0.33,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-07-02",
+   "date_julian": "1825-06-20",
+   "lmt_start": "21:22",
+   "lmt_mid": "00:04",
+   "lmt_end": "02:46",
+   "az": 160.3,
+   "alt": 17.47,
+   "sun_alt": -13.9,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 326,
+   "ut_mid": "1825-07-02T00:10Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-04-05",
+   "date_julian": "1825-03-24",
+   "lmt_start": "21:20",
+   "lmt_mid": "01:04",
+   "lmt_end": "04:46",
+   "az": 172.6,
+   "alt": 18.28,
+   "sun_alt": -29.8,
+   "phase": 205.0,
+   "illum": 0.95,
+   "minutes": 448,
+   "ut_mid": "1825-04-05T01:10Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-07-09",
+   "date_julian": "1827-06-27",
+   "lmt_start": "21:18",
+   "lmt_mid": "00:06",
+   "lmt_end": "02:52",
+   "az": 179.9,
+   "alt": 18.83,
+   "sun_alt": -14.5,
+   "phase": 181.0,
+   "illum": 1.0,
+   "minutes": 336,
+   "ut_mid": "1827-07-09T00:12Z",
+   "fit": 0.35,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-07-29",
+   "date_julian": "1825-07-17",
+   "lmt_start": "20:48",
+   "lmt_mid": "00:06",
+   "lmt_end": "03:24",
+   "az": 191.7,
+   "alt": 17.72,
+   "sun_alt": -18.2,
+   "phase": 169.3,
+   "illum": 0.99,
+   "minutes": 398,
+   "ut_mid": "1825-07-29T00:12Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-05-11",
+   "date_julian": "1827-04-29",
+   "lmt_start": "20:30",
+   "lmt_mid": "23:56",
+   "lmt_end": "03:22",
+   "az": 170.2,
+   "alt": 17.44,
+   "sun_alt": -19.2,
+   "phase": 189.2,
+   "illum": 0.99,
+   "minutes": 414,
+   "ut_mid": "1827-05-12T00:02Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-06-08",
+   "date_julian": "1827-05-27",
+   "lmt_start": "21:14",
+   "lmt_mid": "23:58",
+   "lmt_end": "02:42",
+   "az": 189.4,
+   "alt": 16.62,
+   "sun_alt": -14.2,
+   "phase": 170.6,
+   "illum": 0.99,
+   "minutes": 330,
+   "ut_mid": "1827-06-09T00:04Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-06-11",
+   "date_julian": "1827-05-30",
+   "lmt_start": "21:22",
+   "lmt_mid": "00:02",
+   "lmt_end": "02:42",
+   "az": 160.4,
+   "alt": 15.64,
+   "sun_alt": -14.0,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 322,
+   "ut_mid": "1827-06-11T00:08Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-05-02",
+   "date_julian": "1825-04-20",
+   "lmt_start": "20:14",
+   "lmt_mid": "23:58",
+   "lmt_end": "03:40",
+   "az": 176.0,
+   "alt": 16.77,
+   "sun_alt": -21.6,
+   "phase": 185.2,
+   "illum": 1.0,
+   "minutes": 448,
+   "ut_mid": "1825-05-03T00:04Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-05-13",
+   "date_julian": "1827-05-01",
+   "lmt_start": "21:42",
+   "lmt_mid": "00:32",
+   "lmt_end": "03:20",
+   "az": 164.2,
+   "alt": 15.38,
+   "sun_alt": -18.5,
+   "phase": 203.6,
+   "illum": 0.96,
+   "minutes": 340,
+   "ut_mid": "1827-05-13T00:38Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-06-10",
+   "date_julian": "1827-05-29",
+   "lmt_start": "21:16",
+   "lmt_mid": "00:00",
+   "lmt_end": "02:42",
+   "az": 174.8,
+   "alt": 16.52,
+   "sun_alt": -14.1,
+   "phase": 184.9,
+   "illum": 1.0,
+   "minutes": 328,
+   "ut_mid": "1827-06-10T00:06Z",
+   "fit": 0.38,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-07-01",
+   "date_julian": "1825-06-19",
+   "lmt_start": "21:22",
+   "lmt_mid": "00:04",
+   "lmt_end": "02:44",
+   "az": 172.9,
+   "alt": 16.16,
+   "sun_alt": -13.9,
+   "phase": 187.2,
+   "illum": 1.0,
+   "minutes": 324,
+   "ut_mid": "1825-07-01T00:10Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-07-08",
+   "date_julian": "1827-06-26",
+   "lmt_start": "21:18",
+   "lmt_mid": "00:04",
+   "lmt_end": "02:50",
+   "az": 194.2,
+   "alt": 15.98,
+   "sun_alt": -14.4,
+   "phase": 166.7,
+   "illum": 0.99,
+   "minutes": 334,
+   "ut_mid": "1827-07-08T00:10Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-05-30",
+   "date_julian": "1825-05-18",
+   "lmt_start": "21:04",
+   "lmt_mid": "23:54",
+   "lmt_end": "02:42",
+   "az": 193.0,
+   "alt": 14.31,
+   "sun_alt": -15.2,
+   "phase": 166.9,
+   "illum": 0.99,
+   "minutes": 340,
+   "ut_mid": "1825-05-31T00:00Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-07-27",
+   "date_julian": "1825-07-15",
+   "lmt_start": "20:50",
+   "lmt_mid": "23:34",
+   "lmt_end": "02:16",
+   "az": 195.8,
+   "alt": 14.28,
+   "sun_alt": -17.6,
+   "phase": 157.1,
+   "illum": 0.96,
+   "minutes": 328,
+   "ut_mid": "1825-07-27T23:40Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-06-03",
+   "date_julian": "1825-05-22",
+   "lmt_start": "22:10",
+   "lmt_mid": "00:30",
+   "lmt_end": "02:48",
+   "az": 161.1,
+   "alt": 13.05,
+   "sun_alt": -14.5,
+   "phase": 205.8,
+   "illum": 0.95,
+   "minutes": 280,
+   "ut_mid": "1825-06-03T00:36Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-05-04",
+   "date_julian": "1825-04-22",
+   "lmt_start": "21:34",
+   "lmt_mid": "00:36",
+   "lmt_end": "03:38",
+   "az": 171.2,
+   "alt": 13.96,
+   "sun_alt": -20.7,
+   "phase": 199.1,
+   "illum": 0.97,
+   "minutes": 366,
+   "ut_mid": "1825-05-04T00:42Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-06-30",
+   "date_julian": "1825-06-18",
+   "lmt_start": "21:22",
+   "lmt_mid": "00:04",
+   "lmt_end": "02:44",
+   "az": 185.6,
+   "alt": 14.19,
+   "sun_alt": -13.8,
+   "phase": 174.9,
+   "illum": 1.0,
+   "minutes": 324,
+   "ut_mid": "1825-06-30T00:10Z",
+   "fit": 0.43,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-05-31",
+   "date_julian": "1825-05-19",
+   "lmt_start": "21:04",
+   "lmt_mid": "23:58",
+   "lmt_end": "02:50",
+   "az": 180.2,
+   "alt": 13.73,
+   "sun_alt": -15.1,
+   "phase": 180.1,
+   "illum": 1.0,
+   "minutes": 348,
+   "ut_mid": "1825-06-01T00:04Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-06-02",
+   "date_julian": "1825-05-21",
+   "lmt_start": "21:24",
+   "lmt_mid": "00:06",
+   "lmt_end": "02:48",
+   "az": 168.7,
+   "alt": 12.96,
+   "sun_alt": -14.9,
+   "phase": 193.0,
+   "illum": 0.99,
+   "minutes": 326,
+   "ut_mid": "1825-06-02T00:12Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-06-28",
+   "date_julian": "1825-06-16",
+   "lmt_start": "21:24",
+   "lmt_mid": "23:50",
+   "lmt_end": "02:14",
+   "az": 195.2,
+   "alt": 12.23,
+   "sun_alt": -13.7,
+   "phase": 162.2,
+   "illum": 0.98,
+   "minutes": 292,
+   "ut_mid": "1825-06-28T23:56Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-06-07",
+   "date_julian": "1827-05-26",
+   "lmt_start": "21:14",
+   "lmt_mid": "23:52",
+   "lmt_end": "02:28",
+   "az": 202.9,
+   "alt": 16.16,
+   "sun_alt": -14.3,
+   "phase": 156.5,
+   "illum": 0.96,
+   "minutes": 316,
+   "ut_mid": "1827-06-07T23:58Z",
+   "fit": 0.46,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-05-29",
+   "date_julian": "1825-05-17",
+   "lmt_start": "21:18",
+   "lmt_mid": "23:42",
+   "lmt_end": "02:04",
+   "az": 204.3,
+   "alt": 15.02,
+   "sun_alt": -15.3,
+   "phase": 153.4,
+   "illum": 0.95,
+   "minutes": 288,
+   "ut_mid": "1825-05-29T23:48Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-01-10",
+   "date_julian": "1826-12-29",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:44",
+   "az": 101.7,
+   "alt": 34.27,
+   "sun_alt": -17.4,
+   "phase": 152.3,
+   "illum": 0.94,
+   "minutes": 66,
+   "ut_mid": "1827-01-10T18:18Z",
+   "fit": 0.5,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-10-02",
+   "date_julian": "1827-09-20",
+   "lmt_start": "20:32",
+   "lmt_mid": "23:08",
+   "lmt_end": "01:44",
+   "az": 198.8,
+   "alt": 32.17,
+   "sun_alt": -40.0,
+   "phase": 153.4,
+   "illum": 0.95,
+   "minutes": 314,
+   "ut_mid": "1827-10-02T23:14Z",
+   "fit": 0.53,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-04-09",
+   "date_julian": "1827-03-28",
+   "lmt_start": "20:16",
+   "lmt_mid": "23:06",
+   "lmt_end": "01:54",
+   "az": 195.0,
+   "alt": 34.92,
+   "sun_alt": -28.4,
+   "phase": 153.5,
+   "illum": 0.95,
+   "minutes": 340,
+   "ut_mid": "1827-04-09T23:12Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-07-07",
+   "date_julian": "1827-06-25",
+   "lmt_start": "23:16",
+   "lmt_mid": "00:38",
+   "lmt_end": "01:58",
+   "az": 215.7,
+   "alt": 9.67,
+   "sun_alt": -14.0,
+   "phase": 152.8,
+   "illum": 0.94,
+   "minutes": 164,
+   "ut_mid": "1827-07-07T00:44Z",
+   "fit": 0.7,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-02-05",
+   "date_julian": "1825-01-24",
+   "lmt_start": "02:38",
+   "lmt_mid": "03:50",
+   "lmt_end": "05:00",
+   "az": 220.8,
+   "alt": 33.1,
+   "sun_alt": -33.9,
+   "phase": 203.8,
+   "illum": 0.96,
+   "minutes": 144,
+   "ut_mid": "1825-02-05T03:56Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-02-13",
+   "date_julian": "1827-02-01",
+   "lmt_start": "02:14",
+   "lmt_mid": "03:20",
+   "lmt_end": "04:24",
+   "az": 222.6,
+   "alt": 33.27,
+   "sun_alt": -36.2,
+   "phase": 194.6,
+   "illum": 0.98,
+   "minutes": 132,
+   "ut_mid": "1827-02-13T03:26Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-09-07",
+   "date_julian": "1827-08-26",
+   "lmt_start": "02:06",
+   "lmt_mid": "03:16",
+   "lmt_end": "04:26",
+   "az": 220.6,
+   "alt": 33.8,
+   "sun_alt": -17.3,
+   "phase": 199.7,
+   "illum": 0.97,
+   "minutes": 142,
+   "ut_mid": "1827-09-07T03:22Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-01-15",
+   "date_julian": "1827-01-03",
+   "lmt_start": "03:58",
+   "lmt_mid": "04:16",
+   "lmt_end": "04:34",
+   "az": 233.3,
+   "alt": 36.74,
+   "sun_alt": -33.5,
+   "phase": 202.2,
+   "illum": 0.96,
+   "minutes": 38,
+   "ut_mid": "1827-01-15T04:22Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1825-09-29",
+   "date_julian": "1825-09-17",
+   "lmt_start": "03:52",
+   "lmt_mid": "03:56",
+   "lmt_end": "03:58",
+   "az": 237.4,
+   "alt": 38.21,
+   "sun_alt": -18.3,
+   "phase": 201.7,
+   "illum": 0.96,
+   "minutes": 8,
+   "ut_mid": "1825-09-29T04:02Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  },
+  {
+   "date": "1827-10-07",
+   "date_julian": "1827-09-25",
+   "lmt_start": "04:08",
+   "lmt_mid": "04:12",
+   "lmt_end": "04:16",
+   "az": 237.1,
+   "alt": 38.32,
+   "sun_alt": -18.1,
+   "phase": 205.0,
+   "illum": 0.95,
+   "minutes": 10,
+   "ut_mid": "1827-10-07T04:18Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 179,
+  "expected_by_chance": 174.69,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 3.0,
+ "confidence": "undatable"
+}

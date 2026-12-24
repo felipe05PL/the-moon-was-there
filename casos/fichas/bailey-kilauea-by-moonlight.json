@@ -1,0 +1,86 @@
+{
+ "id": "bailey-kilauea-by-moonlight",
+ "wikidata": "Q131312453",
+ "title": "Kīlauea by Moonlight",
+ "artist": "Edward Bailey",
+ "year_text": "1901",
+ "museum": "Bailey House Museum",
+ "page_url": "https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_by_Moonlight_by_Edward_Bailey,_1901,_Bailey_House_Museum.jpg",
+ "image": {
+  "local": "datos/img/1280/53/Q131312453.jpg",
+  "commons_file": "Kīlauea by Moonlight by Edward Bailey, 1901, Bailey House Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kīlauea_by_Moonlight_by_Edward_Bailey,_1901,_Bailey_House_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "Bailey House Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Painted in 1901 by an artist aged 87 who had retired to California in 1885. The view of a moonlit sea beyond Kilauea's fires looks like a composed memory, not one observed night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "White full disc about 8-9 deg up (assumed field of view) among dark cloud, with a glitter path on a distant sea; crater fires below."
+ },
+ "source_batch": "R16-pacifico-america",
+ "site": {
+  "place": null,
+  "certainty": "weak",
+  "how_identified": null,
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   944
+  ],
+  "target": {
+   "x": 396.0,
+   "y": 213.0
+  },
+  "horizon_y": 368.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": null,
+  "end": "1885-12-31",
+  "why": "Bailey retired to California in 1885; the canvas is dated 1901, so it was not painted before the scene. No documented night at Kilauea found.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Edward_Bailey",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Canvas dated 1901, long after Bailey left Hawaii in 1885",
+   "source": "https://en.wikipedia.org/wiki/Edward_Bailey",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No record found of Bailey at Kilauea",
+  "Viewpoint and direction cannot be measured",
+  "Image is a small book reproduction"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Edward_Bailey",
+   "what_it_supports": "life dates, move to California 1885"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:K%C4%ABlauea_by_Moonlight_by_Edward_Bailey,_1901,_Bailey_House_Museum.jpg",
+   "what_it_supports": "date 1901, collection, reproduced from Wright et al. 1992"
+  }
+ ],
+ "why_undatable": "Bailey painted the volcano in 1901, sixteen years after he had left Hawaii for California. It is a memory.",
+ "artist_dates": "1814-1903",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

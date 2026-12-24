@@ -1,0 +1,879 @@
+{
+ "id": "trevithick-auckland-harbour-by-moonlight-from-the",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": -36.8297,
+  "lon": 174.8076,
+  "start": "1880-01-01",
+  "end": "1881-04-06",
+  "body": "moon",
+  "az": 93.3,
+  "az_tol": 21.97293790097265,
+  "alt": [
+   -0.5,
+   26.664780248263682
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 93.3,
+  "alt": 3.4,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.0,
+  "scale_px_per_deg": 89.69,
+  "field_of_view_deg": 14.2,
+  "residuals_deg": [
+   0.0,
+   -0.0
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 37,
+ "n_after_clues": 37,
+ "lunations": [
+  [
+   "1880-01-28",
+   "1880-01-29"
+  ],
+  [
+   "1880-02-26",
+   "1880-02-27"
+  ],
+  [
+   "1880-03-25",
+   "1880-03-26",
+   "1880-03-27",
+   "1880-03-28"
+  ],
+  [
+   "1880-04-23",
+   "1880-04-24",
+   "1880-04-25",
+   "1880-04-26"
+  ],
+  [
+   "1880-05-23",
+   "1880-05-24",
+   "1880-05-25"
+  ],
+  [
+   "1880-06-21",
+   "1880-06-22",
+   "1880-06-23",
+   "1880-06-24"
+  ],
+  [
+   "1880-07-20",
+   "1880-07-21",
+   "1880-07-22",
+   "1880-07-23"
+  ],
+  [
+   "1880-08-19",
+   "1880-08-20",
+   "1880-08-21",
+   "1880-08-22"
+  ],
+  [
+   "1880-09-17",
+   "1880-09-18",
+   "1880-09-19",
+   "1880-09-20"
+  ],
+  [
+   "1881-01-17"
+  ],
+  [
+   "1881-02-15",
+   "1881-02-16"
+  ],
+  [
+   "1881-03-15",
+   "1881-03-16",
+   "1881-03-17"
+  ]
+ ],
+ "runs": [
+  [
+   "1880-01-28",
+   "1880-01-29",
+   2
+  ],
+  [
+   "1880-02-26",
+   "1880-02-27",
+   2
+  ],
+  [
+   "1880-03-25",
+   "1880-03-28",
+   4
+  ],
+  [
+   "1880-04-23",
+   "1880-04-26",
+   4
+  ],
+  [
+   "1880-05-23",
+   "1880-05-25",
+   3
+  ],
+  [
+   "1880-06-21",
+   "1880-06-24",
+   4
+  ],
+  [
+   "1880-07-20",
+   "1880-07-23",
+   4
+  ],
+  [
+   "1880-08-19",
+   "1880-08-22",
+   4
+  ],
+  [
+   "1880-09-17",
+   "1880-09-20",
+   4
+  ],
+  [
+   "1881-01-17",
+   "1881-01-17",
+   1
+  ],
+  [
+   "1881-02-15",
+   "1881-02-16",
+   2
+  ],
+  [
+   "1881-03-15",
+   "1881-03-17",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1880-07-23",
+   "date_julian": "1880-07-11",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:58",
+   "lmt_end": "21:10",
+   "az": 93.7,
+   "alt": 12.66,
+   "sun_alt": -33.5,
+   "phase": 200.2,
+   "illum": 0.97,
+   "minutes": 146,
+   "ut_mid": "1880-07-23T08:18Z",
+   "fit": 0.01,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-03-27",
+   "date_julian": "1880-03-15",
+   "lmt_start": "18:32",
+   "lmt_mid": "19:26",
+   "lmt_end": "20:20",
+   "az": 91.8,
+   "alt": 15.95,
+   "sun_alt": -17.2,
+   "phase": 190.3,
+   "illum": 0.99,
+   "minutes": 110,
+   "ut_mid": "1880-03-27T07:46Z",
+   "fit": 0.02,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-03-17",
+   "date_julian": "1881-03-05",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:52",
+   "az": 90.8,
+   "alt": 14.36,
+   "sun_alt": -18.8,
+   "phase": 196.8,
+   "illum": 0.98,
+   "minutes": 128,
+   "ut_mid": "1881-03-17T08:10Z",
+   "fit": 0.05,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-08-20",
+   "date_julian": "1880-08-08",
+   "lmt_start": "18:00",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:58",
+   "az": 87.8,
+   "alt": 15.58,
+   "sun_alt": -18.1,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 120,
+   "ut_mid": "1880-08-20T07:20Z",
+   "fit": 0.12,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-04-24",
+   "date_julian": "1880-04-12",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:50",
+   "az": 91.8,
+   "alt": 20.86,
+   "sun_alt": -11.9,
+   "phase": 170.7,
+   "illum": 0.99,
+   "minutes": 58,
+   "ut_mid": "1880-04-24T06:42Z",
+   "fit": 0.17,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-07-22",
+   "date_julian": "1880-07-10",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:50",
+   "lmt_end": "20:00",
+   "az": 100.1,
+   "alt": 13.17,
+   "sun_alt": -20.0,
+   "phase": 185.9,
+   "illum": 1.0,
+   "minutes": 144,
+   "ut_mid": "1880-07-22T07:10Z",
+   "fit": 0.22,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-03-28",
+   "date_julian": "1880-03-16",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:58",
+   "az": 100.7,
+   "alt": 12.79,
+   "sun_alt": -21.9,
+   "phase": 204.0,
+   "illum": 0.96,
+   "minutes": 144,
+   "ut_mid": "1880-03-28T08:08Z",
+   "fit": 0.23,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-03-16",
+   "date_julian": "1881-03-04",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:22",
+   "az": 81.9,
+   "alt": 17.62,
+   "sun_alt": -15.7,
+   "phase": 184.6,
+   "illum": 1.0,
+   "minutes": 96,
+   "ut_mid": "1881-03-16T07:56Z",
+   "fit": 0.25,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-03-26",
+   "date_julian": "1880-03-14",
+   "lmt_start": "18:32",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:48",
+   "az": 81.7,
+   "alt": 19.3,
+   "sun_alt": -13.7,
+   "phase": 176.7,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1880-03-26T07:30Z",
+   "fit": 0.27,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-06-24",
+   "date_julian": "1880-06-12",
+   "lmt_start": "18:46",
+   "lmt_mid": "20:00",
+   "lmt_end": "21:14",
+   "az": 103.4,
+   "alt": 12.51,
+   "sun_alt": -36.4,
+   "phase": 205.0,
+   "illum": 0.95,
+   "minutes": 150,
+   "ut_mid": "1880-06-24T08:20Z",
+   "fit": 0.31,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-08-19",
+   "date_julian": "1880-08-07",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:48",
+   "az": 90.2,
+   "alt": 21.94,
+   "sun_alt": -11.1,
+   "phase": 167.3,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1880-08-19T06:44Z",
+   "fit": 0.31,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-04-25",
+   "date_julian": "1880-04-13",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:34",
+   "az": 100.8,
+   "alt": 16.79,
+   "sun_alt": -16.6,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 104,
+   "ut_mid": "1880-04-25T07:04Z",
+   "fit": 0.33,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-02-27",
+   "date_julian": "1880-02-15",
+   "lmt_start": "19:14",
+   "lmt_mid": "20:16",
+   "lmt_end": "21:18",
+   "az": 81.2,
+   "alt": 14.35,
+   "sun_alt": -17.9,
+   "phase": 196.5,
+   "illum": 0.98,
+   "minutes": 126,
+   "ut_mid": "1880-02-27T08:36Z",
+   "fit": 0.35,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-08-21",
+   "date_julian": "1880-08-09",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:52",
+   "lmt_end": "21:00",
+   "az": 82.5,
+   "alt": 12.51,
+   "sun_alt": -28.5,
+   "phase": 194.8,
+   "illum": 0.98,
+   "minutes": 140,
+   "ut_mid": "1880-08-21T08:12Z",
+   "fit": 0.35,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-02-16",
+   "date_julian": "1881-02-04",
+   "lmt_start": "19:30",
+   "lmt_mid": "20:36",
+   "lmt_end": "21:42",
+   "az": 82.1,
+   "alt": 11.95,
+   "sun_alt": -18.6,
+   "phase": 204.0,
+   "illum": 0.96,
+   "minutes": 134,
+   "ut_mid": "1881-02-16T08:56Z",
+   "fit": 0.38,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-07-21",
+   "date_julian": "1880-07-09",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:48",
+   "az": 100.8,
+   "alt": 19.87,
+   "sun_alt": -13.0,
+   "phase": 171.6,
+   "illum": 0.99,
+   "minutes": 72,
+   "ut_mid": "1880-07-21T06:34Z",
+   "fit": 0.39,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-05-23",
+   "date_julian": "1880-05-11",
+   "lmt_start": "17:28",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:10",
+   "az": 99.2,
+   "alt": 22.7,
+   "sun_alt": -10.4,
+   "phase": 165.5,
+   "illum": 0.98,
+   "minutes": 44,
+   "ut_mid": "1880-05-23T06:10Z",
+   "fit": 0.4,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-06-23",
+   "date_julian": "1880-06-11",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:58",
+   "lmt_end": "20:02",
+   "az": 106.7,
+   "alt": 14.37,
+   "sun_alt": -24.1,
+   "phase": 190.4,
+   "illum": 0.99,
+   "minutes": 130,
+   "ut_mid": "1880-06-23T07:18Z",
+   "fit": 0.46,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-04-26",
+   "date_julian": "1880-04-14",
+   "lmt_start": "18:18",
+   "lmt_mid": "19:22",
+   "lmt_end": "20:26",
+   "az": 106.9,
+   "alt": 14.48,
+   "sun_alt": -24.5,
+   "phase": 199.2,
+   "illum": 0.97,
+   "minutes": 130,
+   "ut_mid": "1880-04-26T07:42Z",
+   "fit": 0.47,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-05-24",
+   "date_julian": "1880-05-12",
+   "lmt_start": "17:28",
+   "lmt_mid": "18:18",
+   "lmt_end": "19:06",
+   "az": 106.2,
+   "alt": 17.53,
+   "sun_alt": -15.9,
+   "phase": 180.0,
+   "illum": 1.0,
+   "minutes": 100,
+   "ut_mid": "1880-05-24T06:38Z",
+   "fit": 0.52,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-06-22",
+   "date_julian": "1880-06-10",
+   "lmt_start": "17:24",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:52",
+   "az": 106.6,
+   "alt": 18.15,
+   "sun_alt": -14.4,
+   "phase": 175.7,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1880-06-22T06:28Z",
+   "fit": 0.54,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-05-25",
+   "date_julian": "1880-05-13",
+   "lmt_start": "18:20",
+   "lmt_mid": "19:16",
+   "lmt_end": "20:10",
+   "az": 108.0,
+   "alt": 16.63,
+   "sun_alt": -27.5,
+   "phase": 194.8,
+   "illum": 0.98,
+   "minutes": 112,
+   "ut_mid": "1880-05-25T07:36Z",
+   "fit": 0.55,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-09-18",
+   "date_julian": "1880-09-06",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:22",
+   "az": 76.5,
+   "alt": 14.7,
+   "sun_alt": -12.0,
+   "phase": 175.6,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1880-09-18T07:12Z",
+   "fit": 0.55,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-08-22",
+   "date_julian": "1880-08-10",
+   "lmt_start": "19:48",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:30",
+   "az": 82.3,
+   "alt": 3.43,
+   "sun_alt": -31.9,
+   "phase": 207.8,
+   "illum": 0.94,
+   "minutes": 44,
+   "ut_mid": "1880-08-22T08:30Z",
+   "fit": 0.58,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-02-15",
+   "date_julian": "1881-02-03",
+   "lmt_start": "19:28",
+   "lmt_mid": "20:02",
+   "lmt_end": "20:34",
+   "az": 76.6,
+   "alt": 10.54,
+   "sun_alt": -12.3,
+   "phase": 192.2,
+   "illum": 0.99,
+   "minutes": 68,
+   "ut_mid": "1881-02-15T08:22Z",
+   "fit": 0.58,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-06-21",
+   "date_julian": "1880-06-09",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:36",
+   "lmt_end": "17:46",
+   "az": 102.5,
+   "alt": 24.48,
+   "sun_alt": -8.4,
+   "phase": 161.1,
+   "illum": 0.97,
+   "minutes": 24,
+   "ut_mid": "1880-06-21T05:56Z",
+   "fit": 0.67,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-02-26",
+   "date_julian": "1880-02-14",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:00",
+   "az": 75.0,
+   "alt": 12.39,
+   "sun_alt": -10.6,
+   "phase": 183.5,
+   "illum": 1.0,
+   "minutes": 46,
+   "ut_mid": "1880-02-26T07:58Z",
+   "fit": 0.68,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-09-17",
+   "date_julian": "1880-09-05",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:36",
+   "lmt_end": "18:48",
+   "az": 76.1,
+   "alt": 24.3,
+   "sun_alt": -9.0,
+   "phase": 162.6,
+   "illum": 0.98,
+   "minutes": 28,
+   "ut_mid": "1880-09-17T06:56Z",
+   "fit": 0.68,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-04-23",
+   "date_julian": "1880-04-11",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:14",
+   "az": 81.7,
+   "alt": 24.45,
+   "sun_alt": -8.1,
+   "phase": 156.9,
+   "illum": 0.96,
+   "minutes": 22,
+   "ut_mid": "1880-04-23T06:24Z",
+   "fit": 0.69,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-09-19",
+   "date_julian": "1880-09-07",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:42",
+   "az": 76.9,
+   "alt": 5.45,
+   "sun_alt": -15.1,
+   "phase": 188.4,
+   "illum": 0.99,
+   "minutes": 70,
+   "ut_mid": "1880-09-19T07:28Z",
+   "fit": 0.69,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-03-15",
+   "date_julian": "1881-03-03",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:30",
+   "az": 74.8,
+   "alt": 17.93,
+   "sun_alt": -10.3,
+   "phase": 172.6,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1881-03-15T07:30Z",
+   "fit": 0.7,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-29",
+   "date_julian": "1880-01-17",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:32",
+   "lmt_end": "21:04",
+   "az": 76.2,
+   "alt": 5.42,
+   "sun_alt": -13.8,
+   "phase": 203.1,
+   "illum": 0.96,
+   "minutes": 66,
+   "ut_mid": "1880-01-29T08:52Z",
+   "fit": 0.71,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-03-25",
+   "date_julian": "1880-03-13",
+   "lmt_start": "18:34",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:54",
+   "az": 73.1,
+   "alt": 19.86,
+   "sun_alt": -8.2,
+   "phase": 163.4,
+   "illum": 0.98,
+   "minutes": 22,
+   "ut_mid": "1880-03-25T07:04Z",
+   "fit": 0.85,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-09-20",
+   "date_julian": "1880-09-08",
+   "lmt_start": "19:38",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:04",
+   "az": 73.3,
+   "alt": 1.83,
+   "sun_alt": -23.5,
+   "phase": 201.0,
+   "illum": 0.97,
+   "minutes": 28,
+   "ut_mid": "1880-09-20T08:12Z",
+   "fit": 0.88,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1881-01-17",
+   "date_julian": "1881-01-05",
+   "lmt_start": "20:04",
+   "lmt_mid": "20:18",
+   "lmt_end": "20:30",
+   "az": 73.4,
+   "alt": 2.04,
+   "sun_alt": -10.0,
+   "phase": 200.5,
+   "illum": 0.97,
+   "minutes": 28,
+   "ut_mid": "1881-01-17T08:38Z",
+   "fit": 0.88,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-01-28",
+   "date_julian": "1880-01-16",
+   "lmt_start": "19:48",
+   "lmt_mid": "19:50",
+   "lmt_end": "19:50",
+   "az": 71.4,
+   "alt": 2.94,
+   "sun_alt": -6.5,
+   "phase": 190.8,
+   "illum": 0.99,
+   "minutes": 4,
+   "ut_mid": "1880-01-28T08:10Z",
+   "fit": 0.98,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1880-07-20",
+   "date_julian": "1880-07-08",
+   "lmt_start": "17:38",
+   "lmt_mid": "17:38",
+   "lmt_end": "17:38",
+   "az": 100.0,
+   "alt": 26.38,
+   "sun_alt": -6.3,
+   "phase": 157.2,
+   "illum": 0.96,
+   "minutes": 2,
+   "ut_mid": "1880-07-20T05:58Z",
+   "fit": 0.98,
+   "clues_for": [
+    "A moonlit Auckland harbour by Trevithick was already on show in early April 1881"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 72,
+  "expected_by_chance": 27.47,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.26,
+ "confidence": "undatable"
+}

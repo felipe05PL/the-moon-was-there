@@ -1,0 +1,106 @@
+{
+ "id": "tanner-kansas-city-kansas",
+ "wikidata": "Q20504965",
+ "title": "Kansas City, Kansas",
+ "artist": "Henry Ossawa Tanner",
+ "year_text": "1897",
+ "museum": "Smithsonian American Art Museum",
+ "page_url": "https://americanart.si.edu/collections/search/artwork/?id=23662",
+ "image": {
+  "local": "datos/img/1280/65/Q20504965.jpg",
+  "commons_file": "Henry Ossawa Tanner - Kansas City, Kansas - 1983.95.29 - Smithsonian American Art Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner_-_Kansas_City,_Kansas_-_1983.95.29_-_Smithsonian_American_Art_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "Smithsonian American Art Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A crescent Moon hangs over the lamps of Kansas City, Kansas, during Tanner's 1897 family visit. It is a waxing evening Moon, but the exact weeks of his stay are not documented online.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Clear crescent with bright limb to the right and lower right, in a blue dusk sky with lamps lit and a few star dots.",
+  "phase": "crescent_waxing"
+ },
+ "source_batch": "R16-pacifico-america",
+ "site": {
+  "place": "High ground in Kansas City, Kansas; parents' home not located",
+  "observer": {
+   "lat": 39.114,
+   "lon": -94.627,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "title",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kansas_City,_Kansas",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   929
+  ],
+  "target": {
+   "x": 801.3,
+   "y": 120.3
+  },
+  "horizon_y": 307.1,
+  "azimuth": 265,
+  "azimuth_err": 45,
+  "how": "A lit-right crescent at dusk must lie toward the western sky; no landmark identified",
+  "altitude": 14,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1897-05-01",
+  "end": "1897-10-31",
+  "why": "Tanner visited his parents in Kansas City, Kansas in 1897; arrival and departure days not found. A search result citing the Baltimore Sun mentions a portrait of his father inscribed September 1897 (page not opened).",
+  "sources": [
+   {
+    "url": "https://kcblackhistory.org/articles/henry-ossawa-tanner",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.baltimoresun.com/news/bs-xpm-2002-12-18-0212180308-story.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "1897 visit to parents in Kansas City, Kansas",
+   "source": "https://kcblackhistory.org/articles/henry-ossawa-tanner",
+   "supports": {
+    "after": "1897-01-01",
+    "before": "1897-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Visit months not confirmed",
+  "No landmarks",
+  "Direction inferred from the Moon's lit side"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://americanart.si.edu/collections/search/artwork/?id=23662",
+   "what_it_supports": "date 1897, watercolour"
+  },
+  {
+   "url": "https://kcblackhistory.org/articles/henry-ossawa-tanner",
+   "what_it_supports": "1897 visit"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kansas_City,_Kansas",
+   "what_it_supports": "city"
+  }
+ ],
+ "why_undatable": "Tanner visited his parents in Kansas City in 1897, but we could not find the days. An evening crescent like this one came back every month, and there is no landmark to choose between them.",
+ "artist_dates": "1859-1937",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

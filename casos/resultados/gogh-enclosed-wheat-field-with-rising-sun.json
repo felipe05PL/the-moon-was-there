@@ -1,0 +1,301 @@
+{
+ "id": "gogh-enclosed-wheat-field-with-rising-sun",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 43.7765,
+  "lon": 4.8357,
+  "start": "1889-05-20",
+  "end": "1889-05-31",
+  "body": "sun",
+  "az": 90,
+  "az_tol": 30,
+  "alt": [
+   0,
+   12
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 12,
+ "n_after_clues": 12,
+ "lunations": [
+  [
+   "1889-05-20",
+   "1889-05-21",
+   "1889-05-22",
+   "1889-05-23",
+   "1889-05-24",
+   "1889-05-25",
+   "1889-05-26",
+   "1889-05-27",
+   "1889-05-28",
+   "1889-05-29",
+   "1889-05-30",
+   "1889-05-31"
+  ]
+ ],
+ "runs": [
+  [
+   "1889-05-20",
+   "1889-05-31",
+   12
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1889-05-20",
+   "date_julian": "1889-05-08",
+   "lmt_start": "04:32",
+   "lmt_mid": "05:10",
+   "lmt_end": "05:46",
+   "az": 67.7,
+   "alt": 5.92,
+   "sun_alt": 5.9,
+   "phase": 248.1,
+   "illum": 0.69,
+   "minutes": 76,
+   "ut_mid": "1889-05-20T04:50Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-05-21",
+   "date_julian": "1889-05-09",
+   "lmt_start": "04:32",
+   "lmt_mid": "05:08",
+   "lmt_end": "05:44",
+   "az": 67.2,
+   "alt": 5.73,
+   "sun_alt": 5.7,
+   "phase": 261.0,
+   "illum": 0.58,
+   "minutes": 74,
+   "ut_mid": "1889-05-21T04:48Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-05-22",
+   "date_julian": "1889-05-10",
+   "lmt_start": "04:30",
+   "lmt_mid": "05:08",
+   "lmt_end": "05:44",
+   "az": 67.1,
+   "alt": 5.85,
+   "sun_alt": 5.9,
+   "phase": 273.6,
+   "illum": 0.47,
+   "minutes": 76,
+   "ut_mid": "1889-05-22T04:48Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-05-23",
+   "date_julian": "1889-05-11",
+   "lmt_start": "04:30",
+   "lmt_mid": "05:06",
+   "lmt_end": "05:42",
+   "az": 66.6,
+   "alt": 5.65,
+   "sun_alt": 5.6,
+   "phase": 285.8,
+   "illum": 0.36,
+   "minutes": 74,
+   "ut_mid": "1889-05-23T04:46Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-05-24",
+   "date_julian": "1889-05-12",
+   "lmt_start": "04:30",
+   "lmt_mid": "05:06",
+   "lmt_end": "05:42",
+   "az": 66.4,
+   "alt": 5.76,
+   "sun_alt": 5.8,
+   "phase": 297.7,
+   "illum": 0.27,
+   "minutes": 74,
+   "ut_mid": "1889-05-24T04:46Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-05-25",
+   "date_julian": "1889-05-13",
+   "lmt_start": "04:30",
+   "lmt_mid": "05:06",
+   "lmt_end": "05:42",
+   "az": 66.3,
+   "alt": 5.87,
+   "sun_alt": 5.9,
+   "phase": 309.4,
+   "illum": 0.18,
+   "minutes": 74,
+   "ut_mid": "1889-05-25T04:46Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-05-26",
+   "date_julian": "1889-05-14",
+   "lmt_start": "04:30",
+   "lmt_mid": "05:06",
+   "lmt_end": "05:42",
+   "az": 66.1,
+   "alt": 5.98,
+   "sun_alt": 6.0,
+   "phase": 320.9,
+   "illum": 0.11,
+   "minutes": 74,
+   "ut_mid": "1889-05-26T04:46Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-05-27",
+   "date_julian": "1889-05-15",
+   "lmt_start": "04:32",
+   "lmt_mid": "05:06",
+   "lmt_end": "05:40",
+   "az": 66.0,
+   "alt": 6.08,
+   "sun_alt": 6.1,
+   "phase": 332.2,
+   "illum": 0.06,
+   "minutes": 70,
+   "ut_mid": "1889-05-27T04:46Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-05-28",
+   "date_julian": "1889-05-16",
+   "lmt_start": "04:32",
+   "lmt_mid": "05:06",
+   "lmt_end": "05:40",
+   "az": 65.9,
+   "alt": 6.17,
+   "sun_alt": 6.2,
+   "phase": 343.3,
+   "illum": 0.02,
+   "minutes": 70,
+   "ut_mid": "1889-05-28T04:46Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-05-29",
+   "date_julian": "1889-05-17",
+   "lmt_start": "04:32",
+   "lmt_mid": "05:06",
+   "lmt_end": "05:40",
+   "az": 65.7,
+   "alt": 6.26,
+   "sun_alt": 6.3,
+   "phase": 354.3,
+   "illum": 0.0,
+   "minutes": 70,
+   "ut_mid": "1889-05-29T04:46Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-05-30",
+   "date_julian": "1889-05-18",
+   "lmt_start": "04:34",
+   "lmt_mid": "05:08",
+   "lmt_end": "05:40",
+   "az": 65.9,
+   "alt": 6.67,
+   "sun_alt": 6.7,
+   "phase": 5.2,
+   "illum": 0.0,
+   "minutes": 68,
+   "ut_mid": "1889-05-30T04:48Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1889-05-31",
+   "date_julian": "1889-05-19",
+   "lmt_start": "04:34",
+   "lmt_mid": "05:06",
+   "lmt_end": "05:38",
+   "az": 65.5,
+   "alt": 6.42,
+   "sun_alt": 6.4,
+   "phase": 16.0,
+   "illum": 0.02,
+   "minutes": 66,
+   "ut_mid": "1889-05-31T04:46Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Tall green wheat with poppies, white umbels and irises: spring.",
+    "'through the iron-barred window I can make out a square of wheat in an enclosure ... above which in the morning I see the sun rise'"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 13,
+  "expected_by_chance": 11.5,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.03,
+ "confidence": "shortlist"
+}

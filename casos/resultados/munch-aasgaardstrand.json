@@ -1,0 +1,156 @@
+{
+ "id": "munch-aasgaardstrand",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 59.349,
+  "lon": 10.469,
+  "start": "1904-06-01",
+  "end": "1904-08-31",
+  "body": "moon",
+  "az": 175,
+  "az_tol": 35,
+  "alt": [
+   5,
+   19
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   0,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 5,
+ "n_after_clues": 5,
+ "lunations": [
+  [
+   "1904-06-25",
+   "1904-06-26",
+   "1904-06-29",
+   "1904-06-30"
+  ],
+  [
+   "1904-07-25"
+  ]
+ ],
+ "runs": [
+  [
+   "1904-06-25",
+   "1904-06-30",
+   4
+  ],
+  [
+   "1904-07-25",
+   "1904-07-25",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1904-06-25",
+   "date_julian": "1904-06-12",
+   "lmt_start": "19:32",
+   "lmt_mid": "20:24",
+   "lmt_end": "21:16",
+   "az": 151.9,
+   "alt": 9.19,
+   "sun_alt": 4.2,
+   "phase": 155.7,
+   "illum": 0.96,
+   "minutes": 106,
+   "ut_mid": "1904-06-25T19:42Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Full green foliage and summer light."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1904-06-30",
+   "date_julian": "1904-06-17",
+   "lmt_start": "02:52",
+   "lmt_mid": "03:22",
+   "lmt_end": "03:52",
+   "az": 202.7,
+   "alt": 11.85,
+   "sun_alt": 2.3,
+   "phase": 206.0,
+   "illum": 0.95,
+   "minutes": 62,
+   "ut_mid": "1904-06-30T02:40Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Full green foliage and summer light."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1904-06-26",
+   "date_julian": "1904-06-13",
+   "lmt_start": "20:30",
+   "lmt_mid": "20:54",
+   "lmt_end": "21:16",
+   "az": 147.2,
+   "alt": 6.68,
+   "sun_alt": 1.6,
+   "phase": 168.0,
+   "illum": 0.99,
+   "minutes": 48,
+   "ut_mid": "1904-06-26T20:12Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Full green foliage and summer light."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1904-07-25",
+   "date_julian": "1904-07-12",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:24",
+   "lmt_end": "20:40",
+   "az": 145.6,
+   "alt": 6.42,
+   "sun_alt": 1.4,
+   "phase": 162.1,
+   "illum": 0.98,
+   "minutes": 36,
+   "ut_mid": "1904-07-25T19:42Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Full green foliage and summer light."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1904-06-29",
+   "date_julian": "1904-06-16",
+   "lmt_start": "02:50",
+   "lmt_mid": "02:58",
+   "lmt_end": "03:06",
+   "az": 207.9,
+   "alt": 8.86,
+   "sun_alt": 0.6,
+   "phase": 194.5,
+   "illum": 0.98,
+   "minutes": 18,
+   "ut_mid": "1904-06-29T02:16Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Full green foliage and summer light."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 11,
+  "expected_by_chance": 4.78,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.25,
+ "confidence": "shortlist"
+}

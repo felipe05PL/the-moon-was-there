@@ -1,0 +1,120 @@
+{
+ "id": "mclea-tyne-sunset-1899",
+ "wikidata": "Q119148905",
+ "title": "The Entrance to the Tyne, Sunset",
+ "artist": "Duncan Fraser McLea",
+ "year_text": "1899",
+ "museum": "South Shields Museum & Art Gallery (TWCMS : G4215)",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Duncan_Fraser_McLea_(1841-1916)_-_The_Entrance_to_the_Tyne,_Sunset_-_TWCMS_,_G4215_-_South_Shields_Museum_^_Art_Gallery.jpg",
+ "image": {
+  "local": "datos/img/1280/05/Q119148905.jpg",
+  "commons_file": "Duncan Fraser McLea (1841-1916) - The Entrance to the Tyne, Sunset - TWCMS , G4215 - South Shields Museum ^ Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Duncan_Fraser_McLea_(1841-1916)_-_The_Entrance_to_the_Tyne,_Sunset_-_TWCMS_,_G4215_-_South_Shields_Museum_^_Art_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "South Shields Museum & Art Gallery (TWCMS : G4215), via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Ships come into the Tyne past the red lighthouse of South Shields, and the Sun sinks over North Shields on the other bank. The two old light towers on that bank are still there. With the red one they fix the boat he sketched from and the direction of the Sun, a little south of west. It stands there twice a year, around the equinoxes.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Pale yellow disc in hazy sunset sky above North Shields."
+ },
+ "source_batch": "T01-sol-y-mar",
+ "site": {
+  "place": "The mouth of the Tyne, off the Herd Groyne, South Shields",
+  "observer": {
+   "lat": 55.0085,
+   "lon": -1.4222,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Three lighthouses that still stand: the Herd Groyne light, and the High and Low Lights of North Shields.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Fish+Quay+Low+Light",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   845
+  ],
+  "target": {
+   "x": 602.0,
+   "y": 432.0
+  },
+  "horizon_y": 575.0,
+  "azimuth": 261,
+  "azimuth_err": 8,
+  "how": "The three lights give the place and the scale of the picture. The Sun is about nine degrees to the left of the High Light. If the boat is moved up to 200 metres along the river the direction only changes between 260 and 263 degrees, because the lights must still line up as painted.",
+  "altitude": null,
+  "altitude_err": 0,
+  "landmarks": [
+   {
+    "name": "Herd Groyne Lighthouse (red, on piles)",
+    "x": 95.0,
+    "lat": 55.0079851,
+    "lon": -1.4240442,
+    "source": "https://nominatim.openstreetmap.org/search?format=json&q=Herd+Groyne+lighthouse"
+   },
+   {
+    "name": "Fish Quay High Light (farther tan tower; identification assumed)",
+    "x": 890.0,
+    "lat": 55.0086973,
+    "lon": -1.4378624,
+    "source": "https://nominatim.openstreetmap.org/search?format=json&q=Fish+Quay+High+Light"
+   },
+   {
+    "name": "Fish Quay Low Light (nearer white tower; identification assumed)",
+    "x": 1003.0,
+    "lat": 55.0091088,
+    "lon": -1.4344688,
+    "source": "https://nominatim.openstreetmap.org/search?format=json&q=Fish+Quay+Low+Light"
+   }
+  ],
+  "spot_checked": true,
+  "altitude_range": [
+   2.5,
+   7.5
+  ]
+ },
+ "window": {
+  "start": "1899-01-01",
+  "end": "1899-12-31",
+  "why": "Signed 'D.F. McLea 99'. No day documented; he may have worked from earlier sketches.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Duncan_Fraser_McLea_(1841-1916)_-_The_Entrance_to_the_Tyne,_Sunset_-_TWCMS_,_G4215_-_South_Shields_Museum_%5E_Art_Gallery.jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signature and date '99' lower left.",
+   "source": "https://commons.wikimedia.org/wiki/File:Duncan_Fraser_McLea_(1841-1916)_-_The_Entrance_to_the_Tyne,_Sunset_-_TWCMS_,_G4215_-_South_Shields_Museum_%5E_Art_Gallery.jpg",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "McLea made many pictures of the river. He may have worked from sketches of other years.",
+  "We told the two towers of North Shields apart by their shape and position."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Duncan_Fraser_McLea_(1841-1916)_-_The_Entrance_to_the_Tyne,_Sunset_-_TWCMS_,_G4215_-_South_Shields_Museum_%5E_Art_Gallery.jpg",
+   "what_it_supports": "Title, artist, date"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?format=json&q=Herd+Groyne+lighthouse",
+   "what_it_supports": "Coordinates"
+  }
+ ],
+ "artist_dates": "1841-1916",
+ "headline": "March, or mid-September to mid-October, 1899",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

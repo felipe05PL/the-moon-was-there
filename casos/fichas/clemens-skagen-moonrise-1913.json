@@ -1,0 +1,106 @@
+{
+ "id": "clemens-skagen-moonrise-1913",
+ "wikidata": "Q138618038",
+ "title": "Sunset at the Beach in Skagen",
+ "artist": "Gustav Adolf Clemens",
+ "year_text": "1913",
+ "museum": "",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Gustav_Adolf_Clemens_-_Solnedgang_over_stranden_i_Skagen_-_1913.png",
+ "image": {
+  "local": "datos/img/1280/38/Q138618038.jpg",
+  "commons_file": "Gustav Adolf Clemens - Solnedgang over stranden i Skagen - 1913.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Gustav_Adolf_Clemens_-_Solnedgang_over_stranden_i_Skagen_-_1913.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "The title says sunset, but the Sun cannot set there. The three-legged beacon on the dunes still stands at Old Skagen, on the west coast. To see it behind the beach you have to turn your back on the sea and look south-east, inland. A big pale disc over the dunes on that side, while the sand still glows pink, is a full Moon coming up as the Sun goes down behind the painter.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "A full disc, opposite the sunset.",
+  "phase": "full"
+ },
+ "source_batch": "T02-ciudades",
+ "site": {
+  "place": "The beach below the sea mark at Old Skagen, Denmark",
+  "observer": {
+   "lat": 57.7262,
+   "lon": 10.5185,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The three-legged beacon, the Højen sea mark, which stands in the same dunes.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   732
+  ],
+  "target": {
+   "x": 838.0,
+   "y": 354.0
+  },
+  "horizon_y": 470.0,
+  "azimuth": 146,
+  "azimuth_err": 25,
+  "how": "The coast runs at 48 degrees on the map. The foot of the dunes is level across the picture, so he faced them squarely, at about 138. The disc is eight degrees to the right of the middle.",
+  "altitude": 4,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1913-05-01",
+  "end": "1913-09-30",
+  "why": "Signed and dated 1913. The grass on the dunes is green.",
+  "sources": []
+ },
+ "clues": [
+  {
+   "text": "Green grass on the dunes and a boat on the sand: summer.",
+   "source": "https://commons.wikimedia.org/wiki/File:Gustav_Adolf_Clemens_-_Solnedgang_over_stranden_i_Skagen_-_1913.png",
+   "independent": true,
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  }
+ ],
+ "weak_points": [
+  "The beacon is recognised by its shape. If this were another beach the disc could be the Sun after all.",
+  "No paper says when Clemens was in Skagen that year. The months come from the green grass.",
+  "The direction is loose, about 25 degrees either way."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.openstreetmap.org/way/1219443919",
+   "what_it_supports": "sea mark position"
+  },
+  {
+   "url": "https://www.visitnordjylland.dk/nordjylland/oplevelser/soemaerker-ved-vesterhavet",
+   "what_it_supports": "Gl. Skagen båke, Højen, 1884, 17 m (search summary; page did not load)"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q138618038",
+   "what_it_supports": "title, 1913"
+  },
+  {
+   "url": "https://www.bukowskis.com/en/auctions/641/675-gustaf-adolf-clemens-midsummer-on-the-beaches-of-skagen-saint-hans",
+   "what_it_supports": "Clemens painted Skagen beach at midsummer"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1870-1918",
+ "headline": "Not a sunset: a full Moon of summer 1913",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

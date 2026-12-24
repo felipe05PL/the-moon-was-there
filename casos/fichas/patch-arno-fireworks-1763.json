@@ -1,0 +1,116 @@
+{
+ "id": "patch-arno-fireworks-1763",
+ "wikidata": "Q28037138",
+ "title": "A View of the Arno in Florence by Night",
+ "artist": "Thomas Patch",
+ "year_text": "about 1763",
+ "museum": "Royal Collection",
+ "page_url": "https://www.rct.uk/collection/403534/a-view-of-the-arno-in-florence-by-night",
+ "image": {
+  "local": "datos/img/1280/38/Q28037138.jpg",
+  "commons_file": "Thomas Patch (c. 1725-82) - A view of the Arno in Florence by night - RCIN 403534 - Royal Collection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Patch_(c._1725-82)_-_A_view_of_the_Arno_in_Florence_by_night_-_RCIN_403534_-_Royal_Collection.jpg",
+  "licence": "Public domain",
+  "credit": "Royal Collection, via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "Rockets burst from the tower of Palazzo Vecchio while a crowd fills the bridge. The Royal Collection suggests the feast of Saint John, at the end of June. Patch drew the city like a surveyor: the bridge, the cathedral, the towers and the riverside all agree on one window. That lets us read the direction of his full Moon, low in the east-south-east. In late June it cannot be there. A full Moon near midsummer comes up in the south-east and keeps to the south. On the eve of Saint John in 1763 it was round the corner, behind the houses on the right, and the next evening was no better. Either Patch moved the Moon, or these fireworks were for another feast, in spring or early autumn.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright full-looking disc among lit clouds, right of centre, over the southern side of the river; a night scene with fireworks, so it is the Moon.",
+  "phase": "full"
+ },
+ "source_batch": "T02-ciudades",
+ "site": {
+  "place": "A window on the south bank of the Arno, below Ponte Santa Trinita, Florence",
+  "observer": {
+   "lat": 43.7689,
+   "lon": 11.2485,
+   "eye_m": 8
+  },
+  "certainty": "sure",
+  "how_identified": "Six points of the city that are still there.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   642
+  ],
+  "target": {
+   "x": 1081,
+   "y": 251
+  },
+  "horizon_y": 388,
+  "azimuth": 104,
+  "azimuth_err": 6,
+  "how": "The cathedral, its bell tower, the tower of Palazzo Vecchio, the corner of Palazzo Spini Feroni and both ends of the bridge give one spot on the south bank, and the scale of the picture. They fall within some fifteen pixels of where Patch drew them. The heights of the three towers give the level of the eye.",
+  "altitude": 8.4,
+  "altitude_err": 2.5,
+  "landmarks": []
+ },
+ "window": {
+  "start": "1756-06-23",
+  "end": "1764-06-23",
+  "why": "Patch settled in Florence in 1755, and George III bought the picture in 1764. We looked at the eve and the day of Saint John in every one of those years.",
+  "sources": []
+ },
+ "clues": [
+  {
+   "text": "Fireworks from the Palazzo Vecchio tower with the cathedral dome picked out in lights: the traditional eve of San Giovanni, 23 June (Conti, Firenze vecchia).",
+   "source": "https://bepi1949.altervista.org/firenze/ficap34.html",
+   "supports": {
+    "months": [
+     6
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Catalogue date about 1763.",
+   "source": "https://commons.wikimedia.org/wiki/File:Thomas_Patch_(c._1725-82)_-_A_view_of_the_Arno_in_Florence_by_night_-_RCIN_403534_-_Royal_Collection.jpg",
+   "supports": {
+    "before": "1764-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The feast is a suggestion of the museum. We found no paper that names the night.",
+  "Full Moons of March, April, September and October do pass through that spot in the evening."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.rct.uk/collection/403534/a-view-of-the-arno-in-florence-by-night",
+   "what_it_supports": "Date, place and the suggestion of the feast of Saint John"
+  },
+  {
+   "url": "https://www.sothebys.com/buy/82fea405-695b-4771-82af-03487b3a306a/lots/d05c40a1-fa14-4cee-807c-ba38b6ac69b3",
+   "what_it_supports": "George III bought the picture in 1764"
+  },
+  {
+   "url": "https://www.openstreetmap.org/",
+   "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+  }
+ ],
+ "artist_dates": "1725-1782",
+ "headline": "Fireworks for Saint John, with the wrong Moon",
+ "real_sky": {
+  "ut": "1763-06-23T20:45Z",
+  "lat": 43.7689,
+  "lon": 11.2485,
+  "az": 118,
+  "alt": 14,
+  "fov": 110,
+  "ground": "land",
+  "caption": "The real sky on the eve of Saint John, 23 June 1763, at half past nine. The Moon was 97% lit, far to the right of where Patch put it. His picture ends at about 114 degrees."
+ },
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

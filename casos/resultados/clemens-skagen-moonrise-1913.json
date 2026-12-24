@@ -1,0 +1,446 @@
+{
+ "id": "clemens-skagen-moonrise-1913",
+ "computed_at": "2026-12-24T09:34",
+ "constraint": {
+  "lat": 57.7262,
+  "lon": 10.5185,
+  "start": "1913-05-01",
+  "end": "1913-09-30",
+  "body": "moon",
+  "az": 146,
+  "az_tol": 25,
+  "alt": [
+   -0.5,
+   10
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 19,
+ "n_after_clues": 15,
+ "lunations": [
+  [
+   "1913-06-16",
+   "1913-06-17",
+   "1913-06-18",
+   "1913-06-19",
+   "1913-06-21"
+  ],
+  [
+   "1913-07-16",
+   "1913-07-17",
+   "1913-07-18",
+   "1913-07-19"
+  ],
+  [
+   "1913-08-14",
+   "1913-08-15",
+   "1913-08-16",
+   "1913-08-17"
+  ],
+  [
+   "1913-09-13",
+   "1913-09-14"
+  ]
+ ],
+ "runs": [
+  [
+   "1913-06-16",
+   "1913-06-21",
+   5
+  ],
+  [
+   "1913-07-16",
+   "1913-07-19",
+   4
+  ],
+  [
+   "1913-08-14",
+   "1913-08-17",
+   4
+  ],
+  [
+   "1913-09-13",
+   "1913-09-14",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1913-08-15",
+   "date_julian": "1913-08-02",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:46",
+   "lmt_end": "21:42",
+   "az": 143.4,
+   "alt": 4.08,
+   "sun_alt": -6.9,
+   "phase": 168.8,
+   "illum": 0.99,
+   "minutes": 114,
+   "ut_mid": "1913-08-15T20:03Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-07-19",
+   "date_julian": "1913-07-06",
+   "lmt_start": "21:40",
+   "lmt_mid": "22:48",
+   "lmt_end": "23:56",
+   "az": 142.6,
+   "alt": 5.37,
+   "sun_alt": -9.2,
+   "phase": 198.9,
+   "illum": 0.97,
+   "minutes": 138,
+   "ut_mid": "1913-07-19T22:05Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-07-18",
+   "date_julian": "1913-07-05",
+   "lmt_start": "21:32",
+   "lmt_mid": "22:48",
+   "lmt_end": "00:04",
+   "az": 153.9,
+   "alt": 4.75,
+   "sun_alt": -9.0,
+   "phase": 187.6,
+   "illum": 1.0,
+   "minutes": 154,
+   "ut_mid": "1913-07-18T22:05Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-08-14",
+   "date_julian": "1913-08-01",
+   "lmt_start": "19:46",
+   "lmt_mid": "20:46",
+   "lmt_end": "21:46",
+   "az": 154.7,
+   "alt": 3.74,
+   "sun_alt": -6.6,
+   "phase": 157.5,
+   "illum": 0.96,
+   "minutes": 122,
+   "ut_mid": "1913-08-14T20:03Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-06-21",
+   "date_julian": "1913-06-08",
+   "lmt_start": "23:12",
+   "lmt_mid": "00:16",
+   "lmt_end": "01:20",
+   "az": 156.8,
+   "alt": 3.37,
+   "sun_alt": -8.2,
+   "phase": 206.5,
+   "illum": 0.95,
+   "minutes": 130,
+   "ut_mid": "1913-06-20T23:33Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-08-16",
+   "date_julian": "1913-08-03",
+   "lmt_start": "19:56",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:38",
+   "az": 132.6,
+   "alt": 4.58,
+   "sun_alt": -7.4,
+   "phase": 179.8,
+   "illum": 1.0,
+   "minutes": 104,
+   "ut_mid": "1913-08-16T20:05Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-07-17",
+   "date_julian": "1913-07-04",
+   "lmt_start": "21:16",
+   "lmt_mid": "22:14",
+   "lmt_end": "23:12",
+   "az": 158.3,
+   "alt": 2.72,
+   "sun_alt": -7.1,
+   "phase": 175.9,
+   "illum": 1.0,
+   "minutes": 118,
+   "ut_mid": "1913-07-17T21:31Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-06-17",
+   "date_julian": "1913-06-04",
+   "lmt_start": "21:02",
+   "lmt_mid": "21:48",
+   "lmt_end": "22:32",
+   "az": 161.4,
+   "alt": 2.3,
+   "sun_alt": -3.7,
+   "phase": 169.4,
+   "illum": 0.99,
+   "minutes": 92,
+   "ut_mid": "1913-06-17T21:05Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-06-19",
+   "date_julian": "1913-06-06",
+   "lmt_start": "22:48",
+   "lmt_mid": "23:38",
+   "lmt_end": "00:26",
+   "az": 160.6,
+   "alt": 1.96,
+   "sun_alt": -8.1,
+   "phase": 194.5,
+   "illum": 0.98,
+   "minutes": 100,
+   "ut_mid": "1913-06-19T22:55Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-09-13",
+   "date_julian": "1913-08-31",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:52",
+   "az": 128.8,
+   "alt": 6.59,
+   "sun_alt": -6.9,
+   "phase": 161.0,
+   "illum": 0.97,
+   "minutes": 72,
+   "ut_mid": "1913-09-13T18:35Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-07-16",
+   "date_julian": "1913-07-03",
+   "lmt_start": "20:46",
+   "lmt_mid": "21:32",
+   "lmt_end": "22:18",
+   "az": 161.2,
+   "alt": 1.62,
+   "sun_alt": -4.0,
+   "phase": 163.9,
+   "illum": 0.98,
+   "minutes": 94,
+   "ut_mid": "1913-07-16T20:49Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-06-18",
+   "date_julian": "1913-06-05",
+   "lmt_start": "22:02",
+   "lmt_mid": "22:46",
+   "lmt_end": "23:30",
+   "az": 161.6,
+   "alt": 1.45,
+   "sun_alt": -6.8,
+   "phase": 182.1,
+   "illum": 1.0,
+   "minutes": 90,
+   "ut_mid": "1913-06-18T22:03Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-06-16",
+   "date_julian": "1913-06-03",
+   "lmt_start": "21:00",
+   "lmt_mid": "21:18",
+   "lmt_end": "21:36",
+   "az": 166.7,
+   "alt": 5.69,
+   "sun_alt": -1.5,
+   "phase": 156.7,
+   "illum": 0.96,
+   "minutes": 38,
+   "ut_mid": "1913-06-16T20:35Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-08-17",
+   "date_julian": "1913-08-04",
+   "lmt_start": "20:46",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:34",
+   "az": 126.1,
+   "alt": 7.25,
+   "sun_alt": -9.8,
+   "phase": 191.0,
+   "illum": 0.99,
+   "minutes": 50,
+   "ut_mid": "1913-08-17T20:27Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-09-14",
+   "date_julian": "1913-09-01",
+   "lmt_start": "19:34",
+   "lmt_mid": "19:40",
+   "lmt_end": "19:44",
+   "az": 122.4,
+   "alt": 9.54,
+   "sun_alt": -10.0,
+   "phase": 172.0,
+   "illum": 1.0,
+   "minutes": 12,
+   "ut_mid": "1913-09-14T18:57Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1913-05-19",
+   "date_julian": "1913-05-06",
+   "lmt_start": "20:22",
+   "lmt_mid": "21:38",
+   "lmt_end": "22:52",
+   "az": 154.3,
+   "alt": 5.88,
+   "sun_alt": -6.7,
+   "phase": 174.4,
+   "illum": 1.0,
+   "minutes": 152,
+   "ut_mid": "1913-05-19T20:55Z",
+   "fit": 0.09,
+   "clues_for": [],
+   "clues_against": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ]
+  },
+  {
+   "date": "1913-05-20",
+   "date_julian": "1913-05-07",
+   "lmt_start": "21:44",
+   "lmt_mid": "22:46",
+   "lmt_end": "23:48",
+   "az": 157.7,
+   "alt": 2.91,
+   "sun_alt": -10.3,
+   "phase": 187.8,
+   "illum": 1.0,
+   "minutes": 126,
+   "ut_mid": "1913-05-20T22:03Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ]
+  },
+  {
+   "date": "1913-05-21",
+   "date_julian": "1913-05-08",
+   "lmt_start": "23:12",
+   "lmt_mid": "23:58",
+   "lmt_end": "00:44",
+   "az": 161.0,
+   "alt": 1.61,
+   "sun_alt": -11.5,
+   "phase": 201.0,
+   "illum": 0.97,
+   "minutes": 94,
+   "ut_mid": "1913-05-21T23:15Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ]
+  },
+  {
+   "date": "1913-05-18",
+   "date_julian": "1913-05-05",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:24",
+   "lmt_end": "20:28",
+   "az": 148.3,
+   "alt": 9.64,
+   "sun_alt": -0.5,
+   "phase": 160.7,
+   "illum": 0.97,
+   "minutes": 10,
+   "ut_mid": "1913-05-18T19:41Z",
+   "fit": 0.88,
+   "clues_for": [],
+   "clues_against": [
+    "Green grass on the dunes and a boat on the sand: summer."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 24,
+  "expected_by_chance": 10.92,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.42,
+ "confidence": "shortlist"
+}

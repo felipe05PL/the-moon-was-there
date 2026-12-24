@@ -1,0 +1,105 @@
+{
+ "id": "parry-cwm-idwal-sunset",
+ "wikidata": "Q76997990",
+ "title": "Cwm Idwal, Sunset",
+ "artist": "J. T. Parry",
+ "year_text": "1901",
+ "museum": "National Library of Wales (PE05243)",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Cwm_Idwal,_Sunset_(gcf01954).jpg",
+ "image": {
+  "local": "datos/img/1280/90/Q76997990.jpg",
+  "commons_file": "Cwm Idwal, Sunset (gcf01954).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cwm_Idwal,_Sunset_(gcf01954).jpg",
+  "licence": "Public domain",
+  "credit": "National Library of Wales (PE05243), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A rocky stream and pink-lit summits in Cwm Idwal at evening. There is no definite Sun or Moon to date.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Enlarged, the 'disc' is only a soft pale patch in thin cloud with no edge. It is not a clear Sun or Moon. The cliffs are lit pink from the viewer's side, so a sunset Sun would be behind the painter."
+ },
+ "source_batch": "T01-sol-y-mar",
+ "site": {
+  "place": "Cwm Idwal, Snowdonia (near Llyn Idwal)",
+  "observer": {
+   "lat": 53.1156,
+   "lon": -4.0256,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title; exact viewpoint and the two summits not identified",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Llyn+Idwal",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1304
+  ],
+  "target": {
+   "x": 640.0,
+   "y": 165.0
+  },
+  "horizon_y": null,
+  "azimuth": 110,
+  "azimuth_err": 60,
+  "how": "Assumption: cliffs lit by evening light face the viewer, so the view is broadly eastward to southward. Ridges not named: the two summits could not be matched with confidence (Glyder Fawr / Y Garn are candidates only).",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1901-01-01",
+  "end": "1901-12-31",
+  "why": "Signed and dated 1901.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Cwm_Idwal,_Sunset_(gcf01954).jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signature 'J. T. Parry' with 1901 lower right; green grass, no snow.",
+   "source": "https://commons.wikimedia.org/wiki/File:Cwm_Idwal,_Sunset_(gcf01954).jpg",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No definite celestial body",
+  "Ridges unidentified",
+  "Studio composition likely"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Cwm_Idwal,_Sunset_(gcf01954).jpg",
+   "what_it_supports": "Title and date"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?format=json&q=Llyn+Idwal",
+   "what_it_supports": "Location of Cwm Idwal"
+  }
+ ],
+ "why_undatable": "The title says sunset, but the light comes from behind the painter. The pale patch over the cliffs has no edge: it may be a cloud.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

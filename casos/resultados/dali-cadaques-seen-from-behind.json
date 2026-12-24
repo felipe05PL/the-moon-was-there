@@ -1,0 +1,752 @@
+{
+ "id": "dali-cadaques-seen-from-behind",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 42.2895,
+  "lon": 3.2715,
+  "start": "1921-06-01",
+  "end": "1921-10-15",
+  "body": "moon",
+  "az": 105,
+  "az_tol": 35,
+  "alt": [
+   8,
+   24
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -4,
+   4
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 32,
+ "n_after_clues": 32,
+ "lunations": [
+  [
+   "1921-06-02",
+   "1921-06-03",
+   "1921-06-04",
+   "1921-06-05"
+  ],
+  [
+   "1921-06-17",
+   "1921-06-18",
+   "1921-06-19"
+  ],
+  [
+   "1921-07-03",
+   "1921-07-04"
+  ],
+  [
+   "1921-07-17",
+   "1921-07-18",
+   "1921-07-19"
+  ],
+  [
+   "1921-08-01",
+   "1921-08-02",
+   "1921-08-03"
+  ],
+  [
+   "1921-08-15",
+   "1921-08-16",
+   "1921-08-17"
+  ],
+  [
+   "1921-08-31",
+   "1921-09-01"
+  ],
+  [
+   "1921-09-12",
+   "1921-09-13",
+   "1921-09-14",
+   "1921-09-15",
+   "1921-09-16"
+  ],
+  [
+   "1921-09-29",
+   "1921-09-30"
+  ],
+  [
+   "1921-10-11",
+   "1921-10-12",
+   "1921-10-13",
+   "1921-10-14",
+   "1921-10-15"
+  ]
+ ],
+ "runs": [
+  [
+   "1921-06-02",
+   "1921-06-05",
+   4
+  ],
+  [
+   "1921-06-17",
+   "1921-06-19",
+   3
+  ],
+  [
+   "1921-07-03",
+   "1921-07-04",
+   2
+  ],
+  [
+   "1921-07-17",
+   "1921-07-19",
+   3
+  ],
+  [
+   "1921-08-01",
+   "1921-08-03",
+   3
+  ],
+  [
+   "1921-08-15",
+   "1921-08-17",
+   3
+  ],
+  [
+   "1921-08-31",
+   "1921-09-01",
+   2
+  ],
+  [
+   "1921-09-12",
+   "1921-09-16",
+   5
+  ],
+  [
+   "1921-09-29",
+   "1921-09-30",
+   2
+  ],
+  [
+   "1921-10-11",
+   "1921-10-15",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1921-10-14",
+   "date_julian": "1921-10-01",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:40",
+   "az": 102.0,
+   "alt": 11.98,
+   "sun_alt": 0.2,
+   "phase": 154.4,
+   "illum": 0.95,
+   "minutes": 46,
+   "ut_mid": "1921-10-14T17:04Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-09-30",
+   "date_julian": "1921-09-17",
+   "lmt_start": "05:36",
+   "lmt_mid": "05:58",
+   "lmt_end": "06:20",
+   "az": 101.6,
+   "alt": 14.46,
+   "sun_alt": 0.2,
+   "phase": 342.5,
+   "illum": 0.02,
+   "minutes": 46,
+   "ut_mid": "1921-09-30T05:44Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-10-13",
+   "date_julian": "1921-09-30",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:42",
+   "az": 112.8,
+   "alt": 17.05,
+   "sun_alt": 0.2,
+   "phase": 143.3,
+   "illum": 0.9,
+   "minutes": 46,
+   "ut_mid": "1921-10-13T17:06Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-09-15",
+   "date_julian": "1921-09-02",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:30",
+   "az": 109.8,
+   "alt": 10.82,
+   "sun_alt": -0.8,
+   "phase": 162.8,
+   "illum": 0.98,
+   "minutes": 34,
+   "ut_mid": "1921-09-15T18:00Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-09-14",
+   "date_julian": "1921-09-01",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:32",
+   "az": 119.3,
+   "alt": 14.71,
+   "sun_alt": 0.2,
+   "phase": 151.8,
+   "illum": 0.94,
+   "minutes": 46,
+   "ut_mid": "1921-09-14T17:56Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-06-03",
+   "date_julian": "1921-05-21",
+   "lmt_start": "04:02",
+   "lmt_mid": "04:24",
+   "lmt_end": "04:46",
+   "az": 92.9,
+   "alt": 19.72,
+   "sun_alt": -0.4,
+   "phase": 319.7,
+   "illum": 0.12,
+   "minutes": 46,
+   "ut_mid": "1921-06-03T04:10Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-08-31",
+   "date_julian": "1921-08-18",
+   "lmt_start": "05:04",
+   "lmt_mid": "05:20",
+   "lmt_end": "05:36",
+   "az": 92.1,
+   "alt": 21.12,
+   "sun_alt": -0.8,
+   "phase": 332.5,
+   "illum": 0.06,
+   "minutes": 34,
+   "ut_mid": "1921-08-31T05:06Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-09-01",
+   "date_julian": "1921-08-19",
+   "lmt_start": "05:20",
+   "lmt_mid": "05:34",
+   "lmt_end": "05:48",
+   "az": 88.0,
+   "alt": 10.72,
+   "sun_alt": 1.3,
+   "phase": 346.9,
+   "illum": 0.01,
+   "minutes": 30,
+   "ut_mid": "1921-09-01T05:20Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-10-12",
+   "date_julian": "1921-09-29",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:38",
+   "az": 123.8,
+   "alt": 21.15,
+   "sun_alt": 0.4,
+   "phase": 132.3,
+   "illum": 0.84,
+   "minutes": 40,
+   "ut_mid": "1921-10-12T17:06Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-06-04",
+   "date_julian": "1921-05-22",
+   "lmt_start": "04:02",
+   "lmt_mid": "04:28",
+   "lmt_end": "04:52",
+   "az": 82.6,
+   "alt": 13.17,
+   "sun_alt": 0.2,
+   "phase": 332.4,
+   "illum": 0.06,
+   "minutes": 52,
+   "ut_mid": "1921-06-04T04:14Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-08-17",
+   "date_julian": "1921-08-04",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:20",
+   "az": 117.4,
+   "alt": 10.14,
+   "sun_alt": -2.1,
+   "phase": 170.7,
+   "illum": 0.99,
+   "minutes": 24,
+   "ut_mid": "1921-08-17T18:56Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-08-16",
+   "date_julian": "1921-08-03",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:22",
+   "az": 125.7,
+   "alt": 13.37,
+   "sun_alt": -0.2,
+   "phase": 159.7,
+   "illum": 0.97,
+   "minutes": 48,
+   "ut_mid": "1921-08-16T18:46Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-08-02",
+   "date_julian": "1921-07-20",
+   "lmt_start": "04:30",
+   "lmt_mid": "04:56",
+   "lmt_end": "05:20",
+   "az": 81.8,
+   "alt": 16.4,
+   "sun_alt": 0.2,
+   "phase": 336.5,
+   "illum": 0.04,
+   "minutes": 52,
+   "ut_mid": "1921-08-02T04:42Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-07-03",
+   "date_julian": "1921-06-20",
+   "lmt_start": "04:04",
+   "lmt_mid": "04:28",
+   "lmt_end": "04:52",
+   "az": 83.5,
+   "alt": 19.39,
+   "sun_alt": -0.2,
+   "phase": 326.9,
+   "illum": 0.08,
+   "minutes": 50,
+   "ut_mid": "1921-07-03T04:14Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-09-13",
+   "date_julian": "1921-08-31",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:34",
+   "az": 130.3,
+   "alt": 19.13,
+   "sun_alt": 0.1,
+   "phase": 141.0,
+   "illum": 0.89,
+   "minutes": 46,
+   "ut_mid": "1921-09-13T17:58Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-07-18",
+   "date_julian": "1921-07-05",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:34",
+   "lmt_end": "19:56",
+   "az": 128.6,
+   "alt": 11.42,
+   "sun_alt": -0.3,
+   "phase": 166.8,
+   "illum": 0.99,
+   "minutes": 46,
+   "ut_mid": "1921-07-18T19:20Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-06-18",
+   "date_julian": "1921-06-05",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:04",
+   "az": 134.2,
+   "alt": 14.83,
+   "sun_alt": -0.1,
+   "phase": 161.9,
+   "illum": 0.98,
+   "minutes": 56,
+   "ut_mid": "1921-06-18T19:24Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-06-19",
+   "date_julian": "1921-06-06",
+   "lmt_start": "19:42",
+   "lmt_mid": "19:54",
+   "lmt_end": "20:04",
+   "az": 128.1,
+   "alt": 9.77,
+   "sun_alt": -2.4,
+   "phase": 173.4,
+   "illum": 1.0,
+   "minutes": 24,
+   "ut_mid": "1921-06-19T19:40Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-10-15",
+   "date_julian": "1921-10-02",
+   "lmt_start": "17:26",
+   "lmt_mid": "17:32",
+   "lmt_end": "17:38",
+   "az": 93.9,
+   "alt": 9.29,
+   "sun_alt": -2.5,
+   "phase": 165.8,
+   "illum": 0.98,
+   "minutes": 14,
+   "ut_mid": "1921-10-15T17:18Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-08-15",
+   "date_julian": "1921-08-02",
+   "lmt_start": "18:36",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:18",
+   "az": 135.6,
+   "alt": 17.64,
+   "sun_alt": 0.3,
+   "phase": 148.7,
+   "illum": 0.93,
+   "minutes": 44,
+   "ut_mid": "1921-08-15T18:44Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-06-02",
+   "date_julian": "1921-05-20",
+   "lmt_start": "04:02",
+   "lmt_mid": "04:08",
+   "lmt_end": "04:12",
+   "az": 101.6,
+   "alt": 23.13,
+   "sun_alt": -2.9,
+   "phase": 307.4,
+   "illum": 0.2,
+   "minutes": 12,
+   "ut_mid": "1921-06-02T03:54Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-10-11",
+   "date_julian": "1921-09-28",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:16",
+   "az": 132.9,
+   "alt": 23.19,
+   "sun_alt": 2.3,
+   "phase": 121.3,
+   "illum": 0.76,
+   "minutes": 16,
+   "ut_mid": "1921-10-11T16:56Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-07-04",
+   "date_julian": "1921-06-21",
+   "lmt_start": "04:20",
+   "lmt_mid": "04:38",
+   "lmt_end": "04:56",
+   "az": 75.3,
+   "alt": 11.22,
+   "sun_alt": 1.1,
+   "phase": 340.6,
+   "illum": 0.03,
+   "minutes": 38,
+   "ut_mid": "1921-07-04T04:24Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-07-17",
+   "date_julian": "1921-07-04",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:40",
+   "az": 136.5,
+   "alt": 15.75,
+   "sun_alt": 1.1,
+   "phase": 155.6,
+   "illum": 0.96,
+   "minutes": 36,
+   "ut_mid": "1921-07-17T19:10Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-06-05",
+   "date_julian": "1921-05-23",
+   "lmt_start": "04:46",
+   "lmt_mid": "04:50",
+   "lmt_end": "04:52",
+   "az": 75.4,
+   "alt": 8.9,
+   "sun_alt": 3.5,
+   "phase": 345.6,
+   "illum": 0.02,
+   "minutes": 8,
+   "ut_mid": "1921-06-05T04:36Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-07-19",
+   "date_julian": "1921-07-06",
+   "lmt_start": "19:50",
+   "lmt_mid": "19:54",
+   "lmt_end": "19:56",
+   "az": 122.6,
+   "alt": 8.79,
+   "sun_alt": -3.6,
+   "phase": 178.0,
+   "illum": 1.0,
+   "minutes": 8,
+   "ut_mid": "1921-07-19T19:40Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-09-29",
+   "date_julian": "1921-09-16",
+   "lmt_start": "05:34",
+   "lmt_mid": "05:36",
+   "lmt_end": "05:38",
+   "az": 103.8,
+   "alt": 23.37,
+   "sun_alt": -3.5,
+   "phase": 328.4,
+   "illum": 0.07,
+   "minutes": 6,
+   "ut_mid": "1921-09-29T05:22Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-08-01",
+   "date_julian": "1921-07-19",
+   "lmt_start": "04:30",
+   "lmt_mid": "04:32",
+   "lmt_end": "04:32",
+   "az": 86.5,
+   "alt": 23.7,
+   "sun_alt": -3.4,
+   "phase": 322.3,
+   "illum": 0.1,
+   "minutes": 4,
+   "ut_mid": "1921-08-01T04:18Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-09-12",
+   "date_julian": "1921-08-30",
+   "lmt_start": "17:52",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:04",
+   "az": 138.4,
+   "alt": 21.0,
+   "sun_alt": 2.8,
+   "phase": 130.0,
+   "illum": 0.82,
+   "minutes": 14,
+   "ut_mid": "1921-09-12T17:44Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-06-17",
+   "date_julian": "1921-06-04",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:20",
+   "az": 139.0,
+   "alt": 19.59,
+   "sun_alt": 3.0,
+   "phase": 150.1,
+   "illum": 0.93,
+   "minutes": 12,
+   "ut_mid": "1921-06-17T19:02Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-08-03",
+   "date_julian": "1921-07-21",
+   "lmt_start": "05:18",
+   "lmt_mid": "05:20",
+   "lmt_end": "05:20",
+   "az": 78.0,
+   "alt": 8.37,
+   "sun_alt": 3.8,
+   "phase": 350.9,
+   "illum": 0.01,
+   "minutes": 4,
+   "ut_mid": "1921-08-03T05:06Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1921-09-16",
+   "date_julian": "1921-09-03",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:28",
+   "az": 102.0,
+   "alt": 8.42,
+   "sun_alt": -3.7,
+   "phase": 173.9,
+   "illum": 1.0,
+   "minutes": 4,
+   "ut_mid": "1921-09-16T18:14Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Green vegetation, warm evening light"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 64,
+  "expected_by_chance": 17.27,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.37,
+ "confidence": "undatable"
+}

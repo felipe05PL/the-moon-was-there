@@ -1,0 +1,265 @@
+{
+ "id": "aivazovsky-the-galata-tower-by-moonlight",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 41.027,
+  "lon": 28.9722,
+  "start": "1845-04-13",
+  "end": "1845-07-14",
+  "body": "moon",
+  "az": 142.1,
+  "az_tol": 52.461890930464946,
+  "alt": [
+   -0.5,
+   16.975626344561764
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": {
+  "az": 142.1,
+  "alt": 5.5,
+  "az_err": 1.0,
+  "alt_err": 0.5,
+  "fit_rms_deg": 0.0,
+  "scale_px_per_deg": 16.7,
+  "field_of_view_deg": 67.6,
+  "residuals_deg": [
+   -0.0,
+   0.0
+  ],
+  "n_landmarks": 2
+ },
+ "n_sky_only": 9,
+ "n_after_clues": 9,
+ "lunations": [
+  [
+   "1845-04-21",
+   "1845-04-22",
+   "1845-04-23"
+  ],
+  [
+   "1845-05-20",
+   "1845-05-21",
+   "1845-05-22"
+  ],
+  [
+   "1845-06-19",
+   "1845-06-20",
+   "1845-06-21"
+  ]
+ ],
+ "runs": [
+  [
+   "1845-04-21",
+   "1845-04-23",
+   3
+  ],
+  [
+   "1845-05-20",
+   "1845-05-22",
+   3
+  ],
+  [
+   "1845-06-19",
+   "1845-06-21",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1845-05-22",
+   "date_julian": "1845-05-10",
+   "lmt_start": "20:20",
+   "lmt_mid": "21:24",
+   "lmt_end": "22:28",
+   "az": 128.7,
+   "alt": 8.64,
+   "sun_alt": -18.5,
+   "phase": 196.1,
+   "illum": 0.98,
+   "minutes": 130,
+   "ut_mid": "1845-05-22T19:28Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Painted from first impressions of an April 1845 visit; next visit 1857",
+    "Likely presented to Nicholas I in November 1845 (auction house)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-06-19",
+   "date_julian": "1845-06-07",
+   "lmt_start": "20:14",
+   "lmt_mid": "20:42",
+   "lmt_end": "21:10",
+   "az": 135.2,
+   "alt": 13.51,
+   "sun_alt": -10.1,
+   "phase": 177.3,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1845-06-19T18:46Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Painted from first impressions of an April 1845 visit; next visit 1857",
+    "Likely presented to Nicholas I in November 1845 (auction house)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-05-21",
+   "date_julian": "1845-05-09",
+   "lmt_start": "19:54",
+   "lmt_mid": "20:36",
+   "lmt_end": "21:18",
+   "az": 130.9,
+   "alt": 11.4,
+   "sun_alt": -12.5,
+   "phase": 181.6,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1845-05-21T18:40Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Painted from first impressions of an April 1845 visit; next visit 1857",
+    "Likely presented to Nicholas I in November 1845 (auction house)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-06-20",
+   "date_julian": "1845-06-08",
+   "lmt_start": "20:14",
+   "lmt_mid": "21:08",
+   "lmt_end": "22:02",
+   "az": 127.4,
+   "alt": 9.62,
+   "sun_alt": -13.5,
+   "phase": 191.9,
+   "illum": 0.99,
+   "minutes": 110,
+   "ut_mid": "1845-06-20T19:12Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Painted from first impressions of an April 1845 visit; next visit 1857",
+    "Likely presented to Nicholas I in November 1845 (auction house)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-04-23",
+   "date_julian": "1845-04-11",
+   "lmt_start": "20:26",
+   "lmt_mid": "21:28",
+   "lmt_end": "22:28",
+   "az": 125.7,
+   "alt": 8.7,
+   "sun_alt": -25.6,
+   "phase": 200.5,
+   "illum": 0.97,
+   "minutes": 124,
+   "ut_mid": "1845-04-23T19:32Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Painted from first impressions of an April 1845 visit; next visit 1857",
+    "Likely presented to Nicholas I in November 1845 (auction house)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-06-21",
+   "date_julian": "1845-06-09",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:48",
+   "lmt_end": "22:44",
+   "az": 121.7,
+   "alt": 8.7,
+   "sun_alt": -17.9,
+   "phase": 206.5,
+   "illum": 0.95,
+   "minutes": 116,
+   "ut_mid": "1845-06-21T19:52Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Painted from first impressions of an April 1845 visit; next visit 1857",
+    "Likely presented to Nicholas I in November 1845 (auction house)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-04-22",
+   "date_julian": "1845-04-10",
+   "lmt_start": "19:20",
+   "lmt_mid": "20:16",
+   "lmt_end": "21:10",
+   "az": 121.2,
+   "alt": 8.96,
+   "sun_alt": -15.5,
+   "phase": 186.2,
+   "illum": 1.0,
+   "minutes": 112,
+   "ut_mid": "1845-04-22T18:20Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Painted from first impressions of an April 1845 visit; next visit 1857",
+    "Likely presented to Nicholas I in November 1845 (auction house)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-04-21",
+   "date_julian": "1845-04-09",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:36",
+   "lmt_end": "19:52",
+   "az": 121.2,
+   "alt": 14.31,
+   "sun_alt": -9.1,
+   "phase": 172.5,
+   "illum": 1.0,
+   "minutes": 34,
+   "ut_mid": "1845-04-21T17:40Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Painted from first impressions of an April 1845 visit; next visit 1857",
+    "Likely presented to Nicholas I in November 1845 (auction house)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1845-05-20",
+   "date_julian": "1845-05-08",
+   "lmt_start": "19:52",
+   "lmt_mid": "19:58",
+   "lmt_end": "20:02",
+   "az": 133.8,
+   "alt": 16.36,
+   "sun_alt": -7.1,
+   "phase": 167.3,
+   "illum": 0.99,
+   "minutes": 12,
+   "ut_mid": "1845-05-20T18:02Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Painted from first impressions of an April 1845 visit; next visit 1857",
+    "Likely presented to Nicholas I in November 1845 (auction house)"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 13,
+  "expected_by_chance": 8.67,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.25,
+ "confidence": "undatable"
+}

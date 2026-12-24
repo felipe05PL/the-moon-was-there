@@ -1,0 +1,455 @@
+{
+ "id": "ibbetson-conway-castle-moonlight-effect",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 53.2822,
+  "lon": -3.8228,
+  "start": "1792-06-01",
+  "end": "1792-09-30",
+  "body": "moon",
+  "az": 205,
+  "az_tol": 35,
+  "alt": [
+   6,
+   22
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 18,
+ "n_after_clues": 18,
+ "lunations": [
+  [
+   "1792-06-03",
+   "1792-06-04",
+   "1792-06-05",
+   "1792-06-06"
+  ],
+  [
+   "1792-07-03",
+   "1792-07-04",
+   "1792-07-05",
+   "1792-07-06"
+  ],
+  [
+   "1792-07-31",
+   "1792-08-02",
+   "1792-08-03",
+   "1792-08-04"
+  ],
+  [
+   "1792-08-29",
+   "1792-08-31",
+   "1792-09-01",
+   "1792-09-02"
+  ],
+  [
+   "1792-09-29",
+   "1792-09-30"
+  ]
+ ],
+ "runs": [
+  [
+   "1792-06-03",
+   "1792-06-06",
+   4
+  ],
+  [
+   "1792-07-03",
+   "1792-07-06",
+   4
+  ],
+  [
+   "1792-07-31",
+   "1792-08-04",
+   4
+  ],
+  [
+   "1792-08-29",
+   "1792-09-02",
+   4
+  ],
+  [
+   "1792-09-29",
+   "1792-09-30",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1792-07-03",
+   "date_julian": "1792-06-22",
+   "lmt_start": "22:00",
+   "lmt_mid": "00:02",
+   "lmt_end": "02:04",
+   "az": 199.4,
+   "alt": 15.55,
+   "sun_alt": -13.2,
+   "phase": 161.4,
+   "illum": 0.97,
+   "minutes": 246,
+   "ut_mid": "1792-07-03T00:17Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-07-04",
+   "date_julian": "1792-06-23",
+   "lmt_start": "23:02",
+   "lmt_mid": "00:52",
+   "lmt_end": "02:40",
+   "az": 196.4,
+   "alt": 16.14,
+   "sun_alt": -12.6,
+   "phase": 176.2,
+   "illum": 1.0,
+   "minutes": 220,
+   "ut_mid": "1792-07-04T01:07Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-06-05",
+   "date_julian": "1792-05-25",
+   "lmt_start": "23:18",
+   "lmt_mid": "00:58",
+   "lmt_end": "02:36",
+   "az": 194.2,
+   "alt": 16.93,
+   "sun_alt": -12.4,
+   "phase": 180.2,
+   "illum": 1.0,
+   "minutes": 200,
+   "ut_mid": "1792-06-05T01:13Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-07-31",
+   "date_julian": "1792-07-20",
+   "lmt_start": "21:44",
+   "lmt_mid": "23:50",
+   "lmt_end": "01:56",
+   "az": 200.2,
+   "alt": 16.0,
+   "sun_alt": -18.2,
+   "phase": 157.4,
+   "illum": 0.96,
+   "minutes": 254,
+   "ut_mid": "1792-08-01T00:05Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-06-06",
+   "date_julian": "1792-05-26",
+   "lmt_start": "00:20",
+   "lmt_mid": "01:28",
+   "lmt_end": "02:36",
+   "az": 186.4,
+   "alt": 17.15,
+   "sun_alt": -11.0,
+   "phase": 194.8,
+   "illum": 0.98,
+   "minutes": 138,
+   "ut_mid": "1792-06-06T01:43Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-07-05",
+   "date_julian": "1792-06-24",
+   "lmt_start": "00:06",
+   "lmt_mid": "01:24",
+   "lmt_end": "02:42",
+   "az": 189.3,
+   "alt": 18.52,
+   "sun_alt": -11.4,
+   "phase": 190.9,
+   "illum": 0.99,
+   "minutes": 158,
+   "ut_mid": "1792-07-05T01:39Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-06-04",
+   "date_julian": "1792-05-24",
+   "lmt_start": "22:18",
+   "lmt_mid": "00:28",
+   "lmt_end": "02:37",
+   "az": 201.9,
+   "alt": 17.45,
+   "sun_alt": -13.4,
+   "phase": 165.8,
+   "illum": 0.98,
+   "minutes": 262,
+   "ut_mid": "1792-06-04T00:43Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-08-02",
+   "date_julian": "1792-07-22",
+   "lmt_start": "22:48",
+   "lmt_mid": "01:02",
+   "lmt_end": "03:14",
+   "az": 203.2,
+   "alt": 17.44,
+   "sun_alt": -17.5,
+   "phase": 172.3,
+   "illum": 1.0,
+   "minutes": 268,
+   "ut_mid": "1792-08-02T01:17Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-08-29",
+   "date_julian": "1792-08-18",
+   "lmt_start": "21:30",
+   "lmt_mid": "23:50",
+   "lmt_end": "02:08",
+   "az": 205.0,
+   "alt": 18.61,
+   "sun_alt": -27.4,
+   "phase": 153.5,
+   "illum": 0.95,
+   "minutes": 280,
+   "ut_mid": "1792-08-30T00:05Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-08-03",
+   "date_julian": "1792-07-23",
+   "lmt_start": "01:32",
+   "lmt_mid": "02:32",
+   "lmt_end": "03:32",
+   "az": 211.4,
+   "alt": 18.57,
+   "sun_alt": -12.1,
+   "phase": 187.3,
+   "illum": 1.0,
+   "minutes": 122,
+   "ut_mid": "1792-08-03T02:47Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-06-03",
+   "date_julian": "1792-05-23",
+   "lmt_start": "00:34",
+   "lmt_mid": "01:20",
+   "lmt_end": "02:04",
+   "az": 227.8,
+   "alt": 11.06,
+   "sun_alt": -11.7,
+   "phase": 152.4,
+   "illum": 0.94,
+   "minutes": 92,
+   "ut_mid": "1792-06-03T01:35Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-08-31",
+   "date_julian": "1792-08-20",
+   "lmt_start": "00:50",
+   "lmt_mid": "02:04",
+   "lmt_end": "03:16",
+   "az": 224.2,
+   "alt": 15.89,
+   "sun_alt": -22.4,
+   "phase": 168.6,
+   "illum": 0.99,
+   "minutes": 148,
+   "ut_mid": "1792-08-31T02:19Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-09-01",
+   "date_julian": "1792-08-21",
+   "lmt_start": "02:36",
+   "lmt_mid": "03:18",
+   "lmt_end": "04:00",
+   "az": 230.5,
+   "alt": 17.73,
+   "sun_alt": -15.2,
+   "phase": 182.9,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1792-09-01T03:33Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-09-29",
+   "date_julian": "1792-09-18",
+   "lmt_start": "01:39",
+   "lmt_mid": "02:08",
+   "lmt_end": "02:34",
+   "az": 234.0,
+   "alt": 18.74,
+   "sun_alt": -31.5,
+   "phase": 163.5,
+   "illum": 0.98,
+   "minutes": 56,
+   "ut_mid": "1792-09-29T02:23Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-07-06",
+   "date_julian": "1792-06-25",
+   "lmt_start": "01:07",
+   "lmt_mid": "01:56",
+   "lmt_end": "02:42",
+   "az": 182.5,
+   "alt": 21.59,
+   "sun_alt": -9.7,
+   "phase": 205.4,
+   "illum": 0.95,
+   "minutes": 96,
+   "ut_mid": "1792-07-06T02:11Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-09-02",
+   "date_julian": "1792-08-22",
+   "lmt_start": "04:10",
+   "lmt_mid": "04:20",
+   "lmt_end": "04:30",
+   "az": 235.0,
+   "alt": 20.7,
+   "sun_alt": -7.5,
+   "phase": 196.7,
+   "illum": 0.98,
+   "minutes": 22,
+   "ut_mid": "1792-09-02T04:35Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-09-30",
+   "date_julian": "1792-09-19",
+   "lmt_start": "03:06",
+   "lmt_mid": "03:09",
+   "lmt_end": "03:14",
+   "az": 238.8,
+   "alt": 21.4,
+   "sun_alt": -24.7,
+   "phase": 177.1,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1792-09-30T03:25Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1792-08-04",
+   "date_julian": "1792-07-24",
+   "lmt_start": "03:34",
+   "lmt_mid": "03:34",
+   "lmt_end": "03:34",
+   "az": 214.2,
+   "alt": 21.97,
+   "sun_alt": -6.0,
+   "phase": 201.8,
+   "illum": 0.96,
+   "minutes": 2,
+   "ut_mid": "1792-08-04T03:49Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Signed and dated 1794 on the boat; probably RA 1794 no. 152",
+    "Summer 1792 tour of North Wales"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 21,
+  "expected_by_chance": 12.7,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.33,
+ "confidence": "shortlist"
+}

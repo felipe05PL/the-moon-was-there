@@ -1,0 +1,658 @@
+{
+ "id": "stanisawski-moonrise-over-krzemionki",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 50.0381,
+  "lon": 19.9585,
+  "start": "1902-04-01",
+  "end": "1902-10-31",
+  "body": "moon",
+  "az": 115,
+  "az_tol": 35,
+  "alt": [
+   0.5,
+   12.5
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 27,
+ "n_after_clues": 27,
+ "lunations": [
+  [
+   "1902-04-21",
+   "1902-04-22",
+   "1902-04-23"
+  ],
+  [
+   "1902-05-21",
+   "1902-05-22",
+   "1902-05-23",
+   "1902-05-24"
+  ],
+  [
+   "1902-06-19",
+   "1902-06-20",
+   "1902-06-21",
+   "1902-06-22"
+  ],
+  [
+   "1902-07-19",
+   "1902-07-20",
+   "1902-07-21",
+   "1902-07-22"
+  ],
+  [
+   "1902-08-17",
+   "1902-08-18",
+   "1902-08-19",
+   "1902-08-20"
+  ],
+  [
+   "1902-09-15",
+   "1902-09-16",
+   "1902-09-17",
+   "1902-09-18",
+   "1902-09-19"
+  ],
+  [
+   "1902-10-15",
+   "1902-10-16",
+   "1902-10-17"
+  ]
+ ],
+ "runs": [
+  [
+   "1902-04-21",
+   "1902-04-23",
+   3
+  ],
+  [
+   "1902-05-21",
+   "1902-05-24",
+   4
+  ],
+  [
+   "1902-06-19",
+   "1902-06-22",
+   4
+  ],
+  [
+   "1902-07-19",
+   "1902-07-22",
+   4
+  ],
+  [
+   "1902-08-17",
+   "1902-08-20",
+   4
+  ],
+  [
+   "1902-09-15",
+   "1902-09-19",
+   5
+  ],
+  [
+   "1902-10-15",
+   "1902-10-17",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1902-07-22",
+   "date_julian": "1902-07-09",
+   "lmt_start": "20:30",
+   "lmt_mid": "21:06",
+   "lmt_end": "21:40",
+   "az": 113.0,
+   "alt": 5.64,
+   "sun_alt": -8.5,
+   "phase": 204.3,
+   "illum": 0.96,
+   "minutes": 72,
+   "ut_mid": "1902-07-22T19:46Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-08-18",
+   "date_julian": "1902-08-05",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:00",
+   "az": 120.7,
+   "alt": 9.56,
+   "sun_alt": -3.6,
+   "phase": 174.2,
+   "illum": 1.0,
+   "minutes": 48,
+   "ut_mid": "1902-08-18T18:18Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-04-22",
+   "date_julian": "1902-04-09",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:26",
+   "az": 118.4,
+   "alt": 6.06,
+   "sun_alt": -6.2,
+   "phase": 179.8,
+   "illum": 1.0,
+   "minutes": 86,
+   "ut_mid": "1902-04-22T18:24Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-07-21",
+   "date_julian": "1902-07-08",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:32",
+   "az": 120.5,
+   "alt": 6.79,
+   "sun_alt": -6.4,
+   "phase": 192.6,
+   "illum": 0.99,
+   "minutes": 92,
+   "ut_mid": "1902-07-21T19:28Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-08-19",
+   "date_julian": "1902-08-06",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:22",
+   "az": 111.3,
+   "alt": 7.46,
+   "sun_alt": -5.4,
+   "phase": 186.1,
+   "illum": 1.0,
+   "minutes": 72,
+   "ut_mid": "1902-08-19T18:28Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-09-16",
+   "date_julian": "1902-09-03",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:32",
+   "lmt_end": "18:48",
+   "az": 110.4,
+   "alt": 9.97,
+   "sun_alt": -3.1,
+   "phase": 167.1,
+   "illum": 0.99,
+   "minutes": 36,
+   "ut_mid": "1902-09-16T17:12Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-07-20",
+   "date_julian": "1902-07-07",
+   "lmt_start": "19:58",
+   "lmt_mid": "20:32",
+   "lmt_end": "21:06",
+   "az": 128.2,
+   "alt": 8.4,
+   "sun_alt": -4.3,
+   "phase": 181.2,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1902-07-20T19:12Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-06-22",
+   "date_julian": "1902-06-09",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:32",
+   "lmt_end": "22:10",
+   "az": 125.9,
+   "alt": 5.25,
+   "sun_alt": -8.8,
+   "phase": 199.3,
+   "illum": 0.97,
+   "minutes": 78,
+   "ut_mid": "1902-06-22T20:12Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-08-20",
+   "date_julian": "1902-08-07",
+   "lmt_start": "19:26",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:34",
+   "az": 102.0,
+   "alt": 5.54,
+   "sun_alt": -7.4,
+   "phase": 198.2,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1902-08-20T18:40Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-05-21",
+   "date_julian": "1902-05-08",
+   "lmt_start": "19:46",
+   "lmt_mid": "20:12",
+   "lmt_end": "20:38",
+   "az": 132.6,
+   "alt": 9.61,
+   "sun_alt": -3.6,
+   "phase": 172.8,
+   "illum": 1.0,
+   "minutes": 54,
+   "ut_mid": "1902-05-21T18:52Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-05-22",
+   "date_julian": "1902-05-09",
+   "lmt_start": "19:54",
+   "lmt_mid": "20:42",
+   "lmt_end": "21:30",
+   "az": 130.1,
+   "alt": 6.26,
+   "sun_alt": -7.0,
+   "phase": 183.9,
+   "illum": 1.0,
+   "minutes": 98,
+   "ut_mid": "1902-05-22T19:22Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-06-21",
+   "date_julian": "1902-06-08",
+   "lmt_start": "20:16",
+   "lmt_mid": "21:08",
+   "lmt_end": "22:00",
+   "az": 131.3,
+   "alt": 6.77,
+   "sun_alt": -6.5,
+   "phase": 188.0,
+   "illum": 1.0,
+   "minutes": 106,
+   "ut_mid": "1902-06-21T19:48Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-05-23",
+   "date_julian": "1902-05-10",
+   "lmt_start": "20:48",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:32",
+   "az": 126.7,
+   "alt": 3.28,
+   "sun_alt": -9.9,
+   "phase": 195.0,
+   "illum": 0.98,
+   "minutes": 46,
+   "ut_mid": "1902-05-23T19:50Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-09-17",
+   "date_julian": "1902-09-04",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:12",
+   "az": 100.4,
+   "alt": 7.67,
+   "sun_alt": -5.1,
+   "phase": 179.5,
+   "illum": 1.0,
+   "minutes": 64,
+   "ut_mid": "1902-09-17T17:22Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-04-21",
+   "date_julian": "1902-04-08",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:24",
+   "az": 119.0,
+   "alt": 10.68,
+   "sun_alt": -1.8,
+   "phase": 168.3,
+   "illum": 0.99,
+   "minutes": 26,
+   "ut_mid": "1902-04-21T17:52Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-06-20",
+   "date_julian": "1902-06-07",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:46",
+   "lmt_end": "21:20",
+   "az": 136.9,
+   "alt": 9.04,
+   "sun_alt": -4.2,
+   "phase": 176.9,
+   "illum": 1.0,
+   "minutes": 70,
+   "ut_mid": "1902-06-20T19:26Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-10-15",
+   "date_julian": "1902-10-02",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:38",
+   "az": 99.5,
+   "alt": 10.1,
+   "sun_alt": -2.3,
+   "phase": 159.5,
+   "illum": 0.97,
+   "minutes": 30,
+   "ut_mid": "1902-10-15T16:04Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-04-23",
+   "date_julian": "1902-04-10",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:18",
+   "lmt_end": "20:28",
+   "az": 117.8,
+   "alt": 2.21,
+   "sun_alt": -10.6,
+   "phase": 191.1,
+   "illum": 0.99,
+   "minutes": 24,
+   "ut_mid": "1902-04-23T18:58Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-07-19",
+   "date_julian": "1902-07-06",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:18",
+   "lmt_end": "20:36",
+   "az": 136.1,
+   "alt": 10.47,
+   "sun_alt": -2.4,
+   "phase": 169.8,
+   "illum": 0.99,
+   "minutes": 38,
+   "ut_mid": "1902-07-19T18:58Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-09-18",
+   "date_julian": "1902-09-05",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:22",
+   "az": 90.3,
+   "alt": 5.03,
+   "sun_alt": -7.0,
+   "phase": 192.1,
+   "illum": 0.99,
+   "minutes": 62,
+   "ut_mid": "1902-09-18T17:32Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-08-17",
+   "date_julian": "1902-08-04",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:34",
+   "az": 129.6,
+   "alt": 11.32,
+   "sun_alt": -1.6,
+   "phase": 162.6,
+   "illum": 0.98,
+   "minutes": 20,
+   "ut_mid": "1902-08-17T18:06Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-10-16",
+   "date_julian": "1902-10-03",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:08",
+   "az": 89.8,
+   "alt": 7.79,
+   "sun_alt": -4.8,
+   "phase": 172.5,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1902-10-16T16:18Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-06-19",
+   "date_julian": "1902-06-06",
+   "lmt_start": "20:12",
+   "lmt_mid": "20:22",
+   "lmt_end": "20:30",
+   "az": 141.7,
+   "alt": 11.61,
+   "sun_alt": -1.4,
+   "phase": 165.8,
+   "illum": 0.98,
+   "minutes": 20,
+   "ut_mid": "1902-06-19T19:02Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-09-15",
+   "date_julian": "1902-09-02",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:24",
+   "az": 119.9,
+   "alt": 11.71,
+   "sun_alt": -0.8,
+   "phase": 154.9,
+   "illum": 0.95,
+   "minutes": 10,
+   "ut_mid": "1902-09-15T17:00Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-10-17",
+   "date_julian": "1902-10-04",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:20",
+   "az": 82.8,
+   "alt": 7.37,
+   "sun_alt": -10.0,
+   "phase": 186.0,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1902-10-17T16:48Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-09-19",
+   "date_julian": "1902-09-06",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:20",
+   "az": 81.8,
+   "alt": 3.57,
+   "sun_alt": -10.5,
+   "phase": 205.1,
+   "illum": 0.95,
+   "minutes": 20,
+   "ut_mid": "1902-09-19T17:52Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1902-05-24",
+   "date_julian": "1902-05-11",
+   "lmt_start": "21:34",
+   "lmt_mid": "21:34",
+   "lmt_end": "21:34",
+   "az": 122.1,
+   "alt": 0.55,
+   "sun_alt": -12.0,
+   "phase": 206.0,
+   "illum": 0.95,
+   "minutes": 2,
+   "ut_mid": "1902-05-24T20:14Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Yellow flowers and green ground in the foreground",
+    "Dated 1902"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 34,
+  "expected_by_chance": 14.83,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.58,
+ "confidence": "undatable"
+}

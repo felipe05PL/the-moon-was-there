@@ -1,0 +1,107 @@
+{
+ "id": "burr-caernarfon-1899",
+ "wikidata": null,
+ "title": "Sunset, Caernarvon, North Wales",
+ "artist": "George Elbert Burr",
+ "year_text": "7 August 1899",
+ "museum": "Smithsonian American Art Museum",
+ "page_url": "https://americanart.si.edu/collections/search/artwork/?id=3345",
+ "image": {
+  "local": "datos/img/m/saam198383189.jpg",
+  "commons_file": null,
+  "page": "https://americanart.si.edu/collections/search/artwork/?id=3345",
+  "licence": "CC0",
+  "credit": "Smithsonian American Art Museum"
+ },
+ "category": "confirmed",
+ "summary": "A tiny sunset over the Menai Strait, with the place and the day written in the corner. The date is the artist's. The sky can only nod: early in August the Sun does go down over the low shore of Anglesey, straight across the water from the town.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small orange disc among violet cloud above a low blue line of distant land, with a reflection on the water and a small sail."
+ },
+ "source_batch": "T01-sol-y-mar",
+ "site": {
+  "place": "Waterfront at Caernarfon on the Menai Strait",
+  "observer": {
+   "lat": 53.1393,
+   "lon": -4.2768,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Inscription names the town; exact spot assumed",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=Caernarfon+Castle",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   313
+  ],
+  "target": {
+   "x": 247,
+   "y": 137
+  },
+  "horizon_y": 172,
+  "azimuth": 280,
+  "azimuth_err": 30,
+  "how": "He looked across the water toward the western sky (over the Strait / Caernarfon Bay). The far blue land has no identifiable peak, so it cannot be measured.",
+  "altitude": 3.5,
+  "altitude_err": 2
+ },
+ "window": {
+  "start": "1899-08-07",
+  "end": "1899-08-07",
+  "why": "Inscribed with day and year.",
+  "sources": [
+   {
+    "url": "https://americanart.si.edu/collections/search/artwork/?id=3345",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The sheet is inscribed with the place and \"Aug 7 - 99\".",
+   "source": "https://americanart.si.edu/collections/search/artwork/?id=3345",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "We know the town, not the spot, so the direction is only good to thirty degrees. Any evening of that summer would agree.",
+  "The far shore has no hill we can name."
+ ],
+ "already_dated": {
+  "by": "Artist's inscription (not an astronomical dating)",
+  "result": "7 August 1899",
+  "source_url": "https://americanart.si.edu/collections/search/artwork/?id=3345"
+ },
+ "sources": [
+  {
+   "url": "https://americanart.si.edu/collections/search/artwork/?id=3345",
+   "what_it_supports": "Title, year, museum number"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?format=json&q=Caernarfon+Castle",
+   "what_it_supports": "Town coordinates"
+  }
+ ],
+ "date": "1899-08-07",
+ "headline": "7 August 1899, as it says on the sheet",
+ "artist_dates": "1859-1939",
+ "real_sky": {
+  "ut": "1899-08-07T19:20Z",
+  "lat": 53.1393,
+  "lon": -4.2768,
+  "az": 292,
+  "alt": 6,
+  "fov": 45,
+  "ground": "water",
+  "caption": "The real sky across the Menai Strait on 7 August 1899, a few minutes past seven, local time."
+ },
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

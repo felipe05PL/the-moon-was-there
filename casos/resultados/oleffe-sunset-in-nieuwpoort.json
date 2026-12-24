@@ -1,0 +1,5549 @@
+{
+ "id": "oleffe-sunset-in-nieuwpoort",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 51.1167,
+  "lon": 2.75,
+  "start": "1906-01-01",
+  "end": "1906-12-31",
+  "body": "sun",
+  "az": 290,
+  "az_tol": 45,
+  "alt": [
+   -0.5,
+   7
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 275,
+ "n_after_clues": 275,
+ "lunations": [
+  [
+   "1906-02-05",
+   "1906-02-06",
+   "1906-02-07",
+   "1906-02-08",
+   "1906-02-09",
+   "1906-02-10",
+   "1906-02-11",
+   "1906-02-12",
+   "1906-02-13",
+   "1906-02-14",
+   "1906-02-15",
+   "1906-02-16",
+   "1906-02-17",
+   "1906-02-18",
+   "1906-02-19",
+   "1906-02-20",
+   "1906-02-21",
+   "1906-02-22",
+   "1906-02-23",
+   "1906-02-24",
+   "1906-02-25",
+   "1906-02-26",
+   "1906-02-27",
+   "1906-02-28",
+   "1906-03-01",
+   "1906-03-02",
+   "1906-03-03",
+   "1906-03-04",
+   "1906-03-05",
+   "1906-03-06",
+   "1906-03-07",
+   "1906-03-08",
+   "1906-03-09",
+   "1906-03-10",
+   "1906-03-11",
+   "1906-03-12",
+   "1906-03-13",
+   "1906-03-14",
+   "1906-03-15",
+   "1906-03-16",
+   "1906-03-17",
+   "1906-03-18",
+   "1906-03-19",
+   "1906-03-20",
+   "1906-03-21",
+   "1906-03-22",
+   "1906-03-23",
+   "1906-03-24",
+   "1906-03-25",
+   "1906-03-26",
+   "1906-03-27",
+   "1906-03-28",
+   "1906-03-29",
+   "1906-03-30",
+   "1906-03-31",
+   "1906-04-01",
+   "1906-04-02",
+   "1906-04-03",
+   "1906-04-04",
+   "1906-04-05",
+   "1906-04-06",
+   "1906-04-07",
+   "1906-04-08",
+   "1906-04-09",
+   "1906-04-10",
+   "1906-04-11",
+   "1906-04-12",
+   "1906-04-13",
+   "1906-04-14",
+   "1906-04-15",
+   "1906-04-16",
+   "1906-04-17",
+   "1906-04-18",
+   "1906-04-19",
+   "1906-04-20",
+   "1906-04-21",
+   "1906-04-22",
+   "1906-04-23",
+   "1906-04-24",
+   "1906-04-25",
+   "1906-04-26",
+   "1906-04-27",
+   "1906-04-28",
+   "1906-04-29",
+   "1906-04-30",
+   "1906-05-01",
+   "1906-05-02",
+   "1906-05-03",
+   "1906-05-04",
+   "1906-05-05",
+   "1906-05-06",
+   "1906-05-07",
+   "1906-05-08",
+   "1906-05-09",
+   "1906-05-10",
+   "1906-05-11",
+   "1906-05-12",
+   "1906-05-13",
+   "1906-05-14",
+   "1906-05-15",
+   "1906-05-16",
+   "1906-05-17",
+   "1906-05-18",
+   "1906-05-19",
+   "1906-05-20",
+   "1906-05-21",
+   "1906-05-22",
+   "1906-05-23",
+   "1906-05-24",
+   "1906-05-25",
+   "1906-05-26",
+   "1906-05-27",
+   "1906-05-28",
+   "1906-05-29",
+   "1906-05-30",
+   "1906-05-31",
+   "1906-06-01",
+   "1906-06-02",
+   "1906-06-03",
+   "1906-06-04",
+   "1906-06-05",
+   "1906-06-06",
+   "1906-06-07",
+   "1906-06-08",
+   "1906-06-09",
+   "1906-06-10",
+   "1906-06-11",
+   "1906-06-12",
+   "1906-06-13",
+   "1906-06-14",
+   "1906-06-15",
+   "1906-06-16",
+   "1906-06-17",
+   "1906-06-18",
+   "1906-06-19",
+   "1906-06-20",
+   "1906-06-21",
+   "1906-06-22",
+   "1906-06-23",
+   "1906-06-24",
+   "1906-06-25",
+   "1906-06-26",
+   "1906-06-27",
+   "1906-06-28",
+   "1906-06-29",
+   "1906-06-30",
+   "1906-07-01",
+   "1906-07-02",
+   "1906-07-03",
+   "1906-07-04",
+   "1906-07-05",
+   "1906-07-06",
+   "1906-07-07",
+   "1906-07-08",
+   "1906-07-09",
+   "1906-07-10",
+   "1906-07-11",
+   "1906-07-12",
+   "1906-07-13",
+   "1906-07-14",
+   "1906-07-15",
+   "1906-07-16",
+   "1906-07-17",
+   "1906-07-18",
+   "1906-07-19",
+   "1906-07-20",
+   "1906-07-21",
+   "1906-07-22",
+   "1906-07-23",
+   "1906-07-24",
+   "1906-07-25",
+   "1906-07-26",
+   "1906-07-27",
+   "1906-07-28",
+   "1906-07-29",
+   "1906-07-30",
+   "1906-07-31",
+   "1906-08-01",
+   "1906-08-02",
+   "1906-08-03",
+   "1906-08-04",
+   "1906-08-05",
+   "1906-08-06",
+   "1906-08-07",
+   "1906-08-08",
+   "1906-08-09",
+   "1906-08-10",
+   "1906-08-11",
+   "1906-08-12",
+   "1906-08-13",
+   "1906-08-14",
+   "1906-08-15",
+   "1906-08-16",
+   "1906-08-17",
+   "1906-08-18",
+   "1906-08-19",
+   "1906-08-20",
+   "1906-08-21",
+   "1906-08-22",
+   "1906-08-23",
+   "1906-08-24",
+   "1906-08-25",
+   "1906-08-26",
+   "1906-08-27",
+   "1906-08-28",
+   "1906-08-29",
+   "1906-08-30",
+   "1906-08-31",
+   "1906-09-01",
+   "1906-09-02",
+   "1906-09-03",
+   "1906-09-04",
+   "1906-09-05",
+   "1906-09-06",
+   "1906-09-07",
+   "1906-09-08",
+   "1906-09-09",
+   "1906-09-10",
+   "1906-09-11",
+   "1906-09-12",
+   "1906-09-13",
+   "1906-09-14",
+   "1906-09-15",
+   "1906-09-16",
+   "1906-09-17",
+   "1906-09-18",
+   "1906-09-19",
+   "1906-09-20",
+   "1906-09-21",
+   "1906-09-22",
+   "1906-09-23",
+   "1906-09-24",
+   "1906-09-25",
+   "1906-09-26",
+   "1906-09-27",
+   "1906-09-28",
+   "1906-09-29",
+   "1906-09-30",
+   "1906-10-01",
+   "1906-10-02",
+   "1906-10-03",
+   "1906-10-04",
+   "1906-10-05",
+   "1906-10-06",
+   "1906-10-07",
+   "1906-10-08",
+   "1906-10-09",
+   "1906-10-10",
+   "1906-10-11",
+   "1906-10-12",
+   "1906-10-13",
+   "1906-10-14",
+   "1906-10-15",
+   "1906-10-16",
+   "1906-10-17",
+   "1906-10-18",
+   "1906-10-19",
+   "1906-10-20",
+   "1906-10-21",
+   "1906-10-22",
+   "1906-10-23",
+   "1906-10-24",
+   "1906-10-25",
+   "1906-10-26",
+   "1906-10-27",
+   "1906-10-28",
+   "1906-10-29",
+   "1906-10-30",
+   "1906-10-31",
+   "1906-11-01",
+   "1906-11-02",
+   "1906-11-03",
+   "1906-11-04",
+   "1906-11-05",
+   "1906-11-06"
+  ]
+ ],
+ "runs": [
+  [
+   "1906-02-05",
+   "1906-11-06",
+   275
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1906-04-30",
+   "date_julian": "1906-04-17",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:20",
+   "az": 290.1,
+   "alt": 2.99,
+   "sun_alt": 3.0,
+   "phase": 78.2,
+   "illum": 0.4,
+   "minutes": 54,
+   "ut_mid": "1906-04-30T18:43Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-01",
+   "date_julian": "1906-04-18",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:22",
+   "az": 290.7,
+   "alt": 2.92,
+   "sun_alt": 2.9,
+   "phase": 89.8,
+   "illum": 0.5,
+   "minutes": 56,
+   "ut_mid": "1906-05-01T18:45Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-12",
+   "date_julian": "1906-07-30",
+   "lmt_start": "18:38",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:30",
+   "az": 290.8,
+   "alt": 3.0,
+   "sun_alt": 3.0,
+   "phase": 277.3,
+   "illum": 0.44,
+   "minutes": 54,
+   "ut_mid": "1906-08-12T18:53Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-29",
+   "date_julian": "1906-04-16",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:18",
+   "az": 289.5,
+   "alt": 3.05,
+   "sun_alt": 3.1,
+   "phase": 66.9,
+   "illum": 0.3,
+   "minutes": 54,
+   "ut_mid": "1906-04-29T18:41Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-11",
+   "date_julian": "1906-07-29",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:32",
+   "az": 291.4,
+   "alt": 2.97,
+   "sun_alt": 3.0,
+   "phase": 266.4,
+   "illum": 0.53,
+   "minutes": 54,
+   "ut_mid": "1906-08-11T18:54Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-13",
+   "date_julian": "1906-07-31",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:28",
+   "az": 290.3,
+   "alt": 3.03,
+   "sun_alt": 3.0,
+   "phase": 288.2,
+   "illum": 0.34,
+   "minutes": 54,
+   "ut_mid": "1906-08-13T18:51Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-14",
+   "date_julian": "1906-08-01",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:26",
+   "az": 289.7,
+   "alt": 3.06,
+   "sun_alt": 3.1,
+   "phase": 299.2,
+   "illum": 0.26,
+   "minutes": 54,
+   "ut_mid": "1906-08-14T18:49Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-28",
+   "date_julian": "1906-04-15",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:16",
+   "az": 288.9,
+   "alt": 3.12,
+   "sun_alt": 3.1,
+   "phase": 55.8,
+   "illum": 0.22,
+   "minutes": 54,
+   "ut_mid": "1906-04-28T18:38Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-02",
+   "date_julian": "1906-04-19",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:24",
+   "az": 291.3,
+   "alt": 2.85,
+   "sun_alt": 2.9,
+   "phase": 101.8,
+   "illum": 0.6,
+   "minutes": 56,
+   "ut_mid": "1906-05-02T18:47Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-03",
+   "date_julian": "1906-04-20",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:24",
+   "az": 291.5,
+   "alt": 3.06,
+   "sun_alt": 3.1,
+   "phase": 114.2,
+   "illum": 0.7,
+   "minutes": 54,
+   "ut_mid": "1906-05-03T18:47Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-10",
+   "date_julian": "1906-07-28",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:34",
+   "az": 291.9,
+   "alt": 2.94,
+   "sun_alt": 2.9,
+   "phase": 255.3,
+   "illum": 0.63,
+   "minutes": 56,
+   "ut_mid": "1906-08-10T18:57Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-15",
+   "date_julian": "1906-08-02",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:24",
+   "az": 289.2,
+   "alt": 3.08,
+   "sun_alt": 3.1,
+   "phase": 310.2,
+   "illum": 0.18,
+   "minutes": 54,
+   "ut_mid": "1906-08-15T18:47Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-27",
+   "date_julian": "1906-04-14",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:16",
+   "az": 288.7,
+   "alt": 2.9,
+   "sun_alt": 2.9,
+   "phase": 44.8,
+   "illum": 0.15,
+   "minutes": 54,
+   "ut_mid": "1906-04-27T18:38Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-04",
+   "date_julian": "1906-04-21",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:00",
+   "lmt_end": "19:26",
+   "az": 292.1,
+   "alt": 2.99,
+   "sun_alt": 3.0,
+   "phase": 127.1,
+   "illum": 0.8,
+   "minutes": 54,
+   "ut_mid": "1906-05-04T18:49Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-16",
+   "date_julian": "1906-08-03",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:56",
+   "lmt_end": "19:22",
+   "az": 288.7,
+   "alt": 3.1,
+   "sun_alt": 3.1,
+   "phase": 321.4,
+   "illum": 0.11,
+   "minutes": 54,
+   "ut_mid": "1906-08-16T18:45Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-17",
+   "date_julian": "1906-08-04",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:54",
+   "lmt_end": "19:20",
+   "az": 288.1,
+   "alt": 3.12,
+   "sun_alt": 3.1,
+   "phase": 332.9,
+   "illum": 0.05,
+   "minutes": 54,
+   "ut_mid": "1906-08-17T18:43Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-26",
+   "date_julian": "1906-04-13",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:14",
+   "az": 288.1,
+   "alt": 2.97,
+   "sun_alt": 3.0,
+   "phase": 33.9,
+   "illum": 0.08,
+   "minutes": 54,
+   "ut_mid": "1906-04-26T18:37Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-05",
+   "date_julian": "1906-04-22",
+   "lmt_start": "18:34",
+   "lmt_mid": "19:02",
+   "lmt_end": "19:28",
+   "az": 292.7,
+   "alt": 2.92,
+   "sun_alt": 2.9,
+   "phase": 140.5,
+   "illum": 0.89,
+   "minutes": 56,
+   "ut_mid": "1906-05-05T18:51Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-08",
+   "date_julian": "1906-07-26",
+   "lmt_start": "18:44",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:38",
+   "az": 292.9,
+   "alt": 2.86,
+   "sun_alt": 2.9,
+   "phase": 232.6,
+   "illum": 0.8,
+   "minutes": 56,
+   "ut_mid": "1906-08-08T19:01Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-09",
+   "date_julian": "1906-07-27",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:36",
+   "az": 292.4,
+   "alt": 2.9,
+   "sun_alt": 2.9,
+   "phase": 244.1,
+   "illum": 0.72,
+   "minutes": 56,
+   "ut_mid": "1906-08-09T18:59Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-18",
+   "date_julian": "1906-08-05",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:18",
+   "az": 287.6,
+   "alt": 3.13,
+   "sun_alt": 3.1,
+   "phase": 344.6,
+   "illum": 0.02,
+   "minutes": 54,
+   "ut_mid": "1906-08-18T18:41Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-25",
+   "date_julian": "1906-04-12",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:12",
+   "az": 287.5,
+   "alt": 3.03,
+   "sun_alt": 3.0,
+   "phase": 23.0,
+   "illum": 0.04,
+   "minutes": 54,
+   "ut_mid": "1906-04-25T18:35Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-06",
+   "date_julian": "1906-04-23",
+   "lmt_start": "18:36",
+   "lmt_mid": "19:04",
+   "lmt_end": "19:30",
+   "az": 293.2,
+   "alt": 2.85,
+   "sun_alt": 2.9,
+   "phase": 154.3,
+   "illum": 0.95,
+   "minutes": 56,
+   "ut_mid": "1906-05-06T18:53Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-07",
+   "date_julian": "1906-07-25",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:14",
+   "lmt_end": "19:40",
+   "az": 293.5,
+   "alt": 2.81,
+   "sun_alt": 2.8,
+   "phase": 220.8,
+   "illum": 0.88,
+   "minutes": 56,
+   "ut_mid": "1906-08-07T19:03Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-24",
+   "date_julian": "1906-04-11",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:10",
+   "az": 286.8,
+   "alt": 3.1,
+   "sun_alt": 3.1,
+   "phase": 12.1,
+   "illum": 0.01,
+   "minutes": 54,
+   "ut_mid": "1906-04-24T18:33Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-07",
+   "date_julian": "1906-04-24",
+   "lmt_start": "18:38",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:32",
+   "az": 293.8,
+   "alt": 2.78,
+   "sun_alt": 2.8,
+   "phase": 168.5,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1906-05-07T18:54Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-08",
+   "date_julian": "1906-04-25",
+   "lmt_start": "18:38",
+   "lmt_mid": "19:06",
+   "lmt_end": "19:32",
+   "az": 294.0,
+   "alt": 2.98,
+   "sun_alt": 3.0,
+   "phase": 182.9,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1906-05-08T18:54Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-06",
+   "date_julian": "1906-07-24",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:42",
+   "az": 294.0,
+   "alt": 2.76,
+   "sun_alt": 2.8,
+   "phase": 208.7,
+   "illum": 0.94,
+   "minutes": 56,
+   "ut_mid": "1906-08-06T19:05Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-19",
+   "date_julian": "1906-08-06",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:16",
+   "az": 287.1,
+   "alt": 3.15,
+   "sun_alt": 3.1,
+   "phase": 356.5,
+   "illum": 0.0,
+   "minutes": 54,
+   "ut_mid": "1906-08-19T18:38Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-23",
+   "date_julian": "1906-04-10",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:08",
+   "az": 286.6,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 1.1,
+   "illum": 0.0,
+   "minutes": 52,
+   "ut_mid": "1906-04-23T18:33Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-09",
+   "date_julian": "1906-04-26",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:08",
+   "lmt_end": "19:34",
+   "az": 294.5,
+   "alt": 2.91,
+   "sun_alt": 2.9,
+   "phase": 197.2,
+   "illum": 0.98,
+   "minutes": 56,
+   "ut_mid": "1906-05-09T18:57Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-05",
+   "date_julian": "1906-07-23",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:42",
+   "az": 294.1,
+   "alt": 2.98,
+   "sun_alt": 3.0,
+   "phase": 196.2,
+   "illum": 0.98,
+   "minutes": 56,
+   "ut_mid": "1906-08-05T19:05Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-20",
+   "date_julian": "1906-08-07",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:50",
+   "lmt_end": "19:14",
+   "az": 286.9,
+   "alt": 2.87,
+   "sun_alt": 2.9,
+   "phase": 8.8,
+   "illum": 0.01,
+   "minutes": 52,
+   "ut_mid": "1906-08-20T18:38Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-22",
+   "date_julian": "1906-04-09",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:06",
+   "az": 286.0,
+   "alt": 2.94,
+   "sun_alt": 2.9,
+   "phase": 350.1,
+   "illum": 0.01,
+   "minutes": 52,
+   "ut_mid": "1906-04-22T18:31Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-04",
+   "date_julian": "1906-07-22",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:44",
+   "az": 294.7,
+   "alt": 2.93,
+   "sun_alt": 2.9,
+   "phase": 183.3,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1906-08-04T19:07Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-21",
+   "date_julian": "1906-08-08",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:48",
+   "lmt_end": "19:12",
+   "az": 286.4,
+   "alt": 2.87,
+   "sun_alt": 2.9,
+   "phase": 21.3,
+   "illum": 0.03,
+   "minutes": 52,
+   "ut_mid": "1906-08-21T18:37Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-21",
+   "date_julian": "1906-04-08",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:06",
+   "az": 285.3,
+   "alt": 3.0,
+   "sun_alt": 3.0,
+   "phase": 339.0,
+   "illum": 0.03,
+   "minutes": 54,
+   "ut_mid": "1906-04-21T18:29Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-10",
+   "date_julian": "1906-04-27",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:36",
+   "az": 295.1,
+   "alt": 2.83,
+   "sun_alt": 2.8,
+   "phase": 211.4,
+   "illum": 0.93,
+   "minutes": 56,
+   "ut_mid": "1906-05-10T18:59Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-11",
+   "date_julian": "1906-04-28",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:38",
+   "az": 295.3,
+   "alt": 3.03,
+   "sun_alt": 3.0,
+   "phase": 225.2,
+   "illum": 0.85,
+   "minutes": 58,
+   "ut_mid": "1906-05-11T18:59Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-02",
+   "date_julian": "1906-07-20",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:48",
+   "az": 295.7,
+   "alt": 2.8,
+   "sun_alt": 2.8,
+   "phase": 156.9,
+   "illum": 0.96,
+   "minutes": 56,
+   "ut_mid": "1906-08-02T19:10Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-03",
+   "date_julian": "1906-07-21",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:20",
+   "lmt_end": "19:46",
+   "az": 295.2,
+   "alt": 2.87,
+   "sun_alt": 2.9,
+   "phase": 170.2,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1906-08-03T19:09Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-22",
+   "date_julian": "1906-08-09",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:10",
+   "az": 285.8,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 34.1,
+   "illum": 0.09,
+   "minutes": 52,
+   "ut_mid": "1906-08-22T18:35Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-12",
+   "date_julian": "1906-04-29",
+   "lmt_start": "18:44",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:38",
+   "az": 295.8,
+   "alt": 2.95,
+   "sun_alt": 2.9,
+   "phase": 238.6,
+   "illum": 0.76,
+   "minutes": 56,
+   "ut_mid": "1906-05-12T19:01Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-01",
+   "date_julian": "1906-07-19",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:50",
+   "az": 295.9,
+   "alt": 3.0,
+   "sun_alt": 3.0,
+   "phase": 143.4,
+   "illum": 0.9,
+   "minutes": 58,
+   "ut_mid": "1906-08-01T19:10Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-23",
+   "date_julian": "1906-08-10",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:08",
+   "az": 285.3,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 47.0,
+   "illum": 0.16,
+   "minutes": 52,
+   "ut_mid": "1906-08-23T18:33Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-19",
+   "date_julian": "1906-04-06",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:02",
+   "az": 284.4,
+   "alt": 2.84,
+   "sun_alt": 2.8,
+   "phase": 316.5,
+   "illum": 0.14,
+   "minutes": 52,
+   "ut_mid": "1906-04-19T18:27Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-20",
+   "date_julian": "1906-04-07",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:04",
+   "az": 284.7,
+   "alt": 3.06,
+   "sun_alt": 3.1,
+   "phase": 327.8,
+   "illum": 0.08,
+   "minutes": 54,
+   "ut_mid": "1906-04-20T18:27Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-13",
+   "date_julian": "1906-04-30",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:14",
+   "lmt_end": "19:40",
+   "az": 296.3,
+   "alt": 2.87,
+   "sun_alt": 2.9,
+   "phase": 251.5,
+   "illum": 0.66,
+   "minutes": 56,
+   "ut_mid": "1906-05-13T19:03Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-31",
+   "date_julian": "1906-07-18",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:50",
+   "az": 296.4,
+   "alt": 2.93,
+   "sun_alt": 2.9,
+   "phase": 129.8,
+   "illum": 0.82,
+   "minutes": 56,
+   "ut_mid": "1906-07-31T19:13Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-24",
+   "date_julian": "1906-08-11",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:06",
+   "az": 284.7,
+   "alt": 2.87,
+   "sun_alt": 2.9,
+   "phase": 60.1,
+   "illum": 0.25,
+   "minutes": 52,
+   "ut_mid": "1906-08-24T18:31Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-14",
+   "date_julian": "1906-05-01",
+   "lmt_start": "18:46",
+   "lmt_mid": "19:14",
+   "lmt_end": "19:42",
+   "az": 296.5,
+   "alt": 3.06,
+   "sun_alt": 3.1,
+   "phase": 263.9,
+   "illum": 0.55,
+   "minutes": 58,
+   "ut_mid": "1906-05-14T19:03Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-30",
+   "date_julian": "1906-07-17",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:52",
+   "az": 296.9,
+   "alt": 2.86,
+   "sun_alt": 2.9,
+   "phase": 116.3,
+   "illum": 0.72,
+   "minutes": 56,
+   "ut_mid": "1906-07-30T19:15Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-25",
+   "date_julian": "1906-08-12",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:04",
+   "az": 284.2,
+   "alt": 2.87,
+   "sun_alt": 2.9,
+   "phase": 73.3,
+   "illum": 0.36,
+   "minutes": 52,
+   "ut_mid": "1906-08-25T18:29Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-18",
+   "date_julian": "1906-04-05",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:00",
+   "az": 283.8,
+   "alt": 2.9,
+   "sun_alt": 2.9,
+   "phase": 305.0,
+   "illum": 0.21,
+   "minutes": 52,
+   "ut_mid": "1906-04-18T18:25Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-15",
+   "date_julian": "1906-05-02",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:16",
+   "lmt_end": "19:44",
+   "az": 297.0,
+   "alt": 2.97,
+   "sun_alt": 3.0,
+   "phase": 276.0,
+   "illum": 0.45,
+   "minutes": 58,
+   "ut_mid": "1906-05-15T19:05Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-16",
+   "date_julian": "1906-05-03",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:46",
+   "az": 297.5,
+   "alt": 2.89,
+   "sun_alt": 2.9,
+   "phase": 287.7,
+   "illum": 0.35,
+   "minutes": 58,
+   "ut_mid": "1906-05-16T19:07Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-28",
+   "date_julian": "1906-07-15",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:56",
+   "az": 297.5,
+   "alt": 2.96,
+   "sun_alt": 3.0,
+   "phase": 89.6,
+   "illum": 0.5,
+   "minutes": 58,
+   "ut_mid": "1906-07-28T19:17Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-29",
+   "date_julian": "1906-07-16",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:54",
+   "az": 297.0,
+   "alt": 3.04,
+   "sun_alt": 3.0,
+   "phase": 102.9,
+   "illum": 0.61,
+   "minutes": 58,
+   "ut_mid": "1906-07-29T19:15Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-26",
+   "date_julian": "1906-08-13",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:02",
+   "az": 283.6,
+   "alt": 2.86,
+   "sun_alt": 2.9,
+   "phase": 86.5,
+   "illum": 0.47,
+   "minutes": 52,
+   "ut_mid": "1906-08-26T18:27Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-17",
+   "date_julian": "1906-04-04",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:34",
+   "lmt_end": "18:58",
+   "az": 283.1,
+   "alt": 2.96,
+   "sun_alt": 3.0,
+   "phase": 293.2,
+   "illum": 0.3,
+   "minutes": 52,
+   "ut_mid": "1906-04-17T18:22Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-17",
+   "date_julian": "1906-05-04",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:18",
+   "lmt_end": "19:46",
+   "az": 297.7,
+   "alt": 3.07,
+   "sun_alt": 3.1,
+   "phase": 299.1,
+   "illum": 0.26,
+   "minutes": 58,
+   "ut_mid": "1906-05-17T19:07Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-27",
+   "date_julian": "1906-07-14",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:30",
+   "lmt_end": "19:56",
+   "az": 298.1,
+   "alt": 2.87,
+   "sun_alt": 2.9,
+   "phase": 76.6,
+   "illum": 0.38,
+   "minutes": 56,
+   "ut_mid": "1906-07-27T19:19Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-27",
+   "date_julian": "1906-08-14",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:00",
+   "az": 283.1,
+   "alt": 2.85,
+   "sun_alt": 2.9,
+   "phase": 99.8,
+   "illum": 0.58,
+   "minutes": 52,
+   "ut_mid": "1906-08-27T18:25Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-16",
+   "date_julian": "1906-04-03",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:32",
+   "lmt_end": "18:56",
+   "az": 282.5,
+   "alt": 3.02,
+   "sun_alt": 3.0,
+   "phase": 281.2,
+   "illum": 0.4,
+   "minutes": 52,
+   "ut_mid": "1906-04-16T18:21Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-18",
+   "date_julian": "1906-05-05",
+   "lmt_start": "18:52",
+   "lmt_mid": "19:20",
+   "lmt_end": "19:48",
+   "az": 298.2,
+   "alt": 2.98,
+   "sun_alt": 3.0,
+   "phase": 310.3,
+   "illum": 0.18,
+   "minutes": 58,
+   "ut_mid": "1906-05-18T19:09Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-26",
+   "date_julian": "1906-07-13",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:30",
+   "lmt_end": "19:58",
+   "az": 298.2,
+   "alt": 3.04,
+   "sun_alt": 3.0,
+   "phase": 63.8,
+   "illum": 0.28,
+   "minutes": 58,
+   "ut_mid": "1906-07-26T19:19Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-15",
+   "date_julian": "1906-04-02",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:56",
+   "az": 281.8,
+   "alt": 3.09,
+   "sun_alt": 3.1,
+   "phase": 268.8,
+   "illum": 0.51,
+   "minutes": 54,
+   "ut_mid": "1906-04-15T18:19Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-19",
+   "date_julian": "1906-05-06",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:50",
+   "az": 298.7,
+   "alt": 2.89,
+   "sun_alt": 2.9,
+   "phase": 321.4,
+   "illum": 0.11,
+   "minutes": 58,
+   "ut_mid": "1906-05-19T19:10Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-20",
+   "date_julian": "1906-05-07",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:50",
+   "az": 298.8,
+   "alt": 3.07,
+   "sun_alt": 3.1,
+   "phase": 332.4,
+   "illum": 0.06,
+   "minutes": 58,
+   "ut_mid": "1906-05-20T19:10Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-24",
+   "date_julian": "1906-07-11",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:02",
+   "az": 299.2,
+   "alt": 2.84,
+   "sun_alt": 2.8,
+   "phase": 38.8,
+   "illum": 0.11,
+   "minutes": 60,
+   "ut_mid": "1906-07-24T19:23Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-25",
+   "date_julian": "1906-07-12",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:00",
+   "az": 298.7,
+   "alt": 2.94,
+   "sun_alt": 2.9,
+   "phase": 51.2,
+   "illum": 0.19,
+   "minutes": 58,
+   "ut_mid": "1906-07-25T19:20Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-28",
+   "date_julian": "1906-08-15",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:34",
+   "lmt_end": "18:58",
+   "az": 282.5,
+   "alt": 2.84,
+   "sun_alt": 2.8,
+   "phase": 113.0,
+   "illum": 0.7,
+   "minutes": 52,
+   "ut_mid": "1906-08-28T18:22Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-14",
+   "date_julian": "1906-04-01",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:54",
+   "az": 281.6,
+   "alt": 2.85,
+   "sun_alt": 2.9,
+   "phase": 256.1,
+   "illum": 0.62,
+   "minutes": 52,
+   "ut_mid": "1906-04-14T18:19Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-21",
+   "date_julian": "1906-05-08",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:52",
+   "az": 299.3,
+   "alt": 2.97,
+   "sun_alt": 3.0,
+   "phase": 343.3,
+   "illum": 0.02,
+   "minutes": 58,
+   "ut_mid": "1906-05-21T19:13Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-22",
+   "date_julian": "1906-05-09",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:54",
+   "az": 299.8,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 354.2,
+   "illum": 0.0,
+   "minutes": 60,
+   "ut_mid": "1906-05-22T19:15Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-22",
+   "date_julian": "1906-07-09",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:04",
+   "az": 299.8,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 14.8,
+   "illum": 0.02,
+   "minutes": 60,
+   "ut_mid": "1906-07-22T19:25Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-23",
+   "date_julian": "1906-07-10",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:02",
+   "az": 299.3,
+   "alt": 2.99,
+   "sun_alt": 3.0,
+   "phase": 26.7,
+   "illum": 0.05,
+   "minutes": 58,
+   "ut_mid": "1906-07-23T19:23Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-29",
+   "date_julian": "1906-08-16",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:32",
+   "lmt_end": "18:56",
+   "az": 282.0,
+   "alt": 2.83,
+   "sun_alt": 2.8,
+   "phase": 126.1,
+   "illum": 0.79,
+   "minutes": 52,
+   "ut_mid": "1906-08-29T18:21Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-13",
+   "date_julian": "1906-03-31",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:52",
+   "az": 280.9,
+   "alt": 2.92,
+   "sun_alt": 2.9,
+   "phase": 242.9,
+   "illum": 0.73,
+   "minutes": 52,
+   "ut_mid": "1906-04-13T18:17Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-23",
+   "date_julian": "1906-05-10",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:26",
+   "lmt_end": "19:54",
+   "az": 299.9,
+   "alt": 3.04,
+   "sun_alt": 3.0,
+   "phase": 5.1,
+   "illum": 0.0,
+   "minutes": 58,
+   "ut_mid": "1906-05-23T19:15Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-30",
+   "date_julian": "1906-08-17",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:54",
+   "az": 281.4,
+   "alt": 2.81,
+   "sun_alt": 2.8,
+   "phase": 139.1,
+   "illum": 0.88,
+   "minutes": 52,
+   "ut_mid": "1906-08-30T18:19Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-24",
+   "date_julian": "1906-05-11",
+   "lmt_start": "18:58",
+   "lmt_mid": "19:28",
+   "lmt_end": "19:56",
+   "az": 300.4,
+   "alt": 2.94,
+   "sun_alt": 2.9,
+   "phase": 16.1,
+   "illum": 0.02,
+   "minutes": 60,
+   "ut_mid": "1906-05-24T19:17Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-20",
+   "date_julian": "1906-07-07",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:06",
+   "az": 300.5,
+   "alt": 2.91,
+   "sun_alt": 2.9,
+   "phase": 351.6,
+   "illum": 0.01,
+   "minutes": 60,
+   "ut_mid": "1906-07-20T19:27Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-21",
+   "date_julian": "1906-07-08",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:04",
+   "az": 300.0,
+   "alt": 3.03,
+   "sun_alt": 3.0,
+   "phase": 3.1,
+   "illum": 0.0,
+   "minutes": 58,
+   "ut_mid": "1906-07-21T19:25Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-08-31",
+   "date_julian": "1906-08-18",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:52",
+   "az": 280.9,
+   "alt": 2.79,
+   "sun_alt": 2.8,
+   "phase": 152.0,
+   "illum": 0.94,
+   "minutes": 52,
+   "ut_mid": "1906-08-31T18:17Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-11",
+   "date_julian": "1906-03-29",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:48",
+   "az": 279.6,
+   "alt": 3.04,
+   "sun_alt": 3.0,
+   "phase": 215.4,
+   "illum": 0.91,
+   "minutes": 52,
+   "ut_mid": "1906-04-11T18:13Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-12",
+   "date_julian": "1906-03-30",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:50",
+   "az": 280.2,
+   "alt": 2.98,
+   "sun_alt": 3.0,
+   "phase": 229.3,
+   "illum": 0.83,
+   "minutes": 52,
+   "ut_mid": "1906-04-12T18:15Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-25",
+   "date_julian": "1906-05-12",
+   "lmt_start": "19:00",
+   "lmt_mid": "19:30",
+   "lmt_end": "19:58",
+   "az": 300.8,
+   "alt": 2.84,
+   "sun_alt": 2.8,
+   "phase": 27.1,
+   "illum": 0.05,
+   "minutes": 60,
+   "ut_mid": "1906-05-25T19:19Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-26",
+   "date_julian": "1906-05-13",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:30",
+   "lmt_end": "19:58",
+   "az": 300.9,
+   "alt": 2.99,
+   "sun_alt": 3.0,
+   "phase": 38.1,
+   "illum": 0.11,
+   "minutes": 58,
+   "ut_mid": "1906-05-26T19:19Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-18",
+   "date_julian": "1906-07-05",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:08",
+   "az": 301.1,
+   "alt": 2.91,
+   "sun_alt": 2.9,
+   "phase": 329.2,
+   "illum": 0.07,
+   "minutes": 60,
+   "ut_mid": "1906-07-18T19:29Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-19",
+   "date_julian": "1906-07-06",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:08",
+   "az": 301.0,
+   "alt": 2.78,
+   "sun_alt": 2.8,
+   "phase": 340.3,
+   "illum": 0.03,
+   "minutes": 60,
+   "ut_mid": "1906-07-19T19:29Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-01",
+   "date_julian": "1906-08-19",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:48",
+   "az": 279.9,
+   "alt": 3.07,
+   "sun_alt": 3.1,
+   "phase": 164.7,
+   "illum": 0.98,
+   "minutes": 50,
+   "ut_mid": "1906-09-01T18:13Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-27",
+   "date_julian": "1906-05-14",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:00",
+   "az": 301.4,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 49.4,
+   "illum": 0.17,
+   "minutes": 60,
+   "ut_mid": "1906-05-27T19:20Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-28",
+   "date_julian": "1906-05-15",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:02",
+   "az": 301.8,
+   "alt": 2.77,
+   "sun_alt": 2.8,
+   "phase": 60.8,
+   "illum": 0.26,
+   "minutes": 60,
+   "ut_mid": "1906-05-28T19:23Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-17",
+   "date_julian": "1906-07-04",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:42",
+   "lmt_end": "20:10",
+   "az": 301.6,
+   "alt": 2.78,
+   "sun_alt": 2.8,
+   "phase": 318.2,
+   "illum": 0.13,
+   "minutes": 60,
+   "ut_mid": "1906-07-17T19:31Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-02",
+   "date_julian": "1906-08-20",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:46",
+   "az": 279.4,
+   "alt": 3.05,
+   "sun_alt": 3.0,
+   "phase": 177.2,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1906-09-02T18:11Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-10",
+   "date_julian": "1906-03-28",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:48",
+   "az": 279.3,
+   "alt": 2.8,
+   "sun_alt": 2.8,
+   "phase": 201.3,
+   "illum": 0.97,
+   "minutes": 52,
+   "ut_mid": "1906-04-10T18:13Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-29",
+   "date_julian": "1906-05-16",
+   "lmt_start": "19:04",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:02",
+   "az": 301.9,
+   "alt": 2.91,
+   "sun_alt": 2.9,
+   "phase": 72.4,
+   "illum": 0.35,
+   "minutes": 60,
+   "ut_mid": "1906-05-29T19:23Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-30",
+   "date_julian": "1906-05-17",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:04",
+   "az": 302.3,
+   "alt": 2.8,
+   "sun_alt": 2.8,
+   "phase": 84.4,
+   "illum": 0.45,
+   "minutes": 60,
+   "ut_mid": "1906-05-30T19:25Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-15",
+   "date_julian": "1906-07-02",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:12",
+   "az": 302.2,
+   "alt": 2.75,
+   "sun_alt": 2.8,
+   "phase": 296.3,
+   "illum": 0.28,
+   "minutes": 60,
+   "ut_mid": "1906-07-15T19:33Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-16",
+   "date_julian": "1906-07-03",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:42",
+   "lmt_end": "20:10",
+   "az": 301.7,
+   "alt": 2.89,
+   "sun_alt": 2.9,
+   "phase": 307.2,
+   "illum": 0.2,
+   "minutes": 60,
+   "ut_mid": "1906-07-16T19:31Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-03",
+   "date_julian": "1906-08-21",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:44",
+   "az": 278.8,
+   "alt": 3.02,
+   "sun_alt": 3.0,
+   "phase": 189.5,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1906-09-03T18:09Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-09",
+   "date_julian": "1906-03-27",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:46",
+   "az": 278.6,
+   "alt": 2.86,
+   "sun_alt": 2.9,
+   "phase": 187.0,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1906-04-09T18:11Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-05-31",
+   "date_julian": "1906-05-18",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:04",
+   "az": 302.4,
+   "alt": 2.93,
+   "sun_alt": 2.9,
+   "phase": 96.7,
+   "illum": 0.56,
+   "minutes": 60,
+   "ut_mid": "1906-05-31T19:25Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-01",
+   "date_julian": "1906-05-19",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:06",
+   "az": 302.8,
+   "alt": 2.81,
+   "sun_alt": 2.8,
+   "phase": 109.5,
+   "illum": 0.67,
+   "minutes": 60,
+   "ut_mid": "1906-06-01T19:27Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-12",
+   "date_julian": "1906-06-29",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:14",
+   "az": 302.9,
+   "alt": 2.8,
+   "sun_alt": 2.8,
+   "phase": 263.1,
+   "illum": 0.56,
+   "minutes": 60,
+   "ut_mid": "1906-07-12T19:35Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-13",
+   "date_julian": "1906-06-30",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:14",
+   "az": 302.4,
+   "alt": 2.95,
+   "sun_alt": 3.0,
+   "phase": 274.3,
+   "illum": 0.46,
+   "minutes": 62,
+   "ut_mid": "1906-07-13T19:33Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-14",
+   "date_julian": "1906-07-01",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:12",
+   "az": 302.3,
+   "alt": 2.86,
+   "sun_alt": 2.9,
+   "phase": 285.4,
+   "illum": 0.37,
+   "minutes": 60,
+   "ut_mid": "1906-07-14T19:33Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-04",
+   "date_julian": "1906-08-22",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:42",
+   "az": 278.3,
+   "alt": 3.0,
+   "sun_alt": 3.0,
+   "phase": 201.4,
+   "illum": 0.97,
+   "minutes": 52,
+   "ut_mid": "1906-09-04T18:06Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-08",
+   "date_julian": "1906-03-26",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:44",
+   "az": 277.9,
+   "alt": 2.92,
+   "sun_alt": 2.9,
+   "phase": 173.0,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1906-04-08T18:09Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-02",
+   "date_julian": "1906-05-20",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:08",
+   "az": 302.9,
+   "alt": 2.93,
+   "sun_alt": 2.9,
+   "phase": 122.8,
+   "illum": 0.77,
+   "minutes": 62,
+   "ut_mid": "1906-06-02T19:27Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-03",
+   "date_julian": "1906-05-21",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:08",
+   "az": 303.3,
+   "alt": 2.8,
+   "sun_alt": 2.8,
+   "phase": 136.4,
+   "illum": 0.86,
+   "minutes": 60,
+   "ut_mid": "1906-06-03T19:29Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-04",
+   "date_julian": "1906-05-22",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:10",
+   "az": 303.3,
+   "alt": 2.92,
+   "sun_alt": 2.9,
+   "phase": 150.4,
+   "illum": 0.93,
+   "minutes": 62,
+   "ut_mid": "1906-06-04T19:29Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-11",
+   "date_julian": "1906-06-28",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:14",
+   "az": 303.0,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 251.7,
+   "illum": 0.66,
+   "minutes": 60,
+   "ut_mid": "1906-07-11T19:35Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-05",
+   "date_julian": "1906-05-23",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:40",
+   "lmt_end": "20:10",
+   "az": 303.4,
+   "alt": 3.03,
+   "sun_alt": 3.0,
+   "phase": 164.7,
+   "illum": 0.98,
+   "minutes": 62,
+   "ut_mid": "1906-06-05T19:29Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-06",
+   "date_julian": "1906-05-24",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:42",
+   "lmt_end": "20:12",
+   "az": 303.8,
+   "alt": 2.89,
+   "sun_alt": 2.9,
+   "phase": 179.0,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1906-06-06T19:31Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-07",
+   "date_julian": "1906-06-24",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:18",
+   "az": 303.7,
+   "alt": 2.93,
+   "sun_alt": 2.9,
+   "phase": 202.1,
+   "illum": 0.96,
+   "minutes": 62,
+   "ut_mid": "1906-07-07T19:36Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-08",
+   "date_julian": "1906-06-25",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:16",
+   "az": 303.7,
+   "alt": 2.86,
+   "sun_alt": 2.9,
+   "phase": 215.1,
+   "illum": 0.91,
+   "minutes": 60,
+   "ut_mid": "1906-07-08T19:36Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-09",
+   "date_julian": "1906-06-26",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:16",
+   "az": 303.2,
+   "alt": 3.04,
+   "sun_alt": 3.0,
+   "phase": 227.7,
+   "illum": 0.84,
+   "minutes": 62,
+   "ut_mid": "1906-07-09T19:35Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-10",
+   "date_julian": "1906-06-27",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:16",
+   "az": 303.1,
+   "alt": 2.97,
+   "sun_alt": 3.0,
+   "phase": 239.9,
+   "illum": 0.75,
+   "minutes": 62,
+   "ut_mid": "1906-07-10T19:35Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-05",
+   "date_julian": "1906-08-23",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:40",
+   "az": 277.7,
+   "alt": 2.97,
+   "sun_alt": 3.0,
+   "phase": 213.1,
+   "illum": 0.92,
+   "minutes": 52,
+   "ut_mid": "1906-09-05T18:05Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-07",
+   "date_julian": "1906-03-25",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:42",
+   "az": 277.2,
+   "alt": 2.98,
+   "sun_alt": 3.0,
+   "phase": 159.1,
+   "illum": 0.97,
+   "minutes": 52,
+   "ut_mid": "1906-04-07T18:06Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-07",
+   "date_julian": "1906-05-25",
+   "lmt_start": "19:12",
+   "lmt_mid": "19:42",
+   "lmt_end": "20:12",
+   "az": 303.8,
+   "alt": 2.99,
+   "sun_alt": 3.0,
+   "phase": 193.2,
+   "illum": 0.99,
+   "minutes": 62,
+   "ut_mid": "1906-06-07T19:31Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-08",
+   "date_julian": "1906-05-26",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:12",
+   "az": 304.2,
+   "alt": 2.84,
+   "sun_alt": 2.8,
+   "phase": 207.1,
+   "illum": 0.95,
+   "minutes": 60,
+   "ut_mid": "1906-06-08T19:33Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-09",
+   "date_julian": "1906-05-27",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:14",
+   "az": 304.2,
+   "alt": 2.93,
+   "sun_alt": 2.9,
+   "phase": 220.6,
+   "illum": 0.88,
+   "minutes": 62,
+   "ut_mid": "1906-06-09T19:33Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-06",
+   "date_julian": "1906-06-23",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:18",
+   "az": 303.8,
+   "alt": 2.99,
+   "sun_alt": 3.0,
+   "phase": 188.6,
+   "illum": 0.99,
+   "minutes": 62,
+   "ut_mid": "1906-07-06T19:36Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-06",
+   "date_julian": "1906-08-24",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:38",
+   "az": 277.2,
+   "alt": 2.94,
+   "sun_alt": 2.9,
+   "phase": 224.6,
+   "illum": 0.86,
+   "minutes": 52,
+   "ut_mid": "1906-09-06T18:03Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-06",
+   "date_julian": "1906-03-24",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:40",
+   "az": 276.6,
+   "alt": 3.04,
+   "sun_alt": 3.0,
+   "phase": 145.7,
+   "illum": 0.91,
+   "minutes": 52,
+   "ut_mid": "1906-04-06T18:05Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-10",
+   "date_julian": "1906-05-28",
+   "lmt_start": "19:14",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:14",
+   "az": 304.2,
+   "alt": 3.02,
+   "sun_alt": 3.0,
+   "phase": 233.6,
+   "illum": 0.8,
+   "minutes": 62,
+   "ut_mid": "1906-06-10T19:33Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-11",
+   "date_julian": "1906-05-29",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:16",
+   "az": 304.6,
+   "alt": 2.86,
+   "sun_alt": 2.9,
+   "phase": 246.2,
+   "illum": 0.7,
+   "minutes": 62,
+   "ut_mid": "1906-06-11T19:35Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-12",
+   "date_julian": "1906-05-30",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:16",
+   "az": 304.6,
+   "alt": 2.94,
+   "sun_alt": 2.9,
+   "phase": 258.3,
+   "illum": 0.6,
+   "minutes": 62,
+   "ut_mid": "1906-06-12T19:35Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-13",
+   "date_julian": "1906-05-31",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:46",
+   "lmt_end": "20:16",
+   "az": 304.6,
+   "alt": 3.01,
+   "sun_alt": 3.0,
+   "phase": 270.0,
+   "illum": 0.5,
+   "minutes": 62,
+   "ut_mid": "1906-06-13T19:35Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-30",
+   "date_julian": "1906-06-17",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 304.7,
+   "alt": 2.97,
+   "sun_alt": 3.0,
+   "phase": 105.9,
+   "illum": 0.64,
+   "minutes": 62,
+   "ut_mid": "1906-06-30T19:39Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-01",
+   "date_julian": "1906-06-18",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 304.6,
+   "alt": 2.95,
+   "sun_alt": 2.9,
+   "phase": 119.4,
+   "illum": 0.75,
+   "minutes": 62,
+   "ut_mid": "1906-07-01T19:39Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-02",
+   "date_julian": "1906-06-19",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 304.5,
+   "alt": 2.92,
+   "sun_alt": 2.9,
+   "phase": 133.1,
+   "illum": 0.84,
+   "minutes": 62,
+   "ut_mid": "1906-07-02T19:39Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-03",
+   "date_julian": "1906-06-20",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 304.5,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 147.0,
+   "illum": 0.92,
+   "minutes": 62,
+   "ut_mid": "1906-07-03T19:39Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-04",
+   "date_julian": "1906-06-21",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:18",
+   "az": 304.4,
+   "alt": 2.84,
+   "sun_alt": 2.8,
+   "phase": 161.0,
+   "illum": 0.97,
+   "minutes": 60,
+   "ut_mid": "1906-07-04T19:39Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-07-05",
+   "date_julian": "1906-06-22",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:18",
+   "az": 303.9,
+   "alt": 3.04,
+   "sun_alt": 3.0,
+   "phase": 174.9,
+   "illum": 1.0,
+   "minutes": 62,
+   "ut_mid": "1906-07-05T19:36Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-07",
+   "date_julian": "1906-08-25",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:36",
+   "az": 276.6,
+   "alt": 2.92,
+   "sun_alt": 2.9,
+   "phase": 235.8,
+   "illum": 0.78,
+   "minutes": 52,
+   "ut_mid": "1906-09-07T18:01Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-05",
+   "date_julian": "1906-03-23",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:38",
+   "az": 275.9,
+   "alt": 3.1,
+   "sun_alt": 3.1,
+   "phase": 132.8,
+   "illum": 0.84,
+   "minutes": 50,
+   "ut_mid": "1906-04-05T18:03Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-14",
+   "date_julian": "1906-06-01",
+   "lmt_start": "19:16",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:18",
+   "az": 305.0,
+   "alt": 2.84,
+   "sun_alt": 2.8,
+   "phase": 281.4,
+   "illum": 0.4,
+   "minutes": 64,
+   "ut_mid": "1906-06-14T19:36Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-15",
+   "date_julian": "1906-06-02",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:18",
+   "az": 305.0,
+   "alt": 2.9,
+   "sun_alt": 2.9,
+   "phase": 292.6,
+   "illum": 0.31,
+   "minutes": 62,
+   "ut_mid": "1906-06-15T19:36Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-16",
+   "date_julian": "1906-06-03",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:18",
+   "az": 305.0,
+   "alt": 2.96,
+   "sun_alt": 3.0,
+   "phase": 303.7,
+   "illum": 0.22,
+   "minutes": 62,
+   "ut_mid": "1906-06-16T19:36Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-17",
+   "date_julian": "1906-06-04",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:48",
+   "lmt_end": "20:18",
+   "az": 304.9,
+   "alt": 3.01,
+   "sun_alt": 3.0,
+   "phase": 314.6,
+   "illum": 0.15,
+   "minutes": 62,
+   "ut_mid": "1906-06-17T19:36Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-18",
+   "date_julian": "1906-06-05",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 305.3,
+   "alt": 2.82,
+   "sun_alt": 2.8,
+   "phase": 325.5,
+   "illum": 0.09,
+   "minutes": 64,
+   "ut_mid": "1906-06-18T19:39Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-22",
+   "date_julian": "1906-06-09",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 305.2,
+   "alt": 2.96,
+   "sun_alt": 3.0,
+   "phase": 9.5,
+   "illum": 0.01,
+   "minutes": 62,
+   "ut_mid": "1906-06-22T19:39Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-23",
+   "date_julian": "1906-06-10",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 305.1,
+   "alt": 2.98,
+   "sun_alt": 3.0,
+   "phase": 20.8,
+   "illum": 0.03,
+   "minutes": 62,
+   "ut_mid": "1906-06-23T19:39Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-24",
+   "date_julian": "1906-06-11",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 305.1,
+   "alt": 2.99,
+   "sun_alt": 3.0,
+   "phase": 32.2,
+   "illum": 0.08,
+   "minutes": 62,
+   "ut_mid": "1906-06-24T19:39Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-25",
+   "date_julian": "1906-06-12",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 305.0,
+   "alt": 3.0,
+   "sun_alt": 3.0,
+   "phase": 43.8,
+   "illum": 0.14,
+   "minutes": 62,
+   "ut_mid": "1906-06-25T19:39Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-26",
+   "date_julian": "1906-06-13",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 304.9,
+   "alt": 3.01,
+   "sun_alt": 3.0,
+   "phase": 55.7,
+   "illum": 0.22,
+   "minutes": 62,
+   "ut_mid": "1906-06-26T19:39Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-27",
+   "date_julian": "1906-06-14",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 304.9,
+   "alt": 3.01,
+   "sun_alt": 3.0,
+   "phase": 67.7,
+   "illum": 0.31,
+   "minutes": 62,
+   "ut_mid": "1906-06-27T19:39Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-28",
+   "date_julian": "1906-06-15",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 304.8,
+   "alt": 3.0,
+   "sun_alt": 3.0,
+   "phase": 80.1,
+   "illum": 0.41,
+   "minutes": 62,
+   "ut_mid": "1906-06-28T19:39Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-29",
+   "date_julian": "1906-06-16",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 304.8,
+   "alt": 2.99,
+   "sun_alt": 3.0,
+   "phase": 92.9,
+   "illum": 0.52,
+   "minutes": 62,
+   "ut_mid": "1906-06-29T19:39Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-08",
+   "date_julian": "1906-08-26",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:34",
+   "az": 276.1,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 246.9,
+   "illum": 0.7,
+   "minutes": 52,
+   "ut_mid": "1906-09-08T17:59Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-04",
+   "date_julian": "1906-03-22",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:38",
+   "az": 275.6,
+   "alt": 2.86,
+   "sun_alt": 2.9,
+   "phase": 120.3,
+   "illum": 0.75,
+   "minutes": 52,
+   "ut_mid": "1906-04-04T18:03Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-19",
+   "date_julian": "1906-06-06",
+   "lmt_start": "19:18",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 305.3,
+   "alt": 2.86,
+   "sun_alt": 2.9,
+   "phase": 336.4,
+   "illum": 0.04,
+   "minutes": 64,
+   "ut_mid": "1906-06-19T19:39Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-20",
+   "date_julian": "1906-06-07",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 305.2,
+   "alt": 2.9,
+   "sun_alt": 2.9,
+   "phase": 347.4,
+   "illum": 0.01,
+   "minutes": 62,
+   "ut_mid": "1906-06-20T19:39Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-06-21",
+   "date_julian": "1906-06-08",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:20",
+   "az": 305.2,
+   "alt": 2.93,
+   "sun_alt": 2.9,
+   "phase": 358.4,
+   "illum": 0.0,
+   "minutes": 62,
+   "ut_mid": "1906-06-21T19:39Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-09",
+   "date_julian": "1906-08-27",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:32",
+   "az": 275.5,
+   "alt": 2.85,
+   "sun_alt": 2.9,
+   "phase": 257.8,
+   "illum": 0.61,
+   "minutes": 52,
+   "ut_mid": "1906-09-09T17:57Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-02",
+   "date_julian": "1906-03-20",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:34",
+   "az": 274.2,
+   "alt": 2.98,
+   "sun_alt": 3.0,
+   "phase": 96.6,
+   "illum": 0.56,
+   "minutes": 52,
+   "ut_mid": "1906-04-02T17:59Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-03",
+   "date_julian": "1906-03-21",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:36",
+   "az": 274.9,
+   "alt": 2.92,
+   "sun_alt": 2.9,
+   "phase": 108.3,
+   "illum": 0.66,
+   "minutes": 52,
+   "ut_mid": "1906-04-03T18:01Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-10",
+   "date_julian": "1906-08-28",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:28",
+   "az": 274.5,
+   "alt": 3.12,
+   "sun_alt": 3.1,
+   "phase": 268.6,
+   "illum": 0.51,
+   "minutes": 50,
+   "ut_mid": "1906-09-10T17:53Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-11",
+   "date_julian": "1906-08-29",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:26",
+   "az": 274.0,
+   "alt": 3.08,
+   "sun_alt": 3.1,
+   "phase": 279.5,
+   "illum": 0.42,
+   "minutes": 50,
+   "ut_mid": "1906-09-11T17:50Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-04-01",
+   "date_julian": "1906-03-19",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:32",
+   "az": 273.5,
+   "alt": 3.04,
+   "sun_alt": 3.0,
+   "phase": 85.3,
+   "illum": 0.46,
+   "minutes": 52,
+   "ut_mid": "1906-04-01T17:57Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-12",
+   "date_julian": "1906-08-30",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:24",
+   "az": 273.4,
+   "alt": 3.05,
+   "sun_alt": 3.0,
+   "phase": 290.6,
+   "illum": 0.32,
+   "minutes": 50,
+   "ut_mid": "1906-09-12T17:49Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-13",
+   "date_julian": "1906-08-31",
+   "lmt_start": "17:32",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:22",
+   "az": 272.9,
+   "alt": 3.01,
+   "sun_alt": 3.0,
+   "phase": 301.8,
+   "illum": 0.24,
+   "minutes": 52,
+   "ut_mid": "1906-09-13T17:47Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-30",
+   "date_julian": "1906-03-17",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:30",
+   "az": 272.5,
+   "alt": 2.85,
+   "sun_alt": 2.9,
+   "phase": 63.2,
+   "illum": 0.27,
+   "minutes": 52,
+   "ut_mid": "1906-03-30T17:55Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-31",
+   "date_julian": "1906-03-18",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:30",
+   "az": 272.8,
+   "alt": 3.09,
+   "sun_alt": 3.1,
+   "phase": 74.2,
+   "illum": 0.36,
+   "minutes": 50,
+   "ut_mid": "1906-03-31T17:55Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-14",
+   "date_julian": "1906-09-01",
+   "lmt_start": "17:30",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:20",
+   "az": 272.3,
+   "alt": 2.97,
+   "sun_alt": 3.0,
+   "phase": 313.3,
+   "illum": 0.16,
+   "minutes": 52,
+   "ut_mid": "1906-09-14T17:45Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-29",
+   "date_julian": "1906-03-16",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:28",
+   "az": 271.8,
+   "alt": 2.91,
+   "sun_alt": 2.9,
+   "phase": 52.3,
+   "illum": 0.19,
+   "minutes": 52,
+   "ut_mid": "1906-03-29T17:53Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-15",
+   "date_julian": "1906-09-02",
+   "lmt_start": "17:28",
+   "lmt_mid": "17:54",
+   "lmt_end": "18:18",
+   "az": 271.7,
+   "alt": 2.94,
+   "sun_alt": 2.9,
+   "phase": 325.1,
+   "illum": 0.09,
+   "minutes": 52,
+   "ut_mid": "1906-09-15T17:43Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-28",
+   "date_julian": "1906-03-15",
+   "lmt_start": "17:36",
+   "lmt_mid": "18:02",
+   "lmt_end": "18:26",
+   "az": 271.1,
+   "alt": 2.96,
+   "sun_alt": 3.0,
+   "phase": 41.4,
+   "illum": 0.13,
+   "minutes": 52,
+   "ut_mid": "1906-03-28T17:50Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-16",
+   "date_julian": "1906-09-03",
+   "lmt_start": "17:26",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:16",
+   "az": 271.2,
+   "alt": 2.9,
+   "sun_alt": 2.9,
+   "phase": 337.3,
+   "illum": 0.04,
+   "minutes": 52,
+   "ut_mid": "1906-09-16T17:40Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-27",
+   "date_julian": "1906-03-14",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:24",
+   "az": 270.4,
+   "alt": 3.02,
+   "sun_alt": 3.0,
+   "phase": 30.5,
+   "illum": 0.07,
+   "minutes": 52,
+   "ut_mid": "1906-03-27T17:49Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-17",
+   "date_julian": "1906-09-04",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:12",
+   "az": 270.2,
+   "alt": 3.16,
+   "sun_alt": 3.2,
+   "phase": 349.8,
+   "illum": 0.01,
+   "minutes": 50,
+   "ut_mid": "1906-09-17T17:37Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-26",
+   "date_julian": "1906-03-13",
+   "lmt_start": "17:34",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:22",
+   "az": 269.7,
+   "alt": 3.07,
+   "sun_alt": 3.1,
+   "phase": 19.5,
+   "illum": 0.03,
+   "minutes": 50,
+   "ut_mid": "1906-03-26T17:47Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-18",
+   "date_julian": "1906-09-05",
+   "lmt_start": "17:22",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:10",
+   "az": 269.7,
+   "alt": 3.12,
+   "sun_alt": 3.1,
+   "phase": 2.7,
+   "illum": 0.0,
+   "minutes": 50,
+   "ut_mid": "1906-09-18T17:35Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-25",
+   "date_julian": "1906-03-12",
+   "lmt_start": "17:32",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:20",
+   "az": 269.1,
+   "alt": 3.12,
+   "sun_alt": 3.1,
+   "phase": 8.4,
+   "illum": 0.01,
+   "minutes": 50,
+   "ut_mid": "1906-03-25T17:45Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-19",
+   "date_julian": "1906-09-06",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:08",
+   "az": 269.1,
+   "alt": 3.08,
+   "sun_alt": 3.1,
+   "phase": 15.9,
+   "illum": 0.02,
+   "minutes": 50,
+   "ut_mid": "1906-09-19T17:33Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-24",
+   "date_julian": "1906-03-11",
+   "lmt_start": "17:30",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:20",
+   "az": 268.7,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 357.1,
+   "illum": 0.0,
+   "minutes": 52,
+   "ut_mid": "1906-03-24T17:45Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-20",
+   "date_julian": "1906-09-07",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:06",
+   "az": 268.5,
+   "alt": 3.04,
+   "sun_alt": 3.0,
+   "phase": 29.3,
+   "illum": 0.06,
+   "minutes": 52,
+   "ut_mid": "1906-09-20T17:31Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-23",
+   "date_julian": "1906-03-10",
+   "lmt_start": "17:28",
+   "lmt_mid": "17:54",
+   "lmt_end": "18:18",
+   "az": 268.0,
+   "alt": 2.93,
+   "sun_alt": 2.9,
+   "phase": 345.7,
+   "illum": 0.02,
+   "minutes": 52,
+   "ut_mid": "1906-03-23T17:43Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-21",
+   "date_julian": "1906-09-08",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:04",
+   "az": 268.0,
+   "alt": 2.99,
+   "sun_alt": 3.0,
+   "phase": 42.8,
+   "illum": 0.13,
+   "minutes": 52,
+   "ut_mid": "1906-09-21T17:29Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-22",
+   "date_julian": "1906-03-09",
+   "lmt_start": "17:26",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:16",
+   "az": 267.4,
+   "alt": 2.98,
+   "sun_alt": 3.0,
+   "phase": 334.1,
+   "illum": 0.05,
+   "minutes": 52,
+   "ut_mid": "1906-03-22T17:40Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-22",
+   "date_julian": "1906-09-09",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:02",
+   "az": 267.4,
+   "alt": 2.95,
+   "sun_alt": 3.0,
+   "phase": 56.3,
+   "illum": 0.22,
+   "minutes": 52,
+   "ut_mid": "1906-09-22T17:27Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-21",
+   "date_julian": "1906-03-08",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:14",
+   "az": 266.7,
+   "alt": 3.03,
+   "sun_alt": 3.0,
+   "phase": 322.4,
+   "illum": 0.1,
+   "minutes": 52,
+   "ut_mid": "1906-03-21T17:39Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-23",
+   "date_julian": "1906-09-10",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:00",
+   "az": 266.8,
+   "alt": 2.91,
+   "sun_alt": 2.9,
+   "phase": 69.7,
+   "illum": 0.33,
+   "minutes": 52,
+   "ut_mid": "1906-09-23T17:24Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-20",
+   "date_julian": "1906-03-07",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:12",
+   "az": 266.0,
+   "alt": 3.08,
+   "sun_alt": 3.1,
+   "phase": 310.4,
+   "illum": 0.18,
+   "minutes": 50,
+   "ut_mid": "1906-03-20T17:37Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-24",
+   "date_julian": "1906-09-11",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:32",
+   "lmt_end": "17:56",
+   "az": 265.9,
+   "alt": 3.17,
+   "sun_alt": 3.2,
+   "phase": 83.0,
+   "illum": 0.44,
+   "minutes": 50,
+   "ut_mid": "1906-09-24T17:21Z",
+   "fit": 0.49,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-19",
+   "date_julian": "1906-03-06",
+   "lmt_start": "17:22",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:10",
+   "az": 265.3,
+   "alt": 3.13,
+   "sun_alt": 3.1,
+   "phase": 298.2,
+   "illum": 0.26,
+   "minutes": 50,
+   "ut_mid": "1906-03-19T17:35Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-25",
+   "date_julian": "1906-09-12",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:30",
+   "lmt_end": "17:54",
+   "az": 265.3,
+   "alt": 3.12,
+   "sun_alt": 3.1,
+   "phase": 96.0,
+   "illum": 0.55,
+   "minutes": 50,
+   "ut_mid": "1906-09-25T17:19Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-18",
+   "date_julian": "1906-03-05",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:10",
+   "az": 265.0,
+   "alt": 2.88,
+   "sun_alt": 2.9,
+   "phase": 285.7,
+   "illum": 0.36,
+   "minutes": 52,
+   "ut_mid": "1906-03-18T17:35Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-26",
+   "date_julian": "1906-09-13",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:28",
+   "lmt_end": "17:52",
+   "az": 264.7,
+   "alt": 3.08,
+   "sun_alt": 3.1,
+   "phase": 108.9,
+   "illum": 0.66,
+   "minutes": 50,
+   "ut_mid": "1906-09-26T17:17Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-27",
+   "date_julian": "1906-09-14",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:26",
+   "lmt_end": "17:50",
+   "az": 264.2,
+   "alt": 3.04,
+   "sun_alt": 3.0,
+   "phase": 121.6,
+   "illum": 0.76,
+   "minutes": 52,
+   "ut_mid": "1906-09-27T17:15Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-17",
+   "date_julian": "1906-03-04",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:08",
+   "az": 264.3,
+   "alt": 2.92,
+   "sun_alt": 2.9,
+   "phase": 273.0,
+   "illum": 0.47,
+   "minutes": 52,
+   "ut_mid": "1906-03-17T17:33Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-28",
+   "date_julian": "1906-09-15",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:48",
+   "az": 263.6,
+   "alt": 3.0,
+   "sun_alt": 3.0,
+   "phase": 134.1,
+   "illum": 0.85,
+   "minutes": 52,
+   "ut_mid": "1906-09-28T17:13Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-16",
+   "date_julian": "1906-03-03",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:06",
+   "az": 263.6,
+   "alt": 2.97,
+   "sun_alt": 3.0,
+   "phase": 260.0,
+   "illum": 0.59,
+   "minutes": 52,
+   "ut_mid": "1906-03-16T17:31Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-15",
+   "date_julian": "1906-03-02",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:04",
+   "az": 262.9,
+   "alt": 3.01,
+   "sun_alt": 3.0,
+   "phase": 246.7,
+   "illum": 0.7,
+   "minutes": 52,
+   "ut_mid": "1906-03-15T17:29Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-29",
+   "date_julian": "1906-09-16",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:46",
+   "az": 263.0,
+   "alt": 2.95,
+   "sun_alt": 3.0,
+   "phase": 146.4,
+   "illum": 0.92,
+   "minutes": 52,
+   "ut_mid": "1906-09-29T17:11Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-09-30",
+   "date_julian": "1906-09-17",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:44",
+   "az": 262.5,
+   "alt": 2.91,
+   "sun_alt": 2.9,
+   "phase": 158.5,
+   "illum": 0.97,
+   "minutes": 52,
+   "ut_mid": "1906-09-30T17:08Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-14",
+   "date_julian": "1906-03-01",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:02",
+   "az": 262.2,
+   "alt": 3.06,
+   "sun_alt": 3.1,
+   "phase": 233.1,
+   "illum": 0.8,
+   "minutes": 52,
+   "ut_mid": "1906-03-14T17:27Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-01",
+   "date_julian": "1906-09-18",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:42",
+   "az": 261.9,
+   "alt": 2.87,
+   "sun_alt": 2.9,
+   "phase": 170.4,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1906-10-01T17:07Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-13",
+   "date_julian": "1906-02-28",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:00",
+   "az": 261.5,
+   "alt": 3.1,
+   "sun_alt": 3.1,
+   "phase": 219.4,
+   "illum": 0.89,
+   "minutes": 52,
+   "ut_mid": "1906-03-13T17:24Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-12",
+   "date_julian": "1906-02-27",
+   "lmt_start": "17:10",
+   "lmt_mid": "17:36",
+   "lmt_end": "18:00",
+   "az": 261.2,
+   "alt": 2.85,
+   "sun_alt": 2.8,
+   "phase": 205.6,
+   "illum": 0.95,
+   "minutes": 52,
+   "ut_mid": "1906-03-12T17:24Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-02",
+   "date_julian": "1906-09-19",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:38",
+   "az": 260.9,
+   "alt": 3.13,
+   "sun_alt": 3.1,
+   "phase": 182.1,
+   "illum": 1.0,
+   "minutes": 50,
+   "ut_mid": "1906-10-02T17:03Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-11",
+   "date_julian": "1906-02-26",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:34",
+   "lmt_end": "17:58",
+   "az": 260.5,
+   "alt": 2.89,
+   "sun_alt": 2.9,
+   "phase": 191.9,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1906-03-11T17:23Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-03",
+   "date_julian": "1906-09-20",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:12",
+   "lmt_end": "17:36",
+   "az": 260.4,
+   "alt": 3.09,
+   "sun_alt": 3.1,
+   "phase": 193.6,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1906-10-03T17:01Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-04",
+   "date_julian": "1906-09-21",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:34",
+   "az": 259.8,
+   "alt": 3.05,
+   "sun_alt": 3.0,
+   "phase": 204.9,
+   "illum": 0.95,
+   "minutes": 52,
+   "ut_mid": "1906-10-04T16:59Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-10",
+   "date_julian": "1906-02-25",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:32",
+   "lmt_end": "17:56",
+   "az": 259.8,
+   "alt": 2.93,
+   "sun_alt": 2.9,
+   "phase": 178.4,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1906-03-10T17:21Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-05",
+   "date_julian": "1906-09-22",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:08",
+   "lmt_end": "17:32",
+   "az": 259.2,
+   "alt": 3.01,
+   "sun_alt": 3.0,
+   "phase": 216.0,
+   "illum": 0.9,
+   "minutes": 52,
+   "ut_mid": "1906-10-05T16:57Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-09",
+   "date_julian": "1906-02-24",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:30",
+   "lmt_end": "17:54",
+   "az": 259.1,
+   "alt": 2.97,
+   "sun_alt": 3.0,
+   "phase": 165.1,
+   "illum": 0.98,
+   "minutes": 52,
+   "ut_mid": "1906-03-09T17:19Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-08",
+   "date_julian": "1906-02-23",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:28",
+   "lmt_end": "17:52",
+   "az": 258.4,
+   "alt": 3.01,
+   "sun_alt": 3.0,
+   "phase": 152.3,
+   "illum": 0.94,
+   "minutes": 52,
+   "ut_mid": "1906-03-08T17:17Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-06",
+   "date_julian": "1906-09-23",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:30",
+   "az": 258.7,
+   "alt": 2.97,
+   "sun_alt": 3.0,
+   "phase": 227.0,
+   "illum": 0.84,
+   "minutes": 52,
+   "ut_mid": "1906-10-06T16:55Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-07",
+   "date_julian": "1906-09-24",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:28",
+   "az": 258.1,
+   "alt": 2.93,
+   "sun_alt": 2.9,
+   "phase": 237.9,
+   "illum": 0.77,
+   "minutes": 52,
+   "ut_mid": "1906-10-07T16:52Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-06",
+   "date_julian": "1906-02-21",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:48",
+   "az": 257.1,
+   "alt": 3.08,
+   "sun_alt": 3.1,
+   "phase": 127.7,
+   "illum": 0.81,
+   "minutes": 52,
+   "ut_mid": "1906-03-06T17:13Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-07",
+   "date_julian": "1906-02-22",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:26",
+   "lmt_end": "17:50",
+   "az": 257.8,
+   "alt": 3.04,
+   "sun_alt": 3.0,
+   "phase": 139.8,
+   "illum": 0.88,
+   "minutes": 52,
+   "ut_mid": "1906-03-07T17:15Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-08",
+   "date_julian": "1906-09-25",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:26",
+   "az": 257.5,
+   "alt": 2.89,
+   "sun_alt": 2.9,
+   "phase": 248.7,
+   "illum": 0.68,
+   "minutes": 52,
+   "ut_mid": "1906-10-08T16:51Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-09",
+   "date_julian": "1906-09-26",
+   "lmt_start": "16:32",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:24",
+   "az": 256.5,
+   "alt": 3.15,
+   "sun_alt": 3.2,
+   "phase": 259.5,
+   "illum": 0.59,
+   "minutes": 54,
+   "ut_mid": "1906-10-09T16:47Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-05",
+   "date_julian": "1906-02-20",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:48",
+   "az": 256.4,
+   "alt": 3.11,
+   "sun_alt": 3.1,
+   "phase": 116.0,
+   "illum": 0.72,
+   "minutes": 54,
+   "ut_mid": "1906-03-05T17:11Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-04",
+   "date_julian": "1906-02-19",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:46",
+   "az": 255.7,
+   "alt": 3.14,
+   "sun_alt": 3.1,
+   "phase": 104.6,
+   "illum": 0.63,
+   "minutes": 54,
+   "ut_mid": "1906-03-04T17:08Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-10",
+   "date_julian": "1906-09-27",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:22",
+   "az": 256.0,
+   "alt": 3.12,
+   "sun_alt": 3.1,
+   "phase": 270.5,
+   "illum": 0.5,
+   "minutes": 54,
+   "ut_mid": "1906-10-10T16:45Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-03",
+   "date_julian": "1906-02-18",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:44",
+   "az": 255.1,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 93.5,
+   "illum": 0.53,
+   "minutes": 54,
+   "ut_mid": "1906-03-03T17:07Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-11",
+   "date_julian": "1906-09-28",
+   "lmt_start": "16:28",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:18",
+   "az": 255.4,
+   "alt": 3.08,
+   "sun_alt": 3.1,
+   "phase": 281.7,
+   "illum": 0.4,
+   "minutes": 52,
+   "ut_mid": "1906-10-11T16:43Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-02",
+   "date_julian": "1906-02-17",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:42",
+   "az": 254.4,
+   "alt": 3.21,
+   "sun_alt": 3.2,
+   "phase": 82.5,
+   "illum": 0.44,
+   "minutes": 54,
+   "ut_mid": "1906-03-02T17:05Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-12",
+   "date_julian": "1906-09-29",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:16",
+   "az": 254.8,
+   "alt": 3.05,
+   "sun_alt": 3.1,
+   "phase": 293.1,
+   "illum": 0.3,
+   "minutes": 52,
+   "ut_mid": "1906-10-12T16:41Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-13",
+   "date_julian": "1906-09-30",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:14",
+   "az": 254.3,
+   "alt": 3.02,
+   "sun_alt": 3.0,
+   "phase": 304.9,
+   "illum": 0.21,
+   "minutes": 52,
+   "ut_mid": "1906-10-13T16:39Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-03-01",
+   "date_julian": "1906-02-16",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:40",
+   "az": 253.7,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 71.6,
+   "illum": 0.34,
+   "minutes": 54,
+   "ut_mid": "1906-03-01T17:03Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-14",
+   "date_julian": "1906-10-01",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:12",
+   "az": 253.7,
+   "alt": 2.99,
+   "sun_alt": 3.0,
+   "phase": 317.1,
+   "illum": 0.13,
+   "minutes": 52,
+   "ut_mid": "1906-10-14T16:36Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-28",
+   "date_julian": "1906-02-15",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:14",
+   "lmt_end": "17:38",
+   "az": 253.5,
+   "alt": 2.98,
+   "sun_alt": 3.0,
+   "phase": 60.8,
+   "illum": 0.26,
+   "minutes": 52,
+   "ut_mid": "1906-02-28T17:03Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-15",
+   "date_julian": "1906-10-02",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:44",
+   "lmt_end": "17:10",
+   "az": 252.7,
+   "alt": 3.25,
+   "sun_alt": 3.2,
+   "phase": 329.8,
+   "illum": 0.07,
+   "minutes": 54,
+   "ut_mid": "1906-10-15T16:33Z",
+   "fit": 0.74,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-27",
+   "date_julian": "1906-02-14",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:12",
+   "lmt_end": "17:36",
+   "az": 252.8,
+   "alt": 3.0,
+   "sun_alt": 3.0,
+   "phase": 49.8,
+   "illum": 0.18,
+   "minutes": 52,
+   "ut_mid": "1906-02-27T17:01Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-16",
+   "date_julian": "1906-10-03",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:42",
+   "lmt_end": "17:08",
+   "az": 252.1,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 342.9,
+   "illum": 0.02,
+   "minutes": 54,
+   "ut_mid": "1906-10-16T16:31Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-26",
+   "date_julian": "1906-02-13",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:36",
+   "az": 252.2,
+   "alt": 3.03,
+   "sun_alt": 3.0,
+   "phase": 38.7,
+   "illum": 0.11,
+   "minutes": 54,
+   "ut_mid": "1906-02-26T16:59Z",
+   "fit": 0.76,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-17",
+   "date_julian": "1906-10-04",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:40",
+   "lmt_end": "17:06",
+   "az": 251.6,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 356.4,
+   "illum": 0.0,
+   "minutes": 54,
+   "ut_mid": "1906-10-17T16:29Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-24",
+   "date_julian": "1906-02-11",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:32",
+   "az": 250.9,
+   "alt": 3.07,
+   "sun_alt": 3.1,
+   "phase": 16.1,
+   "illum": 0.02,
+   "minutes": 54,
+   "ut_mid": "1906-02-24T16:55Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-25",
+   "date_julian": "1906-02-12",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:08",
+   "lmt_end": "17:34",
+   "az": 251.5,
+   "alt": 3.05,
+   "sun_alt": 3.1,
+   "phase": 27.5,
+   "illum": 0.06,
+   "minutes": 54,
+   "ut_mid": "1906-02-25T16:57Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-18",
+   "date_julian": "1906-10-05",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:38",
+   "lmt_end": "17:04",
+   "az": 251.0,
+   "alt": 3.17,
+   "sun_alt": 3.2,
+   "phase": 10.2,
+   "illum": 0.01,
+   "minutes": 54,
+   "ut_mid": "1906-10-18T16:27Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-19",
+   "date_julian": "1906-10-06",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:36",
+   "lmt_end": "17:02",
+   "az": 250.4,
+   "alt": 3.15,
+   "sun_alt": 3.2,
+   "phase": 24.2,
+   "illum": 0.04,
+   "minutes": 54,
+   "ut_mid": "1906-10-19T16:25Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-23",
+   "date_julian": "1906-02-10",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:30",
+   "az": 250.2,
+   "alt": 3.1,
+   "sun_alt": 3.1,
+   "phase": 4.4,
+   "illum": 0.0,
+   "minutes": 54,
+   "ut_mid": "1906-02-23T16:52Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-22",
+   "date_julian": "1906-02-09",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:28",
+   "az": 250.0,
+   "alt": 2.84,
+   "sun_alt": 2.8,
+   "phase": 352.5,
+   "illum": 0.0,
+   "minutes": 50,
+   "ut_mid": "1906-02-22T16:52Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-20",
+   "date_julian": "1906-10-07",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:36",
+   "lmt_end": "17:00",
+   "az": 250.2,
+   "alt": 2.85,
+   "sun_alt": 2.9,
+   "phase": 38.1,
+   "illum": 0.11,
+   "minutes": 52,
+   "ut_mid": "1906-10-20T16:25Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-21",
+   "date_julian": "1906-02-08",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:26",
+   "az": 249.7,
+   "alt": 2.58,
+   "sun_alt": 2.6,
+   "phase": 340.4,
+   "illum": 0.03,
+   "minutes": 46,
+   "ut_mid": "1906-02-21T16:52Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-21",
+   "date_julian": "1906-10-08",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:36",
+   "lmt_end": "16:58",
+   "az": 250.0,
+   "alt": 2.56,
+   "sun_alt": 2.6,
+   "phase": 51.8,
+   "illum": 0.19,
+   "minutes": 48,
+   "ut_mid": "1906-10-21T16:25Z",
+   "fit": 0.82,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-20",
+   "date_julian": "1906-02-07",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:24",
+   "az": 249.5,
+   "alt": 2.32,
+   "sun_alt": 2.3,
+   "phase": 328.1,
+   "illum": 0.08,
+   "minutes": 44,
+   "ut_mid": "1906-02-20T16:52Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-22",
+   "date_julian": "1906-10-09",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:34",
+   "lmt_end": "16:56",
+   "az": 249.5,
+   "alt": 2.55,
+   "sun_alt": 2.5,
+   "phase": 65.3,
+   "illum": 0.29,
+   "minutes": 46,
+   "ut_mid": "1906-10-22T16:23Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-19",
+   "date_julian": "1906-02-06",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:22",
+   "az": 249.3,
+   "alt": 2.07,
+   "sun_alt": 2.1,
+   "phase": 315.5,
+   "illum": 0.14,
+   "minutes": 40,
+   "ut_mid": "1906-02-19T16:52Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-23",
+   "date_julian": "1906-10-10",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:34",
+   "lmt_end": "16:54",
+   "az": 249.3,
+   "alt": 2.26,
+   "sun_alt": 2.3,
+   "phase": 78.5,
+   "illum": 0.4,
+   "minutes": 42,
+   "ut_mid": "1906-10-23T16:23Z",
+   "fit": 0.84,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-24",
+   "date_julian": "1906-10-11",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:34",
+   "lmt_end": "16:52",
+   "az": 249.1,
+   "alt": 1.98,
+   "sun_alt": 2.0,
+   "phase": 91.4,
+   "illum": 0.51,
+   "minutes": 40,
+   "ut_mid": "1906-10-24T16:23Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-17",
+   "date_julian": "1906-02-04",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:20",
+   "az": 248.8,
+   "alt": 1.57,
+   "sun_alt": 1.6,
+   "phase": 289.9,
+   "illum": 0.33,
+   "minutes": 36,
+   "ut_mid": "1906-02-17T16:52Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-18",
+   "date_julian": "1906-02-05",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:20",
+   "az": 248.6,
+   "alt": 2.09,
+   "sun_alt": 2.1,
+   "phase": 302.8,
+   "illum": 0.23,
+   "minutes": 38,
+   "ut_mid": "1906-02-18T16:51Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-25",
+   "date_julian": "1906-10-12",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:34",
+   "lmt_end": "16:50",
+   "az": 248.9,
+   "alt": 1.71,
+   "sun_alt": 1.7,
+   "phase": 103.9,
+   "illum": 0.62,
+   "minutes": 36,
+   "ut_mid": "1906-10-25T16:23Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-26",
+   "date_julian": "1906-10-13",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:32",
+   "lmt_end": "16:48",
+   "az": 248.3,
+   "alt": 1.71,
+   "sun_alt": 1.7,
+   "phase": 116.1,
+   "illum": 0.72,
+   "minutes": 34,
+   "ut_mid": "1906-10-26T16:20Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-16",
+   "date_julian": "1906-02-03",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:18",
+   "az": 248.2,
+   "alt": 1.59,
+   "sun_alt": 1.6,
+   "phase": 276.8,
+   "illum": 0.44,
+   "minutes": 34,
+   "ut_mid": "1906-02-16T16:51Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-15",
+   "date_julian": "1906-02-02",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:16",
+   "az": 248.0,
+   "alt": 1.35,
+   "sun_alt": 1.4,
+   "phase": 263.7,
+   "illum": 0.56,
+   "minutes": 30,
+   "ut_mid": "1906-02-15T16:51Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-27",
+   "date_julian": "1906-10-14",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:32",
+   "lmt_end": "16:46",
+   "az": 248.2,
+   "alt": 1.44,
+   "sun_alt": 1.4,
+   "phase": 128.1,
+   "illum": 0.81,
+   "minutes": 32,
+   "ut_mid": "1906-10-27T16:20Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-28",
+   "date_julian": "1906-10-15",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:32",
+   "lmt_end": "16:44",
+   "az": 248.0,
+   "alt": 1.19,
+   "sun_alt": 1.2,
+   "phase": 139.9,
+   "illum": 0.88,
+   "minutes": 28,
+   "ut_mid": "1906-10-28T16:20Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-14",
+   "date_julian": "1906-02-01",
+   "lmt_start": "16:48",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:14",
+   "az": 247.8,
+   "alt": 1.11,
+   "sun_alt": 1.1,
+   "phase": 250.4,
+   "illum": 0.67,
+   "minutes": 28,
+   "ut_mid": "1906-02-14T16:51Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-29",
+   "date_julian": "1906-10-16",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:30",
+   "lmt_end": "16:42",
+   "az": 247.4,
+   "alt": 1.2,
+   "sun_alt": 1.2,
+   "phase": 151.5,
+   "illum": 0.94,
+   "minutes": 26,
+   "ut_mid": "1906-10-29T16:19Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-13",
+   "date_julian": "1906-01-31",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:12",
+   "az": 247.6,
+   "alt": 0.88,
+   "sun_alt": 0.9,
+   "phase": 237.1,
+   "illum": 0.77,
+   "minutes": 24,
+   "ut_mid": "1906-02-13T16:51Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-12",
+   "date_julian": "1906-01-30",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:10",
+   "az": 247.0,
+   "alt": 0.9,
+   "sun_alt": 0.9,
+   "phase": 223.8,
+   "illum": 0.86,
+   "minutes": 22,
+   "ut_mid": "1906-02-12T16:49Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-30",
+   "date_julian": "1906-10-17",
+   "lmt_start": "16:20",
+   "lmt_mid": "16:30",
+   "lmt_end": "16:40",
+   "az": 247.2,
+   "alt": 0.95,
+   "sun_alt": 1.0,
+   "phase": 162.9,
+   "illum": 0.98,
+   "minutes": 22,
+   "ut_mid": "1906-10-30T16:19Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-11",
+   "date_julian": "1906-01-29",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:08",
+   "az": 246.8,
+   "alt": 0.67,
+   "sun_alt": 0.7,
+   "phase": 210.7,
+   "illum": 0.93,
+   "minutes": 18,
+   "ut_mid": "1906-02-11T16:49Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-10-31",
+   "date_julian": "1906-10-18",
+   "lmt_start": "16:20",
+   "lmt_mid": "16:30",
+   "lmt_end": "16:38",
+   "az": 247.0,
+   "alt": 0.71,
+   "sun_alt": 0.7,
+   "phase": 174.2,
+   "illum": 1.0,
+   "minutes": 20,
+   "ut_mid": "1906-10-31T16:19Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-01",
+   "date_julian": "1906-10-19",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:30",
+   "lmt_end": "16:36",
+   "az": 246.8,
+   "alt": 0.48,
+   "sun_alt": 0.5,
+   "phase": 185.4,
+   "illum": 1.0,
+   "minutes": 16,
+   "ut_mid": "1906-11-01T16:19Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-10",
+   "date_julian": "1906-01-28",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:06",
+   "az": 246.6,
+   "alt": 0.44,
+   "sun_alt": 0.4,
+   "phase": 197.6,
+   "illum": 0.98,
+   "minutes": 16,
+   "ut_mid": "1906-02-10T16:49Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-09",
+   "date_julian": "1906-01-27",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:04",
+   "az": 246.4,
+   "alt": 0.22,
+   "sun_alt": 0.2,
+   "phase": 184.8,
+   "illum": 1.0,
+   "minutes": 12,
+   "ut_mid": "1906-02-09T16:49Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-02",
+   "date_julian": "1906-10-20",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:30",
+   "lmt_end": "16:36",
+   "az": 246.7,
+   "alt": 0.26,
+   "sun_alt": 0.3,
+   "phase": 196.4,
+   "illum": 0.98,
+   "minutes": 16,
+   "ut_mid": "1906-11-02T16:19Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-08",
+   "date_julian": "1906-01-26",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:04",
+   "az": 246.2,
+   "alt": 0.0,
+   "sun_alt": 0.0,
+   "phase": 172.2,
+   "illum": 1.0,
+   "minutes": 12,
+   "ut_mid": "1906-02-08T16:49Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-03",
+   "date_julian": "1906-10-21",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:30",
+   "lmt_end": "16:34",
+   "az": 246.5,
+   "alt": 0.05,
+   "sun_alt": 0.0,
+   "phase": 207.3,
+   "illum": 0.94,
+   "minutes": 12,
+   "ut_mid": "1906-11-03T16:19Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-04",
+   "date_julian": "1906-10-22",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:28",
+   "lmt_end": "16:32",
+   "az": 245.9,
+   "alt": 0.08,
+   "sun_alt": 0.1,
+   "phase": 218.1,
+   "illum": 0.89,
+   "minutes": 10,
+   "ut_mid": "1906-11-04T16:17Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-06",
+   "date_julian": "1906-01-24",
+   "lmt_start": "16:56",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:00",
+   "az": 245.5,
+   "alt": -0.19,
+   "sun_alt": -0.2,
+   "phase": 148.0,
+   "illum": 0.92,
+   "minutes": 6,
+   "ut_mid": "1906-02-06T16:47Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-07",
+   "date_julian": "1906-01-25",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:02",
+   "az": 246.0,
+   "alt": -0.21,
+   "sun_alt": -0.2,
+   "phase": 159.9,
+   "illum": 0.97,
+   "minutes": 8,
+   "ut_mid": "1906-02-07T16:49Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-05",
+   "date_julian": "1906-10-23",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:28",
+   "lmt_end": "16:30",
+   "az": 245.7,
+   "alt": -0.12,
+   "sun_alt": -0.1,
+   "phase": 228.9,
+   "illum": 0.83,
+   "minutes": 6,
+   "ut_mid": "1906-11-05T16:17Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-02-05",
+   "date_julian": "1906-01-23",
+   "lmt_start": "16:58",
+   "lmt_mid": "16:58",
+   "lmt_end": "16:58",
+   "az": 245.3,
+   "alt": -0.41,
+   "sun_alt": -0.4,
+   "phase": 136.3,
+   "illum": 0.86,
+   "minutes": 2,
+   "ut_mid": "1906-02-05T16:47Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1906-11-06",
+   "date_julian": "1906-10-24",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:28",
+   "lmt_end": "16:28",
+   "az": 245.5,
+   "alt": -0.32,
+   "sun_alt": -0.3,
+   "phase": 239.7,
+   "illum": 0.75,
+   "minutes": 4,
+   "ut_mid": "1906-11-06T16:17Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Inscription 'Nieuwpoort 1906'."
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 366,
+  "expected_by_chance": 209.45,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "undatable"
+}

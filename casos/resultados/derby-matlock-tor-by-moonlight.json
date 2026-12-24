@@ -1,0 +1,39 @@
+{
+ "id": "derby-matlock-tor-by-moonlight",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 53.1295,
+  "lon": -1.5595,
+  "start": "1777-01-01",
+  "end": "1780-12-31",
+  "body": "moon",
+  "az": 10,
+  "az_tol": 45,
+  "alt": [
+   9,
+   23
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 234,
+  "expected_by_chance": 120.43,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 4.0,
+ "confidence": "undatable"
+}

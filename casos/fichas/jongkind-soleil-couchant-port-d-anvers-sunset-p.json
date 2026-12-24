@@ -1,0 +1,119 @@
+{
+ "id": "jongkind-soleil-couchant-port-d-anvers-sunset-p",
+ "wikidata": null,
+ "title": "Sunset, Port of Antwerp",
+ "artist": "Johan Barthold Jongkind",
+ "year_text": "1868",
+ "museum": "National Gallery of Art, Washington",
+ "page_url": "https://art.nelson-atkins.org/objects/25140/sunset-port-of-antwerp",
+ "image": {
+  "local": "datos/img/r/nga151054.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "National Gallery of Art, Washington, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Jongkind etched this Antwerp sunset in 1868, two years after working on the Scheldt. The skyline and Sun do not give a trustworthy compass direction.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Large outlined disc low over the river among ships; titled as a setting Sun. MIRROR CHECK: the tall spire (cathedral, identification by shape) stands at left with a fainter tower farther left. Neither orientation could be confirmed from the 500 px image. With the city on either side, a view from the Scheldt at Antwerp with the Sun setting at the Aug-Oct azimuths does not fit, so it is probably a composite; not proven."
+ },
+ "source_batch": "R04-costa-francesa",
+ "site": {
+  "place": "On or beside the Scheldt at Antwerp",
+  "observer": {
+   "lat": 51.224,
+   "lon": 4.39,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title and inscription 'Anvers'; spot not fixed.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Onze-Lieve-Vrouwekathedraal,+Antwerpen&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   331
+  ],
+  "target": {
+   "x": 233,
+   "y": 189
+  },
+  "horizon_y": 225,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1866-08-26",
+  "end": "1866-10-26",
+  "why": "Sketchbook dates of Jongkind's Antwerp stay (with short absences, one in Holland 16-20 October); he returned only for a few days in 1867. The 1868 etching was made later from memory or studies.",
+  "sources": [
+   {
+    "url": "https://www.verbeelding.be/images/docs/ArchiefLiteratuur/kmskajaar1967.pdf",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Antwerp 26 Aug to 26 Oct 1866; a few days in 1867.",
+   "source": "https://www.verbeelding.be/images/docs/ArchiefLiteratuur/kmskajaar1967.pdf",
+   "supports": {
+    "months": [
+     8,
+     9,
+     10
+    ],
+    "after": "1866-08-26",
+    "before": "1866-10-26"
+   },
+   "independent": true
+  },
+  {
+   "text": "Inscribed Anvers Jongkind 1868.",
+   "source": "https://art.nelson-atkins.org/objects/25140/sunset-port-of-antwerp",
+   "independent": true
+  },
+  {
+   "text": "A different 1866 oil, 'The Scheldt near Antwerp, setting sun' (Giverny), shows open river without the city; the museum links it to the etching's sunset theme.",
+   "source": "https://www.mdig.fr/en/support-the-museum/acquisition-of-l-escaut-pres-d-anvers-soleil-couchant-by-johan-barthold-jongkind/",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Etched in 1868, not from nature on the day.",
+  "Mirror orientation unresolved; direction deliberately null.",
+  "Tower identification from a small image."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.verbeelding.be/images/docs/ArchiefLiteratuur/kmskajaar1967.pdf",
+   "what_it_supports": "1866-67 travel dates"
+  },
+  {
+   "url": "https://art.nelson-atkins.org/objects/25140/sunset-port-of-antwerp",
+   "what_it_supports": "inscription and date"
+  },
+  {
+   "url": "https://www.mdig.fr/en/support-the-museum/acquisition-of-l-escaut-pres-d-anvers-soleil-couchant-by-johan-barthold-jongkind/",
+   "what_it_supports": "related 1866 oil"
+  }
+ ],
+ "why_undatable": "Jongkind was in Antwerp in the autumn of 1866 and etched this two years later. Prints come out as mirror images, and we could not tell whether he had corrected for it.",
+ "artist_dates": "1819-1891",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

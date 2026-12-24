@@ -1,0 +1,2145 @@
+{
+ "id": "daubigny-sunset-at-villerville",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 49.399,
+  "lon": 0.122,
+  "start": "1874-05-01",
+  "end": "1874-10-31",
+  "body": "sun",
+  "az": 265,
+  "az_tol": 25,
+  "alt": [
+   -0.5,
+   7.5
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   90
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 107,
+ "n_after_clues": 63,
+ "lunations": [
+  [
+   "1874-07-30",
+   "1874-07-31",
+   "1874-08-01",
+   "1874-08-02",
+   "1874-08-03",
+   "1874-08-04",
+   "1874-08-05",
+   "1874-08-06",
+   "1874-08-07",
+   "1874-08-08",
+   "1874-08-09",
+   "1874-08-10",
+   "1874-08-11",
+   "1874-08-12",
+   "1874-08-13",
+   "1874-08-14",
+   "1874-08-15",
+   "1874-08-16",
+   "1874-08-17",
+   "1874-08-18",
+   "1874-08-19",
+   "1874-08-20",
+   "1874-08-21",
+   "1874-08-22",
+   "1874-08-23",
+   "1874-08-24",
+   "1874-08-25",
+   "1874-08-26",
+   "1874-08-27",
+   "1874-08-28",
+   "1874-08-29",
+   "1874-08-30",
+   "1874-08-31",
+   "1874-09-01",
+   "1874-09-02",
+   "1874-09-03",
+   "1874-09-04",
+   "1874-09-05",
+   "1874-09-06",
+   "1874-09-07",
+   "1874-09-08",
+   "1874-09-09",
+   "1874-09-10",
+   "1874-09-11",
+   "1874-09-12",
+   "1874-09-13",
+   "1874-09-14",
+   "1874-09-15",
+   "1874-09-16",
+   "1874-09-17",
+   "1874-09-18",
+   "1874-09-19",
+   "1874-09-20",
+   "1874-09-21",
+   "1874-09-22",
+   "1874-09-23",
+   "1874-09-24",
+   "1874-09-25",
+   "1874-09-26",
+   "1874-09-27",
+   "1874-09-28",
+   "1874-09-29",
+   "1874-09-30"
+  ]
+ ],
+ "runs": [
+  [
+   "1874-07-30",
+   "1874-09-30",
+   63
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1874-09-25",
+   "date_julian": "1874-09-13",
+   "lmt_start": "17:02",
+   "lmt_mid": "17:28",
+   "lmt_end": "17:52",
+   "az": 264.9,
+   "alt": 3.31,
+   "sun_alt": 3.3,
+   "phase": 177.3,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1874-09-25T17:27Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-23",
+   "date_julian": "1874-09-11",
+   "lmt_start": "17:06",
+   "lmt_mid": "17:32",
+   "lmt_end": "17:58",
+   "az": 266.0,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 149.6,
+   "illum": 0.93,
+   "minutes": 54,
+   "ut_mid": "1874-09-23T17:31Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-24",
+   "date_julian": "1874-09-12",
+   "lmt_start": "17:04",
+   "lmt_mid": "17:30",
+   "lmt_end": "17:56",
+   "az": 265.5,
+   "alt": 3.33,
+   "sun_alt": 3.3,
+   "phase": 163.3,
+   "illum": 0.98,
+   "minutes": 54,
+   "ut_mid": "1874-09-24T17:29Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-26",
+   "date_julian": "1874-09-14",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:26",
+   "lmt_end": "17:50",
+   "az": 264.3,
+   "alt": 3.28,
+   "sun_alt": 3.3,
+   "phase": 191.4,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1874-09-26T17:25Z",
+   "fit": 0.04,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-22",
+   "date_julian": "1874-09-10",
+   "lmt_start": "17:08",
+   "lmt_mid": "17:34",
+   "lmt_end": "18:00",
+   "az": 266.6,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 136.3,
+   "illum": 0.86,
+   "minutes": 54,
+   "ut_mid": "1874-09-22T17:33Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-27",
+   "date_julian": "1874-09-15",
+   "lmt_start": "16:58",
+   "lmt_mid": "17:24",
+   "lmt_end": "17:48",
+   "az": 263.7,
+   "alt": 3.26,
+   "sun_alt": 3.3,
+   "phase": 205.5,
+   "illum": 0.95,
+   "minutes": 52,
+   "ut_mid": "1874-09-27T17:23Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-21",
+   "date_julian": "1874-09-09",
+   "lmt_start": "17:12",
+   "lmt_mid": "17:38",
+   "lmt_end": "18:02",
+   "az": 267.5,
+   "alt": 3.1,
+   "sun_alt": 3.1,
+   "phase": 123.4,
+   "illum": 0.78,
+   "minutes": 52,
+   "ut_mid": "1874-09-21T17:37Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-28",
+   "date_julian": "1874-09-16",
+   "lmt_start": "16:56",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:46",
+   "az": 263.2,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 219.4,
+   "illum": 0.89,
+   "minutes": 52,
+   "ut_mid": "1874-09-28T17:21Z",
+   "fit": 0.07,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-20",
+   "date_julian": "1874-09-08",
+   "lmt_start": "17:14",
+   "lmt_mid": "17:40",
+   "lmt_end": "18:04",
+   "az": 268.1,
+   "alt": 3.13,
+   "sun_alt": 3.1,
+   "phase": 111.0,
+   "illum": 0.68,
+   "minutes": 52,
+   "ut_mid": "1874-09-20T17:39Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-29",
+   "date_julian": "1874-09-17",
+   "lmt_start": "16:54",
+   "lmt_mid": "17:20",
+   "lmt_end": "17:44",
+   "az": 262.6,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 233.1,
+   "illum": 0.8,
+   "minutes": 52,
+   "ut_mid": "1874-09-29T17:19Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-19",
+   "date_julian": "1874-09-07",
+   "lmt_start": "17:16",
+   "lmt_mid": "17:42",
+   "lmt_end": "18:06",
+   "az": 268.7,
+   "alt": 3.16,
+   "sun_alt": 3.2,
+   "phase": 99.0,
+   "illum": 0.58,
+   "minutes": 52,
+   "ut_mid": "1874-09-19T17:41Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-30",
+   "date_julian": "1874-09-18",
+   "lmt_start": "16:52",
+   "lmt_mid": "17:18",
+   "lmt_end": "17:42",
+   "az": 262.0,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 246.4,
+   "illum": 0.7,
+   "minutes": 52,
+   "ut_mid": "1874-09-30T17:17Z",
+   "fit": 0.12,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-18",
+   "date_julian": "1874-09-06",
+   "lmt_start": "17:18",
+   "lmt_mid": "17:44",
+   "lmt_end": "18:08",
+   "az": 269.2,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 87.4,
+   "illum": 0.48,
+   "minutes": 52,
+   "ut_mid": "1874-09-18T17:43Z",
+   "fit": 0.14,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-17",
+   "date_julian": "1874-09-05",
+   "lmt_start": "17:20",
+   "lmt_mid": "17:46",
+   "lmt_end": "18:10",
+   "az": 269.8,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 76.2,
+   "illum": 0.38,
+   "minutes": 52,
+   "ut_mid": "1874-09-17T17:45Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-16",
+   "date_julian": "1874-09-04",
+   "lmt_start": "17:22",
+   "lmt_mid": "17:48",
+   "lmt_end": "18:12",
+   "az": 270.4,
+   "alt": 3.23,
+   "sun_alt": 3.2,
+   "phase": 65.2,
+   "illum": 0.29,
+   "minutes": 52,
+   "ut_mid": "1874-09-16T17:47Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-15",
+   "date_julian": "1874-09-03",
+   "lmt_start": "17:24",
+   "lmt_mid": "17:50",
+   "lmt_end": "18:14",
+   "az": 270.9,
+   "alt": 3.25,
+   "sun_alt": 3.3,
+   "phase": 54.3,
+   "illum": 0.21,
+   "minutes": 52,
+   "ut_mid": "1874-09-15T17:49Z",
+   "fit": 0.19,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-14",
+   "date_julian": "1874-09-02",
+   "lmt_start": "17:26",
+   "lmt_mid": "17:52",
+   "lmt_end": "18:16",
+   "az": 271.5,
+   "alt": 3.28,
+   "sun_alt": 3.3,
+   "phase": 43.5,
+   "illum": 0.14,
+   "minutes": 52,
+   "ut_mid": "1874-09-14T17:51Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-13",
+   "date_julian": "1874-09-01",
+   "lmt_start": "17:28",
+   "lmt_mid": "17:54",
+   "lmt_end": "18:18",
+   "az": 272.1,
+   "alt": 3.3,
+   "sun_alt": 3.3,
+   "phase": 32.7,
+   "illum": 0.08,
+   "minutes": 52,
+   "ut_mid": "1874-09-13T17:53Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-12",
+   "date_julian": "1874-08-31",
+   "lmt_start": "17:30",
+   "lmt_mid": "17:56",
+   "lmt_end": "18:22",
+   "az": 272.6,
+   "alt": 3.32,
+   "sun_alt": 3.3,
+   "phase": 21.9,
+   "illum": 0.04,
+   "minutes": 54,
+   "ut_mid": "1874-09-12T17:55Z",
+   "fit": 0.26,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-11",
+   "date_julian": "1874-08-30",
+   "lmt_start": "17:32",
+   "lmt_mid": "17:58",
+   "lmt_end": "18:24",
+   "az": 273.2,
+   "alt": 3.34,
+   "sun_alt": 3.3,
+   "phase": 11.0,
+   "illum": 0.01,
+   "minutes": 54,
+   "ut_mid": "1874-09-11T17:57Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-10",
+   "date_julian": "1874-08-29",
+   "lmt_start": "17:34",
+   "lmt_mid": "18:00",
+   "lmt_end": "18:26",
+   "az": 273.7,
+   "alt": 3.36,
+   "sun_alt": 3.4,
+   "phase": 359.9,
+   "illum": 0.0,
+   "minutes": 54,
+   "ut_mid": "1874-09-10T17:59Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-09",
+   "date_julian": "1874-08-28",
+   "lmt_start": "17:38",
+   "lmt_mid": "18:04",
+   "lmt_end": "18:28",
+   "az": 274.7,
+   "alt": 3.06,
+   "sun_alt": 3.1,
+   "phase": 348.7,
+   "illum": 0.01,
+   "minutes": 52,
+   "ut_mid": "1874-09-09T18:03Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-08",
+   "date_julian": "1874-08-27",
+   "lmt_start": "17:40",
+   "lmt_mid": "18:06",
+   "lmt_end": "18:30",
+   "az": 275.2,
+   "alt": 3.08,
+   "sun_alt": 3.1,
+   "phase": 337.3,
+   "illum": 0.04,
+   "minutes": 52,
+   "ut_mid": "1874-09-08T18:05Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-07",
+   "date_julian": "1874-08-26",
+   "lmt_start": "17:42",
+   "lmt_mid": "18:08",
+   "lmt_end": "18:32",
+   "az": 275.8,
+   "alt": 3.1,
+   "sun_alt": 3.1,
+   "phase": 325.7,
+   "illum": 0.09,
+   "minutes": 52,
+   "ut_mid": "1874-09-07T18:07Z",
+   "fit": 0.36,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-06",
+   "date_julian": "1874-08-25",
+   "lmt_start": "17:44",
+   "lmt_mid": "18:10",
+   "lmt_end": "18:34",
+   "az": 276.4,
+   "alt": 3.11,
+   "sun_alt": 3.1,
+   "phase": 313.9,
+   "illum": 0.15,
+   "minutes": 52,
+   "ut_mid": "1874-09-06T18:09Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-05",
+   "date_julian": "1874-08-24",
+   "lmt_start": "17:46",
+   "lmt_mid": "18:12",
+   "lmt_end": "18:36",
+   "az": 276.9,
+   "alt": 3.12,
+   "sun_alt": 3.1,
+   "phase": 301.9,
+   "illum": 0.24,
+   "minutes": 52,
+   "ut_mid": "1874-09-05T18:11Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-04",
+   "date_julian": "1874-08-23",
+   "lmt_start": "17:48",
+   "lmt_mid": "18:14",
+   "lmt_end": "18:38",
+   "az": 277.5,
+   "alt": 3.13,
+   "sun_alt": 3.1,
+   "phase": 289.6,
+   "illum": 0.33,
+   "minutes": 52,
+   "ut_mid": "1874-09-04T18:13Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-03",
+   "date_julian": "1874-08-22",
+   "lmt_start": "17:50",
+   "lmt_mid": "18:16",
+   "lmt_end": "18:40",
+   "az": 278.0,
+   "alt": 3.14,
+   "sun_alt": 3.1,
+   "phase": 277.1,
+   "illum": 0.44,
+   "minutes": 52,
+   "ut_mid": "1874-09-03T18:15Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-02",
+   "date_julian": "1874-08-21",
+   "lmt_start": "17:52",
+   "lmt_mid": "18:18",
+   "lmt_end": "18:42",
+   "az": 278.6,
+   "alt": 3.15,
+   "sun_alt": 3.2,
+   "phase": 264.3,
+   "illum": 0.55,
+   "minutes": 52,
+   "ut_mid": "1874-09-02T18:17Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-09-01",
+   "date_julian": "1874-08-20",
+   "lmt_start": "17:54",
+   "lmt_mid": "18:20",
+   "lmt_end": "18:44",
+   "az": 279.1,
+   "alt": 3.16,
+   "sun_alt": 3.2,
+   "phase": 251.2,
+   "illum": 0.66,
+   "minutes": 52,
+   "ut_mid": "1874-09-01T18:19Z",
+   "fit": 0.46,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-31",
+   "date_julian": "1874-08-19",
+   "lmt_start": "17:56",
+   "lmt_mid": "18:22",
+   "lmt_end": "18:46",
+   "az": 279.7,
+   "alt": 3.16,
+   "sun_alt": 3.2,
+   "phase": 237.9,
+   "illum": 0.77,
+   "minutes": 52,
+   "ut_mid": "1874-08-31T18:21Z",
+   "fit": 0.48,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-30",
+   "date_julian": "1874-08-18",
+   "lmt_start": "17:58",
+   "lmt_mid": "18:24",
+   "lmt_end": "18:48",
+   "az": 280.2,
+   "alt": 3.17,
+   "sun_alt": 3.2,
+   "phase": 224.3,
+   "illum": 0.86,
+   "minutes": 52,
+   "ut_mid": "1874-08-30T18:23Z",
+   "fit": 0.5,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-29",
+   "date_julian": "1874-08-17",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:26",
+   "lmt_end": "18:50",
+   "az": 280.8,
+   "alt": 3.17,
+   "sun_alt": 3.2,
+   "phase": 210.5,
+   "illum": 0.93,
+   "minutes": 52,
+   "ut_mid": "1874-08-29T18:25Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-28",
+   "date_julian": "1874-08-16",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:28",
+   "lmt_end": "18:52",
+   "az": 281.4,
+   "alt": 3.16,
+   "sun_alt": 3.2,
+   "phase": 196.7,
+   "illum": 0.98,
+   "minutes": 52,
+   "ut_mid": "1874-08-28T18:27Z",
+   "fit": 0.54,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-27",
+   "date_julian": "1874-08-15",
+   "lmt_start": "18:04",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:54",
+   "az": 281.9,
+   "alt": 3.16,
+   "sun_alt": 3.2,
+   "phase": 182.9,
+   "illum": 1.0,
+   "minutes": 52,
+   "ut_mid": "1874-08-27T18:29Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-26",
+   "date_julian": "1874-08-14",
+   "lmt_start": "18:06",
+   "lmt_mid": "18:32",
+   "lmt_end": "18:56",
+   "az": 282.5,
+   "alt": 3.16,
+   "sun_alt": 3.2,
+   "phase": 169.3,
+   "illum": 0.99,
+   "minutes": 52,
+   "ut_mid": "1874-08-26T18:31Z",
+   "fit": 0.58,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-25",
+   "date_julian": "1874-08-13",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:34",
+   "lmt_end": "18:58",
+   "az": 283.0,
+   "alt": 3.15,
+   "sun_alt": 3.1,
+   "phase": 155.9,
+   "illum": 0.96,
+   "minutes": 52,
+   "ut_mid": "1874-08-25T18:33Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-24",
+   "date_julian": "1874-08-12",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:00",
+   "az": 283.5,
+   "alt": 3.14,
+   "sun_alt": 3.1,
+   "phase": 143.0,
+   "illum": 0.9,
+   "minutes": 52,
+   "ut_mid": "1874-08-24T18:35Z",
+   "fit": 0.61,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-23",
+   "date_julian": "1874-08-11",
+   "lmt_start": "18:10",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:02",
+   "az": 283.7,
+   "alt": 3.43,
+   "sun_alt": 3.4,
+   "phase": 130.5,
+   "illum": 0.82,
+   "minutes": 54,
+   "ut_mid": "1874-08-23T18:35Z",
+   "fit": 0.63,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-22",
+   "date_julian": "1874-08-10",
+   "lmt_start": "18:12",
+   "lmt_mid": "18:38",
+   "lmt_end": "19:04",
+   "az": 284.3,
+   "alt": 3.41,
+   "sun_alt": 3.4,
+   "phase": 118.5,
+   "illum": 0.74,
+   "minutes": 54,
+   "ut_mid": "1874-08-22T18:37Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-21",
+   "date_julian": "1874-08-09",
+   "lmt_start": "18:14",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:06",
+   "az": 284.8,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 106.8,
+   "illum": 0.64,
+   "minutes": 54,
+   "ut_mid": "1874-08-21T18:39Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-20",
+   "date_julian": "1874-08-08",
+   "lmt_start": "18:16",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:06",
+   "az": 285.4,
+   "alt": 3.37,
+   "sun_alt": 3.4,
+   "phase": 95.5,
+   "illum": 0.55,
+   "minutes": 52,
+   "ut_mid": "1874-08-20T18:41Z",
+   "fit": 0.68,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-19",
+   "date_julian": "1874-08-07",
+   "lmt_start": "18:18",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:04",
+   "az": 285.5,
+   "alt": 3.65,
+   "sun_alt": 3.7,
+   "phase": 84.4,
+   "illum": 0.45,
+   "minutes": 48,
+   "ut_mid": "1874-08-19T18:41Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-18",
+   "date_julian": "1874-08-06",
+   "lmt_start": "18:20",
+   "lmt_mid": "18:42",
+   "lmt_end": "19:04",
+   "az": 285.7,
+   "alt": 3.93,
+   "sun_alt": 3.9,
+   "phase": 73.5,
+   "illum": 0.36,
+   "minutes": 46,
+   "ut_mid": "1874-08-18T18:41Z",
+   "fit": 0.72,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-17",
+   "date_julian": "1874-08-05",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:04",
+   "az": 286.2,
+   "alt": 3.89,
+   "sun_alt": 3.9,
+   "phase": 62.7,
+   "illum": 0.27,
+   "minutes": 44,
+   "ut_mid": "1874-08-17T18:43Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-16",
+   "date_julian": "1874-08-04",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:02",
+   "az": 286.4,
+   "alt": 4.16,
+   "sun_alt": 4.2,
+   "phase": 51.8,
+   "illum": 0.19,
+   "minutes": 40,
+   "ut_mid": "1874-08-16T18:43Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-15",
+   "date_julian": "1874-08-03",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:02",
+   "az": 286.6,
+   "alt": 4.43,
+   "sun_alt": 4.4,
+   "phase": 40.9,
+   "illum": 0.12,
+   "minutes": 38,
+   "ut_mid": "1874-08-15T18:43Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-14",
+   "date_julian": "1874-08-02",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:00",
+   "az": 286.7,
+   "alt": 4.69,
+   "sun_alt": 4.7,
+   "phase": 29.9,
+   "illum": 0.07,
+   "minutes": 36,
+   "ut_mid": "1874-08-14T18:43Z",
+   "fit": 0.78,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-13",
+   "date_julian": "1874-08-01",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:44",
+   "lmt_end": "19:00",
+   "az": 286.9,
+   "alt": 4.94,
+   "sun_alt": 4.9,
+   "phase": 18.6,
+   "illum": 0.03,
+   "minutes": 34,
+   "ut_mid": "1874-08-13T18:43Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-12",
+   "date_julian": "1874-07-31",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:44",
+   "lmt_end": "18:58",
+   "az": 287.1,
+   "alt": 5.2,
+   "sun_alt": 5.2,
+   "phase": 7.2,
+   "illum": 0.0,
+   "minutes": 30,
+   "ut_mid": "1874-08-12T18:43Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-11",
+   "date_julian": "1874-07-30",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:46",
+   "lmt_end": "18:58",
+   "az": 287.6,
+   "alt": 5.14,
+   "sun_alt": 5.1,
+   "phase": 355.5,
+   "illum": 0.0,
+   "minutes": 28,
+   "ut_mid": "1874-08-11T18:45Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-10",
+   "date_julian": "1874-07-29",
+   "lmt_start": "18:34",
+   "lmt_mid": "18:46",
+   "lmt_end": "18:58",
+   "az": 287.8,
+   "alt": 5.39,
+   "sun_alt": 5.4,
+   "phase": 343.5,
+   "illum": 0.02,
+   "minutes": 26,
+   "ut_mid": "1874-08-10T18:45Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-09",
+   "date_julian": "1874-07-28",
+   "lmt_start": "18:34",
+   "lmt_mid": "18:46",
+   "lmt_end": "18:56",
+   "az": 287.9,
+   "alt": 5.63,
+   "sun_alt": 5.6,
+   "phase": 331.4,
+   "illum": 0.06,
+   "minutes": 24,
+   "ut_mid": "1874-08-09T18:45Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-08",
+   "date_julian": "1874-07-27",
+   "lmt_start": "18:36",
+   "lmt_mid": "18:46",
+   "lmt_end": "18:56",
+   "az": 288.1,
+   "alt": 5.86,
+   "sun_alt": 5.9,
+   "phase": 319.0,
+   "illum": 0.12,
+   "minutes": 22,
+   "ut_mid": "1874-08-08T18:45Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-07",
+   "date_julian": "1874-07-26",
+   "lmt_start": "18:38",
+   "lmt_mid": "18:46",
+   "lmt_end": "18:54",
+   "az": 288.2,
+   "alt": 6.1,
+   "sun_alt": 6.1,
+   "phase": 306.4,
+   "illum": 0.2,
+   "minutes": 18,
+   "ut_mid": "1874-08-07T18:45Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-05",
+   "date_julian": "1874-07-24",
+   "lmt_start": "18:40",
+   "lmt_mid": "18:46",
+   "lmt_end": "18:52",
+   "az": 288.6,
+   "alt": 6.55,
+   "sun_alt": 6.5,
+   "phase": 280.8,
+   "illum": 0.41,
+   "minutes": 14,
+   "ut_mid": "1874-08-05T18:45Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-06",
+   "date_julian": "1874-07-25",
+   "lmt_start": "18:40",
+   "lmt_mid": "18:48",
+   "lmt_end": "18:54",
+   "az": 288.8,
+   "alt": 6.02,
+   "sun_alt": 6.0,
+   "phase": 293.7,
+   "illum": 0.3,
+   "minutes": 16,
+   "ut_mid": "1874-08-06T18:47Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-04",
+   "date_julian": "1874-07-23",
+   "lmt_start": "18:42",
+   "lmt_mid": "18:48",
+   "lmt_end": "18:52",
+   "az": 289.1,
+   "alt": 6.46,
+   "sun_alt": 6.5,
+   "phase": 267.8,
+   "illum": 0.52,
+   "minutes": 12,
+   "ut_mid": "1874-08-04T18:47Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-03",
+   "date_julian": "1874-07-22",
+   "lmt_start": "18:44",
+   "lmt_mid": "18:48",
+   "lmt_end": "18:52",
+   "az": 289.2,
+   "alt": 6.67,
+   "sun_alt": 6.7,
+   "phase": 254.6,
+   "illum": 0.63,
+   "minutes": 10,
+   "ut_mid": "1874-08-03T18:47Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-02",
+   "date_julian": "1874-07-21",
+   "lmt_start": "18:44",
+   "lmt_mid": "18:48",
+   "lmt_end": "18:50",
+   "az": 289.4,
+   "alt": 6.88,
+   "sun_alt": 6.9,
+   "phase": 241.3,
+   "illum": 0.74,
+   "minutes": 8,
+   "ut_mid": "1874-08-02T18:47Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-08-01",
+   "date_julian": "1874-07-20",
+   "lmt_start": "18:46",
+   "lmt_mid": "18:48",
+   "lmt_end": "18:50",
+   "az": 289.5,
+   "alt": 7.08,
+   "sun_alt": 7.1,
+   "phase": 227.9,
+   "illum": 0.84,
+   "minutes": 6,
+   "ut_mid": "1874-08-01T18:47Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-07-30",
+   "date_julian": "1874-07-18",
+   "lmt_start": "18:48",
+   "lmt_mid": "18:48",
+   "lmt_end": "18:48",
+   "az": 289.9,
+   "alt": 7.47,
+   "sun_alt": 7.5,
+   "phase": 201.0,
+   "illum": 0.97,
+   "minutes": 2,
+   "ut_mid": "1874-07-30T18:47Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-07-31",
+   "date_julian": "1874-07-19",
+   "lmt_start": "18:48",
+   "lmt_mid": "18:48",
+   "lmt_end": "18:48",
+   "az": 289.7,
+   "alt": 7.28,
+   "sun_alt": 7.3,
+   "phase": 214.4,
+   "illum": 0.91,
+   "minutes": 2,
+   "ut_mid": "1874-07-31T18:47Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1874-10-01",
+   "date_julian": "1874-09-19",
+   "lmt_start": "16:50",
+   "lmt_mid": "17:16",
+   "lmt_end": "17:40",
+   "az": 261.5,
+   "alt": 3.15,
+   "sun_alt": 3.2,
+   "phase": 259.3,
+   "illum": 0.59,
+   "minutes": 52,
+   "ut_mid": "1874-10-01T17:15Z",
+   "fit": 0.14,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-02",
+   "date_julian": "1874-09-20",
+   "lmt_start": "16:46",
+   "lmt_mid": "17:12",
+   "lmt_end": "17:38",
+   "az": 260.5,
+   "alt": 3.44,
+   "sun_alt": 3.4,
+   "phase": 271.8,
+   "illum": 0.48,
+   "minutes": 54,
+   "ut_mid": "1874-10-02T17:11Z",
+   "fit": 0.16,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-03",
+   "date_julian": "1874-09-21",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:10",
+   "lmt_end": "17:36",
+   "az": 259.9,
+   "alt": 3.41,
+   "sun_alt": 3.4,
+   "phase": 284.0,
+   "illum": 0.38,
+   "minutes": 54,
+   "ut_mid": "1874-10-03T17:09Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-04",
+   "date_julian": "1874-09-22",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:08",
+   "lmt_end": "17:34",
+   "az": 259.4,
+   "alt": 3.39,
+   "sun_alt": 3.4,
+   "phase": 295.9,
+   "illum": 0.28,
+   "minutes": 54,
+   "ut_mid": "1874-10-04T17:07Z",
+   "fit": 0.19,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-05",
+   "date_julian": "1874-09-23",
+   "lmt_start": "16:40",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:32",
+   "az": 258.8,
+   "alt": 3.37,
+   "sun_alt": 3.4,
+   "phase": 307.4,
+   "illum": 0.2,
+   "minutes": 54,
+   "ut_mid": "1874-10-05T17:05Z",
+   "fit": 0.22,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-06",
+   "date_julian": "1874-09-24",
+   "lmt_start": "16:38",
+   "lmt_mid": "17:04",
+   "lmt_end": "17:30",
+   "az": 258.2,
+   "alt": 3.34,
+   "sun_alt": 3.3,
+   "phase": 318.8,
+   "illum": 0.12,
+   "minutes": 54,
+   "ut_mid": "1874-10-06T17:03Z",
+   "fit": 0.24,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-07",
+   "date_julian": "1874-09-25",
+   "lmt_start": "16:36",
+   "lmt_mid": "17:02",
+   "lmt_end": "17:28",
+   "az": 257.6,
+   "alt": 3.32,
+   "sun_alt": 3.3,
+   "phase": 329.9,
+   "illum": 0.07,
+   "minutes": 54,
+   "ut_mid": "1874-10-07T17:01Z",
+   "fit": 0.26,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-08",
+   "date_julian": "1874-09-26",
+   "lmt_start": "16:34",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:26",
+   "az": 257.1,
+   "alt": 3.3,
+   "sun_alt": 3.3,
+   "phase": 340.9,
+   "illum": 0.03,
+   "minutes": 54,
+   "ut_mid": "1874-10-08T16:59Z",
+   "fit": 0.28,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-09",
+   "date_julian": "1874-09-27",
+   "lmt_start": "16:32",
+   "lmt_mid": "16:58",
+   "lmt_end": "17:24",
+   "az": 256.5,
+   "alt": 3.29,
+   "sun_alt": 3.3,
+   "phase": 351.8,
+   "illum": 0.01,
+   "minutes": 54,
+   "ut_mid": "1874-10-09T16:57Z",
+   "fit": 0.29,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-10",
+   "date_julian": "1874-09-28",
+   "lmt_start": "16:30",
+   "lmt_mid": "16:56",
+   "lmt_end": "17:22",
+   "az": 255.9,
+   "alt": 3.27,
+   "sun_alt": 3.3,
+   "phase": 2.7,
+   "illum": 0.0,
+   "minutes": 54,
+   "ut_mid": "1874-10-10T16:55Z",
+   "fit": 0.32,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-11",
+   "date_julian": "1874-09-29",
+   "lmt_start": "16:26",
+   "lmt_mid": "16:54",
+   "lmt_end": "17:20",
+   "az": 255.3,
+   "alt": 3.25,
+   "sun_alt": 3.3,
+   "phase": 13.4,
+   "illum": 0.01,
+   "minutes": 56,
+   "ut_mid": "1874-10-11T16:53Z",
+   "fit": 0.34,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-12",
+   "date_julian": "1874-09-30",
+   "lmt_start": "16:24",
+   "lmt_mid": "16:52",
+   "lmt_end": "17:18",
+   "az": 254.8,
+   "alt": 3.24,
+   "sun_alt": 3.2,
+   "phase": 24.2,
+   "illum": 0.04,
+   "minutes": 56,
+   "ut_mid": "1874-10-12T16:51Z",
+   "fit": 0.36,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-13",
+   "date_julian": "1874-10-01",
+   "lmt_start": "16:22",
+   "lmt_mid": "16:50",
+   "lmt_end": "17:16",
+   "az": 254.2,
+   "alt": 3.22,
+   "sun_alt": 3.2,
+   "phase": 35.0,
+   "illum": 0.09,
+   "minutes": 56,
+   "ut_mid": "1874-10-13T16:49Z",
+   "fit": 0.37,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-14",
+   "date_julian": "1874-10-02",
+   "lmt_start": "16:20",
+   "lmt_mid": "16:48",
+   "lmt_end": "17:14",
+   "az": 253.6,
+   "alt": 3.21,
+   "sun_alt": 3.2,
+   "phase": 45.9,
+   "illum": 0.15,
+   "minutes": 56,
+   "ut_mid": "1874-10-14T16:47Z",
+   "fit": 0.39,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-15",
+   "date_julian": "1874-10-03",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:46",
+   "lmt_end": "17:12",
+   "az": 253.0,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 57.0,
+   "illum": 0.23,
+   "minutes": 56,
+   "ut_mid": "1874-10-15T16:45Z",
+   "fit": 0.42,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-16",
+   "date_julian": "1874-10-04",
+   "lmt_start": "16:16",
+   "lmt_mid": "16:44",
+   "lmt_end": "17:10",
+   "az": 252.5,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 68.2,
+   "illum": 0.31,
+   "minutes": 56,
+   "ut_mid": "1874-10-16T16:43Z",
+   "fit": 0.44,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-17",
+   "date_julian": "1874-10-05",
+   "lmt_start": "16:14",
+   "lmt_mid": "16:42",
+   "lmt_end": "17:08",
+   "az": 251.9,
+   "alt": 3.19,
+   "sun_alt": 3.2,
+   "phase": 79.7,
+   "illum": 0.41,
+   "minutes": 56,
+   "ut_mid": "1874-10-17T16:41Z",
+   "fit": 0.45,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-18",
+   "date_julian": "1874-10-06",
+   "lmt_start": "16:12",
+   "lmt_mid": "16:40",
+   "lmt_end": "17:06",
+   "az": 251.3,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 91.6,
+   "illum": 0.51,
+   "minutes": 56,
+   "ut_mid": "1874-10-18T16:39Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-19",
+   "date_julian": "1874-10-07",
+   "lmt_start": "16:10",
+   "lmt_mid": "16:38",
+   "lmt_end": "17:04",
+   "az": 250.7,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 103.8,
+   "illum": 0.62,
+   "minutes": 56,
+   "ut_mid": "1874-10-19T16:37Z",
+   "fit": 0.49,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-20",
+   "date_julian": "1874-10-08",
+   "lmt_start": "16:08",
+   "lmt_mid": "16:36",
+   "lmt_end": "17:02",
+   "az": 250.2,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 116.5,
+   "illum": 0.72,
+   "minutes": 56,
+   "ut_mid": "1874-10-20T16:35Z",
+   "fit": 0.51,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-21",
+   "date_julian": "1874-10-09",
+   "lmt_start": "16:06",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:00",
+   "az": 249.6,
+   "alt": 3.18,
+   "sun_alt": 3.2,
+   "phase": 129.6,
+   "illum": 0.82,
+   "minutes": 56,
+   "ut_mid": "1874-10-21T16:33Z",
+   "fit": 0.52,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-22",
+   "date_julian": "1874-10-10",
+   "lmt_start": "16:04",
+   "lmt_mid": "16:32",
+   "lmt_end": "16:58",
+   "az": 249.0,
+   "alt": 3.19,
+   "sun_alt": 3.2,
+   "phase": 143.1,
+   "illum": 0.9,
+   "minutes": 56,
+   "ut_mid": "1874-10-22T16:31Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-23",
+   "date_julian": "1874-10-11",
+   "lmt_start": "16:02",
+   "lmt_mid": "16:30",
+   "lmt_end": "16:56",
+   "az": 248.4,
+   "alt": 3.19,
+   "sun_alt": 3.2,
+   "phase": 157.0,
+   "illum": 0.96,
+   "minutes": 56,
+   "ut_mid": "1874-10-23T16:29Z",
+   "fit": 0.57,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-24",
+   "date_julian": "1874-10-12",
+   "lmt_start": "16:00",
+   "lmt_mid": "16:28",
+   "lmt_end": "16:54",
+   "az": 247.8,
+   "alt": 3.2,
+   "sun_alt": 3.2,
+   "phase": 171.2,
+   "illum": 0.99,
+   "minutes": 56,
+   "ut_mid": "1874-10-24T16:27Z",
+   "fit": 0.58,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-25",
+   "date_julian": "1874-10-13",
+   "lmt_start": "15:58",
+   "lmt_mid": "16:26",
+   "lmt_end": "16:52",
+   "az": 247.3,
+   "alt": 3.21,
+   "sun_alt": 3.2,
+   "phase": 185.4,
+   "illum": 1.0,
+   "minutes": 56,
+   "ut_mid": "1874-10-25T16:25Z",
+   "fit": 0.6,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-26",
+   "date_julian": "1874-10-14",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:22",
+   "lmt_end": "16:50",
+   "az": 246.3,
+   "alt": 3.51,
+   "sun_alt": 3.5,
+   "phase": 199.5,
+   "illum": 0.97,
+   "minutes": 58,
+   "ut_mid": "1874-10-26T16:21Z",
+   "fit": 0.62,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-27",
+   "date_julian": "1874-10-15",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:48",
+   "az": 245.7,
+   "alt": 3.52,
+   "sun_alt": 3.5,
+   "phase": 213.4,
+   "illum": 0.92,
+   "minutes": 58,
+   "ut_mid": "1874-10-27T16:19Z",
+   "fit": 0.63,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-28",
+   "date_julian": "1874-10-16",
+   "lmt_start": "15:52",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:46",
+   "az": 245.5,
+   "alt": 3.26,
+   "sun_alt": 3.3,
+   "phase": 227.0,
+   "illum": 0.84,
+   "minutes": 56,
+   "ut_mid": "1874-10-28T16:19Z",
+   "fit": 0.66,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-29",
+   "date_julian": "1874-10-17",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:44",
+   "az": 245.4,
+   "alt": 3.0,
+   "sun_alt": 3.0,
+   "phase": 240.2,
+   "illum": 0.75,
+   "minutes": 52,
+   "ut_mid": "1874-10-29T16:19Z",
+   "fit": 0.68,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-30",
+   "date_julian": "1874-10-18",
+   "lmt_start": "15:54",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:44",
+   "az": 245.2,
+   "alt": 2.74,
+   "sun_alt": 2.7,
+   "phase": 252.9,
+   "illum": 0.65,
+   "minutes": 52,
+   "ut_mid": "1874-10-30T16:19Z",
+   "fit": 0.69,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-10-31",
+   "date_julian": "1874-10-19",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:42",
+   "az": 245.0,
+   "alt": 2.49,
+   "sun_alt": 2.5,
+   "phase": 265.2,
+   "illum": 0.54,
+   "minutes": 48,
+   "ut_mid": "1874-10-31T16:19Z",
+   "fit": 0.71,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-01",
+   "date_julian": "1874-04-19",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:50",
+   "az": 287.6,
+   "alt": 5.15,
+   "sun_alt": 5.2,
+   "phase": 181.1,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1874-05-01T18:37Z",
+   "fit": 0.83,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-02",
+   "date_julian": "1874-04-20",
+   "lmt_start": "18:24",
+   "lmt_mid": "18:36",
+   "lmt_end": "18:48",
+   "az": 287.4,
+   "alt": 5.66,
+   "sun_alt": 5.7,
+   "phase": 192.2,
+   "illum": 0.99,
+   "minutes": 26,
+   "ut_mid": "1874-05-02T18:35Z",
+   "fit": 0.85,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-03",
+   "date_julian": "1874-04-21",
+   "lmt_start": "18:26",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:48",
+   "az": 288.0,
+   "alt": 5.56,
+   "sun_alt": 5.6,
+   "phase": 203.5,
+   "illum": 0.96,
+   "minutes": 24,
+   "ut_mid": "1874-05-03T18:37Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-04",
+   "date_julian": "1874-04-22",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:46",
+   "az": 288.2,
+   "alt": 5.76,
+   "sun_alt": 5.8,
+   "phase": 215.0,
+   "illum": 0.91,
+   "minutes": 20,
+   "ut_mid": "1874-05-04T18:37Z",
+   "fit": 0.87,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-05",
+   "date_julian": "1874-04-23",
+   "lmt_start": "18:28",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:46",
+   "az": 288.4,
+   "alt": 5.96,
+   "sun_alt": 6.0,
+   "phase": 226.7,
+   "illum": 0.84,
+   "minutes": 20,
+   "ut_mid": "1874-05-05T18:37Z",
+   "fit": 0.89,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-06",
+   "date_julian": "1874-04-24",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:44",
+   "az": 288.6,
+   "alt": 6.16,
+   "sun_alt": 6.2,
+   "phase": 238.6,
+   "illum": 0.76,
+   "minutes": 16,
+   "ut_mid": "1874-05-06T18:37Z",
+   "fit": 0.9,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-07",
+   "date_julian": "1874-04-25",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:44",
+   "az": 288.8,
+   "alt": 6.36,
+   "sun_alt": 6.4,
+   "phase": 250.8,
+   "illum": 0.66,
+   "minutes": 14,
+   "ut_mid": "1874-05-07T18:37Z",
+   "fit": 0.92,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-08",
+   "date_julian": "1874-04-26",
+   "lmt_start": "18:32",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:42",
+   "az": 289.0,
+   "alt": 6.55,
+   "sun_alt": 6.6,
+   "phase": 263.3,
+   "illum": 0.56,
+   "minutes": 12,
+   "ut_mid": "1874-05-08T18:37Z",
+   "fit": 0.93,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-09",
+   "date_julian": "1874-04-27",
+   "lmt_start": "18:34",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:42",
+   "az": 289.2,
+   "alt": 6.75,
+   "sun_alt": 6.7,
+   "phase": 276.1,
+   "illum": 0.45,
+   "minutes": 10,
+   "ut_mid": "1874-05-09T18:37Z",
+   "fit": 0.95,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-10",
+   "date_julian": "1874-04-28",
+   "lmt_start": "18:36",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:40",
+   "az": 289.4,
+   "alt": 6.94,
+   "sun_alt": 6.9,
+   "phase": 289.3,
+   "illum": 0.34,
+   "minutes": 6,
+   "ut_mid": "1874-05-10T18:37Z",
+   "fit": 0.96,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-11",
+   "date_julian": "1874-04-29",
+   "lmt_start": "18:36",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:40",
+   "az": 289.5,
+   "alt": 7.13,
+   "sun_alt": 7.1,
+   "phase": 302.7,
+   "illum": 0.23,
+   "minutes": 6,
+   "ut_mid": "1874-05-11T18:37Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-12",
+   "date_julian": "1874-04-30",
+   "lmt_start": "18:38",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:38",
+   "az": 289.7,
+   "alt": 7.31,
+   "sun_alt": 7.3,
+   "phase": 316.3,
+   "illum": 0.14,
+   "minutes": 2,
+   "ut_mid": "1874-05-12T18:37Z",
+   "fit": 0.99,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  },
+  {
+   "date": "1874-05-13",
+   "date_julian": "1874-05-01",
+   "lmt_start": "18:38",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:38",
+   "az": 289.9,
+   "alt": 7.5,
+   "sun_alt": 7.5,
+   "phase": 330.2,
+   "illum": 0.07,
+   "minutes": 2,
+   "ut_mid": "1874-05-13T18:37Z",
+   "fit": 1.0,
+   "clues_for": [],
+   "clues_against": [
+    "Henriet: recent summer campaign at Villerville, also a boat trip on the Seine; the page does not print the year clearly."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 185,
+  "expected_by_chance": 92.58,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.5,
+ "confidence": "undatable"
+}

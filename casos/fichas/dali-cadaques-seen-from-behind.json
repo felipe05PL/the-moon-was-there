@@ -1,0 +1,109 @@
+{
+ "id": "dali-cadaques-seen-from-behind",
+ "wikidata": null,
+ "title": "Cadaqués Seen from Behind",
+ "artist": "Salvador Dalí",
+ "year_text": "c. 1921",
+ "museum": "Fundació Gala-Salvador Dalí, Figueres (P 104)",
+ "page_url": "https://catalogues.salvador-dali.org/catalogues/en/heritageobject/1774/",
+ "image": {
+  "local": null,
+  "commons_file": null,
+  "page": null,
+  "licence": "not published: still in copyright",
+  "credit": ""
+ },
+ "category": "undatable",
+ "summary": "The young Dalí painted Cadaqués from behind the town at sunset with a small Moon over the church. The foundation only dates the picture to around 1921.",
+ "sky": {
+  "body": "moon",
+  "light": "sunset",
+  "why_phase": "Small whitish disc high above the church, in a grey-pink evening sky; town lit red-orange by a low Sun behind the painter. WikiArt image is 256x256 with a caption strip and distorted (canvas 42.5 x 53.5 cm).",
+  "phase": null
+ },
+ "source_batch": "R18-alpes-este",
+ "site": {
+  "place": "Slopes behind (west to north-west of) the old town of Cadaqués",
+  "observer": {
+   "lat": 42.2895,
+   "lon": 3.2715,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Catalogue title 'seen from the back'; church with sea to the right behind it. Exact spot assumed.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Santa+Maria%2C+Cadaqu%C3%A9s&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 137,
+   "y": 5
+  },
+  "horizon_y": 100,
+  "azimuth": 105,
+  "azimuth_err": 35,
+  "how": "Judged: sunset light falls on the facades from behind the painter, and from the assumed spot the church bears east-south-east; the Moon is just right of the church.",
+  "altitude": 16,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1921-06-01",
+  "end": "1921-10-15",
+  "why": "Catalogue dates it c. 1921; summer stays of the Dalí family in Cadaqués are assumed. The year itself is approximate.",
+  "sources": [
+   {
+    "url": "https://catalogues.salvador-dali.org/catalogues/en/heritageobject/1774/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Catalogue date c. 1921; unsigned and undated",
+   "source": "https://catalogues.salvador-dali.org/catalogues/en/heritageobject/1774/",
+   "independent": true
+  },
+  {
+   "text": "Green vegetation, warm evening light",
+   "source": "https://catalogues.salvador-dali.org/catalogues/en/heritageobject/1774/",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "'c. 1921' may be a year or more out",
+  "Phase (not quite round or full) is hard to judge at this resolution and marked gibbous by assumption",
+  "Summer window assumed",
+  "Distorted low-resolution image"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://catalogues.salvador-dali.org/catalogues/en/heritageobject/1774/",
+   "what_it_supports": "title, c.1921, 42.5 x 53.5 cm, unsigned"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Santa+Maria%2C+Cadaqu%C3%A9s&format=json",
+   "what_it_supports": "church coordinates"
+  }
+ ],
+ "why_undatable": "Dalí at seventeen, in the village of his summers. The catalogue only says about 1921, and 32 evenings of that summer fit.",
+ "artist_dates": "1904-1989",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

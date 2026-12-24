@@ -1,0 +1,115 @@
+{
+ "id": "stanisawski-moonrise-over-krzemionki",
+ "wikidata": "Q104764915",
+ "title": "Moonrise over Krzemionki",
+ "artist": "Jan Stanisławski",
+ "year_text": "1902",
+ "museum": "National Museum in Kraków, MNK II-b-795",
+ "page_url": "https://zbiory.mnk.pl/en/search-result/advance/catalog/132934",
+ "image": {
+  "local": "datos/img/1280/15/Q104764915.jpg",
+  "commons_file": "Jan Stanisławski - Moonrise over Krzemionki - MNK II-b-795 - National Museum Kraków.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jan_Stanisławski_-_Moonrise_over_Krzemionki_-_MNK_II-b-795_-_National_Museum_Kraków.jpg",
+  "licence": "Public domain",
+  "credit": "National Museum in Kraków, MNK II-b-795, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A small oil sketch of the Moon rising over the hills seen from Krzemionki, on the south side of Kraków, in 1902. The place and year are known, but no document gives the month.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Pale yellow round disc, sharp, a few degrees above distant hills, in a pink twilight sky with grey bars of cloud.",
+  "phase": "full"
+ },
+ "source_batch": "R18-alpes-este",
+ "site": {
+  "place": "Krzemionki limestone hills, Podgórze, Kraków (near the Krakus Mound)",
+  "observer": {
+   "lat": 50.0381,
+   "lon": 19.9585,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Museum title names Krzemionki; the exact knoll is assumed.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Kopiec+Krakusa&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   876
+  ],
+  "target": {
+   "x": 702.0,
+   "y": 358.0
+  },
+  "horizon_y": 515.0,
+  "azimuth": 115,
+  "azimuth_err": 35,
+  "how": "Judged: full-looking Moon low in a pink sky is opposite the sunset, so east to south-east; no identified landmark, distant hills not named.",
+  "altitude": 6.5,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1902-04-01",
+  "end": "1902-10-31",
+  "why": "Dated 1902 by the museum; green fields, yellow flowers and no snow limit it to the growing season (assumption).",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Jan_Stanis%C5%82awski_-_Moonrise_over_Krzemionki_-_MNK_II-b-795_-_National_Museum_Krak%C3%B3w.jpg",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Yellow flowers and green ground in the foreground",
+   "source": "https://commons.wikimedia.org/wiki/File:Jan_Stanis%C5%82awski_-_Moonrise_over_Krzemionki_-_MNK_II-b-795_-_National_Museum_Krak%C3%B3w.jpg",
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Dated 1902",
+   "source": "https://commons.wikimedia.org/wiki/File:Jan_Stanis%C5%82awski_-_Moonrise_over_Krzemionki_-_MNK_II-b-795_-_National_Museum_Krak%C3%B3w.jpg",
+   "supports": {
+    "after": "1902-01-01",
+    "before": "1902-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "'Painted from nature' inferred from the small sketch format (assumption)",
+  "Direction not measured from landmarks",
+  "No letter or diary found",
+  "The museum page did not render; data taken from the Commons record"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Jan_Stanis%C5%82awski_-_Moonrise_over_Krzemionki_-_MNK_II-b-795_-_National_Museum_Krak%C3%B3w.jpg",
+   "what_it_supports": "title, 1902, oil on cardboard 16.5 x 22.5 cm, MNK II-b-795"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Kopiec+Krakusa&format=json",
+   "what_it_supports": "observer coordinates"
+  }
+ ],
+ "why_undatable": "A lovely sketch of a real moonrise near Kraków in 1902. The low hills could not be named, so seven full Moons fit, and 27 evenings.",
+ "artist_dates": "1860-1907",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

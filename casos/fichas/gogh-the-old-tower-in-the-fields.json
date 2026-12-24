@@ -1,0 +1,120 @@
+{
+ "id": "gogh-the-old-tower-in-the-fields",
+ "wikidata": "Q9343997",
+ "title": "The Old Tower in the Fields",
+ "artist": "Vincent van Gogh",
+ "year_text": "1884",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q9343997",
+ "image": {
+  "local": "datos/img/1280/97/Q9343997.jpg",
+  "commons_file": "Vincent van Gogh - The Old Tower at Dusk - F40 JH507.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Old_Tower_at_Dusk_-_F40_JH507.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Van Gogh shows the ruined church tower of Nuenen across grain fields under a pale disc in a misty evening sky. Neither the side of the tower nor whether the disc is Sun or Moon can be settled, so the sky cannot fix a day.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk",
+  "why_phase": "Pale cream disc in hazy green-grey sky, above a bank of mist, right of the tower. Its pale colour and the dim light suit a rising or full Moon; a Sun sinking through haze is equally possible and the alternative title says 'at dusk/sunset'. Letters 446 and 452 name neither."
+ },
+ "source_batch": "T02-ciudades",
+ "site": {
+  "place": "Fields around the old church tower (now Begraafplaats Oude Toren, Tomakker), Nuenen",
+  "observer": {
+   "lat": 51.4719,
+   "lon": 5.555,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Tower site is certain; the side he stood on is not. The silhouette is nearly symmetrical and no other building identifies the side. Point given about 100 m west of the tower is only a placeholder (\"assumption\": true).",
+  "sources": [
+   {
+    "url": "https://nl.wikipedia.org/wiki/Oude_kerk_(Nuenen)",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   956
+  ],
+  "target": {
+   "x": 874.0,
+   "y": 317.0
+  },
+  "horizon_y": 600.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 14,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1884-05-12",
+  "end": "1884-08-10",
+  "why": "Letter 446 (c. 14 May 1884) mentions a canvas of the little tower, which the editors think is probably F40; letter 452 (c. 20 July) mentions evening work on the tower with wheat fields around it. Van Gogh Worldwide gives 1-10 August 1884.",
+  "sources": [
+   {
+    "url": "https://vangoghletters.org/en/let446",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://vangoghletters.org/en/let452",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://vangoghworldwide.org/artwork/F40",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The fields are tawny, like ripe grain, which favours July or early August over May.",
+   "source": "https://vangoghworldwide.org/artwork/F40",
+   "supports": {
+    "months": [
+     7,
+     8
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "'have also been working again on the old tower in the fields in the evening' (about the larger study F88; the editors say F40 was the earlier one with wheat fields).",
+   "source": "https://vangoghletters.org/en/let452",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Compass direction unknown. Two readings: looking roughly east (disc = rising Moon) or roughly west (disc = setting Sun).",
+  "Editors (May) and catalogue (August) disagree on the date.",
+  "Present whereabouts unknown; colours of the reproduction may be off."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://vangoghworldwide.org/artwork/F40",
+   "what_it_supports": "F40 / JH507, 1-10 August 1884, 35 x 47 cm"
+  },
+  {
+   "url": "https://vangoghletters.org/en/let446",
+   "what_it_supports": "tower canvas in May 1884; note on F40"
+  },
+  {
+   "url": "https://vangoghletters.org/en/let452",
+   "what_it_supports": "evening work on the tower; note on F40"
+  },
+  {
+   "url": "https://nl.wikipedia.org/wiki/Oude_kerk_(Nuenen)",
+   "what_it_supports": "tower site coordinates"
+  }
+ ],
+ "why_undatable": "A pale disc beside the old tower of Nuenen, in the summer of 1884. The tower looks the same from every side, so we cannot tell a rising Moon from a setting Sun.",
+ "artist_dates": "1853-1890",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

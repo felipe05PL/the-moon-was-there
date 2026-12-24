@@ -1,0 +1,109 @@
+{
+ "id": "boudin-le-havre-sunset-at-low-tide",
+ "wikidata": "Q108479138",
+ "title": "Le Havre, Sunset at Low Tide",
+ "artist": "Eugène Boudin",
+ "year_text": "1884",
+ "museum": "Musée d'art et d'histoire, Saint-Lô",
+ "page_url": "https://www.wikidata.org/wiki/Q97105240",
+ "image": {
+  "local": "datos/img/r/wa0004_13151.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Musée d'art et d'histoire, Saint-Lô, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Boudin's large view of a red Sun setting over the wet sands of Le Havre was shown at the Paris Salon of 1884. It was probably composed in the studio.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small red-orange disc just above the horizon over wet sand, orange sky. The 256x256 image is squashed: canvas 117 x 160 cm (the WikiArt original is 1135x830 px, same ratio)."
+ },
+ "source_batch": "R04-costa-francesa",
+ "site": {
+  "place": "Shore of Le Havre at low tide",
+  "observer": {
+   "lat": 49.495,
+   "lon": 0.095,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only.",
+  "sources": [
+   {
+    "url": "https://www.latribunedelart.com/la-peinture-de-paysage-au-musee-de-saint-lo-3031",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 121,
+   "y": 184
+  },
+  "horizon_y": 196,
+  "azimuth": 280,
+  "azimuth_err": 40,
+  "how": "Le Havre's open shore faces west; no identified landmark.",
+  "altitude": 1.8,
+  "altitude_err": 1.2
+ },
+ "window": {
+  "start": "1883-04-01",
+  "end": "1884-03-15",
+  "why": "Shown at the Salon of 1884 (spring), so painted before it; large Salon canvas probably worked up from studies. Start date is an assumption.",
+  "sources": [
+   {
+    "url": "https://www.latribunedelart.com/la-peinture-de-paysage-au-musee-de-saint-lo-3031",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q97105240",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Exhibited at the Salon of 1884; given by the State to Saint-Lô (sources differ on 1884 or 1886).",
+   "source": "https://www.latribunedelart.com/la-peinture-de-paysage-au-musee-de-saint-lo-3031",
+   "supports": {
+    "before": "1884-05-01"
+   },
+   "independent": true
+  },
+  {
+   "text": "Dated 1884.",
+   "source": "https://www.wikidata.org/wiki/Q97105240",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Salon machine of 117 x 160 cm: unlikely to record one evening.",
+  "No landmark.",
+  "That this Salon picture is the WikiArt image rests on matching title, date and proportions."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.latribunedelart.com/la-peinture-de-paysage-au-musee-de-saint-lo-3031",
+   "what_it_supports": "Salon 1884, size"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q97105240",
+   "what_it_supports": "date, inventory"
+  },
+  {
+   "url": "https://www.wikiart.org/en/eugene-boudin/le-havre-sunset-at-low-tide-1884",
+   "what_it_supports": "title, date, image ratio"
+  }
+ ],
+ "why_undatable": "A big canvas for the Salon of 1884, finished in the studio, with an empty beach in front of the Sun.",
+ "artist_dates": "1824-1898",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

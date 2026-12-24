@@ -1,0 +1,125 @@
+{
+ "id": "coventry-by-night-1826",
+ "wikidata": "Q119857748",
+ "title": "Holy Trinity and St Michael's, Coventry, by Night",
+ "artist": "British School",
+ "year_text": "1826",
+ "museum": "Herbert Art Gallery and Museum",
+ "page_url": "https://www.wikidata.org/wiki/Q119857748",
+ "image": {
+  "local": "datos/img/1280/48/Q119857748.jpg",
+  "commons_file": "British School - Holy Trinity and St Michael's, Coventry, by Night - VA.1976.0006 - Herbert Art Gallery and Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:British_School_-_Holy_Trinity_and_St_Michael's,_Coventry,_by_Night_-_VA.1976.0006_-_Herbert_Art_Gallery_and_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "Herbert Art Gallery and Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "An unknown painter shows Coventry's church steeples under a low Moon, with building work in the foreground around 1826. A three-year window holds dozens of full Moons, so the sky alone cannot choose one night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Large soft-edged disc just above a battlemented roofline, pale gold clouds around it, night scene with lamp light.",
+  "phase": "full"
+ },
+ "source_batch": "T02-ciudades",
+ "site": {
+  "place": "Just west of Holy Trinity church, Coventry, looking south-east to St Michael's",
+  "observer": {
+   "lat": 52.4085,
+   "lon": -1.5096,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The central steeple with open octagon and flying buttresses is read as St Michael's, its nave running off to the left (east); that puts the viewer north-west of it. Gabled building with tall window at right would be St Mary's Hall. All by eye (\"assumption\": true).",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/25327971",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1741
+  ],
+  "target": {
+   "x": 275.0,
+   "y": 868.0
+  },
+  "horizon_y": 1450.0,
+  "azimuth": 100,
+  "azimuth_err": 30,
+  "how": "St Michael's tower bears about 120 degrees from the assumed spot; the Moon is about 20 degrees left of it (assumed horizontal field near 50 degrees).",
+  "altitude": 23,
+  "altitude_err": 10,
+  "landmarks": [
+   {
+    "name": "St Michael's steeple (old cathedral)",
+    "x": 765.0,
+    "lat": 52.407929,
+    "lon": -1.508054,
+    "source": "https://www.openstreetmap.org/way/25327971"
+   },
+   {
+    "name": "Holy Trinity tower (assumed to be the dark fragment at the left edge)",
+    "x": 40.0,
+    "lat": 52.40846,
+    "lon": -1.508854,
+    "source": "https://www.openstreetmap.org/way/25384112"
+   }
+  ]
+ },
+ "window": {
+  "start": "1825-01-01",
+  "end": "1827-12-31",
+  "why": "Catalogued circa 1826. Holy Trinity's tower was recased by Rickman in 1826, which may explain the rubble and ladder; the link is an assumption.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:British_School_-_Holy_Trinity_and_St_Michael%27s,_Coventry,_by_Night_-_VA.1976.0006_-_Herbert_Art_Gallery_and_Museum.jpg",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Coventry",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Rubble, timber, ladder and workmen: building work, possibly the 1826 recasing of Holy Trinity tower.",
+   "source": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Coventry",
+   "supports": {
+    "after": "1826-01-01",
+    "before": "1826-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Anonymous painter, no documents for any particular night.",
+  "Moonlit nocturne of a common studio type; the Moon may be decorative.",
+  "Which steeple is which, and the viewpoint, were judged by eye."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:British_School_-_Holy_Trinity_and_St_Michael%27s,_Coventry,_by_Night_-_VA.1976.0006_-_Herbert_Art_Gallery_and_Museum.jpg",
+   "what_it_supports": "circa 1826, British School, size, accession number"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Holy_Trinity_Church,_Coventry",
+   "what_it_supports": "1826 tower recasing"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/25327971",
+   "what_it_supports": "St Michael's tower position"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/25384112",
+   "what_it_supports": "Holy Trinity tower position"
+  }
+ ],
+ "why_undatable": "An unknown painter, a studio kind of moonlight, and a date given as about 1826. More than fifty nights fit.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,92 @@
+{
+ "id": "derby-matlock-tor-by-moonlight",
+ "wikidata": "Q23758202",
+ "title": "Matlock Tor by Moonlight",
+ "artist": "Joseph Wright of Derby",
+ "year_text": "1778",
+ "museum": "Yale Center for British Art",
+ "page_url": "https://interactive.britishart.yale.edu/critique-of-reason/344/matlock-tor-by-moonlight",
+ "image": {
+  "local": "datos/img/1280/02/Q23758202.jpg",
+  "commons_file": "Joseph Wright of Derby - Matlock Tor by Moonlight - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_-_Matlock_Tor_by_Moonlight_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Yale Center for British Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Wright's High Tor by moonlight is a studio nocturne of a real Derbyshire gorge. The Moon stands where it could not be in the real landscape.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full disc emerging from a cloud bank, mid-height, reflected in the Derwent.",
+  "phase": "full"
+ },
+ "source_batch": "R19-topografia-britanica",
+ "site": {
+  "place": "Derwent bank below High Tor, Matlock, looking north up the gorge",
+  "observer": {
+   "lat": 53.1295,
+   "lon": -1.5595,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "High Tor stands east of the river; with the cliff on the right the view is northwards.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1062
+  ],
+  "target": {
+   "x": 467.0,
+   "y": 373.0
+  },
+  "horizon_y": 760.0,
+  "azimuth": 10,
+  "azimuth_err": 45,
+  "how": "Looking upstream (about north) with the Moon left of the view centre. A Moon 15 deg up in the north is impossible at 53 N, so the sky was composed (or the topography rearranged).",
+  "altitude": 16,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1777-01-01",
+  "end": "1780-12-31",
+  "why": "Catalogued 1777-80; Wright lived in Derby and painted High Tor several times.",
+  "sources": [
+   {
+    "url": "https://interactive.britishart.yale.edu/critique-of-reason/344/matlock-tor-by-moonlight",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "Direction rests on one cliff",
+  "Several versions of the subject",
+  "No dated visit found"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://interactive.britishart.yale.edu/critique-of-reason/344/matlock-tor-by-moonlight",
+   "what_it_supports": "date, size"
+  },
+  {
+   "url": "https://dia.org/collection/matlock-tor-moonlight/65504",
+   "what_it_supports": "Detroit version 1778-80 (search result)"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/",
+   "what_it_supports": "High Tor and river"
+  }
+ ],
+ "why_undatable": "High Tor stands east of the river. With the cliff on the right, Wright was looking north, and the Moon never stands low in the north there. He painted the valley several times and chose the light himself.",
+ "artist_dates": "1734-1797",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

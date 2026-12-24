@@ -1,0 +1,497 @@
+{
+ "id": "csordak-moonlit-landscape-with-hrad-slanec",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 48.641,
+  "lon": 21.466,
+  "start": "1896-05-01",
+  "end": "1896-09-30",
+  "body": "moon",
+  "az": 120,
+  "az_tol": 45,
+  "alt": [
+   5,
+   17
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 20,
+ "n_after_clues": 20,
+ "lunations": [
+  [
+   "1896-05-25",
+   "1896-05-26"
+  ],
+  [
+   "1896-06-23",
+   "1896-06-24",
+   "1896-06-25"
+  ],
+  [
+   "1896-07-22",
+   "1896-07-23",
+   "1896-07-24",
+   "1896-07-25",
+   "1896-07-26"
+  ],
+  [
+   "1896-08-21",
+   "1896-08-22",
+   "1896-08-23",
+   "1896-08-24",
+   "1896-08-25"
+  ],
+  [
+   "1896-09-19",
+   "1896-09-20",
+   "1896-09-21",
+   "1896-09-22",
+   "1896-09-23"
+  ]
+ ],
+ "runs": [
+  [
+   "1896-05-25",
+   "1896-05-26",
+   2
+  ],
+  [
+   "1896-06-23",
+   "1896-06-25",
+   3
+  ],
+  [
+   "1896-07-22",
+   "1896-07-26",
+   5
+  ],
+  [
+   "1896-08-21",
+   "1896-08-25",
+   5
+  ],
+  [
+   "1896-09-19",
+   "1896-09-23",
+   5
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1896-09-19",
+   "date_julian": "1896-09-07",
+   "lmt_start": "18:02",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:08",
+   "az": 122.7,
+   "alt": 12.71,
+   "sun_alt": -5.6,
+   "phase": 155.3,
+   "illum": 0.95,
+   "minutes": 68,
+   "ut_mid": "1896-09-19T17:10Z",
+   "fit": 0.01,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-08-23",
+   "date_julian": "1896-08-11",
+   "lmt_start": "19:36",
+   "lmt_mid": "19:56",
+   "lmt_end": "20:16",
+   "az": 113.4,
+   "alt": 8.24,
+   "sun_alt": -8.9,
+   "phase": 185.4,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1896-08-23T18:30Z",
+   "fit": 0.06,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-08-22",
+   "date_julian": "1896-08-10",
+   "lmt_start": "19:22",
+   "lmt_mid": "19:52",
+   "lmt_end": "20:20",
+   "az": 124.2,
+   "alt": 9.28,
+   "sun_alt": -8.0,
+   "phase": 174.0,
+   "illum": 1.0,
+   "minutes": 60,
+   "ut_mid": "1896-08-22T18:26Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-09-20",
+   "date_julian": "1896-09-08",
+   "lmt_start": "18:00",
+   "lmt_mid": "18:36",
+   "lmt_end": "19:12",
+   "az": 111.2,
+   "alt": 11.31,
+   "sun_alt": -5.9,
+   "phase": 166.4,
+   "illum": 0.99,
+   "minutes": 74,
+   "ut_mid": "1896-09-20T17:10Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-08-21",
+   "date_julian": "1896-08-09",
+   "lmt_start": "19:06",
+   "lmt_mid": "19:44",
+   "lmt_end": "20:22",
+   "az": 134.4,
+   "alt": 9.73,
+   "sun_alt": -6.5,
+   "phase": 162.4,
+   "illum": 0.98,
+   "minutes": 78,
+   "ut_mid": "1896-08-21T18:18Z",
+   "fit": 0.3,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-08-24",
+   "date_julian": "1896-08-12",
+   "lmt_start": "19:48",
+   "lmt_mid": "20:02",
+   "lmt_end": "20:14",
+   "az": 103.3,
+   "alt": 7.36,
+   "sun_alt": -10.1,
+   "phase": 196.6,
+   "illum": 0.98,
+   "minutes": 28,
+   "ut_mid": "1896-08-24T18:36Z",
+   "fit": 0.32,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-09-21",
+   "date_julian": "1896-09-09",
+   "lmt_start": "18:08",
+   "lmt_mid": "18:40",
+   "lmt_end": "19:10",
+   "az": 100.8,
+   "alt": 10.14,
+   "sun_alt": -6.9,
+   "phase": 177.5,
+   "illum": 1.0,
+   "minutes": 64,
+   "ut_mid": "1896-09-21T17:14Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-07-24",
+   "date_julian": "1896-07-12",
+   "lmt_start": "20:42",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:22",
+   "az": 136.0,
+   "alt": 7.42,
+   "sun_alt": -9.7,
+   "phase": 180.9,
+   "illum": 1.0,
+   "minutes": 42,
+   "ut_mid": "1896-07-24T19:36Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-05-25",
+   "date_julian": "1896-05-13",
+   "lmt_start": "19:46",
+   "lmt_mid": "20:36",
+   "lmt_end": "21:26",
+   "az": 148.9,
+   "alt": 12.11,
+   "sun_alt": -6.5,
+   "phase": 164.8,
+   "illum": 0.98,
+   "minutes": 102,
+   "ut_mid": "1896-05-25T19:10Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-07-23",
+   "date_julian": "1896-07-11",
+   "lmt_start": "20:18",
+   "lmt_mid": "20:52",
+   "lmt_end": "21:24",
+   "az": 146.2,
+   "alt": 8.46,
+   "sun_alt": -8.4,
+   "phase": 168.8,
+   "illum": 0.99,
+   "minutes": 68,
+   "ut_mid": "1896-07-23T19:26Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-07-25",
+   "date_julian": "1896-07-13",
+   "lmt_start": "21:00",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:20",
+   "az": 125.7,
+   "alt": 6.42,
+   "sun_alt": -10.8,
+   "phase": 192.8,
+   "illum": 0.99,
+   "minutes": 22,
+   "ut_mid": "1896-07-25T19:44Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-09-22",
+   "date_julian": "1896-09-10",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:46",
+   "lmt_end": "19:08",
+   "az": 90.8,
+   "alt": 8.96,
+   "sun_alt": -8.3,
+   "phase": 188.4,
+   "illum": 0.99,
+   "minutes": 48,
+   "ut_mid": "1896-09-22T17:20Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-05-26",
+   "date_julian": "1896-05-14",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:12",
+   "lmt_end": "21:28",
+   "az": 145.3,
+   "alt": 6.79,
+   "sun_alt": -10.4,
+   "phase": 178.8,
+   "illum": 1.0,
+   "minutes": 36,
+   "ut_mid": "1896-05-26T19:46Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-06-23",
+   "date_julian": "1896-06-11",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:48",
+   "lmt_end": "21:30",
+   "az": 155.7,
+   "alt": 9.46,
+   "sun_alt": -5.3,
+   "phase": 160.8,
+   "illum": 0.97,
+   "minutes": 86,
+   "ut_mid": "1896-06-23T19:22Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-07-22",
+   "date_julian": "1896-07-10",
+   "lmt_start": "19:50",
+   "lmt_mid": "20:36",
+   "lmt_end": "21:20",
+   "az": 155.3,
+   "alt": 9.45,
+   "sun_alt": -6.3,
+   "phase": 156.3,
+   "illum": 0.96,
+   "minutes": 92,
+   "ut_mid": "1896-07-22T19:10Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-06-24",
+   "date_julian": "1896-06-12",
+   "lmt_start": "20:58",
+   "lmt_mid": "21:26",
+   "lmt_end": "21:54",
+   "az": 151.2,
+   "alt": 7.36,
+   "sun_alt": -9.4,
+   "phase": 174.2,
+   "illum": 1.0,
+   "minutes": 58,
+   "ut_mid": "1896-06-24T20:00Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-08-25",
+   "date_julian": "1896-08-13",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:06",
+   "lmt_end": "20:12",
+   "az": 93.0,
+   "alt": 5.99,
+   "sun_alt": -11.0,
+   "phase": 207.6,
+   "illum": 0.94,
+   "minutes": 14,
+   "ut_mid": "1896-08-25T18:40Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-09-23",
+   "date_julian": "1896-09-11",
+   "lmt_start": "18:38",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:06",
+   "az": 81.1,
+   "alt": 7.4,
+   "sun_alt": -9.6,
+   "phase": 199.4,
+   "illum": 0.97,
+   "minutes": 30,
+   "ut_mid": "1896-09-23T17:26Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-06-25",
+   "date_julian": "1896-06-13",
+   "lmt_start": "21:46",
+   "lmt_mid": "21:50",
+   "lmt_end": "21:54",
+   "az": 143.6,
+   "alt": 5.55,
+   "sun_alt": -11.6,
+   "phase": 187.1,
+   "illum": 1.0,
+   "minutes": 10,
+   "ut_mid": "1896-06-25T20:24Z",
+   "fit": 0.85,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1896-07-26",
+   "date_julian": "1896-07-14",
+   "lmt_start": "21:14",
+   "lmt_mid": "21:16",
+   "lmt_end": "21:18",
+   "az": 115.3,
+   "alt": 5.3,
+   "sun_alt": -11.7,
+   "phase": 204.4,
+   "illum": 0.96,
+   "minutes": 6,
+   "ut_mid": "1896-07-26T19:50Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Signed and dated 'Csordák L. 96'",
+    "Trees in full summer leaf"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 23,
+  "expected_by_chance": 11.1,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.42,
+ "confidence": "undatable"
+}

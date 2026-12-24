@@ -1,0 +1,111 @@
+{
+ "id": "loppe-mont-blanc-1873",
+ "wikidata": "Q119117282",
+ "title": "Sunset from Mont Blanc",
+ "artist": "Gabriel Loppé",
+ "year_text": "6 August 1873",
+ "museum": "Alpine Club, London",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Gabriel_Loppé_(1825-1913)_-_Sunset_from_Mont_Blanc_-_HD033P_-_Alpine_Club.jpg",
+ "image": {
+  "local": "datos/img/1280/82/Q119117282.jpg",
+  "commons_file": "Gabriel Loppé (1825-1913) - Sunset from Mont Blanc - HD033P - Alpine Club.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Loppé_(1825-1913)_-_Sunset_from_Mont_Blanc_-_HD033P_-_Alpine_Club.jpg",
+  "licence": "Public domain",
+  "credit": "Alpine Club (HD033P), via Wikimedia Commons"
+ },
+ "category": "confirmed",
+ "summary": "Loppé wrote it in the snow of the picture: \"1873. Mont Blanc 7h 15m Soir\". He sat on the summit painting the sunset while his friend Leslie Stephen walked up and down to keep warm. We checked the clock. At a quarter past seven that evening the real Sun, seen from 4,800 metres, was between half a degree above the level and the far horizon, depending on which town his watch was set to. In the picture it is half sunk in a bank of red cloud. On the way down Stephen saw a full Moon in the darkening east. It was there: 95% lit, two days before full.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Red half-disc sinking into a red cloud band on the far horizon; snow ridge in the foreground. The Moon is not in the picture, but Stephen says a full Moon was in the eastern sky at dusk."
+ },
+ "source_batch": "T01-sol-y-mar",
+ "site": {
+  "place": "The summit of Mont Blanc, 4,808 metres",
+  "observer": {
+   "lat": 45.8326,
+   "lon": 6.8652,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Inscription 'Mont Blanc' with date and hour, and Leslie Stephen's account of the same evening",
+  "sources": [
+   {
+    "url": "https://archive.org/stream/in.ernet.dli.2015.96588/2015.96588.The-Playground-Of-Europe_djvu.txt",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   974
+  ],
+  "target": {
+   "x": 682.0,
+   "y": 475.0
+  },
+  "horizon_y": null,
+  "azimuth": 300,
+  "azimuth_err": 30,
+  "how": "The snow ridge in front has not been identified, so the picture gives no direction. On that day the Sun goes down over the hills south of Geneva.",
+  "altitude": 0,
+  "altitude_err": 2
+ },
+ "window": {
+  "start": "1873-08-06",
+  "end": "1873-08-06",
+  "why": "The day is written on the picture.",
+  "sources": []
+ },
+ "clues": [
+  {
+   "text": "\"1873. Mont Blanc 7h 15m Soir\", with the day and an A for August, written by Loppé at lower left.",
+   "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Loppé_(1825-1913)_-_Sunset_from_Mont_Blanc_-_HD033P_-_Alpine_Club.jpg",
+   "independent": true
+  },
+  {
+   "text": "Leslie Stephen, Sunset on Mont Blanc: they left Chamonix in the early morning of 6 August, watched the Sun go down from the top, and met the full Moon on the descent.",
+   "source": "https://archive.org/stream/in.ernet.dli.2015.96588/2015.96588.The-Playground-Of-Europe_djvu.txt",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The scan of Stephen's book we read garbles the last figure of the year. The inscription settles it.",
+  "The snow ridge in front has not been identified, so we could check the hour but not the direction."
+ ],
+ "already_dated": {
+  "by": "Inscription on the canvas and Leslie Stephen's account (not an astronomical dating)",
+  "result": "6 August 1873, 7.15 pm",
+  "source_url": "https://archive.org/stream/in.ernet.dli.2015.96588/2015.96588.The-Playground-Of-Europe_djvu.txt"
+ },
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Gabriel_Loppé_(1825-1913)_-_Sunset_from_Mont_Blanc_-_HD033P_-_Alpine_Club.jpg",
+   "what_it_supports": "The picture and its inscription"
+  },
+  {
+   "url": "https://archive.org/stream/in.ernet.dli.2015.96588/2015.96588.The-Playground-Of-Europe_djvu.txt",
+   "what_it_supports": "Stephen's account of the climb, the sunset and the Moon"
+  },
+  {
+   "url": "https://johnmitchell.net/content/feature/128/484-gabriel-loppe-the-shadow-of-mont-blanc-at-sunset-painted/",
+   "what_it_supports": "Another picture Loppé made on the summit that evening"
+  }
+ ],
+ "date": "1873-08-06",
+ "headline": "6 August 1873, a quarter past seven, on top of Mont Blanc",
+ "artist_dates": "1825-1913",
+ "real_sky": {
+  "ut": "1873-08-06T18:48Z",
+  "lat": 45.8326,
+  "lon": 6.8652,
+  "az": 294,
+  "alt": 3,
+  "fov": 45,
+  "ground": "land",
+  "caption": "The real western sky from the summit of Mont Blanc on 6 August 1873 at a quarter past seven, local time. From that height the horizon lies two degrees below the level, so the Sun still had a quarter of an hour."
+ },
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

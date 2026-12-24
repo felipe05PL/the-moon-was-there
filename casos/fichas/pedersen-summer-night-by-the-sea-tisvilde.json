@@ -1,0 +1,118 @@
+{
+ "id": "pedersen-summer-night-by-the-sea-tisvilde",
+ "wikidata": "Q20783097",
+ "title": "Summer Night by the Sea, Tisvilde",
+ "artist": "Viggo Pedersen",
+ "year_text": "1900 (signature appears to read 1900 or 1901)",
+ "museum": "Finnish National Gallery, Ateneum (A I 660)",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Viggo_Pedersen_-_Sommernat_ved_havet,_Tisvilde_(1900).jpg",
+ "image": {
+  "local": "datos/img/1280/97/Q20783097.jpg",
+  "commons_file": "Viggo Pedersen - Sommernat ved havet, Tisvilde (1900).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Viggo_Pedersen_-_Sommernat_ved_havet,_Tisvilde_(1900).jpg",
+  "licence": "Public domain",
+  "credit": "Finnish National Gallery, Ateneum (A I 660), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Pedersen shows the sea off Tisvilde after sunset, with one small point of light high between the clouds. It may be a planet, but the exact spot and viewing direction are not fixed.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Enlarged, the spot near the top is a tiny round yellow-white point with a faint warm halo in a clear gap of blue-grey sky: it looks like a deliberately painted bright planet or star, not a crescent. A fleck or damage cannot be excluded. Sun is below the horizon; its afterglow is behind the low clouds and reflected on the sea left of centre.",
+  "phase": null
+ },
+ "source_batch": "T01-sol-y-mar",
+ "site": {
+  "place": "Coastal slope at Tisvilde, north coast of Zealand",
+  "observer": {
+   "lat": 56.056,
+   "lon": 12.06,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title; exact point on the coast unknown (assumption)",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Viggo_Pedersen_-_Sommernat_ved_havet,_Tisvilde_(1900).jpg",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1126
+  ],
+  "target": {
+   "x": 779.0,
+   "y": 89.0
+  },
+  "horizon_y": 636.0,
+  "azimuth": 340,
+  "azimuth_err": 45,
+  "how": "Assumption: the coast faces north-west, the sea fills the whole horizon and the land rises to the right, so the view is between west-north-west and north-north-east. The bright point is a little right of the picture centre.",
+  "altitude": 19,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1900-05-01",
+  "end": "1901-09-30",
+  "why": "Summer scene; catalogue date 1900, acquired by the Finnish museum in 1901; Pedersen was at Tisvilde on 15 September 1900 (dated companion coast picture). Season limits are an assumption.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Viggo_Pedersen_-_Sommernat_ved_havet,_Tisvilde_(1900).jpg",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Viggo_Pedersen_-_Klinterne_ved_Tisvilde_-_1900.png",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Title 'Summer night'; green full vegetation.",
+   "source": "https://commons.wikimedia.org/wiki/File:Viggo_Pedersen_-_Sommernat_ved_havet,_Tisvilde_(1900).jpg",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Another Pedersen coast picture is inscribed 'Tisvilde 15/9 1900'.",
+   "source": "https://commons.wikimedia.org/wiki/File:Viggo_Pedersen_-_Klinterne_ved_Tisvilde_-_1900.png",
+   "supports": {
+    "months": [
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No landmarks",
+  "Direction is very wide",
+  "The point may be a star, a planet or a flaw",
+  "No day is documented"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Viggo_Pedersen_-_Sommernat_ved_havet,_Tisvilde_(1900).jpg",
+   "what_it_supports": "Title, date, museum, purchase 1901"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Viggo_Pedersen_-_Klinterne_ved_Tisvilde_-_1900.png",
+   "what_it_supports": "Presence at Tisvilde on 15 September 1900"
+  }
+ ],
+ "why_undatable": "A bright point over the sea on a summer night of 1900, perhaps a planet. The coast has no landmark, and we cannot even be sure the dot is not damage.",
+ "artist_dates": "1854-1926",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

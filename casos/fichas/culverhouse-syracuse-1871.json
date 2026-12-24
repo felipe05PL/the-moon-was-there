@@ -1,0 +1,134 @@
+{
+ "id": "culverhouse-syracuse-1871",
+ "wikidata": "Q127520161",
+ "title": "Syracuse by Moonlight",
+ "artist": "Johan Mengels Culverhouse",
+ "year_text": "1871",
+ "museum": "Onondaga Historical Association",
+ "page_url": "https://www.cnyhistory.org/2015/09/artwork-wednseday-syracuse-by-moonlight/",
+ "image": {
+  "local": "datos/img/1280/61/Q127520161.jpg",
+  "commons_file": "Syracuse by Moonlight.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Syracuse_by_Moonlight.jpg",
+  "licence": "Public domain",
+  "credit": "Onondaga Historical Association, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "The Erie Canal in the middle of Syracuse, New York, with crowds around the gas lamps. The tower belongs to a savings bank that still stands, now the Gridley Building, and its clock is lit. The hands show about four minutes to nine. With the bank and the canal giving the direction, that clock leaves few choices: a round Moon stood there at that time on 31 August and on 29 and 30 September 1871.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "A round, dazzling disc with a halo, reflected in the canal. In September the real Moon was one or two days past full, which looks round to the eye.",
+  "phase": "full",
+  "hours": [
+   20.7,
+   22.2
+  ]
+ },
+ "source_batch": "R16-pacifico-america",
+ "site": {
+  "place": "The Erie Canal at Clinton Square, Syracuse, New York",
+  "observer": {
+   "lat": 43.051,
+   "lon": -76.1528,
+   "eye_m": 4
+  },
+  "certainty": "probable",
+  "how_identified": "The Onondaga Historical Association names the tower as the Onondaga Savings Bank, today the Gridley Building, seen from the canal.",
+  "sources": [
+   {
+    "url": "https://www.cnyhistory.org/2015/09/artwork-wednseday-syracuse-by-moonlight/",
+    "what_it_supports": "The tower is the Onondaga Savings Bank, today the Gridley Building, seen from the canal"
+   },
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   868
+  ],
+  "target": {
+   "x": 220,
+   "y": 268
+  },
+  "horizon_y": 578,
+  "azimuth": 101,
+  "azimuth_err": 9,
+  "altitude": 17.5,
+  "altitude_err": 4.5,
+  "how": "The canal and the north wall of the bank run due east on the map. In the picture the Moon hangs to the right of that direction and to the left of the back corner of the bank. From any point on the canal in front of the square, that puts it between 92 and 110 degrees. Its height comes from the scale of the bank."
+ },
+ "window": {
+  "start": "1871-01-01",
+  "end": "1872-05-17",
+  "why": "The picture is dated 1871. A newspaper of 12 December 1871 says he had opened a studio in the city, and in May 1872 he sold his pictures to leave.",
+  "sources": [
+   {
+    "url": "https://www.cnyhistory.org/2015/09/artwork-wednseday-syracuse-by-moonlight/",
+    "what_it_supports": "Studio, December 1871; auction, 17 May 1872"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The canal is full of water, with a man in a boat and people out in the evening. In winter it was closed and drained.",
+   "kind": "season",
+   "strength": "strong",
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   "source": "https://www.cnyhistory.org/2015/09/artwork-wednseday-syracuse-by-moonlight/",
+   "independent": true
+  },
+  {
+   "text": "The long hand of the bank clock points to about 56 minutes and the short one to nine: four minutes to nine, or less likely to ten.",
+   "kind": "clock",
+   "strength": "strong",
+   "source": "https://www.cnyhistory.org/2015/09/artwork-wednseday-syracuse-by-moonlight/",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "We only know for certain that he was in Syracuse from December 1871. The three nights need him there by September.",
+  "On 25 February 1872, when he did live there, the Moon stood in the same place at nine. But the canal was closed for the winter.",
+  "Culverhouse sold many moonlit town scenes and composed them in the studio. The Moon and the clock may not belong to the same evening.",
+  "Clocks showed local time then. We allowed anything from 20:42 to 22:12."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.cnyhistory.org/2015/09/artwork-wednseday-syracuse-by-moonlight/",
+   "what_it_supports": "Culverhouse in Syracuse 1871-72, viewpoint"
+  },
+  {
+   "url": "https://www.syr.gov/Government/History-of-City-Hall",
+   "what_it_supports": "old City Hall site, canal, tower 1857"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/108260799",
+   "what_it_supports": "coordinates"
+  },
+  {
+   "url": "https://nysm.nysed.gov/node/27695",
+   "what_it_supports": "dated circa 1871 (search results)"
+  }
+ ],
+ "margins_fixed": "2026-12-24, before running the engine with the corrected building",
+ "conf_cap": "shortlist",
+ "artist_dates": "1820-about 1891",
+ "headline": "30 September 1871, or one of two nights near it",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

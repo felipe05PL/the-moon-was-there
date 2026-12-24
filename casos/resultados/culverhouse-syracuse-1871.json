@@ -1,0 +1,214 @@
+{
+ "id": "culverhouse-syracuse-1871",
+ "computed_at": "2026-12-24T09:30",
+ "constraint": {
+  "lat": 43.051,
+  "lon": -76.1528,
+  "start": "1871-01-01",
+  "end": "1872-05-17",
+  "body": "moon",
+  "az": 101,
+  "az_tol": 9,
+  "alt": [
+   11.5,
+   23.5
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": [
+   20.7,
+   22.2
+  ],
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 8,
+ "n_after_clues": 3,
+ "lunations": [
+  [
+   "1871-08-31"
+  ],
+  [
+   "1871-09-29",
+   "1871-09-30"
+  ]
+ ],
+ "runs": [
+  [
+   "1871-08-31",
+   "1871-08-31",
+   1
+  ],
+  [
+   "1871-09-29",
+   "1871-09-30",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1871-09-30",
+   "date_julian": "1871-09-18",
+   "lmt_start": "20:42",
+   "lmt_mid": "21:00",
+   "lmt_end": "21:16",
+   "az": 96.6,
+   "alt": 20.39,
+   "sun_alt": -34.6,
+   "phase": 207.9,
+   "illum": 0.94,
+   "minutes": 36,
+   "ut_mid": "1871-10-01T02:04Z",
+   "fit": 0.49,
+   "clues_for": [
+    "The canal is full of water, with a man in a boat and people out in the evening. In winter it was closed and drained."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1871-09-29",
+   "date_julian": "1871-09-17",
+   "lmt_start": "20:42",
+   "lmt_mid": "20:48",
+   "lmt_end": "20:52",
+   "az": 106.4,
+   "alt": 22.48,
+   "sun_alt": -32.4,
+   "phase": 196.1,
+   "illum": 0.98,
+   "minutes": 12,
+   "ut_mid": "1871-09-30T01:52Z",
+   "fit": 0.66,
+   "clues_for": [
+    "The canal is full of water, with a man in a boat and people out in the evening. In winter it was closed and drained."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1871-08-31",
+   "date_julian": "1871-08-19",
+   "lmt_start": "21:00",
+   "lmt_mid": "21:06",
+   "lmt_end": "21:10",
+   "az": 109.1,
+   "alt": 12.85,
+   "sun_alt": -24.6,
+   "phase": 203.2,
+   "illum": 0.96,
+   "minutes": 12,
+   "ut_mid": "1871-09-01T02:10Z",
+   "fit": 0.87,
+   "clues_for": [
+    "The canal is full of water, with a man in a boat and people out in the evening. In winter it was closed and drained."
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1872-02-25",
+   "date_julian": "1872-02-13",
+   "lmt_start": "20:42",
+   "lmt_mid": "21:02",
+   "lmt_end": "21:22",
+   "az": 101.2,
+   "alt": 19.76,
+   "sun_alt": -35.9,
+   "phase": 199.1,
+   "illum": 0.97,
+   "minutes": 42,
+   "ut_mid": "1872-02-26T02:06Z",
+   "fit": 0.15,
+   "clues_for": [],
+   "clues_against": [
+    "The canal is full of water, with a man in a boat and people out in the evening. In winter it was closed and drained."
+   ]
+  },
+  {
+   "date": "1871-03-07",
+   "date_julian": "1871-02-23",
+   "lmt_start": "20:42",
+   "lmt_mid": "20:52",
+   "lmt_end": "21:00",
+   "az": 105.6,
+   "alt": 22.04,
+   "sun_alt": -31.6,
+   "phase": 192.1,
+   "illum": 0.99,
+   "minutes": 20,
+   "ut_mid": "1871-03-08T01:56Z",
+   "fit": 0.47,
+   "clues_for": [],
+   "clues_against": [
+    "The canal is full of water, with a man in a boat and people out in the evening. In winter it was closed and drained."
+   ]
+  },
+  {
+   "date": "1871-03-08",
+   "date_julian": "1871-02-24",
+   "lmt_start": "21:04",
+   "lmt_mid": "21:24",
+   "lmt_end": "21:42",
+   "az": 106.5,
+   "alt": 14.86,
+   "sun_alt": -36.5,
+   "phase": 205.7,
+   "illum": 0.95,
+   "minutes": 40,
+   "ut_mid": "1871-03-09T02:28Z",
+   "fit": 0.55,
+   "clues_for": [],
+   "clues_against": [
+    "The canal is full of water, with a man in a boat and people out in the evening. In winter it was closed and drained."
+   ]
+  },
+  {
+   "date": "1871-02-06",
+   "date_julian": "1871-01-25",
+   "lmt_start": "20:42",
+   "lmt_mid": "20:50",
+   "lmt_end": "20:56",
+   "az": 93.4,
+   "alt": 22.39,
+   "sun_alt": -38.3,
+   "phase": 198.4,
+   "illum": 0.97,
+   "minutes": 16,
+   "ut_mid": "1871-02-07T01:54Z",
+   "fit": 0.84,
+   "clues_for": [],
+   "clues_against": [
+    "The canal is full of water, with a man in a boat and people out in the evening. In winter it was closed and drained."
+   ]
+  },
+  {
+   "date": "1872-01-27",
+   "date_julian": "1872-01-15",
+   "lmt_start": "21:22",
+   "lmt_mid": "21:24",
+   "lmt_end": "21:24",
+   "az": 92.5,
+   "alt": 23.47,
+   "sun_alt": -46.5,
+   "phase": 206.6,
+   "illum": 0.95,
+   "minutes": 4,
+   "ut_mid": "1872-01-28T02:28Z",
+   "fit": 0.98,
+   "clues_for": [],
+   "clues_against": [
+    "The canal is full of water, with a man in a boat and people out in the evening. In winter it was closed and drained."
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 30,
+  "expected_by_chance": 7.58,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.37,
+ "confidence": "probable"
+}

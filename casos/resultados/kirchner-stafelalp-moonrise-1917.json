@@ -1,0 +1,243 @@
+{
+ "id": "kirchner-stafelalp-moonrise-1917",
+ "computed_at": "2026-12-24T09:33",
+ "constraint": {
+  "lat": 46.77,
+  "lon": 9.7846,
+  "start": "1917-06-29",
+  "end": "1917-09-01",
+  "body": "moon",
+  "az": 140,
+  "az_tol": 35,
+  "alt": [
+   4.5,
+   10.5
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 9,
+ "n_after_clues": 9,
+ "lunations": [
+  [
+   "1917-07-03",
+   "1917-07-04",
+   "1917-07-05"
+  ],
+  [
+   "1917-08-01",
+   "1917-08-02",
+   "1917-08-03",
+   "1917-08-04"
+  ],
+  [
+   "1917-08-31",
+   "1917-09-01"
+  ]
+ ],
+ "runs": [
+  [
+   "1917-07-03",
+   "1917-07-05",
+   3
+  ],
+  [
+   "1917-08-01",
+   "1917-08-04",
+   4
+  ],
+  [
+   "1917-08-31",
+   "1917-09-01",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1917-07-03",
+   "date_julian": "1917-06-20",
+   "lmt_start": "19:56",
+   "lmt_mid": "20:16",
+   "lmt_end": "20:34",
+   "az": 142.9,
+   "alt": 8.66,
+   "sun_alt": -2.8,
+   "phase": 165.3,
+   "illum": 0.98,
+   "minutes": 40,
+   "ut_mid": "1917-07-03T19:36Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Green meadows without snow; people outdoors on the grass"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-07-04",
+   "date_julian": "1917-06-21",
+   "lmt_start": "20:28",
+   "lmt_mid": "20:54",
+   "lmt_end": "21:20",
+   "az": 137.3,
+   "alt": 7.73,
+   "sun_alt": -7.6,
+   "phase": 179.2,
+   "illum": 1.0,
+   "minutes": 54,
+   "ut_mid": "1917-07-04T20:14Z",
+   "fit": 0.08,
+   "clues_for": [
+    "Green meadows without snow; people outdoors on the grass"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-07-05",
+   "date_julian": "1917-06-22",
+   "lmt_start": "21:06",
+   "lmt_mid": "21:20",
+   "lmt_end": "21:32",
+   "az": 128.9,
+   "alt": 6.51,
+   "sun_alt": -10.6,
+   "phase": 193.2,
+   "illum": 0.99,
+   "minutes": 28,
+   "ut_mid": "1917-07-05T20:40Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Green meadows without snow; people outdoors on the grass"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-08-02",
+   "date_julian": "1917-07-20",
+   "lmt_start": "19:34",
+   "lmt_mid": "19:56",
+   "lmt_end": "20:16",
+   "az": 126.7,
+   "alt": 7.71,
+   "sun_alt": -3.9,
+   "phase": 174.2,
+   "illum": 1.0,
+   "minutes": 44,
+   "ut_mid": "1917-08-02T19:16Z",
+   "fit": 0.35,
+   "clues_for": [
+    "Green meadows without snow; people outdoors on the grass"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-08-01",
+   "date_julian": "1917-07-19",
+   "lmt_start": "19:32",
+   "lmt_mid": "19:40",
+   "lmt_end": "19:48",
+   "az": 137.4,
+   "alt": 9.54,
+   "sun_alt": -1.3,
+   "phase": 160.0,
+   "illum": 0.97,
+   "minutes": 18,
+   "ut_mid": "1917-08-01T19:00Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Green meadows without snow; people outdoors on the grass"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-08-03",
+   "date_julian": "1917-07-21",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:22",
+   "lmt_end": "20:40",
+   "az": 117.6,
+   "alt": 7.67,
+   "sun_alt": -7.8,
+   "phase": 188.6,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1917-08-03T19:42Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Green meadows without snow; people outdoors on the grass"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-08-31",
+   "date_julian": "1917-08-18",
+   "lmt_start": "18:42",
+   "lmt_mid": "18:52",
+   "lmt_end": "19:02",
+   "az": 114.4,
+   "alt": 8.71,
+   "sun_alt": -1.8,
+   "phase": 169.1,
+   "illum": 0.99,
+   "minutes": 22,
+   "ut_mid": "1917-08-31T18:12Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Green meadows without snow; people outdoors on the grass"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-08-04",
+   "date_julian": "1917-07-22",
+   "lmt_start": "20:30",
+   "lmt_mid": "20:40",
+   "lmt_end": "20:50",
+   "az": 106.9,
+   "alt": 6.78,
+   "sun_alt": -10.5,
+   "phase": 203.0,
+   "illum": 0.96,
+   "minutes": 22,
+   "ut_mid": "1917-08-04T20:00Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Green meadows without snow; people outdoors on the grass"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1917-09-01",
+   "date_julian": "1917-08-19",
+   "lmt_start": "19:20",
+   "lmt_mid": "19:24",
+   "lmt_end": "19:26",
+   "az": 106.1,
+   "alt": 10.12,
+   "sun_alt": -7.3,
+   "phase": 183.8,
+   "illum": 1.0,
+   "minutes": 8,
+   "ut_mid": "1917-09-01T18:44Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Green meadows without snow; people outdoors on the grass"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 9,
+  "expected_by_chance": 4.49,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.18,
+ "confidence": "shortlist"
+}

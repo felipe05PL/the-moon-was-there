@@ -1,0 +1,118 @@
+{
+ "id": "kirchner-stafelalp-moonrise-1917",
+ "wikidata": "Q27062239",
+ "title": "Moon Rising over the Staffelalp",
+ "artist": "Ernst Ludwig Kirchner",
+ "year_text": "1917",
+ "museum": "Private collection",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Mondaufgang_auf_der_Staffelalp.jpg",
+ "image": {
+  "local": "datos/img/1280/39/Q27062239.jpg",
+  "commons_file": "Kirchner - Mondaufgang auf der Staffelalp.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Mondaufgang_auf_der_Staffelalp.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "Kirchner came to the mountain huts above Davos on 29 June 1917, ill and shaken by the war, and stayed until 1 September. He saw three full Moons come up over the ridge across the valley. The first is the interesting one: on the evening of 4 July the Moon cleared that ridge soon after nine, with the Earth's shadow already biting into it, and at ten to ten it was totally eclipsed. We found no letter that mentions it, and the painting alone cannot tell the three apart.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Small yellow disc inside large orange-pink concentric halo, half behind a forested ridge; titled as a moonrise. Halo and colour are expressionist. Lower edge of disc is cut by the ridge.",
+  "phase": "full"
+ },
+ "source_batch": "R18-alpes-este",
+ "site": {
+  "place": "The huts of Stafelalp, above Frauenkirch, Davos",
+  "observer": {
+   "lat": 46.77,
+   "lon": 9.7846,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "The title, and the peak on the right, which a local study of the picture names as the Tinzenhorn.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Stafelalp%2C+Davos&format=json&extratags=1",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1112
+  ],
+  "target": {
+   "x": 520.0,
+   "y": 272.0
+  },
+  "horizon_y": null,
+  "azimuth": 140,
+  "azimuth_err": 35,
+  "how": "Judged, not measured: the shapes are too free. The Moon comes up behind the ridge on the other side of the valley, east to south-east, and well to the left of the Tinzenhorn, which lies at 206 degrees. The disc is cut by the ridge, so its height is the height of the ridge: the Swiss terrain model puts that between 5 and 9 degrees.",
+  "altitude": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   4.5,
+   10.5
+  ]
+ },
+ "window": {
+  "start": "1917-06-29",
+  "end": "1917-09-01",
+  "why": "The canvas is signed 17, and a study of his years on the alp gives the dates of the stay.",
+  "sources": [
+   {
+    "url": "https://content.e-bookshelf.de/media/reading/L-16572520-7e51607f18.pdf",
+    "what_it_supports": "First stay, 29 June to 1 September 1917 (in German)"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Green meadows without snow; people outdoors on the grass",
+   "source": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Mondaufgang_auf_der_Staffelalp.jpg",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Kirchner came back in the summers of 1918 to 1920, and is known for putting early dates on his works.",
+  "The rings around the Moon belong to his style. They do not show an eclipse.",
+  "The direction is judged, not measured."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://api3.geo.admin.ch/services/sdiservices.html#profile",
+   "what_it_supports": "Height of the ridge seen from the alp (swisstopo)"
+  },
+  {
+   "url": "https://content.e-bookshelf.de/media/reading/L-16572520-7e51607f18.pdf",
+   "what_it_supports": "Dates of the stay"
+  },
+  {
+   "url": "http://davospictures.ch/?p=10210",
+   "what_it_supports": "The place, and the Tinzenhorn on the right"
+  },
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Kirchner_-_Mondaufgang_auf_der_Staffelalp.jpg",
+   "what_it_supports": "The picture, dated 1917"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1880-1938",
+ "headline": "A full Moon of July or August 1917, perhaps the eclipsed one",
+ "margin_changes": [
+  "The first margin for the height of the Moon was 11 ± 7 degrees, judged by eye. The Swiss terrain model gives the real ridge at 5 to 9 degrees, so it became 4.5 to 10.5. We had already seen the first table of dates; the change comes only from the terrain and removes no full Moon of the summer."
+ ],
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

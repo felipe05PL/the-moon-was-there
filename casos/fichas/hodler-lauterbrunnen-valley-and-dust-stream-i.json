@@ -1,0 +1,103 @@
+{
+ "id": "hodler-lauterbrunnen-valley-and-dust-stream-i",
+ "wikidata": null,
+ "title": "Lauterbrunnen Valley and Staubbach Falls in Moonlight",
+ "artist": "Ferdinand Hodler",
+ "year_text": "1894",
+ "museum": null,
+ "page_url": "https://www.wikiart.org/en/ferdinand-hodler/lauterbrunnen-valley-and-dust-stream-in-the-moonlight-1894",
+ "image": {
+  "local": "datos/img/r/wa0005_6111.jpg",
+  "commons_file": null,
+  "page": null,
+  "licence": null,
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A small pencil sketch of the Lauterbrunnen valley that its title places by moonlight. No Moon can be identified in it, so there is nothing to date.",
+ "sky": {
+  "body": "unclear",
+  "light": "night",
+  "why_phase": "Pencil drawing: no Moon disc; a cloud with a dark core and a tiny curved mark at the upper right that cannot be read as a crescent with confidence. Image is squashed to 256x256 (sheet 27.2 x 24.5 cm)."
+ },
+ "source_batch": "R18-alpes-este",
+ "site": {
+  "place": "Lauterbrunnen valley floor, looking up-valley with the Staubbach on the right",
+  "observer": {
+   "lat": 46.595,
+   "lon": 7.908,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title and topography; exact spot chosen by assumption.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Staubbachfall+Lauterbrunnen&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": null,
+  "horizon_y": null,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1894-01-01",
+  "end": "1894-12-31",
+  "why": "Year on the WikiArt record only; bare trees suggest the cold half of the year but that is not established.",
+  "sources": [
+   {
+    "url": "https://www.wikiart.org/en/ferdinand-hodler/lauterbrunnen-valley-and-dust-stream-in-the-moonlight-1894",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in the foreground drawn bare",
+   "source": "https://www.wikiart.org/en/ferdinand-hodler/lauterbrunnen-valley-and-dust-stream-in-the-moonlight-1894",
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No measurable sky object",
+  "Year not verified beyond WikiArt",
+  "Image distorted"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikiart.org/en/ferdinand-hodler/lauterbrunnen-valley-and-dust-stream-in-the-moonlight-1894",
+   "what_it_supports": "title, 1894, pencil, 27.2 x 24.5 cm"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Staubbachfall+Lauterbrunnen&format=json",
+   "what_it_supports": "falls coordinates"
+  }
+ ],
+ "why_undatable": "A quick pencil sketch. The title speaks of moonlight, but the Moon itself is only a small curved mark.",
+ "artist_dates": "1853-1918",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}
