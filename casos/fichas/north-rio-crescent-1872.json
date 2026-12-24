@@ -1,0 +1,177 @@
+{
+ "id": "north-rio-crescent-1872",
+ "wikidata": "Q100806007",
+ "title": "View of the Bay of Rio and the Sugar-Loaf Mountain, Brazil",
+ "artist": "Marianne North",
+ "year_text": "1873",
+ "museum": "Marianne North Gallery, Kew (138)",
+ "page_url": "https://www.wikidata.org/wiki/Q100806007",
+ "image": {
+  "local": "datos/img/330/07/Q100806007.jpg",
+  "commons_file": "MN138 View of the Bay of Rio and the Sugar-Loaf Mountain, Brazil.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MN138_View_of_the_Bay_of_Rio_and_the_Sugar-Loaf_Mountain,_Brazil.jpg",
+  "licence": "Public domain",
+  "credit": "Marianne North Gallery, Kew (138), via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "Marianne North looks out from the forest of Tijuca: the Corcovado on the left, the lagoon below, the Atlantic on the right. The place is right. We matched the hills and the sea horizon to open terrain data. The thin Moon hangs over the ocean, in the east-south-east, so it can only be a morning crescent. But in the weeks she worked around Rio, before leaving for the interior on 28 October 1872, the crescent at dawn never got farther right than due east. It stood over the hills on the left half of the picture, about 40 degrees from where she put it. On her short visits in 1873 it was even farther left.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Thin white crescent high at the upper right in a pale daytime-blue sky with a yellowish band on the horizon; the bright limb is on the right and bottom (lower right). Soft lilac haze suggests early morning rather than evening, but this is a visual judgement.",
+  "phase": "crescent_waning"
+ },
+ "source_batch": "X1",
+ "site": {
+  "place": "Tijuca hills, around today's Vista Chinesa, looking over the Lagoa Rodrigo de Freitas",
+  "observer": {
+   "lat": -22.97326,
+   "lon": -43.24947,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The Corcovado on the left, the lagoon below and the open sea on the right match the view east from the Tijuca hills in open terrain data.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   330,
+   180
+  ],
+  "target": {
+   "x": 304,
+   "y": 18
+  },
+  "horizon_y": 72,
+  "azimuth": 112,
+  "azimuth_err": 15,
+  "how": "From the assumed spot the bearings are Corcovado 59, Sugarloaf 74, Cabritos 85, Cantagalo 96 degrees; extending that pixel scale (about 0.23 deg/px) to the Moon gives about 112 (ESE). Only the Corcovado identification is secure.",
+  "altitude": 12,
+  "altitude_err": 5,
+  "landmarks": [
+   {
+    "name": "Corcovado summit",
+    "x": 58,
+    "y": 48,
+    "height": 710,
+    "lat": -22.95242,
+    "lon": -43.21167,
+    "source": "https://en.wikipedia.org/wiki/Corcovado"
+   },
+   {
+    "name": "Sugarloaf (identification assumed: the peak left of the pointed one)",
+    "x": 138,
+    "y": 76,
+    "height": 396,
+    "lat": -22.9494,
+    "lon": -43.1567,
+    "source": "https://en.wikipedia.org/wiki/Sugarloaf_Mountain"
+   },
+   {
+    "name": "Morro dos Cabritos (assumed: pointed peak)",
+    "x": 172,
+    "y": 74,
+    "height": 372,
+    "lat": -22.96893,
+    "lon": -43.19737,
+    "source": "https://nominatim.openstreetmap.org/"
+   },
+   {
+    "name": "Morro do Cantagalo (assumed: small rock with low land to its right)",
+    "x": 223,
+    "y": 85,
+    "height": 200,
+    "lat": -22.97898,
+    "lon": -43.19505,
+    "source": "https://nominatim.openstreetmap.org/"
+   }
+  ]
+ },
+ "window": {
+  "start": "1872-09-01",
+  "end": "1872-10-27",
+  "why": "She left England on 9 August 1872, was off Pernambuco on 28 August and reached Rio some days later; she worked in and around Rio, including a fortnight at Tijuca, until leaving for Minas Gerais on 28 October 1872. The exact arrival day is inferred.",
+  "sources": [
+   {
+    "url": "https://archive.org/details/recollectionsofh01nortuoft",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "After Paqueta she spent a fortnight at Tijuca, where the rains overtook her, with occasional rambles in the hills; she sent her luggage down on 25 October 1872.",
+   "source": "https://archive.org/details/recollectionsofh01nortuoft",
+   "supports": {
+    "months": [
+     10
+    ],
+    "after": "1872-10-01",
+    "before": "1872-10-26"
+   },
+   "independent": true
+  },
+  {
+   "text": "She also describes Sugarloaf and Corcovado from her Botafogo hotel and walks on the Santa Teresa aqueduct road and up Corcovado in her first weeks.",
+   "source": "https://archive.org/details/recollectionsofh01nortuoft",
+   "supports": {
+    "months": [
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Back from Minas in 1873 she stayed at Petropolis and made two short visits to Rio before sailing (arrived Southampton 14 September 1873).",
+   "source": "https://archive.org/details/recollectionsofh01nortuoft",
+   "supports": {
+    "before": "1873-08-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Only the Corcovado, the lagoon and the open sea are certain. The exact spot in the forest is not documented: the best matches to the terrain put the painted Moon between 112 and 130 degrees, always over the sea.",
+  "Kew gives 1872-1873. Her visits to Rio in 1873 were checked too, and the dawn crescent stood even farther to the left.",
+  "We measured a small reproduction, 330 pixels wide.",
+  "She may have added the Moon for effect. That is what the sky suggests."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://archive.org/details/recollectionsofh01nortuoft",
+   "what_it_supports": "Recollections of a Happy Life vol. 1: travel dates and places in Rio"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Corcovado",
+   "what_it_supports": "summit position"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sugarloaf_Mountain",
+   "what_it_supports": "summit position"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/",
+   "what_it_supports": "Vista Chinesa, Cabritos, Cantagalo coordinates"
+  }
+ ],
+ "headline": "A crescent moved out over the sea",
+ "artist_dates": "1830-1890",
+ "real_sky": {
+  "ut": "1872-10-01T08:45Z",
+  "lat": -22.971,
+  "lon": -43.257,
+  "az": 88,
+  "alt": 10,
+  "fov": 74,
+  "ground": "hills",
+  "caption": "The real sky from Tijuca at sunrise on 1 October 1872. Of all the dawn crescents of those weeks, this one was the farthest to the right."
+ },
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

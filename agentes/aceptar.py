@@ -18,4 +18,5 @@ def ok(d, add_weak=(), add_clues=(), drop_clues=(), **ch):
 def run():
     """Optional words on the command line: compute only the cases whose id contains one of them."""
     DONE[:] = [d for d in DONE if not sys.argv[1:] or any(w in d for w in sys.argv[1:])]
+    if not DONE: return   # with no ids, motor.fechar would compute every case again
     print(subprocess.run([str(R / ".venv/bin/python"), "-m", "motor.fechar", *DONE], capture_output=True, text=True, cwd=R).stdout)

@@ -1,0 +1,861 @@
+{
+ "id": "anastasi-amsterdam-evening",
+ "computed_at": "2026-12-24T16:19",
+ "constraint": {
+  "lat": 52.3766,
+  "lon": 4.906,
+  "start": "1855-01-01",
+  "end": "1870-07-31",
+  "body": "moon",
+  "az": 291.9,
+  "az_tol": 8.246211251235321,
+  "alt": [
+   15.711472042474849,
+   25.28852795752515
+  ],
+  "phase": 42,
+  "phase_tol": 34,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 5
+ },
+ "measurement": {
+  "az": 291.9,
+  "alt": 20.5,
+  "az_err": 7.6,
+  "alt_err": 4.2,
+  "fit_rms_deg": 0.08,
+  "scale_px_per_deg": 10.01,
+  "field_of_view_deg": 62.8,
+  "residuals_deg": [
+   0.05,
+   -0.11,
+   0.06
+  ],
+  "n_landmarks": 3
+ },
+ "n_sky_only": 34,
+ "n_after_clues": 26,
+ "lunations": [
+  [
+   "1855-05-18",
+   "1855-05-19",
+   "1855-05-20"
+  ],
+  [
+   "1855-06-17"
+  ],
+  [
+   "1856-05-06",
+   "1856-05-07"
+  ],
+  [
+   "1856-06-04",
+   "1856-06-05",
+   "1856-06-06"
+  ],
+  [
+   "1857-05-25",
+   "1857-05-26"
+  ],
+  [
+   "1858-05-14",
+   "1858-05-15",
+   "1858-05-16"
+  ],
+  [
+   "1858-06-13"
+  ],
+  [
+   "1859-05-04",
+   "1859-05-05"
+  ],
+  [
+   "1859-06-03"
+  ],
+  [
+   "1860-05-22",
+   "1860-05-23",
+   "1860-05-24"
+  ],
+  [
+   "1861-05-12",
+   "1861-05-13"
+  ],
+  [
+   "1862-05-01",
+   "1862-05-02"
+  ],
+  [
+   "1870-06-02"
+  ]
+ ],
+ "runs": [
+  [
+   "1855-05-18",
+   "1855-05-20",
+   3
+  ],
+  [
+   "1855-06-17",
+   "1855-06-17",
+   1
+  ],
+  [
+   "1856-05-06",
+   "1856-05-07",
+   2
+  ],
+  [
+   "1856-06-04",
+   "1856-06-06",
+   3
+  ],
+  [
+   "1857-05-25",
+   "1857-05-26",
+   2
+  ],
+  [
+   "1858-05-14",
+   "1858-05-16",
+   3
+  ],
+  [
+   "1858-06-13",
+   "1858-06-13",
+   1
+  ],
+  [
+   "1859-05-04",
+   "1859-05-05",
+   2
+  ],
+  [
+   "1859-06-03",
+   "1859-06-03",
+   1
+  ],
+  [
+   "1860-05-22",
+   "1860-05-24",
+   3
+  ],
+  [
+   "1861-05-12",
+   "1861-05-13",
+   2
+  ],
+  [
+   "1862-05-01",
+   "1862-05-02",
+   2
+  ],
+  [
+   "1870-06-02",
+   "1870-06-02",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1858-05-15",
+   "date_julian": "1858-05-03",
+   "lmt_start": "20:05",
+   "lmt_mid": "20:35",
+   "lmt_end": "21:05",
+   "az": 289.4,
+   "alt": 20.22,
+   "sun_alt": -5.8,
+   "phase": 35.7,
+   "illum": 0.09,
+   "minutes": 65,
+   "ut_mid": "1858-05-15T20:15Z",
+   "fit": 0.2,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-05-07",
+   "date_julian": "1856-04-25",
+   "lmt_start": "20:35",
+   "lmt_mid": "20:55",
+   "lmt_end": "21:15",
+   "az": 287.7,
+   "alt": 21.5,
+   "sun_alt": -9.7,
+   "phase": 42.8,
+   "illum": 0.13,
+   "minutes": 45,
+   "ut_mid": "1856-05-07T20:35Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1857-05-25",
+   "date_julian": "1857-05-13",
+   "lmt_start": "20:05",
+   "lmt_mid": "20:30",
+   "lmt_end": "20:50",
+   "az": 291.5,
+   "alt": 18.63,
+   "sun_alt": -3.3,
+   "phase": 31.1,
+   "illum": 0.07,
+   "minutes": 50,
+   "ut_mid": "1857-05-25T20:10Z",
+   "fit": 0.25,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-05-19",
+   "date_julian": "1855-05-07",
+   "lmt_start": "20:50",
+   "lmt_mid": "21:15",
+   "lmt_end": "21:40",
+   "az": 288.6,
+   "alt": 19.73,
+   "sun_alt": -9.2,
+   "phase": 44.5,
+   "illum": 0.14,
+   "minutes": 55,
+   "ut_mid": "1855-05-19T20:55Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-05-05",
+   "date_julian": "1859-04-23",
+   "lmt_start": "20:15",
+   "lmt_mid": "20:45",
+   "lmt_end": "21:10",
+   "az": 289.1,
+   "alt": 19.72,
+   "sun_alt": -9.3,
+   "phase": 38.7,
+   "illum": 0.11,
+   "minutes": 60,
+   "ut_mid": "1859-05-05T20:25Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-05-18",
+   "date_julian": "1855-05-06",
+   "lmt_start": "19:55",
+   "lmt_mid": "20:25",
+   "lmt_end": "20:50",
+   "az": 289.1,
+   "alt": 19.16,
+   "sun_alt": -4.1,
+   "phase": 32.6,
+   "illum": 0.08,
+   "minutes": 60,
+   "ut_mid": "1855-05-18T20:05Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-05-06",
+   "date_julian": "1856-04-24",
+   "lmt_start": "19:40",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:25",
+   "az": 288.5,
+   "alt": 19.0,
+   "sun_alt": -4.1,
+   "phase": 29.5,
+   "illum": 0.07,
+   "minutes": 50,
+   "ut_mid": "1856-05-06T19:45Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-06-05",
+   "date_julian": "1856-05-24",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:45",
+   "lmt_end": "21:05",
+   "az": 288.3,
+   "alt": 19.12,
+   "sun_alt": -3.4,
+   "phase": 36.1,
+   "illum": 0.1,
+   "minutes": 50,
+   "ut_mid": "1856-06-05T20:25Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-05-04",
+   "date_julian": "1859-04-22",
+   "lmt_start": "19:30",
+   "lmt_mid": "19:50",
+   "lmt_end": "20:05",
+   "az": 289.6,
+   "alt": 17.78,
+   "sun_alt": -2.8,
+   "phase": 24.8,
+   "illum": 0.05,
+   "minutes": 40,
+   "ut_mid": "1859-05-04T19:30Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1857-05-26",
+   "date_julian": "1857-05-14",
+   "lmt_start": "20:55",
+   "lmt_mid": "21:20",
+   "lmt_end": "21:40",
+   "az": 288.2,
+   "alt": 19.12,
+   "sun_alt": -8.3,
+   "phase": 44.9,
+   "illum": 0.15,
+   "minutes": 50,
+   "ut_mid": "1857-05-26T21:00Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-05-16",
+   "date_julian": "1858-05-04",
+   "lmt_start": "21:15",
+   "lmt_mid": "21:25",
+   "lmt_end": "21:35",
+   "az": 285.7,
+   "alt": 21.27,
+   "sun_alt": -10.7,
+   "phase": 50.0,
+   "illum": 0.18,
+   "minutes": 25,
+   "ut_mid": "1858-05-16T21:05Z",
+   "fit": 0.55,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-06-13",
+   "date_julian": "1858-06-01",
+   "lmt_start": "20:25",
+   "lmt_mid": "20:30",
+   "lmt_end": "20:35",
+   "az": 287.8,
+   "alt": 17.1,
+   "sun_alt": -1.0,
+   "phase": 31.7,
+   "illum": 0.07,
+   "minutes": 15,
+   "ut_mid": "1858-06-13T20:10Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-05-12",
+   "date_julian": "1861-04-30",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:15",
+   "lmt_end": "20:30",
+   "az": 286.6,
+   "alt": 18.35,
+   "sun_alt": -4.1,
+   "phase": 32.1,
+   "illum": 0.08,
+   "minutes": 35,
+   "ut_mid": "1861-05-12T19:55Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1859-06-03",
+   "date_julian": "1859-05-22",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:35",
+   "lmt_end": "20:50",
+   "az": 286.7,
+   "alt": 18.25,
+   "sun_alt": -2.6,
+   "phase": 35.0,
+   "illum": 0.09,
+   "minutes": 35,
+   "ut_mid": "1859-06-03T20:15Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-05-22",
+   "date_julian": "1860-05-10",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:10",
+   "az": 290.6,
+   "alt": 16.83,
+   "sun_alt": -0.9,
+   "phase": 25.2,
+   "illum": 0.05,
+   "minutes": 15,
+   "ut_mid": "1860-05-22T19:45Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-05-23",
+   "date_julian": "1860-05-11",
+   "lmt_start": "20:30",
+   "lmt_mid": "20:45",
+   "lmt_end": "21:00",
+   "az": 286.3,
+   "alt": 18.25,
+   "sun_alt": -5.3,
+   "phase": 38.2,
+   "illum": 0.11,
+   "minutes": 35,
+   "ut_mid": "1860-05-23T20:25Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-06-17",
+   "date_julian": "1855-06-05",
+   "lmt_start": "20:35",
+   "lmt_mid": "20:50",
+   "lmt_end": "21:00",
+   "az": 286.7,
+   "alt": 17.38,
+   "sun_alt": -3.0,
+   "phase": 36.8,
+   "illum": 0.1,
+   "minutes": 30,
+   "ut_mid": "1855-06-17T20:30Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1858-05-14",
+   "date_julian": "1858-05-02",
+   "lmt_start": "19:45",
+   "lmt_mid": "19:50",
+   "lmt_end": "19:55",
+   "az": 292.7,
+   "alt": 16.65,
+   "sun_alt": -0.6,
+   "phase": 21.1,
+   "illum": 0.03,
+   "minutes": 15,
+   "ut_mid": "1858-05-14T19:30Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1861-05-13",
+   "date_julian": "1861-05-01",
+   "lmt_start": "21:00",
+   "lmt_mid": "21:10",
+   "lmt_end": "21:15",
+   "az": 286.2,
+   "alt": 17.11,
+   "sun_alt": -9.9,
+   "phase": 44.0,
+   "illum": 0.14,
+   "minutes": 20,
+   "ut_mid": "1861-05-13T20:50Z",
+   "fit": 0.71,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-06-06",
+   "date_julian": "1856-05-25",
+   "lmt_start": "21:25",
+   "lmt_mid": "21:35",
+   "lmt_end": "21:45",
+   "az": 285.8,
+   "alt": 17.45,
+   "sun_alt": -8.0,
+   "phase": 48.5,
+   "illum": 0.17,
+   "minutes": 25,
+   "ut_mid": "1856-06-06T21:15Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-05-01",
+   "date_julian": "1862-04-19",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:10",
+   "lmt_end": "20:15",
+   "az": 286.0,
+   "alt": 16.69,
+   "sun_alt": -6.0,
+   "phase": 31.0,
+   "illum": 0.07,
+   "minutes": 20,
+   "ut_mid": "1862-05-01T19:50Z",
+   "fit": 0.8,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1862-05-02",
+   "date_julian": "1862-04-20",
+   "lmt_start": "20:50",
+   "lmt_mid": "20:55",
+   "lmt_end": "21:00",
+   "az": 285.2,
+   "alt": 17.3,
+   "sun_alt": -11.0,
+   "phase": 42.1,
+   "illum": 0.13,
+   "minutes": 15,
+   "ut_mid": "1862-05-02T20:35Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1856-06-04",
+   "date_julian": "1856-05-23",
+   "lmt_start": "20:15",
+   "lmt_mid": "20:15",
+   "lmt_end": "20:15",
+   "az": 294.0,
+   "alt": 16.37,
+   "sun_alt": -0.2,
+   "phase": 23.6,
+   "illum": 0.04,
+   "minutes": 5,
+   "ut_mid": "1856-06-04T19:55Z",
+   "fit": 0.86,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1870-06-02",
+   "date_julian": "1870-05-21",
+   "lmt_start": "20:50",
+   "lmt_mid": "20:50",
+   "lmt_end": "20:50",
+   "az": 284.1,
+   "alt": 16.1,
+   "sun_alt": -4.3,
+   "phase": 39.4,
+   "illum": 0.11,
+   "minutes": 5,
+   "ut_mid": "1870-06-02T20:30Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1860-05-24",
+   "date_julian": "1860-05-12",
+   "lmt_start": "21:40",
+   "lmt_mid": "21:40",
+   "lmt_end": "21:40",
+   "az": 283.9,
+   "alt": 16.12,
+   "sun_alt": -10.3,
+   "phase": 51.5,
+   "illum": 0.19,
+   "minutes": 5,
+   "ut_mid": "1860-05-24T21:20Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1855-05-20",
+   "date_julian": "1855-05-08",
+   "lmt_start": "21:45",
+   "lmt_mid": "21:45",
+   "lmt_end": "21:45",
+   "az": 283.8,
+   "alt": 21.84,
+   "sun_alt": -11.6,
+   "phase": 55.9,
+   "illum": 0.22,
+   "minutes": 5,
+   "ut_mid": "1855-05-20T21:25Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Trees in full leaf; people strolling in the evening",
+    "Completely blind from July 1870"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1857-04-26",
+   "date_julian": "1857-04-14",
+   "lmt_start": "20:05",
+   "lmt_mid": "20:25",
+   "lmt_end": "20:45",
+   "az": 287.9,
+   "alt": 19.73,
+   "sun_alt": -9.1,
+   "phase": 35.9,
+   "illum": 0.09,
+   "minutes": 45,
+   "ut_mid": "1857-04-26T20:05Z",
+   "fit": 0.38,
+   "clues_for": [
+    "Completely blind from July 1870"
+   ],
+   "clues_against": [
+    "Trees in full leaf; people strolling in the evening"
+   ]
+  },
+  {
+   "date": "1860-04-23",
+   "date_julian": "1860-04-11",
+   "lmt_start": "19:45",
+   "lmt_mid": "20:05",
+   "lmt_end": "20:20",
+   "az": 287.6,
+   "alt": 17.8,
+   "sun_alt": -7.3,
+   "phase": 30.3,
+   "illum": 0.07,
+   "minutes": 40,
+   "ut_mid": "1860-04-23T19:45Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Completely blind from July 1870"
+   ],
+   "clues_against": [
+    "Trees in full leaf; people strolling in the evening"
+   ]
+  },
+  {
+   "date": "1860-04-24",
+   "date_julian": "1860-04-12",
+   "lmt_start": "20:35",
+   "lmt_mid": "20:40",
+   "lmt_end": "20:45",
+   "az": 284.8,
+   "alt": 21.74,
+   "sun_alt": -11.3,
+   "phase": 42.7,
+   "illum": 0.13,
+   "minutes": 15,
+   "ut_mid": "1860-04-24T20:20Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Completely blind from July 1870"
+   ],
+   "clues_against": [
+    "Trees in full leaf; people strolling in the evening"
+   ]
+  },
+  {
+   "date": "1858-04-16",
+   "date_julian": "1858-04-04",
+   "lmt_start": "20:20",
+   "lmt_mid": "20:25",
+   "lmt_end": "20:25",
+   "az": 285.2,
+   "alt": 20.93,
+   "sun_alt": -11.9,
+   "phase": 39.5,
+   "illum": 0.11,
+   "minutes": 10,
+   "ut_mid": "1858-04-16T20:05Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Completely blind from July 1870"
+   ],
+   "clues_against": [
+    "Trees in full leaf; people strolling in the evening"
+   ]
+  },
+  {
+   "date": "1857-04-25",
+   "date_julian": "1857-04-13",
+   "lmt_start": "19:15",
+   "lmt_mid": "19:25",
+   "lmt_end": "19:30",
+   "az": 285.9,
+   "alt": 16.49,
+   "sun_alt": -1.5,
+   "phase": 21.3,
+   "illum": 0.03,
+   "minutes": 20,
+   "ut_mid": "1857-04-25T19:05Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Completely blind from July 1870"
+   ],
+   "clues_against": [
+    "Trees in full leaf; people strolling in the evening"
+   ]
+  },
+  {
+   "date": "1858-04-15",
+   "date_julian": "1858-04-03",
+   "lmt_start": "19:35",
+   "lmt_mid": "19:35",
+   "lmt_end": "19:35",
+   "az": 284.5,
+   "alt": 16.33,
+   "sun_alt": -5.5,
+   "phase": 25.1,
+   "illum": 0.05,
+   "minutes": 5,
+   "ut_mid": "1858-04-15T19:15Z",
+   "fit": 0.9,
+   "clues_for": [
+    "Completely blind from July 1870"
+   ],
+   "clues_against": [
+    "Trees in full leaf; people strolling in the evening"
+   ]
+  },
+  {
+   "date": "1860-04-22",
+   "date_julian": "1860-04-10",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:10",
+   "lmt_end": "19:10",
+   "az": 285.4,
+   "alt": 16.01,
+   "sun_alt": -0.1,
+   "phase": 18.0,
+   "illum": 0.02,
+   "minutes": 5,
+   "ut_mid": "1860-04-22T18:50Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Completely blind from July 1870"
+   ],
+   "clues_against": [
+    "Trees in full leaf; people strolling in the evening"
+   ]
+  },
+  {
+   "date": "1861-04-12",
+   "date_julian": "1861-03-31",
+   "lmt_start": "19:45",
+   "lmt_mid": "19:45",
+   "lmt_end": "19:45",
+   "az": 284.2,
+   "alt": 16.07,
+   "sun_alt": -7.6,
+   "phase": 27.5,
+   "illum": 0.06,
+   "minutes": 5,
+   "ut_mid": "1861-04-12T19:25Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Completely blind from July 1870"
+   ],
+   "clues_against": [
+    "Trees in full leaf; people strolling in the evening"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 347,
+  "expected_by_chance": 58.65,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 15.58,
+ "confidence": "undatable"
+}

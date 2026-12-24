@@ -1,0 +1,39 @@
+{
+ "id": "ten-cate-schreierstoren-1832",
+ "computed_at": "2026-12-24T16:19",
+ "constraint": {
+  "lat": 52.3752,
+  "lon": 4.902,
+  "start": "1828-01-01",
+  "end": "1832-12-31",
+  "body": "moon",
+  "az": 38,
+  "az_tol": 22,
+  "alt": [
+   4,
+   16
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 0,
+ "n_after_clues": 0,
+ "lunations": [],
+ "runs": [],
+ "candidates": [],
+ "chance": {
+  "nights_any_azimuth": 1551,
+  "expected_by_chance": 382.4,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 5.0,
+ "confidence": "no_match"
+}
