@@ -1,0 +1,120 @@
+{
+ "id": "sohlberg-view-from-karl-xii-s-street",
+ "wikidata": "Q55422175",
+ "title": "View from Karl XII's Street",
+ "artist": "Harald Sohlberg",
+ "year_text": "1894",
+ "museum": "National Museum of Art, Architecture and Design, Oslo (NG.M.01827)",
+ "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01827",
+ "image": {
+  "commons_file": "Harald Sohlberg - View from Karl XII's Street - NG.M.01827 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Harald_Sohlberg_-_View_from_Karl_XII's_Street_-_NG.M.01827_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "licence": "Public domain",
+  "credit": "National Museum of Art, Architecture and Design, Oslo (NG.M.01827), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full Moon hangs over the roofs of the Oslo street where Harald Sohlberg grew up. The street no longer exists and the direction of the view cannot be established.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Plain pale-yellow round disc above the rooftops in a deep blue evening or night sky; street lamps in the foreground.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Karl XIIs gate (formerly Store Vognmandsgade), Vaterland, Oslo; demolished in the 1960s. Probably from the family home, no. 12, his childhood address",
+  "observer": {
+   "lat": 59.913,
+   "lon": 10.7535,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title names the street; the family lived there (1875 census, Carl 12s gade 12) until moving in 1887. Coordinates are an approximate mid-street point between Nygata and Lilletorget; the window used is an assumption.",
+  "sources": [
+   {
+    "url": "https://lokalhistoriewiki.no/wiki/Harald_Sohlberg",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   724,
+   900
+  ],
+  "target": {
+   "x": 330,
+   "y": 236
+  },
+  "horizon_y": 450,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Not measurable: no identified building. The street ran from Nygata to Lilletorget, roughly west-southwest to east-northeast, so a view along it would be near 70 or 250 degrees (estimated from surviving street ends, assumption); which way he looked, and whether the view follows the street, is unknown.",
+  "altitude": 15,
+  "altitude_err": 10
+ },
+ "window": {
+  "start": "1885-01-01",
+  "end": "1894-12-31",
+  "why": "Dated 1894, but the family left the street in 1887, so it may be a memory of the childhood view or a later return visit. The 1885 start is an assumption about when he began to paint.",
+  "sources": [
+   {
+    "url": "https://nbl.snl.no/Harald_Sohlberg",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://lokalhistoriewiki.no/wiki/Karl_XIIs_gate_(Oslo)",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The family moved from Vaterland to Victoria terrasse in 1887.",
+   "source": "https://nbl.snl.no/Harald_Sohlberg",
+   "independent": true
+  },
+  {
+   "text": "No snow is visible on roofs or street (visual judgement, assumption).",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01827",
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No direction: no identifiable building or documented window.",
+  "Painted or dated seven years after the family moved away.",
+  "Night sky and composition may be from memory."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01827",
+   "what_it_supports": "title, date, size"
+  },
+  {
+   "url": "https://nbl.snl.no/Harald_Sohlberg",
+   "what_it_supports": "childhood in Store Vognmandsgade, move in 1887"
+  },
+  {
+   "url": "https://lokalhistoriewiki.no/wiki/Harald_Sohlberg",
+   "what_it_supports": "Carl 12s gade 12 in 1875 census"
+  },
+  {
+   "url": "https://lokalhistoriewiki.no/wiki/Karl_XIIs_gate_(Oslo)",
+   "what_it_supports": "street extent, former name, demolition"
+  }
+ ],
+ "why_undatable": "Sohlberg's family lived in this street in Oslo until 1887. No building in the picture could be named, so we do not know which way he looked.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

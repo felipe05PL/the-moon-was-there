@@ -1,0 +1,99 @@
+{
+ "category": "event",
+ "conf_fixed": "reported",
+ "date": "1842-07-08",
+ "sky": {
+  "body": "sun",
+  "phase": "-",
+  "light": "total eclipse",
+  "other_bodies": []
+ },
+ "diagram": {
+  "caption": "The morning sky over Vienna, 8 July 1842. Dashed line: the real path of the Sun. Rings: where the two painters put it, as measured against the hills on the horizon."
+ },
+ "researched_by": "Claude",
+ "clues_title": "Is the Sun in its place?",
+ "id": "russ-eclipse-vienna-1842",
+ "title": "The Solar Eclipse of 8 July 1842",
+ "artist": "Leander Russ",
+ "artist_dates": "1809-1864",
+ "year_text": "1842",
+ "museum": "The Albertina Museum, Vienna",
+ "inventory": "22783",
+ "page_url": "https://sammlungenonline.albertina.at/objects/90685",
+ "image": {
+  "page": "https://sammlungenonline.albertina.at/objects/90685",
+  "licence": "Public domain",
+  "credit": "The Albertina Museum, Vienna"
+ },
+ "headline": "The Sun moved to centre stage",
+ "already_dated": {
+  "by": "The Albertina",
+  "result": "8 July 1842, in the title",
+  "source": "https://sammlungenonline.albertina.at/objects/90685"
+ },
+ "summary": "Leander Russ painted this for the peep-box of Emperor Ferdinand I. The museum recognises the view from the Leopoldsberg, and it is exact: the hills around Bratislava and the railway bridge over the Danube stand where the map puts them. The Sun does not. Russ hung it over the Hundsheimer Berg, in the middle of the sheet. The real one was about 28 degrees farther left, at the very edge of the picture. He got the height nearly right.",
+ "site": {
+  "place": "Leopoldsberg, Vienna",
+  "country": "Austria",
+  "observer": {
+   "lat": 48.2785,
+   "lon": 16.3465
+  },
+  "certainty": "sure",
+  "how_identified": "Named by the museum. We checked it with open terrain data: the horizon fits, and the old railway bridge falls within four degrees of its real place.",
+  "sources": [
+   {
+    "url": "https://sammlungenonline.albertina.at/objects/90685",
+    "what_it_supports": "Viewpoint",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   909
+  ],
+  "target": {
+   "x": 594,
+   "y": 107
+  },
+  "horizon_y": 514,
+  "azimuth": 110,
+  "azimuth_err": 4,
+  "altitude": 20.4,
+  "altitude_err": 4,
+  "how": "19.7 pixels per degree, from the fit of the painted horizon to the real one."
+ },
+ "clues": [
+  {
+   "text": "The museum names the Leopoldsberg and quotes Adalbert Stifter, who described the same eclipse.",
+   "source": "https://sammlungenonline.albertina.at/objects/90685"
+  },
+  {
+   "text": "At totality the real Sun was at 82 degrees, a little north of east, and 24 degrees up.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Painted Sun: direction 110 degrees, 4 either way, and 20 degrees up, 4 either way.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Rudolf von Alt and Ippolito Caffi painted the same eclipse, from other hills and from Venice.",
+   "source": "https://sammlung.wienmuseum.at/en/object/180415-die-sonnenfinsternis-ueber-wien-am-8-juli-1842"
+  }
+ ],
+ "weak_points": [
+  "The railway bridge of 1838 was replaced. We used the place of the present one.",
+  "Russ probably worked it up in the studio for the emperor's collection."
+ ],
+ "sources": [
+  {
+   "url": "https://sammlungenonline.albertina.at/objects/90685",
+   "what_it_supports": "Title, artist, viewpoint, collection, image",
+   "seen": "page"
+  }
+ ],
+ "res": null
+}

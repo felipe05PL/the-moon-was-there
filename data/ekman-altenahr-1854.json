@@ -1,0 +1,107 @@
+{
+ "id": "ekman-altenahr-1854",
+ "title": "Altenahr Castle by Moonlight",
+ "artist": "Anders Ekman",
+ "artist_dates": "1833-1855",
+ "year_text": "1854 or 1855",
+ "museum": "Ateneum, Finnish National Gallery, Helsinki",
+ "inventory": "A II 985:178",
+ "page_url": "https://kokoelma.kansallisgalleria.fi/en/object/403199",
+ "image": {
+  "page": "https://kokoelma.kansallisgalleria.fi/en/object/403199",
+  "licence": "CC0",
+  "credit": "Finnish National Gallery / Ateneum Art Museum. Photo: Lauri Asanti"
+ },
+ "category": "event",
+ "conf_fixed": "probable",
+ "date": "1854-10-07",
+ "headline": "The Moon chooses the year: 7 October 1854",
+ "summary": "Ekman wrote on his drawing: \"Burg von Altenahr bei Mondschein, d 7 Octob.\", Altenahr castle by moonlight, 7 October. He left out the year, and the museum gives 1854 or 1855. The Moon settles it. On 7 October 1854 it rose at dusk, one night after full, and lit the valley until morning. On 7 October 1855 there was only a thin crescent, which rose before dawn. Ekman, a Finn of 22, died in Düsseldorf that December.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "why_phase": "The Moon itself hides behind the tree. Its glow is strong enough to throw shadows across the road.",
+  "other_bodies": []
+ },
+ "real_sky": {
+  "ut": "1854-10-07T19:00Z",
+  "lat": 50.517,
+  "lon": 6.993,
+  "az": 90,
+  "alt": 12,
+  "fov": 60,
+  "ground": "hills",
+  "caption": "The real sky over Altenahr on 7 October 1854, half past seven in the evening. The view is turned to the Moon, so the side cannot be compared."
+ },
+ "site": {
+  "place": "Altenahr, in the valley of the Ahr",
+  "country": "Germany",
+  "observer": {
+   "lat": 50.517,
+   "lon": 6.993
+  },
+  "certainty": "sure",
+  "how_identified": "Named in the inscription. The exact spot on the road was not looked for.",
+  "sources": [
+   {
+    "url": "https://kokoelma.kansallisgalleria.fi/en/object/403199",
+    "what_it_supports": "Inscription, title",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1000,
+   626
+  ],
+  "target": {
+   "x": 614,
+   "y": 256
+  },
+  "how": "Direction not measured."
+ },
+ "clues_title": "How the year was found",
+ "clues": [
+  {
+   "text": "Inscription, lower right: \"Burg von Altenahr bei Mondschein d 7 Octob.\"",
+   "source": "https://kokoelma.kansallisgalleria.fi/en/object/403199"
+  },
+  {
+   "text": "On 7 October 1854 the Moon was 97% lit and stood 17 degrees high in the east at eight in the evening. In 1855 it was 9% lit and below the horizon all evening.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The museum dates two other drawings of the same castle to 1854.",
+   "source": "https://kokoelma.kansallisgalleria.fi/en/object/425411"
+  },
+  {
+   "text": "Ekman was born in 1833 and died in Düsseldorf on 1 December 1855.",
+   "source": "https://kokoelma.kansallisgalleria.fi/en/object/403199"
+  }
+ ],
+ "weak_points": [
+  "It rests on the museum's two years. In 1851 the Moon was also bright on that day, but we know of no visit to the Rhine then: Ekman was 18.",
+  "In 1853 a 32% Moon set about eight in the evening. The museum does not consider that year."
+ ],
+ "sources": [
+  {
+   "url": "https://kokoelma.kansallisgalleria.fi/en/object/403199",
+   "what_it_supports": "Inscription, dates, birth and death, image",
+   "seen": "page"
+  },
+  {
+   "url": "https://kokoelma.kansallisgalleria.fi/en/object/425411",
+   "what_it_supports": "Drawing of the ruins dated 1854",
+   "seen": "record"
+  },
+  {
+   "url": "https://kokoelma.kansallisgalleria.fi/en/object/402192",
+   "what_it_supports": "Another drawing of the ruins dated 1854",
+   "seen": "record"
+  }
+ ],
+ "researched_by": "Claude",
+ "res": null
+}

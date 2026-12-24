@@ -1,0 +1,100 @@
+{
+ "category": "event",
+ "conf_fixed": "reported",
+ "date": "1842-07-08",
+ "sky": {
+  "body": "sun",
+  "phase": "-",
+  "light": "total eclipse",
+  "other_bodies": []
+ },
+ "diagram": {
+  "caption": "The morning sky over Vienna, 8 July 1842. Dashed line: the real path of the Sun. Rings: where the two painters put it, as measured against the hills on the horizon."
+ },
+ "researched_by": "Claude",
+ "clues_title": "Is the Sun in its place?",
+ "id": "alt-eclipse-vienna-1842",
+ "title": "The Solar Eclipse over Vienna on 8 July 1842",
+ "artist": "Rudolf von Alt",
+ "artist_dates": "1812-1905",
+ "year_text": "1842",
+ "museum": "Wien Museum, Vienna",
+ "inventory": "105390",
+ "page_url": "https://sammlung.wienmuseum.at/en/object/180415-die-sonnenfinsternis-ueber-wien-am-8-juli-1842",
+ "image": {
+  "page": "https://sammlung.wienmuseum.at/en/object/180415-die-sonnenfinsternis-ueber-wien-am-8-juli-1842",
+  "licence": "CC BY 4.0",
+  "credit": "Rudolf von Alt, Wien Museum inv. 105390. Photo: Wien Museum, cropped"
+ },
+ "headline": "A black Sun where the bright one had been",
+ "already_dated": {
+  "by": "Rudolf von Alt himself",
+  "result": "he wrote \"Wien am 8' Juli 1842\" on the sheet",
+  "source": "https://sammlung.wienmuseum.at/en/object/180415-die-sonnenfinsternis-ueber-wien-am-8-juli-1842"
+ },
+ "summary": "Rudolf von Alt wrote the place and the day on the sheet. The hills tell us the rest. On the left are the churches of the Kahlenberg and the Leopoldsberg, on the right the spire of St Stephen's, and far away the mountains around Bratislava. Those five points put him on the hills between Neuwaldegg and Neustift. At totality, at ten to seven, the Sun stood higher and more to the right than he painted it. His black Sun hangs where the real one was about three quarters of an hour earlier, when the Moon had only begun to bite. Perhaps he marked the Sun when he sat down to draw, and painted the great moment in the same spot. That is our guess.",
+ "site": {
+  "place": "Hills between Neuwaldegg and Neustift, north-west of Vienna",
+  "country": "Austria",
+  "observer": {
+   "lat": 48.239,
+   "lon": 16.281
+  },
+  "certainty": "probable",
+  "how_identified": "Solved from five landmarks: Kahlenberg church, Leopoldsberg church, Devínska Kobyla, Hundsheimer Berg and the spire of St Stephen's. They agree to 0.2 degrees. The spot can still slide by a kilometre or two along the hills.",
+  "sources": [
+   {
+    "url": "https://sammlung.wienmuseum.at/en/object/180415-die-sonnenfinsternis-ueber-wien-am-8-juli-1842",
+    "what_it_supports": "Title, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   3500,
+   2673
+  ],
+  "target": {
+   "x": 1157,
+   "y": 1170
+  },
+  "horizon_y": 1780,
+  "azimuth": 72,
+  "azimuth_err": 8,
+  "altitude": 16.5,
+  "altitude_err": 4,
+  "how": "Even scale of 36.5 pixels per degree from the five landmarks. Good solutions run from 64 to 80 degrees in direction and from 12 to 20 in height."
+ },
+ "clues": [
+  {
+   "text": "On the sheet, lower left: \"Wien am 8' Juli 1842 / R Alt\".",
+   "source": "https://sammlung.wienmuseum.at/en/object/180415-die-sonnenfinsternis-ueber-wien-am-8-juli-1842"
+  },
+  {
+   "text": "Vienna was dark for two minutes, from 6:49 to 6:51 local mean time. The Sun was 24 degrees up, a little north of east (82 degrees).",
+   "source": "Our computation"
+  },
+  {
+   "text": "Painted Sun: direction 72 degrees, 8 either way, and 16 or 17 degrees up, 4 either way.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The real Sun was at 74 degrees and 17 degrees up about 45 minutes before totality. The Moon had touched it at 5:52.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The direction is only just outside our error. The height is clearly too low.",
+  "An artist may lower the Sun simply to fit it on the sheet.",
+  "That he marked the Sun early is a guess. No letter or note says so."
+ ],
+ "sources": [
+  {
+   "url": "https://sammlung.wienmuseum.at/en/object/180415-die-sonnenfinsternis-ueber-wien-am-8-juli-1842",
+   "what_it_supports": "Title, inscription, collection, image",
+   "seen": "page"
+  }
+ ],
+ "res": null
+}
