@@ -1,0 +1,120 @@
+{
+ "id": "hunter-moonlight-loch-lomond",
+ "wikidata": "Q109715064",
+ "title": "Moonlight, Loch Lomond",
+ "artist": "George Leslie Hunter",
+ "year_text": "c. 1924",
+ "museum": "Aberdeen Archives, Gallery and Museums (ABDAG010722)",
+ "page_url": "https://emuseum.aberdeencity.gov.uk/objects/9013",
+ "image": {
+  "local": "datos/img/500/64/Q109715064.jpg",
+  "commons_file": "Moonlight, Loch Lomond - George Leslie Hunter - ABDAG010722.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Moonlight,_Loch_Lomond_-_George_Leslie_Hunter_-_ABDAG010722.jpg",
+  "licence": "Public domain",
+  "credit": "Aberdeen Archives, Gallery and Museums (ABDAG010722), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Hunter's bright Moon hangs over houseboats on the water at Loch Lomond. The year is only approximate and the bank and direction are unknown, so no night can be fixed.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Pale yellow disc, round to slightly irregular, over low green hills, with a long glitter path; sky and water still light. A low sun is unlikely given the cool sky.",
+  "phase": "full"
+ },
+ "source_batch": "X2",
+ "site": {
+  "place": "Bank of the water with houseboats, presumably at Balloch (River Leven, south end of Loch Lomond)",
+  "observer": {
+   "lat": 56.004,
+   "lon": -4.5789,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Assumption: houseboats on a narrow water, Hunter's Balloch motif; the exact bank is not identified. Coordinate of Balloch town.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Balloch,+West+Dunbartonshire&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   415
+  ],
+  "target": {
+   "x": 311,
+   "y": 52
+  },
+  "horizon_y": 150,
+  "azimuth": 140,
+  "azimuth_err": 60,
+  "how": "Assumption: a near-full summer Moon at 56 north can only stand between about south-east and south-west; no landmark identified.",
+  "altitude": 11,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1924-05-01",
+  "end": "1924-09-30",
+  "why": "Catalogued c.1924; he first painted at Loch Lomond in summer 1924 and trees are in full leaf. The 'circa' is real: he painted the same motifs again in 1929-1931.",
+  "sources": [
+   {
+    "url": "https://flemingcollection.com/collection/search-the-collection/loch-lomond-unknown-468",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q109715064",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Full green foliage",
+   "source": "https://emuseum.aberdeencity.gov.uk/objects/9013",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "First visit to Loch Lomond 1924; returned later, including summer 1931",
+   "source": "https://flemingcollection.com/collection/search-the-collection/loch-lomond-unknown-468",
+   "supports": {
+    "after": "1924-01-01",
+    "before": "1931-09-30"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Year uncertain (1924 or 1929-31)",
+  "Viewpoint and direction not identified",
+  "Free colourist handling"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://emuseum.aberdeencity.gov.uk/objects/9013",
+   "what_it_supports": "title and c.1924 (seen in search results; page refused connection)"
+  },
+  {
+   "url": "https://flemingcollection.com/collection/search-the-collection/loch-lomond-unknown-468",
+   "what_it_supports": "1924 first visit, houseboats"
+  },
+  {
+   "url": "https://artsandculture.google.com/asset/dQEXZwBC_osIjQ",
+   "what_it_supports": "Balloch and 1929 Loch Lomond series (seen in search results)"
+  }
+ ],
+ "why_undatable": "A yellow Moon over the houseboats at the end of the loch. We know neither the year nor the bank for certain.",
+ "artist_dates": "1877-1931",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

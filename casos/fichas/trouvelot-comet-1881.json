@@ -1,0 +1,88 @@
+{
+ "id": "trouvelot-comet-1881",
+ "title": "The Great Comet of 1881",
+ "artist": "Étienne Léopold Trouvelot",
+ "artist_dates": "1827-1895",
+ "year_text": "1881",
+ "museum": "Print in The New York Public Library and other collections",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_great_comet_of_1881_-_1881.jpg",
+ "image": {
+  "local": "datos/img/casos/trouvelot-comet-1881.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_great_comet_of_1881_-_1881.jpg",
+  "commons_file": "Trouvelot - The great comet of 1881 - 1881.jpg",
+  "licence": "Public domain",
+  "credit": "Charles Scribner's Sons, 1881-82, via Wikimedia Commons"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1881-06-26",
+ "headline": "26 June 1881, half past one in the morning. The comet is real, the stars are not",
+ "summary": "A comet stands over a small wooden observatory while a lamp burns in the window. The plate gives the night and the hour: 25 to 26 June 1881, half past one in the morning. We asked NASA's ephemeris where the comet was. It hung low in the north-north-east, ten degrees above the horizon, with its tail pointing up and a little to the left, much as he drew it. The stars are another matter. Capella, one of the brightest in the sky, should shine near the lower right corner, and there is nothing there. We could not recognise any of the others.",
+ "sky": {
+  "body": "comet",
+  "phase": "-",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Cambridge, Massachusetts (assumed)",
+  "country": "United States",
+  "observer": {
+   "lat": 42.38,
+   "lon": -71.13
+  },
+  "certainty": "assumed",
+  "how_identified": "Trouvelot lived near Boston and worked with Harvard College Observatory from 1872. The plate does not name the place.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/%C3%89tienne_L%C3%A9opold_Trouvelot",
+    "what_it_supports": "Where he lived and worked",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "What he drew and what was there",
+ "clues": [
+  {
+   "text": "Printed under the plate: \"Observed on the night of June 25-26 at 1h. 30m. A.M.\"",
+   "source": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_great_comet_of_1881_-_1881.jpg"
+  },
+  {
+   "text": "At that hour the comet stood in the direction 18 degrees, north-north-east, and 10 degrees up. The Sun was 21 degrees below the horizon.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The tail leaned 7 degrees to the left. He drew it leaning 13. It leaned that much a little after two.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Capella was 9 degrees to the right of the comet and 5 degrees up.",
+   "source": "Our computation"
+  },
+  {
+   "text": "We compared 21 of his stars with the real ones at every scale and tilt. They fit no better than dots placed at random.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The plate has no scale. We took it from the comet's real height above the trees.",
+  "The place is assumed. Another one in Massachusetts would change little."
+ ],
+ "diagram": {
+  "file": "casos/diagramas/trouvelot-comet-1881.svg",
+  "caption": "The real sky at the hour printed on the plate, in the same frame. The comet's place comes from NASA's JPL Horizons. Dashed: the tail as he drew it."
+ },
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_The_great_comet_of_1881_-_1881.jpg",
+   "what_it_supports": "Title, day and hour printed on the plate; image",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/%C3%89tienne_L%C3%A9opold_Trouvelot",
+   "what_it_supports": "Life of the artist",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude"
+}

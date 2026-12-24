@@ -1,0 +1,108 @@
+{
+ "id": "129201456-die-lochmuhle-im-liebethaler-grund-bei",
+ "wikidata": null,
+ "title": "The Lochmühle in the Liebethaler Grund by Moonlight",
+ "artist": "Christian Gottlob Hammer",
+ "year_text": "1813",
+ "museum": "The Albertina Museum",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/pal/eu_a6c7_b29111140af8_cho.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "The Albertina Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A bright full Moon shines into the gorge of the Wesenitz above the Lochmühle mill in Saxon Switzerland. The sheet is dated 1813 and appears to look up the river, roughly to the east-south-east.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small bright white disc among thin clouds above the gorge; sepia sheet, night title.",
+  "phase": "full"
+ },
+ "source_batch": "X4",
+ "site": {
+  "place": "Wesenitz bed just downstream of the Lochmühle, Liebethaler Grund",
+  "observer": {
+   "lat": 50.99503,
+   "lon": 13.9763,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Mill on the left bank and the river receding beyond the bridge: the OSM mill building is north of the river, so it is on the left only when looking upstream (east)",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/136285922",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   944
+  ],
+  "target": {
+   "x": 731,
+   "y": 300
+  },
+  "horizon_y": 660,
+  "azimuth": 110,
+  "azimuth_err": 25,
+  "how": "Local course of the Wesenitz upstream of the mill (about 95-120 deg in OSM); Moon slightly right of the river axis. Assumption.",
+  "altitude": 18,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1813-01-01",
+  "end": "1813-12-31",
+  "why": "Year 1813 as given by the catalogue record in the batch; the whole year is kept because studies may precede the sheet",
+  "sources": []
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Catalogue date 1813",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Finished studio sheet; the Moon may be added for effect",
+  "The date 1813 comes from the batch record; no page confirming it was opened",
+  "Direction rests on one building and the river course, not on a fit"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.openstreetmap.org/way/136285922",
+   "what_it_supports": "mill position"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/552795468",
+   "what_it_supports": "river course"
+  },
+  {
+   "url": "https://lobid.org/gnd/129201456.json",
+   "what_it_supports": "artist identity and life dates"
+  }
+ ],
+ "why_undatable": "The mill is real and the river tells the direction. But this is a finished studio sheet, and with only the year 1813 thirteen nights fit.",
+ "artist_dates": "1779-1864",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

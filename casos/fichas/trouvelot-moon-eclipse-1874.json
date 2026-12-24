@@ -1,0 +1,88 @@
+{
+ "id": "trouvelot-moon-eclipse-1874",
+ "title": "Partial Eclipse of the Moon",
+ "artist": "Étienne Léopold Trouvelot",
+ "artist_dates": "1827-1895",
+ "year_text": "1874, printed 1881",
+ "museum": "Print in The New York Public Library and other collections",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Partial_eclipse_of_the_moon_-_1874.jpg",
+ "image": {
+  "local": "datos/img/casos/trouvelot-moon-eclipse-1874.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Partial_eclipse_of_the_moon_-_1874.jpg",
+  "commons_file": "Trouvelot - Partial eclipse of the moon - 1874.jpg",
+  "licence": "Public domain",
+  "credit": "Charles Scribner's Sons, 1881-82, via Wikimedia Commons"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1874-10-25",
+ "headline": "The small hours of 25 October 1874, about five to two",
+ "summary": "The Earth's shadow has swallowed four fifths of the Moon and turned it the colour of rust. A bright slice is left at the upper right. The plate says 24 October 1874 and gives no hour, but the shadow does. It had covered exactly that much at about seven minutes to two in the morning. By the calendar that was already the 25th. Astronomers then counted their day from noon, so for them the night still belonged to the 24th. The title says partial, but the eclipse went on to be total: this is the last bright slice before the Moon went dark.",
+ "sky": {
+  "body": "moon",
+  "phase": "eclipsed",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Cambridge, Massachusetts (assumed)",
+  "country": "United States",
+  "observer": {
+   "lat": 42.38,
+   "lon": -71.13
+  },
+  "certainty": "assumed",
+  "how_identified": "Trouvelot lived near Boston and worked with Harvard College Observatory from 1872. The plate does not name the place.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/%C3%89tienne_L%C3%A9opold_Trouvelot",
+    "what_it_supports": "Where he lived and worked",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "What he drew and what was there",
+ "clues": [
+  {
+   "text": "Printed under the plate: \"Observed October 24, 1874\".",
+   "source": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Partial_eclipse_of_the_moon_-_1874.jpg"
+  },
+  {
+   "text": "On the plate the shadow covers 80% of the Moon's width. Over Massachusetts that happened at 1:53 in the morning of the 25th. Totality began at 2:15.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The craters Tycho and Copernicus show which way he held the Moon: its north is 10 degrees to the right of up.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The bright slice faces 35 degrees to the right of the Moon's north. At 1:53 it really faced 47, and it reached 35 at about eight minutes past two.",
+   "source": "Our computation"
+  },
+  {
+   "text": "He made the shadow too small. Its edge on the plate has a radius of 1.7 Moons. The real one was 2.8.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "Size and direction of the bright slice give times a quarter of an hour apart.",
+  "The hour is ours, not his."
+ ],
+ "diagram": {
+  "file": "casos/diagramas/trouvelot-moon-1874.svg",
+  "caption": "The eclipse computed for Cambridge, Massachusetts, with the Moon turned as on the plate. Ringed: the moment that matches the size of his bright slice."
+ },
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Partial_eclipse_of_the_moon_-_1874.jpg",
+   "what_it_supports": "Title, day and hour printed on the plate; image",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/%C3%89tienne_L%C3%A9opold_Trouvelot",
+   "what_it_supports": "Life of the artist",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude"
+}

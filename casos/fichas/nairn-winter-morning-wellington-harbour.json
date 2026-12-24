@@ -1,0 +1,97 @@
+{
+ "id": "nairn-winter-morning-wellington-harbour",
+ "wikidata": "Q102346279",
+ "title": "Winter Morning, Wellington Harbour",
+ "artist": "James Nairn",
+ "year_text": "c. 1900",
+ "museum": "Te Papa (1939-0009-7)",
+ "page_url": "https://collections.tepapa.govt.nz/object/37328",
+ "image": {
+  "local": "datos/img/330/79/Q102346279.jpg",
+  "commons_file": "James M. Nairn - Winter morning, Wellington Harbour - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_M._Nairn_-_Winter_morning,_Wellington_Harbour_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Te Papa (1939-0009-7), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Nairn shows the winter Sun rising through smoke over ships in Wellington Harbour. The Sun at this height repeats every winter, so it cannot single out a day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Pale pink-orange full round disc low behind smoke and haze, with a short reflection, under a bright dappled sky. Te Papa says it is the rising Sun."
+ },
+ "source_batch": "X2",
+ "site": {
+  "place": "Wellington city waterfront (Lambton Harbour)",
+  "observer": {
+   "lat": -41.285,
+   "lon": 174.78,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Assumption: title and anchored ships suggest the city wharves; spot not documented.",
+  "sources": [
+   {
+    "url": "https://collections.tepapa.govt.nz/object/37328",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   330,
+   235
+  ],
+  "target": {
+   "x": 247,
+   "y": 106
+  },
+  "horizon_y": 120,
+  "azimuth": 55,
+  "azimuth_err": 30,
+  "how": "Assumption: a winter sunrise at Wellington is in the north-east, seen across the harbour from the city.",
+  "altitude": 2,
+  "altitude_err": 2
+ },
+ "window": {
+  "start": "1898-06-01",
+  "end": "1902-08-31",
+  "why": "Dated circa 1900; title says winter. Margin of two years for 'circa' (assumption).",
+  "sources": [
+   {
+    "url": "https://collections.tepapa.govt.nz/object/37328",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Title 'Winter morning'",
+   "source": "https://collections.tepapa.govt.nz/object/37328",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "It is the Sun: no phase, so at best a season",
+  "Year only approximate",
+  "Viewpoint not identified",
+  "'from nature' is judged from the small watercolour sketch (assumption)"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collections.tepapa.govt.nz/object/37328",
+   "what_it_supports": "circa 1900, watercolour sketch, sun rising behind smoke"
+  }
+ ],
+ "why_undatable": "The Sun comes up behind the ships in Wellington. The title gives the season and nothing gives the year.",
+ "artist_dates": "1859-1904",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,85 @@
+{
+ "id": "derby-quirinale-by-moonlight",
+ "wikidata": "Q138947907",
+ "title": "The Quirinale by Moonlight",
+ "artist": "Joseph Wright of Derby",
+ "year_text": "1790",
+ "museum": "Agnes Etherington Art Centre",
+ "page_url": "https://agnes.queensu.ca/explore/collections/object/quirinale-by-moonlight",
+ "image": {
+  "local": "datos/img/500/07/Q138947907.jpg",
+  "commons_file": "Joseph Wright of Derby - Quirinale by Moonlight, circa 1790.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Wright_of_Derby_-_Quirinale_by_Moonlight,_circa_1790.jpg",
+  "licence": "Public domain",
+  "credit": "Agnes Etherington Art Centre, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A studio recollection of Rome painted about 1790, long after Wright had left the city. The Moon is part of the effect and cannot be tied to a night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small pale disc low on the right over clouds, next to a theatrical fire-like glow."
+ },
+ "source_batch": "X4",
+ "site": {
+  "place": null,
+  "certainty": "weak",
+  "how_identified": null,
+  "sources": []
+ },
+ "view": {
+  "size": [
+   500,
+   339
+  ],
+  "target": {
+   "x": 475,
+   "y": 185
+  },
+  "horizon_y": 232,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1774-02-01",
+  "end": "1775-06-10",
+  "why": "Wright's stay in Rome; the painting (about 1790) was made some 15 years later",
+  "sources": [
+   {
+    "url": "https://interactive.britishart.yale.edu/wilson-in-italy/110/joseph-wright-of-derby",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Museum dates it around 1790, long after Rome",
+   "source": "https://agnes.queensu.ca/explore/collections/object/quirinale-by-moonlight",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Rome dates seen only in search results",
+  "A lost on-the-spot drawing could exist"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://agnes.queensu.ca/explore/collections/object/quirinale-by-moonlight",
+   "what_it_supports": "date about 1790"
+  },
+  {
+   "url": "https://interactive.britishart.yale.edu/wilson-in-italy/110/joseph-wright-of-derby",
+   "what_it_supports": "arrival in Rome February 1774"
+  }
+ ],
+ "why_undatable": "Wright left Rome in 1775 and painted this about fifteen years later, at home in Derby.",
+ "artist_dates": "1734-1797",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "kreuger-march-evening-1900",
+ "wikidata": "Q18574265",
+ "title": "March Evening",
+ "artist": "Nils Kreuger",
+ "year_text": "1900",
+ "museum": "Nationalmuseum, Stockholm (NM 1555 verso)",
+ "page_url": "https://digitaltmuseum.org/021046508357",
+ "image": {
+  "local": "datos/img/330/65/Q18574265.jpg",
+  "commons_file": "March Evening (Nils Kreuger) - Nationalmuseum - 18559.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:March_Evening_(Nils_Kreuger)_-_Nationalmuseum_-_18559.tif",
+  "licence": "Public domain",
+  "credit": "Nationalmuseum, Stockholm (NM 1555 verso), via Wikimedia Commons"
+ },
+ "category": "shortlist",
+ "summary": "A March evening in Stockholm. The lamps are lit, people cross the Norrbro bridge, and a thin young Moon hangs over the last yellow light. Kreuger signed the canvas in 1900 and the Nationalmuseum bought it that same year. If he saw this Moon that March, it was between the 2nd and the 4th. He also sketched the bridge in 1899, so 13 and 14 March 1899 stay on the list. The evening that fits best is 3 March 1900, with the Moon 21 degrees up and 7% lit.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Thin crescent, bright limb lower right, in a clear deep blue sky above a yellow-green afterglow; clearly the Moon.",
+  "phase": "crescent_waxing"
+ },
+ "source_batch": "X2",
+ "site": {
+  "place": "By the Norrbro bridge, Stockholm",
+  "observer": {
+   "lat": 59.328,
+   "lon": 18.0709,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Bukowskis names Norrbro. The bridge is seen square-on from its eastern side. We could not settle which bank he stood on, but it does not matter: the bridge is straight and the direction is the same from both.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q18574265",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   330,
+   367
+  ],
+  "target": {
+   "x": 146,
+   "y": 29
+  },
+  "horizon_y": 150,
+  "azimuth": 240,
+  "azimuth_err": 20,
+  "how": "The bridge is Norrbro. It runs on a bearing of 150 degrees and the painting shows it square-on, so the view is towards 240 degrees, west-south-west. The Moon is just left of the middle.",
+  "altitude": 20,
+  "altitude_err": 6,
+  "landmarks": []
+ },
+ "window": {
+  "start": "1899-03-01",
+  "end": "1900-04-10",
+  "why": "Signed 1900, titled March evening, bought by Nationalmuseum in 1900. A 1899 sketchbook drawing of the Norrbro arch means the March observed could also be 1899; March 1900 is the natural reading.",
+  "sources": [
+   {
+    "url": "https://www.bukowskis.com/sv/auctions/613/356-nils-kreuger-norrbro-en-hostafton",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q18574265",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Title 'Marsafton' (March evening)",
+   "source": "https://digitaltmuseum.org/021046508357",
+   "supports": {
+    "months": [
+     3
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Signed with the year 1900 (read on the museum image)",
+   "source": "https://digitaltmuseum.org/021046508357",
+   "supports": {
+    "before": "1900-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Painted 1900 and bought by Nationalmuseum the same year",
+   "source": "https://www.bukowskis.com/sv/auctions/613/356-nils-kreuger-norrbro-en-hostafton",
+   "supports": {
+    "before": "1900-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Kreuger lived in Stockholm from autumn 1896 and returned to Norrbro repeatedly (study 1898, sketch 1899)",
+   "source": "https://www.bukowskis.com/sv/auctions/613/356-nils-kreuger-norrbro-en-hostafton",
+   "supports": {
+    "after": "1896-09-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "A large canvas finished in the studio. He could have moved the Moon or made it thinner.",
+  "The direction is good to about 20 degrees.",
+  "The height of the Moon depends on an assumed angle of view. If he painted it much too low, 5 and 6 March 1900 and 15 to 17 March 1899 fit too."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q18574265",
+   "what_it_supports": "inventory, date, depicts Norrbro"
+  },
+  {
+   "url": "https://digitaltmuseum.org/021046508357",
+   "what_it_supports": "museum record and image"
+  },
+  {
+   "url": "https://www.bukowskis.com/sv/auctions/613/356-nils-kreuger-norrbro-en-hostafton",
+   "what_it_supports": "Norrbro and Strommen, 1900, purchase, sketches, Kreuger's residence"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Stromparterren,+Stockholm&format=json",
+   "what_it_supports": "quay, bridge and canal geometry"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "headline": "2 to 4 March 1900, or 13 to 14 March 1899",
+ "artist_dates": "1858-1930",
+ "margin_changes": [
+  "After a first calculation we removed two landmarks (the arch and the parliament building) that had been identified wrongly. The direction and its margin did not change. The height is now the 20 degrees noted before computing, instead of the 47 those two landmarks gave."
+ ],
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

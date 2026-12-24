@@ -1,0 +1,112 @@
+{
+ "id": "carlo-plenilunio-sulla-gran-madre-e-il-ponte",
+ "wikidata": null,
+ "title": "Full Moon over the Gran Madre and the Bridge, Turin",
+ "artist": "Carlo Bossoli",
+ "year_text": "",
+ "museum": "Turin Gallery for Modern and Contemporary Art",
+ "page_url": null,
+ "image": {
+  "local": "datos/img/pal/eu285gam4799.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Turin Gallery for Modern and Contemporary Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Bossoli shows a full Moon over the hills of Turin beside the Gran Madre church. The work is undated and the landmarks seem rearranged, so no night can be pinned down.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright round disc in thin cloud above a hazy summit with a building (black-and-white photo).",
+  "phase": "full"
+ },
+ "source_batch": "X4",
+ "site": {
+  "place": "Left bank of the Po near Piazza Vittorio, Turin",
+  "observer": {
+   "lat": 45.0615,
+   "lon": 7.6967,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Gran Madre and the river crossing from the city side; the exact spot does not agree with the hills",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   400,
+   270
+  ],
+  "target": {
+   "x": 123,
+   "y": 71
+  },
+  "horizon_y": null,
+  "azimuth": 68,
+  "azimuth_err": 25,
+  "how": "Moon just left of the summit taken as Superga (bearing about 70 deg). Superga and Gran Madre appear in the wrong order for this bank, so the view is rearranged",
+  "altitude": 7,
+  "altitude_err": 4,
+  "landmarks_used": [
+   {
+    "name": "Basilica di Superga (identification assumed) (height is ground level from EU-DEM)",
+    "x": 131,
+    "y": 84,
+    "height": 669,
+    "lat": 45.08087,
+    "lon": 7.76867,
+    "source": "https://nominatim.openstreetmap.org/"
+   },
+   {
+    "name": "Gran Madre di Dio",
+    "x": 350,
+    "lat": 45.06303,
+    "lon": 7.69913,
+    "source": "https://nominatim.openstreetmap.org/"
+   }
+  ]
+ },
+ "window": {
+  "start": "1853-01-01",
+  "end": "1884-08-01",
+  "why": "Bossoli lived in Turin from 1853 until his death in 1884; no date found for this work",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carlo_Bossoli",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Undated; gas lamps on the embankment",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No year",
+  "Landmark order contradicts the real topography",
+  "Tiny black-and-white image"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Carlo_Bossoli",
+   "what_it_supports": "Turin residence (seen in search results)"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/",
+   "what_it_supports": "coordinates"
+  }
+ ],
+ "why_undatable": "The church and the hill of Superga are not where they should be from any bank of the Po, and there is no year.",
+ "artist_dates": "1815-1884",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

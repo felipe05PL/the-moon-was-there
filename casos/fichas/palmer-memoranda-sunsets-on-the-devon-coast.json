@@ -1,0 +1,145 @@
+{
+ "id": "palmer-memoranda-sunsets-on-the-devon-coast",
+ "wikidata": null,
+ "title": "Memoranda: Sunsets on the Devon Coast",
+ "artist": "Samuel Palmer",
+ "year_text": "1848–1858",
+ "museum": "Princeton University Art Museum",
+ "page_url": "https://artmuseum.princeton.edu/art/collections/objects/5259",
+ "image": {
+  "local": "datos/img/pal/prin5259.jpg",
+  "commons_file": "",
+  "page": null,
+  "licence": null,
+  "credit": "Princeton University Art Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Palmer sketched two evening views toward Lundy and wrote the time and the day, 10 July, on the sheet. The year is not written, and the Sun alone cannot be expected to separate one 10 July from another.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Lower study: pale sun in haze at upper left, over the sea, left of a long flat island (Lundy per the museum). Upper study about 7 p.m. of the same coast, Sun out of frame."
+ },
+ "source_batch": "X3",
+ "site": {
+  "place": "North Devon coast facing Lundy, possibly near Clovelly",
+  "observer": {
+   "lat": 50.999,
+   "lon": -4.398,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Museum says north coast of Devon looking toward Lundy. Clovelly is an assumption from Palmer's known Clovelly sketches.",
+  "sources": [
+   {
+    "url": "https://artmuseum.princeton.edu/art/collections/objects/5259",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   782
+  ],
+  "target": {
+   "x": 101,
+   "y": 419
+  },
+  "horizon_y": 473,
+  "azimuth": 310,
+  "azimuth_err": 20,
+  "how": "Lundy bears 317 from Clovelly and about 335 from Hartland; the Sun is painted left of the island by roughly 8 degrees (scale from island width, sketch accuracy).",
+  "altitude": 3,
+  "altitude_err": 2,
+  "landmarks": [
+   {
+    "name": "Lundy, right (north) end, North Lighthouse",
+    "x": 375,
+    "lat": 51.20172,
+    "lon": -4.67727,
+    "source": "https://nominatim.openstreetmap.org/search?q=Lundy+North+Lighthouse&format=json"
+   },
+   {
+    "name": "Lundy, left (south) end, South Lighthouse",
+    "x": 195,
+    "lat": 51.16206,
+    "lon": -4.65583,
+    "source": "https://nominatim.openstreetmap.org/search?q=Lundy+South+Lighthouse&format=json"
+   }
+  ]
+ },
+ "window": {
+  "start": "1848-07-10",
+  "end": "1858-07-10",
+  "why": "Palmer noted '10 July'. He visited Devon and Cornwall four times between 1848 and 1858; a dealer gives July-August 1848 and June-July 1849. 1858 notes mention Hartland. Year not fixed.",
+  "sources": [
+   {
+    "url": "https://archive.org/stream/lifelettersofsam00palmuoft/lifelettersofsam00palmuoft_djvu.txt",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://peppiattfineart.co.uk/landscapes/view-on-the-devon-coast",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Lower note: 'past 8 p.m. - 10 July'",
+   "source": "https://artmuseum.princeton.edu/art/collections/objects/5259",
+   "supports": {
+    "months": [
+     7
+    ],
+    "after": "1848-01-01",
+    "before": "1858-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Upper note ends with 'about 7 P.M.' and 'July' (read from the image)",
+   "source": null,
+   "supports": {
+    "months": [
+     7
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Read from image (partial): disagreeable sunset, too much vapour over sky and sea; the Sun in vapour had not power to light edges in the distance, which resembled twilight",
+   "source": "https://artmuseum.princeton.edu/art/collections/objects/5259",
+   "independent": true
+  },
+  {
+   "text": "Letter of 25 July 1848 from Plymouth, just arrived from the north Cornish coast",
+   "source": "https://archive.org/stream/lifelettersofsam00palmuoft/lifelettersofsam00palmuoft_djvu.txt",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Year unknown; the Sun's position on 10 July is nearly the same every year",
+  "Exact viewpoint unknown",
+  "Times are probably local time",
+  "On 10 July 1848 he may have been in Cornwall (inference)"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://artmuseum.princeton.edu/art/collections/objects/5259",
+   "what_it_supports": "10 July, about 7 and after 8 pm, north Devon, Lundy"
+  },
+  {
+   "url": "https://archive.org/stream/lifelettersofsam00palmuoft/lifelettersofsam00palmuoft_djvu.txt",
+   "what_it_supports": "A.H. Palmer: four visits 1848-1858; 1848 letter; 1858 notes"
+  },
+  {
+   "url": "https://peppiattfineart.co.uk/landscapes/view-on-the-devon-coast",
+   "what_it_supports": "Devon 1848 and 1849 months"
+  }
+ ],
+ "why_undatable": "Palmer wrote \"10 July\" and the hours beside these sunsets, but not the year. The Sun sets in the same place every 10 July.",
+ "artist_dates": "1805-1881",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

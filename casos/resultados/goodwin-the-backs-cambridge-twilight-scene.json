@@ -1,0 +1,650 @@
+{
+ "id": "goodwin-the-backs-cambridge-twilight-scene",
+ "computed_at": "2026-12-24T19:31",
+ "constraint": {
+  "lat": 52.2056,
+  "lon": 0.1138,
+  "start": "1908-01-01",
+  "end": "1908-12-31",
+  "body": "moon",
+  "az": 115,
+  "az_tol": 12,
+  "alt": [
+   10,
+   30
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 29,
+ "n_after_clues": 15,
+ "lunations": [
+  [
+   "1908-03-15",
+   "1908-03-16"
+  ],
+  [
+   "1908-04-14",
+   "1908-04-15",
+   "1908-04-16"
+  ],
+  [
+   "1908-10-07",
+   "1908-10-08"
+  ],
+  [
+   "1908-10-21",
+   "1908-10-22",
+   "1908-10-23",
+   "1908-10-24"
+  ],
+  [
+   "1908-11-04",
+   "1908-11-05"
+  ],
+  [
+   "1908-11-21",
+   "1908-11-22"
+  ]
+ ],
+ "runs": [
+  [
+   "1908-03-15",
+   "1908-03-16",
+   2
+  ],
+  [
+   "1908-04-14",
+   "1908-04-16",
+   3
+  ],
+  [
+   "1908-10-07",
+   "1908-10-08",
+   2
+  ],
+  [
+   "1908-10-21",
+   "1908-10-24",
+   4
+  ],
+  [
+   "1908-11-04",
+   "1908-11-05",
+   2
+  ],
+  [
+   "1908-11-21",
+   "1908-11-22",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1908-10-23",
+   "date_julian": "1908-10-10",
+   "lmt_start": "05:38",
+   "lmt_mid": "06:10",
+   "lmt_end": "06:40",
+   "az": 109.8,
+   "alt": 16.46,
+   "sun_alt": -4.4,
+   "phase": 336.9,
+   "illum": 0.04,
+   "minutes": 64,
+   "ut_mid": "1908-10-23T06:09Z",
+   "fit": 0.03,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-04-14",
+   "date_julian": "1908-04-01",
+   "lmt_start": "18:54",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:48",
+   "az": 120.7,
+   "alt": 25.24,
+   "sun_alt": -4.0,
+   "phase": 157.6,
+   "illum": 0.96,
+   "minutes": 56,
+   "ut_mid": "1908-04-14T19:21Z",
+   "fit": 0.16,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-04-15",
+   "date_julian": "1908-04-02",
+   "lmt_start": "18:56",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:20",
+   "az": 117.4,
+   "alt": 17.34,
+   "sun_alt": -6.0,
+   "phase": 169.4,
+   "illum": 0.99,
+   "minutes": 86,
+   "ut_mid": "1908-04-15T19:37Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-10-22",
+   "date_julian": "1908-10-09",
+   "lmt_start": "05:20",
+   "lmt_mid": "06:00",
+   "lmt_end": "06:38",
+   "az": 113.6,
+   "alt": 24.89,
+   "sun_alt": -5.7,
+   "phase": 325.7,
+   "illum": 0.09,
+   "minutes": 80,
+   "ut_mid": "1908-10-22T05:59Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-11-05",
+   "date_julian": "1908-10-23",
+   "lmt_start": "17:00",
+   "lmt_mid": "17:22",
+   "lmt_end": "17:44",
+   "az": 111.6,
+   "alt": 13.3,
+   "sun_alt": -8.5,
+   "phase": 145.2,
+   "illum": 0.91,
+   "minutes": 46,
+   "ut_mid": "1908-11-05T17:21Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-11-21",
+   "date_julian": "1908-11-08",
+   "lmt_start": "06:08",
+   "lmt_mid": "06:18",
+   "lmt_end": "06:26",
+   "az": 124.8,
+   "alt": 15.85,
+   "sun_alt": -10.2,
+   "phase": 328.4,
+   "illum": 0.07,
+   "minutes": 20,
+   "ut_mid": "1908-11-21T06:17Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-03-16",
+   "date_julian": "1908-03-03",
+   "lmt_start": "19:02",
+   "lmt_mid": "19:12",
+   "lmt_end": "19:22",
+   "az": 105.4,
+   "alt": 25.06,
+   "sun_alt": -10.4,
+   "phase": 165.3,
+   "illum": 0.98,
+   "minutes": 22,
+   "ut_mid": "1908-03-16T19:11Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-11-04",
+   "date_julian": "1908-10-22",
+   "lmt_start": "16:44",
+   "lmt_mid": "17:06",
+   "lmt_end": "17:28",
+   "az": 122.2,
+   "alt": 12.96,
+   "sun_alt": -5.9,
+   "phase": 131.5,
+   "illum": 0.83,
+   "minutes": 46,
+   "ut_mid": "1908-11-04T17:05Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-04-16",
+   "date_julian": "1908-04-03",
+   "lmt_start": "20:00",
+   "lmt_mid": "20:12",
+   "lmt_end": "20:24",
+   "az": 118.0,
+   "alt": 11.56,
+   "sun_alt": -10.3,
+   "phase": 181.6,
+   "illum": 1.0,
+   "minutes": 26,
+   "ut_mid": "1908-04-16T20:11Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-10-21",
+   "date_julian": "1908-10-08",
+   "lmt_start": "05:18",
+   "lmt_mid": "05:22",
+   "lmt_end": "05:26",
+   "az": 111.4,
+   "alt": 29.29,
+   "sun_alt": -11.2,
+   "phase": 314.4,
+   "illum": 0.15,
+   "minutes": 10,
+   "ut_mid": "1908-10-21T05:21Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-10-07",
+   "date_julian": "1908-09-24",
+   "lmt_start": "18:22",
+   "lmt_mid": "18:30",
+   "lmt_end": "18:38",
+   "az": 125.3,
+   "alt": 11.06,
+   "sun_alt": -10.3,
+   "phase": 150.6,
+   "illum": 0.94,
+   "minutes": 18,
+   "ut_mid": "1908-10-07T18:29Z",
+   "fit": 0.89,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-03-15",
+   "date_julian": "1908-03-02",
+   "lmt_start": "18:30",
+   "lmt_mid": "18:34",
+   "lmt_end": "18:38",
+   "az": 104.0,
+   "alt": 29.15,
+   "sun_alt": -4.8,
+   "phase": 153.9,
+   "illum": 0.95,
+   "minutes": 10,
+   "ut_mid": "1908-03-15T18:33Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-11-22",
+   "date_julian": "1908-11-09",
+   "lmt_start": "06:52",
+   "lmt_mid": "06:56",
+   "lmt_end": "07:00",
+   "az": 126.0,
+   "alt": 10.67,
+   "sun_alt": -5.0,
+   "phase": 340.4,
+   "illum": 0.03,
+   "minutes": 10,
+   "ut_mid": "1908-11-22T06:55Z",
+   "fit": 0.93,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-10-24",
+   "date_julian": "1908-10-11",
+   "lmt_start": "06:36",
+   "lmt_mid": "06:38",
+   "lmt_end": "06:40",
+   "az": 110.0,
+   "alt": 10.32,
+   "sun_alt": -0.5,
+   "phase": 348.4,
+   "illum": 0.01,
+   "minutes": 6,
+   "ut_mid": "1908-10-24T06:37Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-10-08",
+   "date_julian": "1908-09-25",
+   "lmt_start": "18:38",
+   "lmt_mid": "18:38",
+   "lmt_end": "18:38",
+   "az": 112.7,
+   "alt": 10.08,
+   "sun_alt": -11.8,
+   "phase": 164.7,
+   "illum": 0.98,
+   "minutes": 2,
+   "ut_mid": "1908-10-08T18:37Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1908-12-03",
+   "date_julian": "1908-11-20",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:34",
+   "lmt_end": "17:16",
+   "az": 115.2,
+   "alt": 20.33,
+   "sun_alt": -5.9,
+   "phase": 126.6,
+   "illum": 0.8,
+   "minutes": 88,
+   "ut_mid": "1908-12-03T16:33Z",
+   "fit": 0.02,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-06-22",
+   "date_julian": "1908-06-09",
+   "lmt_start": "02:06",
+   "lmt_mid": "02:54",
+   "lmt_end": "03:40",
+   "az": 115.1,
+   "alt": 17.11,
+   "sun_alt": -4.9,
+   "phase": 281.5,
+   "illum": 0.4,
+   "minutes": 96,
+   "ut_mid": "1908-06-22T02:53Z",
+   "fit": 0.18,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-06-23",
+   "date_julian": "1908-06-10",
+   "lmt_start": "03:00",
+   "lmt_mid": "03:20",
+   "lmt_end": "03:40",
+   "az": 107.3,
+   "alt": 18.65,
+   "sun_alt": -2.3,
+   "phase": 294.4,
+   "illum": 0.29,
+   "minutes": 42,
+   "ut_mid": "1908-06-23T03:19Z",
+   "fit": 0.3,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-07-20",
+   "date_julian": "1908-07-07",
+   "lmt_start": "02:06",
+   "lmt_mid": "02:24",
+   "lmt_end": "02:42",
+   "az": 122.7,
+   "alt": 26.38,
+   "sun_alt": -10.5,
+   "phase": 264.9,
+   "illum": 0.54,
+   "minutes": 38,
+   "ut_mid": "1908-07-20T02:23Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-12-02",
+   "date_julian": "1908-11-19",
+   "lmt_start": "15:50",
+   "lmt_mid": "16:06",
+   "lmt_end": "16:22",
+   "az": 123.1,
+   "alt": 18.04,
+   "sun_alt": -2.1,
+   "phase": 113.2,
+   "illum": 0.7,
+   "minutes": 34,
+   "ut_mid": "1908-12-02T16:05Z",
+   "fit": 0.4,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-12-04",
+   "date_julian": "1908-11-21",
+   "lmt_start": "16:42",
+   "lmt_mid": "17:00",
+   "lmt_end": "17:16",
+   "az": 106.8,
+   "alt": 21.84,
+   "sun_alt": -9.5,
+   "phase": 139.8,
+   "illum": 0.88,
+   "minutes": 36,
+   "ut_mid": "1908-12-04T16:59Z",
+   "fit": 0.41,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-07-21",
+   "date_julian": "1908-07-08",
+   "lmt_start": "02:08",
+   "lmt_mid": "02:36",
+   "lmt_end": "03:04",
+   "az": 111.4,
+   "alt": 26.05,
+   "sun_alt": -9.6,
+   "phase": 277.6,
+   "illum": 0.43,
+   "minutes": 58,
+   "ut_mid": "1908-07-21T02:35Z",
+   "fit": 0.48,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-06-21",
+   "date_julian": "1908-06-08",
+   "lmt_start": "01:48",
+   "lmt_mid": "02:18",
+   "lmt_end": "02:46",
+   "az": 120.9,
+   "alt": 14.02,
+   "sun_alt": -8.1,
+   "phase": 268.3,
+   "illum": 0.51,
+   "minutes": 60,
+   "ut_mid": "1908-06-21T02:17Z",
+   "fit": 0.56,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-05-25",
+   "date_julian": "1908-05-12",
+   "lmt_start": "03:40",
+   "lmt_mid": "03:48",
+   "lmt_end": "03:54",
+   "az": 113.3,
+   "alt": 11.2,
+   "sun_alt": -0.7,
+   "phase": 298.1,
+   "illum": 0.26,
+   "minutes": 16,
+   "ut_mid": "1908-05-25T03:47Z",
+   "fit": 0.8,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-07-22",
+   "date_julian": "1908-07-09",
+   "lmt_start": "03:00",
+   "lmt_mid": "03:12",
+   "lmt_end": "03:24",
+   "az": 105.7,
+   "alt": 28.24,
+   "sun_alt": -6.3,
+   "phase": 290.1,
+   "illum": 0.33,
+   "minutes": 26,
+   "ut_mid": "1908-07-22T03:11Z",
+   "fit": 0.81,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-05-24",
+   "date_julian": "1908-05-11",
+   "lmt_start": "03:24",
+   "lmt_mid": "03:38",
+   "lmt_end": "03:50",
+   "az": 124.5,
+   "alt": 11.8,
+   "sun_alt": -2.1,
+   "phase": 285.0,
+   "illum": 0.37,
+   "minutes": 28,
+   "ut_mid": "1908-05-24T03:37Z",
+   "fit": 0.82,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-12-31",
+   "date_julian": "1908-12-18",
+   "lmt_start": "15:56",
+   "lmt_mid": "16:02",
+   "lmt_end": "16:06",
+   "az": 122.1,
+   "alt": 29.34,
+   "sun_alt": -0.8,
+   "phase": 108.4,
+   "illum": 0.66,
+   "minutes": 12,
+   "ut_mid": "1908-12-31T16:01Z",
+   "fit": 0.86,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-06-20",
+   "date_julian": "1908-06-07",
+   "lmt_start": "01:34",
+   "lmt_mid": "01:38",
+   "lmt_end": "01:42",
+   "az": 126.0,
+   "alt": 10.7,
+   "sun_alt": -10.9,
+   "phase": 254.7,
+   "illum": 0.63,
+   "minutes": 10,
+   "ut_mid": "1908-06-20T01:37Z",
+   "fit": 0.93,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  },
+  {
+   "date": "1908-01-13",
+   "date_julian": "1907-12-31",
+   "lmt_start": "16:18",
+   "lmt_mid": "16:20",
+   "lmt_end": "16:20",
+   "az": 103.7,
+   "alt": 29.91,
+   "sun_alt": -1.2,
+   "phase": 126.4,
+   "illum": 0.8,
+   "minutes": 4,
+   "ut_mid": "1908-01-13T16:19Z",
+   "fit": 0.97,
+   "clues_for": [],
+   "clues_against": [
+    "Mostly bare trees with yellow-green sprays: early spring or late autumn"
+   ]
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 231,
+  "expected_by_chance": 37.84,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 1.0,
+ "confidence": "shortlist"
+}

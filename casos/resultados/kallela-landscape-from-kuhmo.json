@@ -1,0 +1,119 @@
+{
+ "id": "kallela-landscape-from-kuhmo",
+ "computed_at": "2026-12-24T19:31",
+ "constraint": {
+  "lat": 64.107,
+  "lon": 29.629,
+  "start": "1890-05-24",
+  "end": "1890-09-10",
+  "body": "moon",
+  "az": 140,
+  "az_tol": 60,
+  "alt": [
+   5,
+   17
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -4,
+   4
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 3,
+ "n_after_clues": 3,
+ "lunations": [
+  [
+   "1890-06-01",
+   "1890-06-02"
+  ],
+  [
+   "1890-08-02"
+  ]
+ ],
+ "runs": [
+  [
+   "1890-06-01",
+   "1890-06-02",
+   2
+  ],
+  [
+   "1890-08-02",
+   "1890-08-02",
+   1
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1890-06-01",
+   "date_julian": "1890-05-20",
+   "lmt_start": "20:48",
+   "lmt_mid": "22:28",
+   "lmt_end": "00:06",
+   "az": 176.7,
+   "alt": 9.3,
+   "sun_alt": -1.4,
+   "phase": 161.1,
+   "illum": 0.97,
+   "minutes": 200,
+   "ut_mid": "1890-06-01T20:29Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Full summer foliage, open water, no snow",
+    "Stay began after 20 May 1890; later in the summer about two weeks in Russian Karelia"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-08-02",
+   "date_julian": "1890-07-21",
+   "lmt_start": "02:10",
+   "lmt_mid": "02:26",
+   "lmt_end": "02:40",
+   "az": 196.8,
+   "alt": 6.67,
+   "sun_alt": -3.1,
+   "phase": 196.1,
+   "illum": 0.98,
+   "minutes": 32,
+   "ut_mid": "1890-08-02T00:27Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Full summer foliage, open water, no snow",
+    "Stay began after 20 May 1890; later in the summer about two weeks in Russian Karelia"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1890-06-02",
+   "date_julian": "1890-05-21",
+   "lmt_start": "23:18",
+   "lmt_mid": "23:32",
+   "lmt_end": "23:44",
+   "az": 178.8,
+   "alt": 5.04,
+   "sun_alt": -2.8,
+   "phase": 174.9,
+   "illum": 1.0,
+   "minutes": 28,
+   "ut_mid": "1890-06-02T21:33Z",
+   "fit": 0.99,
+   "clues_for": [
+    "Full summer foliage, open water, no snow",
+    "Stay began after 20 May 1890; later in the summer about two weeks in Russian Karelia"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 5,
+  "expected_by_chance": 3.46,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.3,
+ "confidence": "undatable"
+}

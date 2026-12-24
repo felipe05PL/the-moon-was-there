@@ -1,0 +1,87 @@
+{
+ "id": "wiener-moon-venus-1941",
+ "title": "Moon and Venus",
+ "artist": "Karl Wiener",
+ "artist_dates": "1901-1949",
+ "year_text": "1941 and 1947",
+ "museum": "Wien Museum, Vienna",
+ "inventory": "250533/2409",
+ "page_url": "https://sammlung.wienmuseum.at/en/object/44466",
+ "image": {
+  "local": "datos/img/casos/wiener-moon-venus-1941.jpg",
+  "page": "https://sammlung.wienmuseum.at/en/object/44466",
+  "licence": "CC BY 4.0",
+  "credit": "Karl Wiener, Wien Museum inv. 250533/2409. Photo: Birgit und Peter Kainz, Wien Museum, cropped"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1941-12-21",
+ "headline": "21 December 1941, 6 p.m., just as he noted it",
+ "summary": "On the back Wiener wrote what he had seen: \"Moon and Venus on 21 December 1941 at 6 in the evening.\" He only finished the sheet in July 1947. The tree and the hill may be invented, but the sky is not. That evening a thin Moon stood in the south-west with Venus three degrees below it, a little to the left. He kept the position of the planet and the tilt of the crescent almost to the degree.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent",
+  "light": "dusk",
+  "other_bodies": [
+   "Venus"
+  ]
+ },
+ "site": {
+  "place": "Vienna (assumed)",
+  "country": "Austria",
+  "observer": {
+   "lat": 48.209,
+   "lon": 16.373
+  },
+  "certainty": "assumed",
+  "how_identified": "The landscape is not identified and may be imaginary.",
+  "sources": [
+   {
+    "url": "https://sammlung.wienmuseum.at/en/object/44466",
+    "what_it_supports": "Title, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "What he wrote and what was there",
+ "clues": [
+  {
+   "text": "Note copied on the mount: \"Mond und Venus am 21.12.1941 um 6 Uhr abends\". Below: taken up again on 14 July 1947 and finished on the 15th.",
+   "source": "https://sammlung.wienmuseum.at/en/object/44466"
+  },
+  {
+   "text": "Real Moon at six, summer time: 14% lit, 21 degrees up, the bright side facing 130 degrees (lower right). He drew it facing about 135.",
+   "source": "Our computation"
+  },
+  {
+   "text": "From the Moon to Venus: 209 degrees in the sky, 217 on the sheet.",
+   "source": "Our computation"
+  },
+  {
+   "text": "One evening earlier or later the Moon would have been some 12 degrees away from that spot.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The distance between the two cannot be checked: he drew the Moon far too large, as almost everyone does.",
+  "The sheet does not name the place. We assume Vienna. A town elsewhere in eastern Austria would change the numbers very little."
+ ],
+ "sources": [
+  {
+   "url": "https://sammlung.wienmuseum.at/en/object/44466",
+   "what_it_supports": "Title, inscription, collection, image",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude",
+ "real_sky": {
+  "ut": "1941-12-21T16:00Z",
+  "lat": 48.209,
+  "lon": 16.373,
+  "az": 212,
+  "alt": 17,
+  "fov": 34,
+  "ground": "hills",
+  "caption": "The real sky over Vienna on 21 December 1941 at six in the evening, summer time, which is 17:05 by the Sun: the crescent Moon with Venus below."
+ }
+}

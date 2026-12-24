@@ -1,0 +1,1304 @@
+{
+ "id": "ancher-sommeraften-pa-skagen-strand-en-strikk",
+ "computed_at": "2026-12-24T19:31",
+ "constraint": {
+  "lat": 57.7259,
+  "lon": 10.609,
+  "start": "1900-05-01",
+  "end": "1900-09-15",
+  "body": "moon",
+  "az": 130,
+  "az_tol": 50,
+  "alt": [
+   5,
+   17
+  ],
+  "phase": null,
+  "phase_tol": 20,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 61,
+ "n_after_clues": 61,
+ "lunations": [
+  [
+   "1900-05-12",
+   "1900-05-13",
+   "1900-05-14",
+   "1900-05-15",
+   "1900-05-16",
+   "1900-05-17",
+   "1900-05-18",
+   "1900-05-19",
+   "1900-05-20",
+   "1900-05-21",
+   "1900-05-22",
+   "1900-05-23",
+   "1900-05-24",
+   "1900-05-25"
+  ],
+  [
+   "1900-06-09",
+   "1900-06-10",
+   "1900-06-11",
+   "1900-06-12",
+   "1900-06-13",
+   "1900-06-15",
+   "1900-06-16",
+   "1900-06-17",
+   "1900-06-18",
+   "1900-06-19",
+   "1900-06-20",
+   "1900-06-21",
+   "1900-06-22",
+   "1900-06-23"
+  ],
+  [
+   "1900-07-09",
+   "1900-07-10",
+   "1900-07-11",
+   "1900-07-12",
+   "1900-07-13",
+   "1900-07-14",
+   "1900-07-15",
+   "1900-07-16",
+   "1900-07-17",
+   "1900-07-18",
+   "1900-07-20",
+   "1900-07-21"
+  ],
+  [
+   "1900-08-06",
+   "1900-08-07",
+   "1900-08-08",
+   "1900-08-09",
+   "1900-08-10",
+   "1900-08-11",
+   "1900-08-12",
+   "1900-08-13",
+   "1900-08-14"
+  ],
+  [
+   "1900-08-21",
+   "1900-08-22",
+   "1900-08-23"
+  ],
+  [
+   "1900-09-03",
+   "1900-09-04",
+   "1900-09-05",
+   "1900-09-06",
+   "1900-09-07",
+   "1900-09-08",
+   "1900-09-09",
+   "1900-09-10",
+   "1900-09-11"
+  ]
+ ],
+ "runs": [
+  [
+   "1900-05-12",
+   "1900-05-25",
+   14
+  ],
+  [
+   "1900-06-09",
+   "1900-06-23",
+   14
+  ],
+  [
+   "1900-07-09",
+   "1900-07-21",
+   12
+  ],
+  [
+   "1900-08-06",
+   "1900-08-14",
+   9
+  ],
+  [
+   "1900-08-21",
+   "1900-08-23",
+   3
+  ],
+  [
+   "1900-09-03",
+   "1900-09-11",
+   9
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1900-07-14",
+   "date_julian": "1900-07-01",
+   "lmt_start": "21:54",
+   "lmt_mid": "22:54",
+   "lmt_end": "23:52",
+   "az": 130.4,
+   "alt": 11.64,
+   "sun_alt": -8.6,
+   "phase": 211.9,
+   "illum": 0.92,
+   "minutes": 120,
+   "ut_mid": "1900-07-14T22:11Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-09-07",
+   "date_julian": "1900-08-25",
+   "lmt_start": "18:42",
+   "lmt_mid": "19:30",
+   "lmt_end": "20:16",
+   "az": 132.8,
+   "alt": 12.79,
+   "sun_alt": -6.2,
+   "phase": 159.7,
+   "illum": 0.97,
+   "minutes": 96,
+   "ut_mid": "1900-09-07T18:47Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-21",
+   "date_julian": "1900-05-08",
+   "lmt_start": "01:24",
+   "lmt_mid": "02:26",
+   "lmt_end": "03:28",
+   "az": 134.2,
+   "alt": 11.62,
+   "sun_alt": -5.6,
+   "phase": 259.7,
+   "illum": 0.59,
+   "minutes": 126,
+   "ut_mid": "1900-05-21T01:43Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-18",
+   "date_julian": "1900-06-05",
+   "lmt_start": "23:46",
+   "lmt_mid": "00:42",
+   "lmt_end": "01:36",
+   "az": 125.5,
+   "alt": 11.55,
+   "sun_alt": -7.8,
+   "phase": 242.9,
+   "illum": 0.73,
+   "minutes": 112,
+   "ut_mid": "1900-06-17T23:59Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-10",
+   "date_julian": "1900-07-28",
+   "lmt_start": "20:00",
+   "lmt_mid": "21:02",
+   "lmt_end": "22:02",
+   "az": 136.1,
+   "alt": 11.42,
+   "sun_alt": -7.0,
+   "phase": 179.3,
+   "illum": 1.0,
+   "minutes": 124,
+   "ut_mid": "1900-08-10T20:19Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-17",
+   "date_julian": "1900-06-04",
+   "lmt_start": "23:32",
+   "lmt_mid": "00:42",
+   "lmt_end": "01:50",
+   "az": 139.1,
+   "alt": 11.99,
+   "sun_alt": -7.9,
+   "phase": 229.6,
+   "illum": 0.82,
+   "minutes": 140,
+   "ut_mid": "1900-06-16T23:59Z",
+   "fit": 0.11,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-11",
+   "date_julian": "1900-07-29",
+   "lmt_start": "20:14",
+   "lmt_mid": "21:06",
+   "lmt_end": "21:58",
+   "az": 122.7,
+   "alt": 11.11,
+   "sun_alt": -7.7,
+   "phase": 193.4,
+   "illum": 0.99,
+   "minutes": 106,
+   "ut_mid": "1900-08-11T20:23Z",
+   "fit": 0.13,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-22",
+   "date_julian": "1900-05-09",
+   "lmt_start": "01:36",
+   "lmt_mid": "02:30",
+   "lmt_end": "03:22",
+   "az": 121.6,
+   "alt": 11.39,
+   "sun_alt": -5.1,
+   "phase": 272.9,
+   "illum": 0.47,
+   "minutes": 108,
+   "ut_mid": "1900-05-22T01:47Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-07-13",
+   "date_julian": "1900-06-30",
+   "lmt_start": "21:40",
+   "lmt_mid": "23:02",
+   "lmt_end": "00:22",
+   "az": 146.2,
+   "alt": 12.51,
+   "sun_alt": -8.8,
+   "phase": 198.4,
+   "illum": 0.97,
+   "minutes": 164,
+   "ut_mid": "1900-07-13T22:19Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-09-06",
+   "date_julian": "1900-08-24",
+   "lmt_start": "18:44",
+   "lmt_mid": "19:34",
+   "lmt_end": "20:22",
+   "az": 148.0,
+   "alt": 13.18,
+   "sun_alt": -6.3,
+   "phase": 145.9,
+   "illum": 0.91,
+   "minutes": 100,
+   "ut_mid": "1900-09-06T18:51Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-07-15",
+   "date_julian": "1900-07-02",
+   "lmt_start": "22:08",
+   "lmt_mid": "23:00",
+   "lmt_end": "23:50",
+   "az": 117.8,
+   "alt": 11.45,
+   "sun_alt": -9.0,
+   "phase": 225.7,
+   "illum": 0.85,
+   "minutes": 104,
+   "ut_mid": "1900-07-15T22:17Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-20",
+   "date_julian": "1900-05-07",
+   "lmt_start": "01:08",
+   "lmt_mid": "02:20",
+   "lmt_end": "03:30",
+   "az": 146.2,
+   "alt": 11.28,
+   "sun_alt": -6.3,
+   "phase": 246.7,
+   "illum": 0.7,
+   "minutes": 144,
+   "ut_mid": "1900-05-20T01:37Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-09-08",
+   "date_julian": "1900-08-26",
+   "lmt_start": "18:40",
+   "lmt_mid": "19:28",
+   "lmt_end": "20:14",
+   "az": 117.9,
+   "alt": 11.69,
+   "sun_alt": -6.3,
+   "phase": 173.8,
+   "illum": 1.0,
+   "minutes": 96,
+   "ut_mid": "1900-09-08T18:45Z",
+   "fit": 0.23,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-09",
+   "date_julian": "1900-07-27",
+   "lmt_start": "19:58",
+   "lmt_mid": "21:02",
+   "lmt_end": "22:06",
+   "az": 150.2,
+   "alt": 11.54,
+   "sun_alt": -6.7,
+   "phase": 165.6,
+   "illum": 0.98,
+   "minutes": 130,
+   "ut_mid": "1900-08-09T20:19Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-19",
+   "date_julian": "1900-06-06",
+   "lmt_start": "23:58",
+   "lmt_mid": "00:48",
+   "lmt_end": "01:36",
+   "az": 113.3,
+   "alt": 11.22,
+   "sun_alt": -7.7,
+   "phase": 256.2,
+   "illum": 0.62,
+   "minutes": 100,
+   "ut_mid": "1900-06-19T00:05Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-16",
+   "date_julian": "1900-06-03",
+   "lmt_start": "23:16",
+   "lmt_mid": "00:56",
+   "lmt_end": "02:36",
+   "az": 155.9,
+   "alt": 12.65,
+   "sun_alt": -7.5,
+   "phase": 216.6,
+   "illum": 0.9,
+   "minutes": 202,
+   "ut_mid": "1900-06-16T00:13Z",
+   "fit": 0.29,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-12",
+   "date_julian": "1900-04-29",
+   "lmt_start": "20:08",
+   "lmt_mid": "21:20",
+   "lmt_end": "22:32",
+   "az": 162.4,
+   "alt": 15.04,
+   "sun_alt": -6.9,
+   "phase": 159.4,
+   "illum": 0.97,
+   "minutes": 146,
+   "ut_mid": "1900-05-12T20:37Z",
+   "fit": 0.31,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-12",
+   "date_julian": "1900-07-30",
+   "lmt_start": "20:30",
+   "lmt_mid": "21:12",
+   "lmt_end": "21:54",
+   "az": 109.7,
+   "alt": 10.5,
+   "sun_alt": -8.5,
+   "phase": 207.5,
+   "illum": 0.94,
+   "minutes": 86,
+   "ut_mid": "1900-08-12T20:29Z",
+   "fit": 0.33,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-23",
+   "date_julian": "1900-05-10",
+   "lmt_start": "01:50",
+   "lmt_mid": "02:38",
+   "lmt_end": "03:24",
+   "az": 109.8,
+   "alt": 11.15,
+   "sun_alt": -4.3,
+   "phase": 286.3,
+   "illum": 0.36,
+   "minutes": 96,
+   "ut_mid": "1900-05-23T01:55Z",
+   "fit": 0.34,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-07-12",
+   "date_julian": "1900-06-29",
+   "lmt_start": "21:22",
+   "lmt_mid": "22:54",
+   "lmt_end": "00:26",
+   "az": 158.2,
+   "alt": 11.54,
+   "sun_alt": -8.3,
+   "phase": 184.9,
+   "illum": 1.0,
+   "minutes": 186,
+   "ut_mid": "1900-07-12T22:11Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-13",
+   "date_julian": "1900-04-30",
+   "lmt_start": "20:18",
+   "lmt_mid": "21:34",
+   "lmt_end": "22:48",
+   "az": 155.2,
+   "alt": 10.3,
+   "sun_alt": -7.7,
+   "phase": 170.9,
+   "illum": 0.99,
+   "minutes": 152,
+   "ut_mid": "1900-05-13T20:51Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-19",
+   "date_julian": "1900-05-06",
+   "lmt_start": "00:50",
+   "lmt_mid": "02:12",
+   "lmt_end": "03:32",
+   "az": 157.5,
+   "alt": 10.62,
+   "sun_alt": -7.1,
+   "phase": 233.8,
+   "illum": 0.8,
+   "minutes": 164,
+   "ut_mid": "1900-05-19T01:29Z",
+   "fit": 0.4,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-07-16",
+   "date_julian": "1900-07-03",
+   "lmt_start": "22:22",
+   "lmt_mid": "23:10",
+   "lmt_end": "23:56",
+   "az": 106.1,
+   "alt": 11.27,
+   "sun_alt": -9.5,
+   "phase": 239.4,
+   "illum": 0.75,
+   "minutes": 96,
+   "ut_mid": "1900-07-16T22:27Z",
+   "fit": 0.41,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-09-09",
+   "date_julian": "1900-08-27",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:32",
+   "lmt_end": "20:12",
+   "az": 104.2,
+   "alt": 10.53,
+   "sun_alt": -7.2,
+   "phase": 188.2,
+   "illum": 0.99,
+   "minutes": 84,
+   "ut_mid": "1900-09-09T18:49Z",
+   "fit": 0.42,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-09-05",
+   "date_julian": "1900-08-23",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:36",
+   "lmt_end": "20:24",
+   "az": 162.3,
+   "alt": 12.56,
+   "sun_alt": -6.2,
+   "phase": 132.6,
+   "illum": 0.84,
+   "minutes": 98,
+   "ut_mid": "1900-09-05T18:53Z",
+   "fit": 0.43,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-08",
+   "date_julian": "1900-07-26",
+   "lmt_start": "20:00",
+   "lmt_mid": "21:06",
+   "lmt_end": "22:10",
+   "az": 164.9,
+   "alt": 11.22,
+   "sun_alt": -6.8,
+   "phase": 152.2,
+   "illum": 0.94,
+   "minutes": 132,
+   "ut_mid": "1900-08-08T20:23Z",
+   "fit": 0.44,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-15",
+   "date_julian": "1900-06-02",
+   "lmt_start": "22:56",
+   "lmt_mid": "00:20",
+   "lmt_end": "01:42",
+   "az": 161.0,
+   "alt": 10.29,
+   "sun_alt": -8.3,
+   "phase": 203.2,
+   "illum": 0.96,
+   "minutes": 168,
+   "ut_mid": "1900-06-14T23:37Z",
+   "fit": 0.45,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-20",
+   "date_julian": "1900-06-07",
+   "lmt_start": "00:14",
+   "lmt_mid": "01:00",
+   "lmt_end": "01:46",
+   "az": 102.3,
+   "alt": 11.17,
+   "sun_alt": -7.3,
+   "phase": 269.6,
+   "illum": 0.5,
+   "minutes": 94,
+   "ut_mid": "1900-06-20T00:17Z",
+   "fit": 0.47,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-07-11",
+   "date_julian": "1900-06-28",
+   "lmt_start": "20:56",
+   "lmt_mid": "22:14",
+   "lmt_end": "23:30",
+   "az": 162.6,
+   "alt": 9.46,
+   "sun_alt": -6.3,
+   "phase": 171.3,
+   "illum": 0.99,
+   "minutes": 156,
+   "ut_mid": "1900-07-11T21:31Z",
+   "fit": 0.51,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-14",
+   "date_julian": "1900-05-01",
+   "lmt_start": "21:38",
+   "lmt_mid": "22:16",
+   "lmt_end": "22:54",
+   "az": 153.9,
+   "alt": 7.47,
+   "sun_alt": -10.2,
+   "phase": 182.9,
+   "illum": 1.0,
+   "minutes": 78,
+   "ut_mid": "1900-05-14T21:33Z",
+   "fit": 0.52,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-18",
+   "date_julian": "1900-05-05",
+   "lmt_start": "00:30",
+   "lmt_mid": "01:42",
+   "lmt_end": "02:54",
+   "az": 163.5,
+   "alt": 9.23,
+   "sun_alt": -9.2,
+   "phase": 221.0,
+   "illum": 0.88,
+   "minutes": 146,
+   "ut_mid": "1900-05-18T00:59Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-24",
+   "date_julian": "1900-05-11",
+   "lmt_start": "02:06",
+   "lmt_mid": "02:46",
+   "lmt_end": "03:24",
+   "az": 97.9,
+   "alt": 10.41,
+   "sun_alt": -3.4,
+   "phase": 299.8,
+   "illum": 0.25,
+   "minutes": 80,
+   "ut_mid": "1900-05-24T02:03Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-13",
+   "date_julian": "1900-07-31",
+   "lmt_start": "20:46",
+   "lmt_mid": "21:18",
+   "lmt_end": "21:50",
+   "az": 96.8,
+   "alt": 9.35,
+   "sun_alt": -9.3,
+   "phase": 221.5,
+   "illum": 0.87,
+   "minutes": 66,
+   "ut_mid": "1900-08-13T20:35Z",
+   "fit": 0.53,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-11",
+   "date_julian": "1900-05-29",
+   "lmt_start": "20:56",
+   "lmt_mid": "21:56",
+   "lmt_end": "22:54",
+   "az": 166.7,
+   "alt": 8.89,
+   "sun_alt": -4.5,
+   "phase": 164.5,
+   "illum": 0.98,
+   "minutes": 120,
+   "ut_mid": "1900-06-11T21:13Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-13",
+   "date_julian": "1900-05-31",
+   "lmt_start": "22:26",
+   "lmt_mid": "23:36",
+   "lmt_end": "00:46",
+   "az": 164.1,
+   "alt": 8.69,
+   "sun_alt": -8.3,
+   "phase": 190.1,
+   "illum": 0.99,
+   "minutes": 142,
+   "ut_mid": "1900-06-13T22:53Z",
+   "fit": 0.57,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-07-17",
+   "date_julian": "1900-07-04",
+   "lmt_start": "22:38",
+   "lmt_mid": "23:24",
+   "lmt_end": "00:08",
+   "az": 95.3,
+   "alt": 11.09,
+   "sun_alt": -10.0,
+   "phase": 253.0,
+   "illum": 0.65,
+   "minutes": 92,
+   "ut_mid": "1900-07-17T22:41Z",
+   "fit": 0.59,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-07-10",
+   "date_julian": "1900-06-27",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:44",
+   "lmt_end": "22:32",
+   "az": 169.0,
+   "alt": 8.83,
+   "sun_alt": -4.2,
+   "phase": 158.3,
+   "illum": 0.96,
+   "minutes": 100,
+   "ut_mid": "1900-07-10T21:01Z",
+   "fit": 0.6,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-12",
+   "date_julian": "1900-05-30",
+   "lmt_start": "21:40",
+   "lmt_mid": "22:44",
+   "lmt_end": "23:48",
+   "az": 165.2,
+   "alt": 8.09,
+   "sun_alt": -7.0,
+   "phase": 177.1,
+   "illum": 1.0,
+   "minutes": 130,
+   "ut_mid": "1900-06-12T22:01Z",
+   "fit": 0.62,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-21",
+   "date_julian": "1900-06-08",
+   "lmt_start": "00:30",
+   "lmt_mid": "01:16",
+   "lmt_end": "02:00",
+   "az": 92.2,
+   "alt": 11.12,
+   "sun_alt": -6.7,
+   "phase": 283.0,
+   "illum": 0.39,
+   "minutes": 92,
+   "ut_mid": "1900-06-21T00:33Z",
+   "fit": 0.64,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-17",
+   "date_julian": "1900-05-04",
+   "lmt_start": "00:42",
+   "lmt_mid": "01:20",
+   "lmt_end": "01:58",
+   "az": 171.2,
+   "alt": 8.93,
+   "sun_alt": -10.6,
+   "phase": 208.4,
+   "illum": 0.94,
+   "minutes": 78,
+   "ut_mid": "1900-05-17T00:37Z",
+   "fit": 0.65,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-09-10",
+   "date_julian": "1900-08-28",
+   "lmt_start": "19:08",
+   "lmt_mid": "19:38",
+   "lmt_end": "20:08",
+   "az": 91.0,
+   "alt": 8.98,
+   "sun_alt": -8.3,
+   "phase": 202.5,
+   "illum": 0.96,
+   "minutes": 62,
+   "ut_mid": "1900-09-10T18:55Z",
+   "fit": 0.66,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-07",
+   "date_julian": "1900-07-25",
+   "lmt_start": "20:02",
+   "lmt_mid": "20:38",
+   "lmt_end": "21:14",
+   "az": 171.8,
+   "alt": 9.82,
+   "sun_alt": -3.8,
+   "phase": 139.0,
+   "illum": 0.88,
+   "minutes": 74,
+   "ut_mid": "1900-08-07T19:55Z",
+   "fit": 0.67,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-10",
+   "date_julian": "1900-05-28",
+   "lmt_start": "20:56",
+   "lmt_mid": "21:28",
+   "lmt_end": "22:00",
+   "az": 172.1,
+   "alt": 11.23,
+   "sun_alt": -2.7,
+   "phase": 152.4,
+   "illum": 0.94,
+   "minutes": 66,
+   "ut_mid": "1900-06-10T20:45Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-09-04",
+   "date_julian": "1900-08-22",
+   "lmt_start": "18:50",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:54",
+   "az": 172.2,
+   "alt": 11.05,
+   "sun_alt": -4.1,
+   "phase": 119.5,
+   "illum": 0.75,
+   "minutes": 66,
+   "ut_mid": "1900-09-04T18:39Z",
+   "fit": 0.7,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-07-18",
+   "date_julian": "1900-07-05",
+   "lmt_start": "23:14",
+   "lmt_mid": "23:52",
+   "lmt_end": "00:28",
+   "az": 87.7,
+   "alt": 12.15,
+   "sun_alt": -10.7,
+   "phase": 266.5,
+   "illum": 0.53,
+   "minutes": 76,
+   "ut_mid": "1900-07-18T23:09Z",
+   "fit": 0.75,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-25",
+   "date_julian": "1900-05-12",
+   "lmt_start": "02:26",
+   "lmt_mid": "02:54",
+   "lmt_end": "03:22",
+   "az": 86.0,
+   "alt": 9.06,
+   "sun_alt": -2.6,
+   "phase": 313.3,
+   "illum": 0.16,
+   "minutes": 58,
+   "ut_mid": "1900-05-25T02:11Z",
+   "fit": 0.77,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-22",
+   "date_julian": "1900-06-09",
+   "lmt_start": "01:22",
+   "lmt_mid": "01:52",
+   "lmt_end": "02:22",
+   "az": 86.3,
+   "alt": 13.02,
+   "sun_alt": -5.0,
+   "phase": 296.5,
+   "illum": 0.28,
+   "minutes": 62,
+   "ut_mid": "1900-06-22T01:09Z",
+   "fit": 0.79,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-07-09",
+   "date_julian": "1900-06-26",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:16",
+   "lmt_end": "21:36",
+   "az": 175.3,
+   "alt": 9.18,
+   "sun_alt": -1.9,
+   "phase": 145.6,
+   "illum": 0.91,
+   "minutes": 44,
+   "ut_mid": "1900-07-09T20:33Z",
+   "fit": 0.81,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-14",
+   "date_julian": "1900-08-01",
+   "lmt_start": "21:04",
+   "lmt_mid": "21:26",
+   "lmt_end": "21:46",
+   "az": 84.6,
+   "alt": 7.91,
+   "sun_alt": -10.3,
+   "phase": 235.4,
+   "illum": 0.78,
+   "minutes": 44,
+   "ut_mid": "1900-08-14T20:43Z",
+   "fit": 0.83,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-15",
+   "date_julian": "1900-05-02",
+   "lmt_start": "22:50",
+   "lmt_mid": "22:56",
+   "lmt_end": "23:02",
+   "az": 151.4,
+   "alt": 5.41,
+   "sun_alt": -11.8,
+   "phase": 195.1,
+   "illum": 0.98,
+   "minutes": 14,
+   "ut_mid": "1900-05-15T22:13Z",
+   "fit": 0.87,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-07-20",
+   "date_julian": "1900-07-07",
+   "lmt_start": "00:20",
+   "lmt_mid": "00:38",
+   "lmt_end": "00:54",
+   "az": 83.8,
+   "alt": 14.75,
+   "sun_alt": -10.6,
+   "phase": 280.0,
+   "illum": 0.41,
+   "minutes": 36,
+   "ut_mid": "1900-07-19T23:55Z",
+   "fit": 0.88,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-09",
+   "date_julian": "1900-05-27",
+   "lmt_start": "20:54",
+   "lmt_mid": "21:04",
+   "lmt_end": "21:12",
+   "az": 178.0,
+   "alt": 14.26,
+   "sun_alt": -0.8,
+   "phase": 140.6,
+   "illum": 0.89,
+   "minutes": 20,
+   "ut_mid": "1900-06-09T20:21Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-23",
+   "date_julian": "1900-08-10",
+   "lmt_start": "04:20",
+   "lmt_mid": "04:30",
+   "lmt_end": "04:40",
+   "az": 82.3,
+   "alt": 11.33,
+   "sun_alt": -1.4,
+   "phase": 337.5,
+   "illum": 0.04,
+   "minutes": 22,
+   "ut_mid": "1900-08-23T03:47Z",
+   "fit": 0.91,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-06-23",
+   "date_julian": "1900-06-10",
+   "lmt_start": "02:26",
+   "lmt_mid": "02:38",
+   "lmt_end": "02:50",
+   "az": 82.4,
+   "alt": 15.29,
+   "sun_alt": -1.9,
+   "phase": 309.9,
+   "illum": 0.18,
+   "minutes": 26,
+   "ut_mid": "1900-06-23T01:55Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-22",
+   "date_julian": "1900-08-09",
+   "lmt_start": "03:42",
+   "lmt_mid": "03:54",
+   "lmt_end": "04:04",
+   "az": 82.7,
+   "alt": 15.54,
+   "sun_alt": -5.3,
+   "phase": 325.8,
+   "illum": 0.09,
+   "minutes": 24,
+   "ut_mid": "1900-08-22T03:11Z",
+   "fit": 0.92,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-05-16",
+   "date_julian": "1900-05-03",
+   "lmt_start": "00:50",
+   "lmt_mid": "00:58",
+   "lmt_end": "01:04",
+   "az": 178.6,
+   "alt": 9.34,
+   "sun_alt": -11.7,
+   "phase": 196.1,
+   "illum": 0.98,
+   "minutes": 16,
+   "ut_mid": "1900-05-16T00:15Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-06",
+   "date_julian": "1900-07-24",
+   "lmt_start": "20:06",
+   "lmt_mid": "20:12",
+   "lmt_end": "20:18",
+   "az": 178.6,
+   "alt": 9.33,
+   "sun_alt": -0.8,
+   "phase": 126.3,
+   "illum": 0.8,
+   "minutes": 14,
+   "ut_mid": "1900-08-06T19:29Z",
+   "fit": 0.95,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-09-11",
+   "date_julian": "1900-08-29",
+   "lmt_start": "19:54",
+   "lmt_mid": "20:00",
+   "lmt_end": "20:04",
+   "az": 81.4,
+   "alt": 8.86,
+   "sun_alt": -11.3,
+   "phase": 216.8,
+   "illum": 0.9,
+   "minutes": 12,
+   "ut_mid": "1900-09-11T19:17Z",
+   "fit": 0.96,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-09-03",
+   "date_julian": "1900-08-21",
+   "lmt_start": "18:54",
+   "lmt_mid": "18:58",
+   "lmt_end": "19:00",
+   "az": 179.4,
+   "alt": 9.86,
+   "sun_alt": -0.7,
+   "phase": 106.9,
+   "illum": 0.65,
+   "minutes": 8,
+   "ut_mid": "1900-09-03T18:15Z",
+   "fit": 0.97,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-07-21",
+   "date_julian": "1900-07-08",
+   "lmt_start": "01:24",
+   "lmt_mid": "01:26",
+   "lmt_end": "01:28",
+   "az": 80.7,
+   "alt": 16.58,
+   "sun_alt": -9.3,
+   "phase": 293.2,
+   "illum": 0.3,
+   "minutes": 6,
+   "ut_mid": "1900-07-21T00:43Z",
+   "fit": 0.98,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1900-08-21",
+   "date_julian": "1900-08-08",
+   "lmt_start": "02:58",
+   "lmt_mid": "02:58",
+   "lmt_end": "02:58",
+   "az": 80.0,
+   "alt": 16.86,
+   "sun_alt": -10.8,
+   "phase": 313.8,
+   "illum": 0.15,
+   "minutes": 2,
+   "ut_mid": "1900-08-21T02:15Z",
+   "fit": 1.0,
+   "clues_for": [
+    "Title 'Sommeraften' (summer evening)"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 102,
+  "expected_by_chance": 38.21,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.38,
+ "confidence": "undatable"
+}

@@ -1,0 +1,78 @@
+{
+ "id": "wiener-total-lunar-eclipse-1931",
+ "title": "My Birthday, Total Lunar Eclipse",
+ "artist": "Karl Wiener",
+ "artist_dates": "1901-1949",
+ "year_text": "1931",
+ "museum": "Wien Museum, Vienna",
+ "inventory": "250533/1789",
+ "page_url": "https://sammlung.wienmuseum.at/en/object/42637",
+ "image": {
+  "local": "datos/img/casos/wiener-total-lunar-eclipse-1931.jpg",
+  "page": "https://sammlung.wienmuseum.at/en/object/42637",
+  "licence": "CC0",
+  "credit": "Wien Museum"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1931-09-26",
+ "headline": "26 September 1931, perhaps twenty past eight",
+ "summary": "On his birthday in 1931 Wiener drew himself at night under a red Moon, and wrote \"total lunar eclipse, Graz\" with the day. The eclipse was real and total. His Moon has a paler edge at the lower right, and that gives us the hour. The edge that has just gone into the shadow stays brighter, and it moves round the disc as the minutes pass. It was at the lower right in the first half of totality, about twenty past eight in the evening.",
+ "sky": {
+  "body": "moon",
+  "phase": "eclipsed",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Graz",
+  "country": "Austria",
+  "observer": {
+   "lat": 47.071,
+   "lon": 15.438
+  },
+  "certainty": "sure",
+  "how_identified": "Named in the inscription.",
+  "sources": [
+   {
+    "url": "https://sammlung.wienmuseum.at/en/object/42637",
+    "what_it_supports": "Title, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "What he wrote and what was there",
+ "clues": [
+  {
+   "text": "Written on the sheet: \"totale Mondesfinsternis, Graz, 26.9.1931\" and \"Mein Geburtstag\", my birthday.",
+   "source": "https://sammlung.wienmuseum.at/en/object/42637"
+  },
+  {
+   "text": "Totality over Graz ran from 20:05 to 21:31, Central European Time. The Moon climbed from 22 to 34 degrees in the south-east.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The side nearest the edge of the shadow faced 118 degrees (lower right) at 20:06, 175 (bottom) at 20:48 and 233 (lower left) at 21:30.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The day before he drew the Moon inside a coloured ring and noted the colours: \"Moon on the eve of the lunar eclipse\".",
+   "source": "https://sammlung.wienmuseum.at/en/object/42637"
+  }
+ ],
+ "weak_points": [
+  "The hour rests on a pale rim a few millimetres long. Take it as a hint."
+ ],
+ "sources": [
+  {
+   "url": "https://sammlung.wienmuseum.at/en/object/42637",
+   "what_it_supports": "Title, inscription, collection, image",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude",
+ "diagram": {
+  "file": "casos/diagramas/wiener-eclipse-1931.svg",
+  "caption": "The eclipsed Moon over Graz on 26 September 1931, computed. The paler side is the one nearest the edge of the Earth's shadow. Ringed: the moment closest to his drawing."
+ }
+}

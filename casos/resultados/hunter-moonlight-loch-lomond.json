@@ -1,0 +1,518 @@
+{
+ "id": "hunter-moonlight-loch-lomond",
+ "computed_at": "2026-12-24T19:31",
+ "constraint": {
+  "lat": 56.004,
+  "lon": -4.5789,
+  "start": "1924-05-01",
+  "end": "1924-09-30",
+  "body": "moon",
+  "az": 140,
+  "az_tol": 60,
+  "alt": [
+   5,
+   17
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -12,
+   0
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 21,
+ "n_after_clues": 21,
+ "lunations": [
+  [
+   "1924-05-17",
+   "1924-05-18",
+   "1924-05-19",
+   "1924-05-20"
+  ],
+  [
+   "1924-06-15",
+   "1924-06-16",
+   "1924-06-18",
+   "1924-06-19"
+  ],
+  [
+   "1924-07-14",
+   "1924-07-15",
+   "1924-07-16",
+   "1924-07-17",
+   "1924-07-18"
+  ],
+  [
+   "1924-08-12",
+   "1924-08-13",
+   "1924-08-14",
+   "1924-08-15",
+   "1924-08-16"
+  ],
+  [
+   "1924-09-11",
+   "1924-09-12",
+   "1924-09-13"
+  ]
+ ],
+ "runs": [
+  [
+   "1924-05-17",
+   "1924-05-20",
+   4
+  ],
+  [
+   "1924-06-15",
+   "1924-06-19",
+   4
+  ],
+  [
+   "1924-07-14",
+   "1924-07-18",
+   5
+  ],
+  [
+   "1924-08-12",
+   "1924-08-16",
+   5
+  ],
+  [
+   "1924-09-11",
+   "1924-09-13",
+   3
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1924-05-18",
+   "date_julian": "1924-05-05",
+   "lmt_start": "20:20",
+   "lmt_mid": "21:30",
+   "lmt_end": "22:38",
+   "az": 142.7,
+   "alt": 11.59,
+   "sun_alt": -7.7,
+   "phase": 180.0,
+   "illum": 1.0,
+   "minutes": 140,
+   "ut_mid": "1924-05-18T21:48Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-08-14",
+   "date_julian": "1924-08-01",
+   "lmt_start": "20:22",
+   "lmt_mid": "20:56",
+   "lmt_end": "21:28",
+   "az": 133.4,
+   "alt": 8.62,
+   "sun_alt": -8.9,
+   "phase": 180.5,
+   "illum": 1.0,
+   "minutes": 68,
+   "ut_mid": "1924-08-14T21:14Z",
+   "fit": 0.02,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-07-17",
+   "date_julian": "1924-07-04",
+   "lmt_start": "21:56",
+   "lmt_mid": "22:44",
+   "lmt_end": "23:32",
+   "az": 140.2,
+   "alt": 9.74,
+   "sun_alt": -10.4,
+   "phase": 200.0,
+   "illum": 0.97,
+   "minutes": 98,
+   "ut_mid": "1924-07-17T23:02Z",
+   "fit": 0.05,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-09-11",
+   "date_julian": "1924-08-29",
+   "lmt_start": "18:48",
+   "lmt_mid": "19:22",
+   "lmt_end": "19:56",
+   "az": 129.1,
+   "alt": 8.8,
+   "sun_alt": -7.4,
+   "phase": 161.5,
+   "illum": 0.97,
+   "minutes": 70,
+   "ut_mid": "1924-09-11T19:40Z",
+   "fit": 0.09,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-08-13",
+   "date_julian": "1924-07-31",
+   "lmt_start": "19:52",
+   "lmt_mid": "20:42",
+   "lmt_end": "21:32",
+   "az": 143.8,
+   "alt": 9.65,
+   "sun_alt": -7.1,
+   "phase": 167.1,
+   "illum": 0.99,
+   "minutes": 102,
+   "ut_mid": "1924-08-13T21:00Z",
+   "fit": 0.1,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-07-16",
+   "date_julian": "1924-07-03",
+   "lmt_start": "21:20",
+   "lmt_mid": "22:32",
+   "lmt_end": "23:42",
+   "az": 151.3,
+   "alt": 10.89,
+   "sun_alt": -9.6,
+   "phase": 186.3,
+   "illum": 1.0,
+   "minutes": 144,
+   "ut_mid": "1924-07-16T22:50Z",
+   "fit": 0.15,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-06-16",
+   "date_julian": "1924-06-03",
+   "lmt_start": "20:46",
+   "lmt_mid": "23:00",
+   "lmt_end": "01:14",
+   "az": 168.3,
+   "alt": 13.67,
+   "sun_alt": -9.0,
+   "phase": 176.8,
+   "illum": 1.0,
+   "minutes": 270,
+   "ut_mid": "1924-06-16T23:18Z",
+   "fit": 0.17,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-06-19",
+   "date_julian": "1924-06-06",
+   "lmt_start": "22:46",
+   "lmt_mid": "01:00",
+   "lmt_end": "03:14",
+   "az": 167.2,
+   "alt": 13.48,
+   "sun_alt": -9.0,
+   "phase": 206.2,
+   "illum": 0.95,
+   "minutes": 270,
+   "ut_mid": "1924-06-19T01:18Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-08-12",
+   "date_julian": "1924-07-30",
+   "lmt_start": "19:44",
+   "lmt_mid": "20:40",
+   "lmt_end": "21:34",
+   "az": 157.0,
+   "alt": 11.61,
+   "sun_alt": -6.6,
+   "phase": 153.6,
+   "illum": 0.95,
+   "minutes": 112,
+   "ut_mid": "1924-08-12T20:58Z",
+   "fit": 0.18,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-06-18",
+   "date_julian": "1924-06-05",
+   "lmt_start": "21:50",
+   "lmt_mid": "00:04",
+   "lmt_end": "02:18",
+   "az": 168.7,
+   "alt": 12.92,
+   "sun_alt": -10.0,
+   "phase": 191.7,
+   "illum": 0.99,
+   "minutes": 270,
+   "ut_mid": "1924-06-18T00:22Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-07-15",
+   "date_julian": "1924-07-02",
+   "lmt_start": "20:36",
+   "lmt_mid": "22:48",
+   "lmt_end": "01:00",
+   "az": 169.1,
+   "alt": 13.13,
+   "sun_alt": -10.2,
+   "phase": 172.6,
+   "illum": 1.0,
+   "minutes": 266,
+   "ut_mid": "1924-07-15T23:06Z",
+   "fit": 0.21,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-05-19",
+   "date_julian": "1924-05-06",
+   "lmt_start": "21:46",
+   "lmt_mid": "22:14",
+   "lmt_end": "22:42",
+   "az": 140.0,
+   "alt": 7.5,
+   "sun_alt": -10.5,
+   "phase": 194.8,
+   "illum": 0.98,
+   "minutes": 58,
+   "ut_mid": "1924-05-19T22:32Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-07-14",
+   "date_julian": "1924-07-01",
+   "lmt_start": "20:36",
+   "lmt_mid": "22:18",
+   "lmt_end": "23:58",
+   "az": 176.6,
+   "alt": 13.72,
+   "sun_alt": -8.5,
+   "phase": 158.3,
+   "illum": 0.96,
+   "minutes": 204,
+   "ut_mid": "1924-07-14T22:36Z",
+   "fit": 0.22,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-08-15",
+   "date_julian": "1924-08-02",
+   "lmt_start": "20:46",
+   "lmt_mid": "21:06",
+   "lmt_end": "21:24",
+   "az": 122.5,
+   "alt": 7.35,
+   "sun_alt": -10.2,
+   "phase": 193.6,
+   "illum": 0.99,
+   "minutes": 40,
+   "ut_mid": "1924-08-15T21:24Z",
+   "fit": 0.27,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-06-15",
+   "date_julian": "1924-06-02",
+   "lmt_start": "20:46",
+   "lmt_mid": "22:28",
+   "lmt_end": "00:10",
+   "az": 175.2,
+   "alt": 16.43,
+   "sun_alt": -7.7,
+   "phase": 162.2,
+   "illum": 0.98,
+   "minutes": 206,
+   "ut_mid": "1924-06-15T22:46Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-09-12",
+   "date_julian": "1924-08-30",
+   "lmt_start": "19:10",
+   "lmt_mid": "19:32",
+   "lmt_end": "19:54",
+   "az": 118.5,
+   "alt": 7.72,
+   "sun_alt": -9.1,
+   "phase": 174.2,
+   "illum": 1.0,
+   "minutes": 46,
+   "ut_mid": "1924-09-12T19:50Z",
+   "fit": 0.28,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-05-17",
+   "date_julian": "1924-05-04",
+   "lmt_start": "20:08",
+   "lmt_mid": "20:30",
+   "lmt_end": "20:52",
+   "az": 141.0,
+   "alt": 15.22,
+   "sun_alt": -2.4,
+   "phase": 165.1,
+   "illum": 0.98,
+   "minutes": 46,
+   "ut_mid": "1924-05-17T20:48Z",
+   "fit": 0.39,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-09-13",
+   "date_julian": "1924-08-31",
+   "lmt_start": "19:30",
+   "lmt_mid": "19:40",
+   "lmt_end": "19:50",
+   "az": 107.7,
+   "alt": 6.37,
+   "sun_alt": -10.5,
+   "phase": 186.7,
+   "illum": 1.0,
+   "minutes": 22,
+   "ut_mid": "1924-09-13T19:58Z",
+   "fit": 0.56,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-05-20",
+   "date_julian": "1924-05-07",
+   "lmt_start": "01:10",
+   "lmt_mid": "01:52",
+   "lmt_end": "02:32",
+   "az": 190.3,
+   "alt": 14.6,
+   "sun_alt": -9.7,
+   "phase": 196.9,
+   "illum": 0.98,
+   "minutes": 84,
+   "ut_mid": "1924-05-20T02:10Z",
+   "fit": 0.69,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-08-16",
+   "date_julian": "1924-08-03",
+   "lmt_start": "21:08",
+   "lmt_mid": "21:14",
+   "lmt_end": "21:20",
+   "az": 111.6,
+   "alt": 5.89,
+   "sun_alt": -11.3,
+   "phase": 206.3,
+   "illum": 0.95,
+   "minutes": 14,
+   "ut_mid": "1924-08-16T21:32Z",
+   "fit": 0.73,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1924-07-18",
+   "date_julian": "1924-07-05",
+   "lmt_start": "02:32",
+   "lmt_mid": "02:44",
+   "lmt_end": "02:54",
+   "az": 197.2,
+   "alt": 16.57,
+   "sun_alt": -5.4,
+   "phase": 202.2,
+   "illum": 0.96,
+   "minutes": 24,
+   "ut_mid": "1924-07-18T03:02Z",
+   "fit": 0.94,
+   "clues_for": [
+    "Full green foliage",
+    "First visit to Loch Lomond 1924; returned later, including summer 1931"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 20,
+  "expected_by_chance": 14.81,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.42,
+ "confidence": "undatable"
+}

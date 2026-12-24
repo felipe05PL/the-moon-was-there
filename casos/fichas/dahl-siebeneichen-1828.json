@@ -1,0 +1,109 @@
+{
+ "id": "dahl-siebeneichen-1828",
+ "wikidata": "Q22053849",
+ "title": "Schloss Siebeneichen near Meissen",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1828",
+ "museum": "National Museum of Art, Architecture and Design",
+ "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01200",
+ "image": {
+  "local": "datos/img/330/49/Q22053849.jpg",
+  "commons_file": "Johan Christian Dahl - Schloss Siebeneichen near Meissen - NG.M.01200 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_Schloss_Siebeneichen_near_Meissen_-_NG.M.01200_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "licence": "Public domain",
+  "credit": "National Museum of Art, Architecture and Design, via Wikimedia Commons"
+ },
+ "category": "published",
+ "summary": "A small oil sketch on paper: a dark hill, a castle on top, a full Moon in torn clouds. The museum dates it to the day, 29 May 1828. That night the Moon was full, 99 to 100% lit. It never climbed higher than 20 degrees in the south, as summer full Moons do, and after midnight it moved over towards the south-west.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small round white disc high above broken clouds, over the dark castle ridge.",
+  "phase": "full"
+ },
+ "source_batch": "X4",
+ "site": {
+  "place": "Elbe meadow north-east of Schloss Siebeneichen, Meissen",
+  "observer": {
+   "lat": 51.1521,
+   "lon": 13.4883,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Flat meadow in front, castle on the slope, ridge rising to the right and open low sky on the left; rough elevation-model skyline test favours the meadow north-east of the castle looking south-west (poor fit)",
+  "sources": [
+   {
+    "url": "https://api.opentopodata.org/v1/eudem25m",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   330,
+   303
+  ],
+  "target": {
+   "x": 140,
+   "y": 19
+  },
+  "horizon_y": 190,
+  "azimuth": 215,
+  "azimuth_err": 35,
+  "how": "Bearing to the castle from the meadow candidates about 180-235 deg; Moon almost above the castle",
+  "altitude": 21,
+  "altitude_err": 9
+ },
+ "window": {
+  "start": "1828-05-28",
+  "end": "1828-05-29",
+  "why": "Museum gives the exact date 29 May 1828; 28 May included in case the night ran into the dated day or it was finished next morning",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01200",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Museum date 29 May 1828",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01200",
+   "supports": {
+    "months": [
+     5
+    ],
+    "after": "1828-05-28",
+    "before": "1828-05-29"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The museum's page does not say whether the day is written on the picture.",
+  "We do not know which side of the castle he was on, so the direction cannot be checked.",
+  "In those years one night in about nine has a Moon this round."
+ ],
+ "already_dated": {
+  "by": "Nationalmuseum, Oslo",
+  "result": "29 May 1828",
+  "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01200"
+ },
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.01200",
+   "what_it_supports": "date, medium, size"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Schloss_Siebeneichen",
+   "what_it_supports": "castle position by the Elbe"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/",
+   "what_it_supports": "castle coordinates"
+  }
+ ],
+ "headline": "29 May 1828, with the Moon exactly full",
+ "artist_dates": "1788-1857",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}

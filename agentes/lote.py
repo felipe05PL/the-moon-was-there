@@ -8,13 +8,15 @@ def main(name, ids):
     for f in glob.glob(str(R / "criba/etiquetas/*.jsonl")):
         for l in open(f):
             if '"id"' in l: o = json.loads(l); E[o["id"]] = o
-    out = []; J = {r["id"]: r for f in glob.glob(str(R / "datos/museos/*.json")) for r in (lambda j: j if isinstance(j, list) else j.values())(json.load(open(f))) if isinstance(r, dict)}
+    out = []; J = {r["id"]: r for f in glob.glob(str(R / "datos/museos/*.json")) for r in (lambda j: j if isinstance(j, list) else j.values())(json.load(open(f))) if isinstance(r, dict) and "id" in r}
     e = pd.read_parquet(R / "datos/etiquetas.parquet").set_index("id"); m = R / "datos/mejor_imagen.json"; M = json.load(open(m)) if m.exists() else {}
     def pic(i):
         for w in ("1280", "500", "330"):
             f = R / f"datos/img/{w}/{i[-2:]}/{i}.jpg"
             if f.exists(): return f
         f = R / f"datos/img/m/{i}.jpg"
+        if f.exists(): return f
+        f = R / f"datos/img/pal/{i}.jpg"
         if f.exists(): return f
         if i.startswith("wa"):  # small square thumbnail kept in the WikiArt table
             k, n = i[2:].split("_"); d = pd.read_parquet(R / f"datos/wikiart/{k}.parquet", columns=["image"]); f = R / f"datos/img/500/{i[-2:]}/{i}.jpg"

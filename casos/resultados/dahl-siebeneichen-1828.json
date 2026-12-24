@@ -1,0 +1,89 @@
+{
+ "id": "dahl-siebeneichen-1828",
+ "computed_at": "2026-12-24T19:30",
+ "constraint": {
+  "lat": 51.1521,
+  "lon": 13.4883,
+  "start": "1828-05-28",
+  "end": "1828-05-29",
+  "body": "moon",
+  "az": 215,
+  "az_tol": 35,
+  "alt": [
+   12,
+   30
+  ],
+  "phase": 180,
+  "phase_tol": 28,
+  "sun_alt": [
+   -90,
+   -6
+  ],
+  "hours": null,
+  "elev": 0.0,
+  "step_min": 2
+ },
+ "measurement": null,
+ "n_sky_only": 2,
+ "n_after_clues": 2,
+ "lunations": [
+  [
+   "1828-05-28",
+   "1828-05-29"
+  ]
+ ],
+ "runs": [
+  [
+   "1828-05-28",
+   "1828-05-29",
+   2
+  ]
+ ],
+ "candidates": [
+  {
+   "date": "1828-05-28",
+   "date_julian": "1828-05-16",
+   "lmt_start": "00:00",
+   "lmt_mid": "00:52",
+   "lmt_end": "01:44",
+   "az": 212.2,
+   "alt": 17.0,
+   "sun_alt": -15.9,
+   "phase": 162.1,
+   "illum": 0.98,
+   "minutes": 106,
+   "ut_mid": "1828-05-27T23:58Z",
+   "fit": 0.24,
+   "clues_for": [
+    "Museum date 29 May 1828"
+   ],
+   "clues_against": []
+  },
+  {
+   "date": "1828-05-29",
+   "date_julian": "1828-05-17",
+   "lmt_start": "23:38",
+   "lmt_mid": "01:00",
+   "lmt_end": "02:20",
+   "az": 200.1,
+   "alt": 18.09,
+   "sun_alt": -15.4,
+   "phase": 175.4,
+   "illum": 1.0,
+   "minutes": 164,
+   "ut_mid": "1828-05-29T00:06Z",
+   "fit": 0.37,
+   "clues_for": [
+    "Museum date 29 May 1828"
+   ],
+   "clues_against": []
+  }
+ ],
+ "chance": {
+  "nights_any_azimuth": 3,
+  "expected_by_chance": 2.21,
+  "p_at_least_one": 1.0
+ },
+ "years_searched": 0.0,
+ "confidence": "shortlist"
+}

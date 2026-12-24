@@ -1,0 +1,91 @@
+{
+ "id": "trouvelot-jupiter-1880",
+ "title": "The Planet Jupiter",
+ "artist": "Étienne Léopold Trouvelot",
+ "artist_dates": "1827-1895",
+ "year_text": "1880, printed 1881",
+ "museum": "Print in The New York Public Library and other collections",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Jupiter_-_1880.jpg",
+ "image": {
+  "local": "datos/img/casos/trouvelot-jupiter-1880.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Jupiter_-_1880.jpg",
+  "commons_file": "Trouvelot - Jupiter - 1880.jpg",
+  "licence": "Public domain",
+  "credit": "Charles Scribner's Sons, 1881-82, via Wikimedia Commons"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1880-11-01",
+ "headline": "1 November 1880, 9:30 p.m.: two moons and two shadows, all in place",
+ "summary": "This is Jupiter through a telescope, upside down, as telescopes show it. The two pale discs on the left are moons, Io and Europa, passing in front of the planet. The two black spots are the shadows they throw on its clouds. They only take a few hours to cross, so together they work like a clock. We computed where all four were at the time printed on the plate. They agree to within a tenth of the planet's radius, on average, and best of all at 9:34. In the six months around that evening the four never made that pattern on any other night in Massachusetts.",
+ "sky": {
+  "body": "jupiter",
+  "phase": "-",
+  "light": "night",
+  "other_bodies": [
+   "Io",
+   "Europa"
+  ]
+ },
+ "site": {
+  "place": "Cambridge, Massachusetts (assumed)",
+  "country": "United States",
+  "observer": {
+   "lat": 42.38,
+   "lon": -71.13
+  },
+  "certainty": "assumed",
+  "how_identified": "Trouvelot lived near Boston and worked with Harvard College Observatory from 1872. The plate does not name the place.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/%C3%89tienne_L%C3%A9opold_Trouvelot",
+    "what_it_supports": "Where he lived and worked",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "What he drew and what was there",
+ "clues": [
+  {
+   "text": "Printed under the plate: \"Observed November 1, 1880, at 9h. 30m. P.M.\"",
+   "source": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Jupiter_-_1880.jpg"
+  },
+  {
+   "text": "At 9:30, counting from the centre of the disc in planet radii along the belts, Io was at 0.81, Europa at 0.66 and Io's shadow at 0.33, all to the left. Europa's shadow was at 0.16 to the right. He drew them at 0.86, 0.65, 0.46 and 0.11.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The mean misfit is 0.09 radii at 9:30 and smallest, 0.07, at 9:34.",
+   "source": "Our computation"
+  },
+  {
+   "text": "We tried every ten minutes from September 1880 to February 1881. The pattern came back once, on 29 October, by daylight in Massachusetts.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Jupiter stood 50 degrees up, almost due south.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "He drew it at the telescope to be exact, so the agreement is what one would hope for. It is not a painter's memory.",
+  "We use local time. Standard time zones came to the United States in 1883."
+ ],
+ "diagram": {
+  "file": "casos/diagramas/trouvelot-jupiter-1880.svg",
+  "caption": "Jupiter's moons and their shadows computed for 1 November 1880 at 9:30 p.m., turned upside down like the view in his telescope. Rings: where he drew them."
+ },
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Trouvelot_-_Jupiter_-_1880.jpg",
+   "what_it_supports": "Title, day and hour printed on the plate; image",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/%C3%89tienne_L%C3%A9opold_Trouvelot",
+   "what_it_supports": "Life of the artist",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude"
+}

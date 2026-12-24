@@ -1,0 +1,78 @@
+{
+ "id": "wiener-lunar-eclipse-danube-1943",
+ "title": "Lunar Eclipse at Full Moon, by the Danube",
+ "artist": "Karl Wiener",
+ "artist_dates": "1901-1949",
+ "year_text": "1943",
+ "museum": "Wien Museum, Vienna",
+ "inventory": "250533/1750",
+ "page_url": "https://sammlung.wienmuseum.at/en/object/42571",
+ "image": {
+  "local": "datos/img/casos/wiener-lunar-eclipse-danube-1943.jpg",
+  "page": "https://sammlung.wienmuseum.at/en/object/42571",
+  "licence": "CC0",
+  "credit": "Wien Museum"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1943-08-15",
+ "headline": "15 August 1943, half past nine: the bright edge is in the right place",
+ "summary": "\"Eclipse at full Moon, by the Danube, half past nine at night on Assumption Day 1943,\" Wiener wrote in the corner. The Moon he drew is dark except for a bright edge at the bottom, a little to the right. That is what the sky over Vienna showed at half past nine: the Earth's shadow covered four fifths of the disc and left just that edge. An hour earlier the light was on the right, an hour later at the lower left.",
+ "sky": {
+  "body": "moon",
+  "phase": "eclipsed",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "The Danube at Vienna",
+  "country": "Austria",
+  "observer": {
+   "lat": 48.209,
+   "lon": 16.373
+  },
+  "certainty": "probable",
+  "how_identified": "\"By the Danube\" in the inscription. We assume the stretch near Vienna.",
+  "sources": [
+   {
+    "url": "https://sammlung.wienmuseum.at/en/object/42571",
+    "what_it_supports": "Title, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "What he wrote and what was there",
+ "clues": [
+  {
+   "text": "Written at the lower right: \"Mondesfinsternis bei Vollmond - an der Donau 1/2 10 Uhr nachts zu Maria Himmelfahrt 1943\". Assumption Day is 15 August.",
+   "source": "https://sammlung.wienmuseum.at/en/object/42571"
+  },
+  {
+   "text": "At 21:30, summer time, the shadow covered 82% of the Moon's width and the bright edge faced 162 degrees. On the sheet it faces about 165 and is a fifth of the disc wide.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The Moon was 11 degrees up in the south-east.",
+   "source": "Our computation"
+  },
+  {
+   "text": "A second sheet from the same night, \"Searchlights in the lunar eclipse\", shows the same bright edge above the beams of the air defence.",
+   "source": "https://sammlung.wienmuseum.at/en/object/42571"
+  }
+ ],
+ "weak_points": [
+  "The bank of the river is not identified, so we cannot check the direction."
+ ],
+ "sources": [
+  {
+   "url": "https://sammlung.wienmuseum.at/en/object/42571",
+   "what_it_supports": "Title, inscription, collection, image",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude",
+ "diagram": {
+  "file": "casos/diagramas/wiener-eclipse-1943.svg",
+  "caption": "What the Moon looked like over Vienna on 15 August 1943, computed every half hour. Ringed: the hour he wrote on the sheet."
+ }
+}

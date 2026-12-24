@@ -1,0 +1,82 @@
+{
+ "id": "wiener-self-portrait-jupiter-saturn-1940",
+ "title": "Self-Portrait with Jupiter and Saturn",
+ "artist": "Karl Wiener",
+ "artist_dates": "1901-1949",
+ "year_text": "1940",
+ "museum": "Wien Museum, Vienna",
+ "inventory": "250533/13",
+ "page_url": "https://sammlung.wienmuseum.at/en/object/28979",
+ "image": {
+  "local": "datos/img/casos/wiener-self-portrait-jupiter-saturn-1940.jpg",
+  "page": "https://sammlung.wienmuseum.at/en/object/28979",
+  "licence": "CC0",
+  "credit": "Wien Museum"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1940-09-09",
+ "headline": "9 September 1940, two planets that met three times",
+ "summary": "Wiener drew himself in a burning red night and set two small lights above his head. He named them on the sheet: Jupiter and Saturn, 9 and 10 September 1940. That summer and winter the two planets passed each other three times. On those nights they stood only a degree and a half apart. He gives Jupiter the larger light, as he should, and the line between them leans as it did in the late evening.",
+ "sky": {
+  "body": "jupiter",
+  "phase": "-",
+  "light": "night",
+  "other_bodies": [
+   "Saturn"
+  ]
+ },
+ "site": {
+  "place": "Vienna or Graz",
+  "country": "Austria",
+  "observer": {
+   "lat": 48.209,
+   "lon": 16.373
+  },
+  "certainty": "probable",
+  "how_identified": "The sheet says \"Wien-Graz\", so he may have worked on it in both towns.",
+  "sources": [
+   {
+    "url": "https://sammlung.wienmuseum.at/en/object/28979",
+    "what_it_supports": "Title, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "What he wrote and what was there",
+ "clues": [
+  {
+   "text": "Written on the sheet: \"Selbstporträt mit Jupiter und Saturn, Wien-Graz, 9.-10.9.1940\".",
+   "source": "https://sammlung.wienmuseum.at/en/object/28979"
+  },
+  {
+   "text": "From Jupiter to Saturn: 115 degrees on the sheet. In the sky it was 113 degrees at eleven at night, summer time, and 132 by three in the morning.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The two were 1.6 degrees apart.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "Two points and one line are little to go on. This agrees with his date but would not prove it."
+ ],
+ "sources": [
+  {
+   "url": "https://sammlung.wienmuseum.at/en/object/28979",
+   "what_it_supports": "Title, inscription, collection, image",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude",
+ "real_sky": {
+  "ut": "1940-09-09T21:00Z",
+  "lat": 48.209,
+  "lon": 16.373,
+  "az": 85.2,
+  "alt": 15.4,
+  "fov": 9,
+  "ground": "land",
+  "caption": "Jupiter (left) and Saturn over Vienna on 9 September 1940 at eleven at night, summer time (22:05 by the Sun)."
+ }
+}

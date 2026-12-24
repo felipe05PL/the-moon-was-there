@@ -1,0 +1,104 @@
+{
+ "id": "ancher-sommeraften-pa-skagen-strand-en-strikk",
+ "wikidata": "Q138639207",
+ "title": "Summer Evening on Skagen Beach, a Woman Knitting",
+ "artist": "Michael Ancher",
+ "year_text": "1900",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q138639207",
+ "image": {
+  "local": "datos/img/330/07/Q138639207.jpg",
+  "commons_file": "Michael Ancher - Sommeraften på Skagen strand. En strikkende fiskerkone står på en klit og ser ud over havet - 1900.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Michael_Ancher_-_Sommeraften_på_Skagen_strand._En_strikkende_fiskerkone_står_på_en_klit_og_ser_ud_over_havet_-_1900.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A fisherman's wife knits on a Skagen dune under a small yellow disc on a summer evening in 1900. The exact beach and the shape of the Moon are too uncertain to fix a night.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Small yellow broken disc, about half filled (partly cut by a cloud streak), just above a grey-blue bank in a pale cool evening sky. No glare and no warm sky, so probably the Moon; a low veiled Sun cannot be excluded.",
+  "phase": null
+ },
+ "source_batch": "X2",
+ "site": {
+  "place": "Dunes on the east side of Skagen (Sonderstrand)",
+  "observer": {
+   "lat": 57.7259,
+   "lon": 10.609,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title says Skagen beach; a pale evening Moon over the sea points to the east-facing shore.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=S%C3%B8nderstrand,+Skagen&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   330,
+   232
+  ],
+  "target": {
+   "x": 297,
+   "y": 48
+  },
+  "horizon_y": 112,
+  "azimuth": 130,
+  "azimuth_err": 50,
+  "how": "Assumption: seaward direction of the east-side beach; no landmarks. If the disc were the Sun this would be the west beach and the figure would be wrong.",
+  "altitude": 11,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1900-05-01",
+  "end": "1900-09-15",
+  "why": "Dated 1900, titled summer evening. Assumption: painted or studied that summer.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q138639207",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Title 'Sommeraften' (summer evening)",
+   "source": "https://www.wikidata.org/wiki/Q138639207",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Phase unreadable",
+  "No landmarks; direction assumed",
+  "Ancher reused this kind of figure and composition in several years, so the sky may be a studio addition",
+  "No auction or museum record found"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q138639207",
+   "what_it_supports": "title, year, size 79 x 110 cm"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=S%C3%B8nderstrand,+Skagen&format=json",
+   "what_it_supports": "beach coordinates"
+  }
+ ],
+ "why_undatable": "A pale disc over the sea at Skagen, too soft to read its shape, and a beach with no landmark.",
+ "artist_dates": "1849-1927",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"
+}
