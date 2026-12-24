@@ -1,0 +1,86 @@
+{
+ "id": "kaafjord-aurora-little-dipper-1839",
+ "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NMK.2008.0538",
+ "image": {
+  "local": "datos/img/casos/kaafjord-aurora-little-dipper-1839.jpg",
+  "page": "https://www.nasjonalmuseet.no/en/collection/object/NMK.2008.0538",
+  "licence": "CC BY 4.0",
+  "credit": "Nasjonalmuseet, Oslo"
+ },
+ "researched_by": "Claude",
+ "title": "Aurora in the North at Kaafjord, 24 January 1839",
+ "artist": "Léon Jean-Baptiste Sabatier",
+ "artist_dates": "lithographer",
+ "year_text": "1840s, of 24 January 1839",
+ "museum": "Nasjonalmuseet, Oslo",
+ "category": "event",
+ "conf_fixed": "probable",
+ "date": "1839-01-24",
+ "headline": "24 January 1839, but probably in the morning and not in the evening",
+ "summary": "French scientists spent the winter of 1838 to 1839 near Alta, in the far north of Norway, drawing the northern lights. Their atlas prints each aurora with its day, minute and direction. This one says 24 January 1839, 7:25 in the evening, looking north. In most of the plates we found no stars we could name. Here we found nine, tiny and easy to miss. Seven of them are the Little Dipper, with the right stars bright and the right ones faint. But it is almost upside down. At 7:25 in the evening the bowl hung below the Pole Star. In the print it stands above it. Twelve hours earlier, at 7:25 in the morning, the real one stood almost as it is drawn. The simplest explanation is one wrong word under the plate: evening instead of morning.",
+ "sky": {
+  "body": "stars",
+  "phase": null,
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Kåfjord, near Alta, Norway",
+  "country": "Norway",
+  "observer": {
+   "lat": 69.95,
+   "lon": 23.03,
+   "eye_m": 10
+  },
+  "certainty": "sure",
+  "how_identified": "Printed under the plate.",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NMK.2008.0538",
+    "what_it_supports": "Caption with place, day and hour",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "Evening or morning?",
+ "clues": [
+  {
+   "text": "Caption: \"Apparence de l'aurore boréale dans le Nord, à Kaafiord (Finmark), le 24 janvier 1839, à 7h 25m du soir.\"",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NMK.2008.0538"
+  },
+  {
+   "text": "Seven stars match the Little Dipper with an average error of 2.3 degrees. The mirror image fits worse.",
+   "source": "Our computation"
+  },
+  {
+   "text": "With the sheet held level and facing anywhere between north-west and north-east, the evening sky misses the drawn stars by more than 20 degrees on average.",
+   "source": "Our computation"
+  },
+  {
+   "text": "In the morning it misses them by 2 or 3 degrees from half past five to half past eight, facing north-east. If we insist on facing north, it misses by about 6, and the best hours are the same.",
+   "source": "Our computation"
+  },
+  {
+   "text": "At 7:25 in the morning the Sun was still 12 degrees below the horizon, so faint stars could be seen. The Moon was very low in the north, below the edge of the picture.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "About one hour in eight would fit this well, so luck is possible.",
+  "The plate may have been printed on its side. Turned by a quarter, it fits the evening too. An aurora has no obvious top or bottom, so we cannot rule it out.",
+  "The best fit faces north-east, and the caption says north.",
+  "We have not found the expedition's own notes for that night.",
+  "The stars say nothing about the day. From one night to the next they move only one degree. The day is the one printed."
+ ],
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NMK.2008.0538",
+   "what_it_supports": "Image and caption",
+   "seen": "page"
+  }
+ ],
+ "diagram": {
+  "file": "casos/diagramas/kaafjord-aurora-little-dipper-1839.svg",
+  "caption": "Seven of the nine stars in the print, and the same seven in the real sky over Kåfjord on 24 January 1839. All three show the same view: facing north-east, high up, with the sheet level."
+ }
+}
