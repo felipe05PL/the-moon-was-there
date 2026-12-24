@@ -1,0 +1,107 @@
+{
+ "id": "galea-sliema-harbour-malta-by-moonlight",
+ "wikidata": "Q28018203",
+ "title": "Sliema Harbour, Malta, by Moonlight",
+ "artist": "Luigi Galea",
+ "year_text": "1891",
+ "museum": "Royal Collection",
+ "page_url": "https://col.rct.uk/collection/402076/sliema-harbour-malta-by-moonlight",
+ "image": {
+  "commons_file": "Luigi Maria Galea (1847-1917) - Sliema Harbour, Malta, by Moonlight - RCIN 402076 - Royal Collection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Luigi_Maria_Galea_(1847-1917)_-_Sliema_Harbour,_Malta,_by_Moonlight_-_RCIN_402076_-_Royal_Collection.jpg",
+  "licence": "Public domain",
+  "credit": "Royal Collection, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A moonlit view from Sliema across the water to Valletta, signed 1891. The buildings give a fairly good south-easterly direction, but nothing says which month or night was meant.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Moon glowing behind the top of a cloud bank, between the Fort St Elmo end of Valletta and the cathedral spire, with a glitter path below. Disc shape not readable in this photograph through glass.",
+  "phase": null
+ },
+ "site": {
+  "place": "Sliema / Gżira waterfront on Marsamxett Harbour, looking across to Valletta",
+  "observer": {
+   "lat": 35.908,
+   "lon": 14.504,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Catalogue says view from Sliema Harbour; order of Tigné point, harbour mouth, St Elmo and the Valletta spire fits this shore.",
+  "sources": [
+   {
+    "url": "https://col.rct.uk/collection/402076/sliema-harbour-malta-by-moonlight",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   328
+  ],
+  "target": {
+   "x": 270,
+   "y": 141
+  },
+  "horizon_y": 184,
+  "azimuth": 125,
+  "azimuth_err": 15,
+  "how": "Moon lies between the St Elmo tower and St Paul's spire in the picture; bearings of these from plausible points on the Sliema/Gżira shore give about 113-135 degrees.",
+  "altitude": 7,
+  "altitude_err": 4,
+  "landmarks": [
+   {
+    "name": "Point at left, taken as Fort Tigné",
+    "x": 103,
+    "lat": 35.90662,
+    "lon": 14.51331,
+    "source": "https://nominatim.openstreetmap.org/search?q=Fort+Tign%C3%A9+Sliema&format=json"
+   },
+   {
+    "name": "Church tower at the Fort St Elmo end of Valletta",
+    "x": 217,
+    "lat": 35.90198,
+    "lon": 14.51881,
+    "source": "https://nominatim.openstreetmap.org/search?q=Fort+Saint+Elmo+Valletta&format=json"
+   },
+   {
+    "name": "Spire of St Paul's Pro-Cathedral",
+    "x": 326,
+    "lat": 35.90033,
+    "lon": 14.51153,
+    "source": "https://en.wikipedia.org/wiki/St_Paul%27s_Pro-Cathedral,_Valletta"
+   }
+  ]
+ },
+ "window": {
+  "start": "1891-01-01",
+  "end": "1891-12-31",
+  "why": "Signed and dated 1891; no document narrows it, and the composition may have been painted earlier or repeated in the studio (assumption).",
+  "sources": [
+   {
+    "url": "https://col.rct.uk/collection/402076/sliema-harbour-malta-by-moonlight",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "Photograph is framed, small and has glass reflections",
+  "Season unknown",
+  "Painter produced harbour views repeatedly; may not record a real night",
+  "Left point and St Elmo tower identification are assumptions"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://col.rct.uk/collection/402076/sliema-harbour-malta-by-moonlight",
+   "what_it_supports": "date 1891, view from Sliema Harbour (seen in search result; direct fetch refused)"
+  }
+ ],
+ "why_undatable": "We know the harbour and the direction. But the Moon passes there every month, and 1891 has 46 nights that fit.",
+ "artist_dates": "1847-1916",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

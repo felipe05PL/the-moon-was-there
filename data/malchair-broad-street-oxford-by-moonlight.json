@@ -1,0 +1,115 @@
+{
+ "id": "malchair-broad-street-oxford-by-moonlight",
+ "wikidata": null,
+ "title": "Broad Street, Oxford, by Moonlight",
+ "artist": "John Baptist Malchair",
+ "year_text": "late 18th century",
+ "museum": "Victoria and Albert Museum",
+ "page_url": "https://collections.vam.ac.uk/item/O113467",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Malchair shows a low Moon at the eastern end of Broad Street in Oxford. The geometry is good, but no date is recorded for the sheet.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Soft yellow disc low in a pale glow; title is a popular title. A low Sun in haze cannot be fully excluded.",
+  "phase": null
+ },
+ "site": {
+  "place": "Broad Street, Oxford, western part near Balliol, looking east",
+  "observer": {
+   "lat": 51.7544,
+   "lon": -1.2572,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Colonnaded portico with a cupola behind it on the right: Clarendon Building and Sheldonian on the south side, seen looking east",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   562
+  ],
+  "target": {
+   "x": 440,
+   "y": 279
+  },
+  "horizon_y": 340,
+  "azimuth": 73,
+  "azimuth_err": 12,
+  "how": "Street axis about 74-80 deg; Moon left of the axis, about 10-17 deg left of the two landmarks",
+  "altitude": 6,
+  "altitude_err": 3,
+  "landmarks_used": [
+   {
+    "name": "Clarendon Building north portico (identification assumed)",
+    "x": 570,
+    "lat": 51.75463,
+    "lon": -1.25455,
+    "source": "https://www.openstreetmap.org/way/29387139"
+   },
+   {
+    "name": "Sheldonian Theatre cupola",
+    "x": 630,
+    "lat": 51.7543,
+    "lon": -1.2551,
+    "source": "https://www.openstreetmap.org/way/27582068"
+   }
+  ]
+ },
+ "window": {
+  "start": "1760-01-01",
+  "end": "1797-12-31",
+  "why": "Malchair settled in Oxford in 1760; his sight failed in the 1790s (sources say from 1792). No date on the V&A record",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/John_Malchair",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://api.vam.ac.uk/v2/object/O113467",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "V&A record gives only 'late 18th century' and no inscription; the back of the sheet should be checked",
+   "source": "https://api.vam.ac.uk/v2/object/O113467",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No date or inscription found: window of decades",
+  "Buildings are very hazy",
+  "Malchair often dated sheets; verso text would change the verdict"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://api.vam.ac.uk/v2/object/O113467",
+   "what_it_supports": "record, no inscription listed"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/John_Malchair",
+   "what_it_supports": "life in Oxford (seen in search results)"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/27582068",
+   "what_it_supports": "Sheldonian position"
+  }
+ ],
+ "why_undatable": "One of the best directions we have: straight down Broad Street, good to 12 degrees. But the sheet has no date, and he lived in Oxford for more than thirty years.",
+ "artist_dates": "1730-1812",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

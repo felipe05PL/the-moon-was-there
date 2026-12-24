@@ -1,0 +1,94 @@
+{
+ "id": "takahashi-junks-in-inatori-bay",
+ "wikidata": null,
+ "title": "Junks in Inatori Bay",
+ "artist": "Shotei Takahashi",
+ "year_text": "1926",
+ "museum": "LACMA holds an impression",
+ "page_url": "https://collections.lacma.org/object/102900",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "A young crescent Moon hangs over moored junks at Inatori on the Izu peninsula. It is a woodblock design with no recorded month or observation, so it cannot be dated.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Thin crescent, bright limb on the right and below, in a blue dusk sky over an orange horizon. The given image is squashed to a square; the print is about 24.1 x 36.4 cm. body_px and horizon_px are in the squashed 256 x 256 image: stretch x by 1.51 relative to y.",
+  "phase": "crescent_waxing"
+ },
+ "site": {
+  "place": "Inatori, Higashiizu, Shizuoka, off the harbour",
+  "observer": {
+   "lat": 34.7732,
+   "lon": 139.0417,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; approximate coordinate, exact spot unknown.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Inatori+port,+Higashiizu&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 148,
+   "y": 48
+  },
+  "horizon_y": 148,
+  "azimuth": 240,
+  "azimuth_err": 45,
+  "how": "Assumption: an evening crescent over an afterglow means roughly south-west to west; at Inatori the open sea on the left and cliff on the right would fit a view south-west along the coast.",
+  "altitude": 14,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1900-01-01",
+  "end": "1926-12-31",
+  "why": "Design dated 1926. No document found for when, or whether, the artist saw this at Inatori.",
+  "sources": [
+   {
+    "url": "https://collections.lacma.org/object/102900",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Print design dated 1926",
+   "source": "https://collections.lacma.org/object/102900",
+   "supports": {
+    "before": "1926-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Commercial woodblock design, likely composed",
+  "No observation date or month; no year of any visit",
+  "Direction assumed from the light"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collections.lacma.org/object/102900",
+   "what_it_supports": "title, 1926, size, description"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Inatori+port,+Higashiizu&format=json",
+   "what_it_supports": "place"
+  }
+ ],
+ "why_undatable": "A woodblock print of 1926, designed in the studio. The bay is real, but no source says when he sat there.",
+ "artist_dates": "1871-1945",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

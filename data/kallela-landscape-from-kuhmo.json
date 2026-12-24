@@ -1,0 +1,110 @@
+{
+ "id": "kallela-landscape-from-kuhmo",
+ "wikidata": "Q25933462",
+ "title": "Landscape from Kuhmo",
+ "artist": "Akseli Gallen-Kallela",
+ "year_text": "1890",
+ "museum": "Gösta Serlachius Fine Arts Foundation",
+ "page_url": "https://www.wikidata.org/wiki/Q25933462",
+ "image": {
+  "commons_file": "Akseli Gallen-Kallela - Landscape in Kuhmo - Gösta Serlachius Fine Arts Foundation.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Landscape_in_Kuhmo_-_Gösta_Serlachius_Fine_Arts_Foundation.jpg",
+  "licence": "Public domain",
+  "credit": "Gösta Serlachius Fine Arts Foundation, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Gallen-Kallela painted this lake view during his honeymoon summer in Kuhmo in 1890. The exact shore is not known, so the direction of the Moon is only a rough guess.",
+ "sky": {
+  "body": "moon",
+  "light": "sunset",
+  "why_phase": "Small pale yellow disc in a pink sky with a long reflection. The forest is lit golden as by a low Sun behind the painter, so the disc should be the Moon opposite the Sun (inference from the image). A low Sun cannot be fully excluded at 330 px.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Kuhmo, lake shore (Lammasjärvi or Lentua); exact lake not identified",
+  "observer": {
+   "lat": 64.107,
+   "lon": 29.629,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title says Kuhmo. The couple lodged first at Kuhmoniemi parsonage, later at Lapinsalmi croft on Lake Lentua. Coordinates are the Lammasjärvi centroid.",
+  "sources": [
+   {
+    "url": "https://www.kaleva.fi/matkalla-ainon-maisemissa/2224068",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   330,
+   140
+  ],
+  "target": {
+   "x": 132,
+   "y": 8
+  },
+  "horizon_y": 63,
+  "azimuth": 140,
+  "azimuth_err": 60,
+  "how": "Assumption only: a Moon facing sunlit forest at a northern summer evening lies roughly south-east. No landmark.",
+  "altitude": 11,
+  "altitude_err": 6
+ },
+ "window": {
+  "start": "1890-05-24",
+  "end": "1890-09-10",
+  "why": "Married in Helsinki on 20 May 1890 and left the same day for Kuhmo via Viipuri. Arrival and departure days not found; the end date is an assumption.",
+  "sources": [
+   {
+    "url": "https://www.kaleva.fi/matkalla-ainon-maisemissa/2224068",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Full summer foliage, open water, no snow",
+   "source": null,
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Stay began after 20 May 1890; later in the summer about two weeks in Russian Karelia",
+   "source": "https://www.kaleva.fi/matkalla-ainon-maisemissa/2224068",
+   "supports": {
+    "after": "1890-05-20"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Lake and viewpoint not identified",
+  "Direction inferred from lighting, not measured",
+  "Image is only 330x140 px",
+  "Departure date from Kuhmo not documented"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.kaleva.fi/matkalla-ainon-maisemissa/2224068",
+   "what_it_supports": "1890 itinerary"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q25933462",
+   "what_it_supports": "identification, catalogue code 12/90"
+  }
+ ],
+ "why_undatable": "A summer Moon over a lake in Kuhmo. The parish has hundreds of lakes and we could not name this one.",
+ "artist_dates": "1865-1931",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

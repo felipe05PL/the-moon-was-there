@@ -1,0 +1,117 @@
+{
+ "id": "117576182-ansicht-von-schloss-lohmen-im-mondsche",
+ "wikidata": null,
+ "title": "Schloss Lohmen by Moonlight",
+ "artist": "https://d-nb.info/gnd/117576182",
+ "year_text": "",
+ "museum": "The Albertina Museum",
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "A full Moon lights the river below Schloss Lohmen in Saxony, seen apparently looking west. The sheet is undated, so the night cannot be narrowed beyond the artist's lifetime.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "White disc with halo among clouds, reflected in the river.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Wesenitz bank just east (upstream) of Schloss Lohmen, looking west",
+  "observer": {
+   "lat": 50.99065,
+   "lon": 13.99545,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Castle on its rock on the left (south) and bridge ahead on the right fit the OSM river and Mühlsdorfer Straße bridge west of the castle",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/553833499",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   866
+  ],
+  "target": {
+   "x": 877,
+   "y": 321
+  },
+  "horizon_y": 575,
+  "azimuth": 280,
+  "azimuth_err": 20,
+  "how": "Bearing observer to bridge about 278 deg; Moon just right of the bridge",
+  "altitude": 17,
+  "altitude_err": 7,
+  "landmarks": [
+   {
+    "name": "Schloss Lohmen, corner oriel",
+    "x": 500,
+    "lat": 50.9902,
+    "lon": 13.9942,
+    "source": "https://www.openstreetmap.org/way/525153011"
+   },
+   {
+    "name": "Wesenitz bridge (modern road bridge at the same crossing, assumption)",
+    "x": 840,
+    "lat": 50.99091,
+    "lon": 13.99218,
+    "source": "https://www.openstreetmap.org/"
+   }
+  ]
+ },
+ "window": {
+  "start": "1790-01-01",
+  "end": "1824-03-08",
+  "why": "Undated; only limit is the artist's working life (died 8 March 1824). Start is an assumption",
+  "sources": [
+   {
+    "url": "https://lobid.org/gnd/117576182.json",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No date: window of over 30 years",
+  "Castle facade is lit although the Moon is in front of the viewer, so the light is partly invented",
+  "A mirrored composition would reverse the direction"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://lobid.org/gnd/117576182.json",
+   "what_it_supports": "artist and death date"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/553833499",
+   "what_it_supports": "castle position"
+  }
+ ],
+ "why_undatable": "The castle on the Wesenitz is easy to find. The year is not written anywhere.",
+ "artist_dates": "",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

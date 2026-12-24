@@ -1,0 +1,129 @@
+{
+ "id": "131789422-sarmingstein-an-der-donau-im-mondschei",
+ "wikidata": null,
+ "title": "Sarmingstein on the Danube by Moonlight",
+ "artist": "https://d-nb.info/gnd/131789422",
+ "year_text": "",
+ "museum": "The Albertina Museum",
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "A full Moon hangs over the Danube hills beside the old round tower of Sarmingstein, looking upstream to the west. The watercolour is undated, leaving about three decades of possible nights.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Pale yellow disc just above the wooded ridge; lit windows.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "East end of Sarmingstein on the north bank of the Danube, looking upstream",
+  "observer": {
+   "lat": 48.231,
+   "lon": 14.9424,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Round toll tower above the village on the right and the Danube on the left: on the north bank this is only possible looking upstream (west)",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/130554470",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   836
+  ],
+  "target": {
+   "x": 600,
+   "y": 311
+  },
+  "horizon_y": 495,
+  "azimuth": 288,
+  "azimuth_err": 12,
+  "how": "Distant village bears about 275 deg; Moon about 340 px right of it, focal length about 1100 px from the tower bearing",
+  "altitude": 10,
+  "altitude_err": 5,
+  "landmarks": [
+   {
+    "name": "Mautturm Sarmingstein (cut to about half height 1905-08)",
+    "x": 887,
+    "lat": 48.23197,
+    "lon": 14.93984,
+    "source": "https://www.openstreetmap.org/way/130554470"
+   },
+   {
+    "name": "Distant houses upstream, taken as St. Nikola/Struden (assumption)",
+    "x": 270,
+    "lat": 48.23325,
+    "lon": 14.90571,
+    "source": "https://nominatim.openstreetmap.org/"
+   }
+  ]
+ },
+ "window": {
+  "start": "1828-01-01",
+  "end": "1857-09-30",
+  "why": "Welker lived in Rome 1821-28 and then settled in Vienna; died 30 September 1857. No date for the sheet",
+  "sources": [
+   {
+    "url": "https://austria-forum.org/af/AustriaWiki/Ernst_Welker",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in leaf, green slopes",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Vienna residence after 1828",
+   "source": "https://austria-forum.org/af/AustriaWiki/Ernst_Welker",
+   "supports": {
+    "after": "1828-01-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No date",
+  "Start of window assumes the view was made after his return from Rome; he was in Austria earlier too (1817-19)",
+  "Finished topographic sheet; the Moon may be added"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.openstreetmap.org/way/130554470",
+   "what_it_supports": "tower position"
+  },
+  {
+   "url": "https://dewiki.de/Lexikon/Turmruine_Sarmingstein",
+   "what_it_supports": "tower history (seen in search results)"
+  },
+  {
+   "url": "https://austria-forum.org/af/AustriaWiki/Ernst_Welker",
+   "what_it_supports": "biography"
+  }
+ ],
+ "why_undatable": "The round toll tower still stands on the Danube, and the direction is good to 12 degrees. The sheet has no year.",
+ "artist_dates": "",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

@@ -1,0 +1,85 @@
+{
+ "id": "wiener-venus-or-jupiter-1942",
+ "title": "Moon (Constellation, 4 September 1942, 5 a.m.)",
+ "artist": "Karl Wiener",
+ "artist_dates": "1901-1949",
+ "year_text": "1942",
+ "museum": "Wien Museum, Vienna",
+ "inventory": "250533/2147",
+ "page_url": "https://sammlung.wienmuseum.at/en/object/43483",
+ "image": {
+  "page": "https://sammlung.wienmuseum.at/en/object/43483",
+  "licence": "CC0",
+  "credit": "Wien Museum"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1942-09-04",
+ "headline": "4 September 1942, 5 a.m. \"Venus or Jupiter?\" It was Jupiter",
+ "summary": "Before dawn Karl Wiener drew the sky above the roofs and wrote the hour on the sheet: 4 September 1942, 5 a.m. Next to one bright point he left a question: \"Venus or Jupiter?\" We can answer it. It was Jupiter. Venus had only just risen, far down on the left. The seven dots on the right are Orion, and they are so well placed that the constellation works as a clock. Its tilt says five in the morning, just as he wrote.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent",
+  "light": "before dawn",
+  "other_bodies": [
+   "Jupiter",
+   "Orion"
+  ]
+ },
+ "site": {
+  "place": "Vienna (assumed)",
+  "country": "Austria",
+  "observer": {
+   "lat": 48.209,
+   "lon": 16.373
+  },
+  "certainty": "assumed",
+  "how_identified": "A sketch of roofs and chimneys, not identified. The artist lived in Vienna.",
+  "sources": [
+   {
+    "url": "https://sammlung.wienmuseum.at/en/object/43483",
+    "what_it_supports": "Title, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "What he wrote and what was there",
+ "clues": [
+  {
+   "text": "Written on the sheet: \"Konstellation 4.9.1942 um 5 Uhr früh\", and beside the bright point \"Venus oder Jupiter?\". Top right: \"Orion feine Pünktchen\", Orion fine dots.",
+   "source": "https://sammlung.wienmuseum.at/en/object/43483"
+  },
+  {
+   "text": "From the Moon to the bright point he drew a line down to the left, at 249 degrees. The real direction to Jupiter was 246 degrees.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Venus was only 4 degrees above the horizon and 55 degrees from the Moon.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The seven dots of Orion match the real stars to 0.7 degrees on average. The figure leans as it did at five o'clock summer time. A quarter of an hour either way would also fit.",
+   "source": "Our computation"
+  },
+  {
+   "text": "He pulled Jupiter in towards the Moon, by about 14 degrees, perhaps to fit it on the paper.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "We had read the hour before we measured the tilt. The dots themselves were picked by a program, as the darkest marks on the sheet.",
+  "The sheet does not name the place. We assume Vienna. A town elsewhere in eastern Austria would change the numbers very little."
+ ],
+ "sources": [
+  {
+   "url": "https://sammlung.wienmuseum.at/en/object/43483",
+   "what_it_supports": "Title, inscription, collection, image",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude",
+ "diagram": {
+  "caption": "The real sky over Vienna on 4 September 1942 at five in the morning, summer time, laid over the drawing. White: the stars, the Moon and Jupiter. Rings: his pencil marks. Orion sets the scale."
+ },
+ "res": null
+}

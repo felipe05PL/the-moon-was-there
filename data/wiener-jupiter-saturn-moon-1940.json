@@ -1,0 +1,89 @@
+{
+ "id": "wiener-jupiter-saturn-moon-1940",
+ "title": "Jupiter, Saturn and Moon Constellation",
+ "artist": "Karl Wiener",
+ "artist_dates": "1901-1949",
+ "year_text": "1940-41",
+ "museum": "Wien Museum, Vienna",
+ "inventory": "250533/1656",
+ "page_url": "https://sammlung.wienmuseum.at/en/object/42129",
+ "image": {
+  "page": "https://sammlung.wienmuseum.at/en/object/42129",
+  "licence": "CC0",
+  "credit": "Wien Museum. Detail"
+ },
+ "category": "event",
+ "conf_fixed": "probable",
+ "date": "1940-09-21",
+ "headline": "21 September 1940, a night after the date he wrote",
+ "summary": "Under this picture Wiener lettered: \"Jupiter-Saturn-Moon constellation of 20 September 1940 at 1:15 in the morning.\" He put the Moon right below the two planets. At 1:15 on the 20th it was not there yet: it stood 12 degrees to the right. A day later, at the same hour, it was exactly where he drew it. He was probably still counting the night of the 20th, though the calendar had already turned to the 21st.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "other_bodies": [
+   "Jupiter",
+   "Saturn"
+  ]
+ },
+ "site": {
+  "place": "Vienna (assumed)",
+  "country": "Austria",
+  "observer": {
+   "lat": 48.209,
+   "lon": 16.373
+  },
+  "certainty": "assumed",
+  "how_identified": "The tower is a fantasy. The artist lived in Vienna.",
+  "sources": [
+   {
+    "url": "https://sammlung.wienmuseum.at/en/object/42129",
+    "what_it_supports": "Title, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "How we know the night",
+ "clues": [
+  {
+   "text": "Lettered at the foot: \"Jupiter-Saturn-Mond Konstellation vom 20.9.1940 um 1.15 Uhr früh\".",
+   "source": "https://sammlung.wienmuseum.at/en/object/42129"
+  },
+  {
+   "text": "On the sheet, from the Moon: Jupiter towards 333 degrees (up, to the left) and Saturn towards 35 (up, to the right).",
+   "source": "Our computation"
+  },
+  {
+   "text": "In the sky at 1:15 on 21 September: Jupiter towards 343 degrees, Saturn towards 27, both within about 2 degrees of the Moon.",
+   "source": "Our computation"
+  },
+  {
+   "text": "At 1:15 on 20 September: both almost level with the Moon, 11 and 12 degrees to its left.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "He drew a full Moon. The real one was four days past full and 84% lit.",
+  "We show only the sky, the upper part of the sheet.",
+  "The sheet does not name the place. We assume Vienna. A town elsewhere in eastern Austria would change the numbers very little."
+ ],
+ "sources": [
+  {
+   "url": "https://sammlung.wienmuseum.at/en/object/42129",
+   "what_it_supports": "Title, inscription, collection, image",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "Claude",
+ "real_sky": {
+  "ut": "1940-09-20T23:15Z",
+  "lat": 48.209,
+  "lon": 16.373,
+  "az": 124,
+  "alt": 43,
+  "fov": 14,
+  "ground": "land",
+  "caption": "The real sky over Vienna at a quarter past one, summer time, on 21 September 1940 (0:20 by the Sun). Jupiter is the brighter planet, on the left, and Saturn is on the right."
+ },
+ "res": null
+}

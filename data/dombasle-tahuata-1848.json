@@ -1,0 +1,91 @@
+{
+ "id": "dombasle-tahuata-1848",
+ "title": "Island of Tahuata",
+ "artist": "Adèle de Dombasle",
+ "artist_dates": "1819-1901",
+ "year_text": "1848",
+ "museum": "Musée des explorations du monde, Cannes",
+ "inventory": "2021.1.13",
+ "page_url": "https://pop.culture.gouv.fr/notice/joconde/M0872008552",
+ "image": {
+  "page": "https://pop.culture.gouv.fr/notice/joconde/M0872008552",
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "event",
+ "conf_fixed": "probable",
+ "date": "1848-08-26",
+ "headline": "26 August 1848, not the 27th, and closer to five than to three",
+ "summary": "Adèle de Dombasle drew the island of Tahuata, in the Marquesas, as a dark shape on the sea. Above it hang a very thin Moon and one star. On the back she wrote: \"Seen at 3 in the night, the 26th or 27th of August 1848.\" She was not sure, but the sky is. At three the Moon had not risen on either night. On the 26th it came up at about 4:25, thin and low, lit from below on the right, and beside it, a little lower to the left, stood Jupiter. That is the star she drew. A day later Jupiter was above the Moon, and a day earlier far below it. She must have been wrong about the hour by some two hours.",
+ "sky": {
+  "body": "moon",
+  "phase": "crescent",
+  "light": "before dawn",
+  "other_bodies": [
+   "Jupiter"
+  ]
+ },
+ "site": {
+  "place": "At sea, off Tahuata, Marquesas Islands",
+  "country": "French Polynesia",
+  "observer": {
+   "lat": -9.95,
+   "lon": -139.18
+  },
+  "certainty": "probable",
+  "how_identified": "Named on the back of the sheet. She looked at the island from the sea. The Moon rose in the east-north-east, so the ship was on the western side. The exact position is ours.",
+  "sources": [
+   {
+    "url": "https://pop.culture.gouv.fr/notice/joconde/M0872008552",
+    "what_it_supports": "Title, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "clues_title": "How we know the night",
+ "clues": [
+  {
+   "text": "On the back: \"Ile de Tahuata (Iles Marquises) Vue à 3h de la nuit le 26 ou 27 août 1848 (pointe Est)\".",
+   "source": "https://pop.culture.gouv.fr/notice/joconde/M0872008552"
+  },
+  {
+   "text": "Drawn: a thin crescent with its bright side facing 150 degrees (lower right), and a star towards 252 degrees from it (left, slightly down).",
+   "source": "Our computation"
+  },
+  {
+   "text": "Real sky on 26 August at 5:10, local time: Moon 10 degrees up and 5% lit, bright side facing 158. Jupiter 4 degrees away, towards 223 (lower left).",
+   "source": "Our computation"
+  },
+  {
+   "text": "On 27 August Jupiter was 12 degrees away, above the Moon to the left. On the 25th it was 15 degrees straight below.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Another of her sheets shows the neighbouring island of Fatu Hiva \"at 9 in the evening on 25 August 1848\". Reaching Tahuata before dawn on the 26th fits.",
+   "source": "https://pop.culture.gouv.fr/notice/joconde/M0872008559"
+  }
+ ],
+ "weak_points": [
+  "Her hour does not fit. Our reading only works about two hours later than the one she wrote.",
+  "She drew the star almost level with the Moon. Jupiter was clearly lower.",
+  "She wrote the note on the back, perhaps later."
+ ],
+ "sources": [
+  {
+   "url": "https://pop.culture.gouv.fr/notice/joconde/M0872008552",
+   "what_it_supports": "Title, inscription, description, collection, image",
+   "seen": "page"
+  }
+ ],
+ "real_sky": {
+  "ut": "1848-08-26T14:27Z",
+  "lat": -9.95,
+  "lon": -139.18,
+  "az": 72.5,
+  "alt": 11,
+  "fov": 34,
+  "ground": "water",
+  "caption": "The real sky off Tahuata on 26 August 1848, about ten past five in the morning: the thin Moon and Jupiter, low in the east-north-east."
+ },
+ "researched_by": "Claude",
+ "res": null
+}

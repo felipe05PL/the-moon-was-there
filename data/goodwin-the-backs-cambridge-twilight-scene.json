@@ -1,0 +1,128 @@
+{
+ "id": "goodwin-the-backs-cambridge-twilight-scene",
+ "wikidata": null,
+ "title": "The Backs, Cambridge: Twilight Scene",
+ "artist": "Goodwin, Albert",
+ "year_text": "1908",
+ "museum": "Victoria and Albert Museum",
+ "page_url": "https://collections.vam.ac.uk/item/O1070532",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Goodwin shows the Moon at dusk over Cambridge's Backs, with Clare Bridge and King's College Chapel. It is dated 1908 and looks roughly south-east.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Small white irregular disc high in a blue evening sky; reflection in the river. Shape too small to read the phase reliably.",
+  "phase": null
+ },
+ "site": {
+  "place": "West bank of the Cam north of Clare Bridge, near Garret Hostel Lane bridge, looking south-south-east",
+  "observer": {
+   "lat": 52.2056,
+   "lon": 0.1138,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Arched Clare Bridge with ball finials at right, long classical range with lit windows (Clare College) in the middle, King's College Chapel turrets behind on the left",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/570077176",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   572
+  ],
+  "target": {
+   "x": 308,
+   "y": 20
+  },
+  "horizon_y": 310,
+  "azimuth": 115,
+  "azimuth_err": 12,
+  "how": "Moon just left of the chapel turrets, which bear about 115-123 deg from the bank; pink afterglow to the right (south-west) agrees",
+  "altitude": 20,
+  "altitude_err": 10,
+  "landmarks_used": [
+   {
+    "name": "King's College Chapel turrets",
+    "x": 335,
+    "lat": 52.20478,
+    "lon": 0.11654,
+    "source": "https://www.openstreetmap.org/way/164848633"
+   },
+   {
+    "name": "Clare College west range (assumption)",
+    "x": 450,
+    "lat": 52.2052,
+    "lon": 0.1146,
+    "source": "https://www.openstreetmap.org/way/139308034"
+   },
+   {
+    "name": "Clare Bridge",
+    "x": 750,
+    "lat": 52.205,
+    "lon": 0.11404,
+    "source": "https://www.openstreetmap.org/way/570077176"
+   }
+  ]
+ },
+ "window": {
+  "start": "1908-01-01",
+  "end": "1908-12-31",
+  "why": "Signed and dated 1908",
+  "sources": [
+   {
+    "url": "https://api.vam.ac.uk/v2/object/O1070532",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Mostly bare trees with yellow-green sprays: early spring or late autumn",
+   "source": null,
+   "supports": {
+    "months": [
+     2,
+     3,
+     4,
+     10,
+     11
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Signed 1908",
+   "source": "https://api.vam.ac.uk/v2/object/O1070532",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Only the year is known and he may have worked from earlier sketches",
+  "Season is a reading of the foliage, so months are a soft clue",
+  "Buildings are veiled by trees; the V&A calls it a view of King's College"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://api.vam.ac.uk/v2/object/O1070532",
+   "what_it_supports": "date 1908, King's College, twilight"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/570077176",
+   "what_it_supports": "Clare Bridge position"
+  }
+ ],
+ "why_undatable": "Clare Bridge and King's College Chapel fix the direction. The year is 1908, but we cannot tell spring from autumn in the trees, and fifteen dates fit.",
+ "artist_dates": "1845-1932",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

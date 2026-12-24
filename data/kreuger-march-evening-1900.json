@@ -1,0 +1,401 @@
+{
+ "id": "kreuger-march-evening-1900",
+ "wikidata": "Q18574265",
+ "title": "March Evening",
+ "artist": "Nils Kreuger",
+ "year_text": "1900",
+ "museum": "Nationalmuseum, Stockholm (NM 1555 verso)",
+ "page_url": "https://digitaltmuseum.org/021046508357",
+ "image": {
+  "commons_file": "March Evening (Nils Kreuger) - Nationalmuseum - 18559.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:March_Evening_(Nils_Kreuger)_-_Nationalmuseum_-_18559.tif",
+  "licence": "Public domain",
+  "credit": "Nationalmuseum, Stockholm (NM 1555 verso), via Wikimedia Commons"
+ },
+ "category": "shortlist",
+ "summary": "A March evening in Stockholm. The lamps are lit, people cross the Norrbro bridge, and a thin young Moon hangs over the last yellow light. Kreuger signed the canvas in 1900 and the Nationalmuseum bought it that same year. If he saw this Moon that March, it was between the 2nd and the 4th. He also sketched the bridge in 1899, so 13 and 14 March 1899 stay on the list. The evening that fits best is 3 March 1900, with the Moon 21 degrees up and 7% lit.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Thin crescent, bright limb lower right, in a clear deep blue sky above a yellow-green afterglow; clearly the Moon.",
+  "phase": "crescent_waxing"
+ },
+ "site": {
+  "place": "By the Norrbro bridge, Stockholm",
+  "observer": {
+   "lat": 59.328,
+   "lon": 18.0709,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Bukowskis names Norrbro. The bridge is seen square-on from its eastern side. We could not settle which bank he stood on, but it does not matter: the bridge is straight and the direction is the same from both.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q18574265",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   330,
+   367
+  ],
+  "target": {
+   "x": 146,
+   "y": 29
+  },
+  "horizon_y": 150,
+  "azimuth": 240,
+  "azimuth_err": 20,
+  "how": "The bridge is Norrbro. It runs on a bearing of 150 degrees and the painting shows it square-on, so the view is towards 240 degrees, west-south-west. The Moon is just left of the middle.",
+  "altitude": 20,
+  "altitude_err": 6,
+  "landmarks": []
+ },
+ "window": {
+  "start": "1899-03-01",
+  "end": "1900-04-10",
+  "why": "Signed 1900, titled March evening, bought by Nationalmuseum in 1900. A 1899 sketchbook drawing of the Norrbro arch means the March observed could also be 1899; March 1900 is the natural reading.",
+  "sources": [
+   {
+    "url": "https://www.bukowskis.com/sv/auctions/613/356-nils-kreuger-norrbro-en-hostafton",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q18574265",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Title 'Marsafton' (March evening)",
+   "source": "https://digitaltmuseum.org/021046508357",
+   "supports": {
+    "months": [
+     3
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Signed with the year 1900 (read on the museum image)",
+   "source": "https://digitaltmuseum.org/021046508357",
+   "supports": {
+    "before": "1900-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Painted 1900 and bought by Nationalmuseum the same year",
+   "source": "https://www.bukowskis.com/sv/auctions/613/356-nils-kreuger-norrbro-en-hostafton",
+   "supports": {
+    "before": "1900-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Kreuger lived in Stockholm from autumn 1896 and returned to Norrbro repeatedly (study 1898, sketch 1899)",
+   "source": "https://www.bukowskis.com/sv/auctions/613/356-nils-kreuger-norrbro-en-hostafton",
+   "supports": {
+    "after": "1896-09-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "A large canvas finished in the studio. He could have moved the Moon or made it thinner.",
+  "The direction is good to about 20 degrees.",
+  "The height of the Moon depends on an assumed angle of view. If he painted it much too low, 5 and 6 March 1900 and 15 to 17 March 1899 fit too."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q18574265",
+   "what_it_supports": "inventory, date, depicts Norrbro"
+  },
+  {
+   "url": "https://digitaltmuseum.org/021046508357",
+   "what_it_supports": "museum record and image"
+  },
+  {
+   "url": "https://www.bukowskis.com/sv/auctions/613/356-nils-kreuger-norrbro-en-hostafton",
+   "what_it_supports": "Norrbro and Strommen, 1900, purchase, sketches, Kreuger's residence"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Stromparterren,+Stockholm&format=json",
+   "what_it_supports": "quay, bridge and canal geometry"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "headline": "2 to 4 March 1900, or 13 to 14 March 1899",
+ "artist_dates": "1858-1930",
+ "margin_changes": [
+  "After a first calculation we removed two landmarks (the arch and the parliament building) that had been identified wrongly. The direction and its margin did not change. The height is now the 20 degrees noted before computing, instead of the 47 those two landmarks gave."
+ ],
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": {
+  "id": "kreuger-march-evening-1900",
+  "computed_at": "2026-12-24T19:31",
+  "constraint": {
+   "lat": 59.328,
+   "lon": 18.0709,
+   "start": "1899-03-01",
+   "end": "1900-04-10",
+   "body": "moon",
+   "az": 240,
+   "az_tol": 20,
+   "alt": [
+    14,
+    26
+   ],
+   "phase": 42,
+   "phase_tol": 34,
+   "sun_alt": [
+    -12,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 9,
+  "n_after_clues": 5,
+  "lunations": [
+   [
+    "1899-03-13",
+    "1899-03-14"
+   ],
+   [
+    "1900-03-02",
+    "1900-03-03",
+    "1900-03-04"
+   ]
+  ],
+  "runs": [
+   [
+    "1899-03-13",
+    "1899-03-14",
+    2
+   ],
+   [
+    "1900-03-02",
+    "1900-03-04",
+    3
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1900-03-03",
+    "date_julian": "1900-02-19",
+    "lmt_start": "17:32",
+    "lmt_mid": "18:14",
+    "lmt_end": "18:54",
+    "az": 251.2,
+    "alt": 21.09,
+    "sun_alt": -5.5,
+    "phase": 31.8,
+    "illum": 0.07,
+    "minutes": 84,
+    "ut_mid": "1900-03-03T17:01Z",
+    "fit": 0.42,
+    "clues_for": [
+     "Title 'Marsafton' (March evening)",
+     "Signed with the year 1900 (read on the museum image)",
+     "Painted 1900 and bought by Nationalmuseum the same year",
+     "Kreuger lived in Stockholm from autumn 1896 and returned to Norrbro repeatedly (study 1898, sketch 1899)"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1899-03-13",
+    "date_julian": "1899-03-01",
+    "lmt_start": "17:56",
+    "lmt_mid": "18:08",
+    "lmt_end": "18:20",
+    "az": 257.1,
+    "alt": 20.1,
+    "sun_alt": -1.6,
+    "phase": 25.2,
+    "illum": 0.05,
+    "minutes": 26,
+    "ut_mid": "1899-03-13T16:55Z",
+    "fit": 0.72,
+    "clues_for": [
+     "Title 'Marsafton' (March evening)",
+     "Signed with the year 1900 (read on the museum image)",
+     "Painted 1900 and bought by Nationalmuseum the same year",
+     "Kreuger lived in Stockholm from autumn 1896 and returned to Norrbro repeatedly (study 1898, sketch 1899)"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1900-03-02",
+    "date_julian": "1900-02-18",
+    "lmt_start": "17:28",
+    "lmt_mid": "17:32",
+    "lmt_end": "17:36",
+    "az": 251.0,
+    "alt": 14.63,
+    "sun_alt": -0.4,
+    "phase": 17.3,
+    "illum": 0.02,
+    "minutes": 10,
+    "ut_mid": "1900-03-02T16:19Z",
+    "fit": 0.82,
+    "clues_for": [
+     "Title 'Marsafton' (March evening)",
+     "Signed with the year 1900 (read on the museum image)",
+     "Painted 1900 and bought by Nationalmuseum the same year",
+     "Kreuger lived in Stockholm from autumn 1896 and returned to Norrbro repeatedly (study 1898, sketch 1899)"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1899-03-14",
+    "date_julian": "1899-03-02",
+    "lmt_start": "18:46",
+    "lmt_mid": "18:54",
+    "lmt_end": "19:00",
+    "az": 258.7,
+    "alt": 24.96,
+    "sun_alt": -7.2,
+    "phase": 38.4,
+    "illum": 0.11,
+    "minutes": 16,
+    "ut_mid": "1899-03-14T17:41Z",
+    "fit": 0.9,
+    "clues_for": [
+     "Title 'Marsafton' (March evening)",
+     "Signed with the year 1900 (read on the museum image)",
+     "Painted 1900 and bought by Nationalmuseum the same year",
+     "Kreuger lived in Stockholm from autumn 1896 and returned to Norrbro repeatedly (study 1898, sketch 1899)"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1900-03-04",
+    "date_julian": "1900-02-20",
+    "lmt_start": "19:06",
+    "lmt_mid": "19:06",
+    "lmt_end": "19:06",
+    "az": 253.3,
+    "alt": 25.8,
+    "sun_alt": -11.8,
+    "phase": 46.0,
+    "illum": 0.15,
+    "minutes": 2,
+    "ut_mid": "1900-03-04T17:53Z",
+    "fit": 0.97,
+    "clues_for": [
+     "Title 'Marsafton' (March evening)",
+     "Signed with the year 1900 (read on the museum image)",
+     "Painted 1900 and bought by Nationalmuseum the same year",
+     "Kreuger lived in Stockholm from autumn 1896 and returned to Norrbro repeatedly (study 1898, sketch 1899)"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1900-02-02",
+    "date_julian": "1900-01-21",
+    "lmt_start": "16:50",
+    "lmt_mid": "17:24",
+    "lmt_end": "17:58",
+    "az": 228.9,
+    "alt": 21.37,
+    "sun_alt": -7.6,
+    "phase": 37.0,
+    "illum": 0.1,
+    "minutes": 70,
+    "ut_mid": "1900-02-02T16:11Z",
+    "fit": 0.22,
+    "clues_for": [
+     "Signed with the year 1900 (read on the museum image)",
+     "Painted 1900 and bought by Nationalmuseum the same year",
+     "Kreuger lived in Stockholm from autumn 1896 and returned to Norrbro repeatedly (study 1898, sketch 1899)"
+    ],
+    "clues_against": [
+     "Title 'Marsafton' (March evening)"
+    ]
+   },
+   {
+    "date": "1900-02-01",
+    "date_julian": "1900-01-20",
+    "lmt_start": "16:16",
+    "lmt_mid": "16:34",
+    "lmt_end": "16:50",
+    "az": 227.3,
+    "alt": 15.44,
+    "sun_alt": -2.1,
+    "phase": 22.4,
+    "illum": 0.04,
+    "minutes": 36,
+    "ut_mid": "1900-02-01T15:21Z",
+    "fit": 0.7,
+    "clues_for": [
+     "Signed with the year 1900 (read on the museum image)",
+     "Painted 1900 and bought by Nationalmuseum the same year",
+     "Kreuger lived in Stockholm from autumn 1896 and returned to Norrbro repeatedly (study 1898, sketch 1899)"
+    ],
+    "clues_against": [
+     "Title 'Marsafton' (March evening)"
+    ]
+   },
+   {
+    "date": "1899-06-14",
+    "date_julian": "1899-06-02",
+    "lmt_start": "21:14",
+    "lmt_mid": "21:20",
+    "lmt_end": "21:26",
+    "az": 252.2,
+    "alt": 14.94,
+    "sun_alt": -0.4,
+    "phase": 72.6,
+    "illum": 0.35,
+    "minutes": 14,
+    "ut_mid": "1899-06-14T20:07Z",
+    "fit": 0.72,
+    "clues_for": [
+     "Signed with the year 1900 (read on the museum image)",
+     "Painted 1900 and bought by Nationalmuseum the same year",
+     "Kreuger lived in Stockholm from autumn 1896 and returned to Norrbro repeatedly (study 1898, sketch 1899)"
+    ],
+    "clues_against": [
+     "Title 'Marsafton' (March evening)"
+    ]
+   },
+   {
+    "date": "1899-05-15",
+    "date_julian": "1899-05-03",
+    "lmt_start": "21:10",
+    "lmt_mid": "21:18",
+    "lmt_end": "21:24",
+    "az": 258.5,
+    "alt": 24.91,
+    "sun_alt": -4.7,
+    "phase": 69.5,
+    "illum": 0.33,
+    "minutes": 16,
+    "ut_mid": "1899-05-15T20:05Z",
+    "fit": 0.9,
+    "clues_for": [
+     "Signed with the year 1900 (read on the museum image)",
+     "Painted 1900 and bought by Nationalmuseum the same year",
+     "Kreuger lived in Stockholm from autumn 1896 and returned to Norrbro repeatedly (study 1898, sketch 1899)"
+    ],
+    "clues_against": [
+     "Title 'Marsafton' (March evening)"
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 25,
+   "expected_by_chance": 7.3,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 1.11,
+  "confidence": "probable"
+ }
+}
