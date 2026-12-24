@@ -1,0 +1,102 @@
+{
+ "id": "bierstadt-sunset-clay-street-hill-san-francisco",
+ "wikidata": "Q20584941",
+ "title": "Sunset, Clay Street Hill, San Francisco",
+ "artist": "Albert Bierstadt",
+ "year_text": "1873",
+ "museum": "Private collection (Sotheby's 2013, lot 66)",
+ "page_url": "https://www.sothebys.com/en/auctions/ecatalogue/2013/american-art-n09048/lot.66.html",
+ "image": {
+  "commons_file": "Albert Bierstadt - Looking from the Shade on Clay Hill (1873).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Albert_Bierstadt_-_Looking_from_the_Shade_on_Clay_Hill_(1873).jpg",
+  "licence": "Public domain",
+  "credit": "Private collection (Sotheby's 2013, lot 66), via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A hazy evening Sun over hills west of San Francisco, painted by Bierstadt in 1873. A Sun alone, with no identified landmark, cannot fix a day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Hazy pale sun disc with a yellow halo, moderately low above layered hills; cattle resting in the shade. No city buildings visible."
+ },
+ "site": {
+  "place": "Clay Street Hill, San Francisco (inscribed 'Suburb of San Francisco')",
+  "observer": {
+   "lat": 37.793,
+   "lon": -122.415,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Inscription on the back of the canvas and signature dated 1873",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2013/american-art-n09048/lot.66.html",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   357
+  ],
+  "target": {
+   "x": 208,
+   "y": 92
+  },
+  "horizon_y": 165,
+  "azimuth": 250,
+  "azimuth_err": 35,
+  "how": "Sunset sun seen from Clay Hill towards the western suburbs, so western sector. The downtown street view hinted in the batch does not apply: no street is painted. The pointed hill at x=325 may be Lone Mountain, not verified.",
+  "altitude": 9,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1873-01-01",
+  "end": "1873-10-31",
+  "why": "Signed and dated 1873; Bierstadt left California in autumn 1873.",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2013/american-art-n09048/lot.66.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dark green grass in the foreground suggests the rainy half of the Californian year.",
+   "source": null,
+   "supports": {
+    "months": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "His Clay Street Hill studio was described in the San Francisco Bulletin of 11 January 1873.",
+   "source": "https://www.sothebys.com/en/auctions/ecatalogue/2013/american-art-n09048/lot.66.html",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Sun returns every year",
+  "No landmark identified",
+  "Azimuth is a sector, not a measurement"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2013/american-art-n09048/lot.66.html",
+   "what_it_supports": "inscription, date 1873, studio on Clay Street Hill"
+  }
+ ],
+ "why_undatable": "The title names a street in San Francisco, but the picture shows hills and cows. We could not find the place.",
+ "artist_dates": "1830-1902",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

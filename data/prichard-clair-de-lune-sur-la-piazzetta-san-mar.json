@@ -1,0 +1,124 @@
+{
+ "id": "prichard-clair-de-lune-sur-la-piazzetta-san-mar",
+ "wikidata": "Q64083662",
+ "title": "Moonlight on the Piazzetta San Marco, Venice",
+ "artist": "Eugenio Cecchini Prichard",
+ "year_text": "1900",
+ "museum": "Galleria d'arte moderna di Milano",
+ "page_url": "https://www.wikidata.org/wiki/Q64083662",
+ "image": {
+  "commons_file": "Prichard-Piazzetta-Venise-Galleria-Arte-Moderna-Milan.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Prichard-Piazzetta-Venise-Galleria-Arte-Moderna-Milan.jpeg",
+  "licence": "Public domain",
+  "credit": "Galleria d'arte moderna di Milano, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A full Moon lights the Piazzetta and San Giorgio, with people in 18th-century dress. The geography is real but the scene is a costumed composition with no datable occasion.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full disc with surface markings, above small clouds; glitter on the Bacino. Figures wear 18th-century tricorns: a historical scene.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Venice Piazzetta, about 30 m north-west of the lion column, looking south-east",
+  "observer": {
+   "lat": 45.4336,
+   "lon": 12.33975,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Doge's Palace left, St Mark's column right, San Giorgio Maggiore beyond.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/430963095",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1557
+  ],
+  "target": {
+   "x": 509.0,
+   "y": 573.0
+  },
+  "horizon_y": 1262.0,
+  "azimuth": 133,
+  "azimuth_err": 10,
+  "how": "Moon 333 px left of San Giorgio campanile (bearing about 145 deg), focal length about 1600 px estimated from column size.",
+  "altitude": 23,
+  "altitude_err": 6,
+  "landmarks_used": [
+   {
+    "name": "San Giorgio campanile",
+    "x": 842.0,
+    "lat": 45.42948,
+    "lon": 12.34381,
+    "source": "https://www.openstreetmap.org/node/7599930588"
+   },
+   {
+    "name": "San Giorgio basilica dome",
+    "x": 1032.0,
+    "lat": 45.42939,
+    "lon": 12.34328,
+    "source": "https://www.openstreetmap.org/way/138804537"
+   },
+   {
+    "name": "Column of St Mark (lion)",
+    "x": 950.0,
+    "lat": 45.43335,
+    "lon": 12.33991,
+    "source": "https://www.openstreetmap.org/way/430963095"
+   }
+  ]
+ },
+ "window": {
+  "start": "1850-01-01",
+  "end": "1896-12-31",
+  "why": "Artist's active life (born 1831; died 1896 per dealer, 1910 per auction house); museum date 'c.1900' is loose. No document for a particular stay.",
+  "sources": [
+   {
+    "url": "https://bravefineart.com/blogs/artist-directory/eugenio-cecchini-prichard-1831-1896",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.wikidata.org/wiki/Q64083662",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Historical costumes show an invented 18th-century moment.",
+   "source": null,
+   "independent": true
+  },
+  {
+   "text": "Conflicting death year: 1896 or 1910.",
+   "source": "https://finarte.it/asta/arte-figurativa-tra-xix-e-xx-secolo-milano-2022-06-08/eugenio-cecchini-prichard-disgelo-a-venezia-80427?lang=en",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Historical-genre studio scene",
+  "Window very wide"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q64083662",
+   "what_it_supports": "museum, circa 1900"
+  },
+  {
+   "url": "https://bravefineart.com/blogs/artist-directory/eugenio-cecchini-prichard-1831-1896",
+   "what_it_supports": "artist dates"
+  }
+ ],
+ "why_undatable": "The figures wear eighteenth-century dress, a hundred years older than the painter. The Moon is part of the costume.",
+ "artist_dates": "active around 1900",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

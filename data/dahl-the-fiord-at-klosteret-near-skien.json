@@ -1,0 +1,139 @@
+{
+ "id": "dahl-the-fiord-at-klosteret-near-skien",
+ "wikidata": "Q58047798",
+ "title": "The Fjord at Klosteret near Skien",
+ "artist": "Johan Christian Dahl",
+ "year_text": "1850",
+ "museum": "KODE Art museums and composer homes",
+ "page_url": "https://digitaltmuseum.no/021047904308/solnedgang-maleri",
+ "image": {
+  "commons_file": "Johan Christian Dahl - The Fiord at Klosteret near Skien - Solnedgang - KODE Art Museums and Composer Homes - RMS.M.00099.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johan_Christian_Dahl_-_The_Fiord_at_Klosteret_near_Skien_-_Solnedgang_-_KODE_Art_Museums_and_Composer_Homes_-_RMS.M.00099.jpg",
+  "licence": "Public domain",
+  "credit": "KODE Art museums and composer homes, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A sunset over the river at Klosteret in Skien, signed 1850. It is a studio repetition of a motif Dahl had already sold early that year, so it does not record an evening of 1850.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Sun sinking behind the wooded ridge left of centre, orange-pink sky, red-lit clouds; no Moon"
+ },
+ "site": {
+  "place": "by the former Gimsøy convent ('Klosteret'), Klosterøya, Skienselva, Skien",
+  "observer": {
+   "lat": 59.2002,
+   "lon": 9.6112,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; the exact bank and viewpoint were not identified (coordinate is the island centre from OpenStreetMap)",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Klosterøya+Skien&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1080,
+   736
+  ],
+  "target": {
+   "x": 488.0,
+   "y": 340.0
+  },
+  "horizon_y": null,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1834-10-04",
+  "end": "1834-10-11",
+  "why": "Assumption. The 1850 canvas repeats a Skien motif Dahl had already sold by February 1850, before his 1850 journey. His dated drawings place him at Skien on 5 October 1834. The study behind it was not identified, and another visit (e.g. 1839) is possible.",
+  "sources": [
+   {
+    "url": "https://bruun-rasmussen.dk/m/lots/6708C911A151",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.02322",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://snl.no/Johan_Christian_Dahls_reiser",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Dahl's account book, February 1850, records payment from Kaskel for two small Skien paintings of the same subject, so the motif predates the 1850 trip",
+   "source": "https://bruun-rasmussen.dk/m/lots/6708C911A151",
+   "supports": {
+    "before": "1850-02-28"
+   },
+   "independent": true
+  },
+  {
+   "text": "Drawing of a boat under construction at Skien dated 5 October 1834",
+   "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.02322",
+   "independent": true
+  },
+  {
+   "text": "Published 1850 itinerary (June to October) does not mention Skien",
+   "source": "https://snl.no/Johan_Christian_Dahls_reiser",
+   "independent": true
+  },
+  {
+   "text": "Trees in full dark-green leaf and floating timber: not winter",
+   "source": "https://digitaltmuseum.no/021047904308/solnedgang-maleri",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewpoint and compass direction not identified",
+  "The source study and its date are unknown",
+  "The hint that Dahl was at Skien in summer 1850 is not supported by the published itinerary"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://bruun-rasmussen.dk/m/lots/6708C911A151",
+   "what_it_supports": "Catalogue raisonné notes: versions, account book entry of February 1850, Liber Veritatis drawing"
+  },
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.02322",
+   "what_it_supports": "Dahl at Skien on 5 October 1834"
+  },
+  {
+   "url": "https://snl.no/Johan_Christian_Dahls_reiser",
+   "what_it_supports": "Itineraries of the Norway journeys"
+  },
+  {
+   "url": "https://digitaltmuseum.no/021047904308/solnedgang-maleri",
+   "what_it_supports": "Museum record, dated 1850"
+  }
+ ],
+ "why_undatable": "Dahl signed it in 1850, but he had already sold the same sunset before he travelled to Norway that year. It goes back to an older visit, perhaps the one of October 1834, and the spot is not known.",
+ "artist_dates": "1788-1857",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

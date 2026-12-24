@@ -1,0 +1,76 @@
+{
+ "id": "waterston-moonlight-on-the-tyne",
+ "wikidata": "Q119146304",
+ "title": "Moonlight on the Tyne",
+ "artist": "George Anthony Waterston",
+ "year_text": "1893",
+ "museum": "Laing Art Gallery",
+ "page_url": "https://www.wikidata.org/wiki/Q119146304",
+ "image": {
+  "commons_file": "George Anthony Waterston (1857-1925) - Moonlight on the Tyne - TWCMS , 1999.1629 - Laing Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:George_Anthony_Waterston_(1857-1925)_-_Moonlight_on_the_Tyne_-_TWCMS_,_1999.1629_-_Laing_Art_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Laing Art Gallery, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Waterston shows a full Moon over ships moored on the Tyne. No bridge or spire fixes the spot, so the direction and night stay open.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full yellow disc with halo in broken cloud, glitter path on the river; furnaces glow on the far bank.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "A quay on the Tyne, perhaps Newcastle or Shields (assumption)",
+  "observer": {
+   "lat": 54.97,
+   "lon": -1.6,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; no bridge, church or other identifiable building visible.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   800,
+   620
+  ],
+  "target": {
+   "x": 480.0,
+   "y": 193.0
+  },
+  "horizon_y": 412.0,
+  "azimuth": 100,
+  "azimuth_err": 60,
+  "how": "Assumption: quay on the left and no bridge ahead suggest looking downstream (eastward) from the north bank.",
+  "altitude": 16,
+  "altitude_err": 6
+ },
+ "window": {
+  "start": "1890-01-01",
+  "end": "1893-12-31",
+  "why": "Dated 1893; earlier sketches possible (assumption). No record of a visit found.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q119146304",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "No landmark: the High Level Bridge and St Nicholas are not visible",
+  "Direction is a guess"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q119146304",
+   "what_it_supports": "date and collection"
+  }
+ ],
+ "why_undatable": "A quay on the Tyne with no bridge or church that we could name.",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

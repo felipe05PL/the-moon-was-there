@@ -1,0 +1,417 @@
+{
+ "id": "gallen-kallela-taos-1925",
+ "wikidata": "Q20789681",
+ "title": "Taos Home in Moonlight",
+ "artist": "Akseli Gallen-Kallela",
+ "year_text": "1925",
+ "museum": "Finnish National Gallery (A III 2157)",
+ "page_url": "http://kokoelmat.fng.fi/app?si=A+III+2157",
+ "image": {
+  "commons_file": "Akseli Gallen-Kallela -Taos Home in Moonlight.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-Taos_Home_in_Moonlight.jpg",
+  "licence": "Public domain",
+  "credit": "Finnish National Gallery (A III 2157), via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "The Finnish painter spent some seven months in Taos, New Mexico, as a guest of the artists' colony. The house is adobe, there is snow on the ground, and a big round Moon comes up behind the Sangre de Cristo mountains, which stand to the east of the town. That only happens at dusk on two or three evenings around each full Moon. His stay leaves room for five of them.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Large pale round disc half hidden behind the snowy mountains at upper right, in a clear blue twilight: a rising full or nearly full Moon.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Taos, New Mexico (guest house of Mabel Dodge Luhan's colony, at the edge of the Pueblo land)",
+  "observer": {
+   "lat": 36.407,
+   "lon": -105.573,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Family rented a colony guest house; exact house not named, coordinates are the town",
+  "sources": [
+   {
+    "url": "https://europeana.eu/ga/exhibitions/an-ecstasy-of-beauty/gallen-kallela-and-the-taos-colony",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   310
+  ],
+  "target": {
+   "x": 478,
+   "y": 54
+  },
+  "horizon_y": 180,
+  "azimuth": 75,
+  "azimuth_err": 35,
+  "how": "The snowy range behind the house read as the Sangre de Cristo mountains east and north-east of Taos; consistent with a rising Moon. Individual peaks not identified.",
+  "altitude": 10,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1924-12-01",
+  "end": "1925-04-30",
+  "why": "The family lived in Taos from late 1924, for about seven months, and the canvas is dated 1925. We searched from December to April because of the snow. The exact months are our assumption.",
+  "sources": [
+   {
+    "url": "https://europeana.eu/ga/exhibitions/an-ecstasy-of-beauty/gallen-kallela-and-the-taos-colony",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+   "source": null,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Rented a guest house of the Taos colony; stay of seven months.",
+   "source": "https://europeana.eu/ga/exhibitions/an-ecstasy-of-beauty/gallen-kallela-and-the-taos-colony",
+   "supports": {
+    "after": "1924-09-01",
+    "before": "1925-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Peaks not identified",
+  "Stay months not documented to the day",
+  "Moon size and place may be arranged",
+  "Exact house unknown"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://europeana.eu/ga/exhibitions/an-ecstasy-of-beauty/gallen-kallela-and-the-taos-colony",
+   "what_it_supports": "seven months in Taos, rented guest house by the reservation"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1865-1931",
+ "headline": "A full Moon of the winter of 1924 to 1925",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": {
+  "id": "gallen-kallela-taos-1925",
+  "computed_at": "2026-12-24T16:05",
+  "constraint": {
+   "lat": 36.407,
+   "lon": -105.573,
+   "start": "1924-12-01",
+   "end": "1925-04-30",
+   "body": "moon",
+   "az": 75,
+   "az_tol": 35,
+   "alt": [
+    4,
+    16
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -12,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 11,
+  "n_after_clues": 11,
+  "lunations": [
+   [
+    "1924-12-08",
+    "1924-12-09",
+    "1924-12-10"
+   ],
+   [
+    "1925-01-08",
+    "1925-01-09"
+   ],
+   [
+    "1925-02-07",
+    "1925-02-08"
+   ],
+   [
+    "1925-03-09",
+    "1925-03-10"
+   ],
+   [
+    "1925-04-07",
+    "1925-04-08"
+   ]
+  ],
+  "runs": [
+   [
+    "1924-12-08",
+    "1924-12-10",
+    3
+   ],
+   [
+    "1925-01-08",
+    "1925-01-09",
+    2
+   ],
+   [
+    "1925-02-07",
+    "1925-02-08",
+    2
+   ],
+   [
+    "1925-03-09",
+    "1925-03-10",
+    2
+   ],
+   [
+    "1925-04-07",
+    "1925-04-08",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1924-12-10",
+    "date_julian": "1924-11-27",
+    "lmt_start": "17:12",
+    "lmt_mid": "17:30",
+    "lmt_end": "17:48",
+    "az": 73.4,
+    "alt": 7.6,
+    "sun_alt": -8.4,
+    "phase": 177.0,
+    "illum": 1.0,
+    "minutes": 38,
+    "ut_mid": "1924-12-11T00:32Z",
+    "fit": 0.03,
+    "clues_for": [
+     "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+     "Rented a guest house of the Taos colony; stay of seven months."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1925-02-07",
+    "date_julian": "1925-01-25",
+    "lmt_start": "17:32",
+    "lmt_mid": "17:50",
+    "lmt_end": "18:08",
+    "az": 77.8,
+    "alt": 12.45,
+    "sun_alt": -3.6,
+    "phase": 170.3,
+    "illum": 0.99,
+    "minutes": 38,
+    "ut_mid": "1925-02-08T00:52Z",
+    "fit": 0.03,
+    "clues_for": [
+     "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+     "Rented a guest house of the Taos colony; stay of seven months."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1925-01-09",
+    "date_julian": "1924-12-27",
+    "lmt_start": "17:26",
+    "lmt_mid": "17:46",
+    "lmt_end": "18:04",
+    "az": 71.5,
+    "alt": 7.79,
+    "sun_alt": -8.2,
+    "phase": 179.1,
+    "illum": 1.0,
+    "minutes": 40,
+    "ut_mid": "1925-01-10T00:48Z",
+    "fit": 0.05,
+    "clues_for": [
+     "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+     "Rented a guest house of the Taos colony; stay of seven months."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1925-01-08",
+    "date_julian": "1924-12-26",
+    "lmt_start": "17:02",
+    "lmt_mid": "17:22",
+    "lmt_end": "17:40",
+    "az": 74.5,
+    "alt": 12.35,
+    "sun_alt": -3.9,
+    "phase": 168.1,
+    "illum": 0.99,
+    "minutes": 40,
+    "ut_mid": "1925-01-09T00:24Z",
+    "fit": 0.06,
+    "clues_for": [
+     "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+     "Rented a guest house of the Taos colony; stay of seven months."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1924-12-09",
+    "date_julian": "1924-11-26",
+    "lmt_start": "16:44",
+    "lmt_mid": "17:10",
+    "lmt_end": "17:34",
+    "az": 78.8,
+    "alt": 11.34,
+    "sun_alt": -4.8,
+    "phase": 166.0,
+    "illum": 0.99,
+    "minutes": 52,
+    "ut_mid": "1924-12-10T00:12Z",
+    "fit": 0.08,
+    "clues_for": [
+     "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+     "Rented a guest house of the Taos colony; stay of seven months."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1925-02-08",
+    "date_julian": "1925-01-26",
+    "lmt_start": "18:00",
+    "lmt_mid": "18:16",
+    "lmt_end": "18:32",
+    "az": 77.0,
+    "alt": 6.95,
+    "sun_alt": -8.5,
+    "phase": 181.6,
+    "illum": 1.0,
+    "minutes": 34,
+    "ut_mid": "1925-02-09T01:18Z",
+    "fit": 0.11,
+    "clues_for": [
+     "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+     "Rented a guest house of the Taos colony; stay of seven months."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1925-03-09",
+    "date_julian": "1925-02-24",
+    "lmt_start": "18:02",
+    "lmt_mid": "18:26",
+    "lmt_end": "18:48",
+    "az": 87.7,
+    "alt": 11.59,
+    "sun_alt": -5.1,
+    "phase": 173.7,
+    "illum": 1.0,
+    "minutes": 48,
+    "ut_mid": "1925-03-10T01:28Z",
+    "fit": 0.3,
+    "clues_for": [
+     "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+     "Rented a guest house of the Taos colony; stay of seven months."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1925-03-10",
+    "date_julian": "1925-02-25",
+    "lmt_start": "18:48",
+    "lmt_mid": "18:54",
+    "lmt_end": "19:00",
+    "az": 88.5,
+    "alt": 5.5,
+    "sun_alt": -10.6,
+    "phase": 185.8,
+    "illum": 1.0,
+    "minutes": 14,
+    "ut_mid": "1925-03-11T01:56Z",
+    "fit": 0.56,
+    "clues_for": [
+     "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+     "Rented a guest house of the Taos colony; stay of seven months."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1924-12-08",
+    "date_julian": "1924-11-25",
+    "lmt_start": "16:44",
+    "lmt_mid": "16:50",
+    "lmt_end": "16:56",
+    "az": 84.7,
+    "alt": 14.63,
+    "sun_alt": -1.1,
+    "phase": 154.8,
+    "illum": 0.95,
+    "minutes": 14,
+    "ut_mid": "1924-12-08T23:52Z",
+    "fit": 0.58,
+    "clues_for": [
+     "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+     "Rented a guest house of the Taos colony; stay of seven months."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1925-04-07",
+    "date_julian": "1925-03-25",
+    "lmt_start": "18:26",
+    "lmt_mid": "18:32",
+    "lmt_end": "18:36",
+    "az": 99.5,
+    "alt": 15.1,
+    "sun_alt": -1.2,
+    "phase": 166.4,
+    "illum": 0.99,
+    "minutes": 12,
+    "ut_mid": "1925-04-08T01:34Z",
+    "fit": 0.67,
+    "clues_for": [
+     "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+     "Rented a guest house of the Taos colony; stay of seven months."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1925-04-08",
+    "date_julian": "1925-03-26",
+    "lmt_start": "18:38",
+    "lmt_mid": "19:04",
+    "lmt_end": "19:28",
+    "az": 100.9,
+    "alt": 9.08,
+    "sun_alt": -7.3,
+    "phase": 179.2,
+    "illum": 1.0,
+    "minutes": 52,
+    "ut_mid": "1925-04-09T02:06Z",
+    "fit": 0.67,
+    "clues_for": [
+     "Snow on ground and mountains, smoke from the chimney: winter or early spring.",
+     "Rented a guest house of the Taos colony; stay of seven months."
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 18,
+   "expected_by_chance": 9.02,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.41,
+  "confidence": "shortlist"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "moonlight-the-somme-near-d-abbeville",
+ "wikidata": null,
+ "title": "The Somme near Abbeville, Moonlight",
+ "artist": "Eugène Boudin",
+ "year_text": "1894",
+ "museum": "Private collection",
+ "page_url": "https://www.artchive.com/artwork/the-somme-near-d-abbeville-moonlight-eugene-boudin-1894-france/",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "A hazy Moon hangs over a tree-lined stretch of the Somme near Abbeville, with a low bridge in the distance. The bridge is not identified, so the direction is unknown.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Small pale oval (round disc squashed by the thumbnail) in a hazy blue-grey sky above the river.",
+  "phase": null
+ },
+ "site": {
+  "place": "Somme river or canal near Abbeville, exact spot not identified",
+  "observer": {
+   "lat": 50.105,
+   "lon": 1.832,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; coordinate of Abbeville collegiate church",
+  "sources": [
+   {
+    "url": "https://photon.komoot.io/api/?q=Abbeville+collegiale+Saint-Vulfran",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 133,
+   "y": 67
+  },
+  "horizon_y": 189,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 20,
+  "altitude_err": 10
+ },
+ "window": {
+  "start": "1894-01-01",
+  "end": "1894-12-31",
+  "why": "Painting dated 1894; Harvard holds another 1894 Abbeville canal view",
+  "sources": [
+   {
+    "url": "https://www.artchive.com/artwork/the-somme-near-d-abbeville-moonlight-eugene-boudin-1894-france/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://hvrd.art/o/228963",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf",
+   "source": "https://www.artchive.com/artwork/the-somme-near-d-abbeville-moonlight-eugene-boudin-1894-france/",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewpoint and direction unknown",
+  "Artist field in the input reads 'Moonlight' by error"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.artchive.com/artwork/the-somme-near-d-abbeville-moonlight-eugene-boudin-1894-france/",
+   "what_it_supports": "title, 1894, private collection"
+  },
+  {
+   "url": "https://hvrd.art/o/228963",
+   "what_it_supports": "Boudin painting at Abbeville in 1894 (search result)"
+  }
+ ],
+ "why_undatable": "A straight river, trees and a Moon. We could not find the bridge.",
+ "artist_dates": "1824-1898",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

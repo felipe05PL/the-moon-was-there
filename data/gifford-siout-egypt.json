@@ -1,0 +1,107 @@
+{
+ "id": "gifford-siout-egypt",
+ "wikidata": null,
+ "title": "Siout, Egypt",
+ "artist": "Sanford Robinson Gifford",
+ "year_text": "1874",
+ "museum": "National Gallery of Art, Washington",
+ "page_url": "https://www.nga.gov/artworks/107525-siout-egypt",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Gifford saw Siout on his Nile voyage in early 1869 and painted this view in New York five years later. The documents give the day he was there (4 March 1869), but a hazy daytime Sun cannot confirm it.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Soft white glare with no sharp disc, high in a dust-hazed warm sky; the foreground shadows fall toward the viewer, so it is the Sun."
+ },
+ "site": {
+  "place": "Plain outside Siout (Asyut), Egypt",
+  "observer": {
+   "lat": 27.1833,
+   "lon": 31.1854,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title and Gifford's journal; exact spot on the plain not identified",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/94168759",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   827
+  ],
+  "target": {
+   "x": 810,
+   "y": 268
+  },
+  "horizon_y": 575,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1869-01-15",
+  "end": "1869-03-15",
+  "why": "Gifford's Nile journal puts him at Siout on 4 March 1869; a stop on another leg of the two-month voyage is not ruled out",
+  "sources": [
+   {
+    "url": "https://www.nga.gov/artworks/107525-siout-egypt",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.aaa.si.edu/collections/sanford-robinson-gifford-papers-8974/biographical-note",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "NGA cites Gifford, Journal III (Egypt), 4 March 1869: he reached Siout, in a fertile plain below the Libyan Hills (seen in search summaries; the NGA page itself refused the fetch).",
+   "source": "https://www.nga.gov/artworks/107525-siout-egypt",
+   "supports": {
+    "months": [
+     3
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Signed and dated 1874: studio painting five years after the visit.",
+   "source": "https://www.nga.gov/artworks/107525-siout-egypt",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewing direction not established: it depends on whether the mountain on the left is the western (Libyan) or eastern range",
+  "Sun is a diffuse glow, possibly placed for effect",
+  "NGA text was not read directly (HTTP 403)"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nga.gov/artworks/107525-siout-egypt",
+   "what_it_supports": "date of painting, journal entry 4 March 1869"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/94168759",
+   "what_it_supports": "coordinates of Asyut"
+  }
+ ],
+ "why_undatable": "The museum quotes Gifford's journal, which has him at Siout on 4 March 1869. He painted this five years later, and the Sun is a glow in the dust with no direction we can measure. The sky neither confirms the day nor denies it.",
+ "artist_dates": "1823-1880",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

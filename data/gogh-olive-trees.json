@@ -1,0 +1,102 @@
+{
+ "id": "gogh-olive-trees",
+ "wikidata": null,
+ "title": "Olive Trees",
+ "artist": "Vincent van Gogh",
+ "year_text": "November 1889",
+ "museum": "Minneapolis Institute of Art",
+ "page_url": "https://en.wikipedia.org/wiki/Olive_Trees_(Van_Gogh_series)",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Olive trees at Saint-Remy under an enormous Sun, painted in November 1889. The Sun seems placed for effect, and its direction does not match the shadows, so it cannot date the picture.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Very large ringed yellow disc high at top centre in a yellow sky; far bigger than the real Sun and apparently symbolic."
+ },
+ "site": {
+  "place": "Olive groves near the asylum of Saint-Paul de Mausole, Saint-Remy",
+  "observer": {
+   "lat": 43.7776,
+   "lon": 4.8347,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "He was interned there and painted olive orchards around it; the exact grove is unknown.",
+  "sources": [
+   {
+    "url": "https://vangoghletters.org/detail/urn:mace:huc.knaw.nl:vangogh:let823",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   635
+  ],
+  "target": {
+   "x": 441,
+   "y": 50
+  },
+  "horizon_y": 270,
+  "azimuth": 215,
+  "azimuth_err": 50,
+  "how": "The Alpilles lie south of the asylum, so a view with the mountains behind is southward to south-westward. No peak is securely identified. Wikipedia reports a reading with the Sun due west.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1889-11-01",
+  "end": "1889-11-30",
+  "why": "Painted in November 1889 according to the series literature; letter 823 (about 26 Nov) says he worked in the olive orchards that month.",
+  "sources": [
+   {
+    "url": "https://vangoghletters.org/detail/urn:mace:huc.knaw.nl:vangogh:let823",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Olive_Trees_(Van_Gogh_series)",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Letter 823: he worked in the olive orchards this month, in clear cold weather with a fine sun, producing five size-30 canvases.",
+   "source": "https://vangoghletters.org/detail/urn:mace:huc.knaw.nl:vangogh:let823",
+   "supports": {
+    "months": [
+     11
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Sun size and placement are not observed.",
+  "Wikipedia cites Warren Keith Wright: light and season are out of step.",
+  "It is not proven that this canvas is one of the five in letter 823."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Olive_Trees_(Van_Gogh_series)",
+   "what_it_supports": "F710, November 1889, comment on sun and shadows"
+  },
+  {
+   "url": "https://vangoghletters.org/detail/urn:mace:huc.knaw.nl:vangogh:let823",
+   "what_it_supports": "Work in the olive orchards in November 1889"
+  }
+ ],
+ "why_undatable": "Painted at Saint-Rémy in November 1889, as his letters say. The enormous Sun is a sign for the Sun, and any day of that month fits.",
+ "artist_dates": "1853-1890",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

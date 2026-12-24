@@ -1,0 +1,84 @@
+{
+ "id": "williams-barmouth-moonlight",
+ "wikidata": "Q76998063",
+ "title": "Barmouth Moonlight",
+ "artist": "Christopher Williams",
+ "year_text": "1913",
+ "museum": "National Library of Wales Framed works of art collection|National Library of Wales",
+ "page_url": "https://www.wikidata.org/wiki/Q76998063",
+ "image": {
+  "commons_file": "Barmouth Moonlight (gcf02882).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Barmouth_Moonlight_(gcf02882).jpg",
+  "licence": "Public domain",
+  "credit": "National Library of Wales Framed works of art collection|National Library of Wales, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Christopher Williams painted a full Moon over the estuary at Barmouth around 1913. Without a known viewpoint or visit dates, the night cannot be narrowed.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full yellow-white disc among broken clouds with a long reflection on the estuary.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Barmouth, above the shore of the Mawddach estuary (assumption)",
+  "observer": {
+   "lat": 52.72,
+   "lon": -4.052,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title; no landmark identified with certainty.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1200,
+   916
+  ],
+  "target": {
+   "x": 711.0,
+   "y": 167.0
+  },
+  "horizon_y": 560.0,
+  "azimuth": 160,
+  "azimuth_err": 45,
+  "how": "Assumption: from Barmouth the open water with hills beyond lies to the south and south-east.",
+  "altitude": 19,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1912-01-01",
+  "end": "1914-12-31",
+  "why": "Catalogued as c.1913; margin of one year (assumption). No diary or visit dates found.",
+  "sources": [
+   {
+    "url": "https://artuk.org/discover/artworks/barmouth-moonlight-120906",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Catalogued c.1913; companion 'Sunset from Barmouth' of the same date.",
+   "source": "https://artuk.org/discover/artworks/barmouth-moonlight-120906",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Mountain skyline too sketchy to name peaks",
+  "Viewpoint and direction assumed",
+  "Year only approximate"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://artuk.org/discover/artworks/barmouth-moonlight-120906",
+   "what_it_supports": "date c.1913"
+  }
+ ],
+ "why_undatable": "The estuary at Barmouth, by night. The hills are too sketchy to give the direction.",
+ "artist_dates": "1873-1934",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

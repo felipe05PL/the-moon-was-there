@@ -1,0 +1,118 @@
+{
+ "id": "pissarro-landscape-at-saint-charles-near-gisors",
+ "wikidata": "Q104774021",
+ "title": "Landscape at Saint-Charles, near Gisors, Sunset",
+ "artist": "Camille Pissarro",
+ "year_text": "1891",
+ "museum": "Clark Art Institute",
+ "page_url": "https://www.clarkart.edu/ArtPiece/Detail/Landscape-at-Saint-Charles,-near-Gisors,-Sunset",
+ "image": {
+  "commons_file": "Camille Pissarro - Landscape at Saint-Charles, near Gisors, Sunset - 1955.524 - Clark Art Institute.tiff",
+  "page": "https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Landscape_at_Saint-Charles,_near_Gisors,_Sunset_-_1955.524_-_Clark_Art_Institute.tiff",
+  "licence": "Public domain",
+  "credit": "Clark Art Institute, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Poplars in an evening haze at the hamlet of Saint-Charles near Eragny, painted in small dabs around 1891. No building or ridge fixes the direction.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Hazy pale Sun disc high in the sky, left of centre, above the poplars; long shadows come towards the viewer."
+ },
+ "site": {
+  "place": "Hamlet of Saint-Charles, south of Eragny-sur-Epte",
+  "observer": {
+   "lat": 49.302,
+   "lon": 1.778,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "French Wikipedia places the hamlet Saint-Charles south of the commune; coordinates are those of the Rue du Pre Saint-Charles (OpenStreetMap, via Photon). Exact spot unknown.",
+  "sources": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/%C3%89ragny-sur-Epte",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1214,
+   1600
+  ],
+  "target": {
+   "x": 398.0,
+   "y": 110.0
+  },
+  "horizon_y": 850.0,
+  "azimuth": 270,
+  "azimuth_err": 45,
+  "how": "Sunset implies a westerly view; no landmark to measure.",
+  "altitude": 26,
+  "altitude_err": 8
+ },
+ "window": {
+  "start": "1891-05-01",
+  "end": "1891-09-12",
+  "why": "Signed 1891, full summer foliage, sold to Durand-Ruel on 12 Sept 1891.",
+  "sources": [
+   {
+    "url": "https://www.clarkart.edu/ArtPiece/Detail/Landscape-at-Saint-Charles,-near-Gisors,-Sunset",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Full green foliage and grass.",
+   "source": "https://www.clarkart.edu/ArtPiece/Detail/Landscape-at-Saint-Charles,-near-Gisors,-Sunset",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Sold by the artist to Durand-Ruel on 12 September 1891.",
+   "source": "https://www.clarkart.edu/ArtPiece/Detail/Landscape-at-Saint-Charles,-near-Gisors,-Sunset",
+   "supports": {
+    "before": "1891-09-12"
+   },
+   "independent": true
+  },
+  {
+   "text": "A search summary of a Clark note says Durand-Ruel was first offered the picture in April 1891 and declined; not verified. If true, it was painted before April, probably the previous summer.",
+   "source": "https://media.clarkart.edu/1989.3_EuroCat.pdf",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No landmark.",
+  "Unverified report of an April 1891 offer conflicts with a summer 1891 window.",
+  "The same solar height recurs for weeks."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.clarkart.edu/ArtPiece/Detail/Landscape-at-Saint-Charles,-near-Gisors,-Sunset",
+   "what_it_supports": "1891, sunset, near Gisors; sale of 12 Sept 1891 per search result of this page"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/%C3%89ragny-sur-Epte",
+   "what_it_supports": "Hamlet of Saint-Charles south of Eragny"
+  },
+  {
+   "url": "https://eclecticlight.co/2019/09/17/pure-landscapes-camille-pissarro-1890-94/",
+   "what_it_supports": "Painted near Eragny"
+  }
+ ],
+ "why_undatable": "We could not find the field, and the summer of 1891 is long.",
+ "artist_dates": "1830-1903",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

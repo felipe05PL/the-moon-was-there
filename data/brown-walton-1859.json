@@ -1,0 +1,271 @@
+{
+ "id": "brown-walton-1859",
+ "wikidata": "Q98150339",
+ "title": "Walton-on-the-Naze",
+ "artist": "Ford Madox Brown",
+ "year_text": "1859-1860",
+ "museum": "Birmingham Museum and Art Gallery",
+ "page_url": "https://artuk.org/discover/artworks/walton-on-the-naze-33601",
+ "image": {
+  "commons_file": "Ford Madox Brown - Walton-on-the-Naze - Google Art Project.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_Walton-on-the-Naze_-_Google_Art_Project.jpg",
+  "licence": "Public domain",
+  "credit": "Birmingham Museums Trust, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A full Moon and a rainbow, side by side over the sea in Essex. The rainbow turned out to be our ruler. A real one is always a circle 42 degrees wide, centred opposite the Sun, and Brown's fits that rule to a third of a degree. That tells us how wide his view is, and that the Sun stood 5 degrees high behind him. With that scale, the brick Naze Tower, the tide mill and the Martello tower on the right put him in a field some 190 metres from the Martello tower. From there the Moon can only be the one that rose at dusk on 13 or 14 September 1859, or a month later. The rainbow needs a Sun that stands there from 29 August to 3 October, so September is the better guess. The two never shared a sky. With the Sun 5 degrees up, that Moon had not risen yet. He saw the rainbow one afternoon and the Moon another evening.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "A round, pale disc above the pink band that appears opposite the Sun just after sunset.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "A field west of Walton Mere, Walton-on-the-Naze, Essex",
+  "observer": {
+   "lat": 51.8522,
+   "lon": 1.2645,
+   "eye_m": 5
+  },
+  "certainty": "probable",
+  "how_identified": "The rainbow gives the scale of the picture (85 degrees from side to side). With it, the Naze Tower, the tide mill (its site is now the yacht club) and Martello Tower K fix one single spot. The Martello tower would then be 21 metres wide. The real one is a little less.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+   },
+   {
+    "url": "https://new.millsarchive.org/mills/index/8190",
+    "what_it_supports": "The tide mill and the windmill on the Mere"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   960
+  ],
+  "target": {
+   "x": 584,
+   "y": 409
+  },
+  "horizon_y": 505,
+  "azimuth": 81,
+  "azimuth_err": 8,
+  "how": "Three landmarks and the scale given by the rainbow. Moving the mill by its own width or the scale by three per cent changes the direction by one degree.",
+  "altitude": 7.8,
+  "altitude_err": 2.5,
+  "landmarks": [
+   {
+    "name": "Naze Tower (assumed to be the thin brick tower on the far left hill)",
+    "x": 141.0,
+    "lat": 51.86443,
+    "lon": 1.28813,
+    "source": "https://www.openstreetmap.org/"
+   },
+   {
+    "name": "Martello Tower K (flag on top)",
+    "x": 1190.0,
+    "lat": 51.85128,
+    "lon": 1.26681,
+    "source": "https://www.openstreetmap.org/"
+   }
+  ],
+  "spot_checked": true
+ },
+ "window": {
+  "start": "1859-08-01",
+  "end": "1859-10-31",
+  "why": "The family was at Walton in August 1859, and his grandson's biography lists an 'autumn landscape' of the place among the work of that year. Brown signed the picture in 1860. We end the window in October, which is our assumption.",
+  "sources": [
+   {
+    "url": "https://archive.org/details/fordmadoxbrownre00ford",
+    "what_it_supports": "Ford M. Hueffer, 1896: an autumn landscape of Walton-on-the-Naze, 1859"
+   },
+   {
+    "url": "https://eclecticlight.co/2020/01/27/ford-madox-brown-constrained-by-pre-raphaelite-ideals/",
+    "what_it_supports": "Visit at the end of August 1859"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The rainbow. Its centre gives the direction of the Sun: 268 degrees, 5 degrees high. In 1859 the Sun passed there in the afternoons from 29 August to 3 October (and in spring).",
+   "source": "https://www.openstreetmap.org/",
+   "independent": true
+  },
+  {
+   "text": "Donald Olson studied this same painting in his book of 2018, with the Moon, the landmarks and the rainbow. We have only read the opening pages of the chapter, so we do not know whether his date agrees with ours.",
+   "source": "https://content.e-bookshelf.de/media/reading/L-10750953-2e407abebd.pdf",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "We found no letter or diary page with the days of the stay.",
+  "The mill is gone, and its place is taken from the yacht club that stands there now.",
+  "If he moved the Moon to balance the picture, the date falls. The rainbow would still point to September."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://archive.org/details/fordmadoxbrownre00ford",
+   "what_it_supports": "The visit and the first owner"
+  },
+  {
+   "url": "https://content.e-bookshelf.de/media/reading/L-10750953-2e407abebd.pdf",
+   "what_it_supports": "D. W. Olson, Further Adventures of the Celestial Sleuth (2018), opening pages: earlier study of this painting"
+  },
+  {
+   "url": "https://www.openstreetmap.org/",
+   "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1821-1893",
+ "headline": "13 or 14 September 1859, or 11 or 12 October",
+ "margin_changes": [
+  "The light was first noted as sunset, because of the rainbow. The rainbow and this Moon cannot be simultaneous, and the pink band under the Moon belongs to dusk, so it was changed to dusk. The end of the window was moved from September to October after reading the biography of 1896. Both changes add nights."
+ ],
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": {
+  "id": "brown-walton-1859",
+  "computed_at": "2026-12-24T16:05",
+  "constraint": {
+   "lat": 51.8522,
+   "lon": 1.2645,
+   "start": "1859-08-01",
+   "end": "1859-10-31",
+   "body": "moon",
+   "az": 80.6,
+   "az_tol": 8,
+   "alt": [
+    5.1,
+    10.1
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -12,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 80.6,
+   "alt": 7.6,
+   "az_err": 1.0,
+   "alt_err": 0.5,
+   "fit_rms_deg": 0.0,
+   "scale_px_per_deg": 12.41,
+   "field_of_view_deg": 84.0,
+   "residuals_deg": [
+    -0.0,
+    -0.0
+   ],
+   "n_landmarks": 2
+  },
+  "n_sky_only": 4,
+  "n_after_clues": 4,
+  "lunations": [
+   [
+    "1859-09-13",
+    "1859-09-14"
+   ],
+   [
+    "1859-10-11",
+    "1859-10-12"
+   ]
+  ],
+  "runs": [
+   [
+    "1859-09-13",
+    "1859-09-14",
+    2
+   ],
+   [
+    "1859-10-11",
+    "1859-10-12",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1859-09-14",
+    "date_julian": "1859-09-02",
+    "lmt_start": "19:10",
+    "lmt_mid": "19:24",
+    "lmt_end": "19:36",
+    "az": 81.4,
+    "alt": 7.28,
+    "sun_alt": -10.1,
+    "phase": 207.8,
+    "illum": 0.94,
+    "minutes": 28,
+    "ut_mid": "1859-09-14T19:18Z",
+    "fit": 0.13,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1859-10-11",
+    "date_julian": "1859-09-29",
+    "lmt_start": "17:18",
+    "lmt_mid": "17:34",
+    "lmt_end": "17:50",
+    "az": 85.0,
+    "alt": 7.64,
+    "sun_alt": -2.9,
+    "phase": 176.9,
+    "illum": 1.0,
+    "minutes": 34,
+    "ut_mid": "1859-10-11T17:28Z",
+    "fit": 0.41,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1859-10-12",
+    "date_julian": "1859-09-30",
+    "lmt_start": "17:34",
+    "lmt_mid": "17:50",
+    "lmt_end": "18:06",
+    "az": 76.2,
+    "alt": 7.57,
+    "sun_alt": -5.7,
+    "phase": 188.8,
+    "illum": 0.99,
+    "minutes": 34,
+    "ut_mid": "1859-10-12T17:44Z",
+    "fit": 0.41,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1859-09-13",
+    "date_julian": "1859-09-01",
+    "lmt_start": "18:58",
+    "lmt_mid": "19:00",
+    "lmt_end": "19:00",
+    "az": 88.4,
+    "alt": 5.69,
+    "sun_alt": -6.2,
+    "phase": 196.1,
+    "illum": 0.98,
+    "minutes": 4,
+    "ut_mid": "1859-09-13T18:54Z",
+    "fit": 0.93,
+    "clues_for": [],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 15,
+   "expected_by_chance": 2.62,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.25,
+  "confidence": "probable"
+ }
+}

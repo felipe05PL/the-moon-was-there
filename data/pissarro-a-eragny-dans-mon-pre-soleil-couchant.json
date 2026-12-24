@@ -1,0 +1,130 @@
+{
+ "id": "pissarro-a-eragny-dans-mon-pre-soleil-couchant",
+ "wikidata": "Q105576016",
+ "title": "Éragny, in my Meadow, Setting Sun",
+ "artist": "Camille Pissarro",
+ "year_text": "1894",
+ "museum": "MuMa - Musee d'art moderne Andre Malraux, Le Havre",
+ "page_url": "https://www.muma-lehavre.fr/en/node/932",
+ "image": {
+  "commons_file": "À Eragny, dans mon pré, soleil couchant, détail 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:À_Eragny,_dans_mon_pré,_soleil_couchant,_détail_03.jpg",
+  "licence": "CC BY-SA 4.0",
+  "credit": "Photo: Patrice78500, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Pissarro's own meadow at Eragny in 1894 with a pale low Sun over the trees. The museum calls it sunrise while another title calls it sunset, so the direction is not secure.",
+ "sky": {
+  "body": "sun",
+  "light": "dusk_or_night",
+  "why_phase": "Very pale Sun, barely a disc, in a whitish sky above the wooded slope, right of centre. The museum titles it Sunrise (Soleil levant); the list title says setting sun."
+ },
+ "site": {
+  "place": "Pissarro's meadow beside his house, Eragny-sur-Epte",
+  "observer": {
+   "lat": 49.31333,
+   "lon": 1.77528,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "MuMa: the meadow bordering his house, from which one sees the plain and the roofs of Bazincourt.",
+  "sources": [
+   {
+    "url": "https://www.muma-lehavre.fr/en/node/932",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1057
+  ],
+  "target": {
+   "x": 622.0,
+   "y": 213.0
+  },
+  "horizon_y": 330.0,
+  "azimuth": 265,
+  "azimuth_err": 40,
+  "how": "Only if it is the evening: the meadow opens west towards Bazincourt. If the museum's sunrise is right the Sun would be in the east (about 90 +/- 40). No landmark in the picture; the spire is not visible.",
+  "altitude": 8,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1894-01-01",
+  "end": "1894-12-31",
+  "why": "Signed and dated 1894. He was in Belgium from late June to early October 1894, so those months are excluded.",
+  "sources": [
+   {
+    "url": "https://pop.culture.gouv.fr/notice/joconde/07200002041",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://publications.artic.edu/pissarro/api/epub/7/27/print_view",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Bare tall trunks, russet leaves and green grass: late autumn most likely, early spring possible.",
+   "source": "https://www.muma-lehavre.fr/en/node/932",
+   "supports": {
+    "months": [
+     3,
+     4,
+     10,
+     11,
+     12
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Pissarro was in Belgium from late June to early October 1894.",
+   "source": "https://publications.artic.edu/pissarro/api/epub/7/27/print_view",
+   "supports": {
+    "months": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11,
+     12
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Sunrise or sunset is contradictory between titles.",
+  "No landmark; direction rests on the lie of the property."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.muma-lehavre.fr/en/node/932",
+   "what_it_supports": "Title Sunrise at Eragny, 1894, meadow by the house"
+  },
+  {
+   "url": "https://pop.culture.gouv.fr/notice/joconde/07200002041",
+   "what_it_supports": "Signed C. Pissarro 1894, PV 896, sunrise"
+  },
+  {
+   "url": "https://publications.artic.edu/pissarro/api/epub/7/27/print_view",
+   "what_it_supports": "Belgium late June to early October 1894"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q22979957",
+   "what_it_supports": "Coordinates of the house and studio"
+  }
+ ],
+ "why_undatable": "His own meadow, and a Sun that the museum calls rising and the catalogue calls setting.",
+ "artist_dates": "1830-1903",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

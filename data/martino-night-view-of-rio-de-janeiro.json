@@ -1,0 +1,96 @@
+{
+ "id": "martino-night-view-of-rio-de-janeiro",
+ "wikidata": "Q141505460",
+ "title": "Night View of Rio de Janeiro",
+ "artist": "Eduardo de Martino",
+ "year_text": "1850",
+ "museum": "Museu da Casa Brasileira",
+ "page_url": "https://www.wikidata.org/wiki/Q141505460",
+ "image": {
+  "commons_file": "Eduardodemartino-vistadorionoitemcb.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eduardodemartino-vistadorionoitemcb.jpg",
+  "licence": "Public domain",
+  "credit": "Museu da Casa Brasileira, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A warship lies in Rio's bay with the Sugarloaf behind, under silvery broken clouds. The light source is hidden, so no particular night can be tested.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk_or_night",
+  "why_phase": "No disc: light from behind broken clouds, broad silver glitter on the bay. Could be the Sun as much as the Moon despite the 'night' title."
+ },
+ "site": {
+  "place": "Guanabara Bay off central Rio, looking south to the harbour entrance",
+  "observer": {
+   "lat": -22.905,
+   "lon": -43.16,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Sugarloaf with open water to its left and hills (Urca) to its right.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   673,
+   441
+  ],
+  "target": null,
+  "horizon_y": 297.0,
+  "azimuth": 170,
+  "azimuth_err": 25,
+  "how": "Glitter path lies slightly left of the Sugarloaf, which bears about 175 deg from the assumed anchorage.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1868-01-01",
+  "end": "1875-12-31",
+  "why": "De Martino's years working in Brazil; the catalogue date 1850 is impossible (born 1838).",
+  "sources": [
+   {
+    "url": "https://biblat.unam.mx/en/revista/navigator-rio-de-janeiro/articulo/as-possibilidades-de-aquisicao-das-pinturas-produzidas-por-eduardo-de-martino-pela-marinha-brasileira-1868-1875",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Edoardo_De_Martino",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Born 29 March 1838, so 1850 is wrong.",
+   "source": "https://en.wikipedia.org/wiki/Edoardo_De_Martino",
+   "independent": true
+  },
+  {
+   "text": "Steam warship with three masts at anchor, not identified.",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No disc, Sun or Moon unclear",
+  "Anchorage assumed",
+  "Ship not identified"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://biblat.unam.mx/en/revista/navigator-rio-de-janeiro/articulo/as-possibilidades-de-aquisicao-das-pinturas-produzidas-por-eduardo-de-martino-pela-marinha-brasileira-1868-1875",
+   "what_it_supports": "Brazil period 1868-1875"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sugarloaf_Mountain",
+   "what_it_supports": "Sugarloaf coordinates and height"
+  }
+ ],
+ "why_undatable": "The Sugarloaf gives the direction, but the Moon is behind the clouds. The catalogue date, 1850, cannot be right: he was twelve.",
+ "artist_dates": "1838-1912",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

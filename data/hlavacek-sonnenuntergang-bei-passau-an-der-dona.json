@@ -1,0 +1,116 @@
+{
+ "id": "hlavacek-sonnenuntergang-bei-passau-an-der-dona",
+ "wikidata": "Q127231116",
+ "title": "Sunset at Passau on the Danube",
+ "artist": "Anton Hlávacek",
+ "year_text": "1926",
+ "museum": "",
+ "page_url": "https://artvee.com/dl/sonnenuntergang-bei-passau-an-der-donau",
+ "image": {
+  "commons_file": "Anton Hlavacek - Sonnenuntergang bei Passau an der Donau.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Anton_Hlavacek_-_Sonnenuntergang_bei_Passau_an_der_Donau.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The Sun sets up the Danube between Passau's cathedral and the Niederhaus fortress. The view is real, but there is no document showing when, or whether, the artist saw this evening.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Round pale sun in orange sky, a few degrees up, reflected on the Danube."
+ },
+ "site": {
+  "place": "Passau, Danube north bank by the Ilz mouth below Niederhaus, looking west",
+  "observer": {
+   "lat": 48.575,
+   "lon": 13.4765,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Cathedral and old town on the left bank of the picture, Veste Niederhaus on the right: view upstream.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   801
+  ],
+  "target": {
+   "x": 728.0,
+   "y": 242.0
+  },
+  "horizon_y": 420.0,
+  "azimuth": 280,
+  "azimuth_err": 15,
+  "how": "Sun 540 px right of the cathedral (bearing about 265 deg), focal length about 2000 px from cathedral-Niederhaus spacing.",
+  "altitude": 5,
+  "altitude_err": 3,
+  "landmarks": [
+   {
+    "name": "St Stephan cathedral dome",
+    "x": 175.0,
+    "lat": 48.57426,
+    "lon": 13.4655,
+    "source": "https://www.openstreetmap.org/way/24771505"
+   },
+   {
+    "name": "Town hall tower",
+    "x": 343.0,
+    "lat": 48.57493,
+    "lon": 13.46869,
+    "source": "https://www.openstreetmap.org/node/11834813834"
+   },
+   {
+    "name": "Veste Niederhaus main tower",
+    "x": 1160.0,
+    "lat": 48.57562,
+    "lon": 13.47418,
+    "source": "https://www.openstreetmap.org/way/30412589"
+   }
+  ]
+ },
+ "window": {
+  "start": "1880-01-01",
+  "end": "1926-12-31",
+  "why": "Listed as 1926 (the year Hlavácek died) but no source for that date or for a Passau stay was found.",
+  "sources": [
+   {
+    "url": "https://artvee.com/dl/sonnenuntergang-bei-passau-an-der-donau",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Autumn-coloured foliage, may be only sunset light (guess).",
+   "source": null,
+   "supports": {
+    "months": [
+     9,
+     10,
+     11
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Late studio-like view; 1926 unverified",
+  "Topography may be adjusted"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://artvee.com/dl/sonnenuntergang-bei-passau-an-der-donau",
+   "what_it_supports": "title and artist"
+  },
+  {
+   "url": "https://mageda.de/datenbank/kuenstlerdetails/6335/hlavacek-anton",
+   "what_it_supports": "artist 1842-1926"
+  }
+ ],
+ "why_undatable": "The Sun sets over the meeting of the rivers at Passau, but the canvas has no reliable year.",
+ "artist_dates": "1842-1926",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

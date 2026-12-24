@@ -1,0 +1,91 @@
+{
+ "id": "poittevin-rocky-coast-near-le-havre-sunset",
+ "wikidata": "Q88982277",
+ "title": "Rocky Coast near Le Havre, Sunset",
+ "artist": "Eugène Le Poittevin",
+ "year_text": "1839",
+ "museum": "Victoria and Albert Museum",
+ "page_url": "https://collections.vam.ac.uk/item/O132099/rocky-coast-near-le-havre-oil-painting-lepoittevin-eugene-modeste",
+ "image": {
+  "commons_file": "Eugène Modeste Edmond Lepoittevin (1806-1870) - Rocky Coast near Le Havre, Sunset - 1570-1869 - Victoria and Albert Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Eugène_Modeste_Edmond_Lepoittevin_(1806-1870)_-_Rocky_Coast_near_Le_Havre,_Sunset_-_1570-1869_-_Victoria_and_Albert_Museum.jpg",
+  "licence": "Public domain",
+  "credit": "Victoria and Albert Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A sunset on the Normandy coast with a needle rock, painted in 1839 and possibly in the studio. The view cannot be fixed, so it cannot be dated.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Sun half sunk at the sea horizon, orange glow; chalk cliffs and a needle rock at left."
+ },
+ "site": {
+  "place": "Etretat area (needle and chalk cliffs); could be Belval needle or a composite",
+  "observer": {
+   "lat": 49.7075,
+   "lon": 0.2032,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Resemblance only; V&A says near Le Havre and possibly painted in Paris",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?format=json&q=%C3%89tretat",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   800,
+   611
+  ],
+  "target": {
+   "x": 720.0,
+   "y": 499.5
+  },
+  "horizon_y": 506.7,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 0.3,
+  "altitude_err": 0.5
+ },
+ "window": {
+  "start": "1830-01-01",
+  "end": "1839-12-31",
+  "why": "Signed 1839; V&A notes it was possibly painted in Paris. No visit dates found. Start year is an assumption.",
+  "sources": [
+   {
+    "url": "https://collections.vam.ac.uk/item/O132099/rocky-coast-near-le-havre-oil-painting-lepoittevin-eugene-modeste",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed ELP 1839",
+   "source": "https://collections.vam.ac.uk/item/O132099/rocky-coast-near-le-havre-oil-painting-lepoittevin-eugene-modeste",
+   "supports": {
+    "before": "1839-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Topography may be invented",
+  "No direction",
+  "Dutch-style studio composition according to the V&A"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://api.vam.ac.uk/v2/object/O132099",
+   "what_it_supports": "date, monogram, possibly painted in Paris"
+  }
+ ],
+ "why_undatable": "A sea stack and cliffs that match no point near Le Havre that we could find. It was probably arranged in the studio.",
+ "artist_dates": "1806-1870",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

@@ -1,0 +1,130 @@
+{
+ "id": "aagaard-sunset-view-from-saltholm",
+ "wikidata": "Q137461854",
+ "title": "Sunset. View from Saltholm",
+ "artist": "Carl Frederik Aagaard",
+ "year_text": "1889",
+ "museum": "ARoS Aarhus Kunstmuseum",
+ "page_url": null,
+ "image": {
+  "commons_file": "Carl Frederik Aagaard - Solnedgang. Motiv fra Saltholmen - 1889 - ARoS 100.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Frederik_Aagaard_-_Solnedgang._Motiv_fra_Saltholmen_-_1889_-_ARoS_100.png",
+  "licence": "Public domain",
+  "credit": "ARoS Aarhus Kunstmuseum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Seen from the flat island of Saltholm, the Sun sets behind smoky Copenhagen and its great dome. The skyline gives a good compass direction.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Large disc, yellow above and red below, very low among thin clouds over a smoky city with a great dome; Sun."
+ },
+ "site": {
+  "place": "West shore of Saltholm, looking to Copenhagen",
+  "observer": {
+   "lat": 55.645,
+   "lon": 12.748,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title; skyline with the dome of the Marble Church; exact spot on the shore assumed",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/25524833",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1212,
+   1600
+  ],
+  "target": {
+   "x": 325.0,
+   "y": 835.0
+  },
+  "horizon_y": 893.0,
+  "azimuth": 292,
+  "azimuth_err": 5,
+  "how": "Dome bears about 294° and the tower about 289° from the assumed shore point; disc lies between them, slightly past halfway from the tower.",
+  "altitude": 1.4,
+  "altitude_err": 1.5,
+  "landmarks_used": [
+   {
+    "name": "Frederik's (Marble) Church dome",
+    "x": 420.0,
+    "lat": 55.68497,
+    "lon": 12.58955,
+    "source": "https://www.openstreetmap.org/way/25524833"
+   },
+   {
+    "name": "Square tower, probably Church of Our Lady",
+    "x": 220.0,
+    "lat": 55.67938,
+    "lon": 12.57273,
+    "source": "https://www.openstreetmap.org/way/25451190"
+   }
+  ]
+ },
+ "window": {
+  "start": "1889-04-01",
+  "end": "1889-09-30",
+  "why": "Dated 1889; green turf and boating season. Sketches could be from an earlier summer.",
+  "sources": [
+   {
+    "url": "https://www.hopegallery.com/php/artist.php?artist=5",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Green grass, flocks of birds, sailing traffic",
+   "source": null,
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "A gallery biography says a 'Sunset at Saltholm' was shown in Aarhus in 1889 (weak source)",
+   "source": "https://www.hopegallery.com/php/artist.php?artist=5",
+   "supports": {
+    "before": "1889-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Tower identification uncertain",
+  "Painter may have shifted the Sun for effect",
+  "Studio finish of a large canvas"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.openstreetmap.org/way/25524833",
+   "what_it_supports": "dome coordinates"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/25451190",
+   "what_it_supports": "tower coordinates"
+  },
+  {
+   "url": "https://www.hopegallery.com/php/artist.php?artist=5",
+   "what_it_supports": "exhibition mention"
+  }
+ ],
+ "why_undatable": "The Sun goes down behind the towers of Copenhagen. We do not know where on the island Aagaard stood, and a kilometre along the shore moves the Sun by a week or two.",
+ "artist_dates": "1833-1895",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

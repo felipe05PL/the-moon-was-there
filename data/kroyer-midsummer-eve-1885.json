@@ -1,0 +1,135 @@
+{
+ "id": "kroyer-midsummer-eve-1885",
+ "title": "Christoffer's House in Skagen. Moonlight. Midsummer Eve",
+ "artist": "P.S. Krøyer",
+ "artist_dates": "1851–1909",
+ "year_text": "signed SK 85",
+ "museum": "Private collection (sold 2010)",
+ "wikidata": "Q105632255",
+ "page_url": "https://www.wikidata.org/wiki/Q105632255",
+ "image": {
+  "commons_file": "P.S. Krøyer, Christoffers Hus i Skagen. Maanelys Midsommeraften, 1885.png",
+  "page": "https://commons.wikimedia.org/wiki/File:P.S._Krøyer,_Christoffers_Hus_i_Skagen._Maanelys_Midsommeraften,_1885.png",
+  "licence": "Public domain (artist died 1909)",
+  "credit": "Bruun Rasmussen auction photo, via Wikimedia Commons"
+ },
+ "category": "event",
+ "summary": "Two thatched yellow houses in Skagen with a round Moon above them. The title says it is Midsummer Eve, 23 June, and the painting is signed 1885, so the sky can test the title.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk",
+  "lit_side": null,
+  "why_phase": "The disc is painted round, with no terminator.",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Christoffer's house, Skagen (exact position not located)",
+  "country": "Denmark",
+  "observer": {
+   "lat": 57.721,
+   "lon": 10.58,
+   "eye_m": 1.6,
+   "assumption": true
+  },
+  "certainty": "probable",
+  "how_identified": "Title names the house and Skagen; the house itself was not located on a map.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:P.S._Krøyer,_Christoffers_Hus_i_Skagen._Maanelys_Midsommeraften,_1885.png",
+    "what_it_supports": "title, signature SK 85, Christensen 346, estate sale 1910",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   2303,
+   1603
+  ],
+  "target": {
+   "x": 971,
+   "y": 227
+  },
+  "moon_diameter_px": 88,
+  "how": "Direction unknown: no landmarks located."
+ },
+ "window": {
+  "start": "1885-06-23",
+  "end": "1885-06-23",
+  "why": "Title: Midsommeraften (the evening of 23 June in Denmark); signed 85. Who wrote the title is not known.",
+  "sources": [
+   "https://commons.wikimedia.org/wiki/File:P.S._Krøyer,_Christoffers_Hus_i_Skagen._Maanelys_Midsommeraften,_1885.png"
+  ]
+ },
+ "clues": [
+  {
+   "text": "Title says Midsummer Eve",
+   "independent": true,
+   "supports": {
+    "months": [
+     6
+    ]
+   },
+   "source": "https://commons.wikimedia.org/wiki/File:P.S._Krøyer,_Christoffers_Hus_i_Skagen._Maanelys_Midsommeraften,_1885.png"
+  }
+ ],
+ "painted_from_nature": "unknown",
+ "why_nature": "Quick small oil on wood; no document found.",
+ "assumptions": [
+  "The catalogue title goes back to the painter or his circle",
+  "Midsummer Eve means 23 June"
+ ],
+ "weak_points": [
+  "The title may not be Krøyer's own.",
+  "A painted full disc can stand for a Moon a few days from full.",
+  "Direction cannot be checked."
+ ],
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:P.S._Krøyer,_Christoffers_Hus_i_Skagen._Maanelys_Midsommeraften,_1885.png",
+   "what_it_supports": "image, licence, title and inscription as catalogued",
+   "seen": "page"
+  }
+ ],
+ "already_dated": null,
+ "res": {
+  "id": "kroyer-midsummer-eve-1885",
+  "computed_at": "2026-12-24T14:14",
+  "constraint": {
+   "lat": 57.721,
+   "lon": 10.58,
+   "start": "1885-06-23",
+   "end": "1885-06-23",
+   "body": "moon",
+   "az": null,
+   "az_tol": 8,
+   "alt": [
+    0,
+    80
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -12,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 0,
+  "n_after_clues": 0,
+  "lunations": [],
+  "runs": [],
+  "candidates": [],
+  "chance": {
+   "nights_any_azimuth": 0,
+   "expected_by_chance": null,
+   "p_at_least_one": null
+  },
+  "years_searched": 0.0,
+  "confidence": "no_match"
+ }
+}

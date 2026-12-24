@@ -1,0 +1,88 @@
+{
+ "id": "constable-trees-on-hampstead-heath",
+ "wikidata": "Q55421866",
+ "title": "Trees on Hampstead Heath",
+ "artist": "John Constable",
+ "year_text": "9 October 1821",
+ "museum": "National Museum of Art, Architecture and Design",
+ "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.03575",
+ "image": {
+  "commons_file": "John Constable - Trees on Hampstead Heath - NG.M.03575 - National Museum of Art, Architecture and Design.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_Constable_-_Trees_on_Hampstead_Heath_-_NG.M.03575_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+  "licence": "Public domain",
+  "credit": "National Museum of Art, Architecture and Design, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Constable's small sketch shows a hazy Sun over trees on Hampstead Heath. The museum already dates it to 9 October 1821, and the sky has no detail that could test or sharpen that.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Pale diffuse disc in thin haze, fairly high above the trees, warm sky. Reads as a veiled Sun; the museum's alternative title means 'hazy morning'."
+ },
+ "site": {
+  "place": "Hampstead Heath, London (exact spot unknown)",
+  "observer": {
+   "lat": 51.563,
+   "lon": -0.172,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; no identifiable landmark. Coordinates are a general point on the Heath (assumption).",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   1075
+  ],
+  "target": {
+   "x": 712.0,
+   "y": 265.0
+  },
+  "horizon_y": 690.0,
+  "azimuth": 120,
+  "azimuth_err": 45,
+  "how": "Assumption: morning Sun in early October lies between east and south. No landmark in the picture.",
+  "altitude": 18,
+  "altitude_err": 9
+ },
+ "window": {
+  "start": "1821-10-09",
+  "end": "1821-10-09",
+  "why": "The Nasjonalmuseet gives the creation date as 9 October 1821. The page does not say whether this comes from an inscription.",
+  "sources": [
+   {
+    "url": "https://nasjonalmuseet.no/en/collection/object/NG.M.03575",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Museum date 9 October 1821; alternative title 'Disig morgen' (hazy morning).",
+   "source": "https://nasjonalmuseet.no/en/collection/object/NG.M.03575",
+   "supports": {
+    "months": [
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No landmarks, so no measured direction",
+  "The Sun cannot single out a day; the date rests on the museum record",
+  "Spot on the Heath is assumed"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://nasjonalmuseet.no/en/collection/object/NG.M.03575",
+   "what_it_supports": "date, title, medium"
+  }
+ ],
+ "why_undatable": "The museum dates it to 9 October 1821. The Sun is a pale disc in the mist, perhaps 18 degrees high, as it was that day at about half past eight in the morning. But no landmark gives the direction, so the sky cannot test the date.",
+ "artist_dates": "1776-1837",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

@@ -1,0 +1,92 @@
+{
+ "id": "fahlcrantz-kalmar-castle-by-moonlight",
+ "wikidata": "Q18601990",
+ "title": "Kalmar Castle by Moonlight",
+ "artist": "Carl Johan Fahlcrantz",
+ "year_text": "1835",
+ "museum": "Nationalmuseum",
+ "page_url": "https://collection.nationalmuseum.se/en/collection/item/19014",
+ "image": {
+  "commons_file": "Kalmar Castle by Moonlight (Carl Johan Fahlcrantz) - Nationalmuseum - 17958.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Kalmar_Castle_by_Moonlight_(Carl_Johan_Fahlcrantz)_-_Nationalmuseum_-_17958.tif",
+  "licence": "Public domain",
+  "credit": "Nationalmuseum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A dramatic night view of Kalmar Castle with light breaking through the clouds, dated 1835. The Moon is not shown and there is no sign it records a particular night.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "The Moon is hidden behind cloud; only a bright break and slanting rays at upper left. Could as well be veiled sunlight but for the title.",
+  "phase": null
+ },
+ "site": {
+  "place": "On the water off Kalmar Castle (side not identified); coordinate is the castle itself",
+  "observer": {
+   "lat": 56.658,
+   "lon": 16.355,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Castle subject",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kalmar_Castle",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   967
+  ],
+  "target": null,
+  "horizon_y": 762.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1820-01-01",
+  "end": "1835-12-31",
+  "why": "Signed or dated 1835; no document of a visit to Kalmar was found, so any lower bound is an assumption",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kalmar_Castle",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Castle drawn with domed tower caps, although restoration of today's silhouette only came in 1885-1891: possibly taken from older views (assumption)",
+   "source": "https://en.wikipedia.org/wiki/Kalmar_Castle",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No visible disc",
+  "Looks like a romantic studio composition"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Kalmar_Castle",
+   "what_it_supports": "Castle history and coordinates"
+  },
+  {
+   "url": "https://data.europeana.eu/en/item/2064116/Museu_ProvidedCHO_Nationalmuseum__Sweden_17958",
+   "what_it_supports": "1835, NM 955"
+  }
+ ],
+ "why_undatable": "Rays of moonlight come through the clouds, but the Moon itself is hidden.",
+ "artist_dates": "1774-1861",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

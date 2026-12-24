@@ -1,0 +1,113 @@
+{
+ "id": "haseltine-santa-maria-della-salute-sunset",
+ "wikidata": "Q19925782",
+ "title": "Santa Maria della Salute, Sunset",
+ "artist": "William Stanley Haseltine",
+ "year_text": "1870",
+ "museum": "Metropolitan Museum of Art",
+ "page_url": "https://www.metmuseum.org/art/collection/search/11020",
+ "image": {
+  "commons_file": "Santa Maria della Salute, Sunset. Oil on canvas. William Stanley Haseltine, Metropolitan Museum of Art.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Salute,_Sunset._Oil_on_canvas._William_Stanley_Haseltine,_Metropolitan_Museum_of_Art.jpg",
+  "licence": "Public domain",
+  "credit": "Metropolitan Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The Sun sets behind the dome of the Salute, seen across a harbour crowded with sails. Haseltine assembled it in his Rome studio, so it records no single evening.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Sun hidden behind the church, glow around the dome; sunset."
+ },
+ "site": {
+  "place": "Bacino di San Marco, south-east of the Salute, near San Giorgio",
+  "observer": {
+   "lat": 45.4296,
+   "lon": 12.3412,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The Dogana tower stands to the right of the Salute, so the viewer is south-east looking west-north-west.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   806
+  ],
+  "target": {
+   "x": 500.0,
+   "y": 390.0
+  },
+  "horizon_y": 520.0,
+  "azimuth": 283,
+  "azimuth_err": 15,
+  "how": "Bearing of the Salute from the assumed spot; glow centred just left of the dome.",
+  "altitude": 4,
+  "altitude_err": 3,
+  "landmarks_used": [
+   {
+    "name": "Salute dome lantern",
+    "x": 527.0,
+    "lat": 45.4307,
+    "lon": 12.3345,
+    "source": null
+   },
+   {
+    "name": "Dogana tower (golden ball)",
+    "x": 887.0,
+    "lat": 45.43074,
+    "lon": 12.33629,
+    "source": "https://www.openstreetmap.org/relation/2317795"
+   },
+   {
+    "name": "Leaning campanile, probably Santo Stefano",
+    "x": 843.0,
+    "lat": 45.4333,
+    "lon": 12.33195,
+    "source": "https://www.openstreetmap.org/way/138841364"
+   }
+  ]
+ },
+ "window": {
+  "start": "1870-01-01",
+  "end": "1885-12-31",
+  "why": "Met: undated, executed 1870-1885; composed in the Rome studio from 1870s Venetian sketches.",
+  "sources": [
+   {
+    "url": "https://www.metmuseum.org/art/collection/search/11020",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://tfaoi.org/aa/5aa/5aa68d.htm",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Painted in the Rome studio using an earlier watercolor seen from the other side of the church; viewpoint changed.",
+   "source": "https://tfaoi.org/aa/5aa/5aa68d.htm",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio composite with changed viewpoint",
+  "Sun disc not visible"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/11020",
+   "what_it_supports": "date range 1870-1885"
+  },
+  {
+   "url": "https://tfaoi.org/aa/5aa/5aa68d.htm",
+   "what_it_supports": "studio composition"
+  }
+ ],
+ "why_undatable": "Haseltine built it in his Rome studio from sketches of several stays.",
+ "artist_dates": "1835-1900",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

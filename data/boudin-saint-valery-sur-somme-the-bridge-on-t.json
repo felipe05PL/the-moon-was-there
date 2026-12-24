@@ -1,0 +1,129 @@
+{
+ "id": "boudin-saint-valery-sur-somme-the-bridge-on-t",
+ "wikidata": null,
+ "title": "Saint-Valery-sur-Somme, the Bridge on the Lock",
+ "artist": "Eugène Boudin",
+ "year_text": "1891",
+ "museum": "",
+ "page_url": "https://www.artchive.com/artwork/saint-valery-sur-somme-the-bridge-on-the-lock-eugene-boudin-1891-france/",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Boudin shows the lock on the Somme canal at Saint-Valery under a glowing, cloud-veiled sky. The place is secure, but which side of the lock he stood on, and whether the light is Moon or Sun, are not.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk_or_night",
+  "why_phase": "No clear disc: a bright veiled patch behind broken dark clouds, pale yellow, with its reflection below. Could be the Moon or a veiled Sun."
+ },
+ "site": {
+  "place": "Downstream (bay side) of the Saint-Valery lock, near the swing bridge",
+  "observer": {
+   "lat": 50.17722,
+   "lon": 1.64746,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "The gates stand high with water spilling towards the viewer, so the viewer is taken to be on the low side looking up the canal. Map position of lock and bridge from OpenStreetMap.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/215320703",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 122,
+   "y": 93
+  },
+  "horizon_y": 166,
+  "azimuth": 119,
+  "azimuth_err": 30,
+  "how": "Axis of the lock chamber looking upstream (OSM way 215320703, about 118 deg); the glow is close to the vanishing point. If the view were instead from upstream looking downstream the azimuth would be about 300 deg; that reading is judged less likely but is not excluded.",
+  "altitude": 10,
+  "altitude_err": 7,
+  "landmarks_used": [
+   {
+    "name": "Saint-Valery lock gates",
+    "x": 128,
+    "lat": 50.17709,
+    "lon": 1.64756,
+    "source": "https://www.openstreetmap.org/way/215320703"
+   },
+   {
+    "name": "Upstream end of lock chamber",
+    "x": 130,
+    "lat": 50.17593,
+    "lon": 1.65092,
+    "source": "https://www.openstreetmap.org/way/215320703"
+   }
+  ]
+ },
+ "window": {
+  "start": "1891-06-01",
+  "end": "1891-10-31",
+  "why": "Canvas assigned to 1891; one dated Boudin view is inscribed 'St Valery 10 juillet 91'. Start and end months of the stay are not documented here (assumed June to October).",
+  "sources": [
+   {
+    "url": "https://uk.drouot.com/l/19940170-eugene-boudin-1824-honfleur-18",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.bonhams.com/auction/31240/lot/119/eugene-boudin-1824-1898-saint-valery-sur-somme-le-canal-dabbeville-painted-in-1891/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf, green banks",
+   "source": "https://www.artchive.com/artwork/saint-valery-sur-somme-the-bridge-on-the-lock-eugene-boudin-1891-france/",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Input image is a squashed 256 px thumbnail",
+  "Viewing side of the lock is inferred from the water at the gates",
+  "No disc: the body may be the Sun",
+  "The two chamber ends are nearly in line, so they do not give an independent fit"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.artchive.com/artwork/saint-valery-sur-somme-the-bridge-on-the-lock-eugene-boudin-1891-france/",
+   "what_it_supports": "title, 1891, private collection"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/215320703",
+   "what_it_supports": "lock position and axis"
+  },
+  {
+   "url": "https://uk.drouot.com/l/19940170-eugene-boudin-1824-honfleur-18",
+   "what_it_supports": "Boudin at Saint-Valery, 10 July 1891"
+  },
+  {
+   "url": "https://www.bonhams.com/auction/31240/lot/119/eugene-boudin-1824-1898-saint-valery-sur-somme-le-canal-dabbeville-painted-in-1891/",
+   "what_it_supports": "other 1891 canal view"
+  }
+ ],
+ "why_undatable": "We found the lock bridge, but not the bank Boudin stood on. The bright patch in the clouds is south-east from one side and north-west from the other.",
+ "artist_dates": "1824-1898",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

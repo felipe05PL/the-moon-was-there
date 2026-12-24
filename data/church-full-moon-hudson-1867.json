@@ -1,0 +1,214 @@
+{
+ "id": "church-full-moon-hudson-1867",
+ "title": "Full Moon over Mountains, Hudson, New York",
+ "artist": "Frederic Edwin Church",
+ "artist_dates": "1826–1900",
+ "year_text": "March 1867",
+ "museum": "Cooper Hewitt, Smithsonian Design Museum (1917-4-1021-b)",
+ "page_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/21945",
+ "image": {
+  "page": "https://collection.cooperhewitt.org/view/objects/asitem/id/21945",
+  "licence": "CC0",
+  "credit": "Cooper Hewitt, Smithsonian Design Museum, gift of Louis P. Church, 1917-4-1021-b"
+ },
+ "category": "site",
+ "summary": "Church drew the Moon high over a ridge, with its dark patches, and wrote “March /67”. The month is his, so the full Moon leaves a few nights.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk_or_night",
+  "phase": "full",
+  "why_phase": "Round disc with the dark markings drawn in, noted before looking at title or date"
+ },
+ "site": {
+  "sources": [
+   {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "what_it_supports": "Shape of the real horizon"
+   },
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/21945",
+    "what_it_supports": "Museum record: title, place and period"
+   }
+  ],
+  "place": "Olana or its surroundings, near Hudson, New York",
+  "observer": {
+   "lat": 42.2178,
+   "lon": -73.8293,
+   "eye_m": 4
+  },
+  "certainty": "probable",
+  "how_identified": "Museum record; the short piece of ridge is not enough to fix the direction"
+ },
+ "view": {
+  "size": [
+   1000,
+   620
+  ],
+  "target": {
+   "x": 297,
+   "y": 77
+  },
+  "altitude_range": [
+   5,
+   60
+  ],
+  "how": "Only a short piece of ridge is drawn, so no direction is used"
+ },
+ "window": {
+  "start": "1867-03-01",
+  "end": "1867-03-31",
+  "why": "Inscribed by the artist: March /67",
+  "sources": [
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/21945",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "“March /67” written by the artist",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/21945",
+   "supports": {
+    "after": "1867-02-28",
+    "before": "1867-04-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No direction: only the month and the round Moon are used"
+ ],
+ "already_dated": null,
+ "sources": [],
+ "researched_by": "Claude Opus",
+ "res": {
+  "id": "church-full-moon-hudson-1867",
+  "computed_at": "2026-12-24T14:38",
+  "constraint": {
+   "lat": 42.2178,
+   "lon": -73.8293,
+   "start": "1867-03-01",
+   "end": "1867-03-31",
+   "body": "moon",
+   "az": null,
+   "az_tol": 8,
+   "alt": [
+    5,
+    60
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 4,
+  "n_after_clues": 4,
+  "lunations": [
+   [
+    "1867-03-18",
+    "1867-03-19",
+    "1867-03-21",
+    "1867-03-22"
+   ]
+  ],
+  "runs": [
+   [
+    "1867-03-18",
+    "1867-03-22",
+    4
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1867-03-18",
+    "date_julian": "1867-03-06",
+    "lmt_start": "22:02",
+    "lmt_mid": "01:18",
+    "lmt_end": "04:34",
+    "az": 241.1,
+    "alt": 39.53,
+    "sun_alt": -45.7,
+    "phase": 153.7,
+    "illum": 0.95,
+    "minutes": 394,
+    "ut_mid": "1867-03-18T06:13Z",
+    "fit": 0.0,
+    "clues_for": [
+     "“March /67” written by the artist"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1867-03-19",
+    "date_julian": "1867-03-07",
+    "lmt_start": "18:12",
+    "lmt_mid": "23:58",
+    "lmt_end": "05:42",
+    "az": 178.9,
+    "alt": 48.63,
+    "sun_alt": -47.8,
+    "phase": 178.0,
+    "illum": 1.0,
+    "minutes": 692,
+    "ut_mid": "1867-03-20T04:53Z",
+    "fit": 0.0,
+    "clues_for": [
+     "“March /67” written by the artist"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1867-03-21",
+    "date_julian": "1867-03-09",
+    "lmt_start": "19:16",
+    "lmt_mid": "00:40",
+    "lmt_end": "06:02",
+    "az": 177.1,
+    "alt": 44.34,
+    "sun_alt": -46.8,
+    "phase": 190.4,
+    "illum": 0.99,
+    "minutes": 648,
+    "ut_mid": "1867-03-21T05:35Z",
+    "fit": 0.0,
+    "clues_for": [
+     "“March /67” written by the artist"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1867-03-22",
+    "date_julian": "1867-03-10",
+    "lmt_start": "20:20",
+    "lmt_mid": "01:12",
+    "lmt_end": "06:02",
+    "az": 172.7,
+    "alt": 40.12,
+    "sun_alt": -44.6,
+    "phase": 202.5,
+    "illum": 0.96,
+    "minutes": 584,
+    "ut_mid": "1867-03-22T06:07Z",
+    "fit": 0.0,
+    "clues_for": [
+     "“March /67” written by the artist"
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 5,
+   "expected_by_chance": null,
+   "p_at_least_one": null
+  },
+  "years_searched": 0.08,
+  "confidence": "shortlist"
+ }
+}

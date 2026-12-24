@@ -1,0 +1,158 @@
+{
+ "id": "anastasi-amsterdam-evening",
+ "wikidata": "Q106848564",
+ "title": "Amsterdam, Evening",
+ "artist": "Auguste Anastasi",
+ "year_text": "1873",
+ "museum": "Musée Condé, Chantilly",
+ "page_url": "https://www.wikidata.org/wiki/Q106848564",
+ "image": {
+  "commons_file": "Amsterdam le soir- Anastasi - Musée Condé.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Amsterdam_le_soir-_Anastasi_-_Musée_Condé.jpg",
+  "licence": "Public domain",
+  "credit": "Condé Museum, via Wikimedia Commons"
+ },
+ "category": "impossible",
+ "summary": "People sit by the water in Amsterdam after sunset, with the round Schreierstoren behind the trees. A thread of a Moon hangs on the right, bright along its lower left edge. An evening crescent in the Netherlands is never lit like that. We computed every young Moon over this quay for 25 years, from 1850, and the bright edge always faced at least 9 degrees to the right of straight down, because that is where the Sun has gone. The painted crescent belongs to a morning sky, or to the studio.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Very thin crescent high at the upper right in an evening sky; horns point up and to the right, lit limb faces down and slightly left.",
+  "phase": "crescent_waxing"
+ },
+ "site": {
+  "place": "Amsterdam IJ quay just east of the Schreierstoren, looking west-north-west",
+  "observer": {
+   "lat": 52.3766,
+   "lon": 4.906,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Fit of three landmarks: church tower (Oude Kerk or Westerkerk), Schreierstoren, distant dome of the Ronde Lutherse Kerk",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/57859248",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   700,
+   409
+  ],
+  "target": {
+   "x": 597.0,
+   "y": 49.0
+  },
+  "horizon_y": 283.0,
+  "azimuth": 290,
+  "azimuth_err": 15,
+  "how": "Least-squares fit of the three landmarks for several assumed focal lengths gives 280-299 deg for the Moon",
+  "altitude": 18,
+  "altitude_err": 6,
+  "landmarks": [
+   {
+    "name": "Church tower on the left (Oude Kerk assumed; Westerkerk fits too)",
+    "x": 102.0,
+    "lat": 52.37436,
+    "lon": 4.89807,
+    "source": "https://www.openstreetmap.org/way/57857592"
+   },
+   {
+    "name": "Schreierstoren (roof tip)",
+    "x": 303.0,
+    "lat": 52.37636,
+    "lon": 4.90224,
+    "source": "https://www.openstreetmap.org/way/57859248"
+   },
+   {
+    "name": "Ronde Lutherse Kerk dome",
+    "x": 456.0,
+    "lat": 52.3778,
+    "lon": 4.8936,
+    "source": "https://nl.wikipedia.org/wiki/Ronde_Lutherse_Kerk"
+   }
+  ]
+ },
+ "window": {
+  "start": "1855-01-01",
+  "end": "1870-07-31",
+  "why": "Anastasi studied Dutch landscape from the late 1850s and went completely blind in July 1870; the 1873 date in the metadata cannot be when he saw it. Start is an assumption.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Auguste_Anastasi",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://fr.wikipedia.org/wiki/Auguste_Anastasi",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf; people strolling in the evening",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Completely blind from July 1870",
+   "source": "https://en.wikipedia.org/wiki/Auguste_Anastasi",
+   "supports": {
+    "before": "1870-07-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Salon works from Holland in 1857, 1859, 1861",
+   "source": "https://fr.wikipedia.org/wiki/Auguste_Anastasi",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Identity of the left tower uncertain",
+  "Finished in the studio; the crescent may have been placed for effect",
+  "Tilt of the crescent measured on a few pixels",
+  "Window start assumed"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Auguste_Anastasi",
+   "what_it_supports": "blindness July 1870, Holland study late 1850s, benefit sale 1872"
+  },
+  {
+   "url": "https://fr.wikipedia.org/wiki/Auguste_Anastasi",
+   "what_it_supports": "Salon years; Musee Conde holds Amsterdam le soir"
+  },
+  {
+   "url": "https://nl.wikipedia.org/wiki/Ronde_Lutherse_Kerk",
+   "what_it_supports": "dome coordinates, rebuilt 1823-1826"
+  }
+ ],
+ "headline": "A young Moon lit from the wrong side",
+ "artist_dates": "1820-1889",
+ "real_sky": {
+  "ut": "1856-06-05T20:30Z",
+  "lat": 52.3766,
+  "lon": 4.906,
+  "az": 280,
+  "alt": 10,
+  "fov": 63,
+  "ground": "water",
+  "caption": "A real young Moon over the same quay, on the evening of 5 June 1856. Its bright edge faces down and to the right, towards the Sun that has just set."
+ },
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

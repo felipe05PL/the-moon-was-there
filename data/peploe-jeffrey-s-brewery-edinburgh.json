@@ -1,0 +1,100 @@
+{
+ "id": "peploe-jeffrey-s-brewery-edinburgh",
+ "wikidata": null,
+ "title": "Jeffrey's Brewery, Edinburgh",
+ "artist": "Samuel Peploe",
+ "year_text": "1900",
+ "museum": "",
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Peploe's small sketch shows a yellow Moon above a steaming Edinburgh brewery around 1900. It is too loose and too broadly dated to pick a night.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Small round yellow disc in a grey-violet dusk sky, upper left (checked on an unsquashed preview, about 3:2).",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Roseburn, Edinburgh, near Jeffrey's Heriot Brewery (assumption)",
+  "observer": {
+   "lat": 55.944,
+   "lon": -3.229,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Jeffrey's brewery stood at Roseburn from 1880; the museum text places it in the West End.",
+  "sources": [
+   {
+    "url": "https://canmore.org.uk/collection/659122",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 52,
+   "y": 26
+  },
+  "horizon_y": null,
+  "azimuth": 95,
+  "azimuth_err": 50,
+  "how": "Assumption: the museum text describes the brewery set against Calton Hill and Salisbury Crags, which lie east of Roseburn. Neither is clearly recognisable in the paint.",
+  "altitude": 20,
+  "altitude_err": 12
+ },
+ "window": {
+  "start": "1899-01-01",
+  "end": "1901-12-31",
+  "why": "Dated c.1900, when Peploe had a studio near Haymarket station; one year margin.",
+  "sources": [
+   {
+    "url": "https://emuseum.aberdeencity.gov.uk/objects/9005/jeffreys-brewery-edinburgh",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Aberdeen Art Gallery: c.1900, moonlit evening.",
+   "source": "https://emuseum.aberdeencity.gov.uk/objects/9005/jeffreys-brewery-edinburgh",
+   "independent": true
+  },
+  {
+   "text": "Figures in the street and leafy tree: probably not winter (assumption).",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewpoint and direction assumed",
+  "Museum page text seen only in search results",
+  "Phase of a tiny dab of paint is uncertain"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://emuseum.aberdeencity.gov.uk/objects/9005/jeffreys-brewery-edinburgh",
+   "what_it_supports": "date, moonlit evening, location"
+  },
+  {
+   "url": "https://www.heritage-images.com/preview/jeffreys-brewery-edinburgh-c1900-creator-samuel-john-peploe-3080397",
+   "what_it_supports": "image with correct proportions"
+  },
+  {
+   "url": "https://canmore.org.uk/collection/659122",
+   "what_it_supports": "brewery at Roseburn"
+  }
+ ],
+ "why_undatable": "A brewery in Edinburgh around 1900, with a yellow Moon above the chimneys. The direction is a guess and the year is not fixed.",
+ "artist_dates": "1871-1935",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

@@ -1,0 +1,132 @@
+{
+ "id": "pether-westminster-bridge-by-moonlight",
+ "wikidata": "Q119082582",
+ "title": "Westminster Bridge by Moonlight",
+ "artist": "Henry Pether",
+ "year_text": "1862",
+ "museum": "Government Art Collection",
+ "page_url": "https://artcollection.culture.gov.uk/?p=3269",
+ "image": {
+  "commons_file": "Henry Pether (1800-1880) - Westminster Bridge by Moonlight - 7866 - Government Art Collection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henry_Pether_(1800-1880)_-_Westminster_Bridge_by_Moonlight_-_7866_-_Government_Art_Collection.jpg",
+  "licence": "Public domain",
+  "credit": "Government Art Collection, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The new Westminster Bridge frames a view upstream to Lambeth, with the Victoria Tower at right under a high full Moon. The bridges place it around 1862.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full round disc, high and clear, with its reflection seen through the arch.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "On the Thames just north (downstream) of the new Westminster Bridge, near the Westminster bank, looking south",
+  "observer": {
+   "lat": 51.503,
+   "lon": -0.1233,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Victoria Tower above the bridge at right; Lambeth Palace and the Lambeth suspension bridge through the arch.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1200,
+   799
+  ],
+  "target": {
+   "x": 423.0,
+   "y": 141.0
+  },
+  "horizon_y": 590.0,
+  "azimuth": 160,
+  "azimuth_err": 10,
+  "how": "Three-landmark fit (residuals about 1 deg): image centre 170-172 deg; Moon 10 to 14 deg left of it.",
+  "altitude": 22,
+  "altitude_err": 10,
+  "landmarks_used": [
+   {
+    "name": "Victoria Tower (centre)",
+    "x": 999.0,
+    "lat": 51.49833,
+    "lon": -0.12536,
+    "source": "https://www.openstreetmap.org/way/367642689"
+   },
+   {
+    "name": "Lambeth Palace (centre of the group)",
+    "x": 490.0,
+    "lat": 51.49555,
+    "lon": -0.12008,
+    "source": "https://www.openstreetmap.org/relation/1403938"
+   },
+   {
+    "name": "Lambeth suspension bridge tower",
+    "x": 762.0,
+    "lat": 51.4946,
+    "lon": -0.123,
+    "source": "https://en.wikipedia.org/wiki/Lambeth_Bridge"
+   }
+  ]
+ },
+ "window": {
+  "start": "1862-05-24",
+  "end": "1863-12-31",
+  "why": "New Westminster Bridge opened 24 May 1862, Lambeth suspension bridge (towers shown) opened November 1862; catalogued c.1862. End date is an assumption.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Westminster_Bridge",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lambeth_Bridge",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Catalogued about 1862.",
+   "source": "https://artcollection.culture.gov.uk/?p=3269",
+   "independent": true
+  },
+  {
+   "text": "New iron Westminster Bridge complete with lamps.",
+   "source": "https://en.wikipedia.org/wiki/Westminster_Bridge",
+   "supports": {
+    "after": "1862-05-24"
+   },
+   "independent": true
+  },
+  {
+   "text": "Stone blocks at right suggest demolition or embankment works.",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The Clock Tower falls just outside the frame at this angle.",
+  "Lambeth bridge identification assumed from a small distant detail.",
+  "Lambeth Bridge could be shown before its opening, during construction."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Westminster_Bridge",
+   "what_it_supports": "opening 24 May 1862"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Lambeth_Bridge",
+   "what_it_supports": "opened November 1862"
+  },
+  {
+   "url": "https://artcollection.culture.gov.uk/?p=3269",
+   "what_it_supports": "date c.1862, seen in search result"
+  }
+ ],
+ "why_undatable": "The new bridge opened in May 1862 and the picture must be a little later. Seen from under the arch we can only measure the direction to 10 degrees, and 38 nights fit.",
+ "artist_dates": "1800-1880",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

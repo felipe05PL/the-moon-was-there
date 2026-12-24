@@ -1,0 +1,235 @@
+{
+ "id": "church-niagara-moonlight-1858",
+ "title": "Niagara Moonlight",
+ "artist": "Frederic Edwin Church",
+ "artist_dates": "1826–1900",
+ "year_text": "September 1858",
+ "museum": "Cooper Hewitt, Smithsonian Design Museum (1917-4-1062)",
+ "page_url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22010",
+ "image": {
+  "page": "https://collection.cooperhewitt.org/view/objects/asitem/id/22010",
+  "licence": "CC0",
+  "credit": "Cooper Hewitt, Smithsonian Design Museum, gift of Louis P. Church, 1917-4-1062"
+ },
+ "category": "site",
+ "summary": "A quick pencil sketch from below the Falls, inscribed “Niagara Moonlight, Sep /58”. The Moon is a plain circle. The month is Church's own, so the full Moon leaves a handful of nights.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk_or_night",
+  "phase": "full",
+  "why_phase": "Plain circle, noted before looking at title or date"
+ },
+ "site": {
+  "sources": [
+   {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "what_it_supports": "Shape of the real horizon"
+   },
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22010",
+    "what_it_supports": "Museum record: title, place and period"
+   }
+  ],
+  "place": "Below the Falls, Niagara",
+  "observer": {
+   "lat": 43.079,
+   "lon": -79.077,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Inscribed by the artist"
+ },
+ "view": {
+  "size": [
+   1000,
+   1650
+  ],
+  "target": {
+   "x": 444,
+   "y": 360
+  },
+  "altitude_range": [
+   5,
+   60
+  ],
+  "how": "Which way he looked is not clear from the sketch, so no direction is used"
+ },
+ "window": {
+  "start": "1858-09-01",
+  "end": "1858-09-30",
+  "why": "Inscribed by the artist: Sep /58",
+  "sources": [
+   {
+    "url": "https://collection.cooperhewitt.org/view/objects/asitem/id/22010",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "“Niagara Moonlight, Sep /58” written by the artist",
+   "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/22010",
+   "supports": {
+    "after": "1858-08-31",
+    "before": "1858-10-01"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No direction: only the month and the round Moon are used",
+  "A plain circle is shorthand; the real Moon may have been a little short of full"
+ ],
+ "already_dated": null,
+ "sources": [],
+ "researched_by": "Claude Opus",
+ "res": {
+  "id": "church-niagara-moonlight-1858",
+  "computed_at": "2026-12-24T14:38",
+  "constraint": {
+   "lat": 43.079,
+   "lon": -79.077,
+   "start": "1858-09-01",
+   "end": "1858-09-30",
+   "body": "moon",
+   "az": null,
+   "az_tol": 4,
+   "alt": [
+    5,
+    60
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    0
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 5,
+  "n_after_clues": 5,
+  "lunations": [
+   [
+    "1858-09-20",
+    "1858-09-21",
+    "1858-09-22",
+    "1858-09-24",
+    "1858-09-25"
+   ]
+  ],
+  "runs": [
+   [
+    "1858-09-20",
+    "1858-09-25",
+    5
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1858-09-20",
+    "date_julian": "1858-09-08",
+    "lmt_start": "18:00",
+    "lmt_mid": "22:44",
+    "lmt_end": "03:26",
+    "az": 185.6,
+    "alt": 35.64,
+    "sun_alt": -43.1,
+    "phase": 156.3,
+    "illum": 0.96,
+    "minutes": 568,
+    "ut_mid": "1858-09-21T04:00Z",
+    "fit": 0.0,
+    "clues_for": [
+     "“Niagara Moonlight, Sep /58” written by the artist"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1858-09-21",
+    "date_julian": "1858-09-09",
+    "lmt_start": "18:00",
+    "lmt_mid": "23:18",
+    "lmt_end": "04:34",
+    "az": 183.0,
+    "alt": 41.91,
+    "sun_alt": -45.5,
+    "phase": 168.5,
+    "illum": 0.99,
+    "minutes": 636,
+    "ut_mid": "1858-09-22T04:34Z",
+    "fit": 0.0,
+    "clues_for": [
+     "“Niagara Moonlight, Sep /58” written by the artist"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1858-09-22",
+    "date_julian": "1858-09-10",
+    "lmt_start": "18:12",
+    "lmt_mid": "23:58",
+    "lmt_end": "05:44",
+    "az": 181.9,
+    "alt": 48.45,
+    "sun_alt": -46.5,
+    "phase": 181.0,
+    "illum": 1.0,
+    "minutes": 694,
+    "ut_mid": "1858-09-23T05:14Z",
+    "fit": 0.0,
+    "clues_for": [
+     "“Niagara Moonlight, Sep /58” written by the artist"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1858-09-24",
+    "date_julian": "1858-09-12",
+    "lmt_start": "18:34",
+    "lmt_mid": "00:12",
+    "lmt_end": "05:50",
+    "az": 169.0,
+    "alt": 54.46,
+    "sun_alt": -46.7,
+    "phase": 193.6,
+    "illum": 0.99,
+    "minutes": 678,
+    "ut_mid": "1858-09-24T05:28Z",
+    "fit": 0.0,
+    "clues_for": [
+     "“Niagara Moonlight, Sep /58” written by the artist"
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1858-09-25",
+    "date_julian": "1858-09-13",
+    "lmt_start": "02:12",
+    "lmt_mid": "02:46",
+    "lmt_end": "03:20",
+    "az": 216.5,
+    "alt": 57.06,
+    "sun_alt": -32.2,
+    "phase": 207.7,
+    "illum": 0.94,
+    "minutes": 70,
+    "ut_mid": "1858-09-25T08:02Z",
+    "fit": 0.75,
+    "clues_for": [
+     "“Niagara Moonlight, Sep /58” written by the artist"
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 5,
+   "expected_by_chance": null,
+   "p_at_least_one": null
+  },
+  "years_searched": 0.08,
+  "confidence": "shortlist"
+ }
+}

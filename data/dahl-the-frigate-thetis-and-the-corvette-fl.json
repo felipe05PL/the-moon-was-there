@@ -1,0 +1,117 @@
+{
+ "id": "dahl-the-frigate-thetis-and-the-corvette-fl",
+ "wikidata": "Q135672384",
+ "title": "The Frigate Thetis and the Corvette Flora on the River Tagus",
+ "artist": "Carl Dahl",
+ "year_text": "1844",
+ "museum": "Thorvaldsen Museum",
+ "page_url": "https://kataloget.thorvaldsensmuseum.dk/en/B206",
+ "image": {
+  "commons_file": "Fregatten Thetis og korvetten Flora på Tajofloden ved aftenbelysning, 1844.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Fregatten_Thetis_og_korvetten_Flora_på_Tajofloden_ved_aftenbelysning,_1844.jpg",
+  "licence": "Public domain",
+  "credit": "Thorvaldsen Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A glowing sunset on the Tagus with Danish warships, painted in Copenhagen for Thorvaldsen and exhibited in 1844. It draws on a visit of 1840 and assembles the ships rather than recording one evening.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Low Sun hidden in a cloud bank with a fan of rays above blue mountains; no Moon"
+ },
+ "site": {
+  "place": "On the Tagus roads off Lisbon (approximate)",
+  "observer": {
+   "lat": 38.7,
+   "lon": -9.16,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title",
+  "sources": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Carl_Dahl_(Maler,_1812)",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   854
+  ],
+  "target": {
+   "x": 325.0,
+   "y": 548.0
+  },
+  "horizon_y": 640.0,
+  "azimuth": 285,
+  "azimuth_err": 35,
+  "how": "Assumption: a summer sunset from the Lisbon roads towards the river mouth; the painted mountains could not be identified",
+  "altitude": 4,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1840-05-01",
+  "end": "1840-10-31",
+  "why": "The painter's documented visit to Lisbon was aboard the corvette Flora in 1840 (months assumed). The canvas is a 1844 Copenhagen commission. No 1844 voyage of his to the Tagus was found.",
+  "sources": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Carl_Dahl_(Maler,_1812)",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://arkivet.thorvaldsensmuseum.dk/documents/ea6925",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Commissioned by Thorvaldsen after a small picture offered in October 1843; exhibited in Copenhagen in April 1844",
+   "source": "https://arkivet.thorvaldsensmuseum.dk/documents/ea6925",
+   "supports": {
+    "before": "1844-04-01"
+   },
+   "independent": true
+  },
+  {
+   "text": "Carl Dahl sailed to Lisbon on the corvette Flora in 1840",
+   "source": "https://de.wikipedia.org/wiki/Carl_Dahl_(Maler,_1812)",
+   "independent": true
+  },
+  {
+   "text": "The frigate Thetis was only launched on 30 April 1840 and first commissioned in April 1842, so the two-ship scene does not match the 1840 visit",
+   "source": "https://en.wikipedia.org/wiki/HDMS_Thetis_(1840)",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Commissioned studio picture years after the trip",
+  "Thetis was apparently not at sea in 1840",
+  "Mountains not identified"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://kataloget.thorvaldsensmuseum.dk/en/B206",
+   "what_it_supports": "Date 1844, exhibition, size"
+  },
+  {
+   "url": "https://arkivet.thorvaldsensmuseum.dk/documents/ea6925",
+   "what_it_supports": "Commission letters"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Carl_Dahl_(Maler,_1812)",
+   "what_it_supports": "Lisbon voyage 1840"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/HDMS_Thetis_(1840)",
+   "what_it_supports": "Thetis launch and commissioning"
+  }
+ ],
+ "why_undatable": "Carl Dahl painted it in Copenhagen for the sculptor Thorvaldsen. He had been in Lisbon in 1840, four years earlier, and he put ships together that were not there at the same time.",
+ "artist_dates": "1812-1865",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

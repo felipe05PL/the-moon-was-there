@@ -1,0 +1,101 @@
+{
+ "id": "walden-waikiki-moonlight",
+ "wikidata": "Q111164014",
+ "title": "Waikiki Moonlight",
+ "artist": "Lionel Walden",
+ "year_text": "1915",
+ "museum": "Honolulu Museum of Art",
+ "page_url": null,
+ "image": {
+  "commons_file": "Lionel Walden - 'Waikiki Moonlight', oil on canvas, c. 1915, HAA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lionel_Walden_-_'Waikiki_Moonlight',_oil_on_canvas,_c._1915,_HAA.jpg",
+  "licence": "Public domain",
+  "credit": "Honolulu Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Walden shows a hazy round Moon over the breakers at Waikiki around 1915. There is no landmark and only an approximate year.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Round orange-yellow disc with soft edge in a violet hazy sky, broken glitter down to the beach.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Waikiki beach, Honolulu",
+  "observer": {
+   "lat": 21.2794,
+   "lon": -157.8286,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; no Diamond Head or other landmark visible",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/node/1402941274",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   845
+  ],
+  "target": {
+   "x": 725.0,
+   "y": 57.0
+  },
+  "horizon_y": 237.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 7,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1911-01-01",
+  "end": "1918-12-31",
+  "why": "Dated c. 1915; Walden spent much of the First World War years in the islands",
+  "sources": [
+   {
+    "url": "https://www.askart.com/bio/Lionel_Walden/5152/Lionel_Walden",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Lionel_Walden",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "From 1912 Walden split his time between France and Hawaii, mostly Hawaii during the war.",
+   "source": "https://www.askart.com/bio/Lionel_Walden/5152/Lionel_Walden",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Window of several years",
+  "No azimuth",
+  "Source image is a skewed amateur photograph"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lionel_Walden",
+   "what_it_supports": "biography"
+  },
+  {
+   "url": "https://www.askart.com/bio/Lionel_Walden/5152/Lionel_Walden",
+   "what_it_supports": "stays in Hawaii"
+  },
+  {
+   "url": "https://www.openstreetmap.org/node/1402941274",
+   "what_it_supports": "coordinates of Waikiki"
+  }
+ ],
+ "why_undatable": "Moon, waves and nothing else. Any full Moon of his Hawaiian years will do.",
+ "artist_dates": "1861-1933",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

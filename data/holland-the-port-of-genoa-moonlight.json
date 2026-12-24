@@ -1,0 +1,88 @@
+{
+ "id": "holland-the-port-of-genoa-moonlight",
+ "wikidata": "Q119080564",
+ "title": "The Port of Genoa, Moonlight",
+ "artist": "James Holland",
+ "year_text": "1852",
+ "museum": "Walker Art Gallery",
+ "page_url": "https://www.wikidata.org/wiki/Q119080564",
+ "image": {
+  "commons_file": "James Holland (1799-1870) - The Port of Genoa, Moonlight - WAG 776 - Walker Art Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:James_Holland_(1799-1870)_-_The_Port_of_Genoa,_Moonlight_-_WAG_776_-_Walker_Art_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Walker Art Gallery, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Holland's Genoa moonlight was painted in 1852, after his first visit in 1851. It is a composed harbour view and the Moon cannot be trusted for a date.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Pale full disc in thin cloud just right of the lighthouse, reflection in the harbour.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "On the water of the Port of Genoa, looking toward the Carignano hill (assumption)",
+  "observer": {
+   "lat": 44.4,
+   "lon": 8.915,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Domed church on a hill at right taken to be the Carignano basilica.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1000,
+   712
+  ],
+  "target": {
+   "x": 537.0,
+   "y": 228.0
+  },
+  "horizon_y": 478.0,
+  "azimuth": 85,
+  "azimuth_err": 40,
+  "how": "Rough: Carignano to the right of the tower and open sea beyond imply looking about east from the harbour. Composed view.",
+  "altitude": 15,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1851-01-01",
+  "end": "1851-12-31",
+  "why": "1851 was Holland's first documented trip to Genoa; the oil is dated 1852.",
+  "sources": [
+   {
+    "url": "https://peppiattfineart.co.uk/landscapes/italian-views/a-street-in-genoa-italy",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "First visit to Genoa in 1851.",
+   "source": "https://peppiattfineart.co.uk/landscapes/italian-views/a-street-in-genoa-italy",
+   "supports": {
+    "after": "1851-01-01",
+    "before": "1851-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Studio composition from travel sketches",
+  "Lighthouse shape does not match the square Lanterna",
+  "Month of the visit unknown"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://peppiattfineart.co.uk/landscapes/italian-views/a-street-in-genoa-italy",
+   "what_it_supports": "1851 first Genoa visit"
+  }
+ ],
+ "why_undatable": "The lighthouse is the Lanterna, but Holland rearranged the harbour around it, and he painted this in the studio after his visit of 1851.",
+ "artist_dates": "1799-1870",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

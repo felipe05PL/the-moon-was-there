@@ -1,0 +1,637 @@
+{
+ "id": "pether-trafalgar-square-1861",
+ "wikidata": "Q74742071",
+ "title": "Trafalgar Square by Moonlight",
+ "artist": "Henry Pether",
+ "year_text": "1864-1865",
+ "museum": "London Museum",
+ "page_url": "https://collections.museumoflondon.org.uk/online/object/102210.html",
+ "image": {
+  "commons_file": "'Trafalgar Square by Moonlight', c1865 MoL.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:'Trafalgar_Square_by_Moonlight',_c1865_MoL.jpg",
+  "licence": "Public domain",
+  "credit": "London Museum, via Wikimedia Commons"
+ },
+ "category": "shortlist",
+ "summary": "Pether looks south from the steps of the National Gallery. The Moon hangs between Nelson's Column and the Victoria Tower, so we can read its place in the sky to within a few degrees: 175 degrees round and 11 up. In London a full Moon crosses the south that low only in the weeks around midsummer. The statue of Havelock is already there, and Landseer's lions are not. That leaves April 1861 to January 1867. The Moon's path tilts a little more or less over 18.6 years, and after 1863 the summer full Moons ran too high. Nine full Moons are left.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full round disc, white with a warm halo, low-middle sky among light clouds, south beyond Whitehall.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "North side of Trafalgar Square, by the National Gallery terrace (raised viewpoint), looking south",
+  "observer": {
+   "lat": 51.50852,
+   "lon": -0.12777,
+   "eye_m": 2
+  },
+  "certainty": "sure",
+  "how_identified": "Balustrade, fountains, Nelson's Column, George IV statue at left, Victoria Tower down Whitehall.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   895,
+   600
+  ],
+  "target": {
+   "x": 398.0,
+   "y": 300.0
+  },
+  "horizon_y": 400.0,
+  "azimuth": 175,
+  "azimuth_err": 7,
+  "how": "Fit of four landmarks (two with assumed plinth coordinates): image centre 180.6 deg, focal length 496 px.",
+  "altitude": 11,
+  "altitude_err": 4,
+  "landmarks": [
+   {
+    "name": "Nelson's Column (top of statue)",
+    "x": 505.0,
+    "lat": 51.50776,
+    "lon": -0.12793,
+    "source": "https://www.openstreetmap.org/way/150920358"
+   },
+   {
+    "name": "Victoria Tower",
+    "x": 368.0,
+    "lat": 51.49833,
+    "lon": -0.12536,
+    "source": "https://www.openstreetmap.org/way/367642689"
+   },
+   {
+    "name": "Havelock statue (south-east plinth)",
+    "x": 278.0,
+    "lat": 51.50775,
+    "lon": -0.12737,
+    "source": "https://en.wikipedia.org/wiki/Statue_of_Henry_Havelock,_Trafalgar_Square"
+   },
+   {
+    "name": "Napier statue (south-west plinth)",
+    "x": 740.0,
+    "lat": 51.50775,
+    "lon": -0.12852,
+    "source": "https://www.wikiwand.com/en/articles/List_of_public_art_in_Trafalgar_Square_and_the_vicinity"
+   }
+  ]
+ },
+ "window": {
+  "start": "1861-04-10",
+  "end": "1867-01-30",
+  "why": "Havelock statue (unveiled 10 April 1861) is present and Landseer's lions (unveiled 31 January 1867) are absent.",
+  "sources": [
+   {
+    "url": "https://www.wikiwand.com/en/articles/List_of_public_art_in_Trafalgar_Square_and_the_vicinity",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Statue_of_Henry_Havelock,_Trafalgar_Square",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Havelock statue present.",
+   "source": "https://www.wikiwand.com/en/articles/List_of_public_art_in_Trafalgar_Square_and_the_vicinity",
+   "supports": {
+    "after": "1861-04-10"
+   },
+   "independent": true
+  },
+  {
+   "text": "No lions at the column base.",
+   "source": "https://www.wikiwand.com/en/articles/List_of_public_art_in_Trafalgar_Square_and_the_vicinity",
+   "supports": {
+    "before": "1867-01-30"
+   },
+   "independent": true
+  },
+  {
+   "text": "Museum dating about 1862 to 1867.",
+   "source": "https://shop.londonmuseum.org.uk/products/pod447659",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Pether used a formulaic full Moon and may have moved it for effect.",
+  "Lions judged absent from a small image.",
+  "Museum page refused access.",
+  "Pether painted full Moons for a living. The place in the sky is a possible one, but he may still have chosen it because it looked good beside the column."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikiwand.com/en/articles/List_of_public_art_in_Trafalgar_Square_and_the_vicinity",
+   "what_it_supports": "Havelock and lion dates"
+  },
+  {
+   "url": "https://shop.londonmuseum.org.uk/products/pod447659",
+   "what_it_supports": "museum dating"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "artist_dates": "1800-1880",
+ "headline": "A full Moon this low stood over Whitehall in the summers of 1861, 1862 and 1863",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": {
+  "id": "pether-trafalgar-square-1861",
+  "computed_at": "2026-12-24T16:05",
+  "constraint": {
+   "lat": 51.50852,
+   "lon": -0.12777,
+   "start": "1861-04-10",
+   "end": "1867-01-30",
+   "body": "moon",
+   "az": 175.1,
+   "az_tol": 4.148493702538307,
+   "alt": [
+    7.079810430798162,
+    15.52018956920184
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 175.1,
+   "alt": 11.3,
+   "az_err": 1.0,
+   "alt_err": 0.5,
+   "fit_rms_deg": 0.08,
+   "scale_px_per_deg": 8.69,
+   "field_of_view_deg": 83.9,
+   "residuals_deg": [
+    -0.07,
+    0.12,
+    -0.07,
+    0.01
+   ],
+   "n_landmarks": 4
+  },
+  "n_sky_only": 18,
+  "n_after_clues": 18,
+  "lunations": [
+   [
+    "1861-04-26"
+   ],
+   [
+    "1861-05-23",
+    "1861-05-25",
+    "1861-05-26"
+   ],
+   [
+    "1861-06-20",
+    "1861-06-21",
+    "1861-06-23"
+   ],
+   [
+    "1861-07-19",
+    "1861-07-20"
+   ],
+   [
+    "1862-05-15"
+   ],
+   [
+    "1862-06-10",
+    "1862-06-11",
+    "1862-06-13"
+   ],
+   [
+    "1862-07-09",
+    "1862-07-10"
+   ],
+   [
+    "1863-06-01",
+    "1863-06-03"
+   ],
+   [
+    "1863-06-29"
+   ]
+  ],
+  "runs": [
+   [
+    "1861-04-26",
+    "1861-04-26",
+    1
+   ],
+   [
+    "1861-05-23",
+    "1861-05-26",
+    3
+   ],
+   [
+    "1861-06-20",
+    "1861-06-23",
+    3
+   ],
+   [
+    "1861-07-19",
+    "1861-07-20",
+    2
+   ],
+   [
+    "1862-05-15",
+    "1862-05-15",
+    1
+   ],
+   [
+    "1862-06-10",
+    "1862-06-13",
+    3
+   ],
+   [
+    "1862-07-09",
+    "1862-07-10",
+    2
+   ],
+   [
+    "1863-06-01",
+    "1863-06-03",
+    2
+   ],
+   [
+    "1863-06-29",
+    "1863-06-29",
+    1
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1861-06-21",
+    "date_julian": "1861-06-09",
+    "lmt_start": "22:46",
+    "lmt_mid": "23:04",
+    "lmt_end": "23:20",
+    "az": 175.3,
+    "alt": 12.32,
+    "sun_alt": -13.4,
+    "phase": 171.5,
+    "illum": 0.99,
+    "minutes": 36,
+    "ut_mid": "1861-06-21T23:04Z",
+    "fit": 0.23,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1861-05-25",
+    "date_julian": "1861-05-13",
+    "lmt_start": "00:02",
+    "lmt_mid": "00:20",
+    "lmt_end": "00:36",
+    "az": 175.4,
+    "alt": 12.38,
+    "sun_alt": -16.9,
+    "phase": 190.5,
+    "illum": 0.99,
+    "minutes": 36,
+    "ut_mid": "1861-05-25T00:20Z",
+    "fit": 0.24,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1861-05-26",
+    "date_julian": "1861-05-14",
+    "lmt_start": "01:04",
+    "lmt_mid": "01:22",
+    "lmt_end": "01:40",
+    "az": 175.2,
+    "alt": 12.69,
+    "sun_alt": -14.5,
+    "phase": 204.6,
+    "illum": 0.95,
+    "minutes": 38,
+    "ut_mid": "1861-05-26T01:22Z",
+    "fit": 0.31,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1861-07-19",
+    "date_julian": "1861-07-07",
+    "lmt_start": "21:32",
+    "lmt_mid": "21:50",
+    "lmt_end": "22:08",
+    "az": 175.0,
+    "alt": 12.81,
+    "sun_alt": -11.3,
+    "phase": 153.3,
+    "illum": 0.95,
+    "minutes": 38,
+    "ut_mid": "1861-07-19T21:50Z",
+    "fit": 0.34,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1861-06-20",
+    "date_julian": "1861-06-08",
+    "lmt_start": "21:42",
+    "lmt_mid": "22:00",
+    "lmt_end": "22:18",
+    "az": 175.0,
+    "alt": 12.87,
+    "sun_alt": -9.9,
+    "phase": 157.4,
+    "illum": 0.96,
+    "minutes": 38,
+    "ut_mid": "1861-06-20T22:00Z",
+    "fit": 0.35,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1861-06-23",
+    "date_julian": "1861-06-11",
+    "lmt_start": "23:46",
+    "lmt_mid": "00:04",
+    "lmt_end": "00:22",
+    "az": 175.0,
+    "alt": 13.56,
+    "sun_alt": -14.5,
+    "phase": 185.3,
+    "illum": 1.0,
+    "minutes": 38,
+    "ut_mid": "1861-06-23T00:04Z",
+    "fit": 0.5,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1862-06-11",
+    "date_julian": "1862-05-30",
+    "lmt_start": "23:04",
+    "lmt_mid": "23:22",
+    "lmt_end": "23:38",
+    "az": 175.4,
+    "alt": 13.88,
+    "sun_alt": -14.4,
+    "phase": 175.9,
+    "illum": 1.0,
+    "minutes": 36,
+    "ut_mid": "1862-06-11T23:22Z",
+    "fit": 0.58,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1861-05-23",
+    "date_julian": "1861-05-11",
+    "lmt_start": "22:58",
+    "lmt_mid": "23:16",
+    "lmt_end": "23:34",
+    "az": 175.1,
+    "alt": 13.96,
+    "sun_alt": -16.7,
+    "phase": 176.0,
+    "illum": 1.0,
+    "minutes": 38,
+    "ut_mid": "1861-05-23T23:16Z",
+    "fit": 0.6,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1862-07-09",
+    "date_julian": "1862-06-27",
+    "lmt_start": "21:48",
+    "lmt_mid": "22:06",
+    "lmt_end": "22:22",
+    "az": 175.4,
+    "alt": 14.05,
+    "sun_alt": -11.1,
+    "phase": 157.0,
+    "illum": 0.96,
+    "minutes": 36,
+    "ut_mid": "1862-07-09T22:06Z",
+    "fit": 0.61,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1862-05-15",
+    "date_julian": "1862-05-03",
+    "lmt_start": "00:20",
+    "lmt_mid": "00:38",
+    "lmt_end": "00:56",
+    "az": 175.1,
+    "alt": 14.15,
+    "sun_alt": -18.6,
+    "phase": 195.2,
+    "illum": 0.98,
+    "minutes": 38,
+    "ut_mid": "1862-05-15T00:38Z",
+    "fit": 0.64,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1862-06-13",
+    "date_julian": "1862-06-01",
+    "lmt_start": "00:08",
+    "lmt_mid": "00:26",
+    "lmt_end": "00:42",
+    "az": 175.2,
+    "alt": 14.68,
+    "sun_alt": -14.5,
+    "phase": 190.7,
+    "illum": 0.99,
+    "minutes": 36,
+    "ut_mid": "1862-06-13T00:26Z",
+    "fit": 0.75,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1861-07-20",
+    "date_julian": "1861-07-08",
+    "lmt_start": "22:32",
+    "lmt_mid": "22:50",
+    "lmt_end": "23:06",
+    "az": 175.3,
+    "alt": 14.98,
+    "sun_alt": -15.5,
+    "phase": 166.7,
+    "illum": 0.99,
+    "minutes": 36,
+    "ut_mid": "1861-07-20T22:50Z",
+    "fit": 0.81,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1862-06-10",
+    "date_julian": "1862-05-29",
+    "lmt_start": "21:58",
+    "lmt_mid": "22:16",
+    "lmt_end": "22:34",
+    "az": 175.1,
+    "alt": 14.97,
+    "sun_alt": -11.5,
+    "phase": 161.0,
+    "illum": 0.97,
+    "minutes": 38,
+    "ut_mid": "1862-06-10T22:16Z",
+    "fit": 0.82,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1861-04-26",
+    "date_julian": "1861-04-14",
+    "lmt_start": "00:18",
+    "lmt_mid": "00:36",
+    "lmt_end": "00:52",
+    "az": 175.5,
+    "alt": 15.39,
+    "sun_alt": -24.0,
+    "phase": 195.5,
+    "illum": 0.98,
+    "minutes": 36,
+    "ut_mid": "1861-04-26T00:36Z",
+    "fit": 0.91,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1863-06-29",
+    "date_julian": "1863-06-17",
+    "lmt_start": "22:02",
+    "lmt_mid": "22:10",
+    "lmt_end": "22:16",
+    "az": 172.8,
+    "alt": 15.39,
+    "sun_alt": -10.7,
+    "phase": 160.8,
+    "illum": 0.97,
+    "minutes": 16,
+    "ut_mid": "1863-06-29T22:10Z",
+    "fit": 0.94,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1862-07-10",
+    "date_julian": "1862-06-28",
+    "lmt_start": "22:52",
+    "lmt_mid": "22:54",
+    "lmt_end": "22:56",
+    "az": 171.8,
+    "alt": 15.44,
+    "sun_alt": -14.1,
+    "phase": 171.5,
+    "illum": 0.99,
+    "minutes": 6,
+    "ut_mid": "1862-07-10T22:54Z",
+    "fit": 0.97,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1863-06-01",
+    "date_julian": "1863-05-20",
+    "lmt_start": "23:20",
+    "lmt_mid": "23:24",
+    "lmt_end": "23:26",
+    "az": 171.9,
+    "alt": 15.48,
+    "sun_alt": -15.5,
+    "phase": 180.0,
+    "illum": 1.0,
+    "minutes": 8,
+    "ut_mid": "1863-06-01T23:24Z",
+    "fit": 0.98,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1863-06-03",
+    "date_julian": "1863-05-22",
+    "lmt_start": "00:24",
+    "lmt_mid": "00:24",
+    "lmt_end": "00:24",
+    "az": 171.1,
+    "alt": 15.49,
+    "sun_alt": -15.5,
+    "phase": 194.5,
+    "illum": 0.98,
+    "minutes": 2,
+    "ut_mid": "1863-06-03T00:24Z",
+    "fit": 0.99,
+    "clues_for": [
+     "Havelock statue present.",
+     "No lions at the column base."
+    ],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 347,
+   "expected_by_chance": 45.6,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 5.81,
+  "confidence": "shortlist"
+ }
+}

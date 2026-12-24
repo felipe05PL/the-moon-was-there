@@ -1,0 +1,129 @@
+{
+ "id": "roberts-the-castle-of-alcala-de-guadaira",
+ "wikidata": "Q59772796",
+ "title": "The Castle of Alcalá de Guadaíra",
+ "artist": "David Roberts",
+ "year_text": "1833",
+ "museum": "Museo del Prado",
+ "page_url": "https://en.wikipedia.org/wiki/The_Castle_of_Alcal%C3%A1_de_Guada%C3%ADra",
+ "image": {
+  "commons_file": "El Castillo de Alcalá de Guadaíra (David Roberts).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_Castillo_de_Alcalá_de_Guadaíra_(David_Roberts).jpg",
+  "licence": "Public domain",
+  "credit": "Museo del Prado, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "David Roberts painted the Moorish castle of Alcalá de Guadaíra against a low sun. He is documented there in May 1833, though the oil was probably composed from sketches.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Low pale-yellow sun half veiled in cloud above the castle; warm sky, evening smoke. Sunset assumed (westward view)."
+ },
+ "site": {
+  "place": "East of Alcalá de Guadaíra, across the Guadaíra, looking over the town to the castle",
+  "observer": {
+   "lat": 37.3365,
+   "lon": -5.8455,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "OSM: the Santiago church lies east of the castle; the picture shows a domed church in front of the castle. Position not verified on the ground.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   1020
+  ],
+  "target": {
+   "x": 737,
+   "y": 303
+  },
+  "horizon_y": 385,
+  "azimuth": 270,
+  "azimuth_err": 25,
+  "how": "View from the town side towards the castle, i.e. roughly west.",
+  "altitude": 5,
+  "altitude_err": 3,
+  "landmarks_used": [
+   {
+    "name": "Castle of Alcalá (towers and Águila church)",
+    "x": 760,
+    "lat": 37.33534,
+    "lon": -5.85524,
+    "source": "https://www.openstreetmap.org/way/470773876"
+   },
+   {
+    "name": "Domed church below, possibly Santiago",
+    "x": 675,
+    "lat": 37.33465,
+    "lon": -5.85053,
+    "source": "https://www.openstreetmap.org/way/143814276"
+   }
+  ]
+ },
+ "window": {
+  "start": "1833-05-01",
+  "end": "1833-05-31",
+  "why": "Sotheby's: Roberts visited Alcalá in May 1833 while based in Seville (late April to October 1833). A return visit is possible; outer limit 1833-10-31.",
+  "sources": [
+   {
+    "url": "https://www.sothebys.com/en/auctions/ecatalogue/2016/old-master-british-drawings-l16040/lot.326.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Visit to Alcalá in May 1833; made distant watercolours of the fortress.",
+   "source": "https://www.sothebys.com/en/auctions/ecatalogue/2016/old-master-british-drawings-l16040/lot.326.html",
+   "supports": {
+    "months": [
+     5
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Stay in Seville late April-October 1833.",
+   "source": "https://www.sothebys.com/en/auctions/ecatalogue/2016/old-master-british-drawings-l16040/lot.326.html",
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Composition probably dramatised; topography not verified",
+  "Direction and dome identification are assumptions",
+  "Sunrise not strictly excluded",
+  "Published letters not consulted"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.sothebys.com/en/auctions/ecatalogue/2016/old-master-british-drawings-l16040/lot.326.html",
+   "what_it_supports": "May 1833 visit"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Castle_of_Alcal%C3%A1_de_Guada%C3%ADra",
+   "what_it_supports": "Prado painting, 1833"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/470773876",
+   "what_it_supports": "castle position"
+  }
+ ],
+ "why_undatable": "Roberts was at Alcalá in May 1833 and the light is that of a sunset. Any evening of the month fits.",
+ "artist_dates": "1796-1864",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

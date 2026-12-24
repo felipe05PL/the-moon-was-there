@@ -1,0 +1,102 @@
+{
+ "id": "sisley-the-seine-near-by",
+ "wikidata": "Q137972216",
+ "title": "The Seine near By",
+ "artist": "Alfred Sisley",
+ "year_text": "1899",
+ "museum": "",
+ "page_url": "https://www.wikidata.org/wiki/Q137972216",
+ "image": {
+  "commons_file": "Sisley - the-seine-near-by.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sisley_-_the-seine-near-by.jpg",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "The Seine at By under a bright pale sky. There is no Sun or Moon in the picture, so there is nothing for astronomy to date.",
+ "sky": {
+  "body": "unclear",
+  "light": "day",
+  "why_phase": "No Sun or Moon disc even with strong contrast: pale white-lilac daytime sky only."
+ },
+ "site": {
+  "place": "Bank of the Seine at By (Thomery)",
+  "observer": {
+   "lat": 48.396,
+   "lon": 2.786,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title; coordinate of Le Bas de By",
+  "sources": [
+   {
+    "url": "https://photon.komoot.io/api/?q=By+Thomery",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   280,
+   235
+  ],
+  "target": null,
+  "horizon_y": 197,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1880-01-01",
+  "end": "1898-12-31",
+  "why": "The 1899 date is doubtful (Wikidata takes it from a Commons file; Sisley died in January 1899). Sisley worked in this district from 1880.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q137972216",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Alfred_Sisley",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "A few trees already yellow on the islet, others green",
+   "source": "https://www.wikidata.org/wiki/Q137972216",
+   "supports": {
+    "months": [
+     9,
+     10,
+     11
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No celestial body",
+  "Date 1899 unreliable"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q137972216",
+   "what_it_supports": "38 x 46 cm, date taken from Commons"
+  },
+  {
+   "url": "https://photon.komoot.io/api/?q=By+Thomery",
+   "what_it_supports": "coordinates"
+  }
+ ],
+ "why_undatable": "There is no Sun or Moon in it: our first look was wrong.",
+ "artist_dates": "1839-1899",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

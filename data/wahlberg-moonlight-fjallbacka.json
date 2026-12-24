@@ -1,0 +1,109 @@
+{
+ "id": "wahlberg-moonlight-fjallbacka",
+ "wikidata": "Q130718434",
+ "title": "Moonlight, Fjällbacka",
+ "artist": "Alfred Wahlberg",
+ "year_text": "1881",
+ "museum": "Fürstenberg Gallery|Gothenburg Museum of Art",
+ "page_url": "https://emp-web-34.zetcom.ch:443/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=2011&viewType=detailView",
+ "image": {
+  "commons_file": "Moonlight, Fjällbacka (Alfred Wahlberg) - Gothenburg Museum of Art - F 153.tif",
+  "page": "https://commons.wikimedia.org/wiki/File:Moonlight,_Fjällbacka_(Alfred_Wahlberg)_-_Gothenburg_Museum_of_Art_-_F_153.tif",
+  "licence": "CC BY 4.0",
+  "credit": "Photo: Hossein Sehatlou, Gothenburg Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Alfred Wahlberg's large moonlit view of the Fjällbacka waterfront, shown in Paris in 1881. It was a studio-sized Salon picture based on his summers there.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full round disc among heavy clouds, moderately low, glitter on the sea; night",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Waterfront road at Fjällbacka, under the Vetteberget cliffs",
+  "observer": {
+   "lat": 58.599,
+   "lon": 11.283,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title; cliffs on the left and open sea and skerries on the right. The exact spot is assumed.",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Fjällbacka&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   852
+  ],
+  "target": {
+   "x": 822.0,
+   "y": 292.0
+  },
+  "horizon_y": 574.0,
+  "azimuth": 190,
+  "azimuth_err": 40,
+  "how": "Assumption from topography: cliff on the landward (east) side at left and sea (west) at right means a view roughly south; Moon slightly right of picture centre",
+  "altitude": 14,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1878-06-01",
+  "end": "1881-03-31",
+  "why": "Assumption for the start: he returned many summers. Shown at the Paris Salon of spring 1881, so the sight it rests on is earlier than that.",
+  "sources": [
+   {
+    "url": "https://fjallbacka.com/om-fjallbacka/kultur/bild-form/alfred-wahlberg/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Shown at the Paris Salon of 1881",
+   "source": "https://fjallbacka.com/om-fjallbacka/kultur/bild-form/alfred-wahlberg/",
+   "supports": {
+    "before": "1881-04-30"
+   },
+   "independent": true
+  },
+  {
+   "text": "Wahlberg spent many summers at Fjällbacka",
+   "source": "https://fjallbacka.com/om-fjallbacka/kultur/bild-form/alfred-wahlberg/",
+   "supports": {
+    "months": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Large composed Salon canvas",
+  "Direction rests on the reading of the topography, not on measured landmarks",
+  "The summers he was there are not documented year by year"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://fjallbacka.com/om-fjallbacka/kultur/bild-form/alfred-wahlberg/",
+   "what_it_supports": "Salon 1881, many summers at Fjällbacka"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Fjällbacka&format=json",
+   "what_it_supports": "Coordinates"
+  }
+ ],
+ "why_undatable": "The cliff and the village are real. It is a large canvas made for the Paris Salon of 1881 from many summers on that coast, and 28 nights fit.",
+ "artist_dates": "1834-1906",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

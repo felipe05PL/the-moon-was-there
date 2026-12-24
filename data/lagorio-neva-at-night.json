@@ -1,0 +1,105 @@
+{
+ "id": "lagorio-neva-at-night",
+ "wikidata": null,
+ "title": "The Neva at Night",
+ "artist": "Lev Lagorio",
+ "year_text": "1878",
+ "museum": "",
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "The Neva in St Petersburg with the Peter and Paul spire and the palace quay under a glowing cloudy sky. No disc is visible, so the light cannot be tied to the Moon or the Sun with certainty.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk",
+  "why_phase": "No disc: a bright break in the clouds low in the sky with a pink-orange band on the horizon. Could be Moon behind cloud, or the Sun below or behind cloud on a summer night."
+ },
+ "site": {
+  "place": "On the Neva off the Palace Embankment, looking upstream (ENE)",
+  "observer": {
+   "lat": 59.942,
+   "lon": 30.3105,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Peter and Paul spire across the river on the left, long row of palaces with a granite quay on the right",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 90,
+   "y": 135
+  },
+  "horizon_y": 185,
+  "azimuth": 38,
+  "azimuth_err": 20,
+  "how": "Spire bearing about 20 deg from the assumed spot; quay vanishing point (x about 167) taken as azimuth 65 deg. Pixels are of a squashed thumbnail.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ],
+  "landmarks": [
+   {
+    "name": "Peter and Paul Cathedral spire",
+    "x": 17,
+    "lat": 59.95028,
+    "lon": 30.31667,
+    "source": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%BF%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80"
+   },
+   {
+    "name": "Winter Palace / Palace Embankment row (identification assumed)",
+    "x": 240,
+    "lat": 59.94028,
+    "lon": 30.31389,
+    "source": "https://ru.wikipedia.org/wiki/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%D0%B5%D1%86"
+   }
+  ]
+ },
+ "window": {
+  "start": "1876-01-01",
+  "end": "1878-12-31",
+  "why": "Painting dated 1878; no document places Lagorio on a given day. Open water excludes the frozen-river months. Russian dates of this period are Julian (add 12 days in the 19th century for Gregorian).",
+  "sources": []
+ },
+ "clues": [
+  {
+   "text": "Open water and sailing ships moored: navigation season, not winter",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Only a 256x256 squashed thumbnail; real proportions unknown",
+  "No catalogue record found for an 1878 canvas of this title",
+  "No disc"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lev_Lagorio",
+   "what_it_supports": "biography; lists only a later Moonlight on the Neva (1898)"
+  }
+ ],
+ "why_undatable": "The Winter Palace is on the right and the fortress on the left, so he looks north-east. The Moon itself is hidden.",
+ "artist_dates": "1827-1905",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

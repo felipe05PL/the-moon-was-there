@@ -1,0 +1,113 @@
+{
+ "id": "locher-midsummer-1887",
+ "wikidata": "Q136705934",
+ "title": "Midsummer Eve at Skagen Harbour",
+ "artist": "Carl Locher",
+ "year_text": "23 June 1887",
+ "museum": "",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Sankt_Hans_aften_p%C3%A5_Skagen_Havn_-_1887.png",
+ "image": {
+  "commons_file": "Carl Locher - Sankt Hans aften på Skagen Havn - 1887.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Sankt_Hans_aften_på_Skagen_Havn_-_1887.png",
+  "licence": "Public domain",
+  "credit": "Via Wikimedia Commons"
+ },
+ "category": "confirmed",
+ "summary": "Danes light their midsummer bonfires on the evening of 23 June, so the title gives the day. The year was the problem: one auction house read the signature as 82, another as 87. The Moon knows. On that evening in 1882 it was half lit and rather high in the south-west. In 1887 it was a thread, 7% lit, going down in the west-north-west within an hour of the Sun. Locher painted a low, thin crescent, lit on the right, with the last glow of the Sun further to the right. It is 1887.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Bright yellow crescent low over dark hills, with a reflection on the water below; twilight sky.",
+  "phase": "crescent_waxing"
+ },
+ "site": {
+  "place": "A harbour mole in the north of Denmark: Skagen by the title, more likely Hornbæk",
+  "observer": {
+   "lat": 56.0953,
+   "lon": 12.458,
+   "eye_m": 3
+  },
+  "certainty": "weak",
+  "how_identified": "Hornbæk local history page places the bonfire at the corner of the west and north moles. Locher lived in Hornbæk 1880-89; Skagen had no built harbour then. The historian says himself that he is guessing.",
+  "sources": [
+   {
+    "url": "https://www.pihl-hornbaek.dk/pihls-hornbaek-historier/hornbaek-havn-200-aar-plus/",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   924
+  ],
+  "target": {
+   "x": 724.0,
+   "y": 346.0
+  },
+  "horizon_y": 445.0,
+  "azimuth": 280,
+  "azimuth_err": 30,
+  "how": "Looking west from the mole along the coast towards Hesbjerg and Nakkehoved (bearing of the lighthouse from the harbour about 290 deg). Valid only for the Hornbæk reading.",
+  "altitude": 5,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1882-06-23",
+  "end": "1887-06-23",
+  "why": "The feast gives the day. The signature allows two years.",
+  "sources": [
+   {
+    "url": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Sankt_Hans_aften_p%C3%A5_Skagen_Havn_-_1887.png",
+    "what_it_supports": "Both readings of the signature"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "The title: Saint John's Eve, the evening of 23 June.",
+   "source": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Sankt_Hans_aften_p%C3%A5_Skagen_Havn_-_1887.png",
+   "independent": true
+  },
+  {
+   "text": "Signed C. Locher with two figures, read as 82 in a sale of 2002 and as 87 in 2005.",
+   "source": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Sankt_Hans_aften_p%C3%A5_Skagen_Havn_-_1887.png",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Skagen had no built harbour in 1887, and the hills across the water do not look like it. A local historian proposes Hornbæk, where Locher lived. For the Moon it makes no difference.",
+  "The painted crescent is a little thicker than the real one.",
+  "Between 1880 and 1888, only 1887 gives a thin evening crescent on that date. We checked every year."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://commons.wikimedia.org/wiki/File:Carl_Locher_-_Sankt_Hans_aften_p%C3%A5_Skagen_Havn_-_1887.png",
+   "what_it_supports": "The picture, the signature and the two readings"
+  },
+  {
+   "url": "https://www.pihl-hornbaek.dk/pihls-hornbaek-historier/hornbaek-havn-200-aar-plus/",
+   "what_it_supports": "The mole of Hornbæk as another possible place"
+  },
+  {
+   "url": "https://biografiskleksikon.lex.dk/Carl_Locher",
+   "what_it_supports": "Locher lived in Hornbæk from 1880 to 1889"
+  }
+ ],
+ "date": "1887-06-23",
+ "artist_dates": "1851-1915",
+ "headline": "23 June 1887. The Moon settles an old doubt about the year",
+ "real_sky": {
+  "ut": "1887-06-23T20:21Z",
+  "lat": 56.094,
+  "lon": 12.457,
+  "az": 300,
+  "alt": 8,
+  "fov": 50,
+  "ground": "water",
+  "caption": "The real sky on 23 June 1887, twenty minutes after sunset, on the north coast of Denmark. The crescent is five or six degrees high, and the Sun has gone down to its right."
+ },
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

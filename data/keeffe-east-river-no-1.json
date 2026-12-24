@@ -1,0 +1,95 @@
+{
+ "id": "keeffe-east-river-no-1",
+ "wikidata": null,
+ "title": "East River No. 1",
+ "artist": "Georgia O'Keeffe",
+ "year_text": "1927.0",
+ "museum": "New Jersey State Museum (probably: East River from the Shelton / East River No. 1)",
+ "page_url": "https://collections.okeeffemuseum.org/object/8678",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "O'Keeffe looks out from her high-rise flat across the East River towards Queens, with a dazzling Sun. The view direction is clear only roughly.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "White-yellow Sun with halo and rays, high above the river and factory smoke. Daytime, not Moon."
+ },
+ "site": {
+  "place": "Shelton Hotel, 525 Lexington Avenue, Manhattan, suite 3003 (30th floor)",
+  "observer": {
+   "lat": 40.7554,
+   "lon": -73.97263,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Series painted from the couple's high-floor rooms; coordinates from Nominatim",
+  "sources": [
+   {
+    "url": "https://www.nyclgbtsites.org/?p=1029",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 127,
+   "y": 22
+  },
+  "horizon_y": 150,
+  "azimuth": 105,
+  "azimuth_err": 35,
+  "how": "The East River and Queens lie east of the hotel; no Queens building identified, so only the general view direction. Sun at centre of the picture.",
+  "altitude": 30,
+  "altitude_err": 15
+ },
+ "window": {
+  "start": "1927-01-01",
+  "end": "1928-02-28",
+  "why": "Work dated 1927-28; exhibition history places a showing at the Intimate Gallery in 1928 (month not verified)",
+  "sources": [
+   {
+    "url": "https://collections.okeeffemuseum.org/object/8678",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Heavy chimney smoke and haze; no leaves or snow readable",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Input image is a 256 px squashed thumbnail",
+  "No landmark identified",
+  "Stylised Sun; height and size may be free",
+  "Identification with the New Jersey canvas is by title, not compared by image"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collections.okeeffemuseum.org/object/8678",
+   "what_it_supports": "East River from the Shelton, 1927-1928, New Jersey State Museum"
+  },
+  {
+   "url": "https://metmuseum.org/art/collection/search/484832",
+   "what_it_supports": "O'Keeffe at the Shelton 1925-1936, view across to Long Island City"
+  },
+  {
+   "url": "https://www.nyclgbtsites.org/?p=1029",
+   "what_it_supports": "suite 3003, 30th floor"
+  }
+ ],
+ "why_undatable": "O'Keeffe looked east from the thirtieth floor of the Shelton Hotel. The Sun with its rings is an invention of light, too vague to measure.",
+ "artist_dates": "1887-1986",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

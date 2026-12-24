@@ -1,0 +1,125 @@
+{
+ "id": "cumming-a-sailing-boat-off-a-coastal-inlet-at",
+ "wikidata": null,
+ "title": "A sailing boat off a coastal inlet at moonlight, probably Trincomalee",
+ "artist": "Constance Frederica Gordon-Cumming",
+ "year_text": "1873",
+ "museum": "The Metropolitan Museum of Art",
+ "page_url": "https://www.metmuseum.org/art/collection/search/929275",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Constance Gordon-Cumming painted a moonlit bay, probably at Trincomalee, where her own book places her in September and October 1873. Clouds hide the Moon, so its shape and exact place cannot be read.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "No disc: a bright break under a dark cloud, with a broad glitter patch on calm water. Title and Met text say moonlight.",
+  "phase": null
+ },
+ "site": {
+  "place": "Shore of the bay at Trincomalee (she stayed at the Government Agent's house on the headland near Fort Frederick)",
+  "observer": {
+   "lat": 8.579,
+   "lon": 81.2438,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Met says 'probably Trincomalee'; the view was not matched to a map",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/439563994",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   1164
+  ],
+  "target": {
+   "x": 810,
+   "y": 320
+  },
+  "horizon_y": 630,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1873-09-15",
+  "end": "1873-10-31",
+  "why": "Her book places her at Fort Frederick on Monday 29 September 1873 (day of week fits 1873), says it was then the end of September and that the stay lasted about a month",
+  "sources": [
+   {
+    "url": "https://www.gutenberg.org/ebooks/78228",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Two Happy Years in Ceylon, chapter XIX: sketching at Trincomalee on Monday, September 29th, the day after arriving at Fort Frederick.",
+   "source": "https://www.gutenberg.org/ebooks/78228",
+   "supports": {
+    "months": [
+     9
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Same book: she stayed in Trincomalee through about a month of the Bishop's illness.",
+   "source": "https://www.gutenberg.org/ebooks/78228",
+   "supports": {
+    "months": [
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "The book mentions watching a full-moon rise from the Saami Rock at Trincomalee on one of the worship evenings (not necessarily this view).",
+   "source": "https://www.gutenberg.org/ebooks/78228",
+   "supports": {
+    "months": [
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Moon hidden",
+  "Location only probable",
+  "No azimuth"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.metmuseum.org/art/collection/search/929275",
+   "what_it_supports": "title, 1873, moon shielded by clouds (from search summary)"
+  },
+  {
+   "url": "https://www.gutenberg.org/ebooks/78228",
+   "what_it_supports": "dates of the Trincomalee stay"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/439563994",
+   "what_it_supports": "coordinates of Fort Frederick"
+  }
+ ],
+ "why_undatable": "The Moon is behind the clouds. The place is only thought to be Trincomalee, in Sri Lanka.",
+ "artist_dates": "1837-1924",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

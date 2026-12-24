@@ -1,0 +1,114 @@
+{
+ "id": "korovin-bastille",
+ "wikidata": null,
+ "title": "Bastille",
+ "artist": "Konstantin Korovin",
+ "year_text": "1928",
+ "museum": "",
+ "page_url": "https://gallerix.org/album/Korovin/pic/glrx-705544988",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "A decorative Paris night scene with a full Moon beside the July Column. Neither the side of the square nor any particular night can be established.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Round pale disc in a greenish night sky just left of the July Column. A larger unsquashed reproduction (landscape format) is on Gallerix.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Place de la Bastille, on one of the streets running into the square (which one is not identified; coordinate is the column itself)",
+  "observer": {
+   "lat": 48.8532,
+   "lon": 2.3692,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Only the July Column identifies the place; the column looks alike from all sides at this scale",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/July_Column",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 136,
+   "y": 74
+  },
+  "horizon_y": 180,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1923-01-01",
+  "end": "1928-12-31",
+  "why": "Korovin lived in Paris from 1923 and the picture is listed as 1928",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Konstantin_Korovin",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://gallerix.org/album/Korovin/pic/glrx-705544988",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Trees in full leaf and wet pavement",
+   "source": null,
+   "supports": {
+    "months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "before": "1928-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Viewing direction unknown",
+  "Korovin painted many similar Paris nocturnes for sale",
+  "The batch image is squashed to a square"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://gallerix.org/album/Korovin/pic/glrx-705544988",
+   "what_it_supports": "Title, year 1928, undistorted image"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Konstantin_Korovin",
+   "what_it_supports": "Paris from 1923 (search result)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/July_Column",
+   "what_it_supports": "Coordinates"
+  }
+ ],
+ "why_undatable": "Korovin repeated the Paris boulevards many times. We could not find out from which side of the column he looked.",
+ "artist_dates": "1861-1939",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

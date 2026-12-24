@@ -1,0 +1,126 @@
+{
+ "id": "pissarro-snow-setting-sun-eragny",
+ "wikidata": "Q82119563",
+ "title": "Snow, Setting Sun, Éragny",
+ "artist": "Camille Pissarro",
+ "year_text": "1894",
+ "museum": "New Orleans Museum of Art",
+ "page_url": "https://www.wikidata.org/wiki/Q82119563",
+ "image": {
+  "commons_file": "Camille pissarro neige soleil couchant eragny).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Camille_pissarro_neige_soleil_couchant_eragny).jpg",
+  "licence": "Public domain",
+  "credit": "New Orleans Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A winter sunset seen through bare trees over a snowy meadow at Eragny, signed 1894. The Sun is clear but no building fixes the direction.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Small yellow Sun with a clear disc, low behind bare trees just above the wooded ridge, left of centre. Snow or hoar frost on the meadow."
+ },
+ "site": {
+  "place": "Pissarro's house or studio window, Eragny-sur-Epte, over the meadow",
+  "observer": {
+   "lat": 49.31333,
+   "lon": 1.77528,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "High viewpoint over a fenced meadow; title says Eragny. Window not documented for this canvas.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q22979957",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   943
+  ],
+  "target": {
+   "x": 337.0,
+   "y": 221.0
+  },
+  "horizon_y": 330.0,
+  "azimuth": 245,
+  "azimuth_err": 35,
+  "how": "Assumed view from the house westwards across the meadow (towards Bazincourt, about 261 deg from the house); the Sun is about 15 deg left of picture centre. No landmark visible.",
+  "altitude": 4,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1894-01-01",
+  "end": "1894-12-31",
+  "why": "Signed '94. Snow restricts it to the winter months (January to March, or December).",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q82119563",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://publications.artic.edu/pissarro/api/epub/7/27/print_view",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Thin snow or frost, bare trees: winter.",
+   "source": "https://www.wikidata.org/wiki/Q82119563",
+   "supports": {
+    "months": [
+     1,
+     2,
+     3,
+     12
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Pissarro was in Belgium from late June to early October 1894.",
+   "source": "https://publications.artic.edu/pissarro/api/epub/7/27/print_view",
+   "supports": {
+    "months": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11,
+     12
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No landmark; the direction assumes a westward view from the house.",
+  "Eye level estimated.",
+  "Early 1894 or December 1894 cannot be told apart from documents found."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q82119563",
+   "what_it_supports": "Museum, catalogue code 1021"
+  },
+  {
+   "url": "https://publications.artic.edu/pissarro/api/epub/7/27/print_view",
+   "what_it_supports": "1894 chronology"
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q22979957",
+   "what_it_supports": "Coordinates of the house"
+  }
+ ],
+ "why_undatable": "It must be a view from the window at Éragny, in one of the two winters of 1894. There is nothing on the horizon to measure from.",
+ "artist_dates": "1830-1903",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

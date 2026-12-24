@@ -1,0 +1,94 @@
+{
+ "id": "lagorio-view-of-kronstadt-raid",
+ "wikidata": null,
+ "title": "View of the Kronstadt Roadstead",
+ "artist": "Lev Lagorio",
+ "year_text": "1876",
+ "museum": "State Russian Museum (same title, 1876, 41 x 71 cm; match with the thumbnail assumed)",
+ "page_url": "https://rusmuseumvrm.ru/data/collections/painting/19_20/z-2948/index.php",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Ships at anchor off Kronstadt under a pearly overcast sky. No landmark fixes the direction, and the light seems to be a hidden Sun.",
+ "sky": {
+  "body": "unclear",
+  "light": "day",
+  "why_phase": "Diffuse bright patch behind thin cloud, no disc. The museum text describes a gloomy day, so it is most likely a veiled Sun."
+ },
+ "site": {
+  "place": "Kronstadt roadstead, on the water",
+  "observer": {
+   "lat": 59.99,
+   "lon": 29.74,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title; mole with a forest of masts on the right",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 124,
+   "y": 145
+  },
+  "horizon_y": 175,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1876-01-01",
+  "end": "1876-12-31",
+  "why": "Year on the picture record; ice-free season only. Russian dates of this period are Julian (add 12 days in the 19th century for Gregorian).",
+  "sources": [
+   {
+    "url": "https://rusmuseumvrm.ru/data/collections/painting/19_20/z-2948/index.php",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Open roadstead full of ships: navigation season",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No identifiable landmark, so no direction",
+  "Squashed thumbnail (true ratio about 1.73 if it is the Russian Museum canvas)",
+  "No disc"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://rusmuseumvrm.ru/data/collections/painting/19_20/z-2948/index.php",
+   "what_it_supports": "date, size, gloomy-day description"
+  }
+ ],
+ "why_undatable": "Ships, water and a light behind the clouds. Nothing gives a direction.",
+ "artist_dates": "1827-1905",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

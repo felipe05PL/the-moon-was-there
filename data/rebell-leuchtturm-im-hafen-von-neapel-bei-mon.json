@@ -1,0 +1,119 @@
+{
+ "id": "rebell-leuchtturm-im-hafen-von-neapel-bei-mon",
+ "wikidata": "Q28005639",
+ "title": "Lighthouse in the Harbour of Naples by Moonlight",
+ "artist": "Josef Rebell",
+ "year_text": "1827",
+ "museum": "Belvedere",
+ "page_url": "https://sammlung.belvedere.at/objects/4967/leuchtturm-im-hafen-von-neapel-bei-mondschein",
+ "image": {
+  "commons_file": "Joseph Rebell - Leuchtturm im Hafen von Neapel bei Mondschein - 6217 - Österreichische Galerie Belvedere.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Leuchtturm_im_Hafen_von_Neapel_bei_Mondschein_-_6217_-_Österreichische_Galerie_Belvedere.jpg",
+  "licence": "Public domain",
+  "credit": "Belvedere, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Rebell shows the old Naples harbour lighthouse under a full Moon with Vesuvius glowing behind. He dated it 1827, long after his Naples years, so it is very likely a studio picture from memory.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Full round disc in a gap in the clouds, with its glitter path on the sea; erupting Vesuvius at left.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Naples harbour, shore beside the old Lanterna del Molo",
+  "observer": {
+   "lat": 40.8385,
+   "lon": 14.2555,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Guessed position west of the lighthouse near the Molo Angioino/Beverello; the tower is gone and no coordinate source was found.",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   1280,
+   1146
+  ],
+  "target": {
+   "x": 759.0,
+   "y": 333.0
+  },
+  "horizon_y": 800.0,
+  "azimuth": 122,
+  "azimuth_err": 15,
+  "how": "Vesuvius bears about 100 deg; Moon is about 420 px to its right, assuming a horizontal field of about 60 deg.",
+  "altitude": 23,
+  "altitude_err": 7,
+  "landmarks_used": [
+   {
+    "name": "Vesuvius summit (cone)",
+    "x": 340.0,
+    "y": 580.0,
+    "height": 1281,
+    "lat": 40.82139,
+    "lon": 14.42611,
+    "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+   },
+   {
+    "name": "Lanterna del Molo (demolished)",
+    "x": 570.0,
+    "lat": 40.8376,
+    "lon": 14.257,
+    "source": null
+   }
+  ]
+ },
+ "window": {
+  "start": "1813-01-01",
+  "end": "1815-12-31",
+  "why": "Rebell's documented Naples stay, when he could have seen the view; the canvas itself is signed and dated 1827, after he became gallery director in Vienna (1824).",
+  "sources": [
+   {
+    "url": "https://sammlung.belvedere.at/objects/4967/leuchtturm-im-hafen-von-neapel-bei-mondschein",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://www.deutsche-biographie.de/gnd123072263.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 1827 lower left.",
+   "source": "https://sammlung.belvedere.at/objects/4967/leuchtturm-im-hafen-von-neapel-bei-mondschein",
+   "independent": true
+  },
+  {
+   "text": "Vesuvius shown erupting: possibly remembered or conventional.",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Painted about 12 years after the Naples stay",
+  "Lighthouse position and field of view are assumptions",
+  "A later visit to Naples before 1827 was not checked"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://sammlung.belvedere.at/objects/4967/leuchtturm-im-hafen-von-neapel-bei-mondschein",
+   "what_it_supports": "inventory 6217, 1827, signature (seen in search result; page itself returned 403)"
+  },
+  {
+   "url": "https://www.deutsche-biographie.de/gnd123072263.html",
+   "what_it_supports": "Naples until 1815, Vienna post 1824"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+   "what_it_supports": "Vesuvius coordinates and height"
+  }
+ ],
+ "why_undatable": "The lighthouse and Vesuvius are real. But Rebell lived in Naples between 1813 and 1815 and signed this in 1827, when he was running the imperial gallery in Vienna.",
+ "artist_dates": "1787-1828",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

@@ -1,0 +1,104 @@
+{
+ "id": "dobuzhinsky-vitebsk-the-staircase",
+ "wikidata": null,
+ "title": "Vitebsk. The Staircase",
+ "artist": "Mstislav Dobuzhinsky",
+ "year_text": "1923",
+ "museum": "State Russian Museum (lithograph, series Russian Province)",
+ "page_url": "https://virtualrm.spb.ru/en/node/6044",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "A snowy wooden stairway in Vitebsk under a round moon, printed in 1923 from drawings made in the winter of 1918-19. The exact staircase is unknown, so the Moon's direction cannot be measured.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Round disc low over the roofs, split by a strip of cloud.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "A hillside wooden stair in Vitebsk, exact spot unknown",
+  "observer": {
+   "lat": 55.19,
+   "lon": 30.205,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only",
+  "sources": []
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 151,
+   "y": 123
+  },
+  "horizon_y": null,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ]
+ },
+ "window": {
+  "start": "1918-11-01",
+  "end": "1919-03-15",
+  "why": "The 1923 lithograph goes back to drawings of 1918-1919; he was in Vitebsk from about November 1918 and left the school directorship by 15 March 1919. A later 1923 visit is claimed by one newspaper and doubted by local sources. Gregorian (Russia had already switched).",
+  "sources": [
+   {
+    "url": "https://virtualrm.spb.ru/en/node/6044",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://rg.ru/2025/08/13/zhivopisnyj-vitebsk-mstislava-dobuzhinskogo.html",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Bare branches with snow, snowy roofs: winter",
+   "source": null,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ],
+    "after": "1918-11-01",
+    "before": "1919-03-15"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No spot, no direction",
+  "The moon may have been added or moved in the lithograph",
+  "Sources disagree on a 1923 visit"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://virtualrm.spb.ru/en/node/6044",
+   "what_it_supports": "lithograph 1923 after 1918-1919 drawings"
+  },
+  {
+   "url": "https://rg.ru/2025/08/13/zhivopisnyj-vitebsk-mstislava-dobuzhinskogo.html",
+   "what_it_supports": "dates in Vitebsk; also mentions 1923 drawings"
+  }
+ ],
+ "why_undatable": "The wooden stairs of Vitebsk are gone, and with them the direction of the Moon.",
+ "artist_dates": "1875-1957",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

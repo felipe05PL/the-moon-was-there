@@ -1,0 +1,111 @@
+{
+ "id": "mondrian-bend-in-the-gein-with-row-of-eleven-po",
+ "wikidata": "Q102256223",
+ "title": "Bend in the Gein with Row of Eleven Poplars III",
+ "artist": "Piet Mondrian",
+ "year_text": "1907",
+ "museum": "Sidney Janis Gallery",
+ "page_url": null,
+ "image": {
+  "commons_file": "Piet Mondriaan - Bend in the Gein with row of eleven poplars III - A487 - Piet Mondrian, catalogue raisonné.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Piet_Mondriaan_-_Bend_in_the_Gein_with_row_of_eleven_poplars_III_-_A487_-_Piet_Mondrian,_catalogue_raisonné.jpg",
+  "licence": "Public domain",
+  "credit": "Sidney Janis Gallery, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Eleven slender poplars stand in a bend of the river Gein under a glowing, clouded sky. The light source is veiled and the exact bend and facing direction are not established.",
+ "sky": {
+  "body": "unclear",
+  "light": "dusk_or_night",
+  "why_phase": "A bright veiled patch cut by the top edge above the poplars, with a second lit cloud lower left. No clear disc; could be the Sun (day/evening) or the Moon behind cloud."
+ },
+ "site": {
+  "place": "Bend of the river Gein near Abcoude; a travel writer puts the poplar row at farm Oostgein (farm not located on a map)",
+  "observer": {
+   "lat": 52.285,
+   "lon": 5.004,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "General Gein position, as used in the project's other Gein case; not the exact bend.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/relation/12256761",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1000,
+   600
+  ],
+  "target": {
+   "x": 525.0,
+   "y": 18.0
+  },
+  "horizon_y": 345.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 17,
+  "altitude_err": 7
+ },
+ "window": {
+  "start": "1905-01-01",
+  "end": "1908-12-31",
+  "why": "Gein campaign of 1905-1908; catalogued here as 1907.",
+  "sources": [
+   {
+    "url": "https://pietmondrian.rkdstudies.nl/amsterdam-1905-1908-a380-a537/landscapes-gein-a397-a497/",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://sandergroen.nl/mondriaan-gein/",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Poplars in full leaf.",
+   "source": null,
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "The row of eleven poplars was painted repeatedly from 1907, last version 1908, in a bend by farm Oostgein.",
+   "source": "https://sandergroen.nl/mondriaan-gein/",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Body not identifiable",
+  "Farm and facing direction unknown (map services unavailable, no published bearing found)",
+  "Motif repeated many times"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://sandergroen.nl/mondriaan-gein/",
+   "what_it_supports": "Poplars at farm Oostgein bend, 1907-1908"
+  },
+  {
+   "url": "https://pietmondrian.rkdstudies.nl/amsterdam-1905-1908-a380-a537/landscapes-gein-a397-a497/",
+   "what_it_supports": "Gein works 1905-1908 (from the project's earlier case)"
+  }
+ ],
+ "why_undatable": "Mondrian painted this bend of the river many times around 1907. We cannot tell which bend it is, or whether the light is the Sun or the Moon.",
+ "artist_dates": "1872-1944",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

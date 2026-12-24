@@ -1,0 +1,128 @@
+{
+ "id": "bogolyubov-winter-in-borisoglebsk",
+ "wikidata": "Q46999405",
+ "title": "Winter in Borisoglebsk",
+ "artist": "Alexey Bogolyubov",
+ "year_text": "1881",
+ "museum": "Yekaterinburg Museum of Fine Arts",
+ "page_url": null,
+ "image": {
+  "commons_file": "Bogolyubov ZhimaVBorisogEK.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bogolyubov_ZhimaVBorisogEK.jpg",
+  "licence": "Public domain",
+  "credit": "Yekaterinburg Museum of Fine Arts, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Boats frozen into the Volga below the Kazan church at Tutaev, with a pale sun in the haze. The place is real, but the sun stands in an impossible northern part of the sky, so it was placed for effect.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Pale disc high in a hazy frosty sky in daylight. As drawn it lies roughly north, where the Sun can never be at 58 N, so it is compositional (or a daytime-looking Moon, which the daylight and boat shadows do not support)."
+ },
+ "site": {
+  "place": "Volga bank below the Kazan Preobrazhenskaya church, Romanov side of Tutaev, looking upstream",
+  "observer": {
+   "lat": 57.8783,
+   "lon": 39.538,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Five-domed church at the water with separate bell tower up the slope; inscription Romanov-Borisoglebsk",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/way/250159074",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   925,
+   1600
+  ],
+  "target": {
+   "x": 462,
+   "y": 428
+  },
+  "horizon_y": 1150,
+  "azimuth": 330,
+  "azimuth_err": 35,
+  "how": "Bell tower (bearing 45 deg from the church) appears to its right, so the view is north-northwest; distance and focal length assumed. The river lies to the left, as expected.",
+  "altitude_err": 0,
+  "altitude_range": [
+   0,
+   60
+  ],
+  "landmarks": [
+   {
+    "name": "Kazan Preobrazhenskaya church, central dome",
+    "x": 548,
+    "lat": 57.87983,
+    "lon": 39.53628,
+    "source": "https://www.openstreetmap.org/way/250159074"
+   },
+   {
+    "name": "Bell tower of the Kazan church",
+    "x": 785,
+    "lat": 57.88013,
+    "lon": 39.53685,
+    "source": "https://www.openstreetmap.org/way/251329341"
+   }
+  ]
+ },
+ "window": {
+  "start": "1861-01-01",
+  "end": "1881-12-31",
+  "why": "Painting given as c. 1881; he drew the Volga towns on trips (1861 and 1860s, summers). No documented winter visit found; he was living in Paris around 1881.",
+  "sources": [
+   {
+    "url": "https://dtf.ru/id710938/1701059-bogolyubov-aleksei",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://imwerden.de/pdf/bogolyubov_zapiski_moryaka-khudozhnika_1996__ocr.pdf",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Frozen Volga, boats laid up: winter",
+   "source": null,
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Sun position physically impossible for the measured view",
+  "Church identification made from form and OSM positions, not from a period photo",
+  "No documented winter stay"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.openstreetmap.org/way/250159074",
+   "what_it_supports": "church position (OpenStreetMap)"
+  },
+  {
+   "url": "https://www.openstreetmap.org/way/251329341",
+   "what_it_supports": "bell tower position"
+  },
+  {
+   "url": "https://dtf.ru/id710938/1701059-bogolyubov-aleksei",
+   "what_it_supports": "Volga sketching trip 1861"
+  }
+ ],
+ "why_undatable": "The church on the Volga puts the pale Sun roughly in the north, where it never goes. But we recognised the church only from its shape, so we do not count it as a mistake of the painter's.",
+ "artist_dates": "1824-1896",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

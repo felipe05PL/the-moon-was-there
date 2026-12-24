@@ -1,0 +1,102 @@
+{
+ "id": "verstraete-rising-of-the-moon-in-blankenberge",
+ "wikidata": "Q21620255",
+ "title": "Moonrise in Blankenberge",
+ "artist": "Théodore Verstraete",
+ "year_text": "1890",
+ "museum": "Royal Museum of Fine Arts Antwerp",
+ "page_url": "https://www.wikidata.org/wiki/Q21620255",
+ "image": {
+  "commons_file": "Theodoor Verstraete - Opkomende maan in Blankenberge - 2215 - Royal Museum of Fine Arts Antwerp.tiff",
+  "page": "https://commons.wikimedia.org/wiki/File:Theodoor_Verstraete_-_Opkomende_maan_in_Blankenberge_-_2215_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+  "licence": "Public domain",
+  "credit": "Royal Museum of Fine Arts Antwerp, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "A big Moon rises over the flat farmland behind the Belgian coast at Blankenberge. Without a fixed landmark or known stay, the night cannot be narrowed much.",
+ "sky": {
+  "body": "moon",
+  "light": "dusk",
+  "why_phase": "Large pale disc low over flat polder; diameter strongly exaggerated.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Dunes or polder edge at Blankenberge",
+  "observer": {
+   "lat": 51.311,
+   "lon": 3.132,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title only; flat fields with a farmhouse, no identifiable landmark",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/relation/557875",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   936
+  ],
+  "target": {
+   "x": 495.0,
+   "y": 355.0
+  },
+  "horizon_y": 500.0,
+  "azimuth": 125,
+  "azimuth_err": 45,
+  "how": "Looking over land, not sea, towards a rising Moon: east to south; assumption",
+  "altitude": 6,
+  "altitude_err": 3
+ },
+ "window": {
+  "start": "1890-01-01",
+  "end": "1893-12-31",
+  "why": "Museum dates it 1890-1893; a stroke in 1893 ended his career.",
+  "sources": [
+   {
+    "url": "https://kmska.be/en/masterpiece/rising-of-the-moon-in-blankenberge",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Theodoor_Verstraete",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Patron Van Cutsem had a villa at Blankenberge where artist friends stayed; no dates",
+   "source": "https://en.wikipedia.org/wiki/Theodoor_Verstraete",
+   "independent": true
+  },
+  {
+   "text": "Pale foreground may be sand or snow; black-and-white reproduction",
+   "source": null,
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Greyscale reproduction",
+  "No landmark",
+  "Visits to Blankenberge undated"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://kmska.be/en/masterpiece/rising-of-the-moon-in-blankenberge",
+   "what_it_supports": "title, date 1890-1893"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Theodoor_Verstraete",
+   "what_it_supports": "patron's villa, 1893 stroke"
+  }
+ ],
+ "why_undatable": "A low full Moon over flat fields. There is no landmark, and at least 120 nights fit.",
+ "artist_dates": "1850-1907",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

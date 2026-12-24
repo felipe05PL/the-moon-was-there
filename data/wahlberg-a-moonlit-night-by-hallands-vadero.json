@@ -1,0 +1,107 @@
+{
+ "id": "wahlberg-a-moonlit-night-by-hallands-vadero",
+ "wikidata": "Q20268075",
+ "title": "A Moonlit Night by Hallands Väderö",
+ "artist": "Alfred Wahlberg",
+ "year_text": "1889",
+ "museum": "National Gallery of Denmark",
+ "page_url": "https://www.wikidata.org/wiki/Q20268075",
+ "image": {
+  "commons_file": "Alfred Wahlberg - A Moonlit Night by Hallands Väderö - KMS1349 - Statens Museum for Kunst.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfred_Wahlberg_-_A_Moonlit_Night_by_Hallands_Väderö_-_KMS1349_-_Statens_Museum_for_Kunst.jpg",
+  "licence": "Public domain",
+  "credit": "National Gallery of Denmark, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Moonlight over the sea seen through the old trees of Hallands Väderö, signed 1889. The viewpoint on the island and the days of the painter's visit are unknown.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright round disc fairly high behind a bare tree, glitter on the sea below; black-and-white photograph",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Hallands Väderö, a meadow with old trees near the shore (spot unknown)",
+  "observer": {
+   "lat": 56.443,
+   "lon": 12.559,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title",
+  "sources": [
+   {
+    "url": "https://nominatim.openstreetmap.org/search?q=Hallands+Väderö&format=json",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   768,
+   543
+  ],
+  "target": {
+   "x": 205.0,
+   "y": 135.0
+  },
+  "horizon_y": 332.0,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null,
+  "altitude": 15,
+  "altitude_err": 5
+ },
+ "window": {
+  "start": "1889-05-01",
+  "end": "1889-10-31",
+  "why": "Assumption: signed 1889; leafy trees and dry tall grass; no document of his visit was found",
+  "sources": [
+   {
+    "url": "https://www.lexikonettamanda.se/show.php?aid=16850",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed 'Alf. Wahlberg 1889'",
+   "source": "https://www.lexikonettamanda.se/show.php?aid=16850",
+   "independent": true
+  },
+  {
+   "text": "Most trees in leaf, one or two bare-looking, tall grass",
+   "source": "https://www.wikidata.org/wiki/Q20268075",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No direction: the island has sea on every side",
+  "Possibly composed in the studio"
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.lexikonettamanda.se/show.php?aid=16850",
+   "what_it_supports": "Work listed as 1889"
+  },
+  {
+   "url": "https://nominatim.openstreetmap.org/search?q=Hallands+Väderö&format=json",
+   "what_it_supports": "Coordinates"
+  }
+ ],
+ "why_undatable": "An island is named, but there is only a meadow, trees and a strip of sea. The direction cannot be known.",
+ "artist_dates": "1834-1906",
+ "researched_by": "Claude Sonnet (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}
