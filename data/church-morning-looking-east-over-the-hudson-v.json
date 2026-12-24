@@ -1,0 +1,111 @@
+{
+ "id": "church-morning-looking-east-over-the-hudson-v",
+ "wikidata": "Q20201817",
+ "title": "Morning, Looking East over the Hudson Valley from the Catskill Mountains",
+ "artist": "Frederic Edwin Church",
+ "year_text": "1848",
+ "museum": "Albany Institute of History & Art",
+ "page_url": "https://www.wikidata.org/wiki/Q20201817",
+ "image": {
+  "commons_file": "Morning, Looking East over the Hudson Valley from Catskill Mountains.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Morning,_Looking_East_over_the_Hudson_Valley_from_Catskill_Mountains.jpg",
+  "licence": "Public domain",
+  "credit": "Albany Institute of History & Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Frederic Edwin Church painted this dramatic 1848 sunrise over the Hudson Valley from the Catskill escarpment near the Catskill Mountain House when he was twenty-two. Because no sharp solar disc appears and the hazy eastern horizon lacks any identifiable distant landmarks to measure the Sun's bearing, the painting cannot be dated astronomically.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Broad, diffuse bright-yellow sunrise glow right at or just behind the hazy distant eastern horizon beneath an intense crimson-orange cloud canopy; no distinct circular solar disc is visible."
+ },
+ "site": {
+  "place": "Catskill Escarpment near Catskill Mountain House, New York, USA",
+  "observer": {
+   "lat": 42.1947,
+   "lon": -74.0347,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title and classic elevated rocky ledge overlooking the Hudson River Valley match the well-known Catskill Mountain House escarpment vista painted by Hudson River School artists.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q20201817",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   967
+  ],
+  "target": {
+   "x": 565.0,
+   "y": 528.8
+  },
+  "horizon_y": 555.3,
+  "azimuth": 90.0,
+  "azimuth_err": 35.0,
+  "how": "Title states 'Looking East over the Hudson Valley', but the hazy flat distant horizon contains no identifiable peaks, towns, or river bends to fix solar azimuth.",
+  "altitude": 1.0,
+  "altitude_err": 2.0
+ },
+ "window": {
+  "start": "1844-06-01",
+  "end": "1848-12-31",
+  "why": "Painted in 1848 when Church was 22 (Albany Institute of History & Art, Gift of Catherine Gansevoort Lansing), following his 1844-1848 Catskill sketching years under Thomas Cole.",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q20201817",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Snow-free rocky crags and a solitary hiker standing on the ledge indicate a snow-free season (spring through autumn).",
+   "source": "https://www.wikidata.org/wiki/Q20201817",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "before": "1848-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No crisp solar disc is visible; only a broad diffuse yellow glow at the hazy horizon.",
+  "Zero identifiable distant landmarks appear on the flat misty horizon to anchor observer bearing or angular scale.",
+  "Finished 24 x 18 in exhibition canvas rather than a timed plein-air sky study; provided WikiArt image (256x256) is squashed from its original aspect ratio."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q20201817",
+   "what_it_supports": "Wikidata record for Morning, Looking East over the Hudson Valley from Catskill Mountains (1848, Albany Institute of History & Art, 24 x 18 in)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+   "what_it_supports": "Church's 1844-1848 Catskill period and early exhibition paintings"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kaaterskill_Clove",
+   "what_it_supports": "Geographic context of the eastern Catskill escarpment overlooking the Hudson Valley"
+  }
+ ],
+ "why_undatable": "The title says he looked east. No hill or town on the hazy horizon narrows that down, and nearly any summer sunrise would do.",
+ "artist_dates": "1826-1900",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

@@ -1,0 +1,753 @@
+{
+ "id": "church-niagara-moonlight-1856",
+ "wikidata": null,
+ "title": "Niagara Falls by Moonlight",
+ "artist": "Frederic Edwin Church",
+ "year_text": "probably 1856",
+ "museum": "Cleveland Museum of Art",
+ "page_url": "https://clevelandart.org/art/1976.30",
+ "image": {
+  "commons_file": "Frederic Edwin Church - Niagara Falls by Moonlight.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Niagara_Falls_by_Moonlight.jpg",
+  "licence": "Public domain",
+  "credit": "Cleveland Museum of Art, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A small night drawing in pencil and white gouache. Church stands on the Canadian side of the Horseshoe Falls, with Terrapin Tower on the left and a full Moon in the spray. The tower and the brink of the falls give the direction: a little west of south. A full Moon stands that low in the south only in summer, and in the summer of 1856 he was at Niagara in July.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Crisp, circular white-gouache disc (~40 px diameter) glowing through billowing white mist high above Horseshoe Falls, with a thin horizontal wisp of spray crossing its center; clearly a full (or nearly full) Moon at night.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "Canadian gorge rim overlooking Horseshoe Falls (Queen Victoria Park, between Clifton House and Table Rock), Niagara Falls, Ontario, Canada",
+  "observer": {
+   "lat": 43.086,
+   "lon": -79.075,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Terrapin Tower (Goat Island/east brink) sits at left (x=235) and the Canadian brink extends across to the right foreground wooded shore (x=1040) at the same vertical eye level (y=468-476), placing Church on the Canadian rim ~520-950 m north of the falls where the horizontal brink span (~20-39 deg) matches the 21:1 pixel ratio to the 45-ft Terrapin Tower (38 px tall).",
+  "sources": [
+   {
+    "url": "https://clevelandart.org/art/1976.30",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1263,
+   823
+  ],
+  "target": {
+   "x": 771,
+   "y": 179
+  },
+  "horizon_y": 472,
+  "azimuth": 195.0,
+  "azimuth_err": 10.0,
+  "how": "Along the Canadian gorge rim between 43.0845, -79.0765 (518 m) and 43.0885, -79.0725 (947 m), Terrapin Tower bears 161-189 deg and Table Rock / Canadian brink bears 200-208 deg. The Moon at x=771 lies 66.6% across that 805 px span, giving 187-202 deg (centered at 195 deg SSW, +/-10 deg allowing for observer position along the rim and 1856-to-present crest erosion).",
+  "altitude": 10.5,
+  "altitude_err": 4.5,
+  "landmarks": [
+   {
+    "name": "Terrapin Tower (stone observation tower on Terrapin Point brink, built 1833, demolished 1873)",
+    "x": 235,
+    "y": 430,
+    "height": 170,
+    "lat": 43.0801,
+    "lon": -79.0744,
+    "source": "https://en.wikipedia.org/wiki/Terrapin_Point"
+   },
+   {
+    "name": "Canadian brink of Horseshoe Falls near Table Rock (right end of illuminated crest)",
+    "x": 1040,
+    "y": 476,
+    "height": 156,
+    "lat": 43.0794,
+    "lon": -79.079,
+    "source": "https://clevelandart.org/art/1976.30"
+   }
+  ]
+ },
+ "window": {
+  "start": "1856-03-19",
+  "end": "1856-10-15",
+  "why": "The Cleveland Museum of Art dates the sheet \"probably 1856\" and links it to the trips he made that year to prepare his great Niagara. A drawing made there in July 1856 is recorded by the National Galleries of Scotland, and others of September and October by the Cooper Hewitt.",
+  "sources": [
+   {
+    "url": "https://clevelandart.org/art/1976.30",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of March 19-20, 1856.",
+   "source": "https://clevelandart.org/art/1976.30",
+   "supports": {
+    "months": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip to Mount Katahdin, Maine).",
+   "source": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+   "supports": {
+    "months": [
+     7,
+     9,
+     10
+    ],
+    "after": "1856-07-01",
+    "before": "1856-10-15"
+   },
+   "independent": true
+  },
+  {
+   "text": "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873.",
+   "source": "https://en.wikipedia.org/wiki/Terrapin_Point",
+   "supports": {
+    "after": "1833-01-01",
+    "before": "1873-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Exact standing point along the ~400 m stretch of Canadian gorge rim between Table Rock and Clifton House is inferred from perspective rather than inscribed, widening the azimuth (+/-10 deg) and altitude (+/-4.5 deg) margins.",
+  "Horseshoe Falls has eroded upstream since 1856, slightly altering the modern coordinates of the Canadian brink relative to 1856.",
+  "Museum catalog dates the drawing 'probably 1856' (Church also revisited Niagara in later years before Terrapin Tower's 1873 demolition, though 1856 is his primary documented study campaign).",
+  "The museum says \"probably 1856\". If the sheet is from another year, these dates fall.",
+  "We do not know which days of July he was there. At the end of August he was in Maine."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://clevelandart.org/art/1976.30",
+   "what_it_supports": "Cleveland Museum of Art catalog entry for Niagara Falls by Moonlight (1976.30, probably 1856, graphite and white gouache on brown paper, 11.6 x 16.4 cm, Terrapin Tower on left)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Terrapin_Point",
+   "what_it_supports": "History, height (30-45 ft), 1833-1873 dates, and coordinates of Terrapin Tower / Terrapin Point (43.0801 N, -79.0744 W)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+   "what_it_supports": "Church's 1856 Niagara sketching campaign (March, July, September-October 1856) leading to Niagara (1857)"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "headline": "Mid-July 1856, or 12 September",
+ "artist_dates": "1826-1900",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": {
+  "id": "church-niagara-moonlight-1856",
+  "computed_at": "2026-12-24T03:14",
+  "constraint": {
+   "lat": 43.086,
+   "lon": -79.075,
+   "start": "1856-03-19",
+   "end": "1856-10-15",
+   "body": "moon",
+   "az": 194.6,
+   "az_tol": 9.940321926376432,
+   "alt": [
+    5.837379908585529,
+    35.762620091414476
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": {
+   "az": 194.6,
+   "alt": 20.8,
+   "az_err": 1.0,
+   "alt_err": 0.5,
+   "fit_rms_deg": 0.02,
+   "scale_px_per_deg": 28.0,
+   "field_of_view_deg": 43.0,
+   "residuals_deg": [
+    -0.02,
+    0.02
+   ],
+   "n_landmarks": 2
+  },
+  "n_sky_only": 24,
+  "n_after_clues": 6,
+  "lunations": [
+   [
+    "1856-07-15",
+    "1856-07-17",
+    "1856-07-18",
+    "1856-07-19"
+   ],
+   [
+    "1856-09-12",
+    "1856-09-14"
+   ]
+  ],
+  "runs": [
+   [
+    "1856-07-15",
+    "1856-07-19",
+    4
+   ],
+   [
+    "1856-09-12",
+    "1856-09-14",
+    2
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1856-07-18",
+    "date_julian": "1856-07-06",
+    "lmt_start": "00:50",
+    "lmt_mid": "01:34",
+    "lmt_end": "02:16",
+    "az": 195.0,
+    "alt": 19.79,
+    "sun_alt": -22.3,
+    "phase": 185.1,
+    "illum": 1.0,
+    "minutes": 88,
+    "ut_mid": "1856-07-18T06:50Z",
+    "fit": 0.06,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1856-07-19",
+    "date_julian": "1856-07-07",
+    "lmt_start": "01:46",
+    "lmt_mid": "02:26",
+    "lmt_end": "03:06",
+    "az": 194.7,
+    "alt": 24.29,
+    "sun_alt": -17.9,
+    "phase": 199.0,
+    "illum": 0.97,
+    "minutes": 82,
+    "ut_mid": "1856-07-19T07:42Z",
+    "fit": 0.21,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1856-07-17",
+    "date_julian": "1856-07-05",
+    "lmt_start": "23:52",
+    "lmt_mid": "00:36",
+    "lmt_end": "01:20",
+    "az": 194.8,
+    "alt": 17.1,
+    "sun_alt": -24.9,
+    "phase": 171.5,
+    "illum": 0.99,
+    "minutes": 90,
+    "ut_mid": "1856-07-17T05:52Z",
+    "fit": 0.22,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1856-07-15",
+    "date_julian": "1856-07-03",
+    "lmt_start": "22:52",
+    "lmt_mid": "23:38",
+    "lmt_end": "00:22",
+    "az": 195.2,
+    "alt": 16.24,
+    "sun_alt": -24.8,
+    "phase": 158.2,
+    "illum": 0.96,
+    "minutes": 92,
+    "ut_mid": "1856-07-16T04:54Z",
+    "fit": 0.27,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1856-09-12",
+    "date_julian": "1856-08-31",
+    "lmt_start": "23:04",
+    "lmt_mid": "23:40",
+    "lmt_end": "00:16",
+    "az": 194.6,
+    "alt": 30.36,
+    "sun_alt": -42.7,
+    "phase": 160.6,
+    "illum": 0.97,
+    "minutes": 74,
+    "ut_mid": "1856-09-13T04:56Z",
+    "fit": 0.57,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1856-09-14",
+    "date_julian": "1856-09-02",
+    "lmt_start": "01:00",
+    "lmt_mid": "01:00",
+    "lmt_end": "01:00",
+    "az": 204.2,
+    "alt": 35.64,
+    "sun_alt": -41.0,
+    "phase": 175.4,
+    "illum": 1.0,
+    "minutes": 2,
+    "ut_mid": "1856-09-14T06:16Z",
+    "fit": 0.99,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1856-05-20",
+    "date_julian": "1856-05-08",
+    "lmt_start": "00:24",
+    "lmt_mid": "01:06",
+    "lmt_end": "01:48",
+    "az": 194.6,
+    "alt": 20.86,
+    "sun_alt": -24.4,
+    "phase": 183.1,
+    "illum": 1.0,
+    "minutes": 86,
+    "ut_mid": "1856-05-20T06:22Z",
+    "fit": 0.0,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-08-15",
+    "date_julian": "1856-08-03",
+    "lmt_start": "23:32",
+    "lmt_mid": "00:14",
+    "lmt_end": "00:54",
+    "az": 194.9,
+    "alt": 21.93,
+    "sun_alt": -32.4,
+    "phase": 166.1,
+    "illum": 0.99,
+    "minutes": 84,
+    "ut_mid": "1856-08-15T05:30Z",
+    "fit": 0.08,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-06-15",
+    "date_julian": "1856-06-03",
+    "lmt_start": "22:44",
+    "lmt_mid": "23:12",
+    "lmt_end": "23:38",
+    "az": 198.2,
+    "alt": 21.56,
+    "sun_alt": -22.1,
+    "phase": 152.2,
+    "illum": 0.94,
+    "minutes": 56,
+    "ut_mid": "1856-06-16T04:28Z",
+    "fit": 0.09,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-06-16",
+    "date_julian": "1856-06-04",
+    "lmt_start": "23:10",
+    "lmt_mid": "23:54",
+    "lmt_end": "00:36",
+    "az": 195.1,
+    "alt": 18.78,
+    "sun_alt": -23.0,
+    "phase": 164.4,
+    "illum": 0.98,
+    "minutes": 88,
+    "ut_mid": "1856-06-17T05:10Z",
+    "fit": 0.12,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-04-22",
+    "date_julian": "1856-04-10",
+    "lmt_start": "01:40",
+    "lmt_mid": "02:20",
+    "lmt_end": "03:00",
+    "az": 194.9,
+    "alt": 23.39,
+    "sun_alt": -25.4,
+    "phase": 201.7,
+    "illum": 0.96,
+    "minutes": 82,
+    "ut_mid": "1856-04-22T07:36Z",
+    "fit": 0.16,
+    "clues_for": [
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-08-13",
+    "date_julian": "1856-08-01",
+    "lmt_start": "22:48",
+    "lmt_mid": "23:26",
+    "lmt_end": "00:02",
+    "az": 196.6,
+    "alt": 17.84,
+    "sun_alt": -31.5,
+    "phase": 152.3,
+    "illum": 0.94,
+    "minutes": 76,
+    "ut_mid": "1856-08-14T04:42Z",
+    "fit": 0.16,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-06-20",
+    "date_julian": "1856-06-08",
+    "lmt_start": "02:04",
+    "lmt_mid": "02:48",
+    "lmt_end": "03:32",
+    "az": 194.8,
+    "alt": 17.99,
+    "sun_alt": -12.6,
+    "phase": 203.3,
+    "illum": 0.96,
+    "minutes": 90,
+    "ut_mid": "1856-06-20T08:04Z",
+    "fit": 0.17,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-05-21",
+    "date_julian": "1856-05-09",
+    "lmt_start": "01:18",
+    "lmt_mid": "02:02",
+    "lmt_end": "02:46",
+    "az": 194.6,
+    "alt": 17.88,
+    "sun_alt": -19.9,
+    "phase": 195.4,
+    "illum": 0.98,
+    "minutes": 90,
+    "ut_mid": "1856-05-21T07:18Z",
+    "fit": 0.18,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-06-18",
+    "date_julian": "1856-06-06",
+    "lmt_start": "00:06",
+    "lmt_mid": "00:52",
+    "lmt_end": "01:36",
+    "az": 195.0,
+    "alt": 16.72,
+    "sun_alt": -22.0,
+    "phase": 177.1,
+    "illum": 1.0,
+    "minutes": 92,
+    "ut_mid": "1856-06-18T06:08Z",
+    "fit": 0.24,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-05-19",
+    "date_julian": "1856-05-07",
+    "lmt_start": "23:34",
+    "lmt_mid": "00:14",
+    "lmt_end": "00:54",
+    "az": 194.8,
+    "alt": 25.01,
+    "sun_alt": -26.5,
+    "phase": 171.1,
+    "illum": 0.99,
+    "minutes": 82,
+    "ut_mid": "1856-05-19T05:30Z",
+    "fit": 0.25,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-05-22",
+    "date_julian": "1856-05-10",
+    "lmt_start": "02:16",
+    "lmt_mid": "02:40",
+    "lmt_end": "03:02",
+    "az": 190.3,
+    "alt": 17.18,
+    "sun_alt": -15.6,
+    "phase": 207.8,
+    "illum": 0.94,
+    "minutes": 48,
+    "ut_mid": "1856-05-22T07:56Z",
+    "fit": 0.26,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-06-19",
+    "date_julian": "1856-06-07",
+    "lmt_start": "01:06",
+    "lmt_mid": "01:52",
+    "lmt_end": "02:36",
+    "az": 195.2,
+    "alt": 16.36,
+    "sun_alt": -18.2,
+    "phase": 190.0,
+    "illum": 0.99,
+    "minutes": 92,
+    "ut_mid": "1856-06-19T07:08Z",
+    "fit": 0.26,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-08-16",
+    "date_julian": "1856-08-04",
+    "lmt_start": "00:28",
+    "lmt_mid": "01:06",
+    "lmt_end": "01:44",
+    "az": 195.0,
+    "alt": 27.28,
+    "sun_alt": -31.0,
+    "phase": 180.3,
+    "illum": 1.0,
+    "minutes": 78,
+    "ut_mid": "1856-08-16T06:22Z",
+    "fit": 0.4,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-04-21",
+    "date_julian": "1856-04-09",
+    "lmt_start": "00:52",
+    "lmt_mid": "01:30",
+    "lmt_end": "02:08",
+    "az": 194.9,
+    "alt": 28.14,
+    "sun_alt": -30.7,
+    "phase": 190.0,
+    "illum": 0.99,
+    "minutes": 78,
+    "ut_mid": "1856-04-21T06:46Z",
+    "fit": 0.44,
+    "clues_for": [
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-05-17",
+    "date_julian": "1856-05-05",
+    "lmt_start": "22:48",
+    "lmt_mid": "23:24",
+    "lmt_end": "00:00",
+    "az": 194.7,
+    "alt": 30.08,
+    "sun_alt": -26.4,
+    "phase": 159.4,
+    "illum": 0.97,
+    "minutes": 74,
+    "ut_mid": "1856-05-18T04:40Z",
+    "fit": 0.54,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-04-20",
+    "date_julian": "1856-04-08",
+    "lmt_start": "00:08",
+    "lmt_mid": "00:42",
+    "lmt_end": "01:16",
+    "az": 194.7,
+    "alt": 33.58,
+    "sun_alt": -34.0,
+    "phase": 178.5,
+    "illum": 1.0,
+    "minutes": 70,
+    "ut_mid": "1856-04-20T05:58Z",
+    "fit": 0.75,
+    "clues_for": [
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-08-17",
+    "date_julian": "1856-08-05",
+    "lmt_start": "01:20",
+    "lmt_mid": "01:54",
+    "lmt_end": "02:28",
+    "az": 194.9,
+    "alt": 33.85,
+    "sun_alt": -27.7,
+    "phase": 194.6,
+    "illum": 0.98,
+    "minutes": 70,
+    "ut_mid": "1856-08-17T07:10Z",
+    "fit": 0.78,
+    "clues_for": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   },
+   {
+    "date": "1856-03-23",
+    "date_julian": "1856-03-11",
+    "lmt_start": "02:28",
+    "lmt_mid": "02:30",
+    "lmt_end": "02:32",
+    "az": 203.7,
+    "alt": 35.48,
+    "sun_alt": -34.9,
+    "phase": 198.0,
+    "illum": 0.98,
+    "minutes": 6,
+    "ut_mid": "1856-03-23T07:46Z",
+    "fit": 0.97,
+    "clues_for": [
+     "Terrapin Tower appears clearly on the left brink of Horseshoe Falls; it stood from 1833 until its demolition in 1873."
+    ],
+    "clues_against": [
+     "Full leafy deciduous trees and lush bushes on the right foreground Canadian bank, with no snow or ice on the falls or shore, rule out Church's winter visit of…",
+     "Church's documented warm-season 1856 Niagara visits occurred around July 7, 1856 and from September through October 10, 1856 (separated by a July-August trip…"
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 38,
+   "expected_by_chance": 17.0,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.57,
+  "confidence": "probable"
+ }
+}

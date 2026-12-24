@@ -1,0 +1,112 @@
+{
+ "id": "hassam-sunset-isle-of-shoals",
+ "wikidata": "Q78687625",
+ "title": "Sunset, Isle of Shoals",
+ "artist": "Childe Hassam",
+ "year_text": "1900",
+ "museum": "Private collection",
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Childe Hassam painted this sunlit coastal sunset from the rocky shore of the Isles of Shoals (probably Appledore Island) during the summer of 1900. Because the open ocean horizon has no distant islands, lighthouses, or mainland landmarks, there is no way to measure the Sun's bearing or pinpoint an exact day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Soft, glowing orange-red circular solar disc above a calm lavender-blue sea, casting a vertical peach-orange reflection path across the water; clearly the low setting Sun."
+ },
+ "site": {
+  "place": "Appledore Island, Isles of Shoals, Maine/New Hampshire, USA",
+  "observer": {
+   "lat": 42.9881,
+   "lon": -70.6145,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Hassam's summer stays in the Isles of Shoals were centered on Appledore Island (e.g., his 1900 Smithsonian painting August Afternoon, Appledore), and the lichen-and-grass granite ledge is characteristic of Appledore's western shore, though no specific cove or rock is uniquely identifiable.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Appledore_Island",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 95,
+   "y": 47
+  },
+  "horizon_y": 77,
+  "azimuth": 290.0,
+  "azimuth_err": 35.0,
+  "how": "Featureless open sea horizon contains no distant island, lighthouse, or mainland landmark from which to measure solar azimuth; generic summer sunset bearing assumed.",
+  "altitude": 5.0,
+  "altitude_err": 3.5
+ },
+ "window": {
+  "start": "1900-07-01",
+  "end": "1900-09-30",
+  "why": "Signed and dated 1900 (gifted by Hassam to his niece Charlotte Doane Blake in 1901); Hassam spent his 1900 Isles of Shoals summer campaign on Appledore Island (documented by August Afternoon, Appledore, 1900).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Childe_Hassam",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Appledore_Island",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Signed and dated 1900 lower right; gifted by the artist to his niece in 1901.",
+   "source": "https://en.wikipedia.org/wiki/Childe_Hassam",
+   "supports": {
+    "after": "1900-01-01",
+    "before": "1900-12-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Hassam's documented Isles of Shoals painting season ran through summer (July-September), attested in 1900 by August Afternoon, Appledore.",
+   "source": "https://en.wikipedia.org/wiki/Appledore_Island",
+   "supports": {
+    "months": [
+     7,
+     8,
+     9
+    ],
+    "after": "1900-07-01",
+    "before": "1900-09-30"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Completely featureless open-sea horizon with zero landmarks to determine observer spot, azimuth, or angular scale.",
+  "A low sunset over open ocean repeats visually on dozens of clear summer evenings.",
+  "Provided WikiArt image (256x256) is squashed horizontally from the original 20 x 24 1/8 in (1.21:1) canvas."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Childe_Hassam",
+   "what_it_supports": "Childe Hassam's Isles of Shoals summer painting campaigns including 1900"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Appledore_Island",
+   "what_it_supports": "Coordinates of Appledore Island, Isles of Shoals (42.9881 N, -70.6145 W) and Hassam's artistic residency there"
+  }
+ ],
+ "why_undatable": "The Sun sets over an empty sea. With no island or lighthouse to give the direction, any evening of the summer of 1900 fits.",
+ "artist_dates": "1859-1935",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

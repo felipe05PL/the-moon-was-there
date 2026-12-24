@@ -1,0 +1,132 @@
+{
+ "id": "church-schoodic-peninsula-from-mount-desert-a",
+ "wikidata": null,
+ "title": "Schoodic Peninsula from Mount Desert at Sunrise",
+ "artist": "Frederic Edwin Church",
+ "year_text": "1850–1855",
+ "museum": "Cooper Hewitt, Smithsonian Design Museum",
+ "page_url": null,
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "Frederic Edwin Church painted this rapid open-air oil sketch on paperboard looking east-northeast across Frenchman Bay from Mount Desert Island toward Schoodic Peninsula. The rising Sun sits well north (left) of Schoodic Head near azimuth 68°, pointing to a mid-to-late summer morning window consistent with his documented July–August 1850 or August 1855 stays rather than an October visit, though solar azimuth alone cannot isolate a single year or day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Dim, pale-yellow glowing solar disc partly veiled behind low horizontal cloud bands just above Schoodic Peninsula, illuminating the undersides of heavy dark-red overhead storm clouds; clearly the rising Sun."
+ },
+ "site": {
+  "place": "Schooner Head area, eastern shore of Mount Desert Island, Maine, USA",
+  "observer": {
+   "lat": 44.3397,
+   "lon": -68.1775,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Title and shoreline profile (spruce-covered rocky headland on left foreground looking east-northeast across Frenchman Bay to the twin-ridged silhouette of Schoodic Peninsula and Schoodic Head) place Church near Schooner Head or Great Head on eastern Mount Desert Island.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Schoodic_Peninsula",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   256,
+   256
+  ],
+  "target": {
+   "x": 145,
+   "y": 141
+  },
+  "horizon_y": 160,
+  "azimuth": 68.0,
+  "azimuth_err": 8.0,
+  "how": "From Schooner Head (44.3397, -68.1775), Schoodic Head lies at 83.0 deg (10.0 km) and Grindstone Point / northern Schoodic at 63.2 deg (7.9 km); the Sun at x=145 sits ~22% of the way from the left ridge (x=127) to Schoodic Head (x=210), giving ~68 deg (ENE). Moving ~700 m south to Great Head shifts bearings ~3.5 deg north; +/-8 deg covers viewpoint and ridge-identification uncertainty.",
+  "altitude": 2.8,
+  "altitude_err": 1.5,
+  "landmarks": [
+   {
+    "name": "Schoodic Head (rounded dome on right)",
+    "x": 210,
+    "y": 153,
+    "height": 134,
+    "lat": 44.3507,
+    "lon": -68.05294,
+    "source": "https://en.wikipedia.org/wiki/Schoodic_Peninsula"
+   },
+   {
+    "name": "Northern Schoodic Peninsula / Grindstone Neck ridge (broader left ridge)",
+    "x": 127,
+    "y": 153,
+    "height": 60,
+    "lat": 44.3717,
+    "lon": -68.0886,
+    "source": "https://en.wikipedia.org/wiki/Schoodic_Peninsula"
+   }
+  ]
+ },
+ "window": {
+  "start": "1850-07-01",
+  "end": "1855-09-30",
+  "why": "Cooper Hewitt (1917-4-332, Gift of Louis P. Church) dates this oil-and-graphite paperboard sketch to 1850-1851 (or c. 1850-1855); Church's documented Mount Desert Island sketching trips in this span were July-August 1850, October 1851, and August-September 1855 (recorded in Charles Tracy's diary).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schoodic_Peninsula",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Rapid plein-air oil and graphite study on paperboard (22.8 x 35.6 cm, Cooper Hewitt 1917-4-332) with unpainted border visible around all four edges.",
+   "source": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+   "supports": {
+    "after": "1850-07-01",
+    "before": "1855-10-31"
+   },
+   "independent": true
+  },
+  {
+   "text": "Documented Mount Desert Island visits by Church occurred in July-August 1850, October 1851, and August-September 1855.",
+   "source": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+   "supports": {
+    "months": [
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Museum catalog dating spans multiple years (1850-1851 or c. 1850-1855), and solar sunrise azimuth repeats every year in late spring and mid-to-late summer.",
+  "The solar disc is veiled and slightly diffuse behind low horizontal clouds.",
+  "Exact coastal vantage point along eastern Mount Desert Island (Schooner Head vs Great Head) is not inscribed on the study.",
+  "Provided WikiArt image (256x256) is squashed horizontally from the original 22.8 x 35.6 cm (1.56:1) sheet."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+   "what_it_supports": "Artist chronology and Mount Desert Island sketching trips (1850-1855); Cooper Hewitt 1917-4-332 context"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Schoodic_Peninsula",
+   "what_it_supports": "Geography of Schoodic Peninsula, Schoodic Head (44.3507 N, -68.05294 W, 134 m), and Frenchman Bay across from Mount Desert Island"
+  }
+ ],
+ "why_undatable": "Two headlands give the direction of the sunrise, and it can only be July or August. But he came back to this shore in several summers between 1850 and 1855, so more than 300 mornings fit.",
+ "artist_dates": "1826-1900",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

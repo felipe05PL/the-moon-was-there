@@ -1,0 +1,139 @@
+{
+ "id": "coffin-central-park-and-the-plaza",
+ "wikidata": "Q20441862",
+ "title": "Central Park and the Plaza",
+ "artist": "William A. Coffin",
+ "year_text": "1917-1918",
+ "museum": "Smithsonian American Art Museum",
+ "page_url": "https://americanart.si.edu/collections/search/artwork/?id=5047",
+ "image": {
+  "commons_file": "Central Park and the Plaza SAAM-1936.12.3 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Central_Park_and_the_Plaza_SAAM-1936.12.3_1.jpg",
+  "licence": "Public domain",
+  "credit": "Smithsonian American Art Museum, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "William A. Coffin painted this twilight view looking south-southeast across Central Park's Pond toward the illuminated hotels around Grand Army Plaza in 1917-1918. Because the sky contains no Moon and only one or two tiny, faint pinpoint stars over a two-year window, the painting cannot be dated astronomically.",
+ "sky": {
+  "body": "stars",
+  "light": "dusk",
+  "why_phase": "No Moon or Sun is visible. Only one tiny pale pinpoint star (or planet) appears in the dark blue-green twilight sky at upper left [89, 55] above the left hotel tower, plus an even fainter speck at [301, 95] to the upper right of the tall central tower. Illuminated hotel windows reflect in the Pond below."
+ },
+ "site": {
+  "place": "North shore of The Pond near Gapstow Bridge, southeastern Central Park, Manhattan, New York",
+  "observer": {
+   "lat": 40.7669,
+   "lon": -73.9738,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Classic view looking south-southeast across The Pond in southeastern Central Park toward Grand Army Plaza (59th Street and Fifth Avenue), framing the historic Hotel Netherland, Savoy Hotel, and Plaza Hotel skyline reflected in the water.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gapstow_Bridge",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1068
+  ],
+  "target": {
+   "x": 227.8,
+   "y": 140.9
+  },
+  "horizon_y": 678.7,
+  "azimuth": 150.0,
+  "azimuth_err": 20.0,
+  "how": "From near Gapstow Bridge / north shore of The Pond (40.7669, -73.9738), Grand Army Plaza hotels span roughly 155°-195° (SSE to SSW). The faint star at upper left (x=89) lies slightly east (left) of the central towers, around 140°-160° SSE; wide margin accounts for exact shoreline vantage uncertainty.",
+  "altitude": 25.0,
+  "altitude_err": 8.0,
+  "landmarks_used": [
+   {
+    "name": "Hotel New Netherland (Hotel Netherland, NE corner of 5th Ave & 59th St, 17 stories, 71 m; demolished 1927)",
+    "x": 570.9,
+    "y": 240.7,
+    "height": 95.0,
+    "lat": 40.76444,
+    "lon": -73.9725,
+    "source": "https://en.wikipedia.org/wiki/Hotel_New_Netherland"
+   },
+   {
+    "name": "The Plaza Hotel (59th Street and Fifth Avenue, opened 1907)",
+    "x": 857.6,
+    "y": 358.6,
+    "height": 100.0,
+    "lat": 40.76444,
+    "lon": -73.97444,
+    "source": "https://en.wikipedia.org/wiki/The_Plaza_Hotel"
+   }
+  ]
+ },
+ "window": {
+  "start": "1917-01-01",
+  "end": "1918-12-31",
+  "why": "Dated 1917-1918 by the Smithsonian American Art Museum (Bequest of Henry Ward Ranger through the National Academy of Design, acquired 1936).",
+  "sources": [
+   {
+    "url": "https://americanart.si.edu/collections/search/artwork/?id=5047",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Bare or sparsely leafed deciduous trees along the right edge and foreground grass suggest late autumn, winter, or early spring rather than midsummer.",
+   "source": "https://americanart.si.edu/collections/search/artwork/?id=5047",
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Dated 1917-1918 in the Smithsonian American Art Museum catalog (oil on canvas, 24 1/4 x 29 1/4 in.).",
+   "source": "https://americanart.si.edu/collections/search/artwork/?id=5047",
+   "supports": {
+    "after": "1917-01-01",
+    "before": "1918-12-31"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "No Moon, Sun, or recognizable constellation appears—only a single tiny pale dot at upper left and an even fainter speck to the right, which could be decorative twilight stars.",
+  "Two-year date range (1917-1918) with no documentary record of a specific evening.",
+  "Exact shoreline spot around The Pond and exact identification of each flanking 1917 hotel facade retain some uncertainty."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://americanart.si.edu/collections/search/artwork/?id=5047",
+   "what_it_supports": "Title, 1917-1918 date, medium, dimensions (24 1/4 x 29 1/4 in.), and provenance at Smithsonian American Art Museum"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gapstow_Bridge",
+   "what_it_supports": "Coordinates of Gapstow Bridge / The Pond in southeastern Central Park (40.7669, -73.9738)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hotel_New_Netherland",
+   "what_it_supports": "Location (NE corner 5th Ave & 59th St), 17-story / 71 m height, mansard roof architecture, and 1893-1927 dates"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/The_Plaza_Hotel",
+   "what_it_supports": "Location (5th Ave & 59th St, 40°45'52\"N 73°58'28\"W) and 1907 opening of The Plaza Hotel"
+  }
+ ],
+ "why_undatable": "The hotels give the direction, but there is no Moon: only one or two faint points of light over two years.",
+ "artist_dates": "1855-1925",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

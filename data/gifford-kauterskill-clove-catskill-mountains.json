@@ -1,0 +1,117 @@
+{
+ "id": "gifford-kauterskill-clove-catskill-mountains",
+ "wikidata": "Q20267079",
+ "title": "Kauterskill Clove, Catskill Mountains",
+ "artist": "Sanford Robinson Gifford",
+ "year_text": "1880",
+ "museum": "Art Institute of Chicago",
+ "page_url": "https://www.artic.edu/artworks/97291",
+ "image": {
+  "commons_file": "Sanford Robinson Gifford - Kauterskill Clove, Catskill Mountains - 1982.270 - Art Institute of Chicago.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sanford_Robinson_Gifford_-_Kauterskill_Clove,_Catskill_Mountains_-_1982.270_-_Art_Institute_of_Chicago.jpg",
+  "licence": "Public domain",
+  "credit": "Art Institute of Chicago, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Sanford Robinson Gifford painted this small golden-autumn view of Kaaterskill Clove in 1880, the year he died on August 29, revisiting the celebrated composition of his 1862 Metropolitan Museum masterpiece. Because it is a studio reprise and shows only a broad, high, mist-veiled solar glow rather than a crisp disc, it cannot be dated to a specific day.",
+ "sky": {
+  "body": "sun",
+  "light": "day",
+  "why_phase": "Very broad, diffuse pale-white hazy solar glow (~85 px wide, no sharp disc boundary) high in golden autumn mist above Kaaterskill Falls; clearly a veiled daytime/late-afternoon Sun rather than the Moon."
+ },
+ "site": {
+  "place": "High rocky ledge on the northeastern rim of Kaaterskill Clove (near Catskill Mountain House / Palenville Overlook), Catskill Mountains, New York, USA",
+  "observer": {
+   "lat": 42.1947,
+   "lon": -74.0347,
+   "eye_m": 2
+  },
+  "certainty": "probable",
+  "how_identified": "Elevated westward view up Kaaterskill Clove directly toward Kaaterskill Falls (42.1932, -74.0630), repeating the vantage point of Gifford's celebrated 1862 Metropolitan Museum composition A Gorge in the Mountains (Kauterskill Clove).",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kaaterskill_Clove",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1595
+  ],
+  "target": {
+   "x": 742.5,
+   "y": 455.3
+  },
+  "horizon_y": 751.2,
+  "azimuth": 265.0,
+  "azimuth_err": 20.0,
+  "how": "Looking westward up Kaaterskill Clove from near the Catskill Mountain House rim toward Kaaterskill Falls (~266 deg), the broad misty solar glow hovers nearly directly above the falls; wide margin reflects the diffuse disc and single-landmark geometry.",
+  "altitude": 22.0,
+  "altitude_err": 10.0
+ },
+ "window": {
+  "start": "1861-09-01",
+  "end": "1880-08-29",
+  "why": "Dated 1880 (Art Institute of Chicago 1982.270), the final year of Gifford's life (he died August 29, 1880, before autumn 1880), confirming this golden-autumn view is a studio reprise based on his earlier 1861-1862 Kaaterskill Clove studies.",
+  "sources": [
+   {
+    "url": "https://www.artic.edu/artworks/97291",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sanford_Robinson_Gifford",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Golden-yellow autumn foliage throughout the clove and foreground trees represents October autumn scenery.",
+   "source": "https://www.artic.edu/artworks/97291",
+   "supports": {
+    "months": [
+     10
+    ]
+   },
+   "independent": true
+  },
+  {
+   "text": "Gifford died in New York City on August 29, 1880, proving an 1880 autumn scene could not have been painted from nature in autumn 1880 and instead reprises his 1862 Kauterskill Clove composition.",
+   "source": "https://en.wikipedia.org/wiki/Sanford_Robinson_Gifford",
+   "supports": {
+    "before": "1880-08-29"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Gifford died August 29, 1880 before autumn foliage, showing this 1880 canvas is a studio reprise of his 1862 Kauterskill Clove composition rather than a fresh 1880 plein-air observation.",
+  "Solar glow is extremely diffuse (~85 px wide) with no crisp disc edge and sits high in the sky.",
+  "Only one identifiable landmark (Kaaterskill Falls) appears in the misty gorge, preventing independent calibration of angular scale."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.artic.edu/artworks/97291",
+   "what_it_supports": "Art Institute of Chicago catalog record for Kauterskill Clove, Catskill Mountains (1880, 1982.270, 33.7 x 27 cm)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Sanford_Robinson_Gifford",
+   "what_it_supports": "Gifford's death date (August 29, 1880) and career context for his 1862 Met Kauterskill Clove painting"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kaaterskill_Falls",
+   "what_it_supports": "Coordinates and elevation of Kaaterskill Falls (42.1932 N, -74.0630 W, ~719 m)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Kaaterskill_Clove",
+   "what_it_supports": "Geography of Kaaterskill Clove in the eastern Catskill Mountains"
+  }
+ ],
+ "why_undatable": "Gifford repeated this view in the studio in 1880, eighteen years after the famous version. The Sun is a glow in the mist, with no clear disc.",
+ "artist_dates": "1823-1880",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

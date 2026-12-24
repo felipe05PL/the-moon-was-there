@@ -1,0 +1,106 @@
+{
+ "id": "richards-sunrise-over-schoodic",
+ "wikidata": null,
+ "title": "Sunrise over Schoodic",
+ "artist": "William Trost Richards",
+ "year_text": "early 1870s",
+ "museum": "National Gallery of Art, Washington",
+ "page_url": "https://www.nga.gov/artworks/126164",
+ "image": {
+  "page": null,
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "undatable",
+ "summary": "William Trost Richards painted this crisp open-air gouache study of the Sun rising just above the Maine coast near Schoodic Peninsula, dated by the National Gallery of Art to the early 1870s. Because no distinctive peak fixes the exact vantage point along the coast and no documentary record narrows the visit to a specific year or season, the sunrise cannot be dated.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Crisp pale cream-white circular solar disc (~15 px diameter) rising just above the flat blue-grey sea horizon between a low wooded island/point on the far left and a granite spruce-clad slope on the right, casting a vertical shimmering reflection on calm water; clearly the rising Sun (though pale enough to resemble a rising full Moon if untitled)."
+ },
+ "site": {
+  "place": "Eastern shore of Mount Desert Island (Great Head / Schooner Head area) or Schoodic Peninsula coast, Maine, USA",
+  "observer": {
+   "lat": 44.3338,
+   "lon": -68.1786,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Title identifies the Schoodic region of Maine; the low flat wooded landmass at far left could be the southern tip of Schoodic Peninsula (Schoodic Point) seen from Mount Desert Island, or Little Moose Island seen from Schoodic Peninsula, but no distinctive high peak (such as Schoodic Head) appears to fix the exact observer spot.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Schoodic_Peninsula",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   253
+  ],
+  "target": {
+   "x": 258,
+   "y": 135
+  },
+  "horizon_y": 147,
+  "azimuth": 95.0,
+  "azimuth_err": 25.0,
+  "how": "If viewed from eastern Mount Desert Island (Great Head / Schooner Head) looking past the low tip of Schoodic Point (~92-96 deg) toward open ocean, the Sun just right of that spit lies roughly east to east-southeast (~90-110 deg); however, the exact viewpoint and island identity are uncertain.",
+  "altitude": 1.5,
+  "altitude_err": 1.0
+ },
+ "window": {
+  "start": "1866-06-01",
+  "end": "1875-10-31",
+  "why": "National Gallery of Art (2025.89.35, John Wilmerding Collection) dates this gouache only broadly to the 'early 1870s'; Richards made a documented 1866 sketching trip to Mount Desert Island, while biographical chronologies for 1870-1875 primarily place him in the White Mountains and (from summer 1874) Newport, Rhode Island, without pinpointing an exact early-1870s Schoodic visit.",
+  "sources": [
+   {
+    "url": "https://www.nga.gov/artworks/126164",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/William_Trost_Richards",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Snow-free granite boulders, green conifers, and small patches of yellowish foliage on the foreground coastal slope suggest summer or early autumn.",
+   "source": "https://www.nga.gov/artworks/126164",
+   "supports": {
+    "months": [
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Ambiguous coastal viewpoint: the low flat landmass on the far left lacks a distinctive summit silhouette (such as Schoodic Head) to pin down exact observer position or solar azimuth.",
+  "Broad catalog date ('early 1870s') with no documented early-1870s Schoodic itinerary in standard Richards chronologies.",
+  "A low coastal sunrise azimuth repeats twice every year (spring and autumn), making multi-year dating impossible without tighter bearings and travel dates."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nga.gov/artworks/126164",
+   "what_it_supports": "National Gallery of Art catalog record for Sunrise over Schoodic (early 1870s, 2025.89.35, opaque watercolor on blue wove paper, 17.46 x 34.61 cm, John Wilmerding Collection)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/William_Trost_Richards",
+   "what_it_supports": "Richards biographical chronology (1866 Mount Desert visit, early-1870s White Mountains, 1874-1875 shift to Newport, RI)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Schoodic_Peninsula",
+   "what_it_supports": "Geography and coordinates of Schoodic Peninsula and Schoodic Point (44.3306 N, -68.0489 W) across from Mount Desert Island"
+  }
+ ],
+ "why_undatable": "A sketch from nature, but neither the exact shore nor the year is known: the museum says only \"early 1870s\".",
+ "artist_dates": "1833-1905",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}

@@ -1,0 +1,571 @@
+{
+ "id": "szczyglinski-maly-rynek-1903",
+ "clues": [
+  {
+   "text": "Snow lies on the roofs of the stalls and on the ground.",
+   "kind": "season",
+   "strength": "strong",
+   "supports": {
+    "months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ]
+   },
+   "source": "https://commons.wikimedia.org/wiki/File:Henryk_Szczygliński_-_Small_Market_Square_in_Krakow_at_Night_-_MNK_II-b-2126_-_National_Museum_Kraków.jpg",
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "The two ways of measuring differ by 24 degrees, so the perspective was not drawn with care.",
+  "One bright star is painted up and to the right of the Moon. A single star cannot be named, so we did not use it.",
+  "The margins were written after a first look at the table of young Moons of 1903."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://zbiory.mnk.pl/en/search-result/advance/catalog/293388",
+   "what_it_supports": "Title, author and date"
+  },
+  {
+   "url": "https://www.openstreetmap.org/",
+   "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+  }
+ ],
+ "wikidata": "Q104764960",
+ "title": "Small Market Square in Kraków at Night",
+ "artist": "Henryk Szczygliński",
+ "artist_dates": "1881-1944",
+ "year_text": "1903",
+ "museum": "National Museum in Kraków",
+ "page_url": "https://zbiory.mnk.pl/en/search-result/advance/catalog/293388",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "phase": "crescent_waxing",
+  "why_phase": "A thin crescent lit below and to the right, with the dark part of the disc faintly visible. That is a young evening Moon."
+ },
+ "category": "site",
+ "conf_cap": "shortlist",
+ "image": {
+  "commons_file": "Henryk Szczygliński - Small Market Square in Krakow at Night - MNK II-b-2126 - National Museum Kraków.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Henryk_Szczygliński_-_Small_Market_Square_in_Krakow_at_Night_-_MNK_II-b-2126_-_National_Museum_Kraków.jpg",
+  "licence": "CC0",
+  "credit": "National Museum in Kraków, via Wikimedia Commons"
+ },
+ "headline": "One of four young Moons in the cold months of 1903",
+ "summary": "The market stalls of the Mały Rynek under patches of old snow. On the right is the round apse of Saint Barbara's, and beside it the Jesuit house runs away to the south-west. Over its roof hangs a very young Moon, with the rest of the disc glowing faintly. The year is known, the snow leaves only the winter months, and the street gives the direction.",
+ "site": {
+  "place": "Mały Rynek, Kraków, beside Saint Barbara's church",
+  "observer": {
+   "lat": 50.0612,
+   "lon": 19.9401,
+   "eye_m": 1.6
+  },
+  "certainty": "sure",
+  "how_identified": "Title, and the round apse beside the Jesuit house, both on the map.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   1681
+  ],
+  "target": {
+   "x": 312,
+   "y": 335
+  },
+  "horizon_y": 1200,
+  "azimuth": 228,
+  "azimuth_err": 18,
+  "altitude": 22,
+  "altitude_err": 8,
+  "how": "The front of the Jesuit house runs towards 209 degrees on the map. Two ways of placing the painter in the square, one from the slope of the eaves and one from the corners of the buildings, put the Moon at 240 and at 216 degrees. We take the middle and a margin that covers both."
+ },
+ "window": {
+  "start": "1903-01-01",
+  "end": "1903-12-31",
+  "why": "The museum dates the picture 1903.",
+  "sources": [
+   {
+    "url": "https://zbiory.mnk.pl/en/search-result/advance/catalog/293388",
+    "what_it_supports": "Date 1903"
+   }
+  ]
+ },
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": {
+  "id": "szczyglinski-maly-rynek-1903",
+  "computed_at": "2026-12-24T03:24",
+  "constraint": {
+   "lat": 50.0612,
+   "lon": 19.9401,
+   "start": "1903-01-01",
+   "end": "1903-12-31",
+   "body": "moon",
+   "az": 228,
+   "az_tol": 18,
+   "alt": [
+    14,
+    30
+   ],
+   "phase": 42,
+   "phase_tol": 34,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 20,
+  "n_after_clues": 17,
+  "lunations": [
+   [
+    "1903-01-01",
+    "1903-01-02",
+    "1903-01-03",
+    "1903-01-04"
+   ],
+   [
+    "1903-01-31",
+    "1903-02-01",
+    "1903-02-02",
+    "1903-02-03"
+   ],
+   [
+    "1903-11-22",
+    "1903-11-23",
+    "1903-11-24",
+    "1903-11-25"
+   ],
+   [
+    "1903-12-21",
+    "1903-12-22",
+    "1903-12-23",
+    "1903-12-24",
+    "1903-12-25"
+   ]
+  ],
+  "runs": [
+   [
+    "1903-01-01",
+    "1903-01-04",
+    4
+   ],
+   [
+    "1903-01-31",
+    "1903-02-03",
+    4
+   ],
+   [
+    "1903-11-22",
+    "1903-11-25",
+    4
+   ],
+   [
+    "1903-12-21",
+    "1903-12-25",
+    5
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1903-01-03",
+    "date_julian": "1902-12-21",
+    "lmt_start": "17:16",
+    "lmt_mid": "18:22",
+    "lmt_end": "19:26",
+    "az": 226.4,
+    "alt": 22.09,
+    "sun_alt": -19.6,
+    "phase": 52.8,
+    "illum": 0.2,
+    "minutes": 132,
+    "ut_mid": "1903-01-03T17:02Z",
+    "fit": 0.05,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-12-24",
+    "date_julian": "1903-12-11",
+    "lmt_start": "18:04",
+    "lmt_mid": "19:06",
+    "lmt_end": "20:06",
+    "az": 225.4,
+    "alt": 21.48,
+    "sun_alt": -27.8,
+    "phase": 64.2,
+    "illum": 0.28,
+    "minutes": 124,
+    "ut_mid": "1903-12-24T17:46Z",
+    "fit": 0.12,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-12-25",
+    "date_julian": "1903-12-12",
+    "lmt_start": "18:58",
+    "lmt_mid": "20:04",
+    "lmt_end": "21:10",
+    "az": 230.8,
+    "alt": 23.0,
+    "sun_alt": -37.1,
+    "phase": 75.5,
+    "illum": 0.37,
+    "minutes": 134,
+    "ut_mid": "1903-12-25T18:44Z",
+    "fit": 0.15,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-01-04",
+    "date_julian": "1902-12-22",
+    "lmt_start": "18:26",
+    "lmt_mid": "19:26",
+    "lmt_end": "20:24",
+    "az": 233.0,
+    "alt": 23.29,
+    "sun_alt": -29.7,
+    "phase": 64.7,
+    "illum": 0.29,
+    "minutes": 120,
+    "ut_mid": "1903-01-04T18:06Z",
+    "fit": 0.23,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-01-02",
+    "date_julian": "1902-12-20",
+    "lmt_start": "16:52",
+    "lmt_mid": "17:36",
+    "lmt_end": "18:18",
+    "az": 224.2,
+    "alt": 19.02,
+    "sun_alt": -12.6,
+    "phase": 41.3,
+    "illum": 0.12,
+    "minutes": 88,
+    "ut_mid": "1903-01-02T16:16Z",
+    "fit": 0.29,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-01-31",
+    "date_julian": "1903-01-18",
+    "lmt_start": "17:30",
+    "lmt_mid": "17:58",
+    "lmt_end": "18:26",
+    "az": 239.5,
+    "alt": 17.89,
+    "sun_alt": -10.4,
+    "phase": 33.6,
+    "illum": 0.08,
+    "minutes": 58,
+    "ut_mid": "1903-01-31T16:38Z",
+    "fit": 0.3,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-12-23",
+    "date_julian": "1903-12-10",
+    "lmt_start": "17:26",
+    "lmt_mid": "18:14",
+    "lmt_end": "19:00",
+    "az": 221.8,
+    "alt": 19.38,
+    "sun_alt": -19.6,
+    "phase": 53.1,
+    "illum": 0.2,
+    "minutes": 96,
+    "ut_mid": "1903-12-23T16:54Z",
+    "fit": 0.35,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-02-01",
+    "date_julian": "1903-01-19",
+    "lmt_start": "17:34",
+    "lmt_mid": "18:18",
+    "lmt_end": "19:00",
+    "az": 236.4,
+    "alt": 24.59,
+    "sun_alt": -13.3,
+    "phase": 45.2,
+    "illum": 0.15,
+    "minutes": 88,
+    "ut_mid": "1903-02-01T16:58Z",
+    "fit": 0.41,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-11-25",
+    "date_julian": "1903-11-12",
+    "lmt_start": "18:48",
+    "lmt_mid": "19:30",
+    "lmt_end": "20:10",
+    "az": 220.0,
+    "alt": 18.37,
+    "sun_alt": -31.7,
+    "phase": 74.0,
+    "illum": 0.36,
+    "minutes": 84,
+    "ut_mid": "1903-11-25T18:10Z",
+    "fit": 0.45,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-12-22",
+    "date_julian": "1903-12-09",
+    "lmt_start": "16:46",
+    "lmt_mid": "17:20",
+    "lmt_end": "17:54",
+    "az": 218.2,
+    "alt": 17.67,
+    "sun_alt": -11.4,
+    "phase": 41.9,
+    "illum": 0.13,
+    "minutes": 70,
+    "ut_mid": "1903-12-22T16:00Z",
+    "fit": 0.54,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-11-24",
+    "date_julian": "1903-11-11",
+    "lmt_start": "18:08",
+    "lmt_mid": "18:36",
+    "lmt_end": "19:04",
+    "az": 216.8,
+    "alt": 16.84,
+    "sun_alt": -22.9,
+    "phase": 62.8,
+    "illum": 0.27,
+    "minutes": 58,
+    "ut_mid": "1903-11-24T17:16Z",
+    "fit": 0.65,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-02-02",
+    "date_julian": "1903-01-20",
+    "lmt_start": "18:50",
+    "lmt_mid": "19:12",
+    "lmt_end": "19:34",
+    "az": 240.8,
+    "alt": 27.02,
+    "sun_alt": -21.7,
+    "phase": 57.3,
+    "illum": 0.23,
+    "minutes": 46,
+    "ut_mid": "1903-02-02T17:52Z",
+    "fit": 0.69,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-01-01",
+    "date_julian": "1902-12-19",
+    "lmt_start": "16:52",
+    "lmt_mid": "17:02",
+    "lmt_end": "17:10",
+    "az": 225.0,
+    "alt": 15.03,
+    "sun_alt": -7.7,
+    "phase": 30.1,
+    "illum": 0.07,
+    "minutes": 20,
+    "ut_mid": "1903-01-01T15:42Z",
+    "fit": 0.74,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-11-23",
+    "date_julian": "1903-11-10",
+    "lmt_start": "17:24",
+    "lmt_mid": "17:42",
+    "lmt_end": "18:00",
+    "az": 214.3,
+    "alt": 15.7,
+    "sun_alt": -14.1,
+    "phase": 51.4,
+    "illum": 0.19,
+    "minutes": 38,
+    "ut_mid": "1903-11-23T16:22Z",
+    "fit": 0.79,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-11-22",
+    "date_julian": "1903-11-09",
+    "lmt_start": "16:50",
+    "lmt_mid": "16:56",
+    "lmt_end": "17:00",
+    "az": 214.3,
+    "alt": 14.42,
+    "sun_alt": -6.9,
+    "phase": 39.9,
+    "illum": 0.12,
+    "minutes": 12,
+    "ut_mid": "1903-11-22T15:36Z",
+    "fit": 0.88,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-12-21",
+    "date_julian": "1903-12-08",
+    "lmt_start": "16:44",
+    "lmt_mid": "16:48",
+    "lmt_end": "16:50",
+    "az": 220.3,
+    "alt": 14.2,
+    "sun_alt": -6.8,
+    "phase": 30.7,
+    "illum": 0.07,
+    "minutes": 8,
+    "ut_mid": "1903-12-21T15:28Z",
+    "fit": 0.93,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-02-03",
+    "date_julian": "1903-01-21",
+    "lmt_start": "20:02",
+    "lmt_mid": "20:06",
+    "lmt_end": "20:10",
+    "az": 244.9,
+    "alt": 29.44,
+    "sun_alt": -30.2,
+    "phase": 69.7,
+    "illum": 0.33,
+    "minutes": 10,
+    "ut_mid": "1903-02-03T18:46Z",
+    "fit": 0.94,
+    "clues_for": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ],
+    "clues_against": []
+   },
+   {
+    "date": "1903-09-26",
+    "date_julian": "1903-09-13",
+    "lmt_start": "18:30",
+    "lmt_mid": "18:44",
+    "lmt_end": "18:56",
+    "az": 214.0,
+    "alt": 15.18,
+    "sun_alt": -8.5,
+    "phase": 69.4,
+    "illum": 0.32,
+    "minutes": 28,
+    "ut_mid": "1903-09-26T17:24Z",
+    "fit": 0.83,
+    "clues_for": [],
+    "clues_against": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ]
+   },
+   {
+    "date": "1903-10-26",
+    "date_julian": "1903-10-13",
+    "lmt_start": "18:46",
+    "lmt_mid": "19:00",
+    "lmt_end": "19:14",
+    "az": 213.6,
+    "alt": 15.31,
+    "sun_alt": -21.0,
+    "phase": 72.3,
+    "illum": 0.35,
+    "minutes": 30,
+    "ut_mid": "1903-10-26T17:40Z",
+    "fit": 0.83,
+    "clues_for": [],
+    "clues_against": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ]
+   },
+   {
+    "date": "1903-10-25",
+    "date_julian": "1903-10-12",
+    "lmt_start": "17:58",
+    "lmt_mid": "18:08",
+    "lmt_end": "18:18",
+    "az": 212.5,
+    "alt": 14.95,
+    "sun_alt": -12.3,
+    "phase": 60.7,
+    "illum": 0.26,
+    "minutes": 22,
+    "ut_mid": "1903-10-25T16:48Z",
+    "fit": 0.88,
+    "clues_for": [],
+    "clues_against": [
+     "Snow lies on the roofs of the stalls and on the ground."
+    ]
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 34,
+   "expected_by_chance": 13.59,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 1.0,
+  "confidence": "shortlist"
+ }
+}

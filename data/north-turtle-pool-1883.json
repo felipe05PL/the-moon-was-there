@@ -1,0 +1,388 @@
+{
+ "id": "north-turtle-pool-1883",
+ "wikidata": "Q119125701",
+ "title": "Moon Reflected in a Turtle Pool, Seychelles",
+ "artist": "Marianne North",
+ "year_text": "1883",
+ "museum": "Marianne North Gallery, Kew",
+ "page_url": "https://commons.wikimedia.org/wiki/File:Marianne_North_(1830-1890)_-_Moon_Reflected_in_a_Turtle_Pool,_Seychelles_-_MN481_-_Marianne_North_Gallery.jpg",
+ "image": {
+  "commons_file": "Marianne North (1830-1890) - Moon Reflected in a Turtle Pool, Seychelles - MN481 - Marianne North Gallery.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marianne_North_(1830-1890)_-_Moon_Reflected_in_a_Turtle_Pool,_Seychelles_-_MN481_-_Marianne_North_Gallery.jpg",
+  "licence": "Public domain",
+  "credit": "Marianne North Gallery, Royal Botanic Gardens, Kew, via Wikimedia Commons"
+ },
+ "category": "site",
+ "summary": "A full Moon over the island of Sainte-Anne, mirrored in a pool where turtles were kept for the table. Kew's catalogue says it is the view from Marianne North's window on Mahé. In her memoirs she describes that window, in the last house on the north side of the bay. From there the island covers some twenty degrees of the horizon, which gives both the scale and the direction of the Moon.",
+ "sky": {
+  "body": "moon",
+  "light": "night",
+  "why_phase": "Bright white circular full Moon [311, 77] in a violet-lavender cloudy night or late-twilight sky above a coconut palm frond and a prominent peaked mountainous island across the sea (horizon y=209), casting a bright vertical glitter path on the water and a crisp round reflection inside a rectangular stone coastal turtle pool in the foreground.",
+  "phase": "full"
+ },
+ "site": {
+  "place": "The last house on the north side of the bay, Victoria, Mahé, Seychelles",
+  "observer": {
+   "lat": -4.6125,
+   "lon": 55.4525,
+   "eye_m": 15
+  },
+  "certainty": "probable",
+  "how_identified": "Kew: view of St Anne's Island from the artist's window at Mahé. Her memoirs put that window in the house of a Mrs E., \"the very last on the north side of the bay\".",
+  "sources": [
+   {
+    "url": "https://images.kew.org/botanical-art/marianne-north/481-moon-reflected-turtle-pool-seychelles-5081290.html",
+    "what_it_supports": "View of St Anne's Island from her window at Mahé"
+   },
+   {
+    "url": "https://archive.org/details/b21782301_0002",
+    "what_it_supports": "Recollections of a Happy Life, volume 2, pages 284 to 309"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   871
+  ],
+  "target": {
+   "x": 747,
+   "y": 185
+  },
+  "horizon_y": 501,
+  "azimuth": 78,
+  "azimuth_err": 8,
+  "how": "On the map, Sainte-Anne runs from 73 to 93 degrees as seen from the north shore of the bay. In the picture it is 492 pixels wide, so 24 pixels make one degree. The Moon is 5 degrees to the right of its northern end and 13 degrees above the sea. Moving the house along the shore changes the direction by up to 8 degrees.",
+  "altitude": 13,
+  "altitude_err": 4
+ },
+ "window": {
+  "start": "1883-10-13",
+  "end": "1884-02-23",
+  "why": "Her stay in the Seychelles. She sailed to Praslin on 22 October, came back some weeks later, and was at this house for Christmas and New Year. On 7 January she went up to the hills.",
+  "sources": [
+   {
+    "url": "https://archive.org/details/b21782301_0002",
+    "what_it_supports": "Dates of the stay, in her memoirs"
+   }
+  ]
+ },
+ "clues": [],
+ "weak_points": [
+  "The exact house is not known, only its place on the bay.",
+  "She does not say when she came back from Praslin, so the full Moon of November is possible but less likely.",
+  "The margins were written down after we had seen a table of the full Moons of those months. They come only from the map, and every full Moon of the stay was tested with the same ones."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://images.kew.org/botanical-art/marianne-north/481-moon-reflected-turtle-pool-seychelles-5081290.html",
+   "what_it_supports": "Painting 481, view from the window at Mahé"
+  },
+  {
+   "url": "https://archive.org/details/b21782301_0002",
+   "what_it_supports": "Recollections of a Happy Life, volume 2"
+  },
+  {
+   "url": "https://www.openstreetmap.org/",
+   "what_it_supports": "Outline of the island (OpenStreetMap contributors, ODbL)"
+  }
+ ],
+ "conf_cap": "shortlist",
+ "headline": "A full Moon between October 1883 and February 1884",
+ "artist_dates": "1830-1890",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": {
+  "id": "north-turtle-pool-1883",
+  "computed_at": "2026-12-24T03:24",
+  "constraint": {
+   "lat": -4.6125,
+   "lon": 55.4525,
+   "start": "1883-10-13",
+   "end": "1884-02-23",
+   "body": "moon",
+   "az": 78,
+   "az_tol": 8,
+   "alt": [
+    7,
+    19
+   ],
+   "phase": 180,
+   "phase_tol": 28,
+   "sun_alt": [
+    -90,
+    -6
+   ],
+   "hours": null,
+   "elev": 0.0,
+   "step_min": 2
+  },
+  "measurement": null,
+  "n_sky_only": 12,
+  "n_after_clues": 12,
+  "lunations": [
+   [
+    "1883-10-15",
+    "1883-10-16",
+    "1883-10-17"
+   ],
+   [
+    "1883-11-14",
+    "1883-11-15"
+   ],
+   [
+    "1883-12-15"
+   ],
+   [
+    "1884-01-12",
+    "1884-01-13",
+    "1884-01-14"
+   ],
+   [
+    "1884-02-10",
+    "1884-02-11",
+    "1884-02-12"
+   ]
+  ],
+  "runs": [
+   [
+    "1883-10-15",
+    "1883-10-17",
+    3
+   ],
+   [
+    "1883-11-14",
+    "1883-11-15",
+    2
+   ],
+   [
+    "1883-12-15",
+    "1883-12-15",
+    1
+   ],
+   [
+    "1884-01-12",
+    "1884-01-14",
+    3
+   ],
+   [
+    "1884-02-10",
+    "1884-02-12",
+    3
+   ]
+  ],
+  "candidates": [
+   {
+    "date": "1884-01-14",
+    "date_julian": "1884-01-02",
+    "lmt_start": "20:28",
+    "lmt_mid": "20:52",
+    "lmt_end": "21:16",
+    "az": 78.3,
+    "alt": 13.0,
+    "sun_alt": -34.8,
+    "phase": 206.7,
+    "illum": 0.95,
+    "minutes": 50,
+    "ut_mid": "1884-01-14T17:10Z",
+    "fit": 0.03,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1883-10-16",
+    "date_julian": "1883-10-04",
+    "lmt_start": "18:40",
+    "lmt_mid": "19:06",
+    "lmt_end": "19:30",
+    "az": 77.3,
+    "alt": 13.2,
+    "sun_alt": -18.5,
+    "phase": 185.1,
+    "illum": 1.0,
+    "minutes": 52,
+    "ut_mid": "1883-10-16T15:24Z",
+    "fit": 0.08,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1884-02-10",
+    "date_julian": "1884-01-29",
+    "lmt_start": "18:48",
+    "lmt_mid": "18:58",
+    "lmt_end": "19:06",
+    "az": 75.9,
+    "alt": 16.88,
+    "sun_alt": -8.8,
+    "phase": 173.0,
+    "illum": 1.0,
+    "minutes": 20,
+    "ut_mid": "1884-02-10T15:16Z",
+    "fit": 0.26,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1884-02-11",
+    "date_julian": "1884-01-30",
+    "lmt_start": "19:04",
+    "lmt_mid": "19:30",
+    "lmt_end": "19:54",
+    "az": 80.4,
+    "alt": 13.16,
+    "sun_alt": -16.5,
+    "phase": 185.7,
+    "illum": 1.0,
+    "minutes": 52,
+    "ut_mid": "1884-02-11T15:48Z",
+    "fit": 0.28,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1884-01-13",
+    "date_julian": "1884-01-01",
+    "lmt_start": "19:38",
+    "lmt_mid": "20:04",
+    "lmt_end": "20:28",
+    "az": 74.4,
+    "alt": 13.39,
+    "sun_alt": -24.2,
+    "phase": 193.6,
+    "illum": 0.99,
+    "minutes": 52,
+    "ut_mid": "1884-01-13T16:22Z",
+    "fit": 0.4,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1883-10-15",
+    "date_julian": "1883-10-03",
+    "lmt_start": "18:16",
+    "lmt_mid": "18:24",
+    "lmt_end": "18:30",
+    "az": 81.5,
+    "alt": 17.4,
+    "sun_alt": -8.1,
+    "phase": 170.5,
+    "illum": 0.99,
+    "minutes": 16,
+    "ut_mid": "1883-10-15T14:42Z",
+    "fit": 0.47,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1883-10-17",
+    "date_julian": "1883-10-05",
+    "lmt_start": "19:42",
+    "lmt_mid": "20:08",
+    "lmt_end": "20:32",
+    "az": 73.2,
+    "alt": 13.3,
+    "sun_alt": -33.7,
+    "phase": 199.9,
+    "illum": 0.97,
+    "minutes": 52,
+    "ut_mid": "1883-10-17T16:26Z",
+    "fit": 0.53,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1883-11-14",
+    "date_julian": "1883-11-02",
+    "lmt_start": "18:22",
+    "lmt_mid": "18:48",
+    "lmt_end": "19:12",
+    "az": 71.8,
+    "alt": 13.3,
+    "sun_alt": -12.9,
+    "phase": 179.1,
+    "illum": 1.0,
+    "minutes": 52,
+    "ut_mid": "1883-11-14T15:06Z",
+    "fit": 0.69,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1884-01-12",
+    "date_julian": "1883-12-31",
+    "lmt_start": "18:46",
+    "lmt_mid": "19:10",
+    "lmt_end": "19:34",
+    "az": 71.4,
+    "alt": 13.18,
+    "sun_alt": -11.9,
+    "phase": 180.0,
+    "illum": 1.0,
+    "minutes": 50,
+    "ut_mid": "1884-01-12T15:28Z",
+    "fit": 0.74,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1884-02-12",
+    "date_julian": "1884-01-31",
+    "lmt_start": "19:52",
+    "lmt_mid": "20:16",
+    "lmt_end": "20:40",
+    "az": 84.7,
+    "alt": 13.21,
+    "sun_alt": -27.6,
+    "phase": 198.1,
+    "illum": 0.98,
+    "minutes": 50,
+    "ut_mid": "1884-02-12T16:34Z",
+    "fit": 0.78,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1883-12-15",
+    "date_julian": "1883-12-03",
+    "lmt_start": "20:04",
+    "lmt_mid": "20:22",
+    "lmt_end": "20:40",
+    "az": 70.7,
+    "alt": 11.14,
+    "sun_alt": -30.6,
+    "phase": 201.2,
+    "illum": 0.97,
+    "minutes": 38,
+    "ut_mid": "1883-12-15T16:40Z",
+    "fit": 0.85,
+    "clues_for": [],
+    "clues_against": []
+   },
+   {
+    "date": "1883-11-15",
+    "date_julian": "1883-11-03",
+    "lmt_start": "19:24",
+    "lmt_mid": "19:32",
+    "lmt_end": "19:40",
+    "az": 70.3,
+    "alt": 8.99,
+    "sun_alt": -23.2,
+    "phase": 193.7,
+    "illum": 0.99,
+    "minutes": 18,
+    "ut_mid": "1883-11-15T15:50Z",
+    "fit": 0.94,
+    "clues_for": [],
+    "clues_against": []
+   }
+  ],
+  "chance": {
+   "nights_any_azimuth": 22,
+   "expected_by_chance": 7.77,
+   "p_at_least_one": 1.0
+  },
+  "years_searched": 0.36,
+  "confidence": "shortlist"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "church-grand-manan-island-bay-of-fundy",
+ "wikidata": "Q20201690",
+ "title": "Grand Manan Island, Bay of Fundy",
+ "artist": "Frederic Edwin Church",
+ "year_text": "1852",
+ "museum": "Wadsworth Atheneum Museum of Art",
+ "page_url": "https://www.wikidata.org/wiki/Q20201690",
+ "image": {
+  "commons_file": "Grand Manan Island, Bay of Fundy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grand_Manan_Island,_Bay_of_Fundy.jpg",
+  "licence": "Public domain",
+  "credit": "Wadsworth Atheneum Museum of Art, via Wikimedia Commons"
+ },
+ "category": "undatable",
+ "summary": "Frederic Edwin Church painted this dramatic coastal canvas in his studio in 1852 from drawings made during his August–September 1851 sketching expedition to Grand Manan Island in the Bay of Fundy. Because the finished painting synthesizes multiple cliff studies into a theatrical Turneresque composition with no surveyed horizon landmarks, the low Sun over the sea cannot be tied to a specific day.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "why_phase": "Blazing golden-yellow solar disc with a wide bright halo sitting very low over the open sea just left of a monumental basalt sea stack, casting pink-orange light onto high clouds and radiating crepuscular beams; clearly a low Sun (likely sunset along the western basalt coast)."
+ },
+ "site": {
+  "place": "Western/southern basalt cliffs near Southwest Head / Southern Head, Grand Manan Island, New Brunswick, Canada",
+  "observer": {
+   "lat": 44.6008,
+   "lon": -66.9055,
+   "eye_m": 2
+  },
+  "certainty": "weak",
+  "how_identified": "Church made field drawings of Southern Head, Southwest Head, and The Old Bishop during his August-September 1851 Grand Manan trip, then synthesized them in his New York studio in 1852; no single unaltered beach viewpoint is documented.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Grand_Manan",
+    "what_it_supports": "Where the painter stood"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1280,
+   858
+  ],
+  "target": {
+   "x": 355.0,
+   "y": 532.9
+  },
+  "horizon_y": 606.6,
+  "azimuth": 285.0,
+  "azimuth_err": 30.0,
+  "how": "With towering basalt cliffs on the right and open Bay of Fundy water on the left, a view along Grand Manan's western cliffs looks roughly west to northwest toward a late-summer sunset; exact bearing is unmeasurable because the 1852 canvas is a studio composite without two surveyed distant landmarks.",
+  "altitude": 3.0,
+  "altitude_err": 2.5
+ },
+ "window": {
+  "start": "1851-08-01",
+  "end": "1851-09-30",
+  "why": "Church visited Grand Manan Island in August-September 1851, producing dated field studies of Southern Head, Southwest Head (August 1851), and The Old Bishop (September 1851) before painting this studio canvas in 1852 (Wadsworth Atheneum 1898.6).",
+  "sources": [
+   {
+    "url": "https://www.wikidata.org/wiki/Q20201690",
+    "what_it_supports": "Period"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+    "what_it_supports": "Period"
+   }
+  ]
+ },
+ "clues": [
+  {
+   "text": "Church's Cooper Hewitt field drawings from this trip are inscribed August 1851 (View on South West Head) and September 1851 (The Old Bishop).",
+   "source": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+   "supports": {
+    "months": [
+     8,
+     9
+    ],
+    "after": "1851-08-01",
+    "before": "1851-09-30"
+   },
+   "independent": true
+  }
+ ],
+ "weak_points": [
+  "Finished 1852 studio exhibition canvas (Wadsworth Atheneum 1898.6) synthesized from multiple August-September 1851 Grand Manan drawings rather than painted directly from nature.",
+  "No distant landmarks on the open-sea horizon to anchor observer position, solar azimuth, or angular scale.",
+  "Provided WikiArt image (256x256) is squashed horizontally from the original 54.4 x 81.1 cm (1.49:1) canvas."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.wikidata.org/wiki/Q20201690",
+   "what_it_supports": "Wikidata record for Grand Manan Island, Bay of Fundy (1852, Wadsworth Atheneum 1898.6, 54.4 x 81.1 cm)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church",
+   "what_it_supports": "Church's August-September 1851 Grand Manan Island expedition and 1852 studio painting"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Grand_Manan",
+   "what_it_supports": "Geography and coordinates of Grand Manan Island and Southwest Head (44.6008 N, -66.9055 W)"
+  }
+ ],
+ "why_undatable": "Church was on the island in August and September 1851 and painted this at home the next year. No cliff could be matched to a real one, so every sunset of the trip fits.",
+ "artist_dates": "1826-1900",
+ "researched_by": "Gemini Neon (place, documents and first measurement), checked by Claude Opus",
+ "res": null
+}
