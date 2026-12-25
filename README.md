@@ -4,6 +4,8 @@ When was a painted night sky real? This project looks for paintings that show a 
 
 **The website: https://felipe05pl.github.io/the-moon-was-there/**
 
+The search ended on 25 December 2026, and this is the final version. About 14,300 landscapes in the catalogue were never fetched or checked.
+
 It is static and makes no requests to other servers. The `gh-pages` branch holds the built pages.
 
 ## How it works
