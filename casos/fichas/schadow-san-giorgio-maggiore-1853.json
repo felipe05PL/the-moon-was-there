@@ -1,0 +1,100 @@
+{
+ "id": "schadow-san-giorgio-maggiore-1853",
+ "title": "San Giorgio Maggiore in Venice at Night",
+ "artist": "Albert Dietrich Schadow",
+ "artist_dates": "1797-1869",
+ "year_text": "1853",
+ "museum": "National Museum in Warsaw",
+ "page_url": "https://cyfrowe.mnw.art.pl/en/catalog/919440",
+ "image": {
+  "local": "datos/img/casos/schadow-san-giorgio-maggiore-1853.jpg",
+  "page": "https://cyfrowe.mnw.art.pl/en/catalog/919440",
+  "licence": "Public domain",
+  "credit": "National Museum in Warsaw"
+ },
+ "category": "event",
+ "conf_fixed": "approximate",
+ "date": "1853-07-20",
+ "headline": "A full Moon between late April and mid-September 1853",
+ "real_sky": {
+  "ut": "1853-07-20T23:00Z",
+  "lat": 45.4306,
+  "lon": 12.3422,
+  "az": 170,
+  "alt": 20,
+  "fov": 72,
+  "ground": "sea",
+  "caption": "One of the 18 nights that fit: 20 July 1853, a little before midnight by the clocks of Venice."
+ },
+ "summary": "Schadow was an architect, and it shows. The bell tower, the two small turrets, the dome and the front of the church are all in their right places. From them we can tell where he looked: almost due south. For the Moon to be as high as he drew it, he must have been close to the island, in a boat. Then only the low full Moons of the warm months fit.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "On the water, 130 to 250 metres north of San Giorgio Maggiore",
+  "country": "Italy",
+  "observer": {
+   "lat": 45.4306,
+   "lon": 12.3422
+  },
+  "certainty": "probable",
+  "how_identified": "We compared the spacing of six points of the island with the map. They fix the direction well. The distance is less certain.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/#map=18/45.4295/12.3432",
+    "what_it_supports": "Plan of the church, the tower and the monastery"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1000,
+   622
+  ],
+  "target": {
+   "x": 759,
+   "y": 137
+  },
+  "horizon_y": 480,
+  "azimuth": 170,
+  "azimuth_err": 10,
+  "altitude": 24,
+  "altitude_err": 8,
+  "how": "The direction is 164 to 176 degrees from every spot that fits. The height is taken from the bell tower, 75 metres tall."
+ },
+ "clues_title": "Which nights could it be?",
+ "clues": [
+  {
+   "text": "In 1853 a nearly full Moon passed there on 18 nights, from 23 April to 16 September.",
+   "source": "Our computation"
+  },
+  {
+   "text": "In winter the full Moon crosses the south at 50 to 70 degrees, far above the top of the sheet.",
+   "source": "Our computation"
+  },
+  {
+   "text": "From the quay across the water the Moon would be only 8 to 11 degrees high. No full Moon is that low in the south of Venice, so he was not there, or he moved the Moon.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The sheet is signed 'A. S. 53'.",
+   "source": "https://cyfrowe.mnw.art.pl/en/catalog/919440"
+  }
+ ],
+ "weak_points": [
+  "We found no record of when he was in Venice.",
+  "He may have worked up the sheet later from a daytime drawing and added the Moon.",
+  "With only one year and one Moon, about four full-Moon nights in ten would fit by chance."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://cyfrowe.mnw.art.pl/en/catalog/919440",
+   "what_it_supports": "Title, signature 'A.S.53', image in the public domain"
+  }
+ ],
+ "researched_by": "AI"
+}
