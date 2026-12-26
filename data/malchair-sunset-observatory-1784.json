@@ -1,0 +1,77 @@
+{
+ "artist": "John Baptist Malchair",
+ "artist_dates": "1730-1812",
+ "museum": "Ashmolean Museum, Oxford",
+ "id": "malchair-sunset-observatory-1784",
+ "title": "Sun Setting seen from the Observatory at Oxford",
+ "year_text": "20 December 1784",
+ "page_url": "https://collections.ashmolean.org/object/233123",
+ "image": {
+  "page": "https://collections.ashmolean.org/object/233123",
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "confirmed",
+ "date": "1784-12-20",
+ "headline": "20 December 1784: the shortest days of the year",
+ "summary": "This drawing is close to a scientific record. Malchair wrote on it what it shows: the place where the Sun sets, seen from the astronomer's dining parlour, on 20 December 1784. That is the winter solstice, give or take a day, when the Sun sets as far south as it ever does. The hill he drew is where the real Sun went down.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Professor Hornsby's dining parlour at the Radcliffe Observatory, Oxford, looking south-west",
+  "country": "United Kingdom",
+  "observer": {
+   "lat": 51.7612,
+   "lon": -1.2645
+  },
+  "certainty": "sure",
+  "how_identified": "Malchair names the room. The hills beyond the river are 3 to 5 km away.",
+  "sources": [
+   {
+    "url": "https://collections.ashmolean.org/object/233123",
+    "what_it_supports": "The inscription"
+   }
+  ]
+ },
+ "view": {
+  "size": null,
+  "azimuth": 229,
+  "azimuth_err": 3,
+  "altitude": 1.2,
+  "altitude_err": 0.5,
+  "how": "The Sun is half sunk behind the ridge, between a small tree and a lone larger one."
+ },
+ "diagram": {
+  "caption": "The real hills from the Observatory. The dots show where the Sun goes down on several days of winter: at the solstice it is as far left as it gets."
+ },
+ "clues_title": "What agrees",
+ "clues": [
+  {
+   "text": "The inscription begins: 'The Place of the Sun's Setting as seen from Professor Hornsby's Dining Parlour'.",
+   "source": "https://collections.ashmolean.org/object/233123"
+  },
+  {
+   "text": "On that day the Sun reached the real ridge at 229 degrees, south-west, a little over 1 degree above the level horizon.",
+   "source": "Our computation"
+  },
+  {
+   "text": "A second drawing from the same window has the same trees, with the Sun in almost the same place. Its hills fit the terrain best when they look south-west, with the Sun at 230 degrees.",
+   "source": "https://collections.ashmolean.org/object/89224"
+  }
+ ],
+ "weak_points": [
+  "The ridge is low and smooth. On its own this drawing fits several directions, so the terrain does not prove the date.",
+  "Near the solstice the Sun sets in almost the same place for two weeks."
+ ],
+ "sources": [
+  {
+   "url": "https://collections.ashmolean.org/object/233123",
+   "what_it_supports": "Title, inscription and image"
+  }
+ ],
+ "researched_by": "AI",
+ "already_dated": null,
+ "res": null
+}

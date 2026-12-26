@@ -1,0 +1,86 @@
+{
+ "id": "hall-st-peters-sunset",
+ "title": "St Peter's from the Pincian Hill, Rome, sunset",
+ "artist": "Chambers Hall",
+ "artist_dates": "1786-1855",
+ "year_text": "undated; first half of the 19th century",
+ "museum": "Ashmolean Museum, Oxford",
+ "page_url": "https://collections.ashmolean.org/object/229596",
+ "image": {
+  "page": "https://collections.ashmolean.org/object/229596",
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "event",
+ "conf_fixed": "approximate",
+ "date": "1830-11-04",
+ "headline": "A sunset of early November or early February",
+ "real_sky": {
+  "ut": "1830-11-04T15:50Z",
+  "lat": 41.9081,
+  "lon": 12.4823,
+  "az": 249,
+  "alt": 4,
+  "fov": 26,
+  "ground": "land",
+  "caption": "Sunset seen from the Villa Medici in early November. The year does not matter: the Sun comes back to the same place."
+ },
+ "summary": "The Pincian Hill is where visitors to Rome went to watch the Sun go down behind St Peter's. In this small watercolour it goes down well to the left of the dome, almost over Castel Sant'Angelo. Seen from that hill, the Sun is there only twice a year. The year itself is lost.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "The Pincian Hill beside the Villa Medici, Rome, looking west-south-west",
+  "country": "Italy",
+  "observer": {
+   "lat": 41.9081,
+   "lon": 12.4823
+  },
+  "certainty": "probable",
+  "how_identified": "The size of the dome and its distance from the castle change along the hill. We compared six spots. Beside the Villa Medici the dome comes out 81 metres tall and 57 wide; the real one is 86 and 59.",
+  "sources": [
+   {
+    "url": "https://collections.ashmolean.org/object/229596",
+    "what_it_supports": "Title and image"
+   },
+   {
+    "url": "https://www.openstreetmap.org/#map=15/41.9055/12.468",
+    "what_it_supports": "Positions of the dome, the castle and the villa"
+   }
+  ]
+ },
+ "view": {
+  "size": null,
+  "azimuth": 248,
+  "azimuth_err": 2.5,
+  "altitude": 1.4,
+  "altitude_err": 2,
+  "how": "The Sun is 17% of the way from Castel Sant'Angelo to the dome."
+ },
+ "clues_title": "Where the Sun goes down",
+ "clues": [
+  {
+   "text": "From this spot the castle is at 247 degrees, the dome at 254, and the painted Sun at 248.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The Sun sets there from 24 October to 13 November, and again from 30 January to 17 February.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "We found no record of when Hall was in Rome.",
+  "The disc is drawn far too large, so its place may be free as well.",
+  "If he stood further along the hill, the dates change: at the Pincio terrace the Sun of this picture would be further south than it ever sets."
+ ],
+ "sources": [
+  {
+   "url": "https://collections.ashmolean.org/object/229596",
+   "what_it_supports": "Title, artist and image"
+  }
+ ],
+ "researched_by": "AI",
+ "already_dated": null,
+ "res": null
+}

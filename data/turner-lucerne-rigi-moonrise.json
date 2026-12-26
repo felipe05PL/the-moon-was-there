@@ -1,0 +1,87 @@
+{
+ "artist": "Joseph Mallord William Turner",
+ "artist_dates": "1775-1851",
+ "museum": "Tate, London",
+ "id": "turner-lucerne-rigi-moonrise",
+ "title": "Lucerne, with the Hofkirche and the Rigi: Moonrise",
+ "year_text": "about 1841-4",
+ "page_url": "https://www.tate.org.uk/art/artworks/turner-lucerne-with-the-hofkirche-and-the-rigi-moonrise-d36067",
+ "image": {
+  "page": "https://www.tate.org.uk/art/artworks/turner-lucerne-with-the-hofkirche-and-the-rigi-moonrise-d36067",
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "event",
+ "conf_fixed": "shortlist",
+ "date": "1842-09-18",
+ "headline": "Moonrise beside the Rigi, on one of eleven evenings",
+ "summary": "Turner went back to Lucerne summer after summer, and the Rigi was the mountain he painted most. Here the last pink light is on its top, and a full Moon comes up over the lake to the right. The mountains are close enough to the real ones to measure the direction. In late summer the full Moon does rise there. In four years it happened on eleven evenings.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "The lakeside at Lucerne, looking east",
+  "country": "Switzerland",
+  "observer": {
+   "lat": 47.0537,
+   "lon": 8.3075
+  },
+  "certainty": "sure",
+  "how_identified": "We laid 26 points of the painted ridge over the real terrain. The best spots are all on the Lucerne shore (r² 0.93).",
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/artworks/turner-lucerne-with-the-hofkirche-and-the-rigi-moonrise-d36067",
+    "what_it_supports": "Title and image"
+   }
+  ]
+ },
+ "view": {
+  "size": null,
+  "azimuth": 105,
+  "azimuth_err": 4,
+  "altitude": 7.3,
+  "altitude_err": 2,
+  "how": "Measured with the mountains. He made them about 1.7 times too tall, and we corrected for that."
+ },
+ "diagram": {
+  "caption": "Filled: the real mountains from the shore. Dashed: Turner's outline, flattened to true height. Yellow: the real Moons of 18 September 1842 and 27 August 1844."
+ },
+ "clues_title": "Eleven evenings",
+ "clues": [
+  {
+   "text": "Tate dates the sheet to about 1841-4. He was in Switzerland every year from 1841 to 1844.",
+   "source": "https://apollo-magazine.com/?p=910611"
+  },
+  {
+   "text": "We allowed July to October, a Moon at least 95% lit, at 101 to 109 degrees and 5 to 9 degrees high, around sunset.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Eleven evenings fit: 31 August, 1 and 28 September 1841; 21 August and 18 September 1842; 11 August, 7 and 8 September 1843; 27 and 28 August and 24 September 1844.",
+   "source": "Our computation"
+  },
+  {
+   "text": "If the Sun was still on the summit, as the colour suggests, five remain: 28 September 1841, 18 September 1842, 7 September 1843, and 27 August and 24 September 1844.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "We found no record of the days he spent in Lucerne in any of these years. Such a record could cut the list to one or two.",
+  "Many of these sheets were coloured later, some of them back in London."
+ ],
+ "sources": [
+  {
+   "url": "https://www.tate.org.uk/art/artworks/turner-lucerne-with-the-hofkirche-and-the-rigi-moonrise-d36067",
+   "what_it_supports": "Title, date and image"
+  },
+  {
+   "url": "https://apollo-magazine.com/?p=910611",
+   "what_it_supports": "Turner in Switzerland each year from 1841 to 1844"
+  }
+ ],
+ "researched_by": "AI",
+ "already_dated": null,
+ "res": null
+}
