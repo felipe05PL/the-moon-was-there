@@ -1,0 +1,105 @@
+{
+ "id": "astrup-moon-in-may-woodcut",
+ "title": "Moon in May",
+ "artist": "Nikolai Astrup",
+ "artist_dates": "1880-1928",
+ "year_text": "about 1908, this copy printed 1925-1926",
+ "museum": "Nasjonalmuseet, Oslo",
+ "inventory": "NG.K&H.1985.0063",
+ "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.1985.0063",
+ "image": {
+  "page": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.1985.0063",
+  "licence": "CC BY 4.0",
+  "credit": "Nasjonalmuseet, Oslo / Dag Andre Ivarsøy"
+ },
+ "category": "undatable",
+ "verdict": "But the Moon is where a real May Moon goes",
+ "summary": "Two people plant a garden by the light of a full Moon. A foundation that owns another copy says the scene is not realistic. The mountains disagree. We laid his ridge over the real terrain across the lake, and it fits. His Moon then stands at about 196 degrees, just west of south, and 11 degrees high. That is where the full Moon of May really passes, about an hour after midnight. It does so nearly every year, so the night itself cannot be named.",
+ "why_undatable": "The Moon returns to this place nearly every May. He used the scene for over thirty years.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Garden of the old Ålhus parsonage, looking over Jølstravatnet",
+  "country": "Norway",
+  "observer": {
+   "lat": 61.5301,
+   "lon": 6.234,
+   "eye_m": 3
+  },
+  "certainty": "probable",
+  "how_identified": "The auction catalogue places the motif in the old parsonage garden. We then compared the painted ridge with the real terrain seen from 72 points around Ålhus church. The best points are within 500 metres of the church.",
+  "sources": [
+   {
+    "url": "https://gwpa.no/nb/lots/10676",
+    "what_it_supports": "The motif comes from the old parsonage garden; five paintings, the first in 1893"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   2000,
+   1642
+  ],
+  "target": {
+   "x": 1174,
+   "y": 332
+  },
+  "azimuth": 196.0,
+  "azimuth_err": 6,
+  "altitude": 11.0,
+  "altitude_err": 2,
+  "how": "Read off the fit between his ridge and the real one."
+ },
+ "diagram": {
+  "caption": "Filled: the real mountains across the lake, from open terrain data. Dashed: his ridge, moved and scaled as one piece. He drew the heights about one and a half times too tall, and we corrected for that. Thin lines: the paths of 40 nearly full spring Moons, 1893 to 1909."
+ },
+ "clues_title": "What the sky does say",
+ "clues": [
+  {
+   "text": "In the 17 years from 1893 to 1909, 40 spring nights put a nearly full Moon in this place, between 21 April and 15 June. The hour is always between 11 in the evening and 3 in the morning.",
+   "source": "Our computation"
+  },
+  {
+   "text": "From October to February the full Moon never passes there: it is far higher. In July and August it does, but by then the snow of the ridge should be gone.",
+   "source": "Our computation"
+  },
+  {
+   "text": "If the apple tree was in blossom, from mid-May to mid-June, 16 of those nights remain, in 1894 and from 1902 to 1909.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "He repeated this scene for more than thirty years, so there may be no single night behind it.",
+  "The match shows that the Moon is in a possible place. It does not show that he measured it.",
+  "The blossom dates are our assumption for a garden at 200 metres in western Norway."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.1985.0063",
+   "what_it_supports": "Title, date, image"
+  },
+  {
+   "url": "https://nikolai-astrup.no/en/artwork/14823",
+   "what_it_supports": "This copy printed 1925-1926"
+  },
+  {
+   "url": "https://gwpa.no/nb/lots/10676",
+   "what_it_supports": "Five paintings and the woodcut; the first in 1893"
+  },
+  {
+   "url": "https://sparebankstiftelsen.no/kunstverk/maimane-3/",
+   "what_it_supports": "The foundation calls the scene not realistic; planting at full Moon was an old belief"
+  },
+  {
+   "url": "https://registry.opendata.aws/terrain-tiles/",
+   "what_it_supports": "Terrain heights used for the skyline"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}

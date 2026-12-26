@@ -13,7 +13,7 @@
   "credit": "Art Museums of Bergen, via Wikimedia Commons"
  },
  "category": "undatable",
- "summary": "The same garden, apple tree and full Moon as Astrup's other Spring Night in the Garden. It shows the same composed evening; the recurring motif cannot be dated to a particular night.",
+ "summary": "The same garden, apple tree and full Moon as in Astrup's Spring Night in the Garden. In that version the ridge follows the real mountains closely, and the Moon stands where the full Moon of May passes soon after midnight. Here the ridge is drawn more freely, so the direction is less sure. The scene comes back in five paintings and a woodcut, and no single night can be named.",
  "sky": {
   "body": "moon",
   "light": "dusk",
@@ -21,18 +21,19 @@
   "phase": "full"
  },
  "site": {
-  "place": "Garden near the old Alhus parsonage, Jolster, looking across Jolstravatnet",
+  "place": "Garden of the old Ålhus parsonage, looking over Jølstravatnet",
+  "country": "Norway",
   "observer": {
-   "lat": 61.5308,
-   "lon": 6.2341,
-   "eye_m": 2
+   "lat": 61.5301,
+   "lon": 6.234,
+   "eye_m": 3
   },
-  "certainty": "weak",
-  "how_identified": "Recurring motif tied by writers to the gardens of Astrup's childhood parsonage (seen only in search summaries); coordinates are those of Alhus church. Exact garden not identified.",
+  "certainty": "probable",
+  "how_identified": "The auction catalogue places the motif in the old parsonage garden. We then compared the painted ridge with the real terrain seen from 72 points around Ålhus church. The best points are within 500 metres of the church.",
   "sources": [
    {
-    "url": "https://ws.geonorge.no/stedsnavn/v1/navn?sok=%C3%85lhus%20kyrkje",
-    "what_it_supports": "Where the painter stood"
+    "url": "https://gwpa.no/nb/lots/10676",
+    "what_it_supports": "The motif comes from the old parsonage garden; five paintings, the first in 1893"
    }
   ]
  },
@@ -46,11 +47,11 @@
    "y": 198.0
   },
   "horizon_y": null,
-  "azimuth": 160,
-  "azimuth_err": 40,
-  "how": "From the north shore at Alhus the lake and the high ground lie to the south. The green hill and snow mountain were not identified peak by peak.",
-  "altitude": 11,
-  "altitude_err": 6
+  "azimuth": 202,
+  "azimuth_err": 8,
+  "how": "From a looser fit between his ridge and the real one.",
+  "altitude": 12,
+  "altitude_err": 3
  },
  "window": {
   "start": "1903-05-01",
@@ -104,10 +105,22 @@
   {
    "url": "https://eclecticlight.co/2017/03/06/nikolai-astrup-dark-sunlight-2-1906-10/",
    "what_it_supports": "Garden-by-the-lake moonlight series; old parsonage demolished 1907"
+  },
+  {
+   "url": "https://gwpa.no/nb/lots/10676",
+   "what_it_supports": "Five paintings and the woodcut; the first in 1893"
+  },
+  {
+   "url": "https://registry.opendata.aws/terrain-tiles/",
+   "what_it_supports": "Terrain heights used for the skyline"
   }
  ],
  "why_undatable": "The same garden and the same full Moon as in Astrup's other Spring Night. He repeated the scene for years.",
  "artist_dates": "1880-1928",
  "researched_by": "AI",
+ "verdict": "The same Moon as in his other May nights",
+ "margin_changes": [
+  "On 26 December 2026 the direction went from a guess of 160 ± 40 degrees to 202 ± 8, after matching the mountains."
+ ],
  "res": null
 }

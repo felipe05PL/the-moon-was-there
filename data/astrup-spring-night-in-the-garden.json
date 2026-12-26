@@ -13,7 +13,7 @@
   "credit": "Sparebankstiftelsen DNB’s collection, via Wikimedia Commons"
  },
  "category": "undatable",
- "summary": "A full Moon rises over a snowy mountain while two people plant a garden in Astrup's Jolster. He repeated the scene for years, so it cannot be pinned to one night. It is a different canvas of the same composed evening as the Bergen version, not a record of a second one.",
+ "summary": "A full Moon stands over a snowy ridge while two people plant a garden in Jølster. Astrup painted this scene five times and also cut it in wood. The ridge is real: laid over the terrain across the lake, it follows it almost point by point. That puts the Moon at about 196 degrees, just west of south, and 11 degrees high. The full Moon of May passes there nearly every year, soon after midnight, so the night itself cannot be named.",
  "sky": {
   "body": "moon",
   "light": "dusk",
@@ -21,18 +21,19 @@
   "phase": "full"
  },
  "site": {
-  "place": "Garden near the old Alhus parsonage, Jolster, looking across Jolstravatnet",
+  "place": "Garden of the old Ålhus parsonage, looking over Jølstravatnet",
+  "country": "Norway",
   "observer": {
-   "lat": 61.5308,
-   "lon": 6.2341,
-   "eye_m": 2
+   "lat": 61.5301,
+   "lon": 6.234,
+   "eye_m": 3
   },
-  "certainty": "weak",
-  "how_identified": "Recurring motif tied by writers to the gardens of Astrup's childhood parsonage (seen only in search summaries); coordinates are those of Alhus church. Exact garden not identified.",
+  "certainty": "probable",
+  "how_identified": "The auction catalogue places the motif in the old parsonage garden. We then compared the painted ridge with the real terrain seen from 72 points around Ålhus church. The best points are within 500 metres of the church.",
   "sources": [
    {
-    "url": "https://ws.geonorge.no/stedsnavn/v1/navn?sok=%C3%85lhus%20kyrkje",
-    "what_it_supports": "Where the painter stood"
+    "url": "https://gwpa.no/nb/lots/10676",
+    "what_it_supports": "The motif comes from the old parsonage garden; five paintings, the first in 1893"
    }
   ]
  },
@@ -46,11 +47,11 @@
    "y": 178.0
   },
   "horizon_y": null,
-  "azimuth": 160,
-  "azimuth_err": 40,
-  "how": "From the north shore at Alhus the lake and the high ground lie to the south. The green hill and snow mountain were not identified peak by peak.",
-  "altitude": 11,
-  "altitude_err": 6
+  "azimuth": 196.0,
+  "azimuth_err": 6,
+  "how": "Read off the fit between his ridge and the real one.",
+  "altitude": 11.4,
+  "altitude_err": 2
  },
  "window": {
   "start": "1903-05-01",
@@ -68,6 +69,18 @@
   ]
  },
  "clues": [
+  {
+   "text": "In the 17 years from 1893 to 1909, 40 spring nights put a nearly full Moon in this place, between 21 April and 15 June. The hour is always between 11 in the evening and 3 in the morning.",
+   "source": "Our computation"
+  },
+  {
+   "text": "From October to February the full Moon never passes there: it is far higher. In July and August it does, but by then the snow of the ridge should be gone.",
+   "source": "Our computation"
+  },
+  {
+   "text": "If the apple tree was in blossom, from mid-May to mid-June, 16 of those nights remain, in 1894 and from 1902 to 1909.",
+   "source": "Our computation"
+  },
   {
    "text": "Apple tree in full blossom, fresh leaves, snow still on the far mountain, people planting",
    "source": null,
@@ -94,10 +107,9 @@
   }
  ],
  "weak_points": [
-  "Motif repeated over years, painted as a remembered or composed scene",
-  "Mountains not identified; viewpoint and direction are assumptions",
-  "Astrup reshapes topography",
-  "No letter found that ties the picture to a particular evening"
+  "He repeated this scene for more than thirty years, so there may be no single night behind it.",
+  "The match shows that the Moon is in a possible place. It does not show that he measured it.",
+  "The blossom dates are our assumption for a garden at 200 metres in western Norway."
  ],
  "already_dated": null,
  "sources": [
@@ -112,10 +124,30 @@
   {
    "url": "https://eclecticlight.co/2017/03/06/nikolai-astrup-dark-sunlight-2-1906-10/",
    "what_it_supports": "Garden-by-the-lake moonlight series; old parsonage demolished 1907"
+  },
+  {
+   "url": "https://gwpa.no/nb/lots/10676",
+   "what_it_supports": "Five paintings and the woodcut; the first in 1893"
+  },
+  {
+   "url": "https://sparebankstiftelsen.no/kunstverk/maimane-3/",
+   "what_it_supports": "The foundation calls the scene not realistic; planting at full Moon was an old belief"
+  },
+  {
+   "url": "https://registry.opendata.aws/terrain-tiles/",
+   "what_it_supports": "Terrain heights used for the skyline"
   }
  ],
  "why_undatable": "Astrup painted this garden, this apple tree and this full Moon again and again from 1903 on. It is a remembered evening, not one night.",
  "artist_dates": "1880-1928",
  "researched_by": "AI",
+ "verdict": "But the Moon is where a real May Moon goes",
+ "diagram": {
+  "caption": "Filled: the real mountains across the lake, from open terrain data. Dashed: his ridge, moved and scaled as one piece. He drew the heights about a third too tall, and we corrected for that. Thin lines: the paths of 40 nearly full spring Moons, 1893 to 1909."
+ },
+ "clues_title": "What the sky does say",
+ "margin_changes": [
+  "On 26 December 2026 the direction went from a guess of 160 ± 40 degrees to a measurement of 196 ± 6, after matching the mountains. It was fixed before any night was computed."
+ ],
  "res": null
 }

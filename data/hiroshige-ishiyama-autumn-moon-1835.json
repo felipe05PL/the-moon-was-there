@@ -1,0 +1,93 @@
+{
+ "id": "hiroshige-ishiyama-autumn-moon-1835",
+ "title": "Autumn Moon at Ishiyama",
+ "artist": "Utagawa Hiroshige",
+ "artist_dates": "1797-1858",
+ "year_text": "about 1835",
+ "museum": "Ateneum, Finnish National Gallery",
+ "inventory": "C-IV-988",
+ "page_url": "https://kokoelma.kansallisgalleria.fi/en/object/580748",
+ "image": {
+  "page": "https://kokoelma.kansallisgalleria.fi/en/object/580748",
+  "licence": "CC0",
+  "credit": "Finnish National Gallery / Ateneum Art Museum"
+ },
+ "category": "impossible",
+ "date": "1834-09-17",
+ "headline": "An autumn Moon in the north",
+ "summary": "Autumn Moon at Ishiyama is one of the Eight Views of Ōmi, a set of scenes that Japanese artists drew again and again. Hiroshige puts the temple cliff on the left, the long Seta Bridge across the water, and the Moon over the bridge. On the map the bridge lies due north of the temple. The Moon is never in the north in Japan. In those years the autumn full Moon came up over the hills to the east-south-east, far outside the picture on the right.",
+ "real_sky": {
+  "ut": "1834-09-17T11:00Z",
+  "lat": 34.957,
+  "lon": 135.908,
+  "az": 30,
+  "alt": 25,
+  "fov": 110,
+  "ground": "land",
+  "caption": "The full Moon of September 1834 at Ishiyama, early in the evening. The Seta Bridge is due north, under the ring."
+ },
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "The Seta River just south of Ishiyama-dera, Ōtsu",
+  "country": "Japan",
+  "observer": {
+   "lat": 34.957,
+   "lon": 135.908
+  },
+  "certainty": "probable",
+  "how_identified": "The temple is on the west bank of the river. With its cliff on the left and the bridge ahead, the view can only look north.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ishiyama-dera",
+    "what_it_supports": "Position of the temple"
+   },
+   {
+    "url": "https://www.mlit.go.jp/tagengo-db/en/R2-01403.html",
+    "what_it_supports": "The temple and its Moon"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   500,
+   332
+  ],
+  "target": {
+   "x": 328,
+   "y": 38
+  },
+  "azimuth": 355,
+  "azimuth_err": 20,
+  "altitude": 25,
+  "how": "Above the left half of the bridge, which lies at 354 degrees from the river below the temple. The height is a guess."
+ },
+ "clues_title": "Why it cannot be there",
+ "clues": [
+  {
+   "text": "The full Moon of 17 September 1834 rose at 102 degrees and stood at 120 degrees two hours later. In 1835 it did almost the same.",
+   "source": "Our computation"
+  },
+  {
+   "text": "At this latitude the Moon never comes closer than about 54 degrees to due north.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "Hiroshige joined two famous things, the temple's Moon and the bridge. He may never have meant them to be seen in one look.",
+  "The picture we could use is small, 500 pixels wide."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://kokoelma.kansallisgalleria.fi/en/object/580748",
+   "what_it_supports": "Title, year, image"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}
