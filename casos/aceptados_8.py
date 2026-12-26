@@ -1,4 +1,4 @@
-"""Batches U and V (24 Dec 2026, afternoon and night). Researched by Sonnet, reviewed one by one. Run: .venv/bin/python casos/aceptados_8.py [word]"""
+"""Batches U and V (24 Dec 2026, afternoon and night). Researched by AI, reviewed one by one. Run: .venv/bin/python casos/aceptados_8.py [word]"""
 import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from agentes.aceptar import ok, run, R
 U = lambda d, why, **k: ok(d, category="undatable", why_undatable=why, **k)

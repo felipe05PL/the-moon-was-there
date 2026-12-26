@@ -6,7 +6,7 @@ R = pathlib.Path(__file__).resolve().parents[1]; D = R / "datos/img/wilson"; OUR
 page = lambda f: "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(f.replace(" ", "_"), safe="(),._-")
 def save(id, src, commons, credit, crop=None, **c):
     im = Image.open(D / src).convert("RGB"); im = im.crop(crop) if crop else im; im.thumbnail((1280, 1280)); im.save(R / f"datos/img/casos/{id}.jpg", quality=90)
-    c = dict(id=id, page_url=page(commons), image=dict(local=f"datos/img/casos/{id}.jpg", page=page(commons), commons_file=commons, licence="Public domain", credit=credit), **c, researched_by="Claude")
+    c = dict(id=id, page_url=page(commons), image=dict(local=f"datos/img/casos/{id}.jpg", page=page(commons), commons_file=commons, licence="Public domain", credit=credit), **c, researched_by="AI")
     (R / f"casos/fichas/{id}.json").write_text(json.dumps(c, indent=1, ensure_ascii=False)); print("ok", id, im.size)
 F, G = "Lunar Halo at Fort Conger February 1 1882.jpg", "Carta da confluência do Vitim e do Lena e diagrama de um halo lunar, Leipzig, 1769, vol. XIX, 19.jpg"
 GREELY, GMELIN = "https://archive.org/details/threeyearsofarct01gree", "https://archive.org/details/11449541bsb"

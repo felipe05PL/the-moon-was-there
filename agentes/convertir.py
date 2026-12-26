@@ -1,4 +1,4 @@
-"""Neon reports -> case files. Usage: .venv/bin/python -m agentes.convertir R01-monet-londres [...]
+"""Reports of the second AI reader -> case files. Usage: .venv/bin/python -m agentes.convertir R01-monet-londres [...]
 Writes casos/borradores/<id>.json (drafts). A draft becomes a case only after it has been reviewed (agentes/aceptar.py)."""
 import json, re, sys, pathlib, unicodedata
 import numpy as np

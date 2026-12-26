@@ -22,7 +22,7 @@ c = dict(id="egg-past-and-present-1857", title="Past and Present, No. 3", artist
     "This is the night of the story, not the night of the painting. Egg worked in a studio. He could have copied a Moon from another evening: that of 28 September 1857, for example, fits the tilt as well.",
     "It may be luck. We knew the phase of that night before measuring the pictures with our program, though not the tilt."],
   sources=[dict(url=T, what_it_supports="Title, year, collection", seen="page"), dict(url=W, what_it_supports="Text of the diary, theatre bills, the same Moon in both pictures", seen="page"), dict(url=B, what_it_supports="The same Moon in both pictures; the date in the diary", seen="page"), dict(url=F, what_it_supports="First performance of Victims, 8 July 1857", seen="search result"), dict(url=C, what_it_supports="Image", seen="page")],
-  researched_by="Claude")
+  researched_by="AI")
 (R / f"casos/fichas/{c['id']}.json").write_text(json.dumps(c, indent=1, ensure_ascii=False)); print("ok", c["id"])
 G = "https://commons.wikimedia.org/wiki/File:G%C3%89R%C3%94ME_Jean-L%C3%A9on_Le_Forum,_la_nuit_Huile_sur_bois.jpg"; M = "https://musees-reims.fr/oeuvre/le-forum-la-nuit"
 g = dict(id="gerome-forum-night", title="Le Forum, la nuit", artist="Jean-Léon Gérôme", artist_dates="1824-1904", year_text="1842", museum="Musée des Beaux-Arts, Reims", wikidata="Q115740881", page_url=M,
@@ -30,5 +30,5 @@ g = dict(id="gerome-forum-night", title="Le Forum, la nuit", artist="Jean-Léon 
   category="undatable", summary="The Column of Phocas and the Temple of Saturn stand under a sky full of stars, dozens of them, large and small, as if copied from life.",
   why_undatable="We measured the 40 brightest stars and compared them with the real sky over Rome at every hour of the year. The best match was hardly better than for the same sky seen in a mirror, or for dots thrown at random. The stars are decoration, or too loosely placed to read.",
   sky=dict(body="stars", phase="-", light="night", other_bodies=[]), site=dict(place="Roman Forum, by the Column of Phocas", country="Italy", observer=dict(lat=41.8925, lon=12.4849), certainty="sure", how_identified="The column and the Temple of Saturn still stand.", sources=[dict(url=M, what_it_supports="Title and collection", seen="record")]),
-  clues=[], weak_points=["We assumed a level view, a scale between 20 and 48 pixels per degree and a direction between west-north-west and south-south-west."], sources=[dict(url=M, what_it_supports="Title and collection", seen="record"), dict(url=G, what_it_supports="Image", seen="page")], researched_by="Claude")
+  clues=[], weak_points=["We assumed a level view, a scale between 20 and 48 pixels per degree and a direction between west-north-west and south-south-west."], sources=[dict(url=M, what_it_supports="Title and collection", seen="record"), dict(url=G, what_it_supports="Image", seen="page")], researched_by="AI")
 (R / f"casos/fichas/{g['id']}.json").write_text(json.dumps(g, indent=1, ensure_ascii=False)); print("ok", g["id"])

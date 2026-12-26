@@ -1,11 +1,11 @@
-"""Batch X7 (25 Dec 2026): Dahl's Kronborg and Balke's Fredriksten. Places and documents by Claude Sonnet, checked by Claude Opus. Both undatable."""
+"""Batch X7 (25 Dec 2026): Dahl's Kronborg and Balke's Fredriksten. Places and documents by AI, checked by AI. Both undatable."""
 import json, pathlib, shutil, urllib.parse
 R = pathlib.Path(__file__).resolve().parents[1]
 OSM = dict(url="https://www.openstreetmap.org/", what_it_supports="Positions of the buildings (OpenStreetMap contributors, ODbL)")
 def save(i, q, f, credit, **k):
     pg = "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(f.replace(" ", "_")); shutil.copy(R / f"datos/img/500/{q}.jpg", R / f"datos/img/casos/{i}.jpg")
     c = dict(id=i, page_url=pg, image=dict(local=f"datos/img/casos/{i}.jpg", page=pg, commons_file=f, licence="Public domain", credit=credit), category="undatable", view={}, clues=[], already_dated=None, source_batch="X7",
-             researched_by="Claude Sonnet (place and documents), checked by Claude Opus"); c.update(k)
+             researched_by="AI (place and documents), checked by AI"); c.update(k)
     (R / f"casos/fichas/{i}.json").write_text(json.dumps(c, indent=1, ensure_ascii=False)); print(i)
 NM = "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00208"; GH = "https://galerieheim.com/en/stock/kronborg-castle-by-moonlight/"
 save("dahl-kronborg-moonlight-1849", "75/Q55423275", "Johan Christian Dahl - Kronborg Castle in Moonlight - NG.M.00208 - National Museum of Art, Architecture and Design.jpg", "Nasjonalmuseet, Oslo, via Wikimedia Commons",

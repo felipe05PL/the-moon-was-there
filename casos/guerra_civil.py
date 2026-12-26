@@ -4,7 +4,7 @@ from PIL import Image
 R = pathlib.Path(__file__).resolve().parents[1]; D = R / "datos/img/waud"; P = R / "datos/img/casos"; OURS = "Our computation"
 def save(id, src, commons, box, **c):
     im = Image.open(next(D.glob(src + "*"))).convert("RGB").crop(box); im.save(P / f"{id}.jpg", quality=90); page = "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(commons.replace(" ", "_"), safe="(),._-")
-    c = dict(id=id, museum="Library of Congress, Washington", page_url=page, image=dict(local=f"datos/img/casos/{id}.jpg", page=page, commons_file=commons, licence="Public domain", credit="Library of Congress, via Wikimedia Commons"), **c, researched_by="Claude")
+    c = dict(id=id, museum="Library of Congress, Washington", page_url=page, image=dict(local=f"datos/img/casos/{id}.jpg", page=page, commons_file=commons, licence="Public domain", credit="Library of Congress, via Wikimedia Commons"), **c, researched_by="AI")
     for s in [c["site"]["sources"], c["sources"], c.get("window", {}).get("sources", [])]:
         for q in s: q["url"] = page if q["url"] == "PAGE" else q["url"]
     for q in c["clues"]: q["source"] = page if q["source"] == "PAGE" else q["source"]

@@ -53,7 +53,7 @@ U("harrison-rosy-moon-off-charleston-harbor", "A red full Moon over open water, 
 U("inness-spring-blossoms-montclair-new-jersey", "A pale Moon over an orchard in bloom. Inness lived in Montclair for nine springs, the date on the canvas cannot be read, and nothing gives a direction.", title="Spring Blossoms, Montclair, New Jersey", artist_dates="1825-1894")
 U("homer-searchlight-on-harbor-entrance-santiag", "Homer never saw this night. He put together drawings he had made in Cuba in 1885 and newspaper reports of the blockade of 1898, in his studio in Maine.", title="Searchlight on Harbor Entrance, Santiago de Cuba", artist_dates="1836-1910")
 
-# Four landscapes from the triage of the same night, measured directly, without a Neon draft
+# Four landscapes from the triage of the same night, measured directly, without a draft
 import json
 def N(id, **k):
     f = pathlib.Path(__file__).resolve().parent / f"borradores/{id}.json"; f.write_text(json.dumps({"id": id, "clues": [], "weak_points": [], "already_dated": None, "sources": [], **k}, indent=1, ensure_ascii=False)); return id

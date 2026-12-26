@@ -7,7 +7,7 @@ TER = "https://registry.opendata.aws/terrain-tiles/"
 def case(id, acc, n, title, year, summary, sky, site, view, window, clues, weak, category="site", **k):
     c = dict(id=id, title=title, artist="Frederic Edwin Church", artist_dates="1826–1900", year_text=year, museum=f"{CH} ({acc})", page_url=f"{U}{n}",
         image=dict(local=f"datos/img/church/sichndm_{acc.replace('-', '')}.jpg", page=f"{U}{n}", licence="CC0", credit=f"{CH}, gift of Louis P. Church, {acc}"), category=category, summary=summary, sky=sky,
-        site={"sources": [{"url": TER, "what_it_supports": "Shape of the real horizon"}, {"url": f"{U}{n}", "what_it_supports": "Museum record: title, place and period"}], **site}, view=view, window=window, clues=clues, weak_points=weak, already_dated=None, sources=[], researched_by="Claude Opus", source_batch="church", **k)
+        site={"sources": [{"url": TER, "what_it_supports": "Shape of the real horizon"}, {"url": f"{U}{n}", "what_it_supports": "Museum record: title, place and period"}], **site}, view=view, window=window, clues=clues, weak_points=weak, already_dated=None, sources=[], researched_by="AI", source_batch="church", **k)
     (R / f"casos/fichas/{id}.json").write_text(json.dumps(c, indent=1, ensure_ascii=False)); (IDS.append(id) if category in ("site", "shortlist") else (R / f"casos/resultados/{id}.json").unlink(missing_ok=True))
 
 case("church-belalp-moonrise-1868", "1917-4-670-c", 23436, "Moonlight over the Alps", "1868",

@@ -1,7 +1,16 @@
-(function(){const st=document.getElementById("stage");if(!st)return;const h=JSON.parse(st.dataset.hero),A=Astronomy,o=new A.Observer(h.lat,h.lon,0),sv=st.querySelector("svg"),R=document.getElementById("night"),D=document.getElementById("d"),S=document.getElementById("s"),t0=Date.parse(h.start+"T12:00:00Z")-h.lon*240e3,M="January February March April May June July August September October November December".split(" ");
-const pos=t=>{const m=A.MakeTime(new Date(t)),e=A.Equator("Moon",m,o,true,true),z=A.Horizon(m,o,e.ra,e.dec,"normal");return{az:z.azimuth,alt:z.altitude,t}},C={};
-function night(n){if(C[n]!==undefined)return C[n];let p=null,r=null;const a=t0+n*864e5;for(let i=0;i<=144;i++){const q=pos(a+i*6e5);if(p&&(h.rising?p.alt<h.alt0&&q.alt>=h.alt0:p.alt>h.alt0&&q.alt<=h.alt0)){const k=(h.alt0-p.alt)/(q.alt-p.alt);r=pos(p.t+k*6e5);break}p=q}
-if(r){const m=A.MakeTime(new Date(r.t));r.ph=A.MoonPhase(m);const e=A.Equator("Sun",m,o,true,true);r.sun=A.Horizon(m,o,e.ra,e.dec,"normal").altitude;r.d=((r.az-h.az0+540)%360)-180;r.ok=Math.abs(r.d)<=h.tol&&Math.abs(((r.ph-h.phase+540)%360)-180)<=h.ptol&&r.sun<=h.sunmax}return C[n]=r}
-const X=d=>h.mx+Math.tan(d*Math.PI/180)*h.ppd*180/Math.PI;function draw(){const n=+R.value;let s="";for(let k=6;k>=0;k--){const r=night(n-k);if(!r||n-k<0)continue;const x=X(r.d);if(Math.abs(r.d)>60||x<-50||x>h.w+50)continue;s+=k?`<circle cx="${x}" cy="${h.my}" r="${h.mr*.55}" fill="none" stroke="#fff" stroke-opacity="${.42-k*.06}" stroke-width="${h.w/700}"/>`:`<circle cx="${x}" cy="${h.my}" r="${h.mr*1.45}" fill="${r.ok?"none":"#fff3"}" stroke="${r.ok?"#ffe27a":"#fff"}" stroke-width="${h.w/(r.ok?190:360)}"/>`}
-sv.innerHTML=s;const r=night(n),L=new Date(t0+n*864e5+h.lon*240e3);D.textContent=`${L.getUTCDate()} ${M[L.getUTCMonth()]} ${L.getUTCFullYear()}`;if(!r){S.textContent="The Moon does not reach this height tonight";return}const c=new Date(r.t+h.lon*240e3).toISOString().slice(11,16),i=Math.round((1-Math.cos(r.ph*Math.PI/180))*50);S.textContent=r.ok?`${c}. The Moon is where it was painted`:Math.abs(r.d)>h.tol?`${c}. ${Math.abs(r.d).toFixed(0)}° too far ${r.d>0?"right":"left"}, ${i}% lit`:r.sun>h.sunmax?`${c}. Right place, but in daylight`:`${c}. Right place, but only ${i}% lit`}
-R.oninput=draw;draw()})();
+// Opening: the real Moon of every evening, worked out beforehand (web/noches_portada.py). Each night is [local time, degrees from the painted Moon, % lit, dark enough, fits]
+(function () {
+  const st = document.getElementById("stage"); if (!st) return;
+  const h = JSON.parse(st.dataset.hero), N = JSON.parse(st.dataset.nights), sv = st.querySelector("svg"), R = document.getElementById("night"), D = document.getElementById("d"), S = document.getElementById("s"), t0 = Date.parse(h.start + "T00:00:00Z");
+  const M = "January February March April May June July August September October November December".split(" "), X = d => h.mx + Math.tan(d * Math.PI / 180) * h.ppd * 180 / Math.PI;
+  function draw() {
+    const n = +R.value, r = N[n], L = new Date(t0 + n * 864e5); let s = "";
+    for (let k = 7; k >= 0; k--) { const q = N[n - k]; if (!q || Math.abs(q[1]) > 60) continue; const x = X(q[1]); s += k ? `<circle cx="${x}" cy="${h.my}" r="${h.mr * .55}" fill="none" stroke="#fff" stroke-opacity="${.62 - k * .075}" stroke-width="${h.w / 520}"/>` : `<circle cx="${x}" cy="${h.my}" r="${h.mr * 1.32}" fill="${q[4] ? "none" : "#fff4"}" stroke="${q[4] ? "#fff3c4" : "#fff"}" stroke-width="${h.w / (q[4] ? 170 : 300)}"/>`; }
+    sv.innerHTML = s; D.textContent = `${L.getUTCDate()} ${M[L.getUTCMonth()]} ${L.getUTCFullYear()}`; S.className = r && r[4] ? "ok" : "";
+    S.textContent = !r ? "The Moon does not reach this height tonight" : r[4] ? `${r[0]}. The Moon is where it was painted` : Math.abs(r[1]) > h.tol ? `${r[0]}. ${Math.abs(r[1]).toFixed(0)}° too far ${r[1] > 0 ? "right" : "left"}, ${r[2]}% lit` : !r[3] ? `${r[0]}. Right place, but in daylight` : `${r[0]}. Right place, but only ${r[2]}% lit`;
+  }
+  let run = 0; R.oninput = () => { run = 0; draw(); }; R.onpointerdown = R.onkeydown = () => { run = 0; };
+  // the Moon looks for its night once, then the slider belongs to the reader
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches || scrollY > innerHeight * .6) return draw();
+  run = 1; let n = Math.max(0, h.first - 44); const step = () => { if (!run) return; R.value = n; draw(); if (n++ < h.first) setTimeout(step, 75 + Math.max(0, n - h.first + 7) * 45); }; step();
+})();

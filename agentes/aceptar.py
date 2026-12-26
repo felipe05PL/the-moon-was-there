@@ -12,7 +12,7 @@ def ok(d, add_weak=(), add_clues=(), drop_clues=(), **ch):
     merge(c, ch); c["clues"] = [q for i, q in enumerate(c["clues"]) if i not in drop_clues] + list(add_clues); c["weak_points"] = [w for w in c["weak_points"]][:4] + list(add_weak)
     if c.get("site", {}).get("observer") and c["site"]["observer"].get("lat") is None: c["site"].pop("observer")   # place not found: say nothing
     for q in c["clues"]: q.setdefault("independent", True)
-    c["researched_by"] = ("Claude Sonnet" if str(c.get("source_batch", "")).startswith(("S", "T", "U", "V", "W", "X")) else "Gemini Neon") + " (place, documents and first measurement), checked by Claude Opus"
+    c["researched_by"] = ("AI" if str(c.get("source_batch", "")).startswith(("S", "T", "U", "V", "W", "X")) else "Gemini Neon") + " (place, documents and first measurement), checked by AI"
     if c.get("image", {}).get("credit", "").startswith("via"): c["image"]["credit"] = "V" + c["image"]["credit"][1:]
     (R / f"casos/fichas/{c['id']}.json").write_text(json.dumps(c, indent=1, ensure_ascii=False)); (DONE.append(c["id"]) if c["category"] != "impossible" else (R / f"casos/resultados/{c['id']}.json").unlink(missing_ok=True)); return c["id"]
 def run():

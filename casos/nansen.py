@@ -6,7 +6,7 @@ V2 = "https://www.gutenberg.org/cache/epub/34120/pg34120-images.html"; V1 = "htt
 RING = "https://en.wikipedia.org/wiki/22%C2%B0_halo"
 def save(id, src, anchor, box, **c):
     im = Image.open(D / src).convert("RGB").crop(box); im.save(R / f"datos/img/casos/{id}.jpg", quality=92); page = V2 + "#" + anchor
-    c = dict(id=id, artist="Fridtjof Nansen", artist_dates="1861-1930", museum="Plate in Farthest North, 1897", page_url=page, image=dict(local=f"datos/img/casos/{id}.jpg", page=page, licence="Public domain", credit="Farthest North, volume II, 1897, via Project Gutenberg"), **c, researched_by="Claude")
+    c = dict(id=id, artist="Fridtjof Nansen", artist_dates="1861-1930", museum="Plate in Farthest North, 1897", page_url=page, image=dict(local=f"datos/img/casos/{id}.jpg", page=page, licence="Public domain", credit="Farthest North, volume II, 1897, via Project Gutenberg"), **c, researched_by="AI")
     (R / f"casos/fichas/{id}.json").write_text(json.dumps(c, indent=1, ensure_ascii=False)); print("ok", id, im.size)
 SITE = dict(place="On board the Fram, frozen into the ice of the Arctic Ocean", country="Arctic Ocean", observer=dict(lat=78.2, lon=138.5, eye_m=5), certainty="sure", how_identified="Nansen's diary gives the position every few days: 77° 43' north, 138° 8' east on 7 November 1893, and a little further north by the end of the month.", sources=[dict(url=V1, what_it_supports="Position of the ship", seen="page")])
 SRC = [dict(url=V2, what_it_supports="Plate, caption, date and image", seen="page"), dict(url=RING, what_it_supports="Size of the ring", seen="page")]

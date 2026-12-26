@@ -6,7 +6,7 @@ DIARY = "https://www.gutenberg.org/ebooks/11579"; RING = "https://en.wikipedia.o
 page = lambda f: "https://commons.wikimedia.org/wiki/File:" + urllib.parse.quote(f.replace(" ", "_"), safe="(),._-")
 def save(id, src, commons, **c):
     im = Image.open(D / src).convert("RGB"); im.thumbnail((1280, 1280)); im.save(R / f"datos/img/casos/{id}.jpg", quality=90)
-    c = dict(id=id, artist="Edward Adrian Wilson", artist_dates="1872-1912", museum="Plate in Scott's Last Expedition, 1913", page_url=page(commons), image=dict(local=f"datos/img/casos/{id}.jpg", page=page(commons), commons_file=commons, licence="Public domain", credit="Scott's Last Expedition, 1913, via Wikimedia Commons"), **c, researched_by="Claude")
+    c = dict(id=id, artist="Edward Adrian Wilson", artist_dates="1872-1912", museum="Plate in Scott's Last Expedition, 1913", page_url=page(commons), image=dict(local=f"datos/img/casos/{id}.jpg", page=page(commons), commons_file=commons, licence="Public domain", credit="Scott's Last Expedition, 1913, via Wikimedia Commons"), **c, researched_by="AI")
     (R / f"casos/fichas/{id}.json").write_text(json.dumps(c, indent=1, ensure_ascii=False)); print("ok", id, im.size)
 P1, P2, P3 = "Paraselene, June 15th, 1911.jpg", "Scott's last expedition BHL48066061.jpg", "Worst Journey in the World-2-008.jpg"
 OBS = dict(lat=-77.636, lon=166.40, eye_m=8)

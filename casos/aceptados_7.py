@@ -1,8 +1,8 @@
-"""Batches R16, R18, R19, R04, T01 and T02 (24 Dec 2026, morning). Researched by Sonnet, reviewed one by one. Run: .venv/bin/python casos/aceptados_7.py [word]"""
+"""Batches R16, R18, R19, R04, T01 and T02 (24 Dec 2026, morning). Researched by AI, reviewed one by one. Run: .venv/bin/python casos/aceptados_7.py [word]"""
 import sys, pathlib, json; sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
 from agentes.aceptar import ok as _ok, run, R
 def ok(d, **k):
-    i = _ok(d, **k); f = R / f"casos/fichas/{i}.json"; c = json.loads(f.read_text()); c["researched_by"] = "Claude Sonnet (place, documents and first measurement), checked by Claude Opus"; f.write_text(json.dumps(c, indent=1, ensure_ascii=False)); return i
+    i = _ok(d, **k); f = R / f"casos/fichas/{i}.json"; c = json.loads(f.read_text()); c["researched_by"] = "AI (place, documents and first measurement), checked by AI"; f.write_text(json.dumps(c, indent=1, ensure_ascii=False)); return i
 U = lambda d, why, **k: ok(d, category="undatable", why_undatable=why, **k)
 C = "https://commons.wikimedia.org/wiki/File:"
 OSM = {"url": "https://www.openstreetmap.org/", "what_it_supports": "Outlines of the buildings and the shore (OpenStreetMap contributors, ODbL)"}
