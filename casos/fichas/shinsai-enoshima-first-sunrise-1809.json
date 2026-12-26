@@ -1,0 +1,99 @@
+{
+ "id": "shinsai-enoshima-first-sunrise-1809",
+ "title": "Watching the Sunrise at Enoshima",
+ "artist": "Ryūryūkyo Shinsai",
+ "artist_dates": "active about 1799-1823",
+ "year_text": "1809",
+ "museum": "Rijksmuseum, Amsterdam",
+ "inventory": "RP-P-1999-106",
+ "page_url": "https://www.rijksmuseum.nl/en/collection/object/Kijken-naar-de-zonsopgang-bij-Enoshima--e8b0eae38101efe3b0d56693fff7224b",
+ "image": {
+  "local": "datos/img/casos/shinsai-enoshima-first-sunrise-1809.jpg",
+  "page": "https://www.rijksmuseum.nl/en/collection/object/Kijken-naar-de-zonsopgang-bij-Enoshima--e8b0eae38101efe3b0d56693fff7224b",
+  "licence": "Public domain",
+  "credit": "Rijksmuseum, Amsterdam"
+ },
+ "category": "impossible",
+ "date": "1809-02-14",
+ "headline": "A first sunrise, in the west",
+ "summary": "This New Year print shows travellers greeting the first sunrise of the year, says the museum. The Sun sits on the sea to the left of the island of Enoshima, and a snowy cone, surely Mount Fuji, closes the view on the right. The sandbar runs from the island to the right. All that is what you see from the beach east of the island, looking west. The Sun cannot rise there. It can set there, and on New Year's Day it did: from the far end of Shichirigahama beach the Sun went down 8 degrees left of the island on 14 February 1809.",
+ "real_sky": {
+  "ut": "1809-02-14T08:15Z",
+  "lat": 35.3035,
+  "lon": 139.514,
+  "az": 262,
+  "alt": 6,
+  "fov": 45,
+  "ground": "sea",
+  "caption": "Sunset, not sunrise, on New Year's Day, 14 February 1809, from the east end of Shichirigahama beach. The island is at 262 degrees and Mount Fuji at 275."
+ },
+ "sky": {
+  "body": "sun",
+  "phase": "",
+  "light": "sunrise",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Shichirigahama beach, east of Enoshima",
+  "country": "Japan",
+  "observer": {
+   "lat": 35.3035,
+   "lon": 139.514
+  },
+  "certainty": "weak",
+  "how_identified": "No beach is named. We tried six points along the coast. Only from the east do the sandbar and Mount Fuji both fall to the right of the island.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Enoshima",
+    "what_it_supports": "Position of the island and its sandbar"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   2000,
+   1470
+  ],
+  "target": {
+   "x": 758,
+   "y": 500
+  },
+  "horizon_y": 504,
+  "azimuth": 256,
+  "azimuth_err": 8,
+  "altitude": 0.5,
+  "how": "From the spacing of the Sun, the island and Mount Fuji in the print, for a viewer at the east end of the beach."
+ },
+ "clues_title": "Why it cannot be a sunrise",
+ "clues": [
+  {
+   "text": "On 14 February 1809 the Sun rose at 106 degrees, a little south of east, and set at 254 degrees, a little south of west.",
+   "source": "Our computation"
+  },
+  {
+   "text": "From the beaches east of the island, Enoshima lies between 202 and 266 degrees and Mount Fuji at 275. The Sun, to the left of the island, is then in the south or the west.",
+   "source": "Our computation"
+  },
+  {
+   "text": "From the beach to the north-west of the island a sunrise to its left is possible. But there the Sun comes up over land, Mount Fuji is almost behind the viewer, and the sandbar runs the other way.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The Japanese year began with the new Moon of 14 February 1809.",
+   "source": "https://tonbiwing.com/ref/calendar/"
+  }
+ ],
+ "weak_points": [
+  "A New Year print is a greeting, not a view. The artist may have put the first Sun, the island and Mount Fuji together on purpose.",
+  "The museum does not name the mountain. We take the snowy cone for Mount Fuji.",
+  "The spot on the beach is our reconstruction."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.rijksmuseum.nl/en/collection/object/Kijken-naar-de-zonsopgang-bij-Enoshima--e8b0eae38101efe3b0d56693fff7224b",
+   "what_it_supports": "Title, year, and the first sunrise of the new year"
+  }
+ ],
+ "researched_by": "AI"
+}

@@ -1,50 +1,60 @@
 {
  "id": "jelgerhuis-westerdok-moonlight",
- "page_url": "https://www.rijksmuseum.nl/nl/collectie/KOG-AA-2-2-81",
- "image": {
-  "local": "datos/img/casos/jelgerhuis-westerdok-moonlight.jpg",
-  "page": "https://www.rijksmuseum.nl/nl/collectie/KOG-AA-2-2-81",
-  "licence": "CC0",
-  "credit": "Rijksmuseum, Amsterdam"
- },
- "category": "undatable",
- "view": {},
- "clues": [],
- "weak_points": [],
- "sources": [
-  {
-   "url": "https://www.rijksmuseum.nl/nl/collectie/KOG-AA-2-2-81",
-   "what_it_supports": "Title, date, collection",
-   "seen": "page"
-  }
- ],
- "already_dated": null,
- "researched_by": "AI",
- "source_batch": "Y",
  "title": "View of the Westerdok by Moonlight",
  "artist": "Johannes Jelgerhuis",
  "artist_dates": "1770-1836",
- "year_text": "undated",
- "museum": "Rijksmuseum, Amsterdam (Royal Antiquarian Society)",
- "summary": "A quay in Amsterdam, a wooden barrier across the harbour and a high full Moon. If Jelgerhuis was looking out over the open water of the IJ, he was looking north, and the full Moon never stands there. But we are not sure of the quay, and the drawing has no date, so we leave it here and not among the impossible Moons.",
+ "year_text": "1780-1836",
+ "museum": "Rijksmuseum, Amsterdam",
+ "inventory": "KOG-AA-2-2-81",
+ "page_url": "https://www.rijksmuseum.nl/en/collection/object/Gezicht-op-het-Westerdok-bij-maanlicht--14727a4fc759c67f2124d414aac0fd5f",
+ "image": {
+  "local": "datos/img/casos/jelgerhuis-westerdok-moonlight.jpg",
+  "page": "https://www.rijksmuseum.nl/en/collection/object/Gezicht-op-het-Westerdok-bij-maanlicht--14727a4fc759c67f2124d414aac0fd5f",
+  "licence": "Public domain",
+  "credit": "Rijksmuseum, Amsterdam"
+ },
+ "category": "undatable",
+ "summary": "A round Moon shines over the masts of the Westerdok in Amsterdam. Neither of the two huts could be found on a map, so we do not know which way he was looking, and the museum can only date the sheet to his lifetime.",
+ "why_undatable": "No direction and no year.",
  "sky": {
   "body": "moon",
-  "phase": "full"
+  "phase": "full",
+  "light": "night",
+  "other_bodies": []
  },
  "site": {
-  "place": "Westerdok, Amsterdam",
+  "place": "The Westerdok, Amsterdam",
   "country": "Netherlands",
+  "observer": {
+   "lat": 52.3823,
+   "lon": 4.89
+  },
   "certainty": "weak",
-  "sources": [
-   {
-    "url": "https://www.rijksmuseum.nl/nl/collectie/KOG-AA-2-2-81",
-    "what_it_supports": "Title and place"
-   }
-  ]
+  "how_identified": "The dock is named in the title. The quay is not."
  },
- "window": {
-  "start": null,
-  "end": "1836-12-31",
-  "why": "The artist died in 1836"
- }
+ "view": {
+  "size": [
+   2000,
+   1408
+  ],
+  "target": {
+   "x": 1302,
+   "y": 370
+  },
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": "Not measurable."
+ },
+ "clues": [],
+ "weak_points": [
+  "The full disc may be a convention."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://www.rijksmuseum.nl/en/collection/object/Gezicht-op-het-Westerdok-bij-maanlicht--14727a4fc759c67f2124d414aac0fd5f",
+   "what_it_supports": "Title, range of years, image"
+  }
+ ],
+ "researched_by": "AI"
 }
