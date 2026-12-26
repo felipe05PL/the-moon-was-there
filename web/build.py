@@ -34,8 +34,8 @@ def picture(cid, src, wikidata=None):
     key, o = encode(p); kd = R / "datos/cache_web" / key; (D / "img").mkdir(parents=True, exist_ok=True)
     if key not in SEEN:   # the same photograph is published once, whatever page it is on
         SEEN[key] = cid
-        for x in o["ws"]: shutil.copy(kd / f"{x}.avif", D / f"img/{cid}-{x}.avif")
-        shutil.copy(kd / "fb.jpg", D / f"img/{cid}.jpg")
+        for x in o["ws"]: hard(kd / f"{x}.avif", D / f"img/{cid}-{x}.avif")
+        hard(kd / "fb.jpg", D / f"img/{cid}.jpg")
     return dict(w=o["w"], h=o["h"], ws=o["ws"], id=SEEN[key])
 def encode(p):
     """Kept between builds, so only new pictures cost time."""
@@ -45,13 +45,18 @@ def encode(p):
         for x in ws: a = im.resize((x, max(1, round(h * x / w))), Image.LANCZOS) if x < w else im; a.save(kd / f"{x}.avif", quality=AVIF_Q, speed=5)
         a = im.copy(); a.thumbnail((800, 800), Image.LANCZOS); a.save(kd / "fb.jpg", quality=76, optimize=True, progressive=True); (kd / "ok.json").write_text(json.dumps(dict(w=w, h=h, ws=ws)))
     return key, json.loads((kd / "ok.json").read_text())
+def hard(a, b):
+    """A hard link instead of a copy: the cached picture never changes, and the disk is the slow part of a build."""
+    import os
+    try: b.unlink(missing_ok=True); os.link(a, b)
+    except OSError: shutil.copy(a, b)
 SEEN = {}
 WIDTHS, AVIF_Q = (360, 720, 1200), 52
 def img(im, alt, sizes, up="", first=False, cap=1200, extra=""):
     """AVIF at the width the screen needs, JPEG for old browsers. Only the first picture of a page is loaded at once."""
     ss = ", ".join(f'{up}img/{im["id"]}-{x}.avif {x}w' for x in im["ws"] if x <= cap or x == im["ws"][0]); load = 'fetchpriority="high"' if first else 'loading="lazy" decoding="async"'
     return f'<picture><source type="image/avif" srcset="{ss}" sizes="{sizes}"><img src="{up}img/{im["id"]}.jpg" width="{im["w"]}" height="{im["h"]}" {load} alt="{E(alt)}"{extra}></picture>'
-OPEN = ("commons.wikimedia.org", "metmuseum.org", "nga.gov", "clevelandart.org", "artic.edu", "rijksmuseum.nl", "si.edu", "collection.cooperhewitt.org", "wellcomecollection.org", "kokoelma.kansallisgalleria.fi", "nasjonalmuseet.no/en/collection/object/NMK.2008.0538", "nasjonalmuseet.no/en/collection/object/NG.K_H.B.02847", "sammlungenonline.albertina.at", "sammlung.wienmuseum.at", "smk.dk", "artsmia.org", "staedelmuseum.de/en/work/view-of-rome-at-night", "staedelmuseum.de/en/work/the-synagogue-in-frankfurt-am-main", "id.smb.museum/object/965623", "gutenberg.org/cache/epub/34120/")
+OPEN = ("commons.wikimedia.org", "metmuseum.org", "nga.gov", "clevelandart.org", "artic.edu", "rijksmuseum.nl", "si.edu", "collection.cooperhewitt.org", "wellcomecollection.org", "kokoelma.kansallisgalleria.fi", "nasjonalmuseet.no/en/collection/object/NMK.2008.0538", "nasjonalmuseet.no/en/collection/object/NG.K_H.B.02847", "sammlungenonline.albertina.at", "sammlung.wienmuseum.at", "smk.dk", "artsmia.org", "staedelmuseum.de/en/work/view-of-rome-at-night", "staedelmuseum.de/en/work/the-synagogue-in-frankfurt-am-main", "id.smb.museum/object/965623", "id.smb.museum/object/1401534", "getty.edu/art/collection/object/103QTP", "id.smb.museum/object/1371209", "gutenberg.org/cache/epub/34120/")
 def open_image(c):
     """Only Commons or open-access museum files are ever published. Anything else stays a working copy."""
     i = c.get("image") or {}; u = " ".join(str(i.get(k) or "") for k in ("page", "url", "commons_file")); return bool(i.get("commons_file")) or any(d in u for d in OPEN)
@@ -128,7 +133,7 @@ def case_page(c):
     if c.get("diagram"): b.append(f'<figure>{(R / c["diagram"]["file"]).read_text()}<figcaption>{E(c["diagram"]["caption"])}</figcaption></figure>'); v = None
     if v: b.append(f'<figure><canvas data-sky=\'{json.dumps(v)}\' style="aspect-ratio:{v["aspect"]}" role="img" aria-label="Computed sky"></canvas><div class="scrub"><input type="range" min="-180" max="180" value="0" step="2" aria-label="Minutes before or after"><div class="now" style="font-size:20px"><span data-clock></span><span data-pos></span></div></div><figcaption>{E(c["real_sky"]["caption"]) if c.get("real_sky") else f'Computed sky, {day(ok[0]["date"])}{", one of the dates that fit" if c["conf"] == "approximate" else ""}. {E(s.get("place") or "")}.'} {(FRAMED[v["mode"]] if v["body"] == "moon" else FRAMED[v["mode"]].replace("Only the shape can be compared.", "It shows the scene, it does not test it.")).format(b=THE[v["body"]], B=CAP(v["body"]))}{" " + CAP(v["body"]) + " is drawn at three times its real size." if v["body"] in ("moon", "sun") else ""} Drag to move through the {"day" if v["body"] == "sun" else "night"}.</figcaption></figure>')
     b.append('</div></div></section><section class="band"><div class="wrap cols"><div>')
-    cf = c["conf"] or "undatable"; b.append(f'<div class="verdict">{conf(cf)}<div><strong>{E(headline(c)) if cf not in ("undatable",) else "Cannot be dated"}</strong><span class="muted">{CONF[cf][0] if cf != "undatable" else "The sky leaves too much open"}' + (f'. About {ok[0]["lmt_mid"]} local mean time' if ok and len(ok) == 1 else "") + ("" if c["category"] != "published" or cf == "reported" else ". First dated by others; recomputed here") + f'</span></div></div><p class="lede">{E(c.get("summary") or c.get("why_undatable") or "")}</p>')
+    cf = c["conf"] or "undatable"; b.append(f'<div class="verdict">{conf(cf)}<div><strong>{E(headline(c)) if cf not in ("undatable",) else "Cannot be dated"}</strong><span class="muted">{c.get("verdict") or (CONF[cf][0] if cf != "undatable" else "The sky leaves too much open")}' + (f'. About {ok[0]["lmt_mid"]} local mean time' if ok and len(ok) == 1 else "") + ("" if c["category"] != "published" or cf == "reported" else ". First dated by others; recomputed here") + f'</span></div></div><p class="lede">{E(c.get("summary") or c.get("why_undatable") or "")}</p>')
     if N and cf == "approximate":
         sun = UN(r) == "days"; b.append(f'<h2 style="margin:1.1em 0 .5em">The {UN(r)} that fit</h2><div class="scroll"><table><thead><tr><th>From</th><th>To</th><th class="num">{UN(r).title()}</th><th>Local mean time</th></tr></thead><tbody>')
         for a, z, n in r["runs"]: T = [x for x in ok if a <= x["date"] <= z]; b.append(f'<tr><td>{day(a)}</td><td>{day(z)}</td><td class="num">{n}</td><td>{min(x["lmt_start"] for x in T)}–{max(x["lmt_end"] for x in T)}</td></tr>')

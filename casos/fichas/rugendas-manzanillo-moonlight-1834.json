@@ -1,0 +1,100 @@
+{
+ "id": "rugendas-manzanillo-moonlight-1834",
+ "title": "Leaving Manzanillo by Moonlight, with the Volcano in the Distance",
+ "artist": "Johann Moritz Rugendas",
+ "artist_dates": "1802-1858",
+ "year_text": "1831-1834",
+ "museum": "Kupferstichkabinett, Berlin",
+ "inventory": "VIII E. 2630",
+ "page_url": "https://id.smb.museum/object/1371209",
+ "image": {
+  "local": "datos/img/casos/rugendas-manzanillo-moonlight-1834.jpg",
+  "page": "https://id.smb.museum/object/1371209",
+  "licence": "Public domain",
+  "credit": "Staatliche Museen zu Berlin, Kupferstichkabinett / Dietmar Katz"
+ },
+ "category": "impossible",
+ "date": "1834-03-25",
+ "headline": "He put the Moon next to the volcano",
+ "summary": "In March 1834 Rugendas left Mexico by sea from Manzanillo. This small oil sketch shows the volcano of Colima from the ship, with the full Moon low at its right shoulder. The volcano is north-east of the port. That month the full Moon rose close to due east, 32 degrees or more to the right of the peak. Farther out at sea, or on the way south, the gap only grows. No evening in the first half of 1834 brings them together.",
+ "real_sky": {
+  "ut": "1834-03-26T02:15Z",
+  "lat": 19.03,
+  "lon": -104.35,
+  "az": 57,
+  "alt": 6,
+  "fov": 42,
+  "ground": "sea",
+  "caption": "The Moon off Manzanillo on the evening of 25 March 1834, full, at 94 degrees. The volcano is at 55 degrees, far to its left."
+ },
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "At sea off Manzanillo, looking to the volcano of Colima",
+  "country": "Mexico",
+  "observer": {
+   "lat": 19.03,
+   "lon": -104.35
+  },
+  "certainty": "probable",
+  "how_identified": "Named in the title. The ship may have been farther out. Even 50 km to the west, the volcano would only be at 67 degrees.",
+  "sources": [
+   {
+    "url": "https://id.smb.museum/object/1371209",
+    "what_it_supports": "Title, years, image",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1144,
+   713
+  ],
+  "target": {
+   "x": 669,
+   "y": 425
+  },
+  "azimuth": 58.5,
+  "azimuth_err": 3,
+  "altitude": 1.5,
+  "how": "The Moon is a few degrees to the right of the peak. The peak is 55 degrees from north seen from the port."
+ },
+ "clues_title": "The Moon and the volcano",
+ "clues": [
+  {
+   "text": "Rugendas sailed from Manzanillo in March 1834 and reached Valparaíso at the beginning of July.",
+   "source": "https://static.cepchile.cl/uploads/cepchile/2023/12/16-222057_j5z8_Rugendas-libro-horizontal-completo-sin-cruces.pdf"
+  },
+  {
+   "text": "Low in the sky after dark, the Moon stood at 87 degrees on 24 March, 94 on the 25th, 100 on the 26th and 106 on the 27th. The volcano never moves from 55.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The closest it came was in January, when the full Moon rose at 70 degrees. Even then the gap was 15.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The month comes from a modern chronology. We have not seen his diary.",
+  "If the mountain were another one, farther to the right, the Moon could be real. The title says it is the volcano."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "https://id.smb.museum/object/1371209",
+   "what_it_supports": "Title, years, image",
+   "seen": "page"
+  },
+  {
+   "url": "https://static.cepchile.cl/uploads/cepchile/2023/12/16-222057_j5z8_Rugendas-libro-horizontal-completo-sin-cruces.pdf",
+   "what_it_supports": "Sailed from Manzanillo in March 1834",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "AI"
+}

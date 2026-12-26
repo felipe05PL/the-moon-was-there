@@ -11,6 +11,8 @@ FOUND = [  # case, what the record said, what the sky adds, one line of evidence
  ("antwerp-moon-ghosts-1826", "Ghosts in a church, said a thousand people", "Moonlight, said the police, and the sky backs them", "The full Moon had just risen in the south-east, low enough to shine in through a window."),
  ("homer-long-bridge-1861", "2 a.m. on May 24, 1861, says the caption", "Two in the morning, under a full Moon", "It had become exactly full at one o'clock, an hour before the troops marched over the bridge."),
  ("beckmann-synagogue-frankfurt-1919", "A walk home at dawn, says the museum", "An evening Moon", "The thin Moon is lit on the right, as it is after sunset. Beckmann had spoken of \"a green evening sky\"."),
+ ("turner-modern-rome-campo-vaccino", "Painted in London in 1839, from memory", "An October Moon: 2 October 1819 or 20 October 1828", "The Moon by the Colosseum fits two evenings of his two stays in Rome."),
+ ("bellermann-puerto-cabello-sunset", "The harbour at sunset, says the title", "A morning", "Seen from that fort in Venezuela, the painted Sun is in the north-east. It never sets there."),
  ("locher-midsummer-1887", "Midsummer Eve, 1882 or 1887", "23 June 1887", "In 1882 the Moon was half lit that evening. In 1887 it was the thin crescent he painted.")]
 def hero(C):
     h = J("web/hero.json"); c = next((c for c in C if h and c["id"] == h["id"]), None)

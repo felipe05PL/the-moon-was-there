@@ -1,0 +1,106 @@
+{
+ "id": "bellermann-puerto-cabello-sunset",
+ "title": "View of the Harbour of Puerto Cabello from the Vigía at Sunset",
+ "artist": "Ferdinand Bellermann",
+ "artist_dates": "1814-1889",
+ "year_text": "1842-1845",
+ "museum": "Kupferstichkabinett, Berlin",
+ "inventory": "SZ Bellermann 220",
+ "page_url": "https://id.smb.museum/object/1401534",
+ "image": {
+  "local": "datos/img/casos/bellermann-puerto-cabello-sunset.jpg",
+  "page": "https://id.smb.museum/object/1401534",
+  "licence": "Public domain",
+  "credit": "Staatliche Museen zu Berlin, Kupferstichkabinett / Volker-H. Schneider"
+ },
+ "category": "impossible",
+ "date": "1842-07-15",
+ "headline": "This sunset is in the east",
+ "summary": "The museum calls it a sunset. The place is easy to find: the white fort is Fortín Solano, on the hill called the Vigía, above Puerto Cabello in Venezuela. From there we checked the view against the real ground. The castle at the harbour mouth is almost due north. The lagoons lie to the north-east, and the hill on the right is almost due east. The Sun hangs between them, so it is in the north-east. In Venezuela the Sun never sets there. It does rise near there, between late May and mid-July. The fort agrees: its east wall is bright and its west side is in shade. This looks like a morning.",
+ "real_sky": {
+  "ut": "1842-07-15T10:45Z",
+  "lat": 10.459,
+  "lon": -68.015,
+  "az": 20,
+  "alt": 10,
+  "fov": 120,
+  "ground": "sea",
+  "caption": "The Sun over the lagoons about half an hour after sunrise on 15 July 1842, about the day he arrived. In the evening it was on the other side of the hill."
+ },
+ "sky": {
+  "body": "sun",
+  "phase": "",
+  "light": "sunrise",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "The ridge just south of Fortín Solano, Puerto Cabello",
+  "country": "Venezuela",
+  "observer": {
+   "lat": 10.459,
+   "lon": -68.015
+  },
+  "certainty": "probable",
+  "how_identified": "Named in the title, and checked with open terrain data: from this ridge the fort is up on the left, then come the castle, the old town, open sea and the hill on the right, in the order he painted them.",
+  "sources": [
+   {
+    "url": "https://id.smb.museum/object/1401534",
+    "what_it_supports": "Title, dates of the trip, image",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/#map=14/10.470/-68.005",
+    "what_it_supports": "Positions of the fort, the castle and the town",
+    "seen": "map"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1185,
+   933
+  ],
+  "target": {
+   "x": 992,
+   "y": 381
+  },
+  "azimuth": 61,
+  "azimuth_err": 8,
+  "altitude": 12,
+  "how": "Between the castle, 10 to 14 degrees from north, and the foot of the hill on the right, 71 to 76 degrees. The Sun comes out at 61, give or take 8."
+ },
+ "clues_title": "Why it must be morning",
+ "clues": [
+  {
+   "text": "From this ridge the setting Sun is always between 246 and 294 degrees, west. That is to the left of the fort or behind the painter.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The Sun rises at 66 degrees in late June, its farthest north. On 15 July it is at 69 when it stands 5 to 8 degrees high.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Bellermann reached Puerto Cabello about 15 July 1842, and he drew the harbour on the 27th of that month.",
+   "source": "https://docta.ucm.es/bitstreams/50382ccc-93d3-497a-847d-6d41a06131ba/download"
+  }
+ ],
+ "weak_points": [
+  "He may have painted a sunset on purpose and put the Sun where it looked best.",
+  "We do not know who wrote the title. It could be his own.",
+  "The view is much wider than the eye takes in at once, so the direction of the Sun is rough. But it is wrong for a sunset by at least 130 degrees."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "https://id.smb.museum/object/1401534",
+   "what_it_supports": "Title, dates, image",
+   "seen": "page"
+  },
+  {
+   "url": "https://docta.ucm.es/bitstreams/50382ccc-93d3-497a-847d-6d41a06131ba/download",
+   "what_it_supports": "Arrival about 15 July 1842, drawing of 27 July",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "AI"
+}
