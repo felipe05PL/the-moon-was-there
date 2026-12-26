@@ -1,0 +1,87 @@
+{
+ "id": "deforest-daylight-moon-1910",
+ "title": "Daylight Full Moon with Reflection",
+ "artist": "Lockwood de Forest",
+ "artist_dates": "1850-1932",
+ "year_text": "1910",
+ "museum": "Sullivan Goss gallery, Santa Barbara",
+ "inventory": "",
+ "page_url": "https://www.sullivangoss.com/artworks/lockwood-de-forest-1850-193212",
+ "image": {
+  "page": "https://www.sullivangoss.com/artworks/lockwood-de-forest-1850-193212",
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "impossible",
+ "date": "1910-09-03",
+ "headline": "The full Moon that must be the Sun",
+ "summary": "A pale round disc hangs over a lake with pine trees, in a warm and bright sky. The gallery calls it a full Moon seen by day. The painter only wrote his initials and the date, 3 September 1910. That was the very day of the new Moon, when it stands beside the Sun and nobody can see it. The disc over the lake can only be the Sun, dimmed by haze.",
+ "real_sky": {
+  "ut": "1910-09-03T22:30Z",
+  "lat": 44.0,
+  "lon": -71.0,
+  "az": 273,
+  "alt": 10,
+  "fov": 60,
+  "ground": "sea",
+  "caption": "Late afternoon on 3 September 1910 in New England, a place we assume. The new Moon stood next to the Sun."
+ },
+ "sky": {
+  "body": "sun",
+  "phase": "",
+  "light": "day",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "A lake with pines, perhaps in New England",
+  "country": "United States",
+  "observer": {
+   "lat": 44.0,
+   "lon": -71.0
+  },
+  "certainty": "unknown",
+  "how_identified": "Not named. The place is our assumption, and it does not change the result: a new Moon is new everywhere.",
+  "sources": [
+   {
+    "url": "https://www.sullivangoss.com/artworks/lockwood-de-forest-1850-193212",
+    "what_it_supports": "Title and date",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1800,
+   1346
+  ],
+  "how": "Direction not measured."
+ },
+ "clues_title": "Why it cannot be the Moon",
+ "clues": [
+  {
+   "text": "The signature in the corner reads 3 September 1910.",
+   "source": "https://www.sullivangoss.com/artworks/lockwood-de-forest-1850-193212"
+  },
+  {
+   "text": "The Moon was new at 18:06 Universal Time that day, early afternoon in New England.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Nine of his eleven other dated Moons in our list match the real Moon, so his dates can be trusted.",
+   "source": "https://felipe05pl.github.io/the-moon-was-there/oath.html#de-forest"
+  }
+ ],
+ "weak_points": [
+  "He may have signed the sketch on another day.",
+  "We read the date from the gallery's photograph, where the month is partly cut off. The gallery reads September."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "https://www.sullivangoss.com/artworks/lockwood-de-forest-1850-193212",
+   "what_it_supports": "Title, date, photograph",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}

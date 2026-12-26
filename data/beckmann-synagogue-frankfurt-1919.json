@@ -1,0 +1,102 @@
+{
+ "id": "beckmann-synagogue-frankfurt-1919",
+ "title": "The Synagogue in Frankfurt am Main",
+ "artist": "Max Beckmann",
+ "artist_dates": "1884-1950",
+ "year_text": "1919",
+ "museum": "Städel Museum, Frankfurt am Main",
+ "inventory": "SG 1239",
+ "page_url": "https://sammlung.staedelmuseum.de/en/work/the-synagogue-in-frankfurt-am-main",
+ "image": {
+  "page": "https://sammlung.staedelmuseum.de/en/work/the-synagogue-in-frankfurt-am-main",
+  "licence": "Public domain",
+  "credit": "Städel Museum, Frankfurt am Main"
+ },
+ "category": "impossible",
+ "date": "1919-03-04",
+ "headline": "An evening Moon over a walk home at dawn",
+ "summary": "The museum tells the story like this. Beckmann, in black, walks home with his friends Ugi and Fridel Battenberg after a whole night of carnival. It is early, and the synagogue is lit for morning prayer. But the thin Moon beside the green dome is lit on its right side. In Frankfurt that is an evening Moon, low in the west after sunset. A thin Moon at dawn is lit on the left. The painter had an evening in mind too. In late September 1919 he told his publisher that he wanted to paint the synagogue with \"the moon above in a green evening sky\".",
+ "real_sky": {
+  "ut": "1919-03-04T17:45Z",
+  "lat": 50.111,
+  "lon": 8.689,
+  "az": 256,
+  "alt": 15,
+  "fov": 60,
+  "ground": "town",
+  "caption": "Frankfurt on the evening of Shrove Tuesday, 4 March 1919, when the party was about to begin. The thin Moon is lit on the right, as in the painting."
+ },
+ "sky": {
+  "body": "moon",
+  "phase": "crescent",
+  "light": "twilight",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Börneplatz, Frankfurt am Main",
+  "country": "Germany",
+  "observer": {
+   "lat": 50.111,
+   "lon": 8.689
+  },
+  "certainty": "certain",
+  "how_identified": "Named by the museum. The synagogue was burned down in November 1938.",
+  "sources": [
+   {
+    "url": "https://sammlung.staedelmuseum.de/en/work/the-synagogue-in-frankfurt-am-main",
+    "what_it_supports": "Place, the walk home after carnival, morning prayer",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1024,
+   655
+  ],
+  "target": {
+   "x": 617,
+   "y": 98
+  },
+  "how": "Direction not measured. The lit side of the Moon is enough."
+ },
+ "clues_title": "Morning or evening?",
+ "clues": [
+  {
+   "text": "The crescent is lit on the right. In Germany that happens only in the days after new Moon, and such a Moon sets a few hours after the Sun.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Carnival ended on Tuesday 4 March 1919, two days after new Moon. That evening a thin Moon, lit on the right, stood in the west and set at about twenty past nine.",
+   "source": "Our computation"
+  },
+  {
+   "text": "When the Sun came up the next morning, the Moon was still below the horizon.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Beckmann told Reinhard Piper about the picture in late September 1919, and spoke of an evening sky.",
+   "source": "https://nonsite.org/the-conditions-of-interpretation-a-reception-history-of-the-synagogue-by-max-beckmann/"
+  }
+ ],
+ "weak_points": [
+  "Beckmann painted the crescent Moon many times as a symbol. He may not have cared about the hour.",
+  "The museum does not say which carnival it was. We took the year written on the canvas.",
+  "The picture bends every wall and lamp, so it could also join two moments of one night."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "https://sammlung.staedelmuseum.de/en/work/the-synagogue-in-frankfurt-am-main",
+   "what_it_supports": "Title, year, story, image",
+   "seen": "page"
+  },
+  {
+   "url": "https://nonsite.org/the-conditions-of-interpretation-a-reception-history-of-the-synagogue-by-max-beckmann/",
+   "what_it_supports": "Beckmann's words to Piper, late September 1919",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}

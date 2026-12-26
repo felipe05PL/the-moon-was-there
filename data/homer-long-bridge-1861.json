@@ -1,0 +1,108 @@
+{
+ "id": "homer-long-bridge-1861",
+ "title": "The Advance Guard Crossing the Long Bridge over the Potomac, at 2 a.m. on May 24, 1861",
+ "artist": "Winslow Homer",
+ "artist_dates": "1836-1910",
+ "year_text": "1861",
+ "museum": "Cleveland Museum of Art",
+ "inventory": "1942.1244",
+ "page_url": "https://clevelandart.org/art/1942.1244",
+ "image": {
+  "page": "https://clevelandart.org/art/1942.1244",
+  "licence": "CC0",
+  "credit": "Cleveland Museum of Art"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1861-05-24",
+ "headline": "Two in the morning, under a full Moon",
+ "summary": "Virginia had just voted to leave the Union. A few hours later the first Northern troops marched out of Washington and over the Long Bridge to occupy the other bank. The caption gives the hour, two in the morning, and Homer lit the scene with a perfect full Moon. He was right. It had become exactly full at one o'clock, an hour before they crossed. At two it stood 20 degrees up in the south-west, over the river and a little to the left of the line of the bridge. That is the side where he put it.",
+ "real_sky": {
+  "ut": "1861-05-24T07:08Z",
+  "lat": 38.8815,
+  "lon": -77.0345,
+  "az": 218,
+  "alt": 14,
+  "fov": 60,
+  "ground": "sea",
+  "caption": "The Moon over the Potomac at two in the morning on 24 May 1861, full, as seen from the Washington end of the bridge."
+ },
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "The Washington end of the Long Bridge, looking towards Virginia",
+  "country": "United States",
+  "observer": {
+   "lat": 38.8815,
+   "lon": -77.0345
+  },
+  "certainty": "probable",
+  "how_identified": "Named in the caption. The troops march away from us, so the far bank is Virginia. Today's 14th Street bridges stand in about the same place.",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Long_Bridge_(Potomac_River)",
+    "what_it_supports": "Where the bridge was",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   1107
+  ],
+  "target": {
+   "x": 464,
+   "y": 395
+  },
+  "how": "Direction not measured. We only compare the Moon with the line of the bridge."
+ },
+ "clues_title": "What agrees",
+ "clues": [
+  {
+   "text": "The caption gives the day and the hour: \"at 2 a.m. on May 24, 1861\".",
+   "source": "https://clevelandart.org/art/1942.1244"
+  },
+  {
+   "text": "The Moon became full at 12:58 in the morning, Washington local time.",
+   "source": "Our computation"
+  },
+  {
+   "text": "At two o'clock it was 20 degrees up, at 210 degrees. The bridge ran towards 225 degrees, so the Moon stood to the left of its far end.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Modern histories of that night also mention bright moonlight.",
+   "source": "https://civilwarmonths.com/2026/05/24/federals-capture-alexandria/"
+  }
+ ],
+ "weak_points": [
+  "Homer may not have been there. He could have worked from reports, and the reports spoke of the Moon.",
+  "The Moon in the print is larger and lower than the real one.",
+  "We took the bridge's direction from its approximate ends on a modern map."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "https://clevelandart.org/art/1942.1244",
+   "what_it_supports": "Title, date, hour, image",
+   "seen": "record"
+  },
+  {
+   "url": "https://civilwarmonths.com/2026/05/24/federals-capture-alexandria/",
+   "what_it_supports": "Crossing at 2 a.m., moonlight",
+   "seen": "page"
+  },
+  {
+   "url": "https://warfarehistorynetwork.com/article/confederate-occupied-territory-alexandria-virginia/",
+   "what_it_supports": "Moonlight",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}
