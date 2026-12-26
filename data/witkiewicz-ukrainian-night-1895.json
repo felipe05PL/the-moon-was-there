@@ -1,0 +1,77 @@
+{
+ "id": "witkiewicz-ukrainian-night-1895",
+ "title": "Ukrainian Night",
+ "artist": "Stanisław Witkiewicz",
+ "artist_dates": "1851-1915",
+ "year_text": "19 July 1895",
+ "museum": "National Museum in Krakow",
+ "page_url": "https://zbiory.mnk.pl/en/catalog/366109",
+ "image": {
+  "page": "https://zbiory.mnk.pl/en/catalog/366109",
+  "licence": "Public domain",
+  "credit": "National Museum in Krakow"
+ },
+ "category": "undatable",
+ "verdict": "The stars are not a real sky",
+ "summary": "A few lit cottages lie under a sky full of stars. One tight group of dots looks just like the Pleiades, so we tested the rest. With that group fixed, we tried every hour of the night and every scale against the real sky. The best fit explains four bright stars out of seven. The same dots shuffled at random do just as well more than half of the time.",
+ "why_undatable": "The painted stars do not match the real sky. The date he wrote, with the name of Zakopane, is when he signed the canvas, far from Ukraine.",
+ "sky": {
+  "body": "stars",
+  "phase": "",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Not named; the canvas is signed in Zakopane",
+  "country": "Ukraine",
+  "observer": {
+   "lat": 49.0,
+   "lon": 31.0
+  },
+  "certainty": "weak",
+  "how_identified": "Only the title. The point on the map is the middle of the country, an assumption.",
+  "sources": [
+   {
+    "url": "https://zbiory.mnk.pl/en/catalog/366109",
+    "what_it_supports": "Title and signature"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1024,
+   513
+  ],
+  "target": {
+   "x": 361,
+   "y": 50
+  },
+  "horizon_y": 193,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null
+ },
+ "clues_title": "What we tried",
+ "clues": [
+  {
+   "text": "We measured the 41 brightest dots. The group near the left would be the Pleiades, low in the sky.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Of 120 shuffled skies, 67 matched the real stars as well as his does.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The museum image is small. Fainter painted stars may be lost in the weave of the canvas."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://zbiory.mnk.pl/en/catalog/366109",
+   "what_it_supports": "Title, signature 'Zakopane / 19 lipca 1895', image in the public domain"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}

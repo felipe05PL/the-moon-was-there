@@ -1,0 +1,93 @@
+{
+ "id": "marszewski-muran-sunrise-1867",
+ "title": "Mount Murań in the Tatras at Sunrise",
+ "artist": "Józef Marszewski",
+ "artist_dates": "about 1827-1883",
+ "year_text": "1867",
+ "museum": "National Museum in Krakow",
+ "page_url": "https://zbiory.mnk.pl/en/catalog/431724",
+ "image": {
+  "page": "https://zbiory.mnk.pl/en/catalog/431724",
+  "licence": "Public domain",
+  "credit": "National Museum in Krakow"
+ },
+ "category": "impossible",
+ "date": null,
+ "headline": "A sunrise lit from the wrong side",
+ "summary": "A herdsman watches his cattle while the first light touches the cliffs of Mount Murań, in what is now Slovakia. We laid the painted peak over the real terrain. It fits only from the west, in the valley near Javorina, so the painter looks east. In the grazing months the Sun rises on the left of that view, or behind the mountain itself. On this canvas the light comes from the right.",
+ "sky": {
+  "body": "sun",
+  "phase": "",
+  "light": "sunrise",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Valley near Tatranská Javorina, about 2 km west of Murań",
+  "country": "Slovakia",
+  "observer": {
+   "lat": 49.25207,
+   "lon": 20.15126
+  },
+  "certainty": "probable",
+  "how_identified": "We compared the outline with the real terrain from 84 points all around the mountain, then from 196 points to the west. The ten best points (r² 0.96 to 0.98) all lie between west and north-west, 1.75 to 3 km from the summit.",
+  "sources": [
+   {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "what_it_supports": "Terrain heights"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   803,
+   1024
+  ],
+  "target": {
+   "x": 455,
+   "y": 250
+  },
+  "azimuth": 95,
+  "azimuth_err": 12,
+  "how": "Direction of the summit from the viewpoints that fit."
+ },
+ "diagram": {
+  "caption": "Filled: the real mountain from the best viewpoint. Dashed: his outline, whose heights are about twice too tall; we corrected for that. Yellow: the rising Sun, with a disc where it first clears the ridge."
+ },
+ "clues_title": "Why it cannot be a summer sunrise",
+ "clues": [
+  {
+   "text": "From this valley the Sun first clears the ridge at 67 degrees on 21 June and at 90 degrees on 20 August. Both are left of the summit, inside the picture or beyond its left edge.",
+   "source": "Our computation"
+  },
+  {
+   "text": "It only appears beyond the right edge of the picture from the middle of October. The cattle are still grazing on green grass.",
+   "source": "Our computation"
+  },
+  {
+   "text": "An evening does not help. In summer the Sun sets behind the painter and would light the whole face of the mountain.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The painter visited the Tatras in 1865 and 1866, before he signed this canvas in 1867.",
+   "source": "https://en.wikipedia.org/wiki/J%C3%B3zef_Marszewski"
+  }
+ ],
+ "weak_points": [
+  "The Sun is outside the picture. We judge its direction from the lit cliffs and the yellow sky at lower right.",
+  "He may have finished the light in the studio, for effect.",
+  "The spot is good to about a kilometre, and the direction to about 12 degrees."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://zbiory.mnk.pl/en/catalog/431724",
+   "what_it_supports": "Title, signature and date 1867, image in the public domain"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/J%C3%B3zef_Marszewski",
+   "what_it_supports": "His journeys to the Tatras"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}

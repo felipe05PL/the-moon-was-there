@@ -1,0 +1,99 @@
+{
+ "id": "chelmonski-morning-star-1891",
+ "title": "Morning Star (Jutrzenka)",
+ "artist": "Józef Chełmoński",
+ "artist_dates": "1849-1914",
+ "year_text": "1891",
+ "museum": "National Museum in Krakow",
+ "page_url": "https://zbiory.mnk.pl/en/catalog/371922",
+ "image": {
+  "page": "https://zbiory.mnk.pl/en/catalog/371922",
+  "licence": "Public domain",
+  "credit": "National Museum in Krakow"
+ },
+ "category": "event",
+ "conf_fixed": "approximate",
+ "date": "1891-08-02",
+ "headline": "Venus at dawn, between 13 March and 28 August 1891",
+ "summary": "An empty road, a line of forest, and one bright point in the pink of the dawn. The title names it: the morning star, which is Venus. Venus was the morning star for only part of 1891. And only for part of that time was it as low as this when the sky was already so bright.",
+ "real_sky": {
+  "ut": "1891-08-02T02:23Z",
+  "lat": 52.03,
+  "lon": 20.58,
+  "az": 60,
+  "alt": 4,
+  "fov": 50,
+  "ground": "land",
+  "caption": "One of the mornings that fit: 2 August 1891, 37 minutes before sunrise. The brightest part of the sky is a little to the left of Venus, as he painted it."
+ },
+ "sky": {
+  "body": "venus",
+  "phase": null,
+  "light": "dawn",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Open country in Mazovia, probably near his house at Kuklówka",
+  "country": "Poland",
+  "observer": {
+   "lat": 52.03,
+   "lon": 20.58
+  },
+  "certainty": "possible",
+  "assumption": true,
+  "how_identified": "The museum only says Poland. We used Kuklówka, where he lived. Anywhere else in central Poland gives almost the same dates.",
+  "sources": [
+   {
+    "url": "https://zbiory.mnk.pl/en/catalog/371922",
+    "what_it_supports": "Title, signature 'Jozef Chełmoński 1891', image in the public domain"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1024,
+   640
+  ],
+  "target": {
+   "x": 584,
+   "y": 319
+  },
+  "horizon_y": 375,
+  "altitude": 3.5,
+  "altitude_err": 1.5,
+  "how": "The star is a little above the trees. For a normal width of view that makes 2 to 5 degrees above the horizon."
+ },
+ "clues_title": "How the dates come out",
+ "clues": [
+  {
+   "text": "Venus became the morning star in December 1890 and was lost in the Sun's light by September 1891.",
+   "source": "Our computation"
+  },
+  {
+   "text": "In January and February it was already high by the time the sky turned pink. So the winter does not fit, and the grass in the picture is green.",
+   "source": "Our computation"
+  },
+  {
+   "text": "From 13 March to 28 August 1891 there was a moment on every clear morning when Venus was that low and the sky that bright.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The palest part of the painted glow is just left of the star. In spring the Sun came up 30 to 40 degrees to the left of Venus, and in late July and August only 5 to 14. That points to summer, but the paint may have changed with age.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "We take the star for Venus because of the title. In Polish the word can also mean the dawn itself. Jupiter was in the morning sky too, but farther right and fainter.",
+  "The height depends on how wide his view was, which we can only guess.",
+  "He may have painted it from memory in the studio. In that case the date is only that of the year."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://zbiory.mnk.pl/en/catalog/371922",
+   "what_it_supports": "Title, signature 'Jozef Chełmoński 1891', image in the public domain"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}

@@ -1,0 +1,90 @@
+{
+ "id": "mroczkowski-village-comet-1880",
+ "title": "Part of a Village at Night: the Comet",
+ "artist": "Aleksander Mroczkowski",
+ "artist_dates": "1850-1927",
+ "year_text": "1880",
+ "museum": "National Museum in Warsaw",
+ "inventory": "211672",
+ "page_url": "https://cyfrowe.mnw.art.pl/en/catalog/445603",
+ "image": {
+  "page": "https://cyfrowe.mnw.art.pl/en/catalog/445603",
+  "licence": "Public domain",
+  "credit": "National Museum in Warsaw"
+ },
+ "category": "impossible",
+ "date": null,
+ "headline": "A comet with its tail the wrong way",
+ "summary": "A woman stops on the path and points at a comet above a thatched cottage. The hollyhocks are in flower, so it is summer. A comet's tail always points away from the Sun, and at night the Sun is below the horizon. The tail should therefore rise from the head. Here it sinks towards the ground.",
+ "sky": {
+  "body": "comet",
+  "phase": "",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Not named; a village in the former Polish lands",
+  "country": "Poland",
+  "observer": {
+   "lat": 52.0,
+   "lon": 20.0
+  },
+  "certainty": "weak",
+  "how_identified": "Only the cottage and the clothes. The point on the map is an assumption.",
+  "sources": [
+   {
+    "url": "https://cyfrowe.mnw.art.pl/en/catalog/445603",
+    "what_it_supports": "Title and date"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   958,
+   475
+  ],
+  "target": {
+   "x": 818,
+   "y": 75
+  },
+  "horizon_y": 314,
+  "azimuth": null,
+  "azimuth_err": null,
+  "how": null
+ },
+ "diagram": {
+  "caption": "The tail of a comet is blown away from the Sun. At night that means upwards, for any comet that is not on the opposite side of the sky."
+ },
+ "clues_title": "Why it cannot be a real comet",
+ "clues": [
+  {
+   "text": "A tail that points down like this needs a comet at least 125 degrees from the Sun, almost opposite to it. Seen from the Earth, the tail would then lie behind the head and hardly show.",
+   "source": "Our computation"
+  },
+  {
+   "text": "No bright comet fits a summer night of 1880 either. The great comet of that year came in winter and belonged to the southern sky.",
+   "source": "https://en.wikipedia.org/wiki/Great_comet"
+  },
+  {
+   "text": "He may have remembered Coggia's comet of July 1874. The next one, Tebbutt's, came in the summer of 1881, after the date in the catalogue.",
+   "source": "https://en.wikipedia.org/wiki/Great_comet"
+  }
+ ],
+ "weak_points": [
+  "The museum gives 1880. We could not read a date on the canvas in the small image.",
+  "It could be a shooting star, whose trail may point anywhere. The museum's title says comet."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://cyfrowe.mnw.art.pl/en/catalog/445603",
+   "what_it_supports": "Title, date 1880, image in the public domain"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Great_comet",
+   "what_it_supports": "Bright comets of 1874, 1880 and 1881"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}
