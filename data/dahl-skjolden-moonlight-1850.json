@@ -1,0 +1,116 @@
+{
+ "id": "dahl-skjolden-moonlight-1850",
+ "title": "Skjolden by Moonlight",
+ "original_title": "Skjolden i måneskinn",
+ "artist": "Johan Christian Dahl",
+ "artist_dates": "1788-1857",
+ "year_text": "1850",
+ "museum": "Nasjonalmuseet, Oslo",
+ "inventory": "NG.K&H.B.02847",
+ "page_url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.02847",
+ "image": {
+  "page": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.02847",
+  "licence": "CC BY 4.0",
+  "credit": "Nasjonalmuseet, Oslo / Dag Andre Ivarsøy"
+ },
+ "category": "impossible",
+ "date": "1826-08-10",
+ "headline": "A Moon he did not see there in 1826",
+ "summary": "Dahl signed this watercolour in 1850. He was in Norway that summer, but his route ran further south, and nothing in it touches Skjolden. The visit we know of came 24 years earlier, from 8 to 13 August 1826. The mountains are right: they match the real ones from the village, looking down the fjord. The Moon is not. On those nights it crept along the southern horizon. The best it managed was a half Moon on the 10th, at dusk, little more than a degree above the mountains. The bright one high over the fjord was probably added later, at his table.",
+ "diagram": {
+  "caption": "Above, the mountains as he painted them. Below, the real ones from Skjolden, with the path of the Moon on 10 August 1826, the best of the six nights. Heights from open terrain data."
+ },
+ "sky": {
+  "body": "moon",
+  "phase": "behind cloud",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Skjolden, at the head of the Lustrafjord",
+  "country": "Norway",
+  "observer": {
+   "lat": 61.497,
+   "lon": 7.605
+  },
+  "certainty": "probable",
+  "how_identified": "Named by the museum. The painted skyline was compared with the real terrain from 63 points around the village. The best fit is at the head of the fjord.",
+  "sources": [
+   {
+    "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.02847",
+    "what_it_supports": "Place, date",
+    "seen": "page"
+   },
+   {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "what_it_supports": "Heights of the mountains",
+    "seen": "data"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   1212
+  ],
+  "target": {
+   "x": 600,
+   "y": 348
+  },
+  "azimuth": 219,
+  "azimuth_err": 6,
+  "altitude": 18,
+  "altitude_err": 7,
+  "how": "From the skyline: every point of the painted ridge against the real one."
+ },
+ "window": {
+  "start": "1826-08-08",
+  "end": "1826-08-13",
+  "why": "Dahl's excursion to the Fortun valley, which opens at Skjolden.",
+  "sources": [
+   {
+    "url": "https://snl.no/Johan_Christian_Dahls_reiser",
+    "what_it_supports": "8 to 13 August 1826; route of 1850"
+   }
+  ]
+ },
+ "clues_title": "Six nights in August",
+ "clues": [
+  {
+   "text": "In 1826 he stayed on the Lustrafjord from 30 July to 14 August, with an excursion to the Fortun valley from the 8th to the 13th.",
+   "source": "https://snl.no/Johan_Christian_Dahls_reiser"
+  },
+  {
+   "text": "In 1850 he went from Christiania through Valdres to the pass of Filefjell, and on by Lærdal and Voss to Bergen and back.",
+   "source": "https://snl.no/Johan_Christian_Dahls_reiser"
+  },
+  {
+   "text": "We followed the Moon every five minutes on each night of the excursion, in every direction, against the real skyline. It cleared the mountains only on the 10th, by 1.3 degrees.",
+   "source": "https://registry.opendata.aws/terrain-tiles/"
+  },
+  {
+   "text": "On his journey of 1839 he was also near, at Solvorn and in Jostedal from 29 July to 2 August. The Moon then crossed this part of the sky only after sunrise.",
+   "source": "https://snl.no/Johan_Christian_Dahls_reiser"
+  }
+ ],
+ "weak_points": [
+  "He may have made a side trip in 1850 that the published route leaves out. On 23 and 24 August and on 19 and 20 September a bright Moon did stand there.",
+  "The Moon is partly hidden by a cloud, so its phase cannot be read.",
+  "He painted the mountains well, but the Moon's height depends on how much he stretched them."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.K_H.B.02847",
+   "what_it_supports": "Title, date, place, image",
+   "seen": "page"
+  },
+  {
+   "url": "https://snl.no/Johan_Christian_Dahls_reiser",
+   "what_it_supports": "Dahl's journeys",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}

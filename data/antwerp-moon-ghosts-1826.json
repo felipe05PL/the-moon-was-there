@@ -1,0 +1,105 @@
+{
+ "id": "antwerp-moon-ghosts-1826",
+ "title": "The Moonlight Ghosts of Antwerp",
+ "original_title": "Antwerpensche Maan-spokery",
+ "artist": "Unknown artist, printed by Burggraaff, Brussels",
+ "artist_dates": "",
+ "year_text": "1826",
+ "museum": "Rijksmuseum, Amsterdam",
+ "inventory": "RP-P-OB-87.484",
+ "page_url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-87.484",
+ "image": {
+  "page": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-87.484",
+  "licence": "Public domain",
+  "credit": "Rijksmuseum, Amsterdam"
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "date": "1826-06-19",
+ "headline": "The ghosts were the full Moon",
+ "summary": "At about nine in the evening of 19 June 1826 a thousand people pushed towards the Protestant church of Antwerp to see the ghosts inside. The police sent them home, once they had shown what the ghosts were: moonlight on candlesticks that had just been scoured. It is a good story, and the sky backs the police. The Moon had risen about an hour before and stood low in the south-east, low enough to shine straight in through a window. And it was no ordinary Moon. It became exactly full that same night, at a quarter past eleven.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "The former convent church of the Annunciates, Lange Winkelstraat, Antwerp",
+  "country": "Belgium",
+  "observer": {
+   "lat": 51.2237,
+   "lon": 4.4122
+  },
+  "certainty": "probable",
+  "how_identified": "The caption says only \"the Protestant church\". The Protestants of Antwerp had used the old convent church in Lange Winkelstraat since 1821.",
+  "sources": [
+   {
+    "url": "https://www.agvespa.be/print/pdf/node/5301",
+    "what_it_supports": "Protestant church in Lange Winkelstraat, dedicated on 1 July 1821",
+    "seen": "page"
+   },
+   {
+    "url": "https://www.openstreetmap.org/",
+    "what_it_supports": "Position of the church",
+    "seen": "map"
+   }
+  ]
+ },
+ "real_sky": {
+  "ut": "1826-06-19T20:42Z",
+  "lat": 51.2237,
+  "lon": 4.4122,
+  "az": 149,
+  "alt": 16,
+  "fov": 60,
+  "ground": "town",
+  "caption": "The Moon over Antwerp at nine in the evening on 19 June 1826, full and low in the south-east."
+ },
+ "view": {
+  "size": [
+   1155,
+   853
+  ],
+  "target": {
+   "x": 217,
+   "y": 101
+  },
+  "how": "Direction not measured."
+ },
+ "clues_title": "Checking the police report",
+ "clues": [
+  {
+   "text": "Caption, as we read it: \"Den 19en Juny 1826, omtrent 9 uren des avonds, was er voor de protestansche Kerk, een oploop van omtrent 1000 menschen om de spoken te zien ... de spoken niets anders waren dan het uitwerksel van den manenschyn op de juist geschuurde Kandelaren\".",
+   "source": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-87.484"
+  },
+  {
+   "text": "At nine, local time, the Moon was 7 degrees up in the south-east. The Sun had set about three quarters of an hour earlier.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Full Moon came at 11:13 pm, Antwerp local time.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "We do not know who made the print, or whether they were there. We found no newspaper report of that evening.",
+  "The Moon in the print hangs to the left of the church. If this is the view from Lange Winkelstraat, the real one was on the right.",
+  "We cannot check the weather."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-P-OB-87.484",
+   "what_it_supports": "Title, date, caption, image",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.agvespa.be/print/pdf/node/5301",
+   "what_it_supports": "History of the church",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}
