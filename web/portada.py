@@ -8,7 +8,9 @@ FOUND = [  # case, what the record said, what the sky adds, one line of evidence
  ("drachmann-skagen-1907", "18 January 1907", "10 January 1907", "On the 18th the Moon was lit on the other side. A crack in the paint had turned a 0 into an 8."),
  ("andriessen-comet-1807", "19 November, some year from 1805 to 1808", "9 November 1807", "The caption mentions a comet and \"45th week\". The museum had read a scraped corner of the frame as a 1."),
  ("doomer-comet-alkmaar-1680", "January 1681", "Between 22 and 28 December 1680", "Only in Christmas week was the comet that low, with a thin Moon to its left."),
- ("schouman-comet-1769", "August or September 1769", "29 August to 5 September 1769", "The comet stood just below the Pleiades on those eight nights only, if the knot of stars is the Pleiades."),
+ ("van-veen-comet-beverwijk-1680", "22 December 1680, half past four, says the caption", "The comet was there, at that hour and in that place", "The comet stood 4 degrees up between Velsen and Wijk aan Zee, just as the caption says."),
+ ("antwerp-moon-ghosts-1826", "Ghosts in a church, said a thousand people", "Moonlight, said the police, and the sky backs them", "The full Moon had just risen in the south-east, low enough to shine in through a window."),
+ ("ekman-altenahr-moonlight-1854", "\"7 October\", with no year", "7 October 1854", "In 1855 there was no Moon that evening. In 1854 it was almost full and up all night."),
  ("locher-midsummer-1887", "Midsummer Eve, 1882 or 1887", "23 June 1887", "In 1882 the Moon was half lit that evening. In 1887 it was the thin crescent he painted.")]
 def hero(C):
     h = J("web/hero.json"); c = next((c for c in C if h and c["id"] == h["id"]), None)

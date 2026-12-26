@@ -1,0 +1,113 @@
+{
+ "id": "ekman-altenahr-moonlight-1854",
+ "title": "Altenahr Castle by Moonlight",
+ "original_title": "Burg von Altenahr bei Mondschein",
+ "artist": "Anders Ekman",
+ "artist_dates": "1833-1855",
+ "year_text": "1854-1855 in the record",
+ "museum": "Ateneum, Finnish National Gallery, Helsinki",
+ "inventory": "A II 985:178",
+ "page_url": "https://kokoelma.kansallisgalleria.fi/en/object/403199",
+ "image": {
+  "local": "datos/img/casos/ekman-altenahr-moonlight-1854.jpg",
+  "page": "https://kokoelma.kansallisgalleria.fi/en/object/403199",
+  "licence": "CC0",
+  "credit": "Finnish National Gallery / Lauri Asanti"
+ },
+ "category": "event",
+ "conf_fixed": "probable",
+ "date": "1854-10-07",
+ "headline": "He wrote the day. The Moon adds the year.",
+ "summary": "In the corner of this small drawing Ekman wrote where he was and when: \"Altenahr Castle by moonlight, 7 Octob.\" He left out the year, and the museum can only say 1854 or 1855. The Moon settles it. On 7 October 1854 it rose just after dark, 97% lit, and stayed up until morning. On 7 October 1855 there was no Moon at all until almost three, and then only a thin sliver. So this is the autumn of 1854, when Ekman, aged 21, was a new student in Düsseldorf. He died of tuberculosis there little more than a year later.",
+ "real_sky": {
+  "ut": "1854-10-07T19:32Z",
+  "lat": 50.518,
+  "lon": 6.987,
+  "az": 94,
+  "alt": 14,
+  "fov": 60,
+  "ground": "land",
+  "caption": "The Moon over Altenahr at eight in the evening on 7 October 1854, 97% lit."
+ },
+ "sky": {
+  "body": "moon",
+  "phase": "behind trees",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Altenahr, in the valley of the Ahr",
+  "country": "Germany",
+  "observer": {
+   "lat": 50.518,
+   "lon": 6.987
+  },
+  "certainty": "sure",
+  "how_identified": "Written on the sheet. The ruin on its rock is Are Castle, above the village.",
+  "sources": [
+   {
+    "url": "https://kokoelma.kansallisgalleria.fi/en/object/403199",
+    "what_it_supports": "Title, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   1002
+  ],
+  "target": {
+   "x": 976,
+   "y": 421
+  },
+  "how": "Direction not measured. The brightest patch of sky is behind the trees."
+ },
+ "clues_title": "Four nights to choose from",
+ "clues": [
+  {
+   "text": "Inscription in pencil, as we read it: \"Burg von Altenahr bei Mondschein d 7 Octob.\" The month was corrected. Under the O there is an S: he first wrote \"Sept.\" and then changed it.",
+   "source": "https://kokoelma.kansallisgalleria.fi/en/object/403199"
+  },
+  {
+   "text": "7 October 1854: the Moon was up from just after six in the evening until morning, 97% lit.",
+   "source": "Our computation"
+  },
+  {
+   "text": "7 October 1855: the Moon rose at about three in the morning, 8% lit. Not enough to draw by.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The month he crossed out gives the same year. On 7 September 1854 the Moon was full. On 7 September 1855 it was a thin crescent before dawn.",
+   "source": "Our computation"
+  },
+  {
+   "text": "He studied in Copenhagen in 1853 and 1854, and in Düsseldorf in 1854 and 1855. Altenahr is about 80 kilometres south of Düsseldorf.",
+   "source": "https://de.wikipedia.org/wiki/Karl_Anders_Ekman"
+  }
+ ],
+ "weak_points": [
+  "We take \"Octob.\" as his final word. If the correction ran the other way, the night is 7 September 1854.",
+  "He may have finished the wash indoors, from a sketch made that night.",
+  "The year depends on the museum's own range, 1854 to 1855. He was in Copenhagen before that."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "https://kokoelma.kansallisgalleria.fi/en/object/403199",
+   "what_it_supports": "Title, date range, inscription, his dates, image",
+   "seen": "page"
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Karl_Anders_Ekman",
+   "what_it_supports": "Studies in Düsseldorf in 1854 and 1855",
+   "seen": "page"
+  },
+  {
+   "url": "https://sv.wikipedia.org/wiki/Anders_Ekman",
+   "what_it_supports": "Studies in Copenhagen in 1853 and 1854, death from tuberculosis",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "AI"
+}
