@@ -1,0 +1,99 @@
+{
+ "id": "andriessen-comet-1807",
+ "title": "The Weesp Boat Pulling In at the Buiten Amstel",
+ "original_title": "'t Aankomen der weesper schuit aan de Buiten Amstel",
+ "artist": "Christiaan Andriessen",
+ "artist_dates": "1775-1846",
+ "year_text": "1805-1808 in the record",
+ "museum": "Rijksmuseum, Amsterdam",
+ "inventory": "RP-T-1911-77",
+ "page_url": "https://www.rijksmuseum.nl/en/collection/RP-T-1911-77",
+ "image": {
+  "page": "https://www.rijksmuseum.nl/en/collection/RP-T-1911-77",
+  "licence": "Public domain",
+  "credit": "Rijksmuseum, Amsterdam"
+ },
+ "category": "event",
+ "conf_fixed": "probable",
+ "date": "1807-11-09",
+ "headline": "9 November 1807, not the 19th",
+ "summary": "Andriessen kept a diary in drawings. On this sheet a boatman points up, and the caption explains why: \"there I see the comet! but very faint\". The museum's record says 19 November, some year between 1805 and 1808. Enlarged, the \"1\" looks like the left edge of the black frame, scraped down the middle: the caption says \"9 Nov.\" and, at the other end, \"45th week\". A bright comet hung over Europe in the autumn of 1807, and in that year week 45, counted from the first Monday, begins on Monday 9 November. The sky agrees. At seven that evening the comet stood in the west, over the far bank, with the Moon to the left. On the 19th the Moon had not even risen.",
+ "diagram": {
+  "caption": "Top: the sky over the far bank of the Amstel on 9 November 1807 at 7 pm, Amsterdam local time. The tail is drawn 5 degrees long, only to show its direction. Comet orbit from NASA's Jet Propulsion Laboratory. Bottom: two details of the caption, enlarged. We take the scraped bar on the left for the edge of the frame, like the one that closes it on the right."
+ },
+ "sky": {
+  "body": "comet",
+  "phase": "-",
+  "light": "night",
+  "other_bodies": [
+   "the Moon"
+  ]
+ },
+ "site": {
+  "place": "Landing stage of the Weesp boat on the Weesperzijde, Amsterdam",
+  "country": "Netherlands",
+  "observer": {
+   "lat": 52.359,
+   "lon": 4.9065
+  },
+  "certainty": "probable",
+  "how_identified": "The caption says Buiten Amstel. Another sheet of the diary shows the landing stage of the same boat on the Weesperzijde, the east bank, so he was looking west across the river.",
+  "sources": [
+   {
+    "url": "https://www.rijksmuseum.nl/en/collection/KOG-ZG-3-253",
+    "what_it_supports": "Where the Weesp boat landed",
+    "seen": "record"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   1114
+  ],
+  "target": {
+   "x": 786,
+   "y": 67
+  },
+  "how": "Direction taken from the bank of the river, not measured."
+ },
+ "clues_title": "What fixes the night",
+ "clues": [
+  {
+   "text": "Caption, as we read it: \"9 Nov. 't aankomen der weesper schuit aan de Buiten Amstel. 7 uuren daar, daar zie ik de Comeet! maar zeer flaauw\", and in a corner \"45e week\".",
+   "source": "https://www.rijksmuseum.nl/en/collection/RP-T-1911-77"
+  },
+  {
+   "text": "The Great Comet of 1807 could be seen with the naked eye from September to December.",
+   "source": "https://en.wikipedia.org/wiki/Great_Comet_of_1807"
+  },
+  {
+   "text": "Counted from the first Monday, 9 November falls in week 45 in 1807 and 1808 only. In 1807 it was a Monday, the first day of that week. 19 November is never in week 45.",
+   "source": "Our computation"
+  },
+  {
+   "text": "At 7 pm on the 9th the comet was in the west, 37 degrees up, and the Moon in the south, 35 degrees up. On the 19th the Moon was below the horizon until about eight and rose in the north-east, behind him.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The Moon he drew is a thin crescent. The real one was three-quarters lit. The right side is lit, as it should be.",
+  "Moon and comet were 111 degrees apart along the horizon, too far for one view. He must have brought them closer.",
+  "He tilted the tail about 30 degrees to the left. The real one stood upright.",
+  "The hour could be a 7 or an 8. The date does not depend on it.",
+  "The museum, which has the sheet itself, reads 19."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "https://www.rijksmuseum.nl/en/collection/RP-T-1911-77",
+   "what_it_supports": "Title, inscription, image",
+   "seen": "page"
+  }
+ ],
+ "notes_log": [
+  "2026-12-26: found by a search of the Rijksmuseum's open data; caption enlarged from the museum's own image."
+ ],
+ "researched_by": "AI",
+ "res": null
+}

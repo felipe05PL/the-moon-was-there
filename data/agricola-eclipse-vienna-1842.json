@@ -1,0 +1,96 @@
+{
+ "category": "event",
+ "date": "1842-07-08",
+ "sky": {
+  "body": "sun",
+  "phase": "-",
+  "light": "total eclipse",
+  "other_bodies": []
+ },
+ "researched_by": "AI",
+ "clues_title": "What fixes the day",
+ "museum": "Wien Museum, Vienna",
+ "year_text": "1842",
+ "id": "agricola-eclipse-vienna-1842",
+ "conf_fixed": "confirmed",
+ "title": "Solar Eclipse on 8 July 1842",
+ "artist": "Karl Joseph Aloys Agricola",
+ "artist_dates": "1779-1852",
+ "inventory": "97738",
+ "page_url": "https://sammlung.wienmuseum.at/en/object/166545-sonnenfinsternis-am-8-juli-1842/",
+ "image": {
+  "page": "https://sammlung.wienmuseum.at/en/object/166545-sonnenfinsternis-am-8-juli-1842/",
+  "licence": "CC BY 4.0",
+  "credit": "Karl Agricola, Wien Museum inv. 97738. Photo: Wien Museum, cropped"
+ },
+ "headline": "The black Sun over a back yard",
+ "real_sky": {
+  "ut": "1842-07-08T05:44Z",
+  "lat": 48.2115,
+  "lon": 16.3805,
+  "az": 82,
+  "alt": 14,
+  "fov": 60,
+  "ground": "town",
+  "caption": "The real sky over Vienna at the middle of totality: ten to seven in the morning, local mean time. The black Sun stood 24 degrees up, a little north of east."
+ },
+ "summary": "No crowd and no famous view, only the roofs of a Viennese courtyard, a violet sky and the hidden Sun. Agricola signed the sheet and wrote the day: 8 July 1842. Pink tongues stand out around the disc. They look like prominences, the glowing gas at the edge of the Sun, which Francis Baily watched from Italy that same morning. The sky agrees with the date, and it could have given it alone: this was the only total eclipse over Vienna in the painter's whole life.",
+ "site": {
+  "place": "A courtyard in Vienna",
+  "country": "Austria",
+  "observer": {
+   "lat": 48.2085,
+   "lon": 16.3731
+  },
+  "certainty": "probable",
+  "how_identified": "Agricola lived in Vienna, and the city lay in the path of the shadow. We have not found the courtyard; the map marks the centre of the city.",
+  "sources": [
+   {
+    "url": "https://sammlung.wienmuseum.at/en/object/166545-sonnenfinsternis-am-8-juli-1842/",
+    "what_it_supports": "Title, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   728,
+   922
+  ],
+  "target": {
+   "x": 443,
+   "y": 208
+  },
+  "how": "Direction and scale not measured, because we do not know the courtyard."
+ },
+ "clues": [
+  {
+   "text": "Inscription: \"C. Agricola p. d. 8t. Juli 1842\".",
+   "source": "https://sammlung.wienmuseum.at/en/object/166545-sonnenfinsternis-am-8-juli-1842/"
+  },
+  {
+   "text": "Between 1779 and 1852, the lives of both painters, the Sun was totally eclipsed in Vienna only once: on 8 July 1842.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Vienna was dark from 6:49 to 6:51 local mean time. The Sun was 24 degrees up, a little north of east.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Francis Baily observed the corona and the prominences of this eclipse from Italy.",
+   "source": "https://en.wikipedia.org/wiki/Solar_eclipse_of_July_8,_1842"
+  }
+ ],
+ "weak_points": [
+  "Without the courtyard we cannot check the direction or the height of the Sun.",
+  "Agricola may have worked it up later from memory. The pink tongues are much too large."
+ ],
+ "sources": [
+  {
+   "url": "https://sammlung.wienmuseum.at/en/object/166545-sonnenfinsternis-am-8-juli-1842/",
+   "what_it_supports": "Title, inscription, collection, image",
+   "seen": "page"
+  }
+ ],
+ "res": null
+}
