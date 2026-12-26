@@ -1,0 +1,104 @@
+{
+ "id": "bartlett-taj-mahal-twilight-1914",
+ "title": "Taj Mahal, Twilight",
+ "artist": "Charles William Bartlett",
+ "artist_dates": "1860-1940",
+ "year_text": "1916, from sketches of 1914-15",
+ "museum": "Minneapolis Institute of Art",
+ "page_url": "https://collections.artsmia.org/art/37797",
+ "image": {
+  "page": "https://collections.artsmia.org/art/37797",
+  "licence": "Public domain",
+  "credit": "Minneapolis Institute of Art"
+ },
+ "category": "event",
+ "conf_fixed": "shortlist",
+ "date": "1914-03-11",
+ "headline": "11 March 1914, or two evenings in 1915",
+ "real_sky": {
+  "ut": "1914-03-11T12:58Z",
+  "lat": 27.1753,
+  "lon": 78.0368,
+  "az": 84,
+  "alt": 10,
+  "fov": 34,
+  "ground": "land",
+  "caption": "The sky over the Yamuna on 11 March 1914, a few minutes after sunset. The Moon is 99% lit."
+ },
+ "summary": "Bartlett and his wife spent more than a year in India and passed through Agra twice. In his sketchbook, next to this view, he wrote that the Moon was full. The dome and the minarets show where he stood: west of the Taj, by the river, looking east. A full Moon hangs there at dusk only a few evenings a year.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "dusk",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Bank of the Yamuna, 350 to 900 metres west of the Taj Mahal",
+  "country": "India",
+  "observer": {
+   "lat": 27.1753,
+   "lon": 78.0368
+  },
+  "certainty": "probable",
+  "how_identified": "We compared the spacing of the dome, three minarets and the corner tower with the map. Every spot that fits lies to the west.",
+  "sources": [
+   {
+    "url": "https://www.openstreetmap.org/#map=16/27.1751/78.0390",
+    "what_it_supports": "Position of the dome, the minarets and the towers"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   730,
+   506
+  ],
+  "target": {
+   "x": 209,
+   "y": 68
+  },
+  "horizon_y": 291,
+  "azimuth": 81,
+  "azimuth_err": 9,
+  "altitude": 10,
+  "altitude_err": 4,
+  "how": "Left of the dome. The spots that fit give 77 to 85 degrees; we allowed 4 more on each side."
+ },
+ "clues_title": "Which evening could it be?",
+ "clues": [
+  {
+   "text": "The Bartletts were in Agra in March 1914. In that month only the 11th fits: the Moon stood at 86 to 89 degrees and 8 to 14 degrees high, around sunset.",
+   "source": "Our computation"
+  },
+  {
+   "text": "They came back in 1915, in a month we do not know. That year 1 March and 23 September fit.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Four more evenings of 1914 fit: 10 February, 4 October, and 1 and 2 November. We know of no visit to Agra on those dates.",
+   "source": "Our computation"
+  },
+  {
+   "text": "His sketchbook study of this view has the note that the Moon is full.",
+   "source": "https://easternimp.blogspot.com/2015/12/charles-w-bartlett-and-taj-mahal.html"
+  }
+ ],
+ "weak_points": [
+  "The travel dates come from one specialist blog, which does not name its source for them.",
+  "He made the print years after the sketch, in Japan. The museum gives 1916; the blog gives about 1920.",
+  "The Moon is drawn about four times too large, so he may have moved it too."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collections.artsmia.org/art/37797",
+   "what_it_supports": "Title, date 1916, image in the public domain"
+  },
+  {
+   "url": "https://easternimp.blogspot.com/2015/12/charles-w-bartlett-and-taj-mahal.html",
+   "what_it_supports": "The two visits to Agra and the note in the sketchbook"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}
