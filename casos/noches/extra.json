@@ -1,0 +1,158 @@
+[
+ {
+  "event": "richmond-1811",
+  "name": "Fire at the Richmond Theatre",
+  "date": "1811-12-26",
+  "dates": [
+   "1811-12-26"
+  ],
+  "date_original": null,
+  "place": "Richmond, Virginia",
+  "lat": 37.5415,
+  "lon": -77.4295,
+  "hours": [
+   "22:00",
+   "26:00"
+  ],
+  "hours_certainty": "guess",
+  "story": "A chandelier was hoisted with its flame still lit, and the scenery caught fire. The audience had come for a pantomime, the day after Christmas.",
+  "testimony": null,
+  "weather": null,
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Richmond_Theatre_fire",
+    "supports": "date, cause"
+   }
+  ],
+  "real_phase": 147.9,
+  "real_text": "waxing gibbous, 92% lit; up from 14:41 to 04:48",
+  "real_up_hours": 4.2,
+  "real_alt": 67.3,
+  "paintings": [
+   {
+    "id": "tanner-richmond-1811",
+    "title": "The Burning of the Theatre in Richmond, Virginia",
+    "artist": "Benjamin Tanner",
+    "year": 1812,
+    "museum": "National Gallery of Art, Washington",
+    "page": "https://www.nga.gov/artworks/183271",
+    "painted_text": "No Moon in the picture",
+    "local_image": "datos/img/casos/o-richmond-1811.jpg",
+    "licence": "CC0",
+    "verdict": "no moon painted",
+    "kind": null,
+    "side": null,
+    "scene": "night",
+    "old": true,
+    "commons_file": null
+   }
+  ]
+ },
+ {
+  "event": "swallow-1845",
+  "name": "Loss of the steamboat Swallow",
+  "date": "1845-04-07",
+  "dates": [
+   "1845-04-07"
+  ],
+  "date_original": null,
+  "place": "The Hudson at Athens, New York",
+  "lat": 42.262,
+  "lon": -73.8,
+  "hours": [
+   "20:00",
+   "23:00"
+  ],
+  "hours_certainty": "guess",
+  "story": "On her way from Albany to New York the steamboat hit a rock, took fire and broke in two.",
+  "testimony": null,
+  "weather": null,
+  "sources": [
+   {
+    "url": "https://www.nga.gov/artworks/169537",
+    "supports": "date, place, story: the caption of the print"
+   }
+  ],
+  "real_phase": 14.8,
+  "real_text": "new, 2% lit; below the horizon during the scene",
+  "real_up_hours": 0.0,
+  "real_alt": null,
+  "paintings": [
+   {
+    "id": "currier-swallow-1845",
+    "title": "Loss of the Steamboat Swallow",
+    "artist": "Nathaniel Currier",
+    "year": 1845,
+    "museum": "National Gallery of Art, Washington",
+    "page": "https://www.nga.gov/artworks/169537",
+    "painted_text": "No Moon, a black sky",
+    "local_image": "datos/img/casos/o-swallow-1845.jpg",
+    "licence": "CC0",
+    "verdict": "no moon painted",
+    "kind": null,
+    "side": null,
+    "scene": "night",
+    "old": true,
+    "commons_file": null
+   }
+  ]
+ },
+ {
+  "event": "long-bridge-1861",
+  "name": "Union troops cross the Potomac",
+  "date": "1861-05-24",
+  "dates": [
+   "1861-05-24"
+  ],
+  "date_original": null,
+  "place": "Long Bridge, Washington",
+  "lat": 38.8815,
+  "lon": -77.0345,
+  "hours": [
+   "25:00",
+   "27:00"
+  ],
+  "hours_certainty": "source",
+  "story": "Hours after Virginia voted to leave the Union, the first Northern troops crossed the river from Washington.",
+  "testimony": {
+   "source": "https://civilwarmonths.com/2026/05/24/federals-capture-alexandria/",
+   "text": "bright moon"
+  },
+  "weather": null,
+  "sources": [
+   {
+    "url": "https://civilwarmonths.com/2026/05/24/federals-capture-alexandria/",
+    "supports": "day, hour"
+   },
+   {
+    "url": "https://warfarehistorynetwork.com/article/confederate-occupied-territory-alexandria-virginia/",
+    "supports": "moonlight"
+   }
+  ],
+  "real_phase": 180.9,
+  "real_text": "full, 100% lit; up from 19:02 to 04:36",
+  "real_up_hours": 2.0,
+  "real_alt": 22.3,
+  "paintings": [
+   {
+    "id": "homer-long-bridge-1861-n",
+    "title": "The Advance Guard Crossing the Long Bridge",
+    "artist": "Winslow Homer",
+    "year": 1861,
+    "museum": "Cleveland Museum of Art",
+    "page": "https://clevelandart.org/art/1942.1244",
+    "painted_text": "A complete round Moon, left of the bridge",
+    "local_image": "datos/img/casos/homer-long-bridge-1861.jpg",
+    "licence": "CC0",
+    "verdict": "agrees",
+    "failed": [],
+    "easy": 0.27,
+    "kind": "round",
+    "side": null,
+    "scene": "night",
+    "old": true,
+    "commons_file": null
+   }
+  ]
+ }
+]

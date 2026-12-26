@@ -99,3 +99,5 @@ picture{display:contents}.case-grid img{height:auto;width:100%}
 .cut .work:nth-child(n+13),.cut.c8 .work:nth-child(n+9){display:none}.more{margin:34px 0 0}.more button{font:500 16px/1 var(--sans);color:var(--card-ink);background:var(--ink);border:0;border-radius:99px;padding:15px 22px;cursor:pointer}.more button:hover{background:var(--moon)}
 @media(max-width:640px){.stage{height:62svh}.opening-text{margin-top:-120px}.month{grid-template-columns:repeat(11,1fr)}.month{margin-bottom:26px}.opening .scrub{margin-top:6px}}
 @media(prefers-reduced-motion:reduce){.n,.tiles a{transition:none!important}}
+
+.pairs{list-style:none;padding:0;margin:30px 0 22px;display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:26px 18px}.pairs a{display:grid;gap:7px;text-decoration:none;color:inherit}.pairs a:hover b{text-decoration:underline}.pairs .mp{display:flex;gap:10px;align-items:center;min-height:46px}.pairs .phase{width:44px;height:44px}.pairs .noglyph{font-size:.74rem;line-height:1.15;width:62px}.pairs .small{color:var(--muted,#a9b8c2);line-height:1.35}

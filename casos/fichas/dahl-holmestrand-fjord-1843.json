@@ -1,0 +1,93 @@
+{
+ "id": "dahl-holmestrand-fjord-1843",
+ "title": "Fjord near Holmestrand",
+ "artist": "Johan Christian Dahl",
+ "artist_dates": "1788-1857",
+ "year_text": "1843",
+ "museum": "Alte Nationalgalerie, Berlin",
+ "inventory": "FNG 117/05",
+ "page_url": "https://id.smb.museum/object/965623",
+ "image": {
+  "local": "datos/img/casos/dahl-holmestrand-fjord-1843.jpg",
+  "page": "https://id.smb.museum/object/965623",
+  "licence": "Public domain",
+  "credit": "Staatliche Museen zu Berlin, Alte Nationalgalerie / Andres Kilger"
+ },
+ "category": "impossible",
+ "date": "1834-10-01",
+ "headline": "The day he drew this fjord, there was almost no Moon",
+ "summary": "The museum in Berlin traces this painting to a study that Dahl signed at Holmestrand on 1 October 1834. The shores may come from that day, but the Moon does not. The real one was a thin sliver, new the following night. It rose before the Sun and spent the day beside it. No broad disc came up out of the fjord that night. Dahl added it in 1843, nine years later.",
+ "real_sky": {
+  "ut": "1834-10-01T05:00Z",
+  "lat": 59.49,
+  "lon": 10.33,
+  "az": 98,
+  "alt": 14,
+  "fov": 60,
+  "ground": "sea",
+  "caption": "The Moon over the fjord before sunrise on 1 October 1834: a thin sliver, 5% lit."
+ },
+ "sky": {
+  "body": "moon",
+  "phase": "half risen",
+  "light": "twilight",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Holmestrand, on the Oslofjord",
+  "country": "Norway",
+  "observer": {
+   "lat": 59.49,
+   "lon": 10.33
+  },
+  "certainty": "probable",
+  "how_identified": "Named by the museum. The exact spot was not measured.",
+  "sources": [
+   {
+    "url": "https://id.smb.museum/object/965623",
+    "what_it_supports": "Place, study of 1 October 1834, drawing of 1843",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1200,
+   889
+  ],
+  "target": {
+   "x": 364,
+   "y": 516
+  },
+  "how": "Direction not measured."
+ },
+ "clues_title": "What the date says",
+ "clues": [
+  {
+   "text": "The study is inscribed \"Ved Holmestrand d 1st. Octbr. 1834 Dahl\". It is now in Bergen.",
+   "source": "https://id.smb.museum/object/965623"
+  },
+  {
+   "text": "The Moon was 5% lit that morning and new the following night.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Dahl painted the picture in 1843, after a careful drawing of the same year.",
+   "source": "https://id.smb.museum/object/965623"
+  }
+ ],
+ "weak_points": [
+  "We have not seen the study in Bergen. It may show no Moon at all.",
+  "The museum calls the half disc on the horizon the Moon. If it were the Sun, this page would be wrong.",
+  "Dahl went back to Norway in 1839 and could have remembered a full Moon from then."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "https://id.smb.museum/object/965623",
+   "what_it_supports": "Title, year, study, drawing, image",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "AI"
+}
