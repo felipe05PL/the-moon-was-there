@@ -1,0 +1,121 @@
+{
+ "id": "turner-modern-rome-campo-vaccino",
+ "title": "Modern Rome – Campo Vaccino",
+ "artist": "Joseph Mallord William Turner",
+ "artist_dates": "1775-1851",
+ "year_text": "1839",
+ "museum": "J. Paul Getty Museum, Los Angeles",
+ "inventory": "2011.6",
+ "page_url": "https://www.getty.edu/art/collection/object/103QTP",
+ "image": {
+  "page": "https://www.getty.edu/art/collection/object/103QTP",
+  "licence": "CC0",
+  "credit": "J. Paul Getty Museum, Open Content Program"
+ },
+ "category": "event",
+ "conf_fixed": "shortlist",
+ "date": "1828-10-20",
+ "headline": "An October Moon: 20 October 1828 or 2 October 1819",
+ "summary": "Turner painted this in London in 1839, ten years after he last saw Rome. With it he printed lines by Byron: the Moon is up, and yet it is not night, and the Sun still disputes the day with her. We asked if he could ever have seen that. The Moon stands just left of the Colosseum, near east-southeast. A full Moon comes up there at sunset only from mid-March to early May and from late August to early November. Turner was in Rome twice, both times in autumn. Of the 13 evenings when a nearly full Moon was at that height at sunset during his stays, two put it in the right place.",
+ "real_sky": {
+  "ut": "1828-10-20T15:50Z",
+  "lat": 41.893,
+  "lon": 12.4834,
+  "az": 117,
+  "alt": 12,
+  "fov": 88,
+  "ground": "city",
+  "caption": "The sky over the Forum on 20 October 1828, about an hour before dark. The Moon is 93% lit and the Sun is still 5 degrees up, behind the painter."
+ },
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "sunset",
+  "other_bodies": [
+   "sun"
+  ]
+ },
+ "site": {
+  "place": "The Capitoline Hill, looking over the Forum to the Colosseum",
+  "country": "Italy",
+  "observer": {
+   "lat": 41.893,
+   "lon": 12.4834
+  },
+  "certainty": "probable",
+  "how_identified": "From eleven monuments in the picture. No single spot shows them all as he drew them, so he joined at least two views.",
+  "sources": [
+   {
+    "url": "https://www.getty.edu/art/collection/object/103QTP",
+    "what_it_supports": "Title, date, image",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   1600,
+   1196
+  ],
+  "target": {
+   "x": 535,
+   "y": 331
+  },
+  "azimuth": 102,
+  "azimuth_err": 6,
+  "altitude": 9,
+  "how": "Between the Basilica of Maxentius and the left edge of the Colosseum. Depending on the spot, that is 95 to 109 degrees; we used 102, give or take 6. Height above the horizon 9 degrees, give or take 4."
+ },
+ "clues_title": "Which evening could it be?",
+ "clues": [
+  {
+   "text": "20 October 1828: Moon at 98 to 102 degrees, 93% lit, with the Sun still 2 to 7 degrees above the horizon. This is Byron's hour exactly.",
+   "source": "Our computation"
+  },
+  {
+   "text": "On 13 October 1828 Turner wrote to a friend from Rome. He stayed until about 3 January 1829.",
+   "source": "https://www.tate.org.uk/art/research-publications/jmw-turner/second-italian-tour-r1210657"
+  },
+  {
+   "text": "2 October 1819: Moon at 100 to 101 degrees, 99% lit, just after sunset. Turner reached Rome at the beginning of that month, but we do not know the day.",
+   "source": "https://www.tate.org.uk/art/research-publications/jmw-turner/first-italian-tour-r1132344"
+  },
+  {
+   "text": "In late November and December the full Moon rises much farther left, towards the dome of Santi Luca e Martina.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "He painted it in London, from sketches and memory. Two chances in 13 is not proof that he remembered a real evening.",
+  "The view joins more than one spot, so the direction is good to a few degrees only.",
+  "The margins were set first, but we settled on 102 degrees after a first look at the dates. Any other choice between 95 and 109 still gives evenings in October."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "https://www.getty.edu/art/collection/object/103QTP",
+   "what_it_supports": "Title, date, image",
+   "seen": "record"
+  },
+  {
+   "url": "https://artsandculture.google.com/asset/modern-rome-campo-vaccino-joseph-mallord-william-turner/vAEtuewGQu2rRw",
+   "what_it_supports": "Byron's lines, the rising Moon and the setting Sun",
+   "seen": "search result"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/first-italian-tour-r1132344",
+   "what_it_supports": "Arrival in Rome at the beginning of October 1819, departure in mid-December",
+   "seen": "page"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/second-italian-tour-r1210657",
+   "what_it_supports": "In Rome by 13 October 1828, left about 3 January 1829",
+   "seen": "page"
+  }
+ ],
+ "margin_changes": [
+  "The direction was first tried at 98 to 112 degrees, then set to 102 give or take 6 when more monuments were measured."
+ ],
+ "researched_by": "AI",
+ "res": null
+}

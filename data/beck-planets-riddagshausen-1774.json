@@ -1,0 +1,105 @@
+{
+ "id": "beck-planets-riddagshausen-1774",
+ "title": "View of Riddagshausen Abbey, with the planets on 8 May 1774",
+ "artist": "Anton August Beck",
+ "artist_dates": "1713-1787",
+ "year_text": "1774",
+ "museum": "Herzog Anton Ulrich-Museum, Brunswick",
+ "inventory": "AABeck AB 3.40",
+ "page_url": "http://kk.haum-bs.de/?id=a-a-beck-ab3-0040",
+ "image": {
+  "page": "http://kk.haum-bs.de/?id=a-a-beck-ab3-0040",
+  "note": "No freely licensed picture found, so none is shown here."
+ },
+ "category": "event",
+ "conf_fixed": "confirmed",
+ "verdict": "Printed date, and the planets agree",
+ "date": "1774-05-08",
+ "headline": "Four planets where he put them, and one Moon on the wrong side",
+ "summary": "On 8 May 1774 the Moon and four planets rose together just before the Sun. In Friesland a pastor had warned that they would collide and knock the Earth out of its orbit. In Brunswick, Beck engraved a cheerful crowd on a hill, with a telescope, and put the sky above them like a chart: planet symbols, the ecliptic and degrees along the horizon. We checked it against the real sky. The four planets are all within 1.9 degrees. The Moon is six degrees too high. Its place fits almost perfectly if someone put it north of the ecliptic when it was south by the same amount: one wrong sign.",
+ "diagram": {
+  "caption": "Sunrise over Brunswick on 8 May 1774. The dashed line is the ecliptic. Beck drew the Moon above it; the real one was below."
+ },
+ "sky": {
+  "body": "planets",
+  "phase": "waning crescent",
+  "light": "dawn",
+  "other_bodies": [
+   "Mercury",
+   "Venus",
+   "Mars",
+   "Jupiter"
+  ]
+ },
+ "site": {
+  "place": "The Nussberg, a hill with a quarry near Brunswick, looking east over Riddagshausen",
+  "country": "Germany",
+  "observer": {
+   "lat": 52.272,
+   "lon": 10.575
+  },
+  "certainty": "certain",
+  "how_identified": "Named in the caption.",
+  "sources": [
+   {
+    "url": "http://kk.haum-bs.de/?id=a-a-beck-ab3-0040",
+    "what_it_supports": "Captions, place, date, image",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   2000,
+   1579
+  ],
+  "how": "From the print's own scale: marks for due east and every ten degrees along the horizon."
+ },
+ "clues_title": "The chart against the sky",
+ "clues": [
+  {
+   "text": "The ribbon says it shows five planets, counting the Moon as one, on 8 May 1774 at sunrise, for a latitude of 52 degrees.",
+   "source": "http://kk.haum-bs.de/?id=a-a-beck-ab3-0040"
+  },
+  {
+   "text": "Jupiter is off by 1.9 degrees, Mars by 1.8, Mercury by 1.5 and Venus by 1.7, nearly all in the same direction. So most of that error is in the drawing of the horizon.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The Moon was 2.4 degrees south of the ecliptic. If we put it 2.4 degrees north instead, and shift it like the planets, it falls 0.5 degrees from Beck's crescent.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Hardly any of this could be seen. When the Sun came up only Venus stood clear of its glare. The crowd is looking at a calculation.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The four planets are enough to find the day. Of all the sunrises between 1701 and 1799, those of 8 and 9 May 1774 fit their places best.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The same prediction is often given as the reason why Eise Eisinga built his planetarium in Franeker, which still runs. Recent research doubts it, because he seems to have started before the pastor's book came out.",
+   "source": "https://en.wikipedia.org/wiki/Eise_Eisinga"
+  }
+ ],
+ "weak_points": [
+  "We looked for a reason only after we saw that the Moon was wrong. The wrong sign is the simplest one that fits, but we have no document that shows it.",
+  "Beck may have lifted the Moon to keep it clear of Mercury.",
+  "The museum's photograph is not free to copy, so we show our own chart and link to the print."
+ ],
+ "already_dated": [],
+ "sources": [
+  {
+   "url": "http://kk.haum-bs.de/?id=a-a-beck-ab3-0040",
+   "what_it_supports": "The print and its captions",
+   "seen": "page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Eise_Eisinga",
+   "what_it_supports": "The prediction of 1774 and the planetarium",
+   "seen": "page"
+  }
+ ],
+ "researched_by": "AI",
+ "res": null
+}
