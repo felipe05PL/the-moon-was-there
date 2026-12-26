@@ -1,0 +1,92 @@
+{
+ "category": "event",
+ "date": "1842-07-08",
+ "sky": {
+  "body": "sun",
+  "phase": "-",
+  "light": "total eclipse",
+  "other_bodies": []
+ },
+ "researched_by": "AI",
+ "clues_title": "What fixes the day",
+ "museum": "Wien Museum, Vienna",
+ "year_text": "1842",
+ "id": "schoeller-eclipse-biberbastei-1842",
+ "conf_fixed": "confirmed",
+ "title": "The Total Solar Eclipse of 8 July 1842, from C. Ott's Coffee House on the Biberbastei",
+ "artist": "Johann Christian Schoeller",
+ "artist_dates": "1782-1851",
+ "inventory": "75716",
+ "page_url": "https://sammlung.wienmuseum.at/en/object/558586-die-totale-sonnenfinsterniss-vom-8-july-1842-um-655-m-frueh-in-wien-auf-der-biberbastey-von-c-otts-caffehaus/",
+ "image": {
+  "local": "datos/img/casos/schoeller-eclipse-biberbastei-1842.jpg",
+  "page": "https://sammlung.wienmuseum.at/en/object/558586-die-totale-sonnenfinsterniss-vom-8-july-1842-um-655-m-frueh-in-wien-auf-der-biberbastey-von-c-otts-caffehaus/",
+  "licence": "CC0",
+  "credit": "Wien Museum, cropped"
+ },
+ "headline": "Five minutes to seven, by the coffee-house clock",
+ "real_sky": {
+  "ut": "1842-07-08T05:44Z",
+  "lat": 48.2115,
+  "lon": 16.3805,
+  "az": 82,
+  "alt": 14,
+  "fov": 60,
+  "ground": "town",
+  "caption": "The real sky over Vienna at the middle of totality: ten to seven in the morning, local mean time. The black Sun stood 24 degrees up, a little north of east."
+ },
+ "summary": "Half of Vienna seems to have gone up to the bastion. A boy crouches on the grass, a dog barks, and nearly everyone else points at the sky. Schoeller wrote the day, the hour and the spot under the picture: 8 July 1842, 6:55 in the morning, the Biberbastei, from C. Ott's coffee house. By our computation the dark lasted from 6:49 to 6:51. His clock was about five minutes fast, or he rounded.",
+ "site": {
+  "place": "Biberbastei, Vienna",
+  "country": "Austria",
+  "observer": {
+   "lat": 48.2115,
+   "lon": 16.3805
+  },
+  "certainty": "sure",
+  "how_identified": "Written by the painter under the picture. The bastion is gone; we used the middle of the street that keeps its name.",
+  "sources": [
+   {
+    "url": "https://sammlung.wienmuseum.at/en/object/558586-die-totale-sonnenfinsterniss-vom-8-july-1842-um-655-m-frueh-in-wien-auf-der-biberbastey-von-c-otts-caffehaus/",
+    "what_it_supports": "Title, inscription",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   754,
+   600
+  ],
+  "target": {
+   "x": 377,
+   "y": 132
+  },
+  "how": "Direction not measured. We have not identified the church or the chimneys on the horizon."
+ },
+ "clues": [
+  {
+   "text": "Inscription: \"Die totale Sonnenfinsterniss vom 8 July 1842 um 6.55 M. früh in Wien auf der Biberbastey von C. Ott's Cafféhaus\".",
+   "source": "https://sammlung.wienmuseum.at/en/object/558586-die-totale-sonnenfinsterniss-vom-8-july-1842-um-655-m-frueh-in-wien-auf-der-biberbastey-von-c-otts-caffehaus/"
+  },
+  {
+   "text": "Vienna was dark from 6:49 to 6:51 local mean time. The Sun was 24 degrees up, a little north of east.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Between 1779 and 1852, the lives of both painters, the Sun was totally eclipsed in Vienna only once: on 8 July 1842.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The hour is four to six minutes later than the real one in local mean time, and nine to eleven later in sundial time.",
+  "We could not check the direction. The Sun hangs in the centre, over a church tower, where a painter would like to have it."
+ ],
+ "sources": [
+  {
+   "url": "https://sammlung.wienmuseum.at/en/object/558586-die-totale-sonnenfinsterniss-vom-8-july-1842-um-655-m-frueh-in-wien-auf-der-biberbastey-von-c-otts-caffehaus/",
+   "what_it_supports": "Title, inscription, collection, image",
+   "seen": "page"
+  }
+ ]
+}

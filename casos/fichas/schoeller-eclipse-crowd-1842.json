@@ -1,0 +1,96 @@
+{
+ "category": "event",
+ "date": "1842-07-08",
+ "sky": {
+  "body": "sun",
+  "phase": "-",
+  "light": "total eclipse",
+  "other_bodies": []
+ },
+ "researched_by": "AI",
+ "clues_title": "What fixes the day",
+ "museum": "Wien Museum, Vienna",
+ "year_text": "1842",
+ "id": "schoeller-eclipse-crowd-1842",
+ "conf_fixed": "reported",
+ "title": "Solar Eclipse, 8 July 1842",
+ "artist": "Johann Christian Schoeller",
+ "artist_dates": "1782-1851",
+ "inventory": "65303",
+ "page_url": "https://sammlung.wienmuseum.at/en/object/418541-sonnenfinsternis-8-juli-1842/",
+ "already_dated": {
+  "by": "The Wien Museum",
+  "result": "8 July 1842, in the title",
+  "source": "https://sammlung.wienmuseum.at/en/object/418541-sonnenfinsternis-8-juli-1842/"
+ },
+ "image": {
+  "local": "datos/img/casos/schoeller-eclipse-crowd-1842.jpg",
+  "page": "https://sammlung.wienmuseum.at/en/object/418541-sonnenfinsternis-8-juli-1842/",
+  "licence": "CC0",
+  "credit": "Wien Museum, cropped"
+ },
+ "headline": "The same crowd, without the caption",
+ "real_sky": {
+  "ut": "1842-07-08T05:44Z",
+  "lat": 48.2115,
+  "lon": 16.3805,
+  "az": 82,
+  "alt": 14,
+  "fov": 60,
+  "ground": "town",
+  "caption": "The real sky over Vienna at the middle of totality: ten to seven in the morning, local mean time. The black Sun stood 24 degrees up, a little north of east."
+ },
+ "summary": "Schoeller painted the eclipse at least twice. This version has the same chimneys, the same church tower and the same pointing crowd as the one he labelled \"Biberbastey\", so it must be the same bastion. The museum's date is right, and there is no other choice: Vienna had only one total eclipse in his lifetime.",
+ "site": {
+  "place": "Biberbastei, Vienna",
+  "country": "Austria",
+  "observer": {
+   "lat": 48.2115,
+   "lon": 16.3805
+  },
+  "certainty": "probable",
+  "how_identified": "Same skyline as his labelled version in the same museum.",
+  "sources": [
+   {
+    "url": "https://sammlung.wienmuseum.at/en/object/558586-die-totale-sonnenfinsterniss-vom-8-july-1842-um-655-m-frueh-in-wien-auf-der-biberbastey-von-c-otts-caffehaus/",
+    "what_it_supports": "The labelled version",
+    "seen": "page"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   676,
+   487
+  ],
+  "target": {
+   "x": 335,
+   "y": 60
+  },
+  "how": "Direction not measured."
+ },
+ "clues": [
+  {
+   "text": "Between 1779 and 1852, the lives of both painters, the Sun was totally eclipsed in Vienna only once: on 8 July 1842.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Vienna was dark from 6:49 to 6:51 local mean time. The Sun was 24 degrees up, a little north of east.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The labelled version gives the place and the hour.",
+   "source": "https://sammlung.wienmuseum.at/en/object/558586-die-totale-sonnenfinsterniss-vom-8-july-1842-um-655-m-frueh-in-wien-auf-der-biberbastey-von-c-otts-caffehaus/"
+  }
+ ],
+ "weak_points": [
+  "The Sun is higher here than in the other version, so at least one of them is not to scale."
+ ],
+ "sources": [
+  {
+   "url": "https://sammlung.wienmuseum.at/en/object/418541-sonnenfinsternis-8-juli-1842/",
+   "what_it_supports": "Title, collection, image",
+   "seen": "page"
+  }
+ ]
+}
