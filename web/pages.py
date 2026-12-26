@@ -173,9 +173,9 @@ def ephemeral():
     def row(w):
         im = picture("e-" + w["img"], f"datos/img/casos/{w['img']}.jpg", w.get("wikidata")); ch = (R / f"casos/diagramas/ef-{w.get('id')}.svg"); href = f'cases/{w["case"]}.html' if w.get("case") else ""
         t = f'<h3>{f"<a href={chr(34)}{href}{chr(34)}>" if href else ""}{E(w["head"])}{"</a>" if href else ""}</h3><p class="by"><i>{E(w["title"])}</i>, {E(w["by"])}, {E(w["year"])}{". " + E(w["museum"]) if w["museum"] else ""}</p><p>{E(w["text"])}</p>'
-        if ch.exists(): t += f'<figure class="chart">{ch.read_text()}<figcaption>{E(w["caption"])}</figcaption></figure>'
-        links = [f'<a href="{href}">See the full case</a>'] if href else [f'<a href="{E(w["page"])}" rel="noopener">Image, public domain</a>'] + [f'<a href="{E(u)}" rel="noopener">{E(n)}</a>' for n, u in w["sources"]]
-        pic = img(im, w["title"] + " by " + w["by"], "(max-width:899px) 94vw, 560px") if im else ""
+        fig = f'<figure class="chart">{ch.read_text()}<figcaption>{E(w["caption"])}</figcaption></figure>' if ch.exists() else ""; t += fig if im else ""
+        links = [f'<a href="{href}">See the full case</a>'] if href else [f'<a href="{E(w["page"])}" rel="noopener">{"Image, public domain" if im else "See it at the museum"}</a>'] + [f'<a href="{E(u)}" rel="noopener">{E(n)}</a>' for n, u in w["sources"]]
+        pic = img(im, w["title"] + " by " + w["by"], "(max-width:899px) 94vw, 560px") if im else fig
         return f'<article class="eph"><div class="epic">{f"<a href={chr(34)}{href}{chr(34)}>{pic}</a>" if href else pic}</div><div>{t}<p class="small links">{" ".join(links)}</p></div></article>'
     W = J("casos/efemerides.json", []); C, S_ = [row(w) for w in W if w["kind"] == "comet"], [row(w) for w in W if w["kind"] == "eclipse"]
     page("eclipses-and-comets.html", f"Eclipses and comets | {NAME}", f'<section style="padding-bottom:0"><div class="wrap"><h1>Eclipses and comets</h1><p class="lede" style="margin:22px 0 0">The Moon comes back every month. Most towns wait centuries for a total eclipse, and a great comet looks different every night. When a painter shows one, the sky leaves very few dates to choose from.</p></div></section><section id="comets"><div class="wrap"><h2>Comets</h2>{"".join(C)}</div></section><section class="band" id="eclipses"><div class="wrap"><h2>Eclipses</h2>{"".join(S_)}</div></section>', "Painted comets and eclipses, checked against the real sky.", "eph")

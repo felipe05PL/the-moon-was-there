@@ -1,0 +1,83 @@
+{
+ "artist": "Joseph Mallord William Turner",
+ "artist_dates": "1775-1851",
+ "museum": "Tate, London",
+ "id": "turner-regensburg-crescent-1840",
+ "title": "The Stone Bridge at Regensburg",
+ "year_text": "1840",
+ "page_url": "https://www.tate.org.uk/art/artworks/D36151",
+ "image": {
+  "local": null,
+  "page": "https://www.tate.org.uk/art/artworks/D36151",
+  "licence": null,
+  "credit": null
+ },
+ "category": "impossible",
+ "date": null,
+ "verdict": "Not the Moon of that journey",
+ "headline": "A thin crescent in a week of full Moon",
+ "summary": "On his way home from Venice Turner filled sheet after sheet with this stretch of the Danube. Over this one he hung a thin new Moon. But he passed here between 10 and 17 September 1840, and those nights had a full Moon, or nearly. The crescent is an ornament: he added it, or remembered it from another evening.",
+ "sky": {
+  "body": "moon",
+  "phase": "waxing crescent",
+  "light": "dusk",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Regensburg, looking south-west over the Danube",
+  "country": "Germany",
+  "observer": {
+   "lat": 49.0225,
+   "lon": 12.0975
+  },
+  "certainty": "probable",
+  "how_identified": "Tate identifies the view.",
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/artworks/D36151",
+    "what_it_supports": "Title and image"
+   }
+  ]
+ },
+ "view": {
+  "size": null,
+  "azimuth": 225,
+  "azimuth_err": 35,
+  "how": "On the right, high above the bridge; a thin crescent lit below and to the right."
+ },
+ "diagram": {
+  "file": "casos/diagramas/turner-regensburg-crescent-1840.svg",
+  "caption": "The phase he painted, and the real one."
+ },
+ "clues_title": "Why it cannot be",
+ "clues": [
+  {
+   "text": "Tate thinks he was in Regensburg by 14 September, perhaps a day or two before.",
+   "source": "https://www.tate.org.uk/art/research-publications/jmw-turner/venice-passau-to-wurzburg-sketchbook-r1196064"
+  },
+  {
+   "text": "No evening between 10 and 17 September has a crescent anywhere in the sky. The real Moon was full on the 11th and still 60% lit on the 17th, and lit on the other side.",
+   "source": "Our computation"
+  },
+  {
+   "text": "The nearest thin evening crescents came around 29 August, when he was still in Venice, and around 27 September, after he had left Coburg.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The date of the sheet is Tate's. If he had made it on another journey, the Moon would be possible.",
+  "We measured the direction by eye from the title and the river. It does not matter here: that week no direction has a crescent."
+ ],
+ "sources": [
+  {
+   "url": "https://www.tate.org.uk/art/artworks/D36151",
+   "what_it_supports": "Title, date and image"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/tour-of-venice-austria-and-southern-germany-r1197096",
+   "what_it_supports": "Dates of the journey"
+  }
+ ],
+ "researched_by": "AI",
+ "already_dated": null
+}

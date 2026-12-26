@@ -1,0 +1,99 @@
+{
+ "artist": "Joseph Mallord William Turner",
+ "artist_dates": "1775-1851",
+ "museum": "Tate, London",
+ "id": "turner-campanile-moonlight-1840",
+ "title": "The Campanile of San Marco, Venice, from the Hotel Europa by Moonlight",
+ "year_text": "1840",
+ "page_url": "https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-the-campanile-of-san-marco-st-marks-venice-from-the-hotel-r1197022",
+ "image": {
+  "local": null,
+  "page": "https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-the-campanile-of-san-marco-st-marks-venice-from-the-hotel-r1197022",
+  "licence": null,
+  "credit": null
+ },
+ "category": "event",
+ "conf_fixed": "shortlist",
+ "date": "1840-08-23",
+ "headline": "Before dawn, on one of four nights: 22 to 25 August 1840",
+ "real_sky": {
+  "ut": "1840-08-23T00:30Z",
+  "lat": 45.4322,
+  "lon": 12.3364,
+  "az": 62,
+  "alt": 10,
+  "fov": 36,
+  "ground": "land",
+  "caption": "The sky to the right of the bell tower on 23 August 1840, a little after one in the morning. The Moon is 23% lit."
+ },
+ "summary": "Turner stayed two weeks in Venice, in a hotel facing the bell tower of San Marco. In this sketch the city is black, and beside the tower hangs a Moon shaped like a C. A Moon like that never appears in the evening. It rises after midnight, in the days before new Moon. So this is Turner awake in the small hours, and his stay allows only four nights.",
+ "sky": {
+  "body": "moon",
+  "phase": "waning crescent",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Hotel Europa (now Ca' Giustinian), Venice, looking north-east",
+  "country": "Italy",
+  "observer": {
+   "lat": 45.4322,
+   "lon": 12.3364
+  },
+  "certainty": "sure",
+  "how_identified": "Tate identifies the hotel from this and other views from the same windows. The bell tower stands about 280 metres to the north-east.",
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-the-campanile-of-san-marco-st-marks-venice-from-the-hotel-r1197022",
+    "what_it_supports": "The viewpoint and the waning crescent"
+   },
+   {
+    "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/tour-of-venice-austria-and-southern-germany-r1197096",
+    "what_it_supports": "Turner in Venice from 20 August to 3 September 1840"
+   }
+  ]
+ },
+ "view": {
+  "size": null,
+  "azimuth": 67,
+  "azimuth_err": 18,
+  "altitude": 11,
+  "altitude_err": 9,
+  "how": "The Moon is to the right of the bell tower and lower than its top, with the lit edge to the left."
+ },
+ "clues_title": "How two weeks became four nights",
+ "clues": [
+  {
+   "text": "Tate puts Turner in Venice between 20 August and 3 September 1840.",
+   "source": "https://www.tate.org.uk/art/research-publications/jmw-turner/tour-of-venice-austria-and-southern-germany-r1197096"
+  },
+  {
+   "text": "The tower stands at about 45 degrees, north-east. We allowed the Moon anywhere from 50 to 85 degrees and up to 20 degrees high, lit on the left.",
+   "source": "Our computation"
+  },
+  {
+   "text": "Four nights fit. On the first, the Moon came into place at about twenty past eleven on the evening of the 21st, 34% lit. On the last, at three in the morning of the 25th, it was only 6% lit.",
+   "source": "Our computation"
+  },
+  {
+   "text": "New Moon was on 27 August. For the rest of his stay the crescent was an evening one, in the west, lit on the right.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "Tate notes that nobody knows whether he coloured these sketches on the spot or later, in his room.",
+  "He drew the lit edge pointing 17 degrees below the horizontal. The real one pointed 35 to 64 degrees down, least on the first night."
+ ],
+ "sources": [
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-the-campanile-of-san-marco-st-marks-venice-from-the-hotel-r1197022",
+   "what_it_supports": "Catalogue entry, with the image"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/tour-of-venice-austria-and-southern-germany-r1197096",
+   "what_it_supports": "Dates of the journey"
+  }
+ ],
+ "researched_by": "AI",
+ "already_dated": null
+}

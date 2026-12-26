@@ -1,0 +1,99 @@
+{
+ "artist": "Joseph Mallord William Turner",
+ "artist_dates": "1775-1851",
+ "museum": "Tate, London",
+ "id": "turner-east-cowes-full-moon-1827",
+ "title": "East Cowes Castle from the West, by the Full Moon",
+ "year_text": "1827",
+ "page_url": "https://www.tate.org.uk/art/artworks/D20836",
+ "image": {
+  "local": null,
+  "page": "https://www.tate.org.uk/art/artworks/D20836",
+  "licence": null,
+  "credit": null
+ },
+ "category": "event",
+ "conf_fixed": "shortlist",
+ "date": "1827-08-07",
+ "headline": "A full Moon of early August or early September 1827",
+ "real_sky": {
+  "ut": "1827-08-07T20:50Z",
+  "lat": 50.7536,
+  "lon": -1.2866,
+  "az": 122,
+  "alt": 12,
+  "fov": 40,
+  "ground": "land",
+  "caption": "The sky east of the castle on 7 August 1827, before nine in the evening. The Moon is 99% lit."
+ },
+ "summary": "In the summer of 1827 Turner was the guest of the architect John Nash on the Isle of Wight. He wandered the park with blue paper, black ink and white chalk, and drew the castle behind the trees with a round Moon beside it. His stay ran from late July to early September. It holds two full Moons, so the list has two short stretches.",
+ "sky": {
+  "body": "moon",
+  "phase": "full",
+  "light": "night",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "The park of East Cowes Castle, west of the house",
+  "country": "United Kingdom",
+  "observer": {
+   "lat": 50.7536,
+   "lon": -1.2866
+  },
+  "certainty": "sure",
+  "how_identified": "Tate's title names the house and the side.",
+  "sources": [
+   {
+    "url": "https://www.tate.org.uk/art/artworks/D20836",
+    "what_it_supports": "Title and image"
+   },
+   {
+    "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/visit-to-the-isle-of-wight-and-the-1827-cowes-regatta-and-other-south-of-england-subjects-r1183233",
+    "what_it_supports": "The stay, late July to early September 1827"
+   }
+  ]
+ },
+ "view": {
+  "size": null,
+  "azimuth": 105,
+  "azimuth_err": 45,
+  "altitude": 22,
+  "altitude_err": 18,
+  "how": "To the right of the house, among the trees. The view is to the east, so we allowed 60 to 150 degrees."
+ },
+ "clues_title": "Two full Moons in one visit",
+ "clues": [
+  {
+   "text": "Tate places the visit from late July to early September. He drew the regatta races of 31 July to 2 August and of 13 to 17 August.",
+   "source": "https://www.tate.org.uk/art/research-publications/jmw-turner/visit-to-the-isle-of-wight-and-the-1827-cowes-regatta-and-other-south-of-england-subjects-r1183233"
+  },
+  {
+   "text": "Ten evenings fit: 5 to 9 August and 3 to 7 September, with the Moon at least 90% lit in the east.",
+   "source": "Our computation"
+  },
+  {
+   "text": "A full Moon appears in four more of these sketches, and a new crescent in three.",
+   "source": "https://www.tate.org.uk/art/research-publications/jmw-turner/the-house-and-grounds-at-east-cowes-castle-r1182665"
+  }
+ ],
+ "weak_points": [
+  "Tate itself asks whether these night scenes were seen, remembered or invented.",
+  "We do not know the day he left. If he had gone by 3 September, only August remains."
+ ],
+ "sources": [
+  {
+   "url": "https://www.tate.org.uk/art/artworks/D20836",
+   "what_it_supports": "Title, date and image"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/the-house-and-grounds-at-east-cowes-castle-r1182665",
+   "what_it_supports": "The group of moonlit sketches"
+  },
+  {
+   "url": "https://www.tate.org.uk/art/research-publications/jmw-turner/visit-to-the-isle-of-wight-and-the-1827-cowes-regatta-and-other-south-of-england-subjects-r1183233",
+   "what_it_supports": "Dates of the visit"
+  }
+ ],
+ "researched_by": "AI",
+ "already_dated": null
+}

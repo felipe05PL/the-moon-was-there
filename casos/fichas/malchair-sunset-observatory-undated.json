@@ -1,0 +1,82 @@
+{
+ "artist": "John Baptist Malchair",
+ "artist_dates": "1730-1812",
+ "museum": "Ashmolean Museum, Oxford",
+ "id": "malchair-sunset-observatory-undated",
+ "title": "The Sun Setting, from the Dining Parlour at the Observatory, Oxford",
+ "year_text": "undated; second half of the 18th century",
+ "page_url": "https://collections.ashmolean.org/object/89224",
+ "image": {
+  "local": null,
+  "page": "https://collections.ashmolean.org/object/89224",
+  "licence": null,
+  "credit": null
+ },
+ "category": "event",
+ "conf_fixed": "approximate",
+ "date": "1784-12-20",
+ "headline": "Close to a winter solstice: 10 December to 31 December",
+ "summary": "The museum gives this small drawing half a century, 1750 to 1799. But Malchair drew the same window twice, and the other sheet has a date: 20 December 1784. The same two trees stand on the hill in both. Between them the Sun has hardly moved. In a month it would have moved a long way, so this sunset also belongs to the days around the solstice, perhaps those of that same winter.",
+ "sky": {
+  "body": "sun",
+  "light": "sunset",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Professor Hornsby's dining parlour at the Radcliffe Observatory, Oxford, looking south-west",
+  "country": "United Kingdom",
+  "observer": {
+   "lat": 51.7612,
+   "lon": -1.2645
+  },
+  "certainty": "sure",
+  "how_identified": "Same room, same hills and same trees as the dated drawing.",
+  "sources": [
+   {
+    "url": "https://collections.ashmolean.org/object/89224",
+    "what_it_supports": "Title and image"
+   }
+  ]
+ },
+ "view": {
+  "size": null,
+  "azimuth": 229.0,
+  "azimuth_err": 0.7,
+  "how": "Measured against the two trees and compared with the dated drawing. The hills of this sheet fit the terrain (r² 0.95) and give the scale."
+ },
+ "diagram": {
+  "file": "casos/diagramas/malchair-sunset-observatory-undated.svg",
+  "caption": "The real hills from the Observatory. Yellow band: where this drawing puts the Sun, with our margin. The dots show the real sunsets of several days."
+ },
+ "clues_title": "Using one drawing to date the other",
+ "clues": [
+  {
+   "text": "In the dated drawing the Sun is 12% of the way from the small tree to the lone tree. In this one it is 16%.",
+   "source": "Our computation"
+  },
+  {
+   "text": "That gap is about 8.6 degrees wide, so the Sun set about a third of a degree further right. We allowed 0.7 degrees either way for the hand.",
+   "source": "Our computation"
+  },
+  {
+   "text": "That gives any day from 10 December to 31 December. By 25 November or 15 January the Sun set 5 degrees further right, past the middle of the gap.",
+   "source": "Our computation"
+  }
+ ],
+ "weak_points": [
+  "The year cannot be known. The Sun comes back to the same place every December.",
+  "It could be a copy of the other sheet, or the other way round. Then it would show the same day."
+ ],
+ "sources": [
+  {
+   "url": "https://collections.ashmolean.org/object/89224",
+   "what_it_supports": "Title, dates and image"
+  },
+  {
+   "url": "https://collections.ashmolean.org/object/233123",
+   "what_it_supports": "The dated drawing"
+  }
+ ],
+ "researched_by": "AI",
+ "already_dated": null
+}
