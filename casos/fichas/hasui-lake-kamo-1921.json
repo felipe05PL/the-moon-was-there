@@ -1,0 +1,85 @@
+{
+ "id": "hasui-lake-kamo-1921",
+ "title": "Moonlight over Lake Kamo, Sado",
+ "artist": "Kawase Hasui",
+ "artist_dates": "1883-1957",
+ "year_text": "16 August 1921",
+ "museum": "Minneapolis Institute of Art",
+ "page_url": "https://collections.artsmia.org/art/62483",
+ "image": {
+  "local": "datos/img/casos/hasui-lake-kamo-1921.jpg",
+  "page": "https://collections.artsmia.org/art/62483",
+  "licence": "Public domain",
+  "credit": "Minneapolis Institute of Art"
+ },
+ "category": "confirmed",
+ "date": "1921-08-16",
+ "headline": "16 August 1921: the Moon was where the shadows say",
+ "summary": "There is no Moon in this print, only its light. Hasui wrote the day in the margin: 16 August 1921. The mountains are so exact that we could find his place on the shore of Lake Kamo. He looked due west. That night a Moon 96% lit crossed the south, high on his left. And that is the side the light comes from: the boats throw their shadows to the right.",
+ "sky": {
+  "body": "moon",
+  "phase": "outside the picture",
+  "light": "moonlight",
+  "other_bodies": []
+ },
+ "site": {
+  "place": "Shore of Lake Kamo near Ryōtsu, Sado Island, looking west",
+  "country": "Japan",
+  "observer": {
+   "lat": 38.08,
+   "lon": 138.44
+  },
+  "certainty": "sure",
+  "how_identified": "We laid 29 points of the drawn ridge over the real terrain. All the best spots are on the same shore of the lake (r² 0.98).",
+  "sources": [
+   {
+    "url": "https://registry.opendata.aws/terrain-tiles/",
+    "what_it_supports": "Heights of the terrain"
+   }
+  ]
+ },
+ "view": {
+  "size": [
+   720,
+   468
+  ],
+  "target": {
+   "x": 570,
+   "y": 14
+  },
+  "azimuth": 288,
+  "azimuth_err": 5,
+  "how": "Direction of the highest drawn summit. The centre of the picture is at about 277 degrees, due west."
+ },
+ "diagram": {
+  "file": "casos/diagramas/hasui-lake-kamo-1921.svg",
+  "caption": "Filled: the real mountains from the shore. Dashed: the ridge as he drew it; he made it about a third taller, and we corrected for that. Yellow: the real Moon that night."
+ },
+ "clues_title": "How it fits",
+ "clues": [
+  {
+   "text": "On 16 August 1921 the Moon was 96% lit. From eight in the evening to two in the morning it went from south-east to south-west, 16 to 36 degrees high.",
+   "source": "Our computation"
+  },
+  {
+   "text": "That is 40 to 130 degrees to the left of the middle of the picture. The shadows of the boats and the light on the slopes ask for a Moon on that side.",
+   "source": "Our computation"
+  },
+  {
+   "text": "In the margin: Taishō 10, 8, 16, which is 16 August 1921.",
+   "source": "https://collections.artsmia.org/art/62483"
+  }
+ ],
+ "weak_points": [
+  "The day in the margin may be when he sketched the scene or when he finished the design.",
+  "A bright Moon in the south at night is common, so this agrees with the date but does not prove it."
+ ],
+ "already_dated": null,
+ "sources": [
+  {
+   "url": "https://collections.artsmia.org/art/62483",
+   "what_it_supports": "Title, inscription, image in the public domain"
+  }
+ ],
+ "researched_by": "AI"
+}
